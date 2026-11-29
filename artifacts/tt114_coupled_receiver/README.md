@@ -12,6 +12,8 @@ Both receivers begin from the mounted TT90 carry and run the same twelve indepen
 
 After training, a blind physical neutral scout roster supplies up to six low and six routine offers, including at least two distinct routine wing releases. The footprint is measured from actual joint encoders, not the commanded target. At least two distinct paid practice releases must cover each difficulty band from the attained fold to open held. The held test freezes equal-sized paid motor memories and compares ordinary plus ordinary memory, folded plus ordinary memory, and folded plus its own matching memory. Only an exact newly answered hard gain over both controls, no lost ordinary routine answer, and complete matching CAD checks qualify for eight whole unfiltered games. The scout difficulty label and exact far contact/bounce are evaluator-only. [Frozen protocol](protocol.json)
 
+The neutral scout found all 12 assigned offers on its first 18 native launches. Two ordinary offers are at the prespecified wing threshold. This fixes the physical first offers before the practice cohorts play either policy. [Neutral draw and exact incoming receipts](scout.json)
+
 A mode router is intentionally out of scope until both individual receivers have shown complementary physical use. A routing test would separately compare fair fixed and random options with a feasibility readout learned from paired outcomes rather than simply predicting the ball.
 
 ```sh
