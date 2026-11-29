@@ -4,6 +4,8 @@ import argparse
 from pathlib import Path
 from unittest.mock import patch
 
+import numpy as np
+
 from . import tt53_responsive_school as school
 from . import tt148_replicate_teaching as teaching
 from .tt4_transfer_trial import _hash, _read, _write
@@ -139,21 +141,54 @@ def report(stage):
         and b["median"] >= a["median"]
         and b["zero"] <= a["zero"],
     )
+    releases = np.array([c["id"] for c in cards])
+    differences = np.array(
+        [
+            j["score"]["learner"] - i["score"]["learner"]
+            for i, j in zip(u, v, strict=True)
+        ]
+    )
+    means = [differences[releases == release].mean() for release in np.unique(releases)]
+    resampled = (
+        np.random.default_rng(530371).choice(means, (10000, len(means))).mean(axis=1)
+    )
+    result["paired_by_release"] = dict(
+        release_count=len(means),
+        mean=float(np.mean(means)),
+        interval=np.quantile(resampled, [0.025, 0.975]).tolist(),
+    )
     _write(
         ROOT / ("assessment.json" if label == "frozen" else "retention.json"), result
+    )
+
+
+def verify():
+    from .tt143_matched_rescue import verify as replay
+
+    src = "responsive-frozen.json.gz"
+    roster = _read(ROOT / src)["cards"]
+    replay(
+        {"school": school.ROOT / src, "combined": ROOT / src},
+        roster,
+        _read(ROOT / "assessment.json")["shared"]["outcomes"],
+        ROOT,
+        "shared",
     )
 
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument(
-        "stage", choices=("seal", "train", "exam", "report", "transfer", "retention")
+        "stage",
+        choices=("seal", "train", "exam", "report", "transfer", "retention", "verify"),
     )
     p.add_argument("--feeds", type=Path, default=Path("/tmp/tt25-rallies.json"))
     p.set_defaults(cap=240)
     args = p.parse_args()
     if args.stage == "seal":
         seal()
+    elif args.stage == "verify":
+        verify()
     elif args.stage in ("report", "retention"):
         report(args.stage)
     else:
