@@ -28,3 +28,27 @@ Six outside release IDs were randomly sampled from the fixed measured opening po
 The fixed hybrid returned 21 balls against 54 for stock, with one win, two losses, and three ties on the six paired releases. Both modes converted five of six first offers. On all five changed games, both modes paid the exact same first incoming ball from an identical physical prefix. Their changed outgoing strokes exposed them to different realized replies. The sixth point retained identical commands and events. This is failure to improve whole rallies, not evidence that the fixed hybrid failed to return the mechanically identical first balls.
 
 On 11791 the score dropped from 41 to 2. The changed first stroke sent the ball laterally at +0.638 m/s versus +0.195 m/s under stock. The same next opponent draw sent a reply that crossed the receive line 23.4 mm higher, and both arms returned it. The third realized offer reached the fixed player 0.78 m/s faster than the stock branch at that receive line. The fixed player contacted it but sent it into its own half. On 6401 the fixed hybrid lengthened a different physical continuation from 2 to 10, also without changing the first identical incoming result. [Paired motions and referee receipts](whole-report.json)
+
+| Release | Stock | Fixed horizontal fusion | Full dense |
+| --- | ---: | ---: | ---: |
+| 11791 | 41 | 2 | 11 |
+| 7544 | 1 | 1 | 12 |
+| 6401 | 2 | 10 | 15 |
+| 3234 | 3 | 3 | 1 |
+| 8772 | 7 | 5 | 15 |
+| 15777 | 0 | 0 | 0 |
+| **Total** | **54** | **21** | **54** |
+
+Full dense won three points against stock, lost two and tied one. It peaked at 15, versus 41 for stock. All three modes returned the same five first offers. Stock and full dense both made 49 later legal returns from 54 later legal deliveries overall, but the individual replies differed because the earlier strikes differed. The fixed hybrid made 16 of 21 later returns. No optical variant is promoted from this block. The result isolates the limits of a more accurate state estimate as a replacement for the whole existing forward search. It does not rule out using that state as a second check on an already proposed motion, or negate earlier evidence on the separately assigned TT75 streams. Across this block, stock, fixed and full dense used about 157, 177 and 401 CPU seconds respectively. The points differed in duration, and 120 Hz is a simulation exposure clock, not a wall-time control rate. [All stock games](stock.json.gz) · [All fixed games](fixed.json.gz) · [All full-dense games](dense.json.gz) · [Exact matched analysis](whole-report.json)
+
+```sh
+export PYTHONPATH=.:src MUJOCO_GL=egl PYOPENGL_PLATFORM=egl
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 LP_NUM_THREADS=1
+python -m scripts.experimental.tt141_optical_play optical
+python -m scripts.experimental.tt141_optical_play stock
+python -m scripts.experimental.tt141_optical_play fixed
+python -m scripts.experimental.tt141_optical_play dense
+python -m scripts.experimental.tt141_optical_report
+python -m scripts.experimental.tt141_optical_report --replay
+python -m pytest -q tests/test_tt141_optical_fusion.py tests/test_tt75_forward_install.py
+```
