@@ -1,6 +1,8 @@
 """Continue regulation-only search on the locked TT111 assignments 121–192."""
 
 import argparse
+from ast import literal_eval
+from collections import Counter
 from pathlib import Path
 from shutil import copyfile
 from unittest.mock import patch
@@ -16,6 +18,7 @@ WEIGHTS = START.with_suffix('').with_suffix('.npz')
 CONTROL = tt.FRESH_PLAN.with_name('live.json.gz')
 PLAN = tt.ROOT / 'sustain.protocol.json'
 OUT = tt.ROOT / 'sustain.live.json.gz'
+PORTABLE = tt.ROOT / 'sustain-final.json'
 BEGIN, END = 120, 192
 
 
@@ -206,9 +209,75 @@ def report():
     print('matched', summary['compared'], 'treated', summary['paid'], summary['all'], flush=True)
 
 
+def retained_credit(rows, tags, initial_serial):
+    episodes, selected = set(), set()
+    for i, row in enumerate(rows, 1):
+        retained = 0
+        issued = [x['tick'] for x in row['expanded'] if x['issued']]
+        for offer in row['placements']['delivered']:
+            if not offer['near_landed']:
+                continue
+            retained += 1
+            tag = ('live', i + initial_serial, retained)
+            episodes.add(tag)
+            far, near = offer.get('far_contact'), offer.get('near_contact')
+            if far and near and any(far['step'] <= tick <= near['step'] for tick in issued):
+                selected.add(tag)
+        if retained != row['score']['learner']:
+            raise ValueError('Could not align achieved basic-course motor credit')
+    actual = Counter(literal_eval(x) for x in tags)
+    return dict(archive_slots=sum(actual.values()), earned_new_episodes=len(episodes),
+                new_episodes_retained=sum(t in actual for t in episodes),
+                new_fragment_slots=sum(actual[t] for t in episodes),
+                issued_during_achieved_approach_episodes=len(selected),
+                issued_during_achieved_approach_episodes_retained=sum(t in actual for t in selected),
+                issued_during_achieved_approach_fragment_slots=sum(actual[t] for t in selected),
+                scope='An added action was selected during the achieved approach. Later replanning may have superseded it. These are actual movement fragments and not virtual candidate templates.')
+
+
+def export():
+    """Materialize the exact completed bank without retaining the expanded planner."""
+    plan, saved, ordinary = map(tt._read, (PLAN, OUT, tt.FRESH_PLAN))
+    n = len(saved['rows'])
+    if n != END - BEGIN or not saved['complete'] or saved['protocol'] != tt._hash(PLAN):
+        raise ValueError('The final portable memory must include all 72 chronological points')
+    if plan['cards'] != ordinary['practice'][BEGIN:END]:
+        raise ValueError('Portable bank inputs differ from assigned training identities')
+    seen = ordinary['practice'][:END]
+    final = saved['rows'][-1]
+    path = weights_at(n)
+    if final['checkpoint_sha256'] != tt._hash(path):
+        raise ValueError('Final online bank and its achieved point differ')
+    with np.load(path) as f:
+        serial = int(f['serial'])
+        credit = retained_credit(saved['rows'], f['tags'], plan['carry_serial'])
+    if serial != plan['carry_serial'] + n:
+        raise ValueError('The chronological update count was not preserved')
+    output = PORTABLE.with_suffix('.npz')
+    temporary = output.with_suffix('.npz.tmp')
+    copyfile(path, temporary)
+    temporary.replace(output)
+    if tt._hash(output) != final['checkpoint_sha256']:
+        raise ValueError('Materializing portability changed the learned values')
+    held = tt._read(Path('artifacts/tt123_continual_transfer/protocol.json'))['assessment']
+    fork_ids = {x['id'] for x in tt._read(tt.PLAN)['cases']}
+    pilot_ids = {x['id'] for x in tt._read(pilot.PLAN)['cards']}
+    tags = [dict(position=j+1, release=c['id'], fork=c['id'] in fork_ids, pilot=c['id'] in pilot_ids)
+            for j,c in enumerate(held) if c['id'] in (fork_ids | pilot_ids)]
+    if {r['id'] for r in held} & {r['id'] for r in seen}:
+        raise ValueError('TT123 independent transfer deck intersects the actual training stream')
+    tt._write(PORTABLE, dict(ready=tt._read(tt.mpc.BANK.with_suffix('.json'))['ready'], cards=seen,
+              rows=[None] * (len(seen)-1) + [dict(memory=dict(after=final['memory']['after']))],
+              serial=serial, checkpoint_sha256=final['checkpoint_sha256'], starting_serial=plan['carry_serial'],
+              starting_checkpoint_sha256=plan['carry_weights'], origin_receipt_sha256=plan['carry_source'],
+              course=tt._hash(OUT), protocol=tt._hash(PLAN), ordinary_policy_expansion=False,
+              retained_credit=credit, tt123_diagnostic_or_pilot_overlap=tags))
+    print('portable', PORTABLE, 'serial', serial, 'sha256', final['checkpoint_sha256'], 'tt123_tags', tags, flush=True)
+
+
 if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('mode', choices=('seal', 'run', 'report', 'proof'))
+    p.add_argument('mode', choices=('seal', 'run', 'report', 'proof', 'export'))
     p.add_argument('--feeds', type=Path, default=Path('/tmp/tt25-rallies.json'))
     p.add_argument('--n', type=int, default=END-BEGIN)
     p.add_argument('--assignment', type=int)
@@ -221,5 +290,7 @@ if __name__ == '__main__':
         if args.assignment is None:
             p.error('proof requires an assignment from 121 to 192')
         proof(args.assignment)
+    elif args.mode == 'export':
+        export()
     else:
         report()

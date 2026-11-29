@@ -22,6 +22,8 @@ The regulation search improved four points, tied one, and shortened one. Median 
 
 Stock used 92.55 CPU seconds for 3,797 controls and 33 earned returns. The expanded arm used 155.80 CPU seconds for 5,614 controls and 52 returns. That is 24.38 versus 27.75 ms per control, and 2.80 versus 3.00 CPU seconds per earned return, including the extra physical play. The 19 added weak windows used 19.54 CPU seconds in total, averaging 1.03 seconds per window, and nine issued a supported path. This is a pilot with a clear same-offer rescue and a large negative pair as well as large gains. The 32-return game is shorter than the established 67-return record.
 
+The five action-divergent pairs independently replayed in the unmodified native court through referee termination. All events and placements matched, with 9,235 issued control ticks, 73,835 original CAD samples, zero penetrations and a minimum signed clearance of 10.23 mm. The sixth pair shared identical control and referee tapes. [Independent full replay receipt](regulation.replay.json)
+
 ## Reproduce
 
 ```sh
@@ -41,4 +43,7 @@ Before reading the remaining pilot outcomes, the continuation locked TT111 assig
 python -m scripts.experimental.tt124_regulation_season seal --feeds /tmp/tt25-rallies.json
 python -m scripts.experimental.tt124_regulation_season run --feeds /tmp/tt25-rallies.json
 python -m scripts.experimental.tt124_regulation_season report
+python -m scripts.experimental.tt124_regulation_season export
 ```
+
+The extra search is too costly to run synchronously at 60 Hz. The export records only the motor memory earned from actual returns, not the searching actor or its simulated candidates. An identical ordinary actor with learning and expansion off can then use that bank on the already fixed TT123 24-release deck, beside the ordinary final TT111 bank. None of those measured releases enters the 192-point training stream. Four overlap the separate TT124 pilot or diagnostic forks (positions 4, 7, 9 and 12), which stay in the intent-to-test score and are separately withheld from a 20-release diagnostic-disjoint summary.

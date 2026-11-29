@@ -1,5 +1,10 @@
+from pathlib import Path
+
+import numpy as np
+
 from scripts.experimental import tt124_contact_curriculum as curriculum
 from scripts.experimental import tt124_regulation_games as games
+from scripts.experimental import tt124_regulation_season as continuation
 
 
 def test_compare_requires_the_same_physical_contact_and_bounce():
@@ -27,3 +32,31 @@ def test_saved_whole_games_use_one_fixed_release_and_live_learning():
             for leg, request in enumerate(point['placements']['requested']):
                 assert request['target'] == list(curriculum.draw(card, leg, 'random', None)[0])
     assert result['summary'] == games.tally(result['rows'])
+
+
+def test_fixed_full_course_and_training_sources_do_not_overlap_transfer():
+    assigned = curriculum._read(continuation.PLAN)
+    ordinary = curriculum._read(curriculum.FRESH_PLAN)
+    start = curriculum._read(continuation.START)
+    assert assigned['assignment'] == [121, 192]
+    assert assigned['cards'] == ordinary['practice'][120:192]
+    assert assigned['carry_weights'] == start['checkpoint_sha256'] == curriculum._hash(continuation.WEIGHTS)
+    with np.load(continuation.WEIGHTS) as file:
+        assert int(file['serial']) == assigned['carry_serial'] == 321
+    held = curriculum._read(Path('artifacts/tt123_continual_transfer/protocol.json'))['assessment']
+    assert {c['id'] for c in held}.isdisjoint(c['id'] for c in ordinary['practice'])
+    all_ids = {c['id'] for c in assigned['cards']}
+    assert all_ids - set(assigned['untouched_in_tt124']) == set(assigned['release_overlap']) == {6765}
+
+
+def test_actual_retained_credit_uses_legal_issued_approaches_only():
+    def delivery(far, near, legal):
+        return dict(far_contact=dict(step=far), near_contact=dict(step=near), near_landed=legal)
+    tapes = [dict(expanded=[dict(tick=12, issued=True), dict(tick=45, issued=False), dict(tick=64, issued=True)],
+                  placements=dict(delivered=[delivery(5, 20, True), delivery(40, 57, True), delivery(60, 81, False)]),
+                  score=dict(learner=2))]
+    tags = ["('live', 322, 1)", "('live', 322, 1)", "('live', 322, 2)", "('live', 318, 1)"]
+    result = continuation.retained_credit(tapes, tags, 321)
+    assert result['archive_slots'] == 4 and result['new_fragment_slots'] == 3
+    assert result['issued_during_achieved_approach_episodes_retained'] == 1
+    assert result['issued_during_achieved_approach_fragment_slots'] == 2
