@@ -48,6 +48,42 @@ time after the candidate impact.
 
 [Locked roster](protocol.json) · [Centered failure and older physical variation](archive-ceiling.json) · [Research directions and sources](research-direction.md)
 
+## Physical result
+
+The basis used 361 actually earned windows from 17 other releases.
+All 6 originals, 6 local candidates and 18 early candidates
+independently landed on the exact incoming branch. No candidate was
+lost at current scoring or CAD in these 30 physical submissions.
+There were 18,520 cleared physics samples through the current
+strokes and 180 actual common-goal follow-ups.
+
+Early moves drove the actual departure velocity as much as
+4.42 m/s away from the original, shifted the far landing up to 0.91 m,
+and changed spin up to 14.71 rad/s. The corresponding local maxima
+were 1.43 m/s, 0.67 m, and 5.62 rad/s. Large movement effects can
+hurt. With no selection, the candidates returned only 85 of 108
+next balls, versus 33 of 36 for original.
+
+| Selection using the other three true powered replies | Current legal gain | Next legal gain | Ordinary-offer gain |
+|---|---:|---:|---:|
+| Local, one extra representative | 0 pp | +2.78 pp | +2.78 pp |
+| Early, one extra representative | 0 pp | 0 pp | +13.89 pp |
+| Early, three representatives | 0 pp | +2.78 pp | +19.44 pp |
+
+For the full early repertoire an approximate paired release-bootstrap
+interval spans −8.33 to +16.67 points for actual next legal returns
+and −5.56 to +50 points for ordinary offers. The changes are
+concentrated. On release 11113, leg 6, two early shapes give six
+ordinary and six returned replies versus one and four for original.
+On 9665, leg 1, one early shape gives six ordinary replies versus zero
+and the same five legal replies over all six. Selecting it from one
+half loses one return on the other half. A lower incoming ball need
+not be a worse outcome in the reachable body actually left behind.
+This is substantial physical controllability on two held incoming
+states, not universally successful outgoing selection.
+
+[All attained physical moves and reply tapes](paired.json.gz) · [Release-wise split analysis and intervals](summary.json)
+
 ```sh
 export PYTHONPATH=.:src MUJOCO_GL=egl PYOPENGL_PLATFORM=egl OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 LP_NUM_THREADS=1
 python -m scripts.experimental.tt113_archive_ceiling

@@ -56,7 +56,21 @@ def summarize(d):
         key=np.random.default_rng(1132881).integers(0,len(delta),size=(30000,len(delta)))
         rollup[group]=dict(actual_current_next_ordinary_gain=delta.mean(0).tolist(),
                          interval_q95=np.quantile(delta[key].mean(1),[.025,.975],axis=0).tolist())
+    inventory={}
+    for k in ("original","local","early"):
+        rows=[a for r in groups for a in r["paid"] if a["family"]==k]
+        if not rows:continue
+        bounds={}
+        for f in ("velocity_delta_mps","landing_delta_m","spin_delta_rad_s"):
+            values=[a["outcome"][f] for a in rows if a["actual_paid"]]
+            if values:bounds[f]=[min(values),float(np.median(values)),max(values)]
+        actual=np.asarray([a["by_goal"] for a in rows])
+        per_case=[a["by_goal"] for r in groups for a in r["paid"] if a["family"]==k]
+        inventory[k]=dict(submitted=len(rows),paid=sum(a["actual_paid"] for a in rows),
+                          departure_range_min_typical_max=bounds,paid_goals=actual.sum((0,1)).astype(int).tolist(),
+                          one_current_and_next_evaluation_slots=len(per_case)*6)
     return dict(protocol=_hash(tt.PLAN),source=_hash(tt.OUT),complete=d["complete"],cases=groups,rollup=rollup,
+                proposals=inventory,
                 scope="Within-context achieved action effects from actual random fan-outs. Per fork winner uses only the other half of the independently powered common goals. Current failures cannot be called scored and are counted separately in each fixed family. This is not an optical context-selection deployment claim.")
 
 
