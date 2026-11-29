@@ -217,9 +217,42 @@ def run(stage,maximum):
     print(analyze(doc),flush=True)
 
 
+def report():
+    p=contract()
+    out=dict(protocol=_hash(PLAN))
+    for path in (DEVELOPMENT,HELD,GAMES):
+        if not path.exists():continue
+        d=_read(path)
+        flat=[]
+        counts={}
+        for row in d['rows']:
+            grouping=row['kind'] or path.name.split('.')[0]
+            arms=counts.setdefault(grouping,{})
+            accepted={}
+            for k,r in row['results'].items():
+                a=arms.setdefault(k,dict(legal=0,answered=0,first_active=0,active_any=0))
+                a['legal']+=int(row['legal'][k])
+                a['answered']+=int(row['answered'][k])
+                a['first_active']+=int(bool(r['activated'] and r['activated'][0]['choice']))
+                a['active_any']+=int(any(u['choice'] for u in r['activated']))
+                accepted[k]=dict(first=bool(r['activated'] and r['activated'][0]['choice']),
+                                 any=any(u['choice'] for u in r['activated']))
+            flat.append(dict(id=row['id'],kind=grouping,same=row['same'],legal=row['legal'],
+                             answered=row['answered'],activation=accepted,phase=row['phase'],
+                             exact_fallback=not accepted['moving']['any'] and
+                                            row['results']['moving']['actions']==row['results']['ordinary']['actions']))
+        total=len(p['development'] if path==DEVELOPMENT else p['cases'] if path==HELD else p['games'])
+        out[path.name]=dict(summary=analyze(d),counts=counts,rows=flat,complete=total==len(flat))
+    _write(ROOT/'summary.json',out)
+    return out
+
+
 if __name__=='__main__':
     ps=argparse.ArgumentParser(description=__doc__)
-    ps.add_argument('stage',choices=('plan','development','held','games'))
+    ps.add_argument('stage',choices=('plan','development','held','games','report'))
     ps.add_argument('--limit',type=int,default=240)
     pp=ps.parse_args()
-    run(pp.stage,pp.limit)
+    if pp.stage=='report':
+        print({k:v['summary'] for k,v in report().items() if k!='protocol'},flush=True)
+    else:
+        run(pp.stage,pp.limit)
