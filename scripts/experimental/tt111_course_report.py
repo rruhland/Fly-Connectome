@@ -1,0 +1,134 @@
+"""Report all received balls, held retention and independent record replays for the centered court."""
+
+import argparse
+from pathlib import Path
+
+import numpy as np
+
+from . import tt111_continual_retention as season
+from .tt4_transfer_trial import _read, _write, _hash
+from .tt19_view_full_game import digest_json
+from .tt29_endurance import audit
+from .tt37_opponent import draw
+from .tt39_rally_witness import witness
+from .tt66_memory_report import compare
+from .tt68_clamp_transfer import describe
+from .tt80_course_report import matched_subset
+
+ROOT = season.ROOT
+
+
+def validate(card, row):
+    if card["profile"] != "reach" or card["opening"] != "random":
+        raise ValueError("Expected the original ordinary receive region")
+    if audit(row["events"], opening_side=1) != row["score"]:
+        raise ValueError("Referee recount differs from saved score")
+    requests = row["placements"]["requested"]
+    for i, item in enumerate(requests):
+        goal, mode = draw(card, i, "random", None)
+        if item["draw"] != mode or item["leg"] != i or item["target"] != list(goal):
+            raise ValueError("A requested aim differs from the independent draw")
+    return row["score"]
+
+
+def summarize(cards, rows):
+    out = describe(rows)
+    sides = [validate(c, r) for c, r in zip(cards, rows, strict=True)]
+    scores = np.array([r["learner"] for r in sides])
+    out.update(
+        opponent=sum(r["opponent"] for r in sides),
+        thresholds={str(k): int(sum(scores >= k)) for k in (1, 5, 15, 25, 50, 67, 100)},
+        rows_sha256=digest_json(
+            [
+                [c, r["actions"], r["events"], r["memory"]]
+                for c, r in zip(cards, rows, strict=True)
+            ]
+        ),
+    )
+    return out
+
+
+def retention():
+    files = {k: ROOT / (k + ".json.gz") for k in ("before", "after", "live")}
+    ans = compare(files, 24)
+    docs = {k: _read(p) for k, p in files.items()}
+    plan = _read(season.PLAN)["practice"][:24]
+    for name, d in docs.items():
+        if d["cards"][:24] != plan:
+            raise ValueError("Assessment assignments differ")
+        ans["groups"][name].update(summarize(plan, d["rows"][:24]))
+    ans["matched"] = {
+        k: matched_subset(docs[u]["rows"][:24], docs[v]["rows"][:24])
+        for k, u, v in (
+            ("carried_learning", "before", "after"),
+            ("online_updates", "after", "live"),
+        )
+    }
+    _write(ROOT / "held-retention.json", ans)
+
+
+def survey():
+    d = _read(ROOT / "live.json.gz")
+    plan = _read(season.PLAN)["practice"]
+    if d["cards"] != plan or len(d["rows"]) != len(plan):
+        raise ValueError("Entire course required")
+    previous = d["rows"][0]["memory"]["before"]
+    for r in d["rows"]:
+        if r["memory"]["before"] != previous:
+            raise ValueError("Learning did not carry across game boundary")
+        previous = r["memory"]["after"]
+    _write(
+        ROOT / "full-results.json",
+        dict(
+            total=summarize(plan, d["rows"]),
+            blocks=[
+                summarize(plan[i : i + 24], d["rows"][i : i + 24])
+                for i in range(0, len(plan), 24)
+            ],
+            bank=_hash(ROOT / "live.npz"),
+            source=_hash(ROOT / "live.json.gz"),
+        ),
+    )
+
+
+def records():
+    d = _read(ROOT / "live.json.gz")
+    plan = _read(season.PLAN)["practice"]
+    for i, r in enumerate(d["rows"]):
+        sc = r["score"]["learner"]
+        if sc <= 67:
+            continue
+        card = d["cards"][i]
+        if card != plan[i]:
+            raise ValueError("Unassigned release")
+        out = ROOT / f"game-{i + 1:03}-{sc}.json"
+        if out.exists():
+            verified = _read(out)
+            if (
+                verified["event_sha256"] == digest_json(r["events"])
+                and verified["own"] == sc
+            ):
+                continue
+            raise ValueError("Existing replay refers to a different point")
+        validate(card, r)
+        # The live course can atomically advance during replay.
+        issue = ROOT / (out.stem + "-source.json.gz")
+        _write(
+            issue,
+            dict(
+                ready=d["ready"],
+                cards=[card],
+                rows=[r],
+                source_index=i,
+                initial=r["memory"]["before"],
+                assignment=_hash(season.PLAN),
+            ),
+        )
+        witness(issue, card["id"], out, False, 0)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("stage", choices=("retention", "survey", "records"))
+    a = parser.parse_args()
+    {"retention": retention, "survey": survey, "records": records}[a.stage]()
