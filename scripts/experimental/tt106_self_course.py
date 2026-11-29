@@ -630,6 +630,9 @@ def go(stage,n,partial=False,amend=False):
                           [(z['leg'],z['height'],z['on_policy']['landed'],z['teacher'] is not None,
                             sum(k['tested'] for k in z['coach'])) for z in lt],r['interventions'],doc.get('model'),flush=True)
                 else:
+                    fixed,new=outcomes['frozen'],outcomes['student']
+                    if new['actions']!=fixed['actions']:
+                        new['cad']=tt.validate_game(a,c,shots[c['id']],new,guard)
                     pair=dict(id=c['id'],case=c,results=outcomes)
                     doc['rows'].append(pair)
                     print('TT106 full',j+1,c['id'],[(k,y['score']['learner'],y['interventions'],

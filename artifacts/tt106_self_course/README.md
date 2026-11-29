@@ -16,3 +16,30 @@ The student rolls from a standard measured launch. Before the near bounce, the t
 The pupil learns a local linear map from camera phase, joint position, encoder differences and already-issued reference to the next signed joint rates. It does not replay the teacher's action tape, or receive teacher state or a future bounce in a game. Sufficiently supported low preparation is blended early. When the standard actor has no accepted legal solution, the same recurrent per-tick policy can generate a full alternative for the ordinary public uncertainty check. The normal controller's accepted plan is protected.
 
 This is a staged data-aggregation experiment, not expert control of the assessed point. Later training fades in more student control to visit the states it actually induces. The first 14-point policy did not alter any practice actions at its conservative gate. Later practice uses a lower gate to collect such states and stays in points longer to expose actual terminal errors. Official evaluation keeps the original stronger safety condition and uses a separate release roster. The pilot is not fed back to the student. [Initial practice data](practice-14.json.gz) · [Pilot physical games](pilot-held.json.gz) · [Pilot policy receipt](pilot.protocol.json)
+
+## Final acquired course and unchanged scoring rules
+
+The full practice course used 28 independent starts. Within it, 73 naturally encountered pre-bounce states had a dense public packet. The pupil itself landed 60 of those tracked offers. Five of its 13 captured misses earned an exact physical corrective demonstration. The 2,540 headless candidates were screening computations, not extra legal returns. Later practice allowed the learned behavior to act in states it would actually visit, giving 268 early learner ticks. The final 1,316-row bank contains 1,083 paid rows, of which 79 came from the five genuine corrections. Dense rows within one flight are not independent samples.
+
+| Newly earned practice correction | Arrival and measured receive lane | Initial camera fork before touch | Contact radius |
+| --- | --- | ---: | ---: |
+| 6388, second receive | 0.961 m, x = −0.164 m | 0.433 s | 74.1 mm |
+| 8291, second receive | 1.063 m, right wing x = +0.287 m | 0.517 s | 45.4 mm |
+| 13250, opening receive | 0.955 m, central x = +0.062 m | 0.540 s | 74.7 mm |
+
+The last example came from modeling a correction around the attempted pupil motion after the independent spline failed. All five training rewards matched the real far impact and near bounce, landed legally, earned an actual reply, had zero sampled penetration on the corrected branch, and reproduced their event tape during optical acquisition. Only the routine-wing 8291 example was inside the broader 58 mm band. [Full training ledger](practice.json.gz) · [Student weights](student.npz)
+
+## The six withheld full games
+
+The learned pupil scored **30 versus 24** for the frozen mounted controller. That total is concentrated in one sustained point. There was one gain, two regressions, and three ties. Adding dense trajectory lessons is not yet a reliable answer to the ordinary-versus-miss tradeoff.
+
+| Independent release | Frozen legal returns | Student legal returns |
+| --- | ---: | ---: |
+| 13639 | 8 | 4 |
+| 4239 | 1 | 1 |
+| 9758 | 4 | 4 |
+| 8550 | 0 | 0 |
+| 13997 | 6 | 18 |
+| 5170 | 5 | 3 |
+
+The student physically changed five complete points. All five first altered receives had identical far impact and near bounce, and both versions scored that same first ball. All five changed points repeated with zero sampled CAD penetration. Every change came from early learned preparation. No new late direct path passed the standard public legality and uncertainty gate. In 13997 the first changed outgoing stroke was followed by the same-target actual next arrival rising from a projected 1.051 m to 1.096 m. Both branches landed that next ball. The later route then lasted 18 rather than 6 returns. This is evidence that the student can change real rally continuation, not a demonstrated immediate rescue or population gain. [Complete native games](held.json.gz) · [Summary and per-point causal first offer](summary.json)

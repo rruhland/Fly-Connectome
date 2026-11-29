@@ -21,7 +21,7 @@ def lessons(doc):
                 u=line['xyz'][0]
                 wing=u>=.176 or u<=-.237
                 band='low' if h<1.005 else 'transition' if h<1.047 else 'routine'
-                bucket=band+('-wing' if wing else '-center')
+                bucket=band+('-wing' if wing else '-center' if abs(u)<.10 else '-shoulder')
             counts[bucket+'-offers']+=1
             counts[bucket+'-on-policy-paid']+=int(b['on_policy']['landed'])
             counts[bucket+'-teacher-paid']+=int(b['teacher'] is not None)
@@ -51,9 +51,26 @@ def paired(doc):
         same_events=digest_json(a['events'])==digest_json(b['events'])
         first=[x['placements']['delivered'][:1] for x in (a,b)]
         matched=(all(first) and all(study.same_trace(first[0][0][z],first[1][0][z]) for z in ('far_contact','near_bounce')))
+        directly=None
+        if diff is not None:
+            look=[x['placements']['delivered'] for x in (a,b)]
+            for i,(p,q) in enumerate(zip(*look)):
+                if max((x.get('near_contact') or {}).get('step',1e9) for x in (p,q))<=diff:
+                    continue
+                exact=all(study.same_trace(p[k],q[k]) for k in ('far_contact','near_bounce'))
+                nexts=[]
+                for h in look:
+                    nxt=h[i+1] if len(h)>i+1 else {}
+                    ray=nxt.get('receive_line')
+                    nexts.append(dict(landed=nxt.get('near_landed'),
+                                      height=None if not ray else float(study.tt.optics.projected_height(ray)),
+                                      x=None if not ray else float(ray['xyz'][0])))
+                directly=dict(leg=i,matched=exact,legality=[p['near_landed'],q['near_landed']],next=nexts)
+                break
         out.append(dict(id=g['id'],returns=s.tolist(),first_diff=diff,same_events=same_events,
                         early=b['interventions'],checked=len(b['screens']),issued=sum(z['issued'] for z in b['screens']),
-                        exact_first=bool(matched),terminal=[a['terminal'],b['terminal']]))
+                        exact_first=bool(matched),first_intervened=directly,terminal=[a['terminal'],b['terminal']],
+                        CAD=b.get('cad')))
     return dict(complete=doc['complete'],returns=total.tolist(),rows=out)
 
 

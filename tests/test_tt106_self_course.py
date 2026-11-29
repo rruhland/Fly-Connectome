@@ -36,3 +36,24 @@ def test_population_uses_disjoint_own_practice_and_full_game_releases():
     assert len(a)==28 and len(b)==6
     assert a.isdisjoint(b)
     assert (a|b).isdisjoint(p['excluded'])
+
+
+def test_final_policy_is_separate_from_pilot_and_changed_games_keep_the_first_native_return():
+    d=_read(study.HELD)
+    p=_read(study.PRACTICE)
+    assert d['complete'] and p['complete']
+    assert len(d['rows'])==6 and len(p['rows'])==28
+    assert d['practice_model']==p['model']['model']
+    pilot=_read(study.ROOT/'pilot-held.json.gz')
+    assert d['practice_model']!=pilot['practice_model']
+    for r in d['rows']:
+        a,b=(r['results'][k] for k in ('frozen','student'))
+        assert a['terminal']==b['terminal']=='point'
+        assert a['memory']==b['memory']
+        diff=next((i for i,(u,v) in enumerate(zip(a['actions'],b['actions'])) if u!=v),None)
+        if diff is not None:
+            assert not b['cad']['penetration_samples']
+            near=next((x for x in zip(a['placements']['delivered'],b['placements']['delivered'])
+                       if max((g.get('near_contact') or {}).get('step',1e9) for g in x)>diff))
+            assert all(v['near_landed'] for v in near)
+            assert all(study.same_trace(near[0][k],near[1][k]) for k in ('far_contact','near_bounce'))
