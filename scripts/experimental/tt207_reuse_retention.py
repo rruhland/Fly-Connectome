@@ -8,6 +8,7 @@ import numpy as np
 
 from . import tt198_reused_motion_credit as trial
 from .tt4_transfer_trial import _hash, _read, _write
+from .tt31_curriculum import card
 from .tt111_course_report import summarize
 
 ROOT = Path("artifacts/tt207_reuse_retention")
@@ -24,8 +25,12 @@ def seal():
     if set(c["id"] for c in orig) & {c["id"] for c in prior["practice"]}:
         raise ValueError("A case is trained")
     rng = np.random.default_rng(207291126)
-    cards = [dict(orig[i], seed=int(rng.integers(1, 2**30)), reply_seed=int(rng.integers(1, 2**30)))
-             for i in rng.permutation(len(orig))]
+    cards = []
+    for i in rng.permutation(len(orig)):
+        old = orig[i]
+        seed = int(rng.integers(1, 2**30))
+        entry = card(old["id"], old["mode"], old["index"], seed)
+        cards.append(dict(old, **entry, reply_seed=int(rng.integers(1, 2**30))))
     plan = dict(assessment=cards, sources={k:_hash(p) for k,p in SOURCES.items()}, reuse=_hash(CACHE),
                 rule=(
                     "Test the ordinary and reuse-skilled learners after the first 24 actual online games. "
