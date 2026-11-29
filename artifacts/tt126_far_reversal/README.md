@@ -1,0 +1,84 @@
+# Reset the inbound fit at the observed far-racket reversal
+
+TT121 found that ordinary stereo's first signed inbound estimate
+had median native velocity-vector error 2.72 m/s. The first two
+compatible, fresh fits reduced it to 0.29 m/s. The body had already
+settled from its previous stroke before the far hit and began its
+next movement before obtaining that second reliable fit. TT126
+tests whether the existing 30 Hz stereo views already contain
+earlier reliable velocity information. It does not change camera
+geometry, exposure frequency, robot joints, referee, or opponent.
+[Earlier optical timing and actual encoders](../tt121_recovery_memory/README.md)
+
+The learner compares a smooth outgoing flight to two continuous
+position arcs meeting at an unknown change time. It considers
+candidate changes inside recent exposure intervals and accepts
+one only if the two-arc fit is decisively better, plausible signed
+velocities reverse and the post-reversal estimate does not depend
+too strongly on which observed interval contained the change.
+The pre- and post-flight acceleration priors use the same simple
+drag and gravity form. A second family uses two causal raw
+displacements. No actual racket contact clock, simulator truth,
+new image stream, opponent request, or later RGB is given to
+the deployed estimate. A separate diagnostic knows the physical
+separation time but must still fit velocity from observed post-hit
+centers. It is a comparison, not a controller.
+
+The frozen roster captures 24 whole release IDs on published native
+physical tapes, up to four ordinary far hits per point. Seven development
+releases choose a filter by time to reliable estimates without extra
+false starts, and 17 are held. Reliable means ≤0.5 m/s velocity-vector error
+and ≤25 mm position error within 200 ms after the actual far hit,
+compared only by the evaluator. False starts and duplicate activations
+are counted across all captured exposures. A late stable stock fit
+takes over unchanged. This is far-racket segmentation, not the
+later near-table high-frame-rate work in TT75.
+[Frozen capture and error budgets](protocol.json)
+
+Before touching held labels the development set yielded 25 far
+offers. The two-arc detector reduced median time to a reliable
+sample from 127.08 ms to 60.42 ms. Nineteen of 25 fit the error
+budget by 67 ms, versus none with stock. Its activation itself
+was within budget on 22 of 25 cases. Neither detector falsely
+started a new physical inbound episode here.
+[Development rule and parameters](detector.json)
+
+If the held optical improvement persists, the unchanged learned
+direct-joint field is queried on uniquely earlier verified camera
+inputs and actual encoders. This diagnostic does not issue
+controls. Only if its support and the optical clock pass a gate
+do six additional independent normal points compare early optics
+against unchanged optics on one identical frozen motor bank.
+
+## Held sensing result
+
+All 24 archived native controls replayed exactly. The 17 held releases
+contained 45 far contacts with enough time for an audit. The median first
+reliable estimate came at 58.3 ms with early segmentation followed by
+the unchanged normal fit, versus 127.1 ms with standard optics alone.
+
+| Reliable by time since the physical far hit | Standard | Segmented then standard | Exact-clock diagnostic |
+|---|---:|---:|---:|
+| 50 ms | 0/45 | 10/45 | 12/45 |
+| 67 ms | 0/45 | 34/45 | 38/45 |
+| 83 ms | 0/45 | 36/45 | 42/45 |
+| 100 ms | 0/45 | 39/45 | 44/45 |
+| 167 ms | 45/45 | 45/45 | 45/45 |
+
+The standalone detector admitted 42 arcs. It was already within the
+fixed error budget on 39 admissions. It did not falsely start on
+another physical phase or start the same episode twice. The standard
+first signed read was within budget on only 1 of its 46 admissions
+and announced one duplicate. These results concern camera timing,
+not improved returns in a game.
+
+[Exact raw-camera clock and evaluator samples](clock.json.gz) · [Full held estimates and error-budget counts](comparison.json) · [Independent ordinary game assignments](games.protocol.json)
+
+```sh
+export PYTHONPATH=.:src MUJOCO_GL=egl OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 LP_NUM_THREADS=1
+python -m scripts.experimental.tt126_reversal_capture plan
+python -m scripts.experimental.tt126_reversal_capture run
+python -m scripts.experimental.tt126_far_reversal fit
+python -m scripts.experimental.tt126_far_reversal held
+python -m pytest -q tests/test_tt126_far_reversal.py
+```
