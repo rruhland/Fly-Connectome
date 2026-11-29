@@ -57,3 +57,18 @@ def test_final_policy_is_separate_from_pilot_and_changed_games_keep_the_first_na
                        if max((g.get('near_contact') or {}).get('step',1e9) for g in x)>diff))
             assert all(v['near_landed'] for v in near)
             assert all(study.same_trace(near[0][k],near[1][k]) for k in ('far_contact','near_bounce'))
+
+
+def test_earned_guide_is_not_portable_to_reached_nearby_state_without_reteaching():
+    d=_read(study.ROOT/'delayed-guidance.json.gz')
+    assert d['complete'] and len(d['rows'])==3
+    options=[x for r in d['rows'] for x in r['variants']]
+    assert len(options)==6
+    for r in options:
+        assert r['different_earlier_actions']==r['delay']
+        assert not r['old_suffix']['landed'] and r['old_suffix']['contact'] is None
+    accepted=[x['result'] for x in options if x.get('result')]
+    assert len(accepted)==1
+    w=accepted[0]
+    assert w['landed'] and w['answered'] and not w['clearance']['penetration_samples']
+    assert w['repeat_sha256']==study.digest_json(w['events'])
