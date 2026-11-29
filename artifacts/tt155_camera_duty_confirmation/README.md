@@ -20,7 +20,28 @@ All eight assigned points ended naturally. Outbound duty made 49 own returns ver
 | Dense camera plus fit CPU ms/control | 37.99, passive | 40.95 | 28.45 |
 | Total whole CPU seconds | 288.72 | 260.09 | 288.90 |
 
-The duty actor acquired 7,298 of 10,896 scheduled dense snapshots (67.0%). Removing measured passive dense-camera and fit costs from the older ordinary totals arithmetically leaves 24.66 ms/control, not a directly timed ordinary run. The duty mode is cheaper than active full dense per simulated control on this host. It is not real-time at 60 Hz. The scheduled second block proceeds unchanged.
+The duty actor acquired 7,298 of 10,896 scheduled dense snapshots (67.0%). Removing measured passive dense-camera and fit costs from the older ordinary totals arithmetically leaves 24.66 ms/control, not a directly timed ordinary run. The duty mode is cheaper than active full dense per simulated control on this host. It is not real-time at 60 Hz. The observed totals opened the unchanged scheduled second block.
+
+## Both independent blocks complete
+
+Block 2 also finished naturally and favored outbound duty, 43 versus 32 ordinary and 29 full dense. Across the 16 points, five duty points exceeded ordinary, six shortened and five tied. The best was a 21-own-return natural rally on release 12866, versus 11 and 12 on its paired controls. Each actor still landed their first changed true shared offer on that release, then faced a different physical continuation. As in block 1, there were no same incoming opening rescues versus either control. Duty kept 11 ordinary matched first successes, lost two, repeated one shared miss and had two undelivered openings. Versus full dense it kept 11 successes and three misses. [Full issued actions, optical observations, and referee](duty.json.gz) · [Both control comparisons](comparison.json)
+
+| All 16 assigned points | Ordinary, with passive dense | Full dense | Outbound duty |
+| --- | ---: | ---: | ---: |
+| Own returns / median / zeros | 73 / 2.5 / 3 | 62 / 2.5 / 5 | 92 / 4.5 / 5 |
+| Points with at least 5 / at least 15 | 5 / 1 | 6 / 1 | 8 / 1 |
+| Longest | 15 | 15 | 21 |
+| Legal offers | 87 | 76 | 106 |
+| Whole CPU ms/control | 63.67 | 66.66 | 53.68 |
+| Whole CPU s/legal offer | 6.16 | 6.41 | 5.19 |
+| Dense camera plus fit CPU ms/control | 38.77, passive | 40.47 | 29.08 |
+| Total whole CPU seconds | 535.95 | 487.11 | 549.86 |
+
+The duty camera path captured 13,761 out of 20,476 possible high-rate snapshots and found 12,723 valid stereo positions. Time per control fell by about 19.5% versus full dense. More and longer returns made the total experiment cost higher. The arithmetic ordinary estimate without passive dense camera and fit was 24.90 ms/control, making duty roughly twice as expensive as uninstrumented ordinary rather than a speedup over it.
+
+## Warning-only or late inbound activation is not supported
+
+The frozen TT160 .65-body warning was evaluated on exactly the ordinary archived 30 Hz observations, pre-action encoders and reference lag. None of these releases occurred in its training or its original held examination. The public cue was observed on 80/87 actual legal offers, 14 of which were missed. Seven alerts covered four misses. In all five gained points the first different command was on the same native arrival, but ordinary had already been about to successfully return that ball. None of these five had alerted before the first different motor output. Starting dense captures at the same early inbound cue without requiring an alert would retain 36–40 archived samples by those five branch times. Cheap offline cold-start recomputation then recovered support in all five, but reproduced none of their actual estimates, even with the optimistic assumption of unchanged crop aim. Spin differences ranged from 2.33 to 53.15 rad/s. Neither restriction earns a new live test or any changes to the sealed continuous comparison. [Frozen warning and cold-start audit](selective-camera-screen.json)
 
 ## Reproduction
 
@@ -30,4 +51,5 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 LP_NUM_THREAD
 python -m scripts.experimental.tt155_camera_duty_confirmation seal
 nice -n 6 python -u -m scripts.experimental.tt155_camera_duty_confirmation run
 python -m scripts.experimental.tt155_camera_duty_confirmation report
+python -m scripts.experimental.tt155_camera_alert_screen
 ```
