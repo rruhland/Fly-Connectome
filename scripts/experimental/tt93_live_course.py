@@ -398,6 +398,24 @@ def inspect_hundred():
         finally:a.close();c.close()
 
 
+def peak():
+    p=design(); summary=_read(SUMMARY)
+    if summary["plan_sha256"]!=_hash(PLAN) or not summary["complete"]:
+        raise ValueError("Require all scored points and all independent proof receipts before sealing the peak")
+    tapes={k:_read(filename(k)) for k in MODES}
+    i=max(range(N),key=lambda j:tapes["fused"]["rows"][j]["score"]["learner"])
+    entry=p["cards"][i];direct=tapes["fused"]["rows"][i];control=tapes["stereo"]["rows"][i]
+    if (audit(direct["events"],opening_side=1)!=direct["score"] or direct["cad"]["global_cad"]["penetration_samples"]
+            or direct["cad"]["local_module_penetrations"]):
+        raise ValueError("The highest fused point did not independently verify")
+    value=dict(body="TT93 changed open-wrist fixture only, not the original centered arm benchmark",
+               fixture_sha256=_hash(mount.MODEL),plan_sha256=_hash(PLAN),peak_index=i,entry=entry,home=p["home"],
+               tape_hashes={k:_hash(filename(k)) for k in MODES},paired_same_rig=index_pair(control,direct),
+               fused=direct,stereo=control)
+    _write(ROOT/"peak-witness.json.gz",value)
+    print("TT93 exact peak",entry["card"]["id"],direct["score"]["learner"],len(direct["placements"]["requested"]),flush=True)
+
+
 def summarize():
     p=design()
     existing={f:_read(filename(f)) if filename(f).exists() else dict(rows=[]) for f in MODES}
@@ -484,11 +502,11 @@ def index_pair(old,new):
 
 if __name__=="__main__":
     q=argparse.ArgumentParser(description=__doc__)
-    q.add_argument("mode",choices=("plan","parity","custody","run","audit","summary","hundred"))
+    q.add_argument("mode",choices=("plan","parity","custody","run","audit","summary","hundred","peak"))
     q.add_argument("--n",type=int,default=N)
     q.add_argument("--cad",choices=("legacy","fast","minimum","auto","defer"),default="legacy")
     a=q.parse_args()
     if a.mode=="run" and a.cad=="auto":q.error("Automatic parity is for the independent audit of saved tapes")
     {"plan":freeze,"parity":parity,"custody":lambda:print(custody(write=True)),
      "run":lambda:run(a.cad,a.n),"audit":lambda:replay_pending(a.cad),"summary":summarize,
-     "hundred":inspect_hundred}[a.mode]()
+     "hundred":inspect_hundred,"peak":peak}[a.mode]()
