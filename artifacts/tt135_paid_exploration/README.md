@@ -77,6 +77,30 @@ The feedback selector did not beat equal outcome-blind exploration,
 and one recovered release did not meet the primary transfer gate.
 [All 50 actual points, commands, and referee events](practice.json.gz) · [First through fifth return and contact accounting](summary.json) · [Independent CAD witness](3431-cad.json) · [Bank immediately before the first successful probe](checkpoints/03-schedule.npz)
 
+## Can one earned probe be recalled?
+
+The follow-up restores the same motor bank from immediately before the
+first 3431 rescue. Both selectors receive exactly the two public
+state-option records from the first 3431 paid and missed probes. The
+control swaps their two outcome flags. Neither receives the executed
+3431 tape. All three policies still update the ordinary motor bank on
+actual returns during each point.
+
+With the first arrival held physically identical and a new stream for
+later replies, the true association selected the season option and
+reproduced the original physical events through the first paid landing.
+It reached the cap of five again. Stock and swapped association scored
+zero. That is selective reuse of one paid lesson on the same ball.
+
+On four untouched, independently changed first draws, the arms all
+scored 5, 3, 5, and 5. The learned selectors never intervened and the
+full motor commands and referee events matched stock in every point.
+The new public cues were 0.845–1.691 from the taught cue under a fixed
+0.74 match bound. All four stock openings paid, so unlike the exact
+repeat this sample contains no independent failed opening the learner
+could rescue. It provides no evidence of transfer to a new hard ball.
+[Frozen reward swap and changed draws](retain.protocol.json) · [All retained commands](retained.json.gz) · [Matched return counts and cue distances](retained-summary.json)
+
 ```sh
 export PYTHONPATH=.:src MUJOCO_GL=egl PYOPENGL_PLATFORM=egl
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 LP_NUM_THREADS=1

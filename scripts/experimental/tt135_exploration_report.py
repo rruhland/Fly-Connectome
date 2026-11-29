@@ -3,7 +3,7 @@
 from collections import Counter
 from math import dist
 
-from .tt135_paid_exploration import MODES, OUT, PLAN, REDRAW, ROOT, _hash, _read, _write, decision, discovery
+from .tt135_paid_exploration import MODES, OUT, PLAN, REDRAW, ROOT, _hash, _read, _write, decision, discovery, distances
 
 
 def threshold_points(scores):
@@ -66,10 +66,47 @@ def take(d, plan):
     return dsum
 
 
+def retained_summary():
+    path = ROOT/"retained.json.gz"
+    full = _read(path)
+    if not full["complete"]:
+        raise ValueError("Complete the sealed retention test before summarizing transfer")
+    rows=[]
+    lesson=full["rows"][0]["arms"]["reward"]["decision"]
+    for v in full["rows"]:
+        arms = {}
+        for k,a in v["arms"].items():
+            c = a["decision"] or {}
+            arms[k] = dict(score=a["score"]["learner"], choice=c.get("choice"), issued=c.get("issued",0),
+                           physical=first_outcome(a))
+        x = v["arms"]["stock"]["placements"]["delivered"]
+        line = x[0]["receive_line"] if x else None
+        gate = v["arms"]["stock"]["decision"]
+        base = v["arms"]["stock"]
+        rows.append(dict(id=v["card"]["id"],seed=v["card"]["seed"],
+                         exact_teaching_first=v.get("selective_exact_recall"),
+                         same_incoming=v["paired_incoming"], receive_line=line, arms=arms,
+                         full_command_and_event_match={k:all(a[j]==base[j] for j in ("actions","events"))
+                             for k,a in v["arms"].items()},
+                         cue_distance_to_lesson=float(distances([lesson["key"]],gate["key"])[0])
+                         if lesson and gate else None))
+    order=tuple(rows[0]["arms"])
+    counts=lambda x:{k:[sum(v["arms"][k]["score"] for v in x),sum(v["arms"][k]["issued"]>0 for v in x)] for k in order}
+    out=dict(source=_hash(path),complete=full["complete"],rows=rows,
+             repeat_identical_first=counts(rows[:1]),independent_first=counts(rows[1:]),
+             summary_layout="[total learner returns, points with selected intervention]",independent_points=len(rows)-1)
+    _write(ROOT/"retained-summary.json",out)
+    return out
+
+
 def main():
     d = take(_read(OUT), _read(PLAN))
     _write(ROOT/"summary.json",d)
     print("complete",d["complete"],d["qualifying_rescues"],d["same_opening_first_counts"],d["scores"],d["redraw_eligible"])
+    p = ROOT/"retained.json.gz"
+    if p.exists() and _read(p)["complete"]:
+        out=retained_summary()
+        print("retention",out["repeat_identical_first"],out["independent_points"],out["independent_first"])
 
 
 if __name__ == "__main__":main()
