@@ -105,6 +105,27 @@ contact margin. Prioritizing the radius alone would miss this effect.
 
 [Exact hard-offer commands and events](hard.json.gz) · [Hard comparison summary](hard-summary.json) · [13261 physical impacts](held-13261-impact-audit.json)
 
+## Twenty complete, frozen Native points
+
+On the canted fixture, 40 points of ordinary live reward credit
+improved the fixed controller from 77 to 133 returns on 20 separate
+actual standard points. The peak rose from 13 to 20, and 7 points
+reached at least 8 returns versus 2 without practice. Nine paired
+points grew, six shortened, and five tied. The release-pair bootstrap
+interval is approximately +0.15 to +5.65 returns per point
+around the observed +2.8.
+
+Ordinary credit also converted one of 19 matching first deliveries,
+the 0.9872 m ball on 4934, with no lost first return. Most of the gain
+came later, when different strokes produced different legal replies.
+With the additional fitted body library the total was 122 and
+the peak was 23. That library lost two identical first offers the
+ordinary bank returned. Its tradeoff does not support promotion over
+ordinary reward-driven carry. All three conditions use the same
+canted body. This is not a result on the unchanged centered benchmark.
+
+[Exact judged full-point commands and events](assess.json.gz) · [Complete acquisition and qualification results](summary.json)
+
 ## Reproduce
 
 ```sh
