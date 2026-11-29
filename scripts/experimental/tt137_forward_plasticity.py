@@ -2,14 +2,16 @@
 
 import argparse
 from pathlib import Path
+
 import numpy as np
-from . import tt119_short_experience as basic
-from . import tt123_continual_transfer as standard
+
 from . import tt75_forward_install as sensor
 from . import tt75_predictor_play as source
+from . import tt119_short_experience as basic
+from . import tt123_continual_transfer as standard
 from .tt4_transfer_trial import _hash, _read, _write
-from .tt111_course_report import paired_delta, summarize
 from .tt80_course_report import matched_subset
+from .tt111_course_report import paired_delta, summarize
 
 ROOT = Path("artifacts/tt137_forward_plasticity")
 PLAN = ROOT / "protocol.json"

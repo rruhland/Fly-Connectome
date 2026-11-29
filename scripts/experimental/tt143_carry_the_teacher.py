@@ -2,14 +2,15 @@
 
 import argparse
 from pathlib import Path
+
 import numpy as np
 
 from . import tt119_short_experience as learner
 from . import tt123_continual_transfer as standard
 from . import tt130_search_transfer as previous
 from .tt4_transfer_trial import _hash, _read, _write
-from .tt111_course_report import paired_delta, summarize, validate
 from .tt80_course_report import matched_subset
+from .tt111_course_report import paired_delta, summarize, validate
 
 ROOT = Path("artifacts/tt143_carry_the_teacher")
 PLAN = ROOT / "protocol.json"

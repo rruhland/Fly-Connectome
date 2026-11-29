@@ -5,6 +5,7 @@ from collections import deque
 from pathlib import Path
 
 import numpy as np
+
 from . import tt111_continual_retention as ordinary
 from . import tt124_regulation_season as teacher
 from . import tt132_sensor_action_recall as recall
@@ -91,7 +92,7 @@ def episode(a, cam, rig, limits, ready, card, row):
         u = np.asarray(u0)
         history.append((t, x, q, ref.copy(), u))
         ref = np.clip(ref + u * stride, low, high)
-        _, _, done, capped, info = a.exchange(u, tt.mpc.FAR_COMMAND)
+        _, _, done, _, info = a.exchange(u, tt.mpc.FAR_COMMAND)
         for e in info["events"]:
             if e["kind"] == "legal_return" and e["side"] == -1:
                 open_receive = True

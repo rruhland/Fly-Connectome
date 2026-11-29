@@ -1,13 +1,12 @@
 """Verify native outcomes of the acquired response and its ordinary-transfer test."""
 
-from pathlib import Path
 import argparse
-import numpy as np
+
 from . import tt132_sensor_action_recall as run
-from .tt39_rally_witness import witness
 from .tt4_transfer_trial import _hash, _read, _write
-from .tt111_course_report import summarize, paired_delta
+from .tt39_rally_witness import witness
 from .tt80_course_report import matched_subset
+from .tt111_course_report import paired_delta, summarize
 
 
 def verify():

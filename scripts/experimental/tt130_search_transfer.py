@@ -11,9 +11,9 @@ from . import tt123_continual_transfer as standard
 from . import tt124_regulation_games as pilot
 from . import tt124_regulation_season as course
 from .tt4_transfer_trial import _hash, _read, _write
+from .tt80_course_report import matched_subset
 from .tt111_course_report import paired_delta, summarize, validate
 from .tt116_validate_memory import read_bank
-from .tt80_course_report import matched_subset
 
 ROOT = Path("artifacts/tt130_search_transfer")
 PLAN = ROOT / "protocol.json"
@@ -89,7 +89,14 @@ def exemplar():
                 original_keep = actor.priors.keep
                 switch = {}
 
-                def learn(tape, tag):
+                def learn(
+                    tape,
+                    tag,
+                    original_keep=original_keep,
+                    switch=switch,
+                    mode=mode,
+                    actor=actor,
+                ):
                     n = original_keep(tape, tag)
                     if tag[-1] == 1:
                         switch["tick"] = tape[-1][0]

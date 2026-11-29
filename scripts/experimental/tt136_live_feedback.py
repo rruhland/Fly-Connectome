@@ -1,18 +1,19 @@
 """Apply and update locally supported camera-to-joint corrections in uninterrupted points."""
 
+import argparse
 from collections import deque
 from contextlib import ExitStack
 from shutil import copyfile
-from .tt116_validate_memory import read_bank
 from unittest.mock import patch
-import argparse
 
 import numpy as np
+
 from . import tt136_action_value as motor
 from . import tt136_local_action_credit as data
 from .tt4_transfer_trial import _hash, _read, _write
-from .tt111_course_report import paired_delta, summarize
 from .tt80_course_report import matched_subset
+from .tt111_course_report import paired_delta, summarize
+from .tt116_validate_memory import read_bank
 
 tt = data.tt
 ROOT = data.ROOT

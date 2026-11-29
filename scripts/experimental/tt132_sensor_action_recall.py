@@ -8,9 +8,9 @@ import numpy as np
 
 from . import tt124_regulation_games as pilot
 from . import tt130_search_transfer as origin
+from .tt4_transfer_trial import _hash, _read, _write
 from .tt39_turn_time import turn_time
 from .tt111_course_report import validate
-from .tt4_transfer_trial import _hash, _read, _write
 
 tt = pilot.tt
 ROOT = Path("artifacts/tt132_sensor_action_recall")
@@ -254,7 +254,17 @@ def games(sequence=False):
                     original = actor.step
                     response = readout(keys, requests, permuted=mode == "shuffled")
 
-                    def act(t, eye, x, q, ref, base):
+                    def act(
+                        t,
+                        eye,
+                        x,
+                        q,
+                        ref,
+                        base,
+                        original=original,
+                        mode=mode,
+                        response=response,
+                    ):
                         normal = original(t, eye, x, q, ref, base)
                         return (
                             normal

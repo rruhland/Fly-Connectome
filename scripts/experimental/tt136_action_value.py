@@ -5,6 +5,7 @@ from collections import defaultdict
 
 import numpy as np
 from scipy.spatial import cKDTree
+
 from . import tt136_local_action_credit as dataset
 from .tt4_transfer_trial import _hash, _read, _write
 

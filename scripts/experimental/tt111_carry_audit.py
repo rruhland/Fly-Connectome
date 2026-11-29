@@ -1,13 +1,15 @@
 """Independently reconstruct all 192 memory updates from their achieved checkpoints."""
 
 from collections import Counter
+
 import numpy as np
+
 from . import tt111_continual_retention as course
+from .tt4_transfer_trial import _hash, _read, _write
+from .tt39_opportunity_map import projected_height
+from .tt49_cumulative_memory import load_rows
 from .tt116_validate_memory import read_bank
 from .tt125_first_three import previous_states
-from .tt4_transfer_trial import _hash, _read, _write
-from .tt49_cumulative_memory import load_rows
-from .tt39_opportunity_map import projected_height
 
 
 def run():
