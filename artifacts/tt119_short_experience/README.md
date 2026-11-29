@@ -16,3 +16,13 @@ Each resulting arm plays the same 24 launches against a physically reactive oppo
 The short-rally experience gave 13 more returns than the equal long-rally dose, with ten longer games, eight shorter and six ties. Its paired 95% interval spans −1.83 to +2.92 returns per game. It made ten fewer returns than the original bank, with a paired interval of −4.29 to +2.96 per game. The short-versus-long comparison crossed the prespecified threshold for a fresh 24-release confirmation. [Every game, matched incoming and return counts](practice-comparison.json)
 
 On previously unused release 14347, the original arm made three returns and the short-rally memory made 16. Both returned the identical first delivery the same way. On the second identical incoming ball, both scored again but the arm taught by short rallies sent a different shot back. The opponent physically reacted and subsequent balls diverged. The motor bank stayed frozen in each game. Separate native replays reproduced both single-launch rallies and found zero CAD penetrations. This shows that retained short-rally experience can improve a later game on an individual release. [Original three-return replay](prior-three.json) · [Sixteen-return replay after short-rally experience](short-sixteen.json)
+
+## Fresh confirmation
+
+| Frozen motor memory on 24 new launches | Arm returns | Opponent returns | Median | Longest | At least 15 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Original | 234 | 258 | 2.5 | 41 | 7 |
+| Equal dose from long rallies | 102 | 126 | 3 | 13 | 0 |
+| Equal dose from short rallies | 183 | 207 | 3.5 | 35 | 4 |
+
+Short-rally experience again outperformed the equal dose from long rallies in total, this time by 81. It lengthened 12 games, shortened seven and tied five, with a paired 95% interval from −0.42 to +7.67 returns per game. Relative to the original bank, short-rally experience cost 51 returns overall. On identical incoming offers the short-rally arm lost one return the original made and recovered zero original misses. Its strong individual games came primarily from changes to successful outgoing shots. The result favors keeping short-rally experience in the comparison, but does not establish a net benefit from adding it to the original arm. [All 24 assigned games and shot comparisons](assessment-comparison.json) · [Original](assessment-original.json.gz) · [Short-rally experience](assessment-short.json.gz) · [Long-rally experience](assessment-long.json.gz)
