@@ -13,6 +13,7 @@ from .tt37_opponent import draw
 from .tt39_rally_witness import witness
 from .tt66_memory_report import compare
 from .tt68_clamp_transfer import describe
+from .tt68_clamp_transfer import projected_height
 from .tt80_course_report import matched_subset
 
 ROOT = season.ROOT
@@ -145,6 +146,37 @@ def plasticity():
     _write(ROOT / "plasticity.json", ans)
 
 
+def physical_coverage(row):
+    offers = row["placements"]["delivered"]
+    measured = [o["receive_line"] for o in offers if o.get("receive_line")]
+    if not measured:
+        return dict(measured=0)
+    x = np.array([line["xyz"][0] for line in measured])
+    ranges = {
+        "receive_x_m": x,
+        "receive_z_m": [line["xyz"][2] for line in measured],
+        "projected_deep_z_m": [projected_height(line) for line in measured],
+        "received_speed_mps": [np.linalg.norm(line["velocity"]) for line in measured],
+        "near_table_bounce_y_m": [
+            o["near_bounce"]["ball"][1] for o in offers if o.get("near_bounce")
+        ],
+    }
+    return dict(
+        measured=len(x),
+        low_and_width=describe([row])["coverage"],
+        left=int(sum(x < -0.10)),
+        middle=int(sum(abs(x) <= 0.10)),
+        right=int(sum(x > 0.10)),
+        consecutive_x_change_over_20cm=int(sum(abs(np.diff(x)) > 0.20)),
+        quantiles=[0, 0.10, 0.50, 0.90, 1],
+        observed={
+            k: np.quantile(v, [0, 0.1, 0.5, 0.9, 1]).tolist()
+            for k, v in ranges.items()
+            if len(v)
+        },
+    )
+
+
 def records(source, design, deck="practice"):
     d = _read(source)
     plan = _read(design)[deck]
@@ -161,7 +193,13 @@ def records(source, design, deck="practice"):
             if (
                 verified["event_sha256"] == digest_json(r["events"])
                 and verified["own"] == sc
+                and verified["opponent"] == r["score"]["opponent"]
+                and verified["launches"] == 1
+                and verified["clearance"]["penetration_samples"] == 0
             ):
+                if "actual_shot_coverage" not in verified:
+                    verified["actual_shot_coverage"] = physical_coverage(r)
+                    _write(out, verified)
                 continue
             raise ValueError("Existing replay refers to a different point")
         validate(card, r)
@@ -179,6 +217,11 @@ def records(source, design, deck="practice"):
             ),
         )
         witness(issue, card["id"], out, False, 0)
+        proof = _read(out)
+        if proof["launches"] != 1 or proof["clearance"]["penetration_samples"]:
+            raise ValueError("Record did not reproduce a single clear physical point")
+        proof["actual_shot_coverage"] = physical_coverage(r)
+        _write(out, proof)
 
 
 if __name__ == "__main__":
@@ -188,7 +231,9 @@ if __name__ == "__main__":
     )
     parser.add_argument("--source", type=Path, default=ROOT / "live.json.gz")
     parser.add_argument("--design", type=Path, default=season.PLAN)
-    parser.add_argument("--deck", choices=("practice", "assessment"), default="practice")
+    parser.add_argument(
+        "--deck", choices=("practice", "assessment"), default="practice"
+    )
     a = parser.parse_args()
     if a.stage == "records":
         records(a.source, a.design, a.deck)
