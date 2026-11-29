@@ -15,6 +15,7 @@ from .tt49_cumulative_memory import identical, load_rows
 from .tt54_training_speedups import enabled
 from .tt80_course_report import matched_subset
 from .tt111_course_report import paired_delta, validate
+from .tt120_native_continuation import ContinuePlayer
 
 ROOT = Path("artifacts/tt125_first_three")
 PLAN = ROOT / "protocol.json"
@@ -117,7 +118,7 @@ def run(end):
                 held={c["id"] for c in doc["cards"]},
             ),
         ):
-            model = season.Player(
+            model = ContinuePlayer(
                 mpc.BANK, raw, variant="elastic", budget=28, coverage=rank
             )
         try:

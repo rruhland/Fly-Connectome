@@ -36,8 +36,18 @@ def summarize(cards, rows):
     out = describe(rows)
     sides = [validate(c, r) for c, r in zip(cards, rows, strict=True)]
     scores = np.array([r["learner"] for r in sides])
+    control_steps = sum(len(r["actions"]) for r in rows)
+    cpu_seconds = sum(r["runtime_cpu_s"] for r in rows)
+    simulated_seconds = sum(r["events"][-1]["time"] for r in rows)
     out.update(
         opponent=sum(r["opponent"] for r in sides),
+        control_loop=dict(
+            cpu_seconds=cpu_seconds,
+            simulated_seconds=simulated_seconds,
+            control_steps=control_steps,
+            cpu_ms_per_control=1000 * cpu_seconds / control_steps,
+            simulated_seconds_per_cpu_second=simulated_seconds / cpu_seconds,
+        ),
         thresholds={str(k): int(sum(scores >= k)) for k in (1, 5, 15, 25, 50, 67, 100)},
         rows_sha256=digest_json(
             [
