@@ -1,0 +1,3 @@
+# Generating alternative joint movements for favorable replies
+
+Across 32 complete points with the same continuously randomized opening and reply streams, generated strokes yielded 185 returns versus 196 with ordinary play. Median rose from 2.5 to 4.5 and peak from 23 to 28, with nine point gains and nine losses. On matched physical arrivals, 43 were returned by both and nine were missed by both. Changes in subsequent rallies accounted for the score differences. The paired mean interval was −2.63 to +2.06 returns per point. [Paired results](results.json) · [Full points and controller records](live.json.gz)
