@@ -1,0 +1,7 @@
+# Why a selective memory started writing almost every success
+
+On the first 24 new course games the selective and unrestricted learners sent exactly the same commands on every ball. Both returned 108. The selective learner kept 107 of those 108 rewarded movement groups. Earlier it had kept 85 of 138 in the first 24 games on a different course.
+
+The risk estimate smooths its 16 nearest past camera-and-search observations using the learner's overall miss rate. Holding the neighbors' distances fixed, replacing every local failure label with a success would still have put **all 107 accepted movements above the cutoff** on the new course. Only 25 of the 108 paid approaches had a missed example among those 16 neighbors. The older course already showed the same effect on 80 of 85 accepted groups. This identifies a numerical reason the rule can become effectively unrestricted even while the same estimator makes informative high-risk predictions. The low memory-write cutoff and the much higher precontact-warning cutoff serve different purposes. [Observed decisions and fixed follow-up](protocol.json)
+
+The replacement compares two ways of spending exactly one motor write per four successive successful receives. In one condition, a nearby actual failure can claim that write. If none meets the minimum evidence, the fourth success takes it. The other condition chooses one slot from each block uniformly in advance. Both see the same subsequent 24 assigned game starts from the same post-24 checkpoint. All successes and misses still update the risk estimate.
