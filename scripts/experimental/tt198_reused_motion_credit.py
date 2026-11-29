@@ -35,13 +35,16 @@ class Uses:
     def add(self, item):
         self.history.append((item["motion"], np.asarray(item["query"]), item["paid"]))
 
+    def labeled_history(self):
+        return self.history
+
     def select(self, candidates, key, limit):
         ids = [signature(motion) if online else None for motion, online in candidates]
         scores = np.arange(len(ids), dtype=float)
         # The two most similar roots remain. Utility can move other nearby roots
         # into or out of the ordinary seven places without adding a simulation.
         utility = {}
-        for motion, previous, paid in self.history:
+        for motion, previous, paid in self.labeled_history():
             if motion not in ids[2:]:
                 continue
             distance = float(np.linalg.norm(key - previous))
@@ -56,9 +59,11 @@ class Uses:
 
 
 class Player(ContinuePlayer):
+    table = Uses
+
     def __init__(self, *args, prior_examples=(), **kwargs):
         super().__init__(*args, **kwargs)
-        self.uses = Uses(prior_examples)
+        self.uses = self.table(prior_examples)
         self.lookup = self.priors.priors
         self.priors.priors = self.retrieve
         original = self.priors.keep
