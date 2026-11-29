@@ -14,8 +14,8 @@ PLAN = ROOT / "protocol.json"
 SOURCES = {
     "pre96": probe.trial.prior.CARRY,
     "post96": probe.trial.LAST,
-    "post288": probe.trial.ROOT / "live-192.json.gz",
-    "post288-active": probe.trial.ROOT / "live-192.json.gz",
+    "post288": probe.trial.ROOT / "live.json.gz",
+    "post288-active": probe.trial.ROOT / "live.json.gz",
 }
 
 
