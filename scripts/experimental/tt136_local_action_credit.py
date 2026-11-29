@@ -40,6 +40,39 @@ def seal():
     _write(PLAN, design)
 
 
+def public_key(x, q, ref, past, stride, dt):
+    if x is None or past[1] is None or not (-1.68 < x[1] < -0.5) or past[1][4] >= -0.9:
+        return None
+    state = recall.feature(x, q, ref)
+    if state is None:
+        return None
+    cmd_history = (ref - past[3]) / stride / 2
+    return np.r_[state, (q[:5] - past[2][:5]) / (2 * dt), cmd_history[:5]]
+
+
+def credit(history, paid, reward, stride, dt):
+    buf = list(history)
+    if paid:
+        hit = turn_time([(t, x) for t, x, *_ in buf])
+    else:
+        inside = [
+            t
+            for t, x, *_ in buf
+            if x is not None and x[4] < -0.9 and -1.65 < x[1] < -0.65
+        ]
+        hit = inside[-1] + 1 if inside else None
+    if hit is None:
+        return []
+    samples = []
+    for k, (t, x, q, ref, u) in enumerate(buf):
+        if k < 2 or not hit - 30 <= t <= hit + 1:
+            continue
+        key = public_key(x, q, ref, buf[k - 2], stride, dt)
+        if key is not None:
+            samples.append((key, u.copy(), paid, reward, t))
+    return samples
+
+
 def episode(a, cam, rig, limits, ready, card, row):
     a.launch(row["shot"], card=card)
     a.partner.reset(seed=card["seed"])
@@ -51,46 +84,6 @@ def episode(a, cam, rig, limits, ready, card, row):
     collected = []
     reward = 0
     open_receive = False
-
-    def save(paid):
-        buf = list(history)
-        if paid:
-            hit = turn_time([(t, x) for t, x, *_ in buf])
-        else:
-            # Only actual past sensor samples are available when a missed attempt ends.
-            inside = [
-                t
-                for t, x, *_ in buf
-                if x is not None and x[4] < -0.9 and -1.65 < x[1] < -0.65
-            ]
-            hit = inside[-1] + 1 if inside else None
-        if hit is None:
-            return
-        eligible = [
-            k for k, (t, x, *_) in enumerate(buf) if hit - 30 <= t <= hit + 1 and k >= 2
-        ]
-        for k in eligible:
-            t, x, q, r, u = buf[k]
-            past = buf[k - 2]
-            if (
-                x is None
-                or past[1] is None
-                or not (-1.68 < x[1] < -0.5)
-                or x[4] >= -0.9
-                or past[1][4] >= -0.9
-            ):
-                continue
-            # The key contains no reference to reward, court geometry, or future commands.
-            cmd_history = (r - past[3]) / stride / 2
-            state = recall.feature(x, q, r)
-            if state is None:
-                continue
-            key = np.r_[
-                state,
-                (q[:5] - past[2][:5]) / (2 * a.control_dt),
-                cmd_history[:5],
-            ]
-            collected.append((key, u.copy(), paid, reward, t))
 
     for t, u0 in enumerate(row["actions"]):
         q = a.joints.copy()
@@ -106,11 +99,13 @@ def episode(a, cam, rig, limits, ready, card, row):
                 scored = tt.mpc.audit(a.events, opening_side=1)["learner"]
                 if scored > reward:
                     reward = scored
-                    save(True)
+                    collected.extend(
+                        credit(history, True, reward, stride, a.control_dt)
+                    )
                     history.clear()
                 open_receive = False
     if open_receive and done:
-        save(False)
+        collected.extend(credit(history, False, reward, stride, a.control_dt))
     if reward != row["score"]["learner"] or not recall.pilot.same_trace(
         a.events, row["events"]
     ):
