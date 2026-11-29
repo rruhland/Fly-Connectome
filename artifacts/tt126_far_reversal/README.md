@@ -72,7 +72,23 @@ first signed read was within budget on only 1 of its 46 admissions
 and announced one duplicate. These results concern camera timing,
 not improved returns in a game.
 
+Cached and live detector outputs matched exactly on all 3,781 held
+control frames.
+
 [Exact raw-camera clock and evaluator samples](clock.json.gz) · [Full held estimates and error-budget counts](comparison.json) · [Independent ordinary game assignments](games.protocol.json)
+
+## A centered low whose movement must start earlier
+
+On two previously archived actual answered tapes of centered low 9254,
+the corrected command first differs from the ordinary command at tick
+40. Both event streams replayed exactly. Tick 39 has no exposure after
+the far-racket separation, and tick 40 has only one. The frozen detector
+did not admit either input. Its first admission was at tick 42 with a
+velocity error of 0.677 m/s, above the 0.5 m/s held budget. This was a
+separate diagnostic after the held sensing test. The median improvement
+elsewhere does not make this particular earlier stroke available.
+
+[Both exact source clocks](9254-source-clock.json)
 
 ```sh
 export PYTHONPATH=.:src MUJOCO_GL=egl OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 LP_NUM_THREADS=1
@@ -80,5 +96,6 @@ python -m scripts.experimental.tt126_reversal_capture plan
 python -m scripts.experimental.tt126_reversal_capture run
 python -m scripts.experimental.tt126_far_reversal fit
 python -m scripts.experimental.tt126_far_reversal held
+python -m scripts.experimental.tt126_source_timing
 python -m pytest -q tests/test_tt126_far_reversal.py
 ```
