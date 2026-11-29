@@ -198,6 +198,7 @@ def report():
     scores = []
     cases = []
     reached = []
+    post_landmark = [[], []]
     for r, g in zip(origin, d["games"], strict=True):
         if digest_json(r["events"]) != g["factual_events"]:
             raise ValueError("Changed original point")
@@ -207,6 +208,13 @@ def report():
         scores.append(s - t)
         if s >= at:
             reached.append(s - t)
+            for target, row in zip(post_landmark, (counter, r), strict=True):
+                target.append(
+                    dict(
+                        actions=row["actions"],
+                        placements=dict(delivered=row["placements"]["delivered"][at:]),
+                    )
+                )
         cases.append(
             dict(
                 index=g["index"],
@@ -226,6 +234,19 @@ def report():
             landmark=len(reached),
             all_games=paired_delta(scores),
             among_reached=paired_delta(reached) if reached else None,
+            after_landmark_same_incoming=matched_subset(*post_landmark),
+            groups={
+                name: dict(
+                    own=sum(c[name] for c in cases),
+                    opponent=sum(c["opponent_" + name] for c in cases),
+                    median=float(np.median([c[name] for c in cases])),
+                    five=sum(c[name] >= 5 for c in cases),
+                    fifteen=sum(c[name] >= 15 for c in cases),
+                    zero=sum(c[name] == 0 for c in cases),
+                    best=max(c[name] for c in cases),
+                )
+                for name in ("ordinary", "reverted")
+            },
             games=cases,
             source=_hash(RECEIPT),
         ),

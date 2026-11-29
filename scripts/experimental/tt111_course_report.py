@@ -1,6 +1,7 @@
 """Report all received balls, held retention and independent record replays for the centered court."""
 
 import argparse
+from collections import Counter
 from pathlib import Path
 
 import numpy as np
@@ -187,6 +188,16 @@ def physical_coverage(row):
     )
 
 
+def replay_coverage(row, proof):
+    coverage = physical_coverage(row)
+    contacts = proof["contacts"]
+    coverage["actual_paddle_contact_face"] = dict(Counter(c["face"] for c in contacts))
+    coverage["legal_paddle_contact_face"] = dict(
+        Counter(c["face"] for c in contacts if c["landed"])
+    )
+    return coverage
+
+
 def records(source, design, deck="practice"):
     d = _read(source)
     plan = _read(design)[deck]
@@ -207,8 +218,10 @@ def records(source, design, deck="practice"):
                 and verified["launches"] == 1
                 and verified["clearance"]["penetration_samples"] == 0
             ):
-                if "actual_shot_coverage" not in verified:
-                    verified["actual_shot_coverage"] = physical_coverage(r)
+                if "actual_paddle_contact_face" not in verified.get(
+                    "actual_shot_coverage", {}
+                ):
+                    verified["actual_shot_coverage"] = replay_coverage(r, verified)
                     _write(out, verified)
                 continue
             raise ValueError("Existing replay refers to a different point")
@@ -230,7 +243,7 @@ def records(source, design, deck="practice"):
         proof = _read(out)
         if proof["launches"] != 1 or proof["clearance"]["penetration_samples"]:
             raise ValueError("Record did not reproduce a single clear physical point")
-        proof["actual_shot_coverage"] = physical_coverage(r)
+        proof["actual_shot_coverage"] = replay_coverage(r, proof)
         _write(out, proof)
 
 
