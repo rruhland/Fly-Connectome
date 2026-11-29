@@ -34,7 +34,7 @@ The first dense game completed 0 returns versus the parent's 0, with 29 dense an
 
 An initial32-game run is invalid instrumentation (`ordinary-context-failure.json.gz`): after closing the first crop renderer with the wide GL context current, the stock camera kept a frozen prior frame. It cost3,243ticks/161.57s wall/41.39s CPU and is fully retained. A340-tick issued-prefix causal comparison proved the failure and fix: unsafe secondgame0/171valid stereo, own-context close secondgame170/171. No sensing/fit/motor rule changed. The initial static-scene close check was nondiagnostic because a frozen identical frame passes it.
 
-The corrected runner also uses a fresh actual arena and camera per game, maintaining the normally initialized persistent actor, bank and serial. Two complete disabled games reproduced the archived parent exactly: 0 and13 returns, all1,449 actual commands bitwise and all physical events canonically identical (`fresh-disabled-parity.json.gz`). The same768-row earned bank digest remains unchanged. The valid first32 course began only after that check passed. The valid actual dense first32 course uses `ordinary-dense-fixed.json.gz`; all completed assigned games, fallback counts, selected observations, physical actions, true uniform requests and returns are retained. This file is not a result claim before the complete comparison is reported.
+The corrected runner also uses a fresh actual arena and camera per game, maintaining the normally initialized persistent actor, bank and serial. Two complete disabled games reproduced the archived parent exactly: 0 and13 returns, all1,449 actual commands bitwise and all physical events canonically identical (`fresh-disabled-parity.json.gz`). The same768-row earned bank digest remains unchanged. The valid first32 course began only after that check passed. The valid actual dense first32 course uses `ordinary-dense-fixed.json.gz`; all completed assigned games, fallback counts, selected observations, physical actions, true uniform requests and returns are retained. The completed comparison is reported below.
 
 Reproduction (from repository root):
 
@@ -46,3 +46,17 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 LP_NUM_THREAD
 ```
 
 The stored source-hash protocol must remain unchanged. Original held-source and carried-checkpoint files are required.
+
+## Completed original32
+
+The high-rate joint observer scored **122 returns versus147** for the original stock parent, with6 improved games and13 worse games. First legal offers were22/30 versus23/30; later legal offers100/122 versus124/147. All32 assigned games count. This observer is rejected as a standalone broad improvement.
+
+There is one actual same-incoming first-offer rescue (assigned index27, 0→9 whole-game returns): its entire command and physical event prefix matches the parent until tick40, after the first far contact. Two other first offers were lost (indices25 and29); this is not evidence of broad robustness.
+
+All completed actor loops used14,680 actual control ticks and1,298.26CPU seconds, versus17,006ticks/441.73CPU seconds for the parent. Stereo produced27,800/29,348valid packets; dense estimates supplied1,994/2,691 observed search-window decisions. Sensor+fit cost was5.81CPU seconds per actual legal offer.
+
+The environment vanished after30completed games. A restored-environment109-command/event replay matched exactly, then the final two games were resumed from the saved point-boundary checkpoint (2vs11 and11vs3). The final receipt's124.76s wall/112.39s CPU describes only that resumed suffix. Full original wall/initialization CPU is unavailable; per-game loop CPU above is preserved. One interrupted point31 had unrecorded work (at most24,000control ticks); it is explicitly charged as unknown rather than omitted or assigned a fabricated count.
+
+The separate learned contact study (`contact-learning/public60.json`) uses only cached public RGB positions from133 observed bounces/10releases (80incoming,53outgoing). In five train6/calibration2/test2 release partitions, continuous-force forecasts reduced held vertical position error5.897→5.292mm versus a learned instantaneous reversal; minimum-frame error4.946→3.789mm. Nominal90% bands covered89.60%. It used0new control ticks and1.26CPU seconds. This motivates a causal learned contact filter, not a deployment claim.
+
+The prepared original `tt75_online_play.py` and `tt75_causal_return.py` experiments were not executed. The full cohort rejected the original joint observer; subsequent work targets learned finite contact instead.

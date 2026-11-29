@@ -29,6 +29,10 @@ def report(path,out):
              observed=totals(rows),parent=totals(base['rows'][:n]),
              paired_game_deltas=delta,paired_gains=sum(d>0 for d in delta),paired_losses=sum(d<0 for d in delta),
              total_wall_seconds=data.get('wall_seconds'),total_cpu_seconds=data.get('cpu_seconds'))
+ if data.get('wall_seconds_scope')=='last_resume_segment_only':
+  result.update(total_wall_seconds=None,total_cpu_seconds=None,
+      resumed_suffix_wall_seconds=data.get('wall_seconds'),resumed_suffix_cpu_seconds=data.get('cpu_seconds'),
+      interrupted_unlogged_point=data.get('interrupted_unlogged_point'))
  first_changes=[]
  for i,(row,old) in enumerate(zip(rows,base['rows'])):
   current,previous=row['placements']['delivered'],old['placements']['delivered']

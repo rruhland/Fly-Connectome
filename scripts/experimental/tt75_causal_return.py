@@ -21,6 +21,18 @@ PLAN = tt.ROOT/'causal-return.protocol.json'
 STOCK_OBSERVED = tt.tt80.course.mpc.observed
 
 
+class LoggedExposures(ExposureSession):
+    def __init__(self,*a,**kw):
+        super().__init__(*a,**kw)
+        self.public_points=[]
+
+    def capture(self,now):
+        point,_,packet=self.retina.capture(now)
+        self.flight.ingest(now,point);self.next_image+=self.retina.period
+        self.public_points.append(dict(time=float(now),point=None if point is None else point.tolist(),
+            global_pixels=None if packet is None else packet['global_pixels']))
+
+
 def freeze():
     old=_read(tt.BASELINE)
     index=5
@@ -69,7 +81,7 @@ def run(out):
             model.serial+=index
             if model.priors.digest()!=source['memory']['before']:
                 raise ValueError('Different earned source bank')
-            session=ExposureSession(arena,rig,wide,settings)
+            session=LoggedExposures(arena,rig,wide,settings)
             model.exposures=session;model.observer_home=np.asarray(old['ready']).copy();model.observer_raw=raw
             exchange=arena.exchange
 
@@ -106,6 +118,7 @@ def run(out):
             if mode=='legacy' and tt.held.school.digest_json(row['events'])!=tt.held.school.digest_json(source['events']):
                 raise ValueError('Ordinary baseline continuation differs')
             row.update(mode=mode,fork=record,observer=session.stats(),legacy_history=legacy_history,
+                public_stereo_points=session.public_points,
                 dense_decisions=model.observer_decisions,
                 next_offer_legally_returned=bool(row['score']['learner']>source['score']['learner']))
             doc['rows'].append(row);doc['actual_control_ticks']+=len(row['actions'])
