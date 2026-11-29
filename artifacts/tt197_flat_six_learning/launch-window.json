@@ -1,0 +1,10 @@
+{
+  "observed_utc": "2026-11-29T23:05:18.730724+00:00",
+  "initial_heavy_pid": 53689,
+  "initial_job": "TT183 wrist-transfer run",
+  "observed_finished": true,
+  "completed_arms": 16,
+  "completed_receipt": "artifacts/tt183_wrist_memory_transfer/paired.json.gz",
+  "sha256": "13727020a945001d6c01435f3c8d1bef7f80be32855224f6dde72025a5275616",
+  "scope": "The initial heavy TT183 native worker was observed active before TT197 commissioning and no longer existed by this receipt. Its own paired run is explicitly complete. TT197 benchmark process is nice +6 and uses a single native worker."
+}
