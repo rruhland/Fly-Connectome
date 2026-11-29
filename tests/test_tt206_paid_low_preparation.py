@@ -3,7 +3,7 @@
 import numpy as np
 
 from scripts.experimental import tt206_paid_low_preparation as t
-from scripts.experimental.tt4_transfer_trial import _read
+from scripts.experimental.tt4_transfer_trial import _hash,_read
 
 
 def test_anonymous_prototype_contains_only_completed_preimpact_increments():
@@ -26,3 +26,18 @@ def test_bounded_change_does_not_substitute_donor_finish_or_trigger_on_routine()
     a=np.zeros((21,6)); b=t.adapt(a,np.ones((7,5))*.09,np.ones(6)*-1,np.ones(6))
     assert np.max(abs(a-b))<=.1801 and np.array_equal(a[14:],b[14:])
     assert np.array_equal(a[:,5],b[:,5])
+
+
+def test_twelve_paid_or_missed_physical_prefixes_fail_the_retention_gate():
+    p=_read(t.PLAN); d=_read(t.OUT); u=_read(t.ROOT/'summary.json')
+    assert d['complete'] and len(d['rows'])==len(p['cases'])==4
+    assert u['validated_physical']==_hash(t.OUT) and not u['advance']
+    assert u['mounted_gains']==u['mounted_routine_losses']==[]
+    assert sum(len(x['actions']) for r in d['rows'] for x in r['arms'].values())==1545
+    for row in u['outcomes']:
+        m=row['arms']['mounted-lesson']; a=row['arms']['stock']
+        assert a['paid']==m['paid']==(row['role']=='routine')
+        assert a['answered']==m['answered']==(row['role']=='routine')
+        assert not m['admitted'] and m['actual_divergence'] is None
+    nominated=u['outcomes'][1]['arms']['centered-lesson']
+    assert nominated['admitted'] and nominated['at']==65 and nominated['actual_divergence'] is None
