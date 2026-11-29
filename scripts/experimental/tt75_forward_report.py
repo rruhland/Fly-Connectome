@@ -9,6 +9,13 @@ from .tt75_report import totals
 from .tt19_view_full_game import digest_json
 
 
+def metrics(rows):
+    result = totals(rows)
+    result['later_offered'] = result['actual_legal_offers'] - result['first_offered']
+    result['later_answered'] = result['answered_legal_offers'] - result['first_answered']
+    return result
+
+
 def compare(candidate, control, plan, out):
     new, old, protocol = _read(candidate), _read(control), _read(plan)
     rows = new['rows']
@@ -31,6 +38,21 @@ def compare(candidate, control, plan, out):
         da, db = a['placements']['delivered'], b['placements']['delivered']
         first_a = bool(da and da[0]['near_landed'])
         first_b = bool(db and db[0]['near_landed'])
+        fingerprints = []
+        for delivered in (db, da):
+            parts = {} if not delivered else {k: delivered[0].get(k)
+                for k in ('far_contact', 'near_bounce', 'receive_line')}
+            fingerprints.append(dict(combined=digest_json(parts),
+                **{k: digest_json(v) for k, v in parts.items()}))
+        matched = bool(da and db and db[0].get('near_bounce')
+            and da[0].get('near_bounce') == db[0]['near_bounce']
+            and da[0]['far_contact'] == db[0]['far_contact'])
+        first_actions_changed = False
+        if matched:
+            start = db[0]['far_contact']['step']-1
+            end = min(d['near_contact']['step'] if d['near_contact'] else len(row['actions'])
+                for d, row in ((da[0], a), (db[0], b)))
+            first_actions_changed = a['actions'][start:end] != b['actions'][start:end]
         same = None
         after = None
         if tick is not None:
@@ -43,7 +65,9 @@ def compare(candidate, control, plan, out):
             control_first_answered=first_b, candidate_first_answered=first_a,
             first_different_command=tick, shared_exact_event_prefix=same,
             first_far_contact_precedes_divergence=after,
-            same_incoming_first_offer_change=bool(first_a != first_b and same and after)))
+            real_incoming_fingerprints=dict(control=fingerprints[0], candidate=fingerprints[1]),
+            exact_matched_first_offer=matched, first_offer_action_sequence_changed=first_actions_changed,
+            same_incoming_first_offer_change=bool(first_a != first_b and same and after and matched)))
     observer = [r['forward_observer'] for r in rows]
     sensor_cpu = sum(r['camera_cpu_seconds'] + r['fit_cpu_seconds'] for r in observer)
     decisions = [d for r in observer for d in r['decisions']]
@@ -58,9 +82,10 @@ def compare(candidate, control, plan, out):
         sources={str(p): _hash(p) for p in (candidate, control, plan)},
         report_source_sha256=_hash(Path(__file__)),
         assigned=len(protocol['practice']), completed=len(rows),
-        candidate=totals(rows), control=totals(baseline),
+        candidate=metrics(rows), control=metrics(baseline),
         paired_game_deltas=delta, gains=sum(x > 0 for x in delta), losses=sum(x < 0 for x in delta),
         contrasts=contrasts, execution_segments=new.get('execution_segments'),
+        control_execution_segments=old.get('execution_segments'),
         observer=dict(camera_calls=sum(r['camera_calls'] for r in observer),
             valid_stereo=sum(r['valid_stereo'] for r in observer),
             upgraded=sum(r['counts']['dense'] for r in observer),
@@ -71,6 +96,18 @@ def compare(candidate, control, plan, out):
             upgraded_actual_search_starts=sum(d['forward_source']=='upgraded' for d in search_starts),
             cpu_seconds_per_legal_offer=sensor_cpu / max(1, totals(rows)['actual_legal_offers'])),
         scope=protocol['scope'])
+    if len(protocol['practice']) == 32:
+        result['separately_assigned_blocks'] = [dict(name=name, assigned=stop-start,
+            completed=len(rows[start:stop]), candidate=metrics(rows[start:stop]),
+            control=metrics(baseline[start:stop]), paired_game_deltas=delta[start:stop])
+            for name, start, stop in (('initial_screen8', 0, 8), ('confirmation24', 8, 32))]
+        for block, start, stop in zip(result['separately_assigned_blocks'], (0, 8), (8, 32)):
+            counts = {}
+            for row in contrasts[start:stop]:
+                if row['exact_matched_first_offer']:
+                    key = f"{int(row['control_first_answered'])}_to_{int(row['candidate_first_answered'])}"
+                    counts[key] = counts.get(key, 0)+1
+            block['matched_first_offer_outcomes'] = counts
     _write(out, result)
     print({k: result[k] for k in ('completed', 'candidate', 'control', 'paired_game_deltas')})
     return result
