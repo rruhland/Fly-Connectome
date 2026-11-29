@@ -125,5 +125,5 @@ def run(stage,technique):
 if __name__=="__main__":
     q=argparse.ArgumentParser(description=__doc__)
     q.add_argument("stage",choices=STOPS)
-    q.add_argument("--technique",choices=FACTORIES,default="pbo")
+    q.add_argument("--technique",choices=("same-wide",),default="same-wide")
     a=q.parse_args();run(a.stage,a.technique)

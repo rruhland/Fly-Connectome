@@ -99,3 +99,25 @@ def test_whole_physical_point_preserved_all_motor_commands_and_estimates():
     assert data['sensor_stats']['camera_calls'] == 784
     assert data['wide_hits'] == 106 and data['own_returns'] == 3
     assert all(data['verification'].values())
+
+
+def test_faster_outbound_mode_is_a_different_policy_on_both_actual_pairs():
+    data = _read(ROOT / 'duty-games.json.gz')
+    assert data['protocol'] == _hash(ROOT / 'duty-games.protocol.json')
+    assert data['complete']
+    facts = [(11809, 176, 2, 24, 1468), (10053, 84, 4, 7, 530)]
+    assert len(data['rows']) == len(facts)
+    for r, (card, tick, ordinary, duty, omitted) in zip(data['rows'], facts, strict=True):
+        assert r['id'] == card
+        a, b = (r['arms'][k] for k in ('reference', 'coalesced-event-driven'))
+        x, y = a['tape'], b['tape']
+        assert a['complete_natural'] and b['complete_natural']
+        assert (x['score']['learner'], y['score']['learner']) == (ordinary, duty)
+        assert x['actions'][:tick] == y['actions'][:tick]
+        assert x['actions'][tick] != y['actions'][tick]
+        assert r['comparison']['first_control_change'] == tick
+        assert not r['comparison']['tapes_equal']['actions']
+        assert r['comparison']['tapes_equal']['memory']
+        assert a['omitted'] == 0 and b['omitted'] == omitted
+        assert b['sensor']['camera_calls'] + b['omitted'] in range(2 * len(y['actions']) - 1, 2 * len(y['actions']) + 2)
+        assert y['runtime_cpu_s'] / len(y['actions']) < x['runtime_cpu_s'] / len(x['actions'])
