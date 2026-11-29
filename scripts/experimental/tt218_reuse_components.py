@@ -50,8 +50,8 @@ def run(a):
         raise ValueError("Different motor experience")
     out = ROOT / "masked.json.gz"
     a.resume = out.exists()
-    learner = exam.base.course.campaign.stream.learner
-    with patch.object(learner.season, "Player", exam.base.Player):
+    learner = exam.trial.course.campaign.stream.learner
+    with patch.object(learner.season, "Player", exam.trial.Player):
         learner.evaluate(a, SOURCE, PLAN, out)
 
 
@@ -62,14 +62,14 @@ def report():
         "masked": ROOT / "masked.json.gz",
         "reuse": exam.ROOT / "reuse.json.gz",
     }
-    groups = {k: exam.base.course.rows(p, cards, True) for k, p in files.items()}
+    groups = {k: exam.trial.course.rows(p, cards, True) for k, p in files.items()}
     if groups["masked"][0]["memory"]["before"] != groups["reuse"][0]["memory"][
         "before"
-    ] or exam.base.examples(groups["masked"]):
+    ] or exam.trial.examples(groups["masked"]):
         raise ValueError("Changed more than reuse-label availability")
     comparisons = {}
     for a, b in (("ordinary", "masked"), ("masked", "reuse")):
-        comp = exam.base.course.campaign.compare(cards, groups[a], groups[b])
+        comp = exam.trial.course.campaign.compare(cards, groups[a], groups[b])
         comp["identical_whole_commands"] = sum(
             x["actions"] == y["actions"]
             for x, y in zip(groups[a], groups[b], strict=True)
