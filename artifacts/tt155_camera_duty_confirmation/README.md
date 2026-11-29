@@ -26,6 +26,8 @@ The duty actor acquired 7,298 of 10,896 scheduled dense snapshots (67.0%). Remov
 
 Block 2 also finished naturally and favored outbound duty, 43 versus 32 ordinary and 29 full dense. Across the 16 points, five duty points exceeded ordinary, six shortened and five tied. The best was a 21-own-return natural rally on release 12866, versus 11 and 12 on its paired controls. Each actor still landed their first changed true shared offer on that release, then faced a different physical continuation. As in block 1, there were no same incoming opening rescues versus either control. Duty kept 11 ordinary matched first successes, lost two, repeated one shared miss and had two undelivered openings. Versus full dense it kept 11 successes and three misses. [Full issued actions, optical observations, and referee](duty.json.gz) · [Both control comparisons](comparison.json)
 
+Independent native replay of 12866 reproduced the physical referee, placements and all 22 uniform opponent draws on one launch. It recorded 21 own plus 22 opponent returns, 2,087 issued controls, and zero body penetration in 16,689 CAD substeps. Minimum measured body clearance was 15.13 mm. This is the longest point in this comparison, not a new project-wide record. [Native CAD receipt](record.json) · [Exact replay tape](record-tape.json.gz)
+
 | All 16 assigned points | Ordinary, with passive dense | Full dense | Outbound duty |
 | --- | ---: | ---: | ---: |
 | Own returns / median / zeros | 73 / 2.5 / 3 | 62 / 2.5 / 5 | 92 / 4.5 / 5 |

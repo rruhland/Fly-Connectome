@@ -74,3 +74,12 @@ def test_frozen_warning_would_not_enable_any_of_the_gained_command_forks():
     assert a['counts']['gains_alert_before_fork'] == a['counts']['gains_inbound_preserved_dense_packet'] == 0
     assert a['counts']['gains_inbound_before_fork'] == 5
     assert not any(r['train_release'] or r['warning_exam_release'] for r in a['rows'])
+
+
+def test_independent_longest_point_has_native_cad_and_referee_replay():
+    a = _read(ROOT / 'record.json')
+    assert a['source_sha256'] == _hash(ROOT / 'duty.json.gz')
+    assert a['tape_sha256'] == _hash(ROOT / 'record-tape.json.gz')
+    assert a['card']['id'] == 12866 and a['own'] == 21 and a['launches'] == 1
+    assert a['issued_controls'] == 2087 and a['exact_random_draws'] == 22
+    assert a['clearance']['samples'] == 16689 and a['clearance']['penetration_samples'] == 0
