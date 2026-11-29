@@ -46,9 +46,17 @@ def compare(candidate, control, plan, out):
             same_incoming_first_offer_change=bool(first_a != first_b and same and after)))
     observer = [r['forward_observer'] for r in rows]
     sensor_cpu = sum(r['camera_cpu_seconds'] + r['fit_cpu_seconds'] for r in observer)
+    decisions = [d for r in observer for d in r['decisions']]
+    windows = [d for d in decisions if d['prior'] is not None
+        and d['prior'][4] < -.9 and -1.62 < d['prior'][1] < -.49 and d['prior'][2] > .77]
+    search_starts = []
+    for row in rows:
+        by_tick = {d['tick']: d for d in row['forward_observer']['decisions']}
+        search_starts.extend(by_tick[n['tick']] for n in row['searches'])
     delta = [r['candidate_returns'] - r['control_returns'] for r in contrasts]
     result = dict(schema='tt75_forward_only_comparison_v1',
         sources={str(p): _hash(p) for p in (candidate, control, plan)},
+        report_source_sha256=_hash(Path(__file__)),
         assigned=len(protocol['practice']), completed=len(rows),
         candidate=totals(rows), control=totals(baseline),
         paired_game_deltas=delta, gains=sum(x > 0 for x in delta), losses=sum(x < 0 for x in delta),
@@ -57,6 +65,10 @@ def compare(candidate, control, plan, out):
             valid_stereo=sum(r['valid_stereo'] for r in observer),
             upgraded=sum(r['counts']['dense'] for r in observer),
             legacy=sum(r['counts']['legacy'] for r in observer), cpu_seconds=sensor_cpu,
+            eligible_search_window_decisions=len(windows),
+            upgraded_search_window_decisions=sum(d['forward_source']=='upgraded' for d in windows),
+            actual_search_starts=len(search_starts),
+            upgraded_actual_search_starts=sum(d['forward_source']=='upgraded' for d in search_starts),
             cpu_seconds_per_legal_offer=sensor_cpu / max(1, totals(rows)['actual_legal_offers'])),
         scope=protocol['scope'])
     _write(out, result)
