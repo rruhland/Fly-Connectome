@@ -12,6 +12,7 @@ DEPTHS = (0, 1, 5, 15, 30, 50, 100)
 COURSES = {
     "selective": ("tt168_sustained_adaptation", "live", 48),
     "stable": ("tt176_continued_rally_skill", "stable", 32),
+    "ordinary": ("tt187_continued_ordinary_skill", "live", 32),
 }
 
 
