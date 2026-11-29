@@ -89,8 +89,27 @@ Before any enabled fresh outcome, `fresh-screen-rule.json` fixes continuation: c
 
 ## Untouched forward-only screen8
 
-All eight assigned games completed: **60 returns versus27** stock, with paired deltas0,+1,+2,0,+19,+9,0,+2. First offers are6/8 in both arms; later offers54/60 versus21/27. Both original zero-return openings remain zero. The immutable `forward-only/fresh-*-screen8.json.gz` receipts and checkpoints preserve all outcomes before continuation. The predeclared rule passes, so the unchanged next24 are being completed and will be reported separately. The original 768-row motor bank remains frozen.
+All eight assigned games completed: **60 returns versus27** stock, with paired deltas0,+1,+2,0,+19,+9,0,+2. First offers are6/8 in both arms; later offers54/60 versus21/27. Both original zero-return openings remain zero. The immutable `forward-only/fresh-*-screen8.json.gz` receipts and checkpoints preserve all outcomes before continuation. The predeclared rule passes, so the unchanged next24 were completed and are reported separately below. The original 768-row motor bank remains frozen.
 
 The candidate used6,463actual commands,429.73CPU/574.20wall seconds and252.28sensor+fit CPU seconds. Dense fits were used at197/278actual search starts;12,297/12,922valid crop opportunities should not be confused with that decision coverage. The control used3,386commands and226.02CPU/485.37wall seconds, including passive sensor instrumentation. See [the mathematical input and timing contract](forward-only/input-contract.md) for the exact policy/forward-model separation and limits of the current causal attribution.
 
 On six entirely disjoint release IDs from these eight receipts, the fixed public-only Taylor selector again adds negligible benefit: at16.7/33.3/66.7ms, dense errors4.255/12.735/44.712mm versus selected4.258/12.728/44.687mm. These are delayed optical forecasting results, not proof of action scoring. No selector is deployed.
+
+## Completed forward-only32 and failed confirmation
+
+The full fixed course finished at **148 returns versus140** stock. That aggregate masks the failed independent confirmation: initial8 scored60 versus27, but the reserved24 scored88 versus113. First legal offers over all32 were22/30 versus24/30; later offers126/148 versus116/140. In the confirmation24 alone, first offers were16/22 versus18/22 and later72/88 versus95/113.
+
+The two confirmation opening losses (assigned indices40 and59) have identical actual far-contact, near-bounce and reception-line fingerprints in both arms; commands/events remain identical until control77 and71 respectively, both after the far hit. No old first miss was rescued. `fresh32-summary.json` retains every incoming fingerprint and all paired outcomes. The prospective TT137 application gate fails: confirmation returns regress and two matched opening losses have no offsetting rescues. No TT137 application or online update experiment was run from this worker. The complete combined observer is **not qualified for promotion**, despite the positive initial screen and slightly positive whole-course sum.
+
+All32 games in each arm count. Dense used17,080 actual control ticks, stock16,472. The original768-row earned motor bank stayed frozen throughout. Camera opportunities were34,146 with32,425 valid stereo centers; dense state was used at515/723 actual search starts. Sensor+fit used680.77CPU seconds,3.82CPU seconds per actual legal offer.
+
+| Arm and segment | Returns | Run CPU seconds | Wall seconds |
+|---|---:|---:|---:|
+| Stock passive sensor, initial8 |27|226.02|485.37|
+| Dense forward-only, initial8 |60|429.73|574.20|
+| Stock passive sensor, confirmation24 |113|875.09|1159.54|
+| Dense forward-only, confirmation24 |88|748.76|1001.68|
+
+Run clocks exclude Python module-import startup; complete actor-loop CPU and all segment clocks remain in the receipts. Stock timings include unused high-rate acquisition, so they are instrumentation costs rather than a bare-stock performance claim. A source-audited four-way state attribution is in [attribution.md](forward-only/attribution.md): lateral/depth prediction improves while vertical prediction worsens, and a small spin benefit does not explain the whole physical result.
+
+The scoped adapter separately passes native composition equality (`install-equality.json.gz`): disabled ordinary scores1 with215 commands, enabled scores3 with392 commands. Every action, referee event, placement, score, search, memory digest, motor audit and non-clock planner counter matches the respective saved arm. Enabled mode additionally matches every public center, forward-source decision and dense p/v. The607 actual controls cost32.38CPU/76.49wall seconds. Three zero-native contract tests also pass. This verifies the integration boundary for separately declared experiments; it does not rescue the failed sensor qualification or demonstrate new motor learning.
