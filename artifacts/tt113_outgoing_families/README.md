@@ -84,11 +84,37 @@ states, not universally successful outgoing selection.
 
 [All attained physical moves and reply tapes](paired.json.gz) · [Release-wise split analysis and intervals](summary.json)
 
+## Do the two effects survive a public camera deadline?
+
+On the two known positive mechanisms, hold the original commands
+until two separately fresh RGB velocity fits agree on an inbound ball,
+then rejoin the already discovered attained path under the standard
+command bounds. This leaves 22 and 25 ticks before the original
+impacts (367 and 417 ms). Each original and each delayed path
+returned the same current ball with full CAD clearance. Three new
+ordinary powered goals per case test against a lucky original split.
+
+- On 11113 the delayed path preserves two ordinary replies and
+  improves actual next returns from 2/3 to 3/3.
+- On 9665 it raises ordinary replies from 0/3 to 2/3 and retains
+  3/3 actual next returns.
+
+The ordinary optical twin did not supply a trustworthy outgoing
+qualifier at that deadline. It wrongly called the original 11113 shot
+illegal. Its existing effect readout flagged both delayed paths as
+outside its 2.25 support limit (2.90 and 6.63). The timing and motion
+work with a real camera clock, but choosing these known paths uses
+prior characterization of the same two states. A general RGB rule
+that can select the effect family on unstudied receives was not
+established. No live course or policy promotion follows from this test.
+[Exact delayed paths, physical replies and public estimates](public-deadline.json.gz)
+
 ```sh
 export PYTHONPATH=.:src MUJOCO_GL=egl PYOPENGL_PLATFORM=egl OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 LP_NUM_THREADS=1
 python -m scripts.experimental.tt113_archive_ceiling
 python -m scripts.experimental.tt113_outgoing_families plan
 python -m scripts.experimental.tt113_outgoing_families run
 python -m scripts.experimental.tt113_family_report
+python -m scripts.experimental.tt113_public_deadline
 python -m pytest -q tests/test_tt113_family_report.py
 ```
