@@ -1,8 +1,11 @@
 """Prospective, paired continuous live credit on the exact TT93 wrist fixture."""
 import argparse
+from ast import literal_eval
 from collections import Counter
+from hashlib import sha256
 from pathlib import Path
 from time import process_time
+from unittest.mock import patch
 
 import numpy as np
 
@@ -21,6 +24,7 @@ ROOT=mount.ROOT/"live"
 PLAN=ROOT/"protocol.json"
 SUMMARY=ROOT/"comparison.json"
 PARITY=ROOT/"parity.json"
+RESTORE=ROOT/"restore-audit.json"
 FEEDS=optical.FEEDS
 SEED=93062617
 N=24
@@ -137,6 +141,55 @@ def border(ctl,tag):
     return p
 
 
+def bank_digest(path):
+    h=sha256()
+    with np.load(path,allow_pickle=False) as data:
+        n=len(data["states"])
+        for a,b,c in zip(data["states"],data["goals"],data["tags"],strict=True):
+            h.update(np.asarray(a,dtype="<f8").tobytes())
+            h.update(np.asarray(b,dtype="<f8").tobytes())
+            h.update(repr(literal_eval(c)).encode())
+        return int(data["serial"]),dict(rows=n,state_sha256=h.hexdigest())
+
+
+def custody(write=False):
+    p=design()
+    if not PARITY.exists() or _read(PARITY)["plan"]!=_hash(PLAN) or _read(PARITY)["frozen_source"]!=_hash(game.OUT):
+        raise ValueError("Frozen physical parity custody changed")
+    if any(digest_json(targets(c["card"]))!=c["goals"] for c in p["cards"]):
+        raise ValueError("At least one complete assigned TT37 draw stream changed")
+    initial=optical.season.CARRY.with_suffix("").with_suffix(".npz")
+    serial,digest=bank_digest(initial)
+    arms={}
+    for name in MODES:
+        path=filename(name)
+        if not path.exists():continue
+        arm=_read(path)
+        if arm["plan_sha256"]!=_hash(PLAN) or arm["tag"]!=name or len(arm["rows"])>N:
+            raise ValueError("Restored arm does not belong to the immutable schedule")
+        parent=digest
+        for i,r in enumerate(arm["rows"]):
+            entry=p["cards"][i]
+            if (r["assignment"]!=i or r["id"]!=entry["card"]["id"] or r["memory"]["before"]!=parent
+                    or audit(r["events"],opening_side=1)!=r["score"]
+                    or any(w["draw"]!="random" or w["target"]!=list(draw(entry["card"],j,"random",None)[0])
+                           for j,w in enumerate(r["placements"]["requested"]))):
+                raise ValueError("Changed native point, memory continuity, or assigned draw")
+            parent=r["memory"]["after"]
+        if arm["rows"]:
+            f=ROOT/arm["checkpoint"]
+            if _hash(f)!=arm["checkpoint_sha256"] or bank_digest(f)!=(serial+len(arm["rows"]),parent):
+                raise ValueError("Restored checkpoint differs from the latest actual point boundary")
+        arms[name]=dict(rows=len(arm["rows"]),audited=sum("cad" in r for r in arm["rows"]),point_stream_sha256=_hash(path),
+                        checkpoint=arm.get("checkpoint"),checkpoint_sha256=arm.get("checkpoint_sha256"),last_memory=parent)
+    out=dict(protocol=_hash(PLAN),parity=_hash(PARITY),fixture=_hash(mount.MODEL),checked_law_prefix=p["goal_prefix"],
+             release_ids=[x["card"]["id"] for x in p["cards"]],arms=arms)
+    if write:
+        if RESTORE.exists() and _read(RESTORE)!=out:raise ValueError("Do not overwrite the earlier archived restoration boundary")
+        _write(RESTORE,out)
+    return out
+
+
 def append(ctl,doc,row):
     old=doc.get("checkpoint")
     count=len(doc["rows"])+1
@@ -197,20 +250,45 @@ def hundred_receipt(tag,item,on):
     return keep
 
 
-def run():
+def verified_fast():
+    from . import tt93_clearance_parity as accel
+    q=_read(accel.OUT)
+    if (q["protocol"]!=_hash(PLAN) or q["accelerator"]!=accel.signature() or q["fixture"]!=_hash(mount.MODEL)
+            or len(q["comparisons"])<7 or not all(r["same_full_receipt"] for r in q["comparisons"])):
+        raise ValueError("Accelerated clearance lacks exact archived parity")
+    return accel
+
+
+def global_nearest():
+    from . import tt93_minimum_parity as tested
+    q=_read(tested.OUT)
+    if (q["protocol"]!=_hash(PLAN) or q["fixture"]!=_hash(mount.MODEL) or q["source"]!=tested.signature()
+            or not q["full"] or len(q["comparisons"])<7 or q["new_cpu_s"]>=q["legacy_cpu_s"]):
+        raise ValueError("Minimum acceleration lacks complete signed-distance parity or a measured speed gain")
+    return tested.NearestCourt
+
+
+def run(strategy="legacy",n=N):
     p=design()
     if not PARITY.exists() or _read(PARITY)["plan"]!=_hash(PLAN):
         raise ValueError("Reproduce actual qualified optics and command tapes before continuing live")
     _,mounting=optical.guaranteed()
     home,raw,rank,cp=optical.act_setup()
     chosen={r["card"]["id"] for r in p["cards"]}
+    if not 1<=n<=N:raise ValueError("Choose a real prefix of the fixed 24-point course")
+    custody()
+    accel=verified_fast() if strategy=="fast" else None
+    minimum=global_nearest() if strategy=="minimum" else None
     with mount.builder(mounting),mpc.centered(home),school.enabled():
-        a=mpc.arena();proof=mpc.arena(width=64,height=48);cad=mpc.arena(width=64,height=48,detail="cad")
-        res=mpc.resources(a);guard=CourtClearance(cad.model,articulated=True)
+        a=mpc.arena();proof=mpc.arena(width=64,height=48) if strategy!="defer" else None
+        cad=mpc.arena(width=64,height=48,detail="cad") if proof is not None else None
+        res=mpc.resources(a)
+        guard=(accel.BoxCourt(cad.model) if accel is not None else minimum(cad.model) if minimum else
+               CourtClearance(cad.model,articulated=True)) if cad else None
         actor={tag:optical.actor_for(raw,rank,cp,chosen) for tag in MODES}
         doc={tag:border(actor[tag],tag) for tag in MODES}
         try:
-            for j,item in enumerate(p["cards"]):
+            for j,item in enumerate(p["cards"][:n]):
                 for tag in item["arm_order"]:
                     ctx=doc[tag]; ctl=actor[tag]
                     if len(ctx["rows"])>j:continue
@@ -219,16 +297,47 @@ def run():
                     print("TT93 live start",j+1,tag,item["card"]["id"],ctl.priors.digest(),flush=True)
                     r=game.play(a,res,ctl,home,item,tag=="fused",live=True,progress=12,
                                 on_hundred=hundred_receipt(tag,item,j))
-                    started=process_time()
-                    r["cad"]=proof_summary(proof,guard,item,r,False)
-                    r["cad_cpu_s"]=process_time()-started
+                    if proof is not None:
+                        started=process_time()
+                        if accel is None:r["cad"]=proof_summary(proof,guard,item,r,False)
+                        else:
+                            with patch.object(mount,"Clear",accel.BoxModule):
+                                r["cad"]=proof_summary(proof,guard,item,r,False)
+                        r["cad_cpu_s"]=process_time()-started
+                    else:r["cad_pending"]=True
                     r["id"]=item["card"]["id"];r["assignment"]=j;append(ctl,ctx,r)
                     print("TT93 live done",j+1,tag,r["id"],r["score"]["learner"],
                           r["complete_point"],r["planner"].get("updates",0),len(r["corrections"]),
-                          r["cad"]["global_cad"]["penetration_samples"],flush=True)
+                          r["cad"]["global_cad"]["penetration_samples"] if "cad" in r else "CAD pending",flush=True)
         finally:
             for c in actor.values():c.close()
-            res[0].close();proof.close();cad.close();a.close()
+            res[0].close()
+            if proof is not None:proof.close();cad.close()
+            a.close()
+
+
+def replay_pending(strategy="legacy"):
+    d=design();_,mounting=optical.guaranteed();custody()
+    accel=verified_fast() if strategy=="fast" else None
+    minimum=global_nearest() if strategy=="minimum" else None
+    with mount.builder(mounting),mpc.centered(d["home"]),school.enabled(cameras=False):
+        proof=mpc.arena(width=64,height=48);cad=mpc.arena(width=64,height=48,detail="cad")
+        guard=(accel.BoxCourt(cad.model) if accel is not None else minimum(cad.model) if minimum else
+               CourtClearance(cad.model,articulated=True))
+        try:
+            for tag in MODES:
+                doc=_read(filename(tag))
+                for i,r in enumerate(doc["rows"]):
+                    if "cad" in r:continue
+                    t=process_time()
+                    if accel is None:r["cad"]=proof_summary(proof,guard,d["cards"][i],r,False)
+                    else:
+                        with patch.object(mount,"Clear",accel.BoxModule):
+                            r["cad"]=proof_summary(proof,guard,d["cards"][i],r,False)
+                    r["cad_cpu_s"]=process_time()-t;r.pop("cad_pending",None)
+                    _write(filename(tag),doc)
+                    print("TT93 independent proof",tag,i+1,r["id"],r["cad"]["global_cad"]["samples"],flush=True)
+        finally:proof.close();cad.close()
 
 
 def inspect_hundred():
@@ -262,14 +371,15 @@ def summarize():
     matched=Counter()
     for i,r in enumerate(p["cards"][:count]):
         before,after=(existing[k]["rows"][i] for k in MODES)
+        cad=[s.get("cad") for s in (before,after)]
         summary=dict(id=r["card"]["id"],paired=index_pair(before,after),
                      terminal=[before["complete_point"],after["complete_point"]],
                      updates=[int(s["planner"].get("updates",0)) for s in (before,after)],
                      fragments=[int(s["planner"].get("credited_fragments",0)) for s in (before,after)],
                      wrist=len(after["corrections"]),
-                     cad=[s["cad"]["global_cad"]["samples"] for s in (before,after)],
-                     global_penetrations=[s["cad"]["global_cad"]["penetration_samples"] for s in (before,after)],
-                     local_penetrations=[len(s["cad"]["local_module_penetrations"]) for s in (before,after)])
+                     cad=[s["global_cad"]["samples"] if s else None for s in cad],
+                     global_penetrations=[s["global_cad"]["penetration_samples"] if s else None for s in cad],
+                     local_penetrations=[len(s["local_module_penetrations"]) if s else None for s in cad])
         rows.append(summary)
         for key,a in zip(MODES,(before,after),strict=True):
             for o in a["placements"]["delivered"]:
@@ -279,15 +389,21 @@ def summarize():
         for o in summary["paired"]["matched_offers"]:
             group=o["lane"]
             matched[group]+=1;matched[group+"_stereo"]+=bool(o["stock"]);matched[group+"_fused"]+=bool(o["fused"])
+            matched[group+"_stereo_only"]+=bool(o["stock"] and not o["fused"])
+            matched[group+"_fused_only"]+=bool(o["fused"] and not o["stock"])
     paired=np.array([r["paired"]["scores"] for r in rows],dtype=int).reshape(-1,2)
     update=np.array([r["updates"] for r in rows],dtype=int).reshape(-1,2)
-    data=dict(plan_sha256=_hash(PLAN),complete=count==N,closed_pairs=count,rows=rows,aggregate={},
+    verified=sum(all(v is not None for v in r["cad"]) for r in rows)
+    data=dict(plan_sha256=_hash(PLAN),complete=count==N and verified==N,scored_complete=count==N,
+              closed_pairs=count,verified_pairs=verified,rows=rows,aggregate={},
               all_physical_deliveries={f:dict(v) for f,v in actual.items()},matched_by_lane=dict(matched))
     if count:
+        same=np.array([r["paired"]["equal_boundary_bank"] for r in rows],dtype=bool)
         data["aggregate"]=dict(total=paired.sum(axis=0).tolist(),max=paired.max(axis=0).tolist(),
             median=np.median(paired,axis=0).tolist(),learning_updates=update.sum(axis=0).tolist(),
             learning_fragments=np.sum([r["fragments"] for r in rows],axis=0).tolist(),
             fused_better=int(np.sum(paired[:,1]>paired[:,0])),fused_worse=int(np.sum(paired[:,1]<paired[:,0])),
+            equal_entry_bank=dict(points=int(same.sum()),scores=paired[same].sum(axis=0).tolist()),
             at_least={str(j):np.sum(paired>=j,axis=0).tolist() for j in (1,5,10,25,60,100)})
     _write(SUMMARY,data)
     print("TT93 paired live",count,data["aggregate"],flush=True)
@@ -303,13 +419,40 @@ def lane(o):
 
 def index_pair(old,new):
     t=[]
+    changed=next((i for i,(u,v) in enumerate(zip(old["actions"],new["actions"])) if u!=v),None)
+    if changed is None and old["actions"]!=new["actions"]:
+        changed=min(len(old["actions"]),len(new["actions"]))
+    proof_time=float("inf") if changed is None else changed*mpc.DT+1e-8
+    pre=[e for e in old["events"] if e["time"]<=proof_time]
+    if digest_json(pre)!=digest_json([e for e in new["events"] if e["time"]<=proof_time]):
+        raise ValueError("Native event histories diverged before a changed issued command")
+    wrist=min((c["tick"] for c in new["corrections"]),default=None)
+    bank_same=old["memory"]["before"]==new["memory"]["before"]
+    if bank_same and changed is not None and (wrist is None or changed<wrist):
+        raise ValueError("Controllers with the same bank changed command before the additional sensor cue")
     for i,(a,b) in enumerate(zip(old["placements"]["delivered"],new["placements"]["delivered"])):
         if all(same_trace(a[n],b[n]) for n in ("far_contact","near_bounce")):
-            t.append(dict(leg=i,lane=lane(a),stock=a["near_landed"],fused=b["near_landed"]))
-    return dict(scores=[x["score"]["learner"] for x in (old,new)],matched_offers=t)
+            j=a["far_contact"]["step"]
+            stop=lambda o,r:o["near_contact"]["step"] if o.get("near_contact") else r["events"][-1]["step"]
+            sa,sb=stop(a,old),stop(b,new)
+            credited=sum(j<=c["tick"]<sb for c in new["corrections"])
+            saturation=[sum(any(abs(u)>=.799999 for u in command[:5]) for command in d["actions"][j:k])
+                        for d,k in ((old,sa),(new,sb))]
+            t.append(dict(leg=i,lane=lane(a),stock=a["near_landed"],fused=b["near_landed"],
+                          wrist_corrected_clocks_before_contact=credited,
+                          rated_rate_bound_clocks=saturation))
+    return dict(scores=[x["score"]["learner"] for x in (old,new)],matched_offers=t,
+                equal_boundary_bank=bank_same,
+                first_action_difference=changed,own_before_first_action_difference=audit(pre,opening_side=1)["learner"],
+                first_wrist_correction=wrist)
 
 
 if __name__=="__main__":
     q=argparse.ArgumentParser(description=__doc__)
-    q.add_argument("mode",choices=("plan","parity","run","summary","hundred"))
-    {"plan":freeze,"parity":parity,"run":run,"summary":summarize,"hundred":inspect_hundred}[q.parse_args().mode]()
+    q.add_argument("mode",choices=("plan","parity","custody","run","audit","summary","hundred"))
+    q.add_argument("--n",type=int,default=N)
+    q.add_argument("--cad",choices=("legacy","fast","minimum","defer"),default="legacy")
+    a=q.parse_args()
+    {"plan":freeze,"parity":parity,"custody":lambda:print(custody(write=True)),
+     "run":lambda:run(a.cad,a.n),"audit":lambda:replay_pending(a.cad),"summary":summarize,
+     "hundred":inspect_hundred}[a.mode]()

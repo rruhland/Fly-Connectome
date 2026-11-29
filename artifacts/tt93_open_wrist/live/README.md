@@ -9,3 +9,15 @@ Each controller's issued tape, physical placements and terminal events are indep
 The receipt distinguishes a legal return on a physically matched incoming from differences that follow changed outgoing balls. A higher total by itself does not establish a safe or reliable default sensor policy. TT91's dense-camera optimization and any uncertainty adaptation are not part of this comparison.
 
 [Fixed schedule](protocol.json)
+
+The existing qualified frozen wrist and stereo games reproduce exactly before the live course is allowed to start. Under the repository's normal native EGL and one-thread settings, run `python -m scripts.experimental.tt93_live_course plan`, then `parity` and `run`. Running `run` again resumes the two separate boundary checkpoints on the same fixed schedule. The `summary` command can read live boundary receipts without changing either controller. The `hundred` command verifies any saved first-100 prefix as a separate native replay.
+
+[Frozen physical parity](parity.json)
+
+## Restored checkpoints and exact verification
+
+The restoration audit verified all 24 assigned releases and each of their 512 pinned goal targets. It reproduced the native score, assignment and memory chain of the three completed exterior-stereo points and four completed fusion points. Both saved checkpoint hashes and both terminal motor banks matched their receipts. [Restoration custody](restore-audit.json)
+
+The restored points spent 32% of their combined CPU time in independent replay. `run --cad defer` keeps the original lenses, images, physical controller and opponent intact and saves the complete action and event tape at each point boundary. `audit` then replays the pending tapes using the same strict native clearance. A pending point is not independently qualified until that check completes. `summary` reports scored and verified paired counts separately.
+
+The first geometry-box optimization matched **all** original narrow distances over 40,799 solver states and all local results over 5,104 control states. It pruned 8.8% of global distance calls but was slower than the unchanged implementation. This first build did not prune some primitive pairs due to the native enum representation. Neither it nor any clearance acceleration is involved in live scoring. A later replay optimization must earn parity separately before being used. [First distance and timing parity](cad-parity-legacy-prefilter.json)
