@@ -29,10 +29,19 @@ These are best **answered interior** radii. At +3 cm the 9254 direct search foun
 
 The original centered arm nevertheless earned new answered **rim** returns on the exact central-low 9254 ball. The two direct candidates measured 73.40 and 75.37 mm and landed at far y = +0.400 and +0.424 m, at 3.00 and 2.86 m/s forward release speed. The walked one measured 74.31 mm and landed at +0.209 m. All three were independently reissued on original hardware in the simulation with the same far impact and near bounce, a native legal answer, unchanged full event hashes and zero CAD penetration over 3,688 solver states. This is new centered-bench movement evidence relative to TT72 and TT77, but not a robust interior, a unique benefit of continuation, or performance by a live camera policy. [Independent centered receipts](center-witnesses.json.gz)
 
+## The new centered answer has a narrow timing and offer basin
+
+Both direct tapes first change the actual archived ordinary commands at tick 40 (0.667 s) and contact at 1.375 s. The physical opponent separation is at 0.644 s. An exact camera re-observation saw the ball still estimated as outgoing at tick 40 (+1.83 m/s longitudinally), and admitted its first signed inward estimate at tick 42. Preserving the ordinary commands through that first signed inward observation and then copying each successful suffix loses both legal scores. Moving each full sequence one tick earlier on the original ball preserves both scores. Moving it one tick later loses both. The earlier successful sequence begins at tick 39, before any post-separation exposure in the original camera cadence. This checks the timing dependence of these specific motions, not the impossibility of learning a different later motion. [Actual stereo and encoders](center-optical.json.gz)
+
+The robustness screen drew 20,480 independent random goals, then fixed twelve nearby targets before scoring either tape. Six aim to either side of the original target. All twelve were produced by the unchanged reactive physical opponent with the same measured opening. The actual balls come closer or farther than the requested goals predict. One of the 12 offers was answered by either direct tape (one of 24 attempts). That new draw passed at 66.46 mm and differs by −0.39 mm in lateral position and +9.20 mm in height on the y = −1.10 m receive line. Its longitudinal and vertical velocities there changed by +0.057 and +0.088 m/s. The closest no-score in the observed x/z plane was just 7.0 mm away. The screen matched each candidate to its real neutral far impact and near bounce and checked 20,239 CAD solver states without penetration. This is a weak and asymmetric local basin on one release, not evidence of transfer across releases. [Frozen perturbed-draw protocol](center-basin.protocol.json) · [Timing and response receipts](center-basin.json.gz) · [Repeated neighboring answer](center-basin-witnesses.json.gz)
+
 ```sh
 export PYTHONPATH=.:src MUJOCO_GL=egl PYOPENGL_PLATFORM=egl OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 LP_NUM_THREADS=1
 python -m scripts.experimental.tt127_clamp_continuation preflight
 python -m scripts.experimental.tt127_clamp_continuation walk
 python -m scripts.experimental.tt127_clamp_continuation verify-center
+python -m scripts.experimental.tt127_centered_basin optical
+python -m scripts.experimental.tt127_centered_basin basin
+python -m scripts.experimental.tt127_centered_basin verify
 python -m pytest -q tests/test_tt127_clamp_continuation.py
 ```
