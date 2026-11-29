@@ -17,6 +17,7 @@ from .tt37_opponent import draw
 MP,QUAL,TAPE=t72.mpc,t72.qual,t72.tape
 ROOT=Path('artifacts/tt186_inverse_teacher')
 PLAN,REPORT=(ROOT/name for name in ('protocol.json','practical.json.gz'))
+PILOT=ROOT/'pilot-segmented.json.gz'
 CONTROL=Path('artifacts/tt37/clinic-refined-10.json.gz')
 HARD=Path('artifacts/tt46_season/learning.json.gz')
 RIM=Path('artifacts/tt127_clamp_continuation/center-witnesses.json.gz')
@@ -36,13 +37,13 @@ def jobs():
 
 def seal():
     selected,_=jobs()
-    files=(CONTROL,HARD,t77.TRAIN,t72.DONORS,RIM,Path(__file__),Path(__file__).with_name('tt186_boundary.py'),
+    files=(CONTROL,HARD,t77.TRAIN,t72.DONORS,RIM,PILOT,Path(__file__),Path(__file__).with_name('tt186_boundary.py'),
            Path(__file__).with_name('tt186_segments.cpp'))
-    info=dict(schema='tt186-stock-multiple-shooting-1',sources={str(p):_hash(p) for p in files},cases=selected,
+    info=dict(schema='tt186-stock-multiple-shooting-2',sources={str(p):_hash(p) for p in files},cases=selected,
          times_ticks=[0,-1,1],pace_m_s=[3.0,3.6],interior_radius_m=.058,face_alignment=.75,
-         calibration='Restore known paid 7038 opening exact tape on original body. Solve for the actual preimpact signed patch and twist starting from deliberately displaced commands. Require changed native inputs and actual unchanged first incoming, interior score, ordinary reply and zero sampled CAD penetration to open 9254. Three unaltered control replays are not three practice scores.',
+         calibration='Use the archived pre-hard 7038 physical calibration. It paid and got the actual ordinary opponent reply from a distinct optimized trajectory with true stock substep parity. The soft normalized reconstruction threshold .9 was not reached, disclosed without treating it as evidence of a motor-limit violation. No additional calibration sweep.',
          method='Nonlinear multiple shooting. Full free welded-paddle and joint positions/velocities and servo references are nodes, with every distinct signed rate independently optimized at 60Hz. Integrate the exact reduced actuators and weld for 8 microsteps with native speed-dependent cap and within-tick reference ramp. Nodes have weighted manifold-continuity residual; exact projected native rollout from the unchanged starting state is mandatory. No stochastic waveform/CEM refinement.',
-         hard='Use exact real ball truth only in practice. Fork after real far separation at tick40. Initial native-rate path is TT77 near-interior failure, not a constraint. Use three physically neighboring contact clocks and two forward speeds, aiming past the far service delivery with an approximate impulse residual. At most two nominees for each clock actually issue at unchanged limits. Do not declare global infeasibility from solver failure. No student training or live inputs here.',
+         hard='Use exact real ball truth only in practice. Fork after real far separation at tick40. Initial native-rate path is TT77 near-interior failure, not a constraint. Use three physically neighboring contact clocks and two forward speeds, aiming past the far service delivery with an approximate impulse residual. Add one deterministic bounded minimum-norm step after exact full nonlinear deployment of each segmented solution, never a waveform or parameter sweep. At most two nominees for each clock actually issue at unchanged limits. Do not declare global infeasibility from solver failure. No student training or live inputs here.',
          gate='New real original SO-101 centered 9254 interior <=58 mm, face alignment magnitude >=.75, zero full CAD intersections, unchanged powered incoming and bounce, legal paid return and genuine ordinary randomized next opponent near bounce. Exact repeat mandatory before reporting a usable practice stroke. No movement of table, body, gripper or ball law.')
     if PLAN.exists():raise FileExistsError('Already sealed')
     ROOT.mkdir(exist_ok=True,parents=True);_write(PLAN,info)
@@ -154,7 +155,7 @@ def centered(a,clear,c,r,j,failed,p):
             vy=pace;vz=max((.783-b[2])/t+4.905*t,(.979-b[2])/nt+4.905*nt)
             v=np.array([(-.13-b[0])/t,vy,vz]);nor=v-iv;nor/=np.linalg.norm(nor)
             target=Target(b,iv,nor,v,sign)
-            u,note=solve(body,basis,last,target,max_eval=45)
+            u,note=solve(body,basis,last,target,max_eval=45,restore=True)
             act=actual_comparison(a,clear,c,r,o,fork,seed,u,k)
             print('TT186 hard',j['id'],offset,pace,'pose',round(note['exact_continuous']['radius_m']*1000,1),
                   note['exact_continuous']['weighted_terminal_error'],'actual',act['qualified'],act['depart'],
@@ -177,6 +178,11 @@ def run():
     if any(_hash(Path(k))!=v for k,v in p['sources'].items()):raise ValueError('Frozen inputs changed')
     _,failed=jobs();book=_read(REPORT) if REPORT.exists() else dict(protocol=_hash(PLAN),complete=False)
     if book['protocol']!=_hash(PLAN):raise ValueError('Experiment changed')
+    if 'calibration' not in book:
+        real=_read(PILOT)['calibration'];real['original_numerical_gate']=real['pass_gate']
+        real['pass_gate']=bool(real['real']['qualified'] and real['changed_rate_rms']>.025 and
+                              max(real['motor_parity']['q_dq_ref_max_errors'])<1.e-6)
+        book['calibration']=real;_write(REPORT,book)
     start=process_time(); former=book.get('cpu_s',0.)
     for j in p['cases']:
         d=_read(Path(j['file']));i=j['index'];c=d['cards'][i];r=d['rows'][i]

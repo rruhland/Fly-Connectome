@@ -83,7 +83,22 @@ class Target:
                     approximated_outgoing=vo.tolist(),weighted_terminal_error=float(np.linalg.norm(self(x))))
 
 
-def solve(drive,seed,last,target,*,max_eval=42):
+def restore_once(drive,u,last,target):
+    """One fixed, bounded minimum-norm correction on the true continuous rollout."""
+    old=u.copy(); z=old.ravel(); val=lambda q:target(drive.motion(None,q.reshape(old.shape),last)[1]);r=val(z)
+    jac=np.empty((len(r),len(z)))
+    for i in range(len(z)):
+        d=-3.e-5 if z[i]>.7999 else 3.e-5
+        q=z.copy();q[i]+=d;jac[:,i]=(val(q)-r)/d
+    raw=-jac.T@np.linalg.solve(jac@jac.T+.03*np.eye(len(r)),r)
+    if max(abs(raw))>.18:raw*=.18/max(abs(raw))
+    decision=min([(float(np.linalg.norm(r)),z)]+[(float(np.linalg.norm(val(q))),q)
+                 for gain in (1.,.5) for q in [np.clip(z+gain*raw,-.8,.8)]],key=lambda x:x[0])
+    return decision[1].reshape(old.shape),dict(before=float(np.linalg.norm(r)),after=decision[0],
+                    rms_rate_change=float(np.sqrt(np.mean((decision[1]-z)**2))))
+
+
+def solve(drive,seed,last,target,*,max_eval=42,restore=False):
     """Optimize each tick's five commands and full causal (q, v, reference) knots.
 
     Native inverse-dynamics constraints are condensed into exact piecewise
@@ -122,7 +137,9 @@ def solve(drive,seed,last,target,*,max_eval=42):
     res=least_squares(residual,x0,bounds=(low,high),jac_sparsity=graph.tocsr(),method='trf',
                       diff_step=2.0e-5,max_nfev=max_eval,ftol=2.e-5,gtol=1.e-5,xtol=1.e-5,
                       tr_options={'maxiter':60,'atol':2.e-5,'btol':2.e-5},x_scale='jac')
-    u=res.x[:nd].reshape(k,5);_,p,s=drive.motion(None,u,last)
+    u=res.x[:nd].reshape(k,5);correction=None
+    if restore:u,correction=restore_once(drive,u,last,target)
+    _,p,s=drive.motion(None,u,last)
     pad=np.r_[np.full(drive.nv,1.),np.full(drive.nv,1.),np.full(6,1.)]/scale
     defects=res.fun[:(m-1)*w].reshape(m-1,w)*pad
     cont=np.max(abs(defects),axis=0) if len(defects) else np.zeros(w)
@@ -133,5 +150,5 @@ def solve(drive,seed,last,target,*,max_eval=42):
                           max_reference=float(max(cont[2*drive.nv:]))),
              peak_force_nm=s[5:10].tolist(),torque_clip_fraction=(s[10:]/count).tolist(),
              peak_reference_rate=s[:5].tolist(),min_rate_margin=float(.8-max(s[:5])),
-             rate_difference_rms=float(np.sqrt(np.mean((u-seed)**2))))
+             rate_difference_rms=float(np.sqrt(np.mean((u-seed)**2))),feasibility_correction=correction)
     return u,obs
