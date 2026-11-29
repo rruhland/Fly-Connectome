@@ -60,6 +60,10 @@ different release. It could be recovered from the later bank because
 the diagnostic deliberately examined the successful trace.
 [Exact physical branches](first-offer.json.gz) · [Frozen controls and fresh deck](branches.protocol.json) · [Full-CAD replay](short-cad.json)
 
+![Flight after the two real paddle contacts](matched-departures.png)
+
+Both traces start at the measured contact and finish at the first table bounce. Replaying the issued joint commands reproduced the original referee events. The four learned fragments changed the outgoing arc enough to clear the net.
+
 ## The single lesson did not change any independent game
 
 On the six separately assigned, release-disjoint normal games, stock,
