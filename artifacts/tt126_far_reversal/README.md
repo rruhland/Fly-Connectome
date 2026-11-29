@@ -118,6 +118,28 @@ input on this evidence.
 
 [Frozen game roster](games.protocol.json) · [Summary](game-summary.json) · [All issued commands and native referee events](games.json.gz)
 
+The two largest opposite swings trace back to different outgoing
+strokes on the same first arrival, not to a change in whether it scored.
+
+- On 6928 (15→1), movement starts 33 ms sooner. The first outgoing
+  separation changes velocity from (−.061, 4.369, 2.353) to
+  (.235, 3.957, 2.101) m/s. Its far bounce moves 29 cm nearer the net.
+  Under the same next requested draw, the new reply crosses the receive
+  line 32 mm lower and hits the blade 98 mm lower. The resulting graze
+  leaves the blade moving toward the learner at 1.276 m/s, then hits the
+  fixture. Both first strokes paid. The old second offer paid, but the
+  different new second offer did not.
+- On 9129 (3→20), the earlier estimate actually delays the first motor
+  step by 17 ms. The first blade contact shifts from 6.4 to 20.0 mm
+  from its center, and the far bounce moves 16.8 cm sideways. Both arms
+  pay on the first three offers. The different fourth reply crosses
+  the receive line at 0.951 m under standard sensing versus 1.014 m
+  under earlier sensing. The former goes into the net and lands on
+  the learner half, while the latter pays. This is not a repaired
+  same-ball miss.
+
+[Original command entries, physical positions, takeoff velocities, and actual following replies](outgoing-trace.json)
+
 ## A centered low whose movement must start earlier
 
 On two previously archived actual answered tapes of centered low 9254,
@@ -141,6 +163,7 @@ python -m scripts.experimental.tt126_motor_support
 python -m scripts.experimental.tt126_reversal_play plan
 python -m scripts.experimental.tt126_reversal_play run
 python -m scripts.experimental.tt126_game_report
+python -m scripts.experimental.tt126_outgoing_trace
 python -m scripts.experimental.tt126_source_timing
 python -m pytest -q tests/test_tt126_far_reversal.py
 ```
