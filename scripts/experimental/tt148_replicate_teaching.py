@@ -175,11 +175,38 @@ def exam(a):
     base.evaluate(a, TEACH, PLAN, path)
 
 
+def training_cost():
+    plan = _read(PLAN)
+    d = _read(TEACH)
+    if d["cards"] != plan["practice"] or len(d["rows"]) != 96:
+        raise ValueError("Incomplete training")
+    out = compare(dict(ordinary=ORIGINAL, teacher=TEACH), plan["practice"])
+    notes = [(r, n) for r in d["rows"] for n in r["extra_search"]]
+    counts = dict(
+        windows=len(notes),
+        issued=sum(bool(n["issued"]) for _, n in notes),
+        searched_games=sum(bool(r["extra_search"]) for r in d["rows"]),
+        games_with_issued_changes=sum(
+            any(n["issued"] for n in r["extra_search"]) for r in d["rows"]
+        ),
+        candidates=sum(level["candidates"] for _, n in notes for level in n["levels"]),
+        nominal_native_frames=sum(
+            level["native_frames"] for _, n in notes for level in n["levels"]
+        ),
+        search_cpu_seconds=sum(n["cpu_s"] for _, n in notes),
+    )
+    out["extra_joint_search"] = counts
+    dest = TEACH.with_suffix("").with_suffix(".npz")
+    if _hash(dest) != d["checkpoint_sha256"]:
+        raise ValueError("Training checkpoint mismatch")
+    out["final_checkpoint"] = d["checkpoint_sha256"]
+    _write(ROOT / "training.json", out)
+    return out
+
+
 def report():
     d = _read(PLAN)
-    result = {
-        "training": compare(dict(ordinary=ORIGINAL, teacher=TEACH), d["practice"])
-    }
+    result = {"training": training_cost()}
     for k, p in EXAMS.items():
         result[k] = compare(dict(ordinary=p, teacher=ROOT / (k + ".json.gz")), d[k])
     _write(ROOT / "results.json", result)
@@ -187,7 +214,9 @@ def report():
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("stage", choices=("plan", "parity", "train", *EXAMS, "report"))
+    p.add_argument(
+        "stage", choices=("plan", "parity", "train", "cost", *EXAMS, "report")
+    )
     p.add_argument("--feeds", type=Path, default=Path("/tmp/tt25-rallies.json"))
     p.add_argument("--resume", action="store_true")
     p.set_defaults(cap=240)
@@ -198,6 +227,8 @@ if __name__ == "__main__":
         parity(a)
     elif a.stage == "train":
         train(a)
+    elif a.stage == "cost":
+        training_cost()
     elif a.stage == "report":
         report()
     else:
