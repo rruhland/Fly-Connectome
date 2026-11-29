@@ -51,7 +51,7 @@ def match(x, y):
     return 'matched', i
 
 
-def censored_impulse(xy, poses, onset):
+def censored_impulse(xy, poses, onset, *, segment=.092):
     """Extrapolate two independently observed legs across a short blind gap.
 
     Two fits must physically meet in the gap near the encoder-derived paddle.
@@ -74,8 +74,8 @@ def censored_impulse(xy, poses, onset):
             continue
         prev = np.arange(max(0, i - 10), i)
         post = np.arange(i, min(len(t), i + 10))
-        prev = prev[t[prev] >= ll - .092]
-        post = post[t[post] <= rr + .092]
+        prev = prev[t[prev] >= ll - segment]
+        post = post[t[post] <= rr + segment]
         ix = np.r_[prev, post]
         if min(len(prev), len(post)) < 6 or min(np.ptp(t[prev]), np.ptp(t[post])) < .037:
             continue
