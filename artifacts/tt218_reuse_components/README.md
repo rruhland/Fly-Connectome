@@ -1,0 +1,13 @@
+# What did practice with movement feedback teach the arm?
+
+After 24 games with feedback on reissued joint movements, the acquired motor bank alone achieved **211 legal returns across 24 held games**. The same bank with its table of successful and unsuccessful reuses available scored 187. The original ordinary-practice motor bank scored 110. These are full points from identical assigned releases and opponent random streams, with learning suspended throughout the exam. Both movement-reuse conditions started with the same attained 768 fragments and searched the same number of candidates. [Assignment](protocol.json) · [All groups, paired scores and control cost](results.json) · [Full masked game tapes](masked.json.gz)
+
+| Memory available at evaluation | Arm returns | Opponent returns | Median | Zero | At least 5 | At least 15 | Best |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Ordinary-practice motor bank | 110 | 134 | 4 | 3 | 10 | 0 | 12 |
+| Reuse-trained motor bank | 211 | 235 | 5.5 | 2 | 14 | 4 | 35 |
+| Same bank plus learned outcome lookup | 187 | 211 | 5.5 | 2 | 14 | 3 | 35 |
+
+The motor bank retained the difference between practice histories. Relative to ordinary practice, the masked bank improved 14 games, shortened five and tied five. Its mean gain was 4.21 arm returns per point, paired bootstrap 95% interval +0.71 to +8.25. In contrast, turning the lookup back on improved three games, shortened three and tied 18. The mean was −1.0, interval −3.46 to +0.67. Sixteen games had identical motor tapes under both readouts. These effects give the outcome of the particular intervention order tested. Practice changed the actions, the subsequent balls received and the movements acquired. [Earlier matched training](../tt198_reused_motion_credit/README.md) · [Original held test](../tt207_reuse_retention/README.md)
+
+On release 9336, lookup caused the arm to miss the sixth arrival. The same acquired bank with lookup masked returned the identical ball, received a legal opponent answer and went on to **29 arm / 30 opponent** returns from one launch. With lookup it finished **5 / 6**. Independent native replay verified both whole points across 27,337 CAD samples without penetration. In an earlier independent test, one genuine failed-use record helped the arm rescue a different incoming ball. Together these outcomes motivate weighting new feedback by how surprising it is given the learner's own history. [Sixth-ball physical check](same-arrival.json) · [Earlier single-failure rescue](../tt205_reuse_cause/README.md) · [Prospective online weighting comparison](../tt226_surprise_weighted_reuse/protocol.json)
