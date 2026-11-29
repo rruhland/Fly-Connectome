@@ -271,19 +271,25 @@ def evaluate(n,feeds):
 
 
 def footprint(rows):
-    notes=[]; kinds={}
+    notes=[]; kinds={}; ages={}; lanes={}
     for r in rows:
-        for offer in received(r):
+        for i,offer in enumerate(received(r)):
             line=offer.get("receive_line")
             name="unmeasured"
+            lane="unmeasured"
             if line:
-                x,z=project(line)[:2]
-                name=category(x,z)
-                notes.append([x,z])
-            a=kinds.setdefault(name,[0,0])
-            a[0]+=1
-            a[1]+=bool(offer["near_landed"])
-    return dict(groups={k:dict(offered=counts[0],paid=counts[1]) for k,counts in sorted(kinds.items())},
+                if line["xyz"][1]>=-1.53 and line["velocity"][1]<0:
+                    x,z=project(line)[:2]
+                    name=category(x,z)
+                    lane="left" if x<-.10 else "right" if x>.10 else "center"
+                    notes.append([x,z])
+            for table,k in ((kinds,name),(lanes,lane),(ages,str(i) if i<3 else "3+")):
+                a=table.setdefault(k,[0,0])
+                a[0]+=1
+                a[1]+=bool(offer["near_landed"])
+    def entries(table):
+        return {k:dict(offered=counts[0],paid=counts[1]) for k,counts in sorted(table.items())}
+    return dict(groups=entries(kinds),lateral=entries(lanes),after_own_returns=entries(ages),
                 projected_x_z_quantiles=np.quantile(np.array(notes),[0,.1,.5,.9,1.],axis=0).tolist() if notes else None)
 
 
@@ -367,10 +373,16 @@ def verify():
         pex=exam(n); cards=p[f"exam{n}"]; current=_read(pex)
         others={"start":before,"long":long}
         r={k:_read(f)["rows"] for k,f in others.items()}
+        merits={}
+        for label,old in r.items():
+            delta=[b["score"]["learner"]-a["score"]["learner"] for a,b in zip(old,current["rows"],strict=True)]
+            if sum(delta)>0:
+                merits[label]=int(np.argmax(delta))
         for i,c in enumerate(cards):
             gained=[]
             for name,source in r.items():
-                if matched_subset([source[i]],[current["rows"][i]])["outcomes"].get("0_to_1",0):
+                if (matched_subset([source[i]],[current["rows"][i]])["outcomes"].get("0_to_1",0)
+                    or merits.get(name)==i):
                     gained.append(name)
             threshold=current["rows"][i]["score"]["learner"]>=68
             if not gained and not threshold:

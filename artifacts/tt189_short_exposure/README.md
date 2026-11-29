@@ -15,6 +15,18 @@ Three diagnostic starts during harness setup were not used for credit or counted
 
 The exact bank at 70 completed receives is assessed without further learning on all 24 familiar TT157 exam releases. The exact bank at 294 is assessed in the same way on the 32 independent TT180 exam releases. Both exams are disjoint from the practice release IDs and their measured launch states, and from each other. They run as full standard point evaluations, not practice-length drills. The unchanged before and matched-dose whole training controls are reused. Exposure counts are matched, but short practice necessarily spends more of them on early receive phases and restarts, and the two learners can generate different later incoming balls. Coverage and paid versus missed exposure separate these effects. No evaluation outcomes select a training release or adjust the cap.
 
+## At 70 receives, neither practice schedule retained the starting score
+
+The short learner reached 70 real receives across 27 drills. It earned 62 returns and 272 fragments, compared with 58 returns and 251 fragments in the 12 unrestricted games. Nineteen drills ended by design on a legal arm return. Eight ended naturally. The last drill used the smaller cap of one own return. Actual gameplay cost was 196.37 CPU seconds and 257.09 wall seconds, compared with 164.40 CPU seconds in the original games, whose elapsed wall times were not recorded. Short practice had no attempts beyond the third receive, while the full schedule delivered 39 balls after at least three own returns. [Exact early acquired bank](dose-70.npz) · [All early training, exam, and coverage metrics](early-results.json)
+
+| Frozen 24-game TT157 exam | Own / TT37 | Zero | At least five | At least 15 | Best |
+|---|---:|---:|---:|---:|---:|
+| Identical starting bank | 187 / 211 | 3 | 14 | 6 | 19 |
+| Full games, 70 receives | 125 / 149 | 3 | 9 | 1 | 26 |
+| Short drills, 70 receives | 115 / 139 | 4 | 10 | 1 | 23 |
+
+Relative to the equal-dose unrestricted bank, eight games lengthened, six shortened, and ten tied. Short practice produced ten fewer returns in total, with a paired mean interval from −2.83 to +1.92. Against either control, short practice lost one exactly matched incoming ball and rescued none. Its extra early paid practice did not preserve the original retained score. The 294-dose study continued as prescribed. [Early full-point tapes](exam-70.json.gz)
+
 ## Reproduce
 
 ```sh

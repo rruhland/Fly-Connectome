@@ -51,3 +51,16 @@ def test_practice_exposure_and_decks_are_sealed_before_execution():
                         "294":{"historical_games":48,"offered":294,"paid":247,"missed":47}}
     assert [len(p[f"exam{n}"]) for n in study.BOUNDARIES]==[24,32]
     assert not ids&{c["id"] for n in study.BOUNDARIES for c in p[f"exam{n}"]}
+
+
+def test_exact_early_native_boundary_and_untouched_frozen_exam():
+    p=study._read(study.PLAN)
+    d=study.audit_drills(70,p)
+    assert d["serial"]==p["first_serial"]+27
+    assert all(r["drill"]["original_prefix_exact"] for r in d["rows"][:3])
+    assert d["rows"][-1]["drill"]["cap_alternations"]==2
+    assert d["rows"][-1]["drill"]["offered"]==1
+    x=study._read(study.ROOT/"early-results.json")["doses"]["70"]
+    assert [(x["exams"][k]["own"],x["exams"][k]["opponent"]) for k in ("start","long","short")]==[(187,211),(125,149),(115,139)]
+    assert x["pairs"]["long->short"]["same"]["outcomes"].get("1_to_0")==1
+    assert not x["pairs"]["long->short"]["same"]["outcomes"].get("0_to_1",0)
