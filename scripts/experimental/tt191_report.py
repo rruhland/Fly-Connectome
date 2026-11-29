@@ -22,7 +22,8 @@ def run():
                 replay=[('root',branch['root'])]+[(f'step-{r["stage"]}',r['native']) for r in branch['steps'] if r['native']]
                 for tag,x in replay:
                     note=audit(a,clear,c,source,dict(role='stock tangential continuation'),x,transport.HOME_FROM)
-                    hit=x['contact']; f=next((z for z in x['events'] if z['kind']=='legal_return' and z['side']==1),None)
+                    hit=x['contact'];f=next((z for z in x['events'] if z['kind']=='legal_return' and z['side']==1
+                                            and z['time']>hit['time_s']),None)
                     diff=next((k for k,(u,v) in enumerate(zip(branch['root']['commands'],x['commands'])) if u!=v),None)
                     rows.append(dict(arm=branch['arm'],tape=tag,first_different_control=diff,
                                       departing_velocity_mps=x['depart'],far_landing_xyz=None if f is None else f['ball'],**note))
