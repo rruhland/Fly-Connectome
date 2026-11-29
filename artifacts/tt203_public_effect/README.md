@@ -27,3 +27,24 @@ One BGS-format gradient adds this public scalar to the actual scored-return and 
 All six inputs preserved the same real first far contact and near bounce. The frozen signed arm changed 26–30 actual precontact clocks on each of these, .0336–.0562 RMS normalized rate. On 11133 the first actual command changed at clock 52. The real signed blade contact came at radius 70.45 mm, a firm score but still a rim, at 1.3104 s. The ball separated at (−.088, 2.707, 3.392) m/s, landed at far y = +.135 m, and received an ordinary actual answer back to y = −.816 m. Exact independent replays of this fork and the separately informative 12192 paid/failed controls checked 5,915 articulated CAD solver states without penetration. The true forward rules all stayed unchanged. [Six native forks](native-matched.json.gz) · [Independent mechanical proof](independent-native.json)
 
 This is positive one-off physical transfer from a public signed movement reward on an untouched receive, not an estimate of stocking generality or the effect of a curriculum filled with easier rendered targets. Comparison of the signed and shuffled arms holds the parameter norm fixed, not the exact issued rate norm. It earned the six already fixed broad complete point pairs with new opponent draws, with no recalibration from those returns. [Full-law protocol](whole.protocol.json)
+
+## Unfiltered full-law test
+
+| New opening/draw pair | Ordinary | Signed progress |
+| --- | ---: | ---: |
+| 13250 | 0 | 0 |
+| 13603 | 18 | 2 |
+| 4205 | 3 | 4 |
+| 15777 | 2 | 3 |
+| 7776 | 6 | 7 |
+| 6266 | 11 | 2 |
+| **Total** | **40** | **18** |
+
+All twelve points ended naturally, against identical assigned continuously random reactive opponent laws. Both controllers had the same true first incoming contact and bounce on every release and agreed on every first return's payment. Longer rallies nonetheless diverged after the new outputs changed subsequent actual received balls. Three one-return gains are outweighed by losing 16 and 9 returns on the two other previously long rallies. The predeclared expansion gate failed. This rejects broad deployment of this frozen residual, not the controlled 11133 stock correction or the availability of an optically measured progress signal. None of the full results updates a weight or earns a long-rally milestone. [Actual full native control tapes and course decision](whole.json.gz)
+
+```bash
+export PYTHONPATH=.:src MUJOCO_GL=egl PYOPENGL_PLATFORM=egl
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 LP_NUM_THREADS=1
+nice -n 5 python -m scripts.experimental.tt203_full_courses proof
+python -m pytest -q tests/test_tt203_public_effect.py
+```
