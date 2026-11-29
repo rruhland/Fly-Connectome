@@ -1,0 +1,20 @@
+# Does an initially better learner keep improving across 216 full games?
+
+The starting learner earned 187 returns on the 24-game frozen transfer test, versus 110 for the ordinary motor learner. That checkpoint starts a new chronological stream of 216 complete games on the original stock body. The 72 measured releases recur in three independently shuffled visits. Every opening and every subsequent opponent aim is continuously drawn across the original four-dimensional bounds. The far paddle reacts to the actual incoming physical ball each time. [Starting evidence](../tt207_reuse_retention/README.md) · [All 216 assigned streams and the separate held exam](protocol.json)
+
+The learner carries its rolling motor bank and recent movement-reuse outcomes across every game. The first 16 launches also have a frozen control from the common starting state. Frozen copies after 72 and 216 games play the same 24 held release IDs as the original transfer test. Opening failures, opponent faults and zero-return points count in every scheduled comparison. During a point, two actors that choose different successful strokes can later receive different physical balls despite identical opponent draws.
+
+The simulator supplies stereo observations, own encoders, actual issued commands, and sparse outcomes to the learning rule. The controller already has an articulated-body physics model and earlier rewarded joint movements to generate and test candidate actions. Motor changes and local reuse outcomes are learned without backpropagation. A virtual predicted landing does not earn a real motor-memory update.
+
+The same command can continue interrupted training from its last completed point. The motor archive and the reuse outcomes in the chronological tape reconstruct the complete learned state. Visit-boundary checkpoints include the separately loadable outcome table and verify motor continuity and the release roster.
+
+```sh
+export PYTHONPATH=.:src MUJOCO_GL=egl PYOPENGL_PLATFORM=egl
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 LP_NUM_THREADS=1
+python -m scripts.experimental.tt216_long_online_course seal
+python -m scripts.experimental.tt216_long_online_course live
+python -m scripts.experimental.tt216_long_online_course frozen
+python -m scripts.experimental.tt216_long_online_course exam72
+python -m scripts.experimental.tt216_long_online_course exam216
+python -m scripts.experimental.tt216_long_online_course report
+```
