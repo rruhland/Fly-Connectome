@@ -320,20 +320,55 @@ def replay_pending(strategy="legacy"):
     d=design();_,mounting=optical.guaranteed();custody()
     accel=verified_fast() if strategy=="fast" else None
     minimum=global_nearest() if strategy=="minimum" else None
+    conditional=strategy=="auto"
+    if conditional:
+        from . import tt93_minimum_parity as tested
+    evidence=[]
     with mount.builder(mounting),mpc.centered(d["home"]),school.enabled(cameras=False):
         proof=mpc.arena(width=64,height=48);cad=mpc.arena(width=64,height=48,detail="cad")
-        guard=(accel.BoxCourt(cad.model) if accel is not None else minimum(cad.model) if minimum else
-               CourtClearance(cad.model,articulated=True))
+        standard=CourtClearance(cad.model,articulated=True)
+        guard=accel.BoxCourt(cad.model) if accel is not None else minimum(cad.model) if minimum else standard
+        measure=tested.Compare(cad.model) if conditional else None
         try:
-            for tag in MODES:
-                doc=_read(filename(tag))
-                for i,r in enumerate(doc["rows"]):
+            docs={k:_read(filename(k)) for k in MODES}
+            for i,entry in enumerate(d["cards"]):
+                for tag in entry["arm_order"]:
+                    doc=docs[tag]
+                    if i>=len(doc["rows"]):continue
+                    r=doc["rows"][i]
                     if "cad" in r:continue
                     t=process_time()
-                    if accel is None:r["cad"]=proof_summary(proof,guard,d["cards"][i],r,False)
+                    if measure is not None:
+                        try:
+                            r["cad"]=proof_summary(proof,measure,entry,r,False)
+                        except tested.ReplayParityMismatch:
+                            r["cad"]=proof_summary(proof,standard,entry,r,False)
+                            r["cad_method"]="legacy"
+                            _write(ROOT/"minimum-cad-auto.json",dict(case=r["id"],qualified=False,reason="Different signed minimum"))
+                            measure=None
+                        else:
+                            r["cad_method"]="legacy and exact-min compared"
+                            evidence.append(dict(tag=tag,id=r["id"],samples=r["cad"]["global_cad"]["samples"]))
+                            ready=len(evidence)>=7 and measure.n>=18000
+                            pays=measure.new_cpu<.82*measure.legacy_cpu
+                            if ready or (measure.n>=3000 and not pays):
+                                q=dict(protocol=_hash(PLAN),fixture=_hash(mount.MODEL),source=tested.signature(),
+                                       full=ready,qualified=bool(ready and pays),comparisons=evidence,checked_samples=measure.n,
+                                       legacy_cpu_s=measure.legacy_cpu,new_cpu_s=measure.new_cpu,
+                                       original_narrow_calls=measure.fast.unpruned,new_narrow_calls=measure.fast.tested)
+                                _write(ROOT/"minimum-cad-auto.json",q)
+                                if ready and pays:
+                                    _write(tested.OUT,q)
+                                    minimum=global_nearest()
+                                    guard=minimum(cad.model)
+                                measure=None
+                    elif accel is None:
+                        r["cad"]=proof_summary(proof,guard,entry,r,False)
+                        r["cad_method"]="continuous exact minimum" if minimum else "legacy"
                     else:
                         with patch.object(mount,"Clear",accel.BoxModule):
-                            r["cad"]=proof_summary(proof,guard,d["cards"][i],r,False)
+                            r["cad"]=proof_summary(proof,guard,entry,r,False)
+                        r["cad_method"]="inflated AABB"
                     r["cad_cpu_s"]=process_time()-t;r.pop("cad_pending",None)
                     _write(filename(tag),doc)
                     print("TT93 independent proof",tag,i+1,r["id"],r["cad"]["global_cad"]["samples"],flush=True)
@@ -451,8 +486,9 @@ if __name__=="__main__":
     q=argparse.ArgumentParser(description=__doc__)
     q.add_argument("mode",choices=("plan","parity","custody","run","audit","summary","hundred"))
     q.add_argument("--n",type=int,default=N)
-    q.add_argument("--cad",choices=("legacy","fast","minimum","defer"),default="legacy")
+    q.add_argument("--cad",choices=("legacy","fast","minimum","auto","defer"),default="legacy")
     a=q.parse_args()
+    if a.mode=="run" and a.cad=="auto":q.error("Automatic parity is for the independent audit of saved tapes")
     {"plan":freeze,"parity":parity,"custody":lambda:print(custody(write=True)),
      "run":lambda:run(a.cad,a.n),"audit":lambda:replay_pending(a.cad),"summary":summarize,
      "hundred":inspect_hundred}[a.mode]()

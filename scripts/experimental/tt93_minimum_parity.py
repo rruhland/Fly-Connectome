@@ -71,6 +71,10 @@ class NearestCourt(bounds.BoxCourt):
             yield tags[self.first[winner]],tags[self.second[winner]],best
 
 
+class ReplayParityMismatch(ValueError):
+    pass
+
+
 class Compare:
     def __init__(self,model):
         self.model=model;self.tolerance=0.
@@ -84,7 +88,7 @@ class Compare:
         self.legacy_cpu+=process_time()-t;t=process_time()
         b=next(self.fast.distances(shadow,horizon=horizon),None)
         self.new_cpu+=process_time()-t;self.n+=1
-        if a!=b:raise ValueError('The exact narrow CAD minimum changed')
+        if a!=b:raise ReplayParityMismatch('The exact narrow CAD minimum changed')
         if b is not None:yield b
 
 
