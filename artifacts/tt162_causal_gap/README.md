@@ -13,3 +13,29 @@ The small local identified map estimates final achieved joint change per applied
 ## Use it once, without copying an earlier movement
 
 The actual held actor retains the ongoing ordinary policy and its optical input. At the equivalent public cue it predicts where the existing body-only dynamics will take the blade from the current measured encoders, issued references, and the current stock plan or target. It proposes a bounded additive joint offset from the measured response map to reduce the predicted distance to the flat face over a short optical flight window. It checks small image-position variations and rejects large changes in face orientation. No alternative is required to score in a nominal ball or contact simulation. Once a correction is chosen, it rides on the **live** ordinary desired references for a short lease, rather than using future archived actions. The evaluation knows which offer to watch from the number of past actual own returns. It does not send an old contact time, future ball state, or opponent draw to the actor. The old TT111 motor bank is reconstructed per point and must match its authentic digest. Stock must replay its old full physical course exactly before any change is credited. [Held controller](../../scripts/experimental/tt162_gap_policy.py)
+
+## Six held physical comparisons
+
+| Release | Stock contact | Changed first command | Alternative contact | New legal return |
+| --- | --- | --- | --- | --- |
+| 5544 | No | None | No | No |
+| 8999 | No | Tick 68 | **Yes** | No |
+| 11807 | No | Tick 258 | No | No |
+| 13997 | No | None | No | No |
+| 3779 | Yes | None | Yes | No |
+| 11464 | Yes | None | Yes | No |
+
+All six ordinary arms reproduced their exact archived full games. In the changed branches the physical prefix, actual far impact, near bounce, and random target matched before the correction. The system reached the blade on one genuine held ball that stock never touched. It was a 74.68 mm rim contact, approximately 56.70 mm below the face center and 240 ms after the first altered command. The ball still left the blade nearward at −2.91 m/s in y, so this was an acquired touch, not a legal return. At the planned near clock the public ball-to-blade center gap shrank from 110.0 to 106.1 mm. Both actual 8999 tapes replayed exactly, with zero penetrations in 1,630 original CAD solver samples. [All physical forks](held-physical.json.gz) · [Paired optical and return outcomes](physical-summary.json) · [Literal first touch](first-touch-tapes.json.gz) · [Independent replay](independent-replay.json)
+
+A fixed unit-gain kinematic assumption had .400 rad/rad mean out-of-release response error. Mean measured response per axis reduced it to .194 and the local map to .189. Most of the identification gain therefore came from measuring actual actuator response rather than from fine state-specific tuning. The estimate found one real improving contact path, but its broad-face authority and legal payoff remain unproven. The unchanged gate did not advance to whole games.
+
+```sh
+export PYTHONPATH=.:src MUJOCO_GL=egl PYOPENGL_PLATFORM=egl
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 LP_NUM_THREADS=1
+python -m scripts.experimental.tt162_causal_gap practice
+python -m scripts.experimental.tt162_causal_gap figure
+python -m scripts.experimental.tt162_gap_policy
+python -m scripts.experimental.tt162_gap_report
+python -m scripts.experimental.tt162_gap_report --replay
+python -m pytest -q tests/test_tt162_causal_gap.py
+```
