@@ -11,11 +11,23 @@ from .tt4_transfer_trial import _hash, _read, _write
 from .tt37_opponent import draw
 from .tt39_carry_joints import Carried
 from .tt41_early_optics_carry import PRACTICE, resume, save
+from .tt109_course_gzip import CourseGzip
 
 ROOT = Path("artifacts/tt42")
 PLAN = ROOT / "direct-course.json"
 SOURCE = Path("artifacts/tt39/endurance-plan.json")
 OPTIC = Path("artifacts/tt37/rebound.npz")
+_ORDINARY_WRITE = _write
+_ORDINARY_PLAY = mpc.play
+
+
+def _checkpoint_writer(a):
+    # A number of experiments wrap play (and may retain or revise old rows)
+    # or replace _write to enrich the receipt. Leave those callers untouched.
+    if (a.out.suffix == ".gz" and not getattr(a, "legacy_checkpoints", False)
+            and _write is _ORDINARY_WRITE and mpc.play is _ORDINARY_PLAY):
+        return CourseGzip()
+    return None
 
 
 def make_plan():
@@ -72,6 +84,7 @@ def run(a):
     document = _read(a.out) if a.resume else receipt.copy()
     if any(document[k] != v for k, v in receipt.items() if k != "rows"):
         raise ValueError("Checkpoint conditions differ")
+    writer = _checkpoint_writer(a)
     with mpc.centered(ready):
         arena = mpc.arena()
         camera, rig, stride, low, high = mpc.resources(arena)
@@ -126,7 +139,10 @@ def run(a):
                         )
                 document["rows"].append(r)
                 document["checkpoint_sha256"] = save(model, path)
-                _write(a.out, document)
+                if writer is None:
+                    _write(a.out, document)
+                else:
+                    closed = writer.write(a.out, document)
                 if a.deck == "practice" and (index + 1) % 12 == 0:
                     tag = a.out.with_name(
                         f"{a.out.name.split('.')[0]}-{index + 1:02}.json.gz"
@@ -134,7 +150,10 @@ def run(a):
                     tag.with_suffix("").with_suffix(".npz").write_bytes(
                         path.read_bytes()
                     )
-                    _write(tag, document)
+                    if writer is None:
+                        _write(tag, document)
+                    else:
+                        writer.snapshot(tag, closed)
                 print(
                     index + 1,
                     c["id"],
@@ -157,6 +176,7 @@ if __name__ == "__main__":
     p.add_argument("--cap", default=240, type=int)
     p.add_argument("--carry", type=Path)
     p.add_argument("--resume", action="store_true")
+    p.add_argument("--legacy-checkpoints", action="store_true", help="use the full gzip rewrite at every point")
     p.add_argument("--feeds", type=Path, default=Path("/tmp/tt25-rallies.json"))
     args = p.parse_args()
     if args.mode == "plan":
