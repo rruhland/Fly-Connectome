@@ -46,11 +46,30 @@ this particular learned memory. It does not estimate which earlier
 choices changed the whole training history or how consistently a new
 teacher would shape an independent lineage.
 
+## Completed direct deletion
+
+| Frozen receiver | All 24 own returns | Strict 20 own returns | All 24 median | Longest |
+|---|---:|---:|---:|---:|
+| Ordinary training | 100 | 88 | 3 | 24 |
+| Full expanded-training bank | 187 | 161 | 6 | 19 |
+| Expanded bank without any of the six marked approaches | 178 | 161 | 6 | 30 |
+
+Deleting all 27 directly marked fragments leaves 90% of the total
+excess across all 24 points and 100% on the strict 20. The 101
+identical incoming offers across the full and directly reduced banks
+end in the same referee result in both. This rules out needing those
+retained snippets for the major gain in this lineage. It does not rule
+out that the original switches changed what the learner subsequently
+practiced or that the small score changes matter in other points.
+The matched-size ordinary deletion is a separate control.
+[Exact direct-deletion commands and referee events](without-direct.json.gz) · [Direct contrast and strict subset](direct-only.json)
+
 ```sh
 export PYTHONPATH=.:src MUJOCO_GL=egl PYOPENGL_PLATFORM=egl
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 LP_NUM_THREADS=1
 python -m scripts.experimental.tt144_retained_ablation seal
 nice -n 8 python -m scripts.experimental.tt144_retained_ablation run
+python -m scripts.experimental.tt144_retained_ablation report --direct-only
 python -m scripts.experimental.tt144_retained_ablation report
 python -m pytest -q tests/test_tt144_retained_ablation.py
 ```

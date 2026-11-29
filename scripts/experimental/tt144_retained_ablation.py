@@ -210,9 +210,10 @@ def run(args):
         upstream.basic.evaluate(args,bank_file(name),upstream.PLAN,out)
 
 
-def report():
+def report(*, direct_only=False):
     d=preflight(); expected=d["assessment"]
-    files=dict(ordinary=ORDINARY,full=FULL,**{k:exam_file(k) for k in GROUPS})
+    subset_groups=("direct",) if direct_only else GROUPS
+    files=dict(ordinary=ORDINARY,full=FULL,**{k:exam_file(k) for k in subset_groups})
     docs={k:_read(p) for k,p in files.items() if p.exists()}
     for name,p in docs.items():
         if p["cards"]!=expected or p["mode"]!="frozen" or p["cap"]!=240:
@@ -223,24 +224,29 @@ def report():
         assert all(r["memory"]["before"]==r["memory"]["after"]==m for r in p["rows"])
         assert all(r["shot"]==u["shot"] and r["opponent_seed"]==u["opponent_seed"]
                    for r,u in zip(p["rows"],docs["ordinary"]["rows"]))
-    keys=("ordinary","full",*GROUPS)
-    n=min(len(v["rows"]) for v in docs.values()) if len(docs)==4 else 0
+    keys=("ordinary","full",*subset_groups)
+    n=min(len(v["rows"]) for v in docs.values()) if len(docs)==len(keys) else 0
     if not n:
         print({k:len(v["rows"]) for k,v in docs.items()},flush=True);return
-    conclusion=dict(protocol=_hash(PLAN),exam_rows=n,complete=n==24,source={k:_hash(files[k]) for k in keys})
+    conclusion=dict(protocol=_hash(PLAN),exam_rows=n,complete=n==24,matched_omitted=direct_only,
+                    source={k:_hash(files[k]) for k in keys})
     pairs=[("ordinary","full"),("ordinary","direct"),("ordinary","matched"),
            ("full","direct"),("full","matched"),("matched","direct")]
+    pairs=[(u,v) for u,v in pairs if u in keys and v in keys]
     for label, keep in (("all",lambda c:True),("strict",lambda c:c["id"] not in d["strict_overlap"])):
         ix=[i for i,c in enumerate(expected[:n]) if keep(c)]; subset=[expected[i] for i in ix]
         if not ix:
             continue
         args={k:[docs[k]["rows"][i] for i in ix] for k in keys}
         scores={k:[r["score"]["learner"] for r in g] for k,g in args.items()}
+        totals={k:sum(v) for k,v in scores.items()}
+        excess=totals["full"]-totals["ordinary"]
         conclusion[label]=dict(metrics={k:summarize(subset,g) for k,g in args.items()},
             contrasts={f"{v}-vs-{u}":dict(change=paired_delta([b-a for a,b in zip(scores[u],scores[v],strict=True)]),
                     same_incoming=matched_subset(args[u],args[v])) for u,v in pairs},
+            fraction_of_full_excess_remaining={k:(totals[k]-totals["ordinary"])/excess if excess>0 else None for k in subset_groups},
             per_point=[dict(id=c["id"],score={k:scores[k][i] for k in keys}) for i,c in enumerate(subset)])
-    _write(REPORT,conclusion)
+    _write(ROOT/"direct-only.json" if direct_only else REPORT,conclusion)
     print("TT144",n,{label:{k:v["own"] for k,v in conclusion[label]["metrics"].items()}
          for label in ("all","strict") if label in conclusion},flush=True)
 
@@ -249,9 +255,12 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("mode",choices=("seal","run","report"))
     p.add_argument("--feeds",type=Path,default=Path("/tmp/tt25-rallies.json"))
+    p.add_argument("--direct-only",action="store_true")
     p.set_defaults(n=24,cap=240,deck="assessment")
     a=p.parse_args()
     if a.mode=="run":
         a.mode="frozen";run(a)
+    elif a.mode=="report":
+        report(direct_only=a.direct_only)
     else:
-        globals()[a.mode]()
+        seal()
