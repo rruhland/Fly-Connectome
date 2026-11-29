@@ -263,19 +263,55 @@ def report():
             ),
             accepted=sum(z["planner"].get("accepted_paid", 0) for z in rows),
         )
+    if "thinned" in out and "surprise" in out:
+        blind, selective = out["thinned"], out["surprise"]
+        r["selective_vs_thinned"] = dict(
+            delta=paired_delta(
+                [
+                    v["score"]["learner"] - u["score"]["learner"]
+                    for u, v in zip(blind, selective, strict=True)
+                ]
+            ),
+            common_arrivals=matched_subset(blind, selective),
+            realized_acceptance={
+                k: {
+                    "retained": r["comparisons"][k]["accepted"],
+                    "paid": r["comparisons"][k]["offered"],
+                    "fraction": r["comparisons"][k]["accepted"]
+                    / max(1, r["comparisons"][k]["offered"]),
+                }
+                for k in ("thinned", "surprise")
+            },
+        )
     r["advance"] = (
         "surprise" in out and r["comparisons"]["surprise"]["delta"]["sum"] > 0
     )
     _write(ROOT / ("results.json" if "thinned" in out else "initial-results.json"), r)
 
 
+def verify_credit():
+    from .tt143_matched_rescue import verify
+
+    report = _read(ROOT / "results.json")
+    paths = {key: ROOT / (key + ".json.gz") for key in ("thinned", "surprise")}
+    verify(
+        paths,
+        _read(PLAN)["practice"],
+        report["selective_vs_thinned"]["common_arrivals"]["outcomes"],
+        ROOT,
+        "credit",
+    )
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("stage", choices=("fit", "seal", *MODES, "report"))
+    p.add_argument("stage", choices=("fit", "seal", *MODES, "report", "verify"))
     p.add_argument("--feeds", type=Path, default=Path("/tmp/tt25-rallies.json"))
     p.set_defaults(deck="practice", n=48, mode="live", cap=240)
     a = p.parse_args()
     if a.stage in MODES:
         run(a)
     else:
-        {"fit": train, "seal": seal, "report": report}[a.stage]()
+        {"fit": train, "seal": seal, "report": report, "verify": verify_credit}[
+            a.stage
+        ]()
