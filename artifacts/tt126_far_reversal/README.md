@@ -77,6 +77,17 @@ control frames.
 
 [Exact raw-camera clock and evaluator samples](clock.json.gz) · [Full held estimates and error-budget counts](comparison.json) · [Independent ordinary game assignments](games.protocol.json)
 
+## Can the existing motor field act on the new estimate?
+
+Thirty-nine of the 45 held far offers had an audited reliable interval
+available to the causal fit but not yet to the ordinary fit. In 38 of
+those 39 offers, the unchanged learned motor field requested a new
+target more than 20 mrad from the attained reference on at least one of
+the first five joints. The field used only the new optical reading and
+the replayed encoders. No candidate control was issued in this audit.
+
+[Exact encoder inputs, prior references, and requested target deltas](motor-support.json)
+
 ## A centered low whose movement must start earlier
 
 On two previously archived actual answered tapes of centered low 9254,
@@ -96,6 +107,7 @@ python -m scripts.experimental.tt126_reversal_capture plan
 python -m scripts.experimental.tt126_reversal_capture run
 python -m scripts.experimental.tt126_far_reversal fit
 python -m scripts.experimental.tt126_far_reversal held
+python -m scripts.experimental.tt126_motor_support
 python -m scripts.experimental.tt126_source_timing
 python -m pytest -q tests/test_tt126_far_reversal.py
 ```
