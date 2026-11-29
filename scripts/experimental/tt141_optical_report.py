@@ -8,6 +8,7 @@ import numpy as np
 from . import tt141_optical_play as play
 from .tt19_view_full_game import digest_json
 from .tt29_endurance import audit
+from .tt29_partner import CARRIAGE
 from .tt37_opponent import draw
 from .tt37_opponent_audit import CourtClearance, contact_observer, guarded, verify_clearance
 from .tt4_transfer_trial import _hash, _read, _write
@@ -28,7 +29,7 @@ def load(*,partial):
         if not f.exists() and partial:
             continue
         d=_read(f); docs[k]=d
-        if d['cards']!=expected or d['plan_sha256']!=_hash(play.PLAN) or d['fusion_mode']!=k:
+        if d['cards']!=expected or d['plan_sha256']!=_hash(play.PLAN) or d.get('fusion_mode',k if partial else None)!=k:
             raise ValueError('A physical docket changed')
         if not partial and (not d['complete'] or len(d['rows'])!=len(expected)):
             raise ValueError('Do not judge the whole comparison until it is complete')
@@ -61,19 +62,33 @@ def change(a,b):
     def admitted(r):
         return [d for d in r['placements']['delivered'] if d['far_contact'] is not None and d['far_contact']['time']<=now+1.e-8]
     others=list(zip(admitted(a),admitted(b),strict=True))
+    sametime=({n['tick']:n.get('p') for n in a['searches'] if n['tick']<=fork},
+              {n['tick']:n.get('p') for n in b['searches'] if n['tick']<=fork})
+    ticks=set(sametime[0])&set(sametime[1])
+    if not all(sametime[0][k]==sametime[1][k] for k in ticks):
+        raise ValueError('Paired raw motor optical position changed before first different command')
     matched=None
     prior_landed=None
     reply_heights=None
+    departure_velocity=None
     if others:
         x,y=others[-1]
         if (x['leg']==y['leg'] and x['far_contact']==y['far_contact']
                 and x['near_bounce'] is not None and x['near_bounce']==y['near_bounce']):
             matched=x['leg'];prior_landed=[bool(x['near_landed']),bool(y['near_landed'])]
+            def own_separation(r,d):
+                if d.get('near_contact') is None:return None
+                t=d['near_contact']['time']
+                return next((e['velocity'] for e in r['events'] if e['kind']=='separation' and
+                            e.get('collider')=='learner_racket' and t<=e['time']<=t+.05),None)
+            departure_velocity=[own_separation(a,x),own_separation(b,y)]
             ia=matched+1
             other=[r['placements']['delivered'][ia] if len(r['placements']['delivered'])>ia else {} for r in (a,b)]
             if all(d.get('receive_line') is not None for d in other):
                 reply_heights=[v['receive_line']['xyz'][2] for v in other]
-    return dict(clock=fork,shared_events=same,matched_first_changed_offer=matched,paid_matched_offer=prior_landed,
+    return dict(clock=fork,shared_events=same,equal_raw_optical_search_positions=len(ticks),
+                matched_first_changed_offer=matched,paid_matched_offer=prior_landed,
+                separation_velocity_m_s=departure_velocity,
                 actual_following_receive_crossing_height_m=reply_heights)
 
 
@@ -82,10 +97,10 @@ def report(*,partial):
     summary={}; contrasts={}
     for mode,d in docs.items():
         rows=d['rows']; val=metrics(rows)
-        val.update(assigned=len(d['cards']),complete=bool(d['complete']),
+        val.update(assigned=len(d['cards']),complete=bool(d.get('complete',False)),
             per_release=[dict(id=c['id'],returns=r['score']['learner'],opponent_goals=len(r['placements']['requested']))
                          for c,r in zip(d['cards'][:len(rows)],rows,strict=True)],
-            elapsed_segments=d['elapsed_segments'])
+            elapsed_segments=d.get('elapsed_segments',[]))
         if mode!='stock':
             sensor=[r['hybrid_observation'] for r in rows]
             val['observer']=dict(center_counts=sum(o['valid_stereo'] for o in sensor),
@@ -102,7 +117,7 @@ def report(*,partial):
             wins=sum(v>0 for v in ds),losses=sum(v<0 for v in ds),ties=sum(v==0 for v in ds),
             first_action_changes=[change(x,y) for x,y in common])
     _write(SUMMARY,dict(protocol_sha256=_hash(play.PLAN),evidence={k:_hash(files()[k]) for k in docs},
-                      complete_set=set(docs)==set(MODES) and all(d['complete'] for d in docs.values()),
+                      complete_set=set(docs)==set(MODES) and all(d.get('complete',False) for d in docs.values()),
                       physical=summary,contrasts=contrasts))
     print({k:[d['returns'] for d in s['per_release']] for k,s in summary.items()},flush=True)
 
@@ -131,6 +146,8 @@ def replay():
                     raise ValueError('A native body had a CAD penetration')
                 if len(real_contacts)!=sum(e['kind']=='contact' for e in live.events):
                     raise ValueError('A referee racket event lacked a native blade contact')
+                if any((r['side']==-1)!=(r['player']==CARRIAGE) for r in real_contacts):
+                    raise ValueError('A racket impact did not come from the assigned physical body')
                 proofs.append(dict(mode=mode,id=c['id'],returns=r['score']['learner'],source_sha256=_hash(files()[mode]),
                     exact_event_request_score_sha256=hashes,solver_contacts=real_contacts,cad=result,
                     requests=live.point_placements()['requested']))
