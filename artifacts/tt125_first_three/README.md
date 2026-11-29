@@ -1,0 +1,5 @@
+# Do the first three successful returns improve the rest of an ordinary rally?
+
+The 24 consecutive assignments are games 97 through 120 of the 192-release course. Each comparison starts from the actual memory the arm had on entering that game. We independently reconstruct the memory from successive checkpoints. The ordinary arm keeps updating throughout. Its paired copy also updates normally, restores its entrance memory exactly once at the third scored return, then resumes ordinary updates from subsequent balls. Both receive the same original opening and opponent draw stream. Every command and referee event must match until the third score. A game that ends before the third score contributes zero difference.
+
+This tests the contribution of experience gained early in a point while allowing later adaptation in both arms. Forked trajectories are an evaluation of learning. The separately recorded natural course provides qualifying complete games. [Locked assignments and rules](protocol.json)
