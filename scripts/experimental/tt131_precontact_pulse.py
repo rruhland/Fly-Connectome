@@ -290,7 +290,8 @@ def reward_row(case):
         after=next((x for x in answers if x['leg']==r['leg']+1),None)
         actual[k]=dict(legal=bool(r['near_landed']),answered=bool(r['near_landed'] and after and after['near_bounce']),
                        matched=True,actions=len(mark['moves']))
-    return None if not gains else dict(id=case['id'],cue=m['cue'],stock=int(s['near_landed']),height=h,gain=gains,actual=actual)
+    return None if not gains else dict(id=case['id'],cue=m['cue'],stock=int(s['near_landed']),height=h,gain=gains,actual=actual,
+                                      lead_ms=1000.*(s['far_contact']['time']-m['tick']*DT))
 
 
 def qualified(rows):
@@ -381,9 +382,11 @@ def run(stage,maximum):
 def report():
     out={}
     if PROBE.exists():
-        d=_read(PROBE);u=d['paired']
+        d=_read(PROBE);u=[b for r in d['rows'] if (b:=reward_row(r)) is not None]
         out['probe']=dict(completed=d['complete'],assignments=len(d['rows']),matched=len(u),
-            effects={k:[v['gain'][k] for v in u if k in v['gain']] for k in ('elbow','wrist')},qualified=qualified(u))
+            effects={k:[v['gain'][k] for v in u if k in v['gain']] for k in ('elbow','wrist')},qualified=qualified(u),
+            candidates={k:sum(bool(m['moves']) for r in d['rows'] for m in r['arms'][k]['pulse']) for k in ('elbow','wrist')},
+            stock_returns=sum(b['stock'] for b in u),paired=u)
     if GAMES.exists():
         d=_read(GAMES);parts={}
         for k in ('stock','adaptive','random'):
@@ -414,7 +417,10 @@ def verify(stage):
         cases=[r for r in d['rows'] if (rr:=reward_row(r)) is not None]
         # Qualify all changed outcomes plus two physical witnesses even if
         # there were no paid changes. No new policy decisions run here.
-        cases=[r for j,r in enumerate(cases) if j<2 or any(reward_row(r)['gain'].values())]
+        first={}
+        for r in cases:first.setdefault(r['id'],r['card']['seed'])
+        basic=list(first.items())[:2]
+        cases=[r for r in cases if (r['id'],r['card']['seed']) in basic or any(reward_row(r)['gain'].values())]
     else:
         cases=[r for r in d['rows'] if len({a['score']['learner'] for a in r['arms'].values()})>1]
     ready=np.asarray(_read(CARRY)['ready'])
@@ -428,24 +434,34 @@ def verify(stage):
                 for arm,r in row['arms'].items():
                     a.launch(r['shot'],card=c);a.partner.reset(seed=c['seed'])
                     seen=[]
+                    bounce=[]
+                    clocks=[]
                     event=a._event
-                    def public(kind,**kw):
+                    def body():
+                        return dict(time=float(a.data.time),q=a.joints.tolist(),
+                                    dq=a.data.qvel[a._near_dofs].tolist(),
+                                    ref=a.data.ctrl[a._arm_ids[1][2]].tolist())
+                    def observe(kind,**kw):
                         o=event(kind,**kw)
                         if kind=='contact' and kw.get('side')==-1:
-                            seen.append(dict(time=float(a.data.time),q=a.joints.tolist(),
-                                             dq=a.data.qvel[a._near_dofs].tolist(),
-                                             ref=a.data.ctrl[a._arm_ids[1][2]].tolist()))
+                            seen.append(body())
+                        if kind=='legal_return' and kw.get('side')==-1:
+                            bounce.append(body())
                         return o
                     guarded(a,guard)
-                    with patch.object(a,'_event',public):
-                        for u in r['actions']:a.exchange(u,mpc.FAR_COMMAND)
+                    at={q['tick'] for q in r['pulse']}|{q['end'] for q in r['pulse'] if 'end' in q}
+                    with patch.object(a,'_event',observe):
+                        for j,u in enumerate(r['actions']):
+                            if j in at:clocks.append(dict(tick=j,**body()))
+                            a.exchange(u,mpc.FAR_COMMAND)
                     if digest_json(a.events)!=digest_json(r['events']):
                         raise ValueError('Actuator-only CAD replay changed the native event tape')
                     check=a.clearance_result()
                     if check['samples']!=round(a.data.time/a.model.opt.timestep):
                         raise ValueError('CAD check skipped a solver step')
                     a.sample_clearance(False)
-                    outputs.append(dict(id=c['id'],seed=c['seed'],arm=arm,clearance=check,far=seen))
+                    outputs.append(dict(id=c['id'],seed=c['seed'],arm=arm,clearance=check,far=seen,
+                                        near_bounce=bounce,clock_body=clocks))
         finally:a.close()
     _write(VERIFY.with_name(f'{stage}-verification.json'),dict(protocol=_hash(PLAN),rows=outputs))
 
