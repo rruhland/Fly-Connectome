@@ -152,13 +152,16 @@ def run(a):
     design = _read(PLAN)
     if a.condition in ("short", "long"):
         source = ROOT / f"{a.condition}-bank.json"
-        parent_serial = _read(source)["serial"]
         if _hash(source.with_suffix(".npz")) != design["sources"][a.condition]["bank"]:
             raise ValueError("Different achieved movements in starting archive")
     else:
         source = trial.prior.CARRY
-        with np.load(source.with_suffix("").with_suffix(".npz")) as f:
-            parent_serial = int(f["serial"])
+    evaluate(a, source, PLAN, ROOT / f"{a.deck}-{a.condition}.json.gz")
+
+
+def evaluate(a, source, plan, output):
+    with np.load(source.with_suffix("").with_suffix(".npz")) as f:
+        parent_serial = int(f["serial"])
     a.carry = source
     ordinary = course.resume
 
@@ -170,10 +173,10 @@ def run(a):
         return ordinary(model, path, doc)
 
     rank = season.fresh.shot.Coverage(_read(season.fresh.RISK))
-    a.out = ROOT / f"{a.deck}-{a.condition}.json.gz"
+    a.out = output
     with (
         enabled(),
-        patch.object(course, "PLAN", PLAN),
+        patch.object(course, "PLAN", plan),
         patch.object(course, "resume", restore),
         patch.object(
             course.mpc, "MPC", lambda *v, **kw: season.Player(*v, coverage=rank, **kw)
