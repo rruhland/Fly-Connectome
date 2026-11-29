@@ -465,8 +465,8 @@ def qualification(practice):
 def gate(held):
     d=held["rows"]
     rescued=[r["id"] for r in d if r["kind"]=="hard" and r["exact"]
-             and r["answered"]["folded"] and not r["answered"]["ordinary"]
-             and not r["answered"]["cross"] and r["results"]["folded"]["cad"]["penetration_samples"]==0]
+             and r["answered"]["folded"] and not r["legal"]["ordinary"]
+             and not r["legal"]["cross"] and r["results"]["folded"]["cad"]["penetration_samples"]==0]
     loss=[r["id"] for r in d if r["kind"]=="routine" and (
           (r["answered"]["ordinary"] and not r["answered"]["folded"]) or
           (r["legal"]["ordinary"] and not r["legal"]["folded"]))]
@@ -598,21 +598,37 @@ def report():
             continue
         v=_read(p)
         q={}
+        elbow={}
+        same_first=0
         for r in v["rows"]:
+            deliveries=[s["placements"]["delivered"] for s in r["results"].values()]
+            if all(deliveries):
+                a=deliveries[0][0]
+                same_first+=int(all(a.get(k) and all(school.same_trace(a[k],b[0][k]) for b in deliveries[1:])
+                                    for k in ("far_contact","near_bounce")))
             for name,s in r["results"].items():
                 arm=q.setdefault(name,Counter())
                 arm["returns"]+=s["score"]["learner"]
                 arm["paid_motion_windows"]+=len(s.get("credit",[]))
                 arm["issued_searches"]+=sum(bool(x.get("selected")) for x in s["proposed"])
                 arm["candidate_searches"]+=len(s["proposed"])
-                arm["distinct_receives"]+=sum(a["sustained"]>=6 for a in attainment(s))
+                motions=attainment(s)
+                arm["observed_preparations"]+=len(motions)
+                arm["distinct_receives"]+=sum(a["sustained"]>=6 for a in motions)
+                for a in motions:
+                    if a["region"]:
+                        x=min(a["region"],key=lambda w:abs(w["y"]+.22))
+                        elbow.setdefault(name,[]).append([x["q"][2],x["dq"][2],x["ref"][2]])
                 for b in s.get("lessons",[]):
                     h=b["height"]
                     band="unmeasured" if h is None else "low" if h<1.005 else "routine" if h>=1.047 else "transition"
                     arm[band+"_available"]+=1
                     arm[band+"_teacher_paid"]+=int(bool(b["teacher"]))
                     arm[band+"_own_paid"]+=int(b["on_policy"]["landed"])
-        d[p.name]=dict(points=len(v["rows"]),complete=v.get("complete",False),by_arm=q)
+        d[p.name]=dict(points=len(v["rows"]),complete=v.get("complete",False),by_arm=q,
+                       same_first=same_first,
+                       median_elbow_encoder_rate_reference={a:np.median(x,axis=0).tolist()
+                                                           for a,x in elbow.items()})
         if p==PRACTICE:d[p.name]["qualification"]=qualification(v)
         if p==HELD:d[p.name]["gate"]=gate(v)
     _write(ROOT/"summary.json",d)

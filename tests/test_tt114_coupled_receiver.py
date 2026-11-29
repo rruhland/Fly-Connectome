@@ -67,9 +67,9 @@ def test_switch_needs_fresh_rescue_without_routine_loss():
     rows[8]["answered"]["folded"]=False
     assert not receiver.gate(doc)["ready"]
     rows[8]["answered"]["folded"]=True
-    rows[3]["answered"]["cross"]=True
+    rows[3]["legal"]["cross"]=True
     assert not receiver.gate(doc)["ready"]
-    rows[3]["answered"]["cross"]=False
+    rows[3]["legal"]["cross"]=False
     rows[7]["exact"]=False
     assert not receiver.gate(doc)["ready"]
 

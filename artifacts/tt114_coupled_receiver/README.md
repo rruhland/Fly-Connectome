@@ -16,6 +16,16 @@ The neutral scout found all 12 assigned offers on its first 18 native launches. 
 
 A mode router is intentionally out of scope until both individual receivers have shown complementary physical use. A routing test would separately compare fair fixed and random options with a feasibility readout learned from paired outcomes rather than simply predicting the ball.
 
+## The fold was reached and learned, but did not qualify on hard balls
+
+Both 12-point practice courses are complete. Under the common four-return practice cap the folded receiver made **33** real returns versus **30** ordinary. Eleven starts delivered identical first far contacts and near bounces across the receivers. The apparent game gain is not a direct rescue. The two receivers change the opponent’s later offered balls on the same independent random stream.
+
+At the shared optical phase the median encoder elbow was −1.602 rad in the folded receiver and −1.272 rad in ordinary. The folded receiver held the distinct encoder region on 33 approaches and the ordinary receiver never did. Each receiver acquired about 130 paid recent-reference windows and selected physically observed exact memory proposals in actual play (four folded, six ordinary). A folded ordinary score was verified on seven development releases with the sustained preparation. The alternate landed one of four measured projected-low offers below 1.005 m. The ordinary path landed two of five from its own ensuing rally distributions. These unequal later opportunities are not comparative rates on identical balls. On the exact common low opening 2977, both pupils returned the 0.9854 m offer.
+
+The pupils both missed the exact 1.0014 m opening on 4875. An independent practice-only teacher legally returned and drew an answer from ordinary's already attained body at 69.71 mm blade radius, with no sampled CAD penetration. No scored correction from the folded body was found in its 284 candidate allowance. At those nearby optical forks the ordinary and folded elbow angles were −1.246 versus −1.601 rad and measured elbow rates were +0.655 versus −0.008 rad/s. On the three folded low misses the elbow had nearly stopped. The four original physical anchors had still been folding around the relevant early optical phase, at −0.26 to −2.76 rad/s. That is a concrete motion-phase hypothesis, not a causal separation of angle from velocity in this study.
+
+The fold had just one distinct paid low release rather than the two required to open held. The 12 matched control offers remain unplayed, and a full-game or mode-switching comparison did not start. [Complete practice tapes](practice.json.gz) · [Referee and preparation totals](summary.json)
+
 ```sh
 export PYTHONPATH=.:src MUJOCO_GL=egl PYOPENGL_PLATFORM=egl OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 LP_NUM_THREADS=1
 python -m scripts.experimental.tt114_coupled_receiver plan
