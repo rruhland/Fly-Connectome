@@ -14,6 +14,7 @@ from . import tt111_continual_retention as trial
 from .tt4_transfer_trial import _hash, _read, _write
 from .tt49_cumulative_memory import identical, load_rows
 from .tt54_training_speedups import enabled
+from .tt116_validate_memory import read_bank
 
 ROOT = Path("artifacts/tt119_short_experience")
 PLAN = ROOT / "protocol.json"
@@ -35,8 +36,13 @@ def reconstruct():
     previous = bank_model(original, serial)
     history = {}
     for i in range(0, 96, 12):
-        path = trial.prior.ROOT / f"live-{i + 12:02}.json.gz"
-        final = load_rows(path)
+        path = trial.prior.ROOT / (
+            "live.npz" if i + 12 == 96 else f"live-{i + 12:02}.npz"
+        )
+        with np.load(path) as weights:
+            final = read_bank(weights)
+            if int(weights["serial"]) != serial + i + 12:
+                raise ValueError("Snapshot belongs to a different point")
         games = d["rows"][i : i + 12]
         counts = [r["planner"].get("credited_fragments", 0) for r in games]
         n = sum(counts)
