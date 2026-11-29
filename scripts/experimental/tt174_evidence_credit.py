@@ -218,14 +218,24 @@ def report():
     )
 
 
+def verify_repair():
+    from .tt143_matched_rescue import verify
+
+    paths = {key: ROOT / (key + ".json.gz") for key in ("blind", "evidence")}
+    counts = _read(ROOT / "results.json")["vs_blind"]["shared"]["outcomes"]
+    verify(paths, _read(PLAN)["practice"], counts, ROOT, "budget")
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("stage", choices=("seal", "evidence", "blind", "report"))
+    p.add_argument("stage", choices=("seal", "evidence", "blind", "report", "verify"))
     p.add_argument("--feeds", type=Path, default=Path("/tmp/tt25-rallies.json"))
     p.set_defaults(mode="live", deck="practice", n=24, cap=240)
     a = p.parse_args()
     if a.stage == "seal":
         seal()
+    elif a.stage == "verify":
+        verify_repair()
     elif a.stage == "report":
         report()
     else:
