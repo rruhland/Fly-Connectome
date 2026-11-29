@@ -72,8 +72,8 @@ first signed read was within budget on only 1 of its 46 admissions
 and announced one duplicate. These results concern camera timing,
 not improved returns in a game.
 
-Cached and live detector outputs matched exactly on all 3,781 held
-control frames.
+The cached threshold sweep matched direct calls to the standalone
+online detector on all 3,781 held control frames.
 
 [Exact raw-camera clock and evaluator samples](clock.json.gz) · [Full held estimates and error-budget counts](comparison.json) · [Independent ordinary game assignments](games.protocol.json)
 
@@ -87,6 +87,36 @@ the first five joints. The field used only the new optical reading and
 the replayed encoders. No candidate control was issued in this audit.
 
 [Exact encoder inputs, prior references, and requested target deltas](motor-support.json)
+
+## Six independent opponent streams in actual play
+
+The qualifying sensor change advanced the fit supplied to the same
+unmodified learned actor. Each preassigned stream was run twice with
+identical initial memory, and no learning was allowed between the paired
+games. The centered plant, existing RGB cadence, direct motor limits,
+physical referee, and powered continuous opponent were unchanged.
+
+| Release | Standard paid returns | Earlier optics paid returns |
+|---|---:|---:|
+| 8056 | 1 | 13 |
+| 11545 | 3 | 1 |
+| 5885 | 5 | 5 |
+| 6928 | 15 | 1 |
+| 9129 | 3 | 20 |
+| 11171 | 8 | 8 |
+| All six | **35** | **48** |
+| Five without inherited practice on the same release | **32** | **28** |
+
+Commands changed in all six pairs. Both arms scored on all six
+physically matched first deliveries. The subsequent physically delivered
+balls differed even though the requested random draws were identical,
+so none of the paired total differences is a matched receive rescue.
+The large aggregate gain comes from a previously practiced measured release
+with a new powered opponent stream and does not hold without it. Keep the
+sensor timing result, but do not replace the ordinary actor's optical
+input on this evidence.
+
+[Frozen game roster](games.protocol.json) · [Summary](game-summary.json) · [All issued commands and native referee events](games.json.gz)
 
 ## A centered low whose movement must start earlier
 
@@ -108,6 +138,9 @@ python -m scripts.experimental.tt126_reversal_capture run
 python -m scripts.experimental.tt126_far_reversal fit
 python -m scripts.experimental.tt126_far_reversal held
 python -m scripts.experimental.tt126_motor_support
+python -m scripts.experimental.tt126_reversal_play plan
+python -m scripts.experimental.tt126_reversal_play run
+python -m scripts.experimental.tt126_game_report
 python -m scripts.experimental.tt126_source_timing
 python -m pytest -q tests/test_tt126_far_reversal.py
 ```
