@@ -1,0 +1,17 @@
+# TT188 · Expired preparation at a public bounce
+
+**Dropping the old warm proposal changed the real 9971 stroke, but both strokes faulted on the own half. The ablation did not reproduce TT184’s incidental ordinary rescue and did not advance to held play.**
+
+On natural release 9971, the original arm missed its eighth receive even though a fresh ordinary TT184 continuation legally returned and was answered on the same ball. That continuation changed the carried motor memory, prior search/RNG history, and warm proposal together. This study isolates one actionable part: a previous early preparation was expired for issuing more commands, but still admissible as a warm root for the next search. [Matched ordinary tapes](../tt184_contact_basin/9971-receive-tapes.json.gz) · [Attribution](../tt184_contact_basin/9971-attribution.json)
+
+The TT111 actor restarted from its exact archived point-start bank. It received the unchanged camera and encoder stream from launch and re-earned 31 memory windows through seven legal returns. The study reproduced all 736 prior issued actions and the native far impact and near bounce, plus the original tick-736 ordinary search note and issued action. Public optical bounce admission changed false to true at that tick. The previous tick-731 demo transport proposal was an unpaid preparation with a three-tick lease and no legal trial. It was still eligible as a warm root at age five.
+
+At the same issued-reference state, observation, and starting RNG, the intervention removed only that old root. The fallback choice changed from a credited transport to a credited sample, still with no legally screened trial at that clock. The normal 28 main short trials, 9 main long trials, 12 refinements and 5 long refinement trials were unchanged in count. Logical total decreased from 63 to 62 because the baseline alone screened the withdrawn root. All eight other first roots were byte-identical. Twenty of 28 main short and six of nine long trajectories survived unchanged, but none of the 12 refinement paths did. This is an active search-allocation change, not the direct effects of deleting one unchanged path from a shortlist. The physical branch restored the original post-search RNG before proceeding so this one intervention did not propagate random-state churn. [Exact shadow](exact-shadow.json) · [Frozen protocol](protocol.json)
+
+| Branch | Own legal | At target | Departure [x, y, z] m/s | Following legal far answer |
+| --- | --- | --- | --- | --- |
+| Exact archived ordinary | 7 | Own-half fault | [−.348, +3.713, +.687] | None |
+| Drop expired preparation root at the public bounce | 7 | Own-half fault | [−.616, +3.056, +1.753] | None |
+| TT184 fresh ordinary, separate mixed-cause diagnostic | 8 | Legal | [−.241, +3.125, +2.689] | Yes |
+
+The ablation changed the actually issued joint rates and produced a native contact at the same control step as the archive. Both were true rim contacts. The measured planar radius changed from 75.98 to 75.43 mm, and signed face alignment from −.984 to −1.000. Its increased lift was still insufficient to clear the own half, with its fault bounce at y≈−.236 m. No collision occurred between CAD parts or court fixtures during the 381 altered solver substeps. Minimum recorded clearance was 16.90 mm. The unrelated TT184 gain remains real, but this exact single mechanism is insufficient to cause it. The ordinary causal policy was never changed. [Native comparison](physical.json.gz) · [Independent exact-action audit](exact-physical-audit.json)
