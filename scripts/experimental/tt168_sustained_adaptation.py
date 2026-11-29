@@ -185,6 +185,44 @@ def compare(cards, u, v):
     )
 
 
+def exposure_curve(rows):
+    """How much additional physical play preceded each attained rally depth?"""
+    milestones = {}
+    elapsed = 0.0
+    offered = 0
+    own = 0
+    failed_receives = 0
+    for game, row in enumerate(rows, 1):
+        scored = [
+            e for e in row["events"] if e["kind"] == "legal_return" and e["side"] == 1
+        ][1:]
+        if len(scored) != row["score"]["learner"]:
+            raise ValueError(
+                "Opening serve was counted or a physical reward is missing"
+            )
+        for target in (1, 5, 15, 25, 50, 75, 100):
+            if target <= len(scored) and str(target) not in milestones:
+                when = scored[target - 1]
+                milestones[str(target)] = dict(
+                    game=game,
+                    additional_simulated_seconds=elapsed + when["time"],
+                    actual_opponent_returns=offered
+                    + sum(
+                        e["kind"] == "legal_return"
+                        and e["side"] == -1
+                        and e["time"] <= when["time"]
+                        for e in row["events"]
+                    ),
+                    actual_own_returns=own + target,
+                    missed_receives_in_earlier_games=failed_receives,
+                )
+        own += row["score"]["learner"]
+        offered += row["score"]["opponent"]
+        failed_receives += sum(not paid for _, _, paid in ages.offers(row))
+        elapsed += row["events"][-1]["time"]
+    return milestones
+
+
 def report():
     plan = _read(PLAN)
     groups = {}
@@ -211,7 +249,11 @@ def report():
                 raise ValueError("Frozen motor bank changed")
         hist[k] = rows
         groups[k] = summarize(cards, rows)
-    result = dict(groups=groups, comparisons={})
+    result = dict(
+        groups=groups,
+        comparisons={},
+        first_attainment={k: exposure_curve(v) for k, v in hist.items()},
+    )
     if "live" in hist:
         result["chronological_blocks"] = [
             summarize(plan["practice"][i : i + 24], hist["live"][i : i + 24])
