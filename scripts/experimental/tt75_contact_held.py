@@ -49,7 +49,7 @@ def run(out):
 
     class Filter(ContactFlight):
         def __init__(self,*a,**kw):
-            super().__init__(*a,**kw)
+            super().__init__(*a,model=MODEL,**kw)
             self.cell=registry[p['rows'][counter[0]-1]['id']]
 
         def fit(self,now):
@@ -77,5 +77,7 @@ def run(out):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('mode',choices=('plan','run'))
-    p.add_argument('--out',type=Path,default=ROOT/'held.json.gz');a=p.parse_args()
+    p.add_argument('--out',type=Path,default=ROOT/'held.json.gz')
+    p.add_argument('--model',type=Path,default=MODEL);p.add_argument('--plan',type=Path,default=PLAN);a=p.parse_args()
+    MODEL=a.model;PLAN=a.plan
     freeze() if a.mode=='plan' else run(a.out)

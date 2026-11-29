@@ -20,14 +20,31 @@ MODEL=ROOT/'contact-model.json'
 STEP=1/960
 
 
-def build():
-    report=ROOT/'public60.json';old=json.loads(report.read_text());source=Path(old['source'])
+def build(report=ROOT/'public60.json',output=MODEL):
+    old=json.loads(report.read_text());source=Path(old['source'])
     if sha256(source.read_bytes()).hexdigest()!=old['source_sha256']:raise ValueError('Changed optical practice')
     # events() estimates both sides of each reversal solely from RGB positions.
-    from .tt37_rebound import events
+    from .tt37_rebound import events,fit
     with np.load(source) as archive:
         public=dict(sensor=archive['sensor'][:,:4].copy(),period=float(archive['period']))
-    table=events(public)
+    if public['period']>=1/90:
+        table=events(public)
+    else:
+        sensor=public['sensor'];period=public['period'];count=max(6,round(.1/period));gap=max(2,round((2/60)/period));margin=gap+count-1
+        incoming=[];changes=[];height=[]
+        for i in range(margin,len(sensor)-margin):
+            window=sensor[i-margin:i+margin+1]
+            if not np.isfinite(window).all() or not np.allclose(np.diff(window[:,0]),period,atol=1.e-8):continue
+            if sensor[i,3]>.87 or sensor[i,3]>=min(sensor[i-1,3],sensor[i+1,3]):continue
+            pre=sensor[i-gap-count+1:i-gap+1];post=sensor[i+gap:i+gap+count]
+            before,v,a=fit(pre[:,0]-sensor[i,0],pre[:,1:4]);after,w,b=fit(post[:,0]-sensor[i,0],post[:,1:4])
+            if v[2]>-.8 or w[2]<.8 or v[1]*w[1]<=.5:continue
+            instant=(after[2]-before[2])/(v[2]-w[2])
+            if abs(instant)>2*period:continue
+            incoming.append(v+a*instant);changes.append(w+b*instant-(v+a*instant)*[1,1,-1])
+            height.append((before+v*instant+.5*a*instant**2)[2])
+        height=np.asarray(height);keep=abs(height-np.median(height))<.012
+        table=dict(rebound_states=np.asarray(incoming)[keep],rebound_delta=np.asarray(changes)[keep])
     rows=[r for r in old['rows'] if r['kind']=='continuous']
     model=dict(schema='tt75_public_finite_contact_v1',source=str(source),
         source_sha256=old['source_sha256'],forecast_report_sha256=sha256(report.read_bytes()).hexdigest(),
@@ -37,8 +54,8 @@ def build():
         optical_tangent_delta=table['rebound_delta'][:,:2].tolist(),
         horizon=max(.1,float(public['period'])*6),
         calibration_band90_m=np.mean([r['band90_m'] for r in rows],axis=0).tolist())
-    if MODEL.exists():raise ValueError('Do not replace a frozen learned model')
-    MODEL.write_text(json.dumps(model,separators=(',',':'))+'\n')
+    if output.exists():raise ValueError('Do not replace a frozen learned model')
+    output.write_text(json.dumps(model,separators=(',',':'))+'\n')
 
 
 def advance(x,elapsed):
@@ -173,4 +190,5 @@ class ContactFlight:
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('mode',choices=('build',))
-    parser.parse_args();build()
+    parser.add_argument('--report',type=Path,default=ROOT/'public60.json');parser.add_argument('--out',type=Path,default=MODEL)
+    args=parser.parse_args();build(args.report,args.out)

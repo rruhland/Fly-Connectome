@@ -64,3 +64,11 @@ The prepared original `tt75_online_play.py` and `tt75_causal_return.py` experime
 ## Continuous-contact filter, coarse training
 
 The first causal ensemble filter uses learned normal-force dynamics and RGB-derived tangential impulses. It receives only current/past optical centers, with an ensemble Kalman update. Its six replayed action tapes remained physically exact. Recognition rose from3/6 to4/6, but the motivating15541 instantaneous vertical-velocity error worsened0.183→0.798m/s while reporting sigma0.129m/s. That overconfidence rejects this coarse-trained model for controller promotion. The120Hz public point tape is now retained for every replay; native values remain evaluator-only. The next test collects appropriate high-rate optical practice before learning the same force family again.
+
+## High-rate public practice and model consistency
+
+Fixed first12 CARRY tapes were assigned for public120Hz data. The360CPU-second bound retained10 complete tapes plus803ticks of tape11:8,555actual control ticks,360.19CPU seconds and729.29s wall. All completed tapes reproduced their physical event logs exactly; the incomplete tape is censored, not a failed source replay. The public NPZ contains camera centers, standard tracking estimates, own encoders/references and acquisition flags, with no native ball/reward labels. It yields152 optical reversals/11releases (90incoming,62outgoing).
+
+With physical-time windows and public instrument noise, continuous-force held optical MAE was2.262mm versus2.489mm for a learned instantaneous reversal. The corresponding filter still classified only3/6 held tapes correctly and had0.532m/s vertical-velocity error at15541, worse than the original arc's0.183. It is not promoted.
+
+A training/inference inconsistency was then identified: fitting kept pre-bounce vertical acceleration constant across the rebound, while inference uses velocity-dependent drag. Its vertical drag contribution changes sign at rebound. This biases learned restitution/damping; higher sample rate alone cannot repair the wrong forward equation. The next refit corrects that equation for both model families on this unchanged public bank; all pre-fix artifacts are retained.

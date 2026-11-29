@@ -22,24 +22,29 @@ def packets(path):
         # Explicit public allowlist: never load evaluation/native-label arrays.
         sensor=archive['sensor'][:,:4].copy();groups=archive['groups'].copy()
         period=float(archive['period'])
+        sigma=float(archive['position_sigma_z']) if 'position_sigma_z' in archive else .0012
+    # Preserve the original physical windows when changing camera rate.
+    pre_count=max(6,round(.1/period));gap=max(2,round((2/60)/period))
+    future_count=max(6,round(.1/period));post_count=pre_count
+    margin=gap+pre_count-1
     rows=[]
-    for i in range(7,len(sensor)-7):
-        window=sensor[i-7:i+8]
-        if not np.isfinite(window).all() or not np.all(groups[i-7:i+8]==groups[i]):continue
+    for i in range(margin,len(sensor)-margin):
+        window=sensor[i-margin:i+margin+1]
+        if not np.isfinite(window).all() or not np.all(groups[i-margin:i+margin+1]==groups[i]):continue
         if not np.allclose(np.diff(window[:,0]),period,atol=1.e-8):continue
         z=sensor[:,3]
         if z[i]>.87 or z[i]>=min(z[i-1],z[i+1]):continue
-        pre=sensor[i-7:i-1];post=sensor[i+2:i+8]
+        pre=sensor[i-gap-pre_count+1:i-gap+1];post=sensor[i+gap:i+gap+post_count]
         tp=pre[:,0]-pre[-1,0];tq=post[:,0]-post.mean(0)[0]
         velocity=(tp-tp.mean())@pre[:,1:4]/((tp-tp.mean())@(tp-tp.mean()))
         outgoing=tq@post[:,1:4]/(tq@tq)
         if velocity[2]>-.8 or outgoing[2]<.8 or velocity[1]*outgoing[1]<=.5:continue
         design=np.column_stack((np.ones(len(tp)),tp,.5*tp*tp))
-        sigma=.0012;prior=-9.81-.13*np.linalg.norm(velocity)*velocity[2]
+        prior=-9.81-.13*np.linalg.norm(velocity)*velocity[2]
         normal=design.T@design/sigma**2;target=design.T@pre[:,3]/sigma**2
         normal[2,2]+=1/4**2;target[2]+=prior/4**2
         state=np.linalg.solve(normal,target)
-        future=sensor[i-1:i+5]
+        future=sensor[i-gap+1:i-gap+1+future_count]
         rows.append(dict(release=int(groups[i,0]),direction=int(np.sign(velocity[1])),
             state=state.tolist(),times=(future[:,0]-pre[-1,0]).tolist(),target=future[:,3].tolist(),
             minimum=float(z[i]),index=i))
@@ -99,6 +104,8 @@ def fit(cases,kind,seed):
 def run(source,out):
     if out.exists():raise ValueError('Use a new complete optical-learning receipt')
     clock,cpu=monotonic(),process_time();cases,period=packets(source)
+    with np.load(source) as archive:
+        observation_sigma=float(archive['position_sigma_z']) if 'position_sigma_z' in archive else .0012
     groups=np.random.default_rng(75011).permutation(sorted({r['release'] for r in cases}))
     folds=np.array_split(groups,5);rows=[]
     for fold,test in enumerate(folds):
@@ -108,7 +115,7 @@ def run(source,out):
         for kind in ('instantaneous','continuous'):
             parameters,history=fit(training,kind,75001+fold)
             calibration_error=forecast(parameters[None,:],cal,kind)[0]-np.asarray([r['target'] for r in cal])
-            band=np.maximum(.0012,np.quantile(abs(calibration_error),.9,axis=0))
+            band=np.maximum(observation_sigma,np.quantile(abs(calibration_error),.9,axis=0))
             error=forecast(parameters[None,:],held,kind)[0]-np.asarray([r['target'] for r in held])
             rows.append(dict(fold=fold,kind=kind,training_releases=sorted({r['release'] for r in training}),
                 calibration_releases=calibration.tolist(),test_releases=test.tolist(),
