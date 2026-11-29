@@ -11,6 +11,7 @@ from . import tt119_short_experience as banks
 from .tt4_transfer_trial import _hash, _read, _write
 from .tt19_view_full_game import digest_json
 from .tt39_carry_joints import Carried
+from .tt39_rally_witness import witness
 from .tt49_cumulative_memory import identical, load_rows
 from .tt54_training_speedups import enabled
 from .tt80_course_report import matched_subset
@@ -171,6 +172,23 @@ def run(end):
             arena.close()
 
 
+def replay(index):
+    snapshot = 108 if index <= 108 else 120
+    doc = _read(parent.ROOT / f"live-{snapshot}.json.gz")
+    g = _read(RECEIPT)["games"][index - 97]
+    factual = doc["rows"][index - 1]
+    if g["index"] != index or g["factual_events"] != digest_json(factual["events"]):
+        raise ValueError("Different source point")
+    for name, row in (("ordinary", factual), ("restore", g["counter"])):
+        target = ROOT / f"{index}-{name}.json"
+        source = ROOT / f"{index}-{name}-source.json.gz"
+        _write(
+            source,
+            dict(ready=doc["ready"], cards=[g["card"]], rows=[row], switch=g["switch"]),
+        )
+        witness(source, g["card"]["id"], target, False, 0)
+
+
 def report():
     origin = _read(parent.ROOT / "live-120.json.gz")["rows"][96:120]
     d = _read(RECEIPT)
@@ -216,7 +234,13 @@ def report():
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("phase", choices=("run", "report"))
+    p.add_argument("phase", choices=("run", "report", "replay"))
+    p.add_argument("--game", type=int, choices=range(97, 121), default=107)
     p.add_argument("--end", type=int, choices=(108, 120), default=120)
     a = p.parse_args()
-    run(a.end) if a.phase == "run" else report()
+    if a.phase == "run":
+        run(a.end)
+    elif a.phase == "replay":
+        replay(a.game)
+    else:
+        report()
