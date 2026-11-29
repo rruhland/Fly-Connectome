@@ -24,3 +24,26 @@ Each approach samples only one randomized direction, applies a causal feedback c
 | RMS changed normalized motor rate | .0710 | .0724 |
 
 Starting from zero, the signed final coefficients were (+.0880, −.1053, −.0711). Sparse feedback alone ended at (+.0026, −.0876, −.0721). For example, the opening on 3298 was initially the same physical probe in both arms. It neither scored nor bounced away from its visible continuous inbound path. This supplied a different subsequent online update from sparse reward alone (−.07044 versus −.05280 on that signed coordinate). No replay of that start occurred inside either stream. The report reconstructs every coefficient and verifies every audited changed action with the literal precontact tape and unchanged rate bound. The practice score does not improve merely because the fitted policy differs. [Actual chronological learning ledger](practice.json.gz) · [Frozen controller arrays](weights.json)
+
+## Frozen independent points
+
+| New normal release and draw pair | Reward-only returns | Signed returns |
+| --- | ---: | ---: |
+| 4890 | 6 | 6 |
+| 13785 | 11 | 12 |
+| 11892 | 0 | 0 |
+| 3553 | 0 | 0 |
+| 3431 | 0 | 0 |
+| **Total** | **17** | **18** |
+
+All ten points ended naturally with the original continuously random reactive opponent. The actual first incoming was matched in all five pairs. The strict gate issued no learned action during a robust stock lease. The one extra return on 13785 came in a later diverged rally, not a newly pictured identical-offer rescue. The controller first changed at clock 946. None of the three first-offer losses was rescued. A one-point improvement after equal actual experience is below the two-win, +4 preassigned threshold. No changes were made after seeing held rewards. This comparison is to an equal-dose learned reward-only controller, not a separate comparison to stock or to TT203's different releases. [All native held tapes and gate](held.json.gz)
+
+Independent command-only replays of the first changed online practice pair (4166) and the two complete 13785 held tapes matched all native events and placements. The stock articulated geometry had no penetration across 22,088 solver states. The project establishes an optically conditioned online weight update with no native rewind or unequal practice, not a broad advantage of that signal. [Replay verification](independent-native.json)
+
+```bash
+export PYTHONPATH=.:src MUJOCO_GL=egl PYOPENGL_PLATFORM=egl
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 LP_NUM_THREADS=1
+python -m scripts.experimental.tt208_stream_report reports
+nice -n 5 python -m scripts.experimental.tt208_stream_report verify
+python -m pytest -q tests/test_tt208_single_stream.py
+```
