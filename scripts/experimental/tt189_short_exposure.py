@@ -1,5 +1,6 @@
 """Learn on real capped three-return drills, with equal completed receive exposure."""
 import argparse
+from ast import literal_eval
 from pathlib import Path
 from time import monotonic, process_time
 from unittest.mock import patch
@@ -297,7 +298,8 @@ def training_summary(rows,drills):
     notes=[r["drill"] for r in rows] if drills else []
     actual_offers=sum(len(received(r)) for r in rows)
     paid=sum(r["score"]["learner"] for r in rows)
-    return dict(points=len(rows),unique_releases=len({r["shot"]["id"] for r in rows}),offered=actual_offers,paid=paid,
+    return dict(points=len(rows),unique_releases=len({r["shot"]["id"] for r in rows}),
+                repeat_starts=len(rows)-len({r["shot"]["id"] for r in rows}),offered=actual_offers,paid=paid,
                 missed=actual_offers-paid,points_capped=sum(x["deliberate_stop"] for x in notes),
                 shortened_boundary_cap=sum(x["cap_alternations"]<6 for x in notes),
                 natural_ends=sum(r["events"][-1]["kind"]=="point" for r in rows),
@@ -306,6 +308,22 @@ def training_summary(rows,drills):
                 coverage=footprint(rows),actual_controls=sum(len(r["actions"]) for r in rows),
                 actor_cpu_s=sum(r["runtime_cpu_s"] for r in rows),
                 gameplay_wall_s=sum(x["real_play_wall_s"] for x in notes) if notes else None)
+
+
+def bank_lineage(doc,n,p):
+    def origins(file):
+        with np.load(file) as z:
+            serials=[v[1] for v in map(literal_eval,z["tags"]) if v[0]=="live" and v[1]>p["first_serial"]]
+            return len(z["tags"]),serials
+    short=weights(boundary(n))
+    long=weights(early.CASES["ordinary12"] if n==70 else STANDARD)
+    total,gained=origins(short)
+    base_total,base_gained=origins(long)
+    if total!=768 or base_total!=768 or any(v>doc["serial"] for v in gained):
+        raise ValueError("Wrong retained rows or training phase serial")
+    return dict(weights=doc["checkpoint_sha256"],serial=doc["serial"],digest=doc["rows"][-1]["memory"]["after"],
+                short=dict(starting_rows_left=total-len(gained),new_rows_left=len(gained),represented_new_points=len(set(gained))),
+                full=dict(starting_rows_left=base_total-len(base_gained),new_rows_left=len(base_gained),represented_new_points=len(set(base_gained))))
 
 
 def audit_drills(n,p):
@@ -357,8 +375,7 @@ def report(partial=False):
             diffs=[v["score"]["learner"]-u["score"]["learner"] for u,v in zip(a["rows"],b["rows"],strict=True)]
             all_pairs[f"{x}->{y}"]=dict(delta=paired_delta(diffs),same=matched_subset(a["rows"],b["rows"]),
                                          depth=effects(a,b),release_diffs=diffs)
-        result[str(n)]=dict(exams=metrics,pairs=all_pairs,bank=dict(weights=d["checkpoint_sha256"],serial=d["serial"],
-                digest=d["rows"][-1]["memory"]["after"]), train={"short":training_summary(d["rows"],True),
+        result[str(n)]=dict(exams=metrics,pairs=all_pairs,bank=bank_lineage(d,n,p), train={"short":training_summary(d["rows"],True),
                 "long":training_summary(orig["rows"][:p["doses"][str(n)]["historical_games"]],False)},
                 short_training_process={str(x):_read(ROOT/f"train-{x}.timing.json") if (ROOT/f"train-{x}.timing.json").exists() else None
                                         for x in BOUNDARIES if x<=n},exam_paths={k:_hash(f) for k,f in paths.items()})

@@ -64,3 +64,24 @@ def test_exact_early_native_boundary_and_untouched_frozen_exam():
     assert [(x["exams"][k]["own"],x["exams"][k]["opponent"]) for k in ("start","long","short")]==[(187,211),(125,149),(115,139)]
     assert x["pairs"]["long->short"]["same"]["outcomes"].get("1_to_0")==1
     assert not x["pairs"]["long->short"]["same"]["outcomes"].get("0_to_1",0)
+
+
+def test_final_short_course_has_equal_exposure_and_actual_rescue_proofs():
+    p=study._read(study.PLAN)
+    d=study.audit_drills(294,p)
+    assert d["serial"]==p["first_serial"]+123
+    assert d["rows"][:27]==study._read(study.boundary(70))["rows"]
+    assert d["rows"][-1]["drill"]["cap_alternations"]==2
+    assert d["rows"][-1]["drill"]["physical_terminal"] and d["rows"][-1]["drill"]["missed"]==1
+    x=study._read(study.ROOT/"results.json")["doses"]["294"]
+    assert [(x["exams"][k]["own"],x["exams"][k]["opponent"]) for k in ("start","long","short")]==[(115,145),(225,255),(171,201)]
+    s,l=(x["train"][k] for k in ("short","long"))
+    assert (s["offered"],l["offered"],s["new_fragments"],l["new_fragments"])==(294,294,1079,1080)
+    assert s["points_capped"]==71 and "3+" not in s["coverage"]["after_own_returns"]
+    assert x["pairs"]["start->short"]["same"]["outcomes"].get("0_to_1")==2
+    assert x["bank"]["short"]["starting_rows_left"]==x["bank"]["full"]["starting_rows_left"]==0
+    r=study._read(study.ROOT/"verification.json")["proofs"]
+    for f,h in r.items():
+        assert study._hash(study.ROOT/f)==h
+        v=study._read(study.ROOT/f)
+        assert v["launches"]==1 and v["clearance"]["penetration_samples"]==0

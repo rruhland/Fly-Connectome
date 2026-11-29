@@ -27,6 +27,25 @@ The short learner reached 70 real receives across 27 drills. It earned 62 return
 
 Relative to the equal-dose unrestricted bank, eight games lengthened, six shortened, and ten tied. Short practice produced ten fewer returns in total, with a paired mean interval from −2.83 to +1.92. Against either control, short practice lost one exactly matched incoming ball and rescued none. Its extra early paid practice did not preserve the original retained score. The 294-dose study continued as prescribed. [Early full-point tapes](exam-70.json.gz)
 
+## At 294 receives, the short learner improved but the ordinary learner sustained longer points
+
+Short practice improved from 115 to **171 legal arm returns** across the full 32-release independent exam. That was **54 fewer** than the 225 earned after the same number of completed receives in unrestricted training. The short learner got five returns on more releases, while the unrestricted learner got 15 or more on more releases and had the much longer upper tail. Neither trained game set changed the physical opponent or received further motor updates in this exam. [Complete independent exam](exam-294.json.gz) · [Paired results for both doses](results.json)
+
+| Frozen 32-game TT180 exam | Own / TT37 | Zero | At least five | At least 15 | Best |
+|---|---:|---:|---:|---:|---:|
+| Identical starting bank | 115 / 145 | 10 | 9 | 1 | 24 |
+| Full games, 294 receives | 225 / 255 | 8 | 12 | 5 | 49 |
+| Short drills, 294 receives | 171 / 201 | 8 | 15 | 2 | 19 |
+
+Short versus starting improved on 11 games, shortened five and tied 16. The two consecutive blocks gained 17 and 39 returns, and the paired mean interval was +0.344 to +3.313 returns per game. The short actor rescued two exactly matched incoming balls and lost none, at releases 2789 (0→2 whole-game own returns) and 10848 (0→4). The largest whole-point gain was 2→16 on 3286. All three paired cases independently replayed with zero penetrations in 23,356 full-CAD solver samples. Short versus unrestricted shortened 12, lengthened nine and tied 11, with no matched incoming flips. Both blocks trailed unrestricted, by 17 and 37, and the paired mean interval of the full difference spans zero (−5.469 to +1.594). Forty-five of the net 54-return deficit accumulated after the fifteenth own return. [Native replay receipts](verification.json)
+
+| Training to 294 attempts | Real starts | Paid / missed | Credited motor rows | Own-landing stops | Controls | CPU seconds |
+|---|---:|---:|---:|---:|---:|---:|
+| Unrestricted | 48 | 247 / 47 | 1,080 | 0 | 28,488 | 710.02 |
+| Short drills | 123 | 245 / 49 | 1,079 | 71 | 31,049 | 745.06 |
+
+The short schedule used 75 extra launches, all with new unrestricted target streams. Its 923.50 seconds of measured gameplay wall time excludes the separate exam and diagnostic starts. It had 120 first receives and no attempts after three prior returns. The full regimen had 47 first receives and 174 after three prior returns. The nearly identical count of paid movements and rows rules out a raw practice-count explanation on this course. Neither final capacity contained any of the starting rows. The 768 retained rows represented 67 reward-bearing short games versus 27 full ones, so broader episode membership did not substitute for within-rally experience. The test changes both restart frequency and the mix of physical situations and cannot isolate which part of that change mattered. [Complete capped training tape](dose-294.json.gz) · [Exact serial-516 bank](dose-294.npz)
+
 ## Reproduce
 
 ```sh
