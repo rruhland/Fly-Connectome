@@ -92,7 +92,7 @@ def run():
                         raise ValueError("Paired reopening did not get the specified physical offer")
                     r["measures"]={m:brief(v,saved) for m,v in r["arms"].items()}
                     for s in r["measures"].values():
-                        s["new_first_return"]=bool(s["first_pay"] and s["issued"] and s["changed_actions"] is not None)
+                        s["new_first_return"]=bool(s["first_pay"] and s["issued"] and s["pre_return_change"])
                     _write(OUT,data)
             data["complete"]=True
             _write(OUT,data)

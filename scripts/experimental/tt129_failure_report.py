@@ -15,13 +15,23 @@ def changes(a,b):
                 None if len(a["actions"])==len(b["actions"]) else min(len(a["actions"]),len(b["actions"])))
 
 
+def first_end(r):
+    n=r["score"]["learner"]
+    if n:
+        own=[e["step"] for e in r["events"] if e["kind"]=="legal_return" and e["side"]==1]
+        return own[-n]
+    return len(r["actions"])
+
+
 def brief(r,reference):
     x=r["exploration"] or {}
     old=(reference["exploration"] or {}).get("search",{}).get("levels",[])
     now=x.get("search",{}).get("levels",[])
     diag=x.get("search",{}).get("final",{})
+    diff=changes(r,reference)
     return dict(score=r["score"]["learner"],first_pay=r["first_pay"],same_incoming=tt.incoming(r,reference),
-                changed_actions=changes(r,reference),has_window=bool(x),ordinal=x.get("ordinal"),neighbors=x.get("neighbors"),
+                changed_actions=diff,pre_return_change=diff is not None and diff<min(first_end(r),first_end(reference)),
+                has_window=bool(x),ordinal=x.get("ordinal"),neighbors=x.get("neighbors"),
                 proposed=sum(z["candidates"] for z in now),nominal_legal=sum(z["legal"] for z in now),
                 confirmation=diag,issued=x.get("issued"),motor_paid=r["planner"].get("credited_fragments",0),
                 touched=bool(r["placements"]["delivered"] and r["placements"]["delivered"][0].get("near_contact")),
@@ -69,7 +79,7 @@ def summary(verify=False):
                     t[f"{key}_first"]+=d["first_pay"]
                 t.update(points=1,first=d["first_pay"],total=d["score"],windows=d["has_window"],
                          different_proposals=d["changed_proposals"],issued=bool(d["issued"]),
-                         different_actual_commands=d["changed_actions"] is not None,
+                         different_actual_first_commands=d["pre_return_change"],
                          nominal_legal=d["nominal_legal"],native_proposals=d["proposed"])
         doc["counts"][part]={k:dict(v) for k,v in c.items()}
     if winner is not None and verify:

@@ -14,6 +14,28 @@ Both repeated stock arms on 6500 and 7776 made no return, issued exactly the sam
 
 A confident forecast followed by a real miss records an error of the complete executed policy. It does not establish that one particular 21-frame simulated plan failed as predicted, because the ordinary actor can replan before contact.
 
+## Diversity and earlier gating results
+
+Across nine preassigned drills per diversity arm, both scored only the three routine 12968 openings. Both made nine legal own returns across those points. All six extra scans took place on 6500 and changed their proposal clouds. The context-selected phase ordinals were 1, 2 and 3, compared with 1, 5 and 7 for the blind arm. Each arm assessed 420 nominal candidates and neither found a legal motion. No actual command before the first return or miss changed. The late-gate scheme earned no retained rescue, so its prospective frozen test did not open. [All controlled discoveries](practice.json.gz) · [Compared proposal and action counts](report.json)
+
+| Reproduced miss | Local reopening tick | Arbitrary tick | Local actual first returns | Arbitrary actual first returns |
+| --- | ---: | ---: | ---: | ---: |
+| 6500 | 69 | 74 | 0 | 0 |
+| 7776 | 77 | 82 | 0 | 0 |
+
+All four early probes replaced a command before the first outcome and touched the incoming ball. All four shortlists had nine nominal legal and jitter-supported candidates out of nine. Nevertheless all four failed the real referee and no rewarded movement was added. The local rule advanced the intervention by five controls compared with arbitrary timing, but did not recover a point. The planned lease was eight ticks and would expire before the actual contacts at ticks 86 and 97. Intervening stock searches did replan through warm and other candidates. This alone cannot tell whether the selected motion was wrong or simply was not carried through contact. [Sealed earlier hypothesis](reopen-protocol.json) · [All four matched early trials](reopen.json.gz)
+
+## Selected motion through impact
+
+The two selected local motions were recreated from the original optical inputs. Every issued command before the decision, all five candidate-cloud hashes, and the selected forecast matched. Each accepted regulation rate tape was then issued once without later planner replacement, up to its physical terminal event. Both runs carried it through the predicted impact window. Both touched the ball, and neither made a legal return. Both stayed clear over 366 full-CAD solver samples. No motor reward or qualifying game was added.
+
+| Native case | Twin impact time after fork | Actual impact | Twin ball height at impact | Actual ball height | End |
+| --- | ---: | ---: | ---: | ---: | --- |
+| 6500 | 272.9 ms | 272.9 ms | 1.0034 m | 0.9945 m | Fixture contact |
+| 7776 | 331.25 ms | 329.17 ms | 1.0105 m | 0.9883 m | Own half |
+
+The physical 7776 contact was 75.0 mm from blade center despite a predicted 60.5 mm. The physical starting ball positions were only 4.0 and 2.6 mm away from their twin estimates. This does not isolate ball estimation error from later contact/body modeling error. It does rule out merely committing longer as a recovery on these two exact offers. There was no frozen or nearby transfer trial because neither adaptation earned a physical rescue. [Fixed commitment qualification](commitment-protocol.json) · [Both actual motion and twin tapes](commitment.json.gz)
+
 ## Reproduce
 
 ```sh
@@ -26,5 +48,7 @@ python -m scripts.experimental.tt129_failure_report --verify
 python -m scripts.experimental.tt129_reopen seal
 nice -n 6 python -m scripts.experimental.tt129_reopen run
 python -m scripts.experimental.tt129_reopen verify
+python -m scripts.experimental.tt129_commitment seal
+nice -n 6 python -m scripts.experimental.tt129_commitment run
 python -m pytest -q tests/test_tt129_failed_context.py
 ```

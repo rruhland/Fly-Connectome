@@ -1,6 +1,8 @@
 import numpy as np
 
 from scripts.experimental import tt129_failed_context as tt
+from scripts.experimental import tt129_commitment as commit
+from scripts.experimental import tt129_reopen as early
 from scripts.experimental.tt129_reopen import Trigger
 
 
@@ -57,3 +59,40 @@ def test_confident_regulation_reopening_needs_a_previous_matching_error():
     assert not trigger.had_prediction_error(np.ones(17)*.35)
     assert Trigger([],arbitrary=2).arbitrary==2
     assert not Trigger([]).had_prediction_error(np.zeros(17))
+
+
+def test_recorded_negative_trials_repeat_without_motor_reward():
+    results=tt.stored(tt.REPEAT)
+    assert results["complete"]
+    failed={6500,7776}
+    for r in results["rows"]:
+        for m,arms in r["arms"].items():
+            assert len(arms)==2 and r["paired"][m]["same_first"]
+            assert all(p["first_pay"] == (r["id"] not in failed) for p in arms)
+            if r["id"] in failed:
+                assert r["paired"][m]["same_commands"] and r["paired"][m]["same_events"]
+                assert all(p["memory"]["before"]==p["memory"]["after"] for p in arms)
+
+
+def test_actual_reopening_changes_action_without_granting_reward_for_twin_votes():
+    d=tt._read(early.OUT)
+    assert d["complete"] and d["protocol"]==tt._hash(early.PLAN)
+    assert [r["stage"] for r in d["rows"]]==["repeat","repeat"]
+    for r in d["rows"]:
+        assert r["same_first"]
+        assert all(x["proposed"]==140 and x["pre_return_change"] and x["issued"] for x in r["measures"].values())
+        assert all(x["confirmation"]["robust"]==9 and not x["first_pay"] and x["motor_paid"]==0
+                   for x in r["measures"].values())
+
+
+def test_original_complete_motion_was_issued_through_physical_impact():
+    d=tt._read(commit.OUT)
+    assert d["complete"] and d["protocol"]==tt._hash(commit.PLAN)
+    assert [r["id"] for r in d["rows"]]==[6500,7776]
+    for r in d["rows"]:
+        assert r["one_actual_launch"] and r["first_encoder_command_difference"]<1e-9
+        actual=r["actual"]
+        assert r["issued_nominal_controls"]*tt.mpc.DT > r["nominal"]["contact_s"]
+        assert actual["controls"][:r["issued_nominal_controls"]]==r["direct_motion"][:r["issued_nominal_controls"]]
+        assert actual["matched_near_bounce"] and actual["actual"] is not None
+        assert not actual["landed"] and actual["clearance"]["penetration_samples"]==0
