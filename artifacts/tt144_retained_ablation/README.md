@@ -1,0 +1,56 @@
+# Did the expanded search teach the six retained strokes or the surrounding experience?
+
+After 72 actual points with expanded regulation search, the ordinary
+frozen receiver scored 187 on 24 new points. After the same 72 assigned
+points without expanded search, it scored 100. The strict 20 without
+earlier TT124 diagnostic or pilot overlap scored 161 versus 88. The
+control stages were already run and are reused unchanged by hash.
+[Original full-course result](../tt130_search_transfer/transfer.json)
+
+The expanded bank at point serial 393 contains 768 chronological
+fragments. Only 27 belong to six real paid returns whose observed
+inbound approach contained an issued extra-search selection. The
+classification does not assume every selected move survived later
+replanning or caused its reward. Each ablation removes six whole paid
+groups and 27 fragments from this same bank, leaving all other values,
+their order, and the final serial untouched. Nothing replaces a removed
+fragment. There is no training replay or change to the frozen exam.
+[Bank checksums and exact slots](protocol.json)
+
+| Removed selected group, game:paid return | Removed ordinary group, game:paid return | Fragment count | Practice games apart |
+|---|---|---:|---:|
+| 358:13 | 358:33 | 6 | 0 |
+| 358:29 | 358:30 | 5 | 0 |
+| 369:7 | 375:6 | 4 | 6 |
+| 375:12 | 375:9 | 4 | 0 |
+| 381:4 | 381:5 | 4 | 0 |
+| 381:10 | 381:8 | 4 | 0 |
+
+The ordinary groups contain no issued extra search during their own
+paid approach. They are matched one-to-one on exact fragment count
+and rally phase, with recency measured both in practice games and
+surviving bank slots. Continuous paid-turn and optical time-to-station
+differences are also penalized. A four-phase draft forced one matched
+group 21 games and 447 slots newer than its source. Before inspecting any
+ablation outcomes, the two established-rally phases were merged. This
+gave a same-game match differing by about 42 ms in its within-stroke
+optical phase. The direct-deletion bank stayed byte-identical and the
+original ordinary-deletion bank was never tested.
+[Source-only first matching draft](initial-four-phases.json)
+
+The two reduced banks each receive all 24 original draws once. They are
+compared with the unchanged full bank and the previous ordinary-trained
+bank using the same 28-candidate ordinary controller. Learning is off
+throughout. This measures whether the direct groups are necessary in
+this particular learned memory. It does not estimate which earlier
+choices changed the whole training history or how consistently a new
+teacher would shape an independent lineage.
+
+```sh
+export PYTHONPATH=.:src MUJOCO_GL=egl PYOPENGL_PLATFORM=egl
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 LP_NUM_THREADS=1
+python -m scripts.experimental.tt144_retained_ablation seal
+nice -n 8 python -m scripts.experimental.tt144_retained_ablation run
+python -m scripts.experimental.tt144_retained_ablation report
+python -m pytest -q tests/test_tt144_retained_ablation.py
+```
