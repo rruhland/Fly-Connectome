@@ -27,6 +27,8 @@ On 14347 both searches earned the second near-side return after the archived con
 
 The curriculum did not meet its sealed whole-game gate. Equal-budget means equal candidate count here, not identical solver work. The results rule against promoting this schedule on the tested offers. They do not rule out changes to earlier preparation or a better contact estimate.
 
+The positive regulation-only control was taken forward separately. It improved the initial six-point aggregate from 33 to 52 with one identical-offer rescue, one large loss on a changed trajectory, and a search cost too high for a synchronous 60 Hz controller. [Prospective whole-point follow-up](regulation.md)
+
 ## Reproduction
 
 ```sh

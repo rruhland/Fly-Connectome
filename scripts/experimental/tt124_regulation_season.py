@@ -91,6 +91,9 @@ def run(feeds, n):
     limit = n
     if not len(saved['rows']) <= limit:
         raise ValueError('Cannot shorten a paid stream')
+    if len(saved['rows']) == limit:
+        print('already paid through assignment', BEGIN + limit, flush=True)
+        return
     ready = np.asarray(tt._read(tt.mpc.BANK.with_suffix('.json'))['ready'])
     with np.load(tt.mpc.BANK) as f:
         raw = tt.mpc.DeepField(f, 'local')
@@ -198,7 +201,9 @@ def report():
     with np.load(tt.opt.few.MODEL) as f:
         basis.update(f['ids'].tolist())
     basis_overlap = {c['id'] for c in plan['cards']} & basis
-    summary = dict(protocol=tt._hash(PLAN), compared=len(pairs), paid=len(treated['rows']), ordinary_paid=len(control),
+    summary = dict(protocol=tt._hash(PLAN), ordinary_source_sha256=tt._hash(CONTROL), added_source_sha256=tt._hash(OUT),
+                   identical_initial_memory=plan['carry_digest'], starting_serial=plan['carry_serial'],
+                   compared=len(pairs), paid=len(treated['rows']), ordinary_paid=len(control),
                    complete=treated['complete'] and len(pairs)==len(plan['cards']),
                    all=pilot.tally(pairs), untouched=pilot.tally([p for p in pairs if p['card']['id'] in untouched]),
                    old_motor_basis_overlap=sorted(basis_overlap),
@@ -245,7 +250,10 @@ def export():
         raise ValueError('Portable bank inputs differ from assigned training identities')
     seen = ordinary['practice'][:END]
     final = saved['rows'][-1]
+    output = PORTABLE.with_suffix('.npz')
     path = weights_at(n)
+    if not path.exists() and output.exists():
+        path = output
     if final['checkpoint_sha256'] != tt._hash(path):
         raise ValueError('Final online bank and its achieved point differ')
     with np.load(path) as f:
@@ -253,7 +261,6 @@ def export():
         credit = retained_credit(saved['rows'], f['tags'], plan['carry_serial'])
     if serial != plan['carry_serial'] + n:
         raise ValueError('The chronological update count was not preserved')
-    output = PORTABLE.with_suffix('.npz')
     temporary = output.with_suffix('.npz.tmp')
     copyfile(path, temporary)
     temporary.replace(output)

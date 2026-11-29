@@ -60,3 +60,16 @@ def test_actual_retained_credit_uses_legal_issued_approaches_only():
     assert result['archive_slots'] == 4 and result['new_fragment_slots'] == 3
     assert result['issued_during_achieved_approach_episodes_retained'] == 1
     assert result['issued_during_achieved_approach_fragment_slots'] == 2
+
+
+def test_portable_bank_matches_genuine_final_issued_learning():
+    manifest = curriculum._read(continuation.PORTABLE)
+    stored = continuation.PORTABLE.with_suffix('.npz')
+    receipt = curriculum._read(continuation.OUT)
+    assert receipt['complete'] and len(receipt['rows']) == 72
+    assert curriculum._hash(continuation.OUT) == manifest['course']
+    assert manifest['checkpoint_sha256'] == receipt['rows'][-1]['checkpoint_sha256'] == curriculum._hash(stored)
+    assert manifest['rows'][-1]['memory']['after'] == receipt['rows'][-1]['memory']['after']
+    with np.load(stored) as weights:
+        assert int(weights['serial']) == manifest['serial'] == 393
+        assert continuation.retained_credit(receipt['rows'], weights['tags'], 321) == manifest['retained_credit']
