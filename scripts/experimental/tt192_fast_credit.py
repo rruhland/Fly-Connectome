@@ -366,7 +366,10 @@ def report():
         h=_read(HELD); scores={k:[r["arms"][k]["score"]["learner"] for r in h["rows"]] for k in ("stock","short","long")}
         summary["fresh"]=dict(source=_hash(HELD),complete=h["complete"],games=len(h["rows"]),scores=scores,
             totals={k:sum(v) for k,v in scores.items()},same_incoming={k:matched_subset([r["arms"][k] for r in h["rows"]],
-                [r["arms"]["short"] for r in h["rows"]]) for k in ("stock","long")})
+                [r["arms"]["short"] for r in h["rows"]]) for k in ("stock","long")},
+            same_commands_and_referee_as_stock={k:sum(all(digest_json(r["arms"][k][j])==
+                digest_json(r["arms"]["stock"][j]) for j in ("actions","events")) for r in h["rows"])
+                for k in ("short","long")})
     _write(ROOT/"report.json",summary)
     print("TT192",summary,flush=True)
 

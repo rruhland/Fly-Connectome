@@ -57,9 +57,21 @@ solver samples.
 The recovery is one of the two historical failures, not a two-case
 estimate of short-game training efficacy. The motion was learned on a
 different release. It could be recovered from the later bank because
-the diagnostic deliberately examined the successful trace. The six
-independent whole games remain a separate test.
+the diagnostic deliberately examined the successful trace.
 [Exact physical branches](first-offer.json.gz) · [Frozen controls and fresh deck](branches.protocol.json) · [Full-CAD replay](short-cad.json)
+
+## The single lesson did not change any independent game
+
+On the six separately assigned, release-disjoint normal games, stock,
+the short addition, and the equal long addition all scored
+`[6, 5, 0, 1, 3, 12]`, 27 returns each. Each modified bank issued
+exactly the same commands and got exactly the same referee events as
+stock in all six. This includes 27 shared scored arrivals and five
+shared misses. The finite lesson is sufficient for the matched 10848
+rescue, but did not supply a new decision in these other normal
+games. A broadly useful way to acquire and recruit such lessons
+remains untested by this narrow proof.
+[All independent game tapes](disjoint.json.gz) · [Two-case mechanism and six-game report](report.json)
 
 ```sh
 export PYTHONPATH=.:src MUJOCO_GL=egl PYOPENGL_PLATFORM=egl
