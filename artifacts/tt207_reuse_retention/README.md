@@ -7,6 +7,10 @@
 | Ordinary motor learning | 110 / 134 | 4 | 3 | 10 | 0 | 12 |
 | Motor learning plus reuse outcomes | 187 / 211 | 5.5 | 2 | 14 | 3 | 35 |
 
+![Number of games reaching one, five, fifteen and thirty arm returns on each matched exam](retained-rally-thresholds.png)
+
+The left panel uses the earlier equal-exposure short-practice comparison. The right panel uses the present reuse comparison. Each panel has its own set of matched games. [Short-practice experiment](../tt189_short_exposure/README.md)
+
 The learner rescued a physically identical opening ball on release 11185. Its point grew from zero to three own legal returns with actual opponent answers. Among the remaining physically identical offers, both arms returned 25 and both missed three. The three games reaching 15 grew from 5 to 35, 4 to 18, and 9 to 23. Once the outgoing shot changes, the opponent can respond with a different physical ball despite receiving the same random aim. Original-body single-launch replays verified both sides of the changed opening and the 35-return game. [Matched opening](shared-rescues.json) · [Complete 35-return physical witness](retained-best.json) · [All learned-arm tapes](reuse.json.gz)
 
 The reuse learner used 22.42 CPU ms per control and the ordinary learner 22.13. The difference in total CPU, 454 versus 285 seconds, largely reflects the longer games. These are CPU measurements of the 60 Hz virtual control loop.
