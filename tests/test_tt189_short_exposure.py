@@ -1,0 +1,53 @@
+import pytest
+
+from scripts.experimental import tt189_short_exposure as study
+
+
+def fake(paid,far,offered,last):
+    return {
+        "score":{"learner":paid,"opponent":far,"returns":paid+far},
+        "placements":{"delivered":[{"near_bounce":{"step":50+i},"near_landed":i<paid} for i in range(offered)]},
+        "events":[last],
+    }
+
+
+def test_cap_stops_at_reward_and_not_after_far_offer():
+    for n,k in [(0,6),(66,6),(67,6),(68,4),(69,2)]:
+        assert study.dynamic_cap(n,70)==k
+    with pytest.raises(ValueError):
+        study.dynamic_cap(70,70)
+    caps=study.interpret(fake(3,3,3,{"kind":"legal_return","side":1}),6)
+    assert caps["deliberate_stop"] and caps["on_own_landing"]
+    assert (caps["offered"],caps["paid"],caps["missed"]) == (3,3,0)
+    with pytest.raises(ValueError):
+        study.interpret(fake(2,3,3,{"kind":"legal_return","side":-1}),6)
+    with pytest.raises(ValueError):
+        study.interpret(fake(2,3,3,{"kind":"legal_return","side":-1}),5)
+    foot=fake(3,3,3,{"kind":"legal_return","side":1})
+    foot["events"].append({"kind":"separation","collider":"table"})
+    assert study.interpret(foot,6)["on_own_landing"]
+    foot["events"].append({"kind":"contact","side":-1})
+    with pytest.raises(ValueError):
+        study.interpret(foot,6)
+
+
+def test_natural_terminal_is_the_only_way_to_complete_a_missed_try():
+    natural=study.interpret(fake(2,3,3,{"kind":"point","reason":"learner_fault"}),6)
+    assert natural["physical_terminal"] and not natural["deliberate_stop"]
+    assert (natural["offered"],natural["paid"],natural["missed"]) == (3,2,1)
+    no_delivery=study.interpret(fake(0,0,0,{"kind":"point","reason":"opponent_fault"}),2)
+    assert no_delivery["offered"]==no_delivery["missed"]==0
+
+
+def test_practice_exposure_and_decks_are_sealed_before_execution():
+    p=study._read(study.PLAN)
+    old=study._read(study.STANDARD)
+    assert p["practice"][:48]==old["cards"]
+    ids={c["id"] for c in old["cards"]}
+    for i in range(0,len(p["practice"]),48):
+        assert {c["id"] for c in p["practice"][i:i+48]}==ids
+    assert len({c["reply_seed"] for c in p["practice"]})==len(p["practice"])
+    assert p["doses"]=={"70":{"historical_games":12,"offered":70,"paid":58,"missed":12},
+                        "294":{"historical_games":48,"offered":294,"paid":247,"missed":47}}
+    assert [len(p[f"exam{n}"]) for n in study.BOUNDARIES]==[24,32]
+    assert not ids&{c["id"] for n in study.BOUNDARIES for c in p[f"exam{n}"]}
