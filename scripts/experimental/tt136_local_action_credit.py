@@ -103,10 +103,12 @@ def episode(a, cam, rig, limits, ready, card, row):
             if e["kind"] == "legal_return" and e["side"] == -1:
                 open_receive = True
             if e["kind"] == "legal_return" and e["side"] == 1:
-                reward += 1
-                save(True)
+                scored = tt.mpc.audit(a.events, opening_side=1)["learner"]
+                if scored > reward:
+                    reward = scored
+                    save(True)
+                    history.clear()
                 open_receive = False
-                history.clear()
     if open_receive and done:
         save(False)
     if reward != row["score"]["learner"] or not recall.pilot.same_trace(

@@ -180,7 +180,9 @@ def held(a):
     with np.load(FINAL.with_suffix(".npz")) as f:
         if int(f["serial"]) != 393:
             raise ValueError("Expected the full 72-game learner")
-    basic.evaluate(a, FINAL, PLAN, ROOT / "ordinary-after-search.json.gz")
+    output = ROOT / "ordinary-after-search.json.gz"
+    a.resume = a.resume and output.exists()
+    basic.evaluate(a, FINAL, PLAN, output)
 
 
 def report():
