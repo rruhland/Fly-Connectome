@@ -224,6 +224,15 @@ def report(*, direct_only=False):
         assert all(r["memory"]["before"]==r["memory"]["after"]==m for r in p["rows"])
         assert all(r["shot"]==u["shot"] and r["opponent_seed"]==u["opponent_seed"]
                    for r,u in zip(p["rows"],docs["ordinary"]["rows"]))
+        if name in GROUPS and len(p["rows"])==24:
+            output=files[name].with_suffix("").with_suffix(".npz")
+            source=bank_file(name).with_suffix(".npz")
+            if _hash(output)!=p["checkpoint_sha256"]:
+                raise ValueError("Completed exam has a different terminal receipt")
+            with np.load(output) as result, np.load(source) as start:
+                if int(result["serial"])!=int(start["serial"])+24 or not all(
+                        identical(u,v) for u,v in zip(read_bank(result),read_bank(start),strict=True)):
+                    raise ValueError("Examination edited learned content or lost chronological position")
     keys=("ordinary","full",*subset_groups)
     n=min(len(v["rows"]) for v in docs.values()) if len(docs)==len(keys) else 0
     if not n:
