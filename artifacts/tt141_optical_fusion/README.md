@@ -41,6 +41,8 @@ On 11791 the score dropped from 41 to 2. The changed first stroke sent the ball 
 
 Full dense won three points against stock, lost two and tied one. It peaked at 15, versus 41 for stock. All three modes returned the same five first offers. Stock and full dense both made 49 later legal returns from 54 later legal deliveries overall, but the individual replies differed because the earlier strikes differed. The fixed hybrid made 16 of 21 later returns. No optical variant is promoted from this block. The result isolates the limits of a more accurate state estimate as a replacement for the whole existing forward search. It does not rule out using that state as a second check on an already proposed motion, or negate earlier evidence on the separately assigned TT75 streams. Across this block, stock, fixed and full dense used about 157, 177 and 401 CPU seconds respectively. The points differed in duration, and 120 Hz is a simulation exposure clock, not a wall-time control rate. [All stock games](stock.json.gz) · [All fixed games](fixed.json.gz) · [All full-dense games](dense.json.gz) · [Exact matched analysis](whole-report.json)
 
+Independent command-only replay reproduced the exact event, request, and score histories for each mode’s best point. All 53,195 native solver samples passed the original CAD clearance check. The stock peak used 32,015 samples, fixed fusion 8,521 and full dense 12,659. Each replay verified that the rulebook hit came from solver contact on the assigned physical paddle. [Native replay evidence](native-verification.json)
+
 ```sh
 export PYTHONPATH=.:src MUJOCO_GL=egl PYOPENGL_PLATFORM=egl
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 LP_NUM_THREADS=1
