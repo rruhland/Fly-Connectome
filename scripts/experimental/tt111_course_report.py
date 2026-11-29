@@ -145,9 +145,9 @@ def plasticity():
     _write(ROOT / "plasticity.json", ans)
 
 
-def records(source, design):
+def records(source, design, deck="practice"):
     d = _read(source)
-    plan = _read(design)["practice"]
+    plan = _read(design)[deck]
     for i, r in enumerate(d["rows"]):
         sc = r["score"]["learner"]
         if sc <= 67:
@@ -188,8 +188,9 @@ if __name__ == "__main__":
     )
     parser.add_argument("--source", type=Path, default=ROOT / "live.json.gz")
     parser.add_argument("--design", type=Path, default=season.PLAN)
+    parser.add_argument("--deck", choices=("practice", "assessment"), default="practice")
     a = parser.parse_args()
     if a.stage == "records":
-        records(a.source, a.design)
+        records(a.source, a.design, a.deck)
     else:
         {"retention": retention, "survey": survey, "plasticity": plasticity}[a.stage]()
