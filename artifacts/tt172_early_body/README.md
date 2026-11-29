@@ -64,7 +64,7 @@ diagnostic**, not new warning generalization or broad qualification.
 | 15456 / 0 | .51654 | 50 | 12 | .01860 | 0 / 0 |
 | 11667 / 0 | .59495 | 54 | 12 | .03665 | 0 / 0 |
 | 11242 / 8, false warning | .63719 | 794 | 11 | .05466 | 1 / 1 |
-| 6903 / 7, slow initial optical track | .65861 | 698 | 10 | .01511 | 0 / 0 |
+| 6903 / 7, slow initial optical track | .65861 | 698 | 10 | .01492 | 0 / 0 |
 
 Every stock arm exactly reproduced its archived action/native-event prefix.
 Every actual first warning matched the frozen source tick, visual PV, q and
