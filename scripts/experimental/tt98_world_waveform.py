@@ -345,12 +345,12 @@ class WorldPlayer(play.Registered):
         return super().step(tick,eye,x,q,reference,base)
 
 
-def games(mode,feeds,*,root=ROOT,qualification=HELD,actor_class=WorldPlayer,archive_class=Archive):
+def games(mode,feeds,*,root=ROOT,qualification=HELD,actor_class=WorldPlayer,archive_class=Archive,weights_path=MODEL):
     p=_read(GAME_PLAN)
     if any(_hash(Path(f))!=h for f,h in p['sources'].items()) or p['feeds']!=_hash(feeds):raise ValueError('Changed whole-point conditions')
     if mode=='transport':
         held_cases=_read(qualification)
-        if not held_cases['complete'] or held_cases.get('weights',_hash(MODEL))!=_hash(MODEL):
+        if not held_cases['complete'] or held_cases.get('weights',_hash(weights_path))!=_hash(weights_path):
             raise ValueError('Finish the release-disjoint whole-waveform assay')
     build=_read(body.BUILD); m,ready=registration()
     reg=play.Registration(build['rows'][0]['candidate']['mount']['base'],m['mount']['base'],m['mount']['rotation'])
@@ -358,7 +358,8 @@ def games(mode,feeds,*,root=ROOT,qualification=HELD,actor_class=WorldPlayer,arch
     with np.load(MP.BANK) as f:raw=play.LocalField(MP.DeepField(f,'local'),reg)
     rank=play.SEASON.fresh.shot.Coverage(_read(play.SEASON.fresh.RISK)); shots=MP.measured_launches(feeds)
     out=root/f'{mode}.json.gz'; bank=root/f'{mode}.npz'; carry=_read(play.SEASON.CARRY)
-    result=dict(protocol=_hash(GAME_PLAN),match=_hash(qualification) if mode=='transport' else None,params=_hash(MODEL) if mode=='transport' else None,
+    result=dict(protocol=_hash(GAME_PLAN),match=_hash(qualification) if mode=='transport' else None,
+                params=_hash(weights_path) if mode=='transport' else None,
                 mode=mode,cards=p['cards'],cap=p['cap'],
                 mounting=m,ready=ready,rows=[])
     if out.exists():
