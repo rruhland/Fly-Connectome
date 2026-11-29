@@ -59,6 +59,19 @@ def make_plan():
     )
 
 
+def check_carried_releases(previous, cards, *, fresh_practice_draws=False):
+    """Repeated measured training releases can carry new, independent opponent aims."""
+    overlap = {c["id"] for c in previous} & {c["id"] for c in cards}
+    if not overlap:
+        return
+    if not fresh_practice_draws:
+        raise ValueError("Releases overlap carried practice")
+    for stream in ("seed", "reply_seed"):
+        used = {(c["id"], c[stream]) for c in previous}
+        if used.intersection((c["id"], c[stream]) for c in cards):
+            raise ValueError("A revisited practice release repeats an opponent stream")
+
+
 def run(a):
     cards = _read(PLAN)[a.deck][: a.n]
     ready = _read(mpc.BANK.with_suffix(".json"))["ready"]
@@ -98,10 +111,11 @@ def run(a):
             model = mpc.MPC(mpc.BANK, raw, variant="elastic", budget=28)
         if a.carry:
             base = _read(a.carry)
-            if {c["id"] for c in base["cards"][: len(base["rows"])]} & {
-                c["id"] for c in cards
-            }:
-                raise ValueError("Releases overlap carried practice")
+            check_carried_releases(
+                base["cards"][: len(base["rows"])], cards,
+                fresh_practice_draws=a.deck == "practice" and a.mode == "live"
+                and getattr(a, "fresh_practice_draws", False),
+            )
             resume(model, a.carry.with_suffix("").with_suffix(".npz"), base)
         if a.resume:
             # The shared restorer verifies serial against the total number of
