@@ -49,3 +49,26 @@ def test_three_arms_share_same_739_recent_actual_movements():
         assert all(study.factor.identical(x, y) for x, y in zip(rows[29:], banks["ordinary"][29:], strict=True))
     initial = study._read(study.ROOT/"ordinary-initial.json")["rows"][0]["memory"]["after"]
     assert study._read(study.AUDIT)["rows"][25]["after_digest"] == initial
+
+
+def test_independent_recall_results_include_all_actual_games():
+    d = study._read(study.ROOT/"results.json")
+    assert d["protocol"] == study._hash(study.PLAN)
+    assert [(d["groups"][k]["own"], d["groups"][k]["opponent"]) for k in study.ARMS] == [
+        (100,108), (29,37), (41,49)
+    ]
+    for k in study.ARMS:
+        path = study.ROOT/f"{k}.json.gz"
+        assert d["native_sha256"][k] == study._hash(path)
+        r = study._read(path)
+        assert r["checkpoint_sha256"] == study._hash(study.factor.weights(path))
+        assert len(r["rows"]) == 8
+        assert all(g["episode_recall"]["active_slots"] == 768 for g in r["rows"])
+    a,b,c = (d["comparisons"][x] for x in ("ordinary->practice","ordinary->older","older->practice"))
+    for g, delta in [(a,-71),(b,-59)]:
+        assert [g["delta"][x] for x in ("sum","better","worse")] == [delta,1,7]
+        assert g["matched"]["outcomes"] == {"1_to_1":12,"1_to_0":1}
+    a,b,c = (g["games"][0] for g in (a,b,c))
+    assert [g["first_changed"] for g in (a,b,c)] == [84,84,172]
+    assert [g["before_change_paid"] for g in (a,b,c)] == [0,0,1]
+    assert a["signed_after"][2] == b["signed_after"][2] != a["signed_before"][2]
