@@ -110,7 +110,15 @@ def report():
                                    lost_paid=int(old[0] and not new[0]),
                                    both_paid=int(old[0] and new[0]),
                                    neither_paid=int(not old[0] and not new[0])))
-        groups[release] = dict(counts=counts, paired=paired)
+        first = [arms["before"]["placements"]["delivered"] for arms in rows]
+        offered = sum(bool(items and items[0].get("near_bounce")) for items in first)
+        groups[release] = dict(
+            counts=counts, paired=paired, physically_offered=offered,
+            changed_issued_tape_vs_before={
+                k:sum(arms[k]["actions"] != arms["before"]["actions"] for arms in rows)
+                for k in rows[0] if k != "before"
+            },
+        )
     _write(ROOT / "results.json", dict(tapes=_hash(TAPES), groups=groups))
 
 
