@@ -1,0 +1,7 @@
+# Can actual game performance select a better starting motor memory?
+
+The SO-101 keeps learning from legal returns throughout each game. Its rolling memory fits 768 movement fragments, so useful older movements can be displaced. This experiment asks whether complete games can tell the arm which starting memory to keep. The assessment uses 96 new launches beginning with game 37 of the continuing course. [Assigned releases and selection rule](protocol.json) · [Starting motor memory](../tt111_fresh_continuation/live-36.npz)
+
+Within each pair of launches, chance assigns one game to each of two saved memories. All newly rewarded movements also enter a shared rolling memory. Every 24 games the challenger must win at least seven of 12 pairs and average a gain of at least 0.07 in log(1 + arm returns) to replace the incumbent. The next challenger comes from the shared memory. The arm stays on the same court, and the opponent makes the same per-reception random draws as in the ordinary course. Only the past game scores select between memories.
+
+Two comparisons use matched launches. One learner carries all its paid movements into each next game in chronological order. A second starts each of the first 24 games with exactly the same initial memory while still learning during the point. Selecting a memory by performance is related to population-based training. Both performance and training experience here come from the arm's single chronological stream. [Population Based Training of Neural Networks](https://arxiv.org/abs/1711.09846)

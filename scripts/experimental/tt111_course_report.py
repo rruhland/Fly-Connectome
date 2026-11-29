@@ -91,9 +91,63 @@ def survey():
     )
 
 
-def records():
-    d = _read(ROOT / "live.json.gz")
-    plan = _read(season.PLAN)["practice"]
+def paired_delta(values):
+    values = np.asarray(values)
+    sample = np.random.default_rng(669116).choice(values, (10000, len(values))).mean(1)
+    return dict(
+        sum=int(values.sum()),
+        mean=float(values.mean()),
+        mean_interval=np.quantile(sample, [0.025, 0.975]).tolist(),
+        better=int(sum(values > 0)),
+        worse=int(sum(values < 0)),
+        ties=int(sum(values == 0)),
+    )
+
+
+def plasticity():
+    paths = {
+        name: ROOT / (name + ".json.gz")
+        for name in ("before", "after", "before-live", "live")
+    }
+    ans = compare(paths, 24)
+    cards = _read(season.PLAN)["practice"][:24]
+    if len({c["id"] for c in cards}) != 24:
+        raise ValueError("Need unique release pairs for the interval")
+    groups = {}
+    for name, path in paths.items():
+        d = _read(path)
+        if d["cards"][:24] != cards:
+            raise ValueError("Changed schedule")
+        groups[name] = d["rows"][:24]
+        ans["groups"][name].update(summarize(cards, groups[name]))
+    scores = {
+        k: np.array([row["score"]["learner"] for row in rows])
+        for k, rows in groups.items()
+    }
+    interaction = (scores["live"] - scores["after"]) - (
+        scores["before-live"] - scores["before"]
+    )
+    ans.update(
+        interaction_post_minus_pre_online_gain=paired_delta(interaction),
+        matched={
+            key: matched_subset(groups[a], groups[b])
+            for key, a, b in [
+                ("pre_online", "before", "before-live"),
+                ("post_online", "after", "live"),
+                ("practice_given_active", "before-live", "live"),
+            ]
+        },
+        releases=[
+            dict(id=c["id"], scores={k: int(v[i]) for k, v in scores.items()})
+            for i, c in enumerate(cards)
+        ],
+    )
+    _write(ROOT / "plasticity.json", ans)
+
+
+def records(source, design):
+    d = _read(source)
+    plan = _read(design)["practice"]
     for i, r in enumerate(d["rows"]):
         sc = r["score"]["learner"]
         if sc <= 67:
@@ -101,7 +155,7 @@ def records():
         card = d["cards"][i]
         if card != plan[i]:
             raise ValueError("Unassigned release")
-        out = ROOT / f"game-{i + 1:03}-{sc}.json"
+        out = source.parent / f"{source.name.split('.')[0]}-game-{i + 1:03}-{sc}.json"
         if out.exists():
             verified = _read(out)
             if (
@@ -112,7 +166,7 @@ def records():
             raise ValueError("Existing replay refers to a different point")
         validate(card, r)
         # The live course can atomically advance during replay.
-        issue = ROOT / (out.stem + "-source.json.gz")
+        issue = out.with_name(out.stem + "-source.json.gz")
         _write(
             issue,
             dict(
@@ -121,7 +175,7 @@ def records():
                 rows=[r],
                 source_index=i,
                 initial=r["memory"]["before"],
-                assignment=_hash(season.PLAN),
+                assignment=_hash(design),
             ),
         )
         witness(issue, card["id"], out, False, 0)
@@ -129,6 +183,13 @@ def records():
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("retention", "survey", "records"))
+    parser.add_argument(
+        "stage", choices=("retention", "survey", "records", "plasticity")
+    )
+    parser.add_argument("--source", type=Path, default=ROOT / "live.json.gz")
+    parser.add_argument("--design", type=Path, default=season.PLAN)
     a = parser.parse_args()
-    {"retention": retention, "survey": survey, "records": records}[a.stage]()
+    if a.stage == "records":
+        records(a.source, a.design)
+    else:
+        {"retention": retention, "survey": survey, "plasticity": plasticity}[a.stage]()
