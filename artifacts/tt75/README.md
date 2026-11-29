@@ -60,3 +60,7 @@ The environment vanished after30completed games. A restored-environment109-comma
 The separate learned contact study (`contact-learning/public60.json`) uses only cached public RGB positions from133 observed bounces/10releases (80incoming,53outgoing). In five train6/calibration2/test2 release partitions, continuous-force forecasts reduced held vertical position error5.897→5.292mm versus a learned instantaneous reversal; minimum-frame error4.946→3.789mm. Nominal90% bands covered89.60%. It used0new control ticks and1.26CPU seconds. This motivates a causal learned contact filter, not a deployment claim.
 
 The prepared original `tt75_online_play.py` and `tt75_causal_return.py` experiments were not executed. The full cohort rejected the original joint observer; subsequent work targets learned finite contact instead.
+
+## Continuous-contact filter, coarse training
+
+The first causal ensemble filter uses learned normal-force dynamics and RGB-derived tangential impulses. It receives only current/past optical centers, with an ensemble Kalman update. Its six replayed action tapes remained physically exact. Recognition rose from3/6 to4/6, but the motivating15541 instantaneous vertical-velocity error worsened0.183→0.798m/s while reporting sigma0.129m/s. That overconfidence rejects this coarse-trained model for controller promotion. The120Hz public point tape is now retained for every replay; native values remain evaluator-only. The next test collects appropriate high-rate optical practice before learning the same force family again.
