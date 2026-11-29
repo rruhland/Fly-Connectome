@@ -8,3 +8,14 @@ The earlier teacher improved frozen transfer from a relatively weak motor bank. 
 | Expanded search | 568 | 4 | 10 | 20 | 24 |
 
 The extra search ran in 227 windows across 86 games, using 31,780 first-stage candidates. It issued a different plan in 38 windows across 28 games. Its measured search time was 160.88 CPU seconds, included in the full training loop. The two courses saw different later balls when previously returned shots diverged. Fewer total returns with a slightly higher median during training leave open whether ordinary control can use the acquired movements more effectively afterward. Two preassigned 24-release frozen examinations remove all extra search. [Acquisition costs and matching](training.json) · [Final teacher checkpoint](teacher.npz)
+
+## After removing the search teacher
+
+Each of the two assessment decks had 24 distinct training-disjoint releases. The decks were also disjoint from one another. Both motor banks froze throughout each examination and used ordinary search.
+
+| Held deck | Ordinary own / opponent | Teacher own / opponent | Median ordinary → teacher | Reached 15 ordinary → teacher |
+|---|---:|---:|---:|---:|
+| Earlier course exam | 93 / 116 | 128 / 151 | 3 → 5 | 0 → 1 |
+| Separate transfer exam | 170 / 194 | 177 / 201 | 4.5 → 4.5 | 4 → 4 |
+
+The larger gain was +35, with eleven games longer and seven shorter. The interval for the mean paired gain was −0.67 to +3.63 per game. Two shared previously missed balls were returned by the taught bank and one shared ball was lost. The second deck yielded +7 with nine longer, nine shorter, and identical outcomes on the 25 matched incoming balls. The gain in the earlier 72-game teaching experiment did not replicate at the same magnitude. More search sometimes teaches a reusable movement, but its value depends on the starting bank and the opponent stream. [Both assigned examinations](results.json) · [Earlier larger improvement](../tt130_search_transfer/README.md)

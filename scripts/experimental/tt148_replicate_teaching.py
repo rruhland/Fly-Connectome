@@ -212,10 +212,26 @@ def report():
     _write(ROOT / "results.json", result)
 
 
+def verify_exam():
+    from .tt143_matched_rescue import verify
+
+    summary = _read(ROOT / "results.json")
+    for k, p in EXAMS.items():
+        counts = summary[k]["shared_offers"]["outcomes"]
+        if counts.get("0_to_1", 0) + counts.get("1_to_0", 0):
+            verify(
+                dict(ordinary=p, teacher=ROOT / (k + ".json.gz")),
+                _read(PLAN)[k],
+                counts,
+                ROOT,
+                k + "-shared",
+            )
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument(
-        "stage", choices=("plan", "parity", "train", "cost", *EXAMS, "report")
+        "stage", choices=("plan", "parity", "train", "cost", *EXAMS, "report", "verify")
     )
     p.add_argument("--feeds", type=Path, default=Path("/tmp/tt25-rallies.json"))
     p.add_argument("--resume", action="store_true")
@@ -227,6 +243,8 @@ if __name__ == "__main__":
         parity(a)
     elif a.stage == "train":
         train(a)
+    elif a.stage == "verify":
+        verify_exam()
     elif a.stage == "cost":
         training_cost()
     elif a.stage == "report":
