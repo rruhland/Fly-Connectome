@@ -122,7 +122,7 @@ class Player(ContinuePlayer):
     def __init__(self, *args, mode, earlier, continued, **kwargs):
         super().__init__(*args, **kwargs)
         self.risks, _ = initial()
-        self.budget = Budget(mode)
+        self.credit_budget = Budget(mode)
         for r in earlier:
             for key, paid in m.experiences(r):
                 self.risks.add(key, paid)
@@ -130,7 +130,7 @@ class Player(ContinuePlayer):
             kept = 0
             for key, paid in m.experiences(r):
                 if paid:
-                    kept += self.budget.take(support(self.risks, key)[2])
+                    kept += self.credit_budget.take(support(self.risks, key)[2])
                 self.risks.add(key, paid)
             if kept != r["planner"].get("accepted_paid", 0):
                 raise ValueError("Credit state reconstructed differently")
@@ -140,7 +140,7 @@ class Player(ContinuePlayer):
             key = m.observation(self.notes[self.last_note :])
             self.last_note = len(self.notes)
             evidence = support(self.risks, key)[2]
-            keep = self.budget.take(evidence)
+            keep = self.credit_budget.take(evidence)
             self.risks.add(key, True)
             self.diag["observed_paid"] += 1
             if keep:

@@ -20,3 +20,16 @@ def test_both_schedules_spend_exactly_one_retention_per_four_payments():
         assert all(sum(b) == 1 for b in used)
         if mode == "evidence":
             assert [row.index(True) for row in used] == [3, 0, 1]
+
+
+def test_motor_search_budget_remains_the_native_candidate_count(monkeypatch):
+    from types import SimpleNamespace
+
+    def init(actor, **kwargs):
+        actor.budget = 28
+        actor.priors = SimpleNamespace(keep=lambda archive, tag: 0)
+
+    monkeypatch.setattr(model.ContinuePlayer, "__init__", init)
+    actor = model.Player(mode="evidence", earlier=[], continued=[])
+    assert actor.budget == 28
+    assert isinstance(actor.credit_budget, model.Budget)
