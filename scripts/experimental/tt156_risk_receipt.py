@@ -52,20 +52,66 @@ def compact():
         if b is not None:
             t.proof(b,c)
             if t.compare(a,b)!=r['match']:raise ValueError('Failed exact same-offer verification')
-        early=[]; q=r['probe']
+        early=[]; q=r['probe']; physical=None
         if q is not None and q['issued']:
             fork=q['issued'][0]['tick']; m=r['match']
             target=a['placements']['delivered'][m['leg']] if m.get('leg') is not None else {}
             at=target.get('near_contact')
             early=[z for z in q['issued'] if at is None or z['tick']*t.MP.DT<at['time']]
+            if m.get('matched'):
+                physical={}
+                for name,arm in (('active',a),('stock',b)):
+                    offer=arm['placements']['delivered'][m['leg']]
+                    ne=offer['near_contact']
+                    physical[name]=dict(touched=ne is not None,paid=offer['near_landed'],
+                        seconds_from_actual_command_to_contact=None if ne is None else ne['time']-fork*t.MP.DT,
+                        received_plane=offer['receive_line'],last_event=arm['events'][-1]['kind'],
+                        terminal_reason=arm['events'][-1].get('reason'))
         rows.append(dict(id=c['id'],active=a['score']['learner'],stock=None if b is None else b['score']['learner'],
                          chosen=None if q is None else q['option'],high_cues=sum(v['risk']>=t.THRESHOLD for v in r['cues']),
-                         actual_early_commands=len(early),first_match=r['match']))
+                         actual_early_commands=len(early),first_match=r['match'], physical_at_fork=physical))
     _write(t.ROOT/'summary.json',dict(protocol=_hash(t.PLAN),tape=_hash(t.OUT),snapshot=summary,comparisons=rows,
             complete_initial=d['complete_initial'],complete_full=d['complete']))
     print(summary,flush=True)
 
 
+def replay():
+    from .tt19_view_full_game import digest_json
+    from .tt29_endurance import audit
+    from .tt37_opponent_audit import CourtClearance, guarded, verify_clearance, contact_observer
+    from .tt54_training_speedups import enabled
+
+    d=_read(t.OUT); p=_read(t.PLAN); ready=_read(t.MP.BANK.with_suffix('.json'))['ready']; results=[]
+    if not d['complete_initial']:
+        raise ValueError('Finish the actual initial assessment before physical replay')
+    with enabled(cameras=False),t.MP.centered(ready):
+        a=t.MP.arena(width=64,height=48); cad=t.MP.arena(width=64,height=48,detail='cad')
+        clearance=CourtClearance(cad.model,articulated=True)
+        try:
+            for c,r in zip(p['cards'][:len(d['rows'])],d['rows'],strict=True):
+                m=r['match']; b=r['control']
+                if not (m and b is not None and m.get('matched') and m.get('precontact')):continue
+                if not (m['rescue'] or (r['active']['events'][-1].get('reason')!=b['events'][-1].get('reason') and
+                                      r['active']['events'][-1].get('reason')=='fixture_contact')):continue
+                for mode in ('active','control'):
+                    row=r[mode]; a.launch(row['shot'],card=c);a.partner.reset(seed=c['seed']);guarded(a,clearance)
+                    contacts=[]
+                    with contact_observer(a,contacts):
+                        for x in row['actions']:a.exchange(x,t.MP.FAR_COMMAND)
+                    keys=('events','placements','score')
+                    now=dict(events=a.events,placements=a.point_placements(),score=audit(a.events,opening_side=1))
+                    h=dict((k,digest_json(now[k])) for k in keys)
+                    if any(h[k]!=digest_json(row[k]) for k in keys):raise ValueError('Issued physical replay diverged')
+                    verify_clearance(a)
+                    checks=a.clearance_result()
+                    results.append(dict(id=c['id'],mode=mode,physical_check=checks,events_sha256=h,
+                                        contacts=len(contacts),terminal_reason=a.events[-1].get('reason')))
+                    print('TT156 exact replay',c['id'],mode,checks,flush=True)
+        finally:
+            cad.close();a.close()
+    _write(t.ROOT/'native-replay.json',dict(source=_hash(t.OUT),scope='Matched new legal rescues and changed-to-fixture terminal cases. Geometry reports actual body penetration independent of ball touching a fixture.',rows=results))
+
+
 if __name__=='__main__':
-    p=ArgumentParser(description=__doc__);p.add_argument('stage',choices=('original','compact'))
-    original_gate() if p.parse_args().stage=='original' else compact()
+    p=ArgumentParser(description=__doc__);p.add_argument('stage',choices=('original','compact','replay'))
+    {'original':original_gate,'compact':compact,'replay':replay}[p.parse_args().stage]()
