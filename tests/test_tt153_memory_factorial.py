@@ -63,3 +63,22 @@ def test_fresh_gate_keeps_matched_incoming_outcomes_separate():
     assert [(r[k]['own'],r[k]['opponent']) for k in ('before','after')]==[(112,136),(182,206)]
     assert r['matched']['outcomes']=={'1_to_1':73,'0_to_0':12}
     assert r['literal_rescue_games']==r['literal_loss_games']==0
+
+
+def test_fresh_factorial_includes_every_assigned_game_and_no_direct_rescues():
+    out=fresh._read(factorial.ROOT/'fresh-factorial.json')
+    assert out['gate']==fresh._hash(fresh.GATE)
+    assert [x['id'] for x in out['counts']]==[c['id'] for c in fresh._read(fresh.PLAN)['practice']]
+    for path, delta, longer, shorter in [('before->after',70,10,1),('before->add-only',34,9,1),
+                                       ('before->evict-only',2,4,3),('evict-only->after',68,8,1),('add-only->after',36,5,3)]:
+        contrast=out['comparisons'][path]
+        d=contrast['delta']
+        assert (d['sum'],d['better'],d['worse'])==(delta,longer,shorter)
+        assert contrast['literal_rescue_games']==contrast['literal_loss_games']==0
+    assert out['interaction']['sum']==34
+    assert out['interaction']['mean_interval'][0]<0<out['interaction']['mean_interval'][1]
+    for name,(path,bank) in fresh.conditions().items():
+        assert out['control_sha256'][name]==fresh._hash(path)
+        receipt=fresh._read(path)
+        assert receipt['checkpoint_sha256']==fresh._hash(factorial.weights(path))
+        assert receipt['rows'][-1]['memory']['after']==fresh._read(bank)['rows'][-1]['memory']['after']

@@ -1,4 +1,4 @@
-# What changed the 17-return point into the 72-return point?
+# What did one seven-return practice point change?
 
 Deleting the oldest 29 motor fragments was enough to reach **67** on the selected 9884 point. Appending only the 29 newly earned fragments reached **25**, and doing both reached the previously verified **72**. The 29 new rows really did come from one preceding seven-return point on 3786. On this release, however, eviction caused most of the gain and the first changed motor command. [Frozen exact checkpoint factorization](protocol.json)
 
@@ -21,6 +21,21 @@ Independent unmodified native replays confirmed one launch, exact continuous TT3
 
 This case shows how retaining or removing memory can change which movement is ultimately selected even when the chosen movement is old. It does not demonstrate a direct physical rescue of a shared previously unreturnable ball. A conditional extension on the first 24 fresh TT152 cards was sealed separately before reading their completed contrasts. It starts only if the full post-3786 bank earns more own returns in total and extends strictly more games than it shortens. The gate passed at 112/136 versus 182/206 own/TT37 returns, with ten longer, one shorter, and thirteen tied games. Exact shared incoming balls yielded 73 paid in both and 12 missed in both, with no exact rescues or losses. Neither original TT152 control is rerun. [Fresh extension protocol](fresh-protocol.json) · [Gate receipt](fresh-gate.json)
 
+## The selected record and the fresh games disagree about eviction
+
+Across the 24 independently assigned starts, appending the new fragments with no deletion added **34** arm returns. Deleting alone added **2**. Adding the new fragments after eviction added **68**. The new paid content therefore matters in its own right on this fixed fresh deck, even though deleting old rows explained most of the exceptional 9884 record. This establishes a causal effect of the newly paid bank entries, not that the controller issued those exact trajectories unchanged. [All 24 paired results and intervals](fresh-factorial.json)
+
+| Frozen membership | Own / TT37 legal returns | Longer / shorter / tied vs. before | Actual controls | CPU seconds total / ms per control |
+|---|---:|---:|---:|---:|
+| Before the practice point | 112 / 136 | — | 13,137 | 319.59 / 24.33 |
+| Append only | 146 / 170 | 9 / 1 / 14 | 16,313 | 406.23 / 24.90 |
+| Evict only | 114 / 137 | 4 / 3 / 17 | 13,319 | 319.17 / 23.96 |
+| Normal append and eviction | 182 / 206 | 10 / 1 / 13 | 19,788 | 488.76 / 24.70 |
+
+The paired bootstrap interval for the mean effect across releases was +0.375 to +2.667 own returns with addition alone, and −1.667 to +1.750 with deletion alone. The difference of differences was +34 returns in total, but its mean interval spans zero (−0.792 to +4.667). The interaction varied with the release. On 4247, addition alone reproduced the full 2→11 improvement. On 8314, eviction alone reproduced 4→11. On 13176, neither component alone improved on seven, but together they produced 37. These cases illustrate interactions after the fact, not additional tests or routes the live actor can identify by release. None of the five frozen contrasts flipped the result of an exactly matching incoming ball. Whole-point gains therefore do not establish rescue of the same previously missed trajectories. [Append-only native course](fresh-add-only.json.gz) · [Eviction-only native course](fresh-evict-only.json.gz)
+
+The only acquisition for the tested addition was the original real seven-return (7 own / 8 TT37) practice point with 772 controls, 12.86 seconds of simulated play, and 19.57 CPU seconds. The independently assigned fresh comparisons are based on 48 new scored points and the 48 existing TT152 controls. The two new record-point games, their independent CAD replays, and the partial ancestry diagnostics are separate.
+
 ## Reproduce
 
 ```sh
@@ -34,4 +49,7 @@ python -m scripts.experimental.tt153_memory_trace before after evict-only
 python -m scripts.experimental.tt153_memory_factorial verify
 python -m scripts.experimental.tt153_fresh_factorial seal
 python -m scripts.experimental.tt153_fresh_factorial gate
+python -m scripts.experimental.tt153_fresh_factorial add-only
+python -m scripts.experimental.tt153_fresh_factorial evict-only
+python -m scripts.experimental.tt153_fresh_factorial report
 ```
