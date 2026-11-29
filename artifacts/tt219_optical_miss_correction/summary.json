@@ -1,0 +1,105 @@
+{
+  "protocol_sha256": "36379d2bc061e4eee14f648e23df48c3fa44e63b47d345dd43ccfde240fcefaa",
+  "trials_sha256": "8614a0311b6e8953142e71336ba5dec60b82454921d451dfc3c0bc005b9837b8",
+  "camera_anchor_sha256": "9f20940686db4aa7ea7e375cd7efc2884b7a16e2d7e34be565123900a235c701",
+  "shared": {
+    "attempts": 13,
+    "rgb_supported": 8,
+    "paid": 0,
+    "powered_answers": 0,
+    "controls": 1047,
+    "RGB_exposures": 521,
+    "cad_samples": 8337,
+    "penetrations": 0,
+    "process_cpu_s": 19.877799862
+  },
+  "methods": {
+    "optical-direction": {
+      "attempts": 29,
+      "rgb_supported": 20,
+      "paid": 5,
+      "powered_answers": 5,
+      "controls": 2483,
+      "RGB_exposures": 1237,
+      "cad_samples": 19776,
+      "penetrations": 0,
+      "process_cpu_s": 48.63072069900001
+    },
+    "direction-blind": {
+      "attempts": 29,
+      "rgb_supported": 21,
+      "paid": 0,
+      "powered_answers": 0,
+      "controls": 2331,
+      "RGB_exposures": 1159,
+      "cad_samples": 18568,
+      "penetrations": 0,
+      "process_cpu_s": 44.85139583300001
+    }
+  },
+  "unique_actual": {
+    "attempts": 45,
+    "rgb_supported": 33,
+    "paid": 5,
+    "powered_answers": 5,
+    "controls": 3767,
+    "RGB_exposures": 1875,
+    "cad_samples": 30007,
+    "penetrations": 0,
+    "process_cpu_s": 73.60431667000002
+  },
+  "completed_run_wall_s": 184.57907783499832,
+  "anchor_exact_added_wall": {
+    "verification_frames": 41,
+    "verification_controls": 82
+  },
+  "success_indices": [
+    13,
+    21,
+    24,
+    26,
+    28
+  ],
+  "directed_positive_probe_indices": [
+    13,
+    21
+  ],
+  "success_contact": {
+    "radius_m_min_max": [
+      0.07214256183237683,
+      0.07221614016302698
+    ],
+    "contact_xyz_span_m": [
+      0.0001270185904717479,
+      3.645008972052999e-05,
+      7.493683689618891e-05
+    ],
+    "blade_center_xyz_span_m": [
+      0.003836172555909577,
+      3.528423112575396e-05,
+      5.288281806048456e-05
+    ],
+    "normalized_action_separation_min_max": [
+      0.3718308496119959,
+      0.7762687588906957
+    ],
+    "same_solver_impact": true,
+    "max_abs_alignment": 8.280678955885565e-17,
+    "native_net_constraints": [
+      4,
+      5,
+      4,
+      4,
+      3
+    ],
+    "RGB_net_plane_z_range_m": [
+      0.9629958100576602,
+      0.9670603412573513
+    ]
+  },
+  "new_complete_games": 0,
+  "action_separation_gate": true,
+  "interior_gate": false,
+  "transfer": false,
+  "decision": "Distinct issued trajectories solved the fixed practice problem, but all winners occupied one non-interior submillimeter achieved contact with repeated net cord. The caller rules out transfer of a purely tiny neighborhood. No ordinary memory or held game changed."
+}
