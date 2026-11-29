@@ -33,6 +33,27 @@ def test_phase_readout_counts_measured_not_desired_pose():
     assert receiver.attainment({"preparation":prep})[0]["sustained"]==5
 
 
+def test_folding_changes_real_reference_only_after_public_inbound_confirmation(monkeypatch):
+    x,q,_,ref=example()
+    monkeypatch.setattr(receiver.tt.mount.Registered,"step",lambda obj,t,e,x,q,r,b:b.copy())
+    a=receiver.Receiver.__new__(receiver.Receiver)
+    a.preparation="folded"
+    a.q0=a.last_x=None
+    a.in_leg=False
+    a.can_start=True
+    a.prep=[]
+    a.best="old lease"
+    initial=np.array([.1,.4,1.1,.1,3.6,.4])
+    np.testing.assert_array_equal(a.step(20,None,initial,q,ref,ref),ref)
+    inbound=initial.copy()
+    inbound[4]=-3.6
+    goal=a.step(25,None,inbound,q,ref,ref)
+    assert goal[2]==receiver.FOLD and a.prep_clock==25 and a.best is None
+    assert a.prep[-1]["q"][2]==q[2]
+    assert a.in_leg
+    assert a.step(44,None,x,q,ref,ref)[2]>receiver.FOLD
+
+
 def test_switch_needs_fresh_rescue_without_routine_loss():
     rows=[]
     for i in range(12):

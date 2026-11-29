@@ -218,7 +218,15 @@ class Receiver(tt.mount.Registered):
                 # region. The strike plan must be generated anew from attained q.
                 relax=float(np.clip((-.64-u[1])/.35,0.,1.))
                 base[2] = (1.-relax)*min(FOLD,base[2]) + relax*base[2]
-        return super().step(tick,eye,x,q,ref,base)
+        desired=super().step(tick,eye,x,q,ref,base)
+        if (self.preparation == "folded" and self.in_leg and self.last_x is not None
+                and -.49 < self.last_x[1] < EARLY):
+            # The common temporal readout can adjust a raw target by .16
+            # radians. Keep the chosen elbow approach intact before the
+            # first opportunity for a new independent strike plan.
+            desired=desired.copy()
+            desired[2]=min(FOLD,desired[2])
+        return desired
 
 
 def motion_windows(samples, start, controls, refs, stop, release, leg, stride, hi, lo):
