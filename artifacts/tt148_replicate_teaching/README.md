@@ -19,3 +19,5 @@ Each of the two assessment decks had 24 distinct training-disjoint releases. The
 | Separate transfer exam | 170 / 194 | 177 / 201 | 4.5 → 4.5 | 4 → 4 |
 
 The larger gain was +35, with eleven games longer and seven shorter. The interval for the mean paired gain was −0.67 to +3.63 per game. Two shared previously missed balls were returned by the taught bank and one shared ball was lost. The second deck yielded +7 with nine longer, nine shorter, and identical outcomes on the 25 matched incoming balls. The gain in the earlier 72-game teaching experiment did not replicate at the same magnitude. More search sometimes teaches a reusable movement, but its value depends on the starting bank and the opponent stream. [Both assigned examinations](results.json) · [Earlier larger improvement](../tt130_search_transfer/README.md)
+
+Fresh dynamics replay verified the three opposite outcomes on the earlier exam. The trained bank turned the exact opening misses on 13250 and 7776 into 12- and two-return games. On 8866 it dropped a six-return game to zero. The six full tapes had one launch apiece and zero CAD penetrations. [Independent replays](old_exam-shared-rescues.json)
