@@ -45,6 +45,38 @@ qualification. The protocol requires at least two same-arrival feedback
 rescues before unlocking the preassigned independent first draws.
 [Frozen sources, order, and draws](protocol.json)
 
+## Primary result
+
+The four hard openings were all scoreless in the shared initial
+points. The routine control reached all five. The subsequent first
+balls matched physically in every policy pair.
+
+| Policy | First arrivals paid | Points reaching two | Points reaching five | Total own paid returns |
+|---|---:|---:|---:|---:|
+| Stock | 3/15 | 3 | 3 | 15 |
+| Outcome-blind schedule | 5/15 | 5 | 5 | 25 |
+| Feedback selector | 4/15 | 4 | 3 | 18 |
+
+The only acquired opening was 3431. The schedule paid on the second
+and fourth exposures, including the common observation, and reached
+five both times. Feedback chose the season-book option after three
+misses, paid on exposure four, and reached three. Stock never paid.
+The other three original misses, including 7776, stayed scoreless for
+all arms. All three book options physically changed the 7776 commands
+and contacted the ball at the rim. None made a legal landing.
+
+Both failed and successful 3431 alternatives contacted within 75–76 mm
+of blade center. The first successful candidate changed the outgoing
+vertical velocity from −0.887 to +2.932 m/s. This was a better
+departure from the same thin contact region, not a more centered reach.
+An exact independent full-CAD replay reproduced all five learner
+returns, five opponent returns and 4,088 solver samples with zero
+penetrations. Five was the cap, not a natural end or an endurance claim.
+
+The feedback selector did not beat equal outcome-blind exploration,
+and one recovered release did not meet the primary transfer gate.
+[All 50 actual points, commands, and referee events](practice.json.gz) · [First through fifth return and contact accounting](summary.json) · [Independent CAD witness](3431-cad.json) · [Bank immediately before the first successful probe](checkpoints/03-schedule.npz)
+
 ```sh
 export PYTHONPATH=.:src MUJOCO_GL=egl PYOPENGL_PLATFORM=egl
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 LP_NUM_THREADS=1
@@ -52,5 +84,8 @@ python -m scripts.experimental.tt135_paid_exploration seal
 python -m scripts.experimental.tt135_paid_exploration practice
 python -m scripts.experimental.tt135_paid_exploration redraw
 python -m scripts.experimental.tt135_exploration_report
+python -m scripts.experimental.tt135_retain_probe seal
+python -m scripts.experimental.tt135_retain_probe audit
+python -m scripts.experimental.tt135_retain_probe run
 python -m pytest -q tests/test_tt135_paid_exploration.py
 ```
