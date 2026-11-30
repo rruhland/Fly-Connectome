@@ -108,7 +108,7 @@ class RegisteredRally:
     def __init__(self,box,book):
         a,cam,rig,lim,ready,raw,actor,_=box
         self.tap=Tap(cam,rig);self.frame=lesson.FullPose(a);self.stride,self.lo,self.hi=lim
-        self.model=actor.step;self.d=book;self.expected=np.asarray(book['ledger']['ready']);self.cues=None;self.prep=None
+        self.model=actor.step;self.d=book;self.expected=np.asarray(ready);self.cues=None;self.prep=None
         self.prev=None;self.bind=None;self.future=None;self.sequence=[];self.cpu=0.;self.goals=0
 
     def sensed(self,tick,p,view):
