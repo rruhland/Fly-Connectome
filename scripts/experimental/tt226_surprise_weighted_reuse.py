@@ -140,6 +140,15 @@ def report():
         ROOT / "results.json",
         dict(
             groups=groups,
+            selection={
+                label: dict(
+                    changed=sum(r["planner"].get("changed_slate", 0) for r in rows),
+                    retrieved=sum(r["planner"].get("reuse_queries", 0) for r in rows),
+                    credited=len(base.examples(rows)),
+                    paid=sum(x["paid"] for x in base.examples(rows)),
+                )
+                for label, rows in (("fixed", original), ("surprise", changed))
+            },
             half_totals=blocks,
             paired=base.course.campaign.compare(cards, original, changed),
             coverage={

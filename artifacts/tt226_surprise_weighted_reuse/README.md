@@ -1,0 +1,7 @@
+# Does discounting familiar successes improve online movement credit?
+
+After the same 72-game motor and outcome checkpoint, weighting motor feedback by its surprise reduced performance on the next 24 complete games. The tested learner scored **130 arm / 153 opponent returns**, versus **204 / 227** for the existing update. Its two halves scored 65 and 65, versus 114 and 90. Median fell from seven to 3.5 and games reaching fifteen fell from four to two. Both learners used the same starting state, candidate budget and individual assignments. Five games grew, thirteen shortened and six tied. [Protocol](protocol.json) · [Paired results](results.json) · [Attained motor memory](live.npz) · [Attained outcome memory](final-reuse.json)
+
+Frequent successes had little weight under the new rule. The existing learner reordered candidate movements on 161 of 943 lookups. The surprise-weighted learner did so on only three of 632. They recorded 84 and 44 new reuse outcomes respectively. Their different actions affected which balls and learning opportunities they subsequently encountered.
+
+On the same physical opening of release 10770, standard credit led to ten arm returns and eleven opponent returns. The surprise-weighted arm missed immediately. Independent whole-point replays verified 9,671 CAD samples with no penetration. We closed this weighting rule and retained the original learner for its previously scheduled course. [Standard replay](opening-fixed.json) · [Surprise-weighted replay](opening-surprise.json)

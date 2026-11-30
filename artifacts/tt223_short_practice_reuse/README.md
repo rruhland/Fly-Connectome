@@ -1,0 +1,7 @@
+# Do a short-rally curriculum and memory for movement outcomes work together?
+
+Both arms started from the same motor bank after 294 actual short-practice receives. During the next 32 full points, recording and consulting the outcome of previously reused movements produced **225 arm / 255 opponent** returns, compared with **242 / 272** for ordinary motor updating. Both had a median of 5.5 and eight games reaching fifteen. The best points reached 21 and 31 respectively. Six complete games lengthened, nine shortened and seventeen tied when reuse feedback was enabled. [Full results and paired comparisons](results.json) · [Assignments](protocol.json)
+
+On 16 held games with the attained learners frozen, the reuse-trained arm scored **111 / 127**, against **158 / 174** after ordinary motor updating. The median fell from nine to five. Five releases lengthened, nine shortened and two tied. The paired mean difference was −2.94 arm returns per game, bootstrap interval −8.63 to +2.63. No physically identical held incoming delivery switched payment. Earlier changes in successful strikes could change what the opponent actually sent back.
+
+The two promising changes did not combine into a stronger learner on this course. The additional 64 full practice games use the short-trained arm with ordinary updates. [Continuing ordinary learner](../tt230_sustained_short_origin/protocol.json) · [Complete treatment game tapes](live.json.gz) · [Frozen examination](exam.json.gz) · [Attained motor memory](live.npz) · [Attained outcome memory](final-reuse.json)
