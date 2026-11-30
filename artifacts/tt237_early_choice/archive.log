@@ -1,0 +1,26 @@
+extracted 0 rows 0 missing 6
+extracted 1 rows 0 missing 12
+extracted 2 rows 0 missing 18
+extracted 3 rows 0 missing 24
+extracted 4 rows 6 missing 24
+extracted 5 rows 6 missing 30
+extracted 6 rows 12 missing 30
+extracted 7 rows 18 missing 30
+extracted 8 rows 18 missing 36
+extracted 9 rows 24 missing 36
+extracted 10 rows 24 missing 42
+extracted 11 rows 24 missing 48
+extracted 12 rows 30 missing 48
+extracted 13 rows 30 missing 54
+extracted 14 rows 36 missing 54
+extracted 15 rows 42 missing 54
+extracted 16 rows 48 missing 54
+extracted 17 rows 54 missing 54
+extracted 18 rows 60 missing 54
+extracted 19 rows 66 missing 54
+extracted 20 rows 72 missing 54
+extracted 21 rows 78 missing 54
+extracted 22 rows 84 missing 54
+extracted 23 rows 90 missing 54
+archive_gate_failed_no_native_selection {'support': True, 'gained': False, 'decision': False, 'passed': False}
+{'outgoing_only': {'n': 48, 'compatible': 11, 'mae': [0.13071698347816643, 0.029115624039029675, 0.21386025971549452, 0.3579236564854791, 0.23915247146381294], 'lane_height_normalized_mae': 0.6609505298250778, 'compatibility_brier': 0.21042319548054364, 'investments': 0, 'captured': 0, 'false_investments': 0, 'precision': None, 'selected_timely_fraction': None, 'timely_captured': 0, 'top_quarter_captured': 2}, 'visible_interaction': {'n': 48, 'compatible': 11, 'mae': [0.11003199274511057, 0.028280040133230436, 0.18788718330072274, 0.2778315300033288, 0.2600758630067574], 'lane_height_normalized_mae': 0.581505003549312, 'compatibility_brier': 0.1922116825790655, 'investments': 0, 'captured': 0, 'false_investments': 0, 'precision': None, 'selected_timely_fraction': None, 'timely_captured': 0, 'top_quarter_captured': 2}, 'mismatched_interaction': {'n': 48, 'compatible': 11, 'mae': [0.13675129760818297, 0.02914400265188755, 0.22831893925023958, 0.3321998406595589, 0.2739324316889826], 'lane_height_normalized_mae': 0.6826908424703797, 'compatibility_brier': 0.20782063679752552, 'investments': 0, 'captured': 0, 'false_investments': 0, 'precision': None, 'selected_timely_fraction': None, 'timely_captured': 0, 'top_quarter_captured': 4}}
