@@ -41,6 +41,8 @@ Active credit added nine actual returns across these particular four fixed probe
 
 Independent command-only replays reproduced both same-bank improvements, the largest held gain, and the two matched incoming live gains (2789 and 7932, both 0→2). Across the ten full replayed points, 66,704 CAD samples found zero penetrations and at least 14.89 mm signed clearance. The replays verify the actual native outcomes without supplying future states to the learner.
 
+[Watch the same-start 12644 replay](watch-12644-frozen-vs-active.mp4) to see the six-return frozen arm on the left and the eleven-return learner on the right. Both issue the same commands through the first 436 control states. The first differing command is marked at 7.27 simulated seconds, when both have four returns. The frozen side stops at 11.02 seconds and is held while the active side continues to 18.63 seconds. The clip runs at original simulation speed, with a one-second final hold. No new training occurred in making the film. [Video, timing and source receipt](watch-12644-frozen-vs-active.json)
+
 ## Reproduce
 
 ```sh
@@ -53,4 +55,5 @@ nice -n 3 python -m scripts.experimental.tt211_open_short_scaffold after
 nice -n 3 python -m scripts.experimental.tt211_open_short_scaffold probe
 python -m scripts.experimental.tt211_open_short_scaffold report
 nice -n 3 python -m scripts.experimental.tt211_open_short_scaffold verify
+nice -n 8 python -m scripts.experimental.tt211_pair_movie
 ```
