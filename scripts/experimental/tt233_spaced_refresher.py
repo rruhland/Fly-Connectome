@@ -265,7 +265,8 @@ def report():
     prospect=ex["delta"]["sum"]>0 and h["refresher"]["at_least_15"]>=h["uninterrupted"]["at_least_15"]
     _write(ROOT/"results.json",dict(plan=_hash(PLAN),control=_hash(ATTACHED),
          originals=dict(held=_hash(HELD_REF),uninterrupted_bank=_hash(weights(prior.LIVE))),
-         refreshed=dict(held=_hash(EXAM),latest_bank=_hash(weights(OPEN_LIVE)),final_digest=g1,retained_rows=retained),
+         refreshed=dict(held=_hash(EXAM),latest_bank=_hash(weights(OPEN_LIVE)),final_digest=g1,retained_rows=retained,
+                        final_serial=p["start_serial"]+len(short)+N),
          equal_refresher_dose=cap_quality,reopened_training=follow,paired_reopening=next_native,
          reopening_scores={k:summarize(p["reopen"],v) for k,v in (("uninterrupted",old_open),("refresher",opened["rows"]))},
          held=h,paired_held=ex,positive_retained_screen=prospect))
