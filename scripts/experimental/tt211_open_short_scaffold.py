@@ -304,11 +304,15 @@ def verify():
                 replay(path,i,c,f"held-{i+1:02}-{stage}")
         if h_b[i]["score"]["learner"]>=68:
             replay(freeze()[1],i,c,f"held-{i+1:02}-after")
+    old=_read(FULL_LIVE)["rows"][:N]
     for i,(c,r) in enumerate(zip(p["practice"],_read(LIVE)["rows"],strict=True)):
+        if matched_subset([old[i]],[r])["outcomes"].get("0_to_1",0):
+            replay(FULL_LIVE,i,c,f"live-{i+1:02}-unrestricted-origin")
+            replay(LIVE,i,c,f"live-{i+1:02}-short-origin")
         if r["score"]["learner"]>=68:
             replay(LIVE,i,c,f"live-{i+1:02}")
     for key,probe in results["same_bank_probes"]["games"].items():
-        if probe["same"]["outcomes"].get("0_to_1",0) or probe["after"]-probe["before"]>=5:
+        if probe["same"]["outcomes"].get("0_to_1",0) or probe["after"]>probe["before"]:
             i=int(key)-1
             replay(LIVE,i,p["practice"][i],f"fast-{i+1:02}-active")
             replay(output(f"paired-{i+1:02}"),0,p["practice"][i],f"fast-{i+1:02}-frozen")
