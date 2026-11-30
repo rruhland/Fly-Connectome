@@ -18,3 +18,11 @@ python -m scripts.experimental.tt216_long_online_course exam72
 python -m scripts.experimental.tt216_long_online_course exam216
 python -m scripts.experimental.tt216_long_online_course report
 ```
+
+## First visit to all 72 releases
+
+The active arm scored **394 legal returns**, with 459 by the opponent. The median point reached four arm returns, 18 scored zero, 31 reached five, eight reached fifteen and the longest reached 26. The motor bank stayed continuous. The arm recorded 139 additional confirmed reuses of a movement, 134 followed by a real return and five by a miss. The endpoint consequently carries 200 such examples from its current and earlier practice. [Motor checkpoint](live-72.npz) · [Complete action/event history](live-72.json.gz) · [Learned reuse outcomes](reuse-72.json) · [First-visit results](visit-72.json)
+
+On the first 16 assigned streams, active versus frozen practice gave 89 versus 87 arm returns, and 103 versus 101 opponent returns. The median was four versus two, with seven versus four games reaching five. Each reached 15 twice. Four active games improved, two shortened and ten tied. The paired mean difference was 0.125 arm returns per game, with a bootstrap interval from −5.25 to +5.06. This comparison allows adaptation across and within games.
+
+Among the 459 actual incoming deliveries, the arm returned 239/241 ordinary wing balls, 136/158 ordinary centers, 18/39 low wings and 1/21 low centers. These strata use the previous deep receiving-plane definition. The complete held exam and two returns to the same release roster with newly drawn trajectories measure how much skill persists.
