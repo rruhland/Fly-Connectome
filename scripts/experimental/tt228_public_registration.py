@@ -209,7 +209,7 @@ def run(stage):
                 acquired=execute(box,spec,original,'physical-teacher',forced=forced,clearance=guard)
                 if acquired['event_sha256']!=win['actual']['event_sha256'] or not acquired['clean']:
                     raise ValueError('Public observation changed original stock actuator/replay')
-                cue=acquired['context']; f=win['fork']; ready=box[3]
+                cue=acquired['context']; f=win['fork']; ready=np.asarray(box[3]).tolist()
                 if cue['feed'] is None or cue['first_usable_forecast'] is None or cue['outgoing_turn'] is None:
                     _write(MODEL,dict(protocol=_hash(PLAN),qualifies=False,capture=acquired)); return
                 rt=acquired['public_rows']
