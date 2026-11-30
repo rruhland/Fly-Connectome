@@ -6,9 +6,12 @@ The learner carries its rolling motor bank and recent movement-reuse outcomes ac
 
 The simulator supplies stereo observations, own encoders, actual issued commands, and sparse outcomes to the learning rule. The controller already has an articulated-body physics model and earlier rewarded joint movements to generate and test candidate actions. Motor changes and local reuse outcomes are learned without backpropagation. A virtual predicted landing does not earn a real motor-memory update.
 
+The measured opening flights come from the CC BY 4.0 Google DeepMind competitive robot table tennis dataset. The pinned download below reproduces the input bytes used here. Only the opening flight comes from this recording. Every later ball in the point is physically played by the opponent. [Dataset and license](https://github.com/google-deepmind/competitive_robot_table_tennis/tree/54cf18e41a8f134d98ad38710001ed50aabb8ebc)
+
 The same command can continue interrupted training from its last completed point. The motor archive and the reuse outcomes in the chronological tape reconstruct the complete learned state. Visit-boundary checkpoints include the separately loadable outcome table and verify motor continuity and the release roster.
 
 ```sh
+curl -fsSL https://raw.githubusercontent.com/google-deepmind/competitive_robot_table_tennis/54cf18e41a8f134d98ad38710001ed50aabb8ebc/rallies.json -o /tmp/tt25-rallies.json
 export PYTHONPATH=.:src MUJOCO_GL=egl PYOPENGL_PLATFORM=egl
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 LP_NUM_THREADS=1
 python -m scripts.experimental.tt216_long_online_course seal
