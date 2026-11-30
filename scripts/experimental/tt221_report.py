@@ -30,7 +30,9 @@ def main():
         if x['admitted'] is not None:
             received += 1
             time = x['admitted']['tick'] * t.MP.DT
-            past = [[(ts, p) for ts, p in z.get('optical_lesson', {}).get('stereo', []) if ts <= time]
+            # The bounded circular receipts may drop different ancient images
+            # once different numbers of post-action images have arrived.
+            past = [[(ts, p) for ts, p in z.get('optical_lesson', {}).get('stereo', []) if time - .17 <= ts <= time]
                     for z in (x, y)]
             if past[0] and past[1]:
                 assert past[0] == past[1]
