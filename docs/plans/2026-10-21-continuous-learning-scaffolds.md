@@ -1,5 +1,9 @@
 # Scaffolding a continuous non-backpropagation learner
 
+## Research decisions with Astra and Sol 6.2 xhigh
+
+Astra owns the question and the decision about what to run next. At each change in research direction, ask Sol 6.2 xhigh for an independent causal explanation, a competing explanation, and the observation that would distinguish them. Sol can challenge the experiment itself, propose a different approach, inspect physical and implementation details, and bring in relevant papers or working projects. Astra checks those ideas against the actual action tapes, whole-game outcomes and counterexamples, then chooses a test with a clear consequence for the learner. Discuss surprising results together before extending a run. Record which explanations survived and which decision changed in the research handoff.
+
 ## Current authorization — 2026-10-29
 
 The user now approves continued work without further architecture approval until
