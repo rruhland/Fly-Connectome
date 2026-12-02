@@ -1,0 +1,5 @@
+# Independently commissioned right-low assessment
+
+The physical opponent delivered a legal ball on 21 of 24 previously unassigned openings. On 16 starts the actual ball stayed below 1.00 m and at x = +0.24…+0.45 m from y = −1.40 to −1.55 m. All sixteen qualify for the matched assessment. The starting arm was stationary throughout commissioning, and none of the learner's returns was used to select these measurements. Every delivery crossed an independently witnessed paddle patch. These are new source recordings and new seeds for the same exercise. The ordinary wide-opponent retention assessment remains a separate test.
+
+Openings 7251 and 11743 went long before the opponent could receive a legal feed. On 8683 the incoming feed landed legally but the opponent did not commit a stroke and the ball went out. All three stay in the commissioning denominator. Five other initial balls were legal and fell outside the right-low specification. [Selected IDs and immutable tapes](held.json) · [Full invitation ledger](results.json) · [Stationary physical games](practice.json.gz) · [Training exercise](../tt311_low_practice_opponent/README.md)
