@@ -1,0 +1,12 @@
+# TT340 — online practice on physically varied middle-low later returns
+
+Two continuously updated FIFO arms started from the same sealed TT296 checkpoint and played the same eight new physical measured starts against a fully reactive far arm. Both used the original proposal law on their opening. In mixed practice, an independent, seeded draw chose the TT338 menu for 60% of potential later receptions, leaving the original proposal fallback intact. The near arm saw only its normal stereo-derived input, joint encoders and referee score. It received no menu, target, physical contact state or strategy instruction. Each arm ran to the natural end or unchanged ordinary cap. All point histories and public sensor/command receipts were retained.
+
+| Live practice arm | Returned / legal far offers | Later actual low-middle offers | Paid actual deep low-middle contacts with subsequent powered far answers | Credited fragments |
+| --- | ---: | ---: | ---: | ---: |
+| Ordinary | 40 / 48 | 3 / 40 | 0 | 201 |
+| Mixed | 26 / 34 | 8 / 26 | 5 | 117 |
+
+These are actual played courses, not frozen transfer. A deep middle-low offer means either a realized continuous low-middle ball trajectory through depth −1.40 to −1.55 m, or actual same-frame ball center at a native near contact in that same x/y/z region. The latter does not imply a continued travel path after contact. `practice-results.json` keeps both flags. The mixed opponent delivered 13 actual shots chosen from its alternative menus. Eight were strict middle-low. Five native scores were low at contact (0.980–0.995 m), all eliciting genuine legal powered far replies. They came from three starts, with three of five from one, 13259. The other starts were 6723 and 10400. The three strict ordinary offers all went untouched. Each arm retained a no-feed and neither incurred an eligible far failure; they differ in how the later games unfolded. All eight first physical offers were paid in both.
+
+`protocol.json` pins physical sources, TT296 input bank, course and roles. The `public/{ordinary-live,mixed-live}` gzip streams have one row per control with tick, causal current stereo six-vector or null, achieved joint encoder vector, actual issued command, and own previous command reference, plus actual legal referee score messages. Point ledgers preserve separate opponent-native physical and contact records for verification only. For model splits, both streams from a release belong to the same group.
