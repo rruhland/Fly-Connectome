@@ -13,3 +13,5 @@ In twelve assigned full games, the previously trained entry policy made **57 leg
 | Right wing | 5 | 12 |
 
 Thirty-nine of the 69 actual deliveries were aimed outside the inner region. Early touches physically demonstrate reach; some occurred before the ball got as far as its planned receiving patch. The losses concentrate on the two wings. Comparison with the endpoint of twelve online inner practice games uses identical random streams on these same releases. [Near and far motor tapes](entry.json.gz)
+
+Repeating these twelve held points with the frozen bank earned after all twelve inner practice games gave **53 arm returns on 65 deliveries**. The median fell from 4.5 to 3. Three points grew longer, six shorter and three tied. The paired mean change was −0.33 returns per game, with a release-bootstrap interval from −3.17 to +2.50. All eighteen physically identical offered balls had the same outcome in both runs. The inner course supported long rallies and a within-game learning effect, but did not improve the net wider score on this panel. [Matched results](results.json) · [Carried motor and referee tapes](carried.json.gz)

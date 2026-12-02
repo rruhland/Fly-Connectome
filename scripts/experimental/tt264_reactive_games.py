@@ -83,6 +83,18 @@ def report():
         if d["cards"] != plan["assessment"] or len(d["rows"]) != len(d["cards"]):
             raise ValueError("Incomplete panel")
         result[role]=metrics(d)
+    before = _read(ROOT / "entry.json.gz")["rows"]
+    after = _read(ROOT / "carried.json.gz")["rows"]
+    changes = defaultdict(Counter)
+    for a, b in zip(before, after, strict=True):
+        exact = {core.previous.bridge.fingerprint(o): o for o in a["placements"]["delivered"]}
+        for offer in b["placements"]["delivered"]:
+            first = exact.get(core.previous.bridge.fingerprint(offer))
+            if first is not None:
+                pair = f"{int(bool(first['near_landed']))}_to_{int(bool(offer['near_landed']))}"
+                changes[offer["selected_sector"]][pair] += 1
+    result["comparison"] = dict(unchanged_incoming_by_sector=dict(changes), paired=core.paired_delta(
+        [b["score"]["learner"]-a["score"]["learner"] for a,b in zip(before,after,strict=True)]))
     _write(ROOT/"results.json",result)
 
 
