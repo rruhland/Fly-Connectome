@@ -1,0 +1,10 @@
+# TT251 stored one real paired lesson but saw no new continuation opportunity
+
+The four targeted neighborhood pairs finished **3 legal near returns each**, one physical launch per point. Every first physical offer, complete command tape and referee history matched. There was **no eligible renewal decision** in any of the four pairs. In particular, the remaining unreturned ball had no authorized pre-bounce stroke to retain, and the two independent 12330 arrivals were already returned by the ordinary actor. This does not estimate the effectiveness of the learned choice when it can act.
+
+The frozen learner stored the public stereo and encoder state at TT248's first differing reference, plus the completed same-arrival rewards for releasing the lease (0) and carrying it (1 legal return plus 0.4 for the realized answer). A local vote uses fixed feature scales, similarity and thresholds. It selects based on the signed outcome contrast from the receipt, not a preset preference or nominal contact payoff. Switching just the two outcome labels or withholding the payoff disables continuation at the learned state. Timing, narrow optical admission, and the waveform itself are inherited fixed rules, not learned parameters. There is only one paired lesson and no reproduced efficacy beyond it.
+
+Both original measured release 11886 and the independent measured release 12330 were used with fresh preassigned seeds and jittered physical bounce requests. The same ordinary regulator, frozen motor memory and native TT243 carriage apply in both arms. After the opening, every draw is ordinary full-table TT243. This small engineered neighborhood is not evidence about unfiltered full-table generalization. An eligibility-limited result does not warrant broadening the optical gate after seeing the held results.
+
+- [Archived actual paired lesson](lesson.json) · [Protocol](protocol.json) · [All paired outcomes](results.json)
+- [Stock native tapes](stock.json.gz) · [Frozen receipt-vote native tapes](learned.json.gz)
