@@ -91,6 +91,18 @@ def audit_file(src, output):
     _write(output, dict(source_sha256=_hash(src), games=games))
 
 
+def shot_variation(row):
+    offers = row["placements"]["delivered"]
+    bounces = [o["near_bounce"] for o in offers]
+    loc = np.asarray([b["location"][:2] for b in bounces])
+    native = {e["time"]:e for e in row["events"] if e["kind"] == "bounce" and e["side"] == 1}
+    speed = [np.linalg.norm(native[b["time"]]["incoming"]) for b in bounces]
+    return dict(id=row["shot"]["id"], offers=len(offers), x_range_m=[loc[:,0].min(),loc[:,0].max()],
+                y_range_m=[loc[:,1].min(),loc[:,1].max()], decimeter_cells=len(set(map(tuple,np.floor(loc/.1)))),
+                successive_bounce_distance_m=np.quantile(np.linalg.norm(np.diff(loc,axis=0),axis=1),[0,.5,1]).tolist(),
+                pre_bounce_speed_mps=np.quantile(speed,[0,.5,1]).tolist())
+
+
 def report():
     base = coverage.calibration()
     result = {}
@@ -113,7 +125,8 @@ def report():
                 absent.append(dict(id=g["id"], leg=q["leg"], adjudication=q["outcome"],
                                    opening=q["leg"] == 0, reason=point.get("reason"),
                                    near_returns=g["score"][0], far_returns=g["score"][1]))
-        result[role] = dict(assigned=len(games), counts=counts, grids=planes, absent=absent)
+        result[role] = dict(assigned=len(games), counts=counts, grids=planes, absent=absent,
+                            longest_game_shots=shot_variation(max(raw["rows"], key=lambda r:r["score"]["learner"])))
         for c in planes["standard"]["cells"]:
             if c["supported"]:
                 ax.add_patch(Rectangle((c["ix"]*.1,c["iz"]*.05),.1,.05, facecolor="#e5ebed",ec="white",lw=1))
