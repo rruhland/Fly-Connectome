@@ -103,17 +103,17 @@ def shot_variation(row):
                 pre_bounce_speed_mps=np.quantile(speed,[0,.5,1]).tolist())
 
 
-def report():
+def report(source_root=FRESH, output=ROOT, training_label="40 wing-practice points"):
     base = coverage.calibration()
     result = {}
     fig, axs = plt.subplots(1, 2, figsize=(10, 4.9), layout="constrained", sharex=True, sharey=True)
     for ax, role in zip(axs, ("before","after"), strict=True):
-        games = _read(ROOT/f"{role}.json.gz")["games"]
+        games = _read(output/f"{role}.json.gz")["games"]
         all_requests = [r for g in games for r in g["requests"]]
         offered = [(g["id"],o["xyz"],o["paid"]) for g in games for o in g["requests"] if o["delivery"]]
         planes = {grid[0]:coverage.analyze(base,offered,grid) for grid in coverage.GRIDS}
         counts = Counter(o["proof"] if o["delivery"] else o["outcome"] for o in all_requests)
-        raw = _read(FRESH / f"{role}.json.gz")
+        raw = _read(source_root / f"{role}.json.gz")
         rows = {r["shot"]["id"]: r for r in raw["rows"]}
         absent = []
         for g in games:
@@ -134,14 +134,14 @@ def report():
             p = np.array([xyz for _,xyz,win in offered if xyz is not None and win == paid]).reshape(-1,3)
             ax.scatter(p[:,0],p[:,2],s=26 if paid else 45,c=color,marker=marker,label=name,alpha=.85)
         ax.set(aspect="equal",xlim=(-.58,.58),ylim=(.70,1.47),xlabel="Lateral position (m)",
-               title="Before wing practice" if role=="before" else "After 40 wing-practice points")
+               title="Before practice" if role=="before" else f"After {training_label}")
     axs[0].legend(loc="upper left",fontsize=8)
     axs[0].set_ylabel("Height (m)")
-    fig.suptitle("Where the expanded opponent actually delivered on 16 fresh starts",fontsize=14)
+    fig.suptitle(f"Actual incoming shots on {len(games)} fresh starts per checkpoint",fontsize=14)
     fig.supxlabel("Each incoming ball contributes one timed paddle-patch crossing or an observed contact.",fontsize=9)
-    fig.savefig(ROOT/"fresh-coverage.png",dpi=160)
+    fig.savefig(output/"fresh-coverage.png",dpi=160)
     plt.close(fig)
-    _write(ROOT/"results.json",result)
+    _write(output/"results.json",result)
 
 
 def movie():
@@ -170,10 +170,18 @@ def movie():
 if __name__ == "__main__":
     p=ArgumentParser(description=__doc__)
     p.add_argument("stage",choices=("before","after","report","movie"))
-    stage=p.parse_args().stage
-    if stage=="report":
-        report()
-    elif stage=="movie":
+    p.add_argument("--study", choices=("wing","ordinary"), default="wing")
+    opts=p.parse_args()
+    source, output, label = FRESH, ROOT, "40 wing-practice points"
+    if opts.study == "ordinary":
+        source=Path("artifacts/tt287_ordinary_cell_learning")
+        output=source/"coverage"
+        label="8 full practice games"
+    if opts.stage=="report":
+        report(source, output, label)
+    elif opts.stage=="movie":
+        if opts.study != "wing":
+            p.error("The verified movie uses the original wing panel")
         movie()
     else:
-        audit_file(FRESH / f"{stage}.json.gz", ROOT / f"{stage}.json.gz")
+        audit_file(source / f"{opts.stage}.json.gz", output / f"{opts.stage}.json.gz")

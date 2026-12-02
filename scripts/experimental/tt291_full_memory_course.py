@@ -110,7 +110,8 @@ def exam(role):
     cfg=checked()
     if role=="after" and _read(ROOT/"boundary.json")["final_tape"] != _hash(LIVE):
         raise ValueError("No verified exit")
-    prior.evaluate(role=role,plan=PLAN,path=ROOT/(role+".json.gz"),source=prior.LIVE if role=="before" else LIVE,
+    sources = {"origin": prior.SOURCE, "before": prior.LIVE, "after": LIVE}
+    prior.evaluate(role=role,plan=PLAN,path=ROOT/(role+".json.gz"),source=sources[role],
                    draw_count=len(cfg["assessment"]))
 
 
@@ -134,11 +135,52 @@ def report():
            largest_effect=dict(id=paired[i]["id"],diff=delta[i],other_pairs=paired_delta(delta[:i]+delta[i+1:]))))
 
 
+def replication():
+    cfg = checked()
+    origin = _read(ROOT/"origin.json.gz")
+    middle = _read(ROOT/"before.json.gz")
+    expected = _read(prior.SOURCE)["rows"][-1]["memory"]["after"]
+    if (origin["cards"] != cfg["assessment"] or len(origin["rows"]) != len(cfg["assessment"]) or
+            origin["carry_sha256"] != _hash(prior.SOURCE) or
+            any(r["memory"]["before"] != expected or r["memory"]["after"] != expected for r in origin["rows"])):
+        raise ValueError("Full frozen original-bank panel required")
+    matched = [dict(id=c["id"], origin=u["score"]["learner"], middle=v["score"]["learner"], shared=prior.same_offers(u,v))
+               for c,u,v in zip(cfg["assessment"], origin["rows"], middle["rows"], strict=True)]
+    diff = [m["middle"]-m["origin"] for m in matched]
+    _write(ROOT/"origin-comparison.json",dict(origin=prior.fresh.tally(origin["rows"]), middle=prior.fresh.tally(middle["rows"]),
+           pairs=matched, paired=paired_delta(diff), timing="Additional intact origin-bank comparison commissioned after "
+           "the middle and late panel had been seen. Fixed full roster and raw streams; no exclusion or new training."))
+
+
+def verify():
+    result = _read(ROOT/"results.json")
+    cases = [(g["id"], offer) for g in result["pairs"] for offer in g["shared"]
+             if offer["near_paid"][0] != offer["near_paid"][1]]
+    proofs = []
+    for ident, offer in cases:
+        both = {}
+        for index, role in enumerate(("before","after")):
+            doc = _read(ROOT/f"{role}.json.gz")
+            row = next(r for r in doc["rows"] if r["shot"]["id"] == ident)
+            receipt = prior.fresh.replay_record(role, doc, row)
+            if receipt["clearance"]["penetration_samples"]:
+                raise ValueError("CAD penetration on changed shared shot")
+            actual = row["placements"]["delivered"][offer[f"{role}_leg"]]
+            contact = actual["near_contact"]
+            separation = next((e for e in row["events"] if contact and e["time"]>=contact["time"]
+                               and e.get("collider")=="learner_racket" and e["kind"]=="separation"), None)
+            both[role] = dict(replay=receipt, touched=bool(contact), paid=offer["near_paid"][index],
+                              contact_time=contact["time"] if contact else None,
+                              outgoing=separation["velocity"] if separation else None)
+        proofs.append(dict(id=ident, incoming=offer["incoming_sha256"], outcomes=both))
+    _write(ROOT/"native-changes.json", dict(result_sha256=_hash(ROOT/"results.json"), changes=proofs))
+
+
 if __name__=="__main__":
     p=ArgumentParser(description=__doc__)
-    p.add_argument("stage",choices=("seal","train","before","after","report"))
+    p.add_argument("stage",choices=("seal","train","origin","before","after","report","verify","replication"))
     stage=p.parse_args().stage
-    if stage in ("before","after"):
+    if stage in ("origin","before","after"):
         exam(stage)
     else:
-        {"seal":seal,"train":train,"report":report}[stage]()
+        {"seal":seal,"train":train,"report":report,"verify":verify,"replication":replication}[stage]()
