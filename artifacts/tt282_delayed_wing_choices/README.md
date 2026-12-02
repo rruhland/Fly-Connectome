@@ -1,0 +1,36 @@
+# TT282. Randomized wing repertoires with second-return credit
+
+The switch changed what the arm actually did and produced a new two-return point on an unchanged held right shot. The pilot did **not** establish a delayed preference between the two repertoires. The only matched gain was an improvement on the first receive, after which the unchanged receiver handled a real second ball. The experiment found no pair in which both choices paid the first return but prompted different flights.
+
+## Test and outcome
+
+TT279 found multiple successful repertoires for two postselected arrivals. That does not show which repertoire should be chosen during play. TT269 used recorded delayed credit to rerank four internal slates without changing one issued command. TT282 instead commits the whole first-receive retrieval slate to one of two already earned choices, the actual +12-practice bank or the sparse 19-fragment bank. Both rely on the existing search and physical checks. For non-wing contexts and after the first learner score, the complete TT267 incumbent is unchanged.
+
+Twenty-four new measured starts and distinct opening and later reply seeds were assigned before playing. TT263's nominal first wing proposal was balanced, but no outcome or actual flight was screened. All unserved starts and plans that physically resolved to another sector remain in the denominator. Only the learner's first stock search decides eligibility. It projects its optical observation to `y = −1.10 m` and gates at `|x| ≥ .265 m`. It does not see the planned sector, card, opponent seed, simulated truth, or future ball. After the episode, only the sides of legal scores and natural finish update its public counters. The usual first-return signal is preserved and reported separately. No motor weights were updated during the pilot.
+
+| Public context and assigned repertoire | Assignments | First paid | Real legal far2 | Next own paid among resolved far2 |
+| --- | ---: | ---: | ---: | ---: |
+| Left, +12 | 1 | 1 | 1 | 1/1 |
+| Left, 19 fragments | 2 | 1 | 1 | 1/1 |
+| Right, +12 | 4 | 2 | 2 | 2/2 |
+| Right, 19 fragments | 3 | 2 | 2 | 2/2 |
+| Core, incumbent | 10 | 6 | 6 | 5/6 |
+| No decision, no actual first ball | 4 | 0 | 0 | — |
+
+The ten eligible assignments changed a proposal slate. Six paid their first own return, received a legal second incoming, and paid it too. Across all 24 mixed points, 12 first returns paid and all 12 were answered. The next own return paid on 11/12 actual second opportunities. There were zero no-reply cases after a first pay, zero far paddle faults in that category, and no unresolved second chances. In the twelve intact controls all six first pays were also answered and returned, with no no-reply cases. The labeler distinguishes a missing second opportunity from a legitimate missed receive even though the former was not observed here. A natural missed return after far2 is zero. A fault by the far paddle that prevents far2, or a timeout before resolving far2, is censored for the conditional label and contributes no two-return yield per assignment.
+
+Balanced randomized exploration would have yielded to a modest delayed preference only after four resolved second outcomes per choice in the same public context. It also required no lower estimated first-pay rate, no lower far2 availability, and no lower two-return yield per assignment. The data never passed even the minimum sample requirement on either side. All six resolved randomized wing outcomes were positive. There is no learned ranking, no independent confirmation, and no evidence that the count thresholds alone would make a better chooser.
+
+## The matched physical gain
+
+The preassigned first twelve starts also ran with the intact incumbent. Ten delivered the identical first arrival in both roles and the other two delivered none. Six of the ten triggered an alternative. Two changed commands. `7113` first differed at tick 65 and missed without blade touch in both. `4227` first differed at tick 64 and changed from no touch to two paid own returns. First pays went from 6/10 to 7/10 on exact arrivals, second pays from six to seven, and no paired first score was lost. These are counts from the pilot, not a general guarantee of preserved first reward.
+
+On `4227` the public projection was `+0.373 m` and the exact physical flight crossed `(+0.370, −1.100, +0.775) m`. The assigned +12 repertoire's first settled outgoing velocity was `(−0.056, +2.120, +4.938) m/s` in court coordinates. There is no incumbent outbound velocity to subtract because it never touched the ball. The changed stroke landed at `(+0.320, +0.222, +0.755) m`, then a powered far return entered core and the intact receiving controller paid it. The exact four-exchange proof ends at 4.217 in-game seconds by design. Both roles were replayed from joint commands alone under the same reactive opponent. All native events reproduced, with zero CAD penetration on 2,814 solver substeps across the pair. This is not a complete match or a sustained-rally milestone.
+
+## Decision
+
+Keep the incumbent and archive the verified local option. On the common tick-64 optical estimate in `4227`, the incumbent predicted five contacts but **no legal** candidate. It issued a demonstration preparation. +12 predicted thirteen contacts and one nominal legal candidate that stock search accepted with zero robust votes. It found one legal candidate and one robust vote five ticks later, and six legal candidates with two robust votes after ten. The routes after the first tick are distinct physical states, so later counts cannot themselves define a common-input gate. Conversely `7113` had nine vs ten predicted contacts but zero legal from either branch initially. This suggests trying backup only when no legal plan is available, accepting only an alternative that passes all stock output checks. Requiring a robust vote at the initial fork would have rejected this particular first step. TT52 and TT74 already used an incumbent no-legal gate for timing deviations and derivative-based repair. The fresh hypothesis is reusing the intact +12 motor repertoire within the same search with protected state, not inventing the gate or tuning it on this one ball. [TT52 timing-neighbor search](../../scripts/experimental/tt52_margin_play.py) · [TT74 conditional repair](../../scripts/experimental/tt74_sensitivity_bank.py)
+
+Do not promote the delayed chooser from this pilot. To test delayed credit itself, meter randomized choices between two already demonstrably different, legally viable strokes on a fresh incoming context with real coverage. Most altered slates did not alter the candidate ultimately issued, and those that did gave no matched legal-to-legal distinction. First score, second opportunity, and realized second score must all remain visible.
+
+The original sealed source, plan and raw rollouts are in `fb02f51e`. `protocol.json` still matches the recorded mixed-rollout plan bit for bit. The separate analysis, `python -m scripts.experimental.tt282_report`, corrects the rollout helper's overlapping diagnostic counters without changing any policy or raw physical outcome. `results.json` includes the signed outbound observations and both original raw plan hashes. `native-witness.json` pins the original assignment and the action tapes for `4227`.

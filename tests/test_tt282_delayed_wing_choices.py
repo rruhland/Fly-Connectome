@@ -58,3 +58,22 @@ def test_rosters_distinct_and_public_cap_respected():
     assert p['paired']['assessment']==p['assessment'][:12]
     assert p['cap']==4
     assert not set(seen)&{8129,3361}
+
+
+def test_archived_reception_gain_and_sparse_delayed_comparison():
+    q=_read(t.RESULTS)
+    s=q['paired_summary']
+    assert s['exact_actual_first']==10 and s['no_first_delivery']==2
+    assert s['eligible']==6 and s['changed_issued_commands']==[7113,4227]
+    assert s['first_pay_counts']==s['second_pay_counts']==[6,7]
+    assert s['first_pay_gains']==[4227] and s['first_pay_losses']==[]
+    assert s['both_legal_changed_first_flight']==[]
+    assert q['no_confirmation_authorized'] and q['resolved_coverage_by_public_context']=={'left':False,'right':False}
+    assert sum(v['next_paid'] for v in q['pilot'].values())==11
+    assert q['totals']['mixed']['paid_then_no_second']==0
+    assert q['totals']['mixed']['far_fault_after_paddle_contact']==0
+    v=_read(t.ROOT/'native-witness.json')
+    assert v['case']==4227 and len({r['incoming'] for r in v['rows']})==1
+    assert [r['own'] for r in v['rows']]==[0,2]
+    assert [r['returns'] for r in v['rows']]==[1,4]
+    assert all(not r['clearance']['penetration_samples'] for r in v['rows'])
