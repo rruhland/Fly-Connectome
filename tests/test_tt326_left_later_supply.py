@@ -2,6 +2,8 @@ from pathlib import Path
 
 from scripts.experimental import tt326_supported_left_course as t
 from scripts.experimental import tt326_common_reply as common
+from scripts.experimental import tt326_common_full as full
+from scripts.experimental import tt326_middle_low_anchors as middle
 from scripts.experimental import tt326_training_report as report
 from scripts.experimental.tt19_view_full_game import digest_json
 from scripts.experimental.tt4_transfer_trial import _hash, _read
@@ -110,3 +112,27 @@ def test_common_reply_fixed_invitation_independent_of_new_outcome():
     p=_read(common.PLAN)
     assert p['cap']==4 and p['closed_diagnostics'] and p['pins'][str(common.reference())]==_hash(common.reference())
     assert [v['id'] for v in p['assessment']]==[q['id'] for q in p['all_archived_invitations'] if q['physical_second_possible']][:4]
+    assert p['rejected_initial_trigger']['count_official']
+    d=_read(common.ROOT/'results.json')
+    assert d['plan']==_hash(common.PLAN) and d['actually_compared']==4
+    assert d['matched_second_payment']=={'paid/paid':3,'fault/paid':1}
+    for r in d['rows']:
+        assert r['matched_prefix_tick']>100 and r['exact_prefix_controls'] and r['exact_prefix_events']
+        assert r['exact_actual_next_ball'] and not any(q['eligible_but_far_did_not_deliver'] for q in r['branches'])
+    rescue=next(r for r in d['rows'] if r['id']==14113)
+    assert rescue['branches'][1]['first_control_difference']==160
+    assert all(q['contact_center'][2]<1 for q in rescue['branches'])
+
+
+def test_full_native_answer_and_no_permanent_switch_gain():
+    f=full.ROOT/'mixed.json.gz'; d=_read(full.ROOT/'results.json')
+    assert d['plan']==_hash(full.PLAN) and d['source']==_hash(f)
+    assert [v['entry_score'][0] for v in d['score_ledger']]==[29,1,9,5]
+    assert [v['switched_score'][0] for v in d['score_ledger']]==[12,9,2,4]
+    n=d['native_short_reply_witness']
+    assert n['id']==14113 and n['legal_third_receipt'] and n['official_score']==[2,3]
+    assert n['actual_events_digest']==digest_json(n['native_events'])
+    assert 0.97<n['paid_low_second'][2]<1.0
+    fixture=_read(middle.OUT)
+    assert fixture['counts']=={'paid_and_answered_at_actual_low_center':6,'untouched_complete_actual_low_middle':11}
+    assert fixture['index_source']==_hash(middle.CENSUS)
