@@ -37,3 +37,24 @@ def test_the_original_certified_physical_height_variants_replay_exactly():
     assert d['counts']['upper']['confirmed_timed_upper']==4
     for v in d['counts'].values():
         assert v['assigned']==6 and v['no_valid_prior_feed']==1 and v['eligible_far_failure']==0
+
+
+def test_complete_active_games_include_strict_and_censored_coexistence():
+    d=_read(t.ROOT/'results.json')
+    assert d['protocol']==_hash(t.PLAN) and d['physically_demonstrated_coexistence']
+    assert d['full_active']['ordinary']['total']==[55,61]
+    assert d['full_active']['mixed']['total']==[26,32]
+    assert d['full_active']['mixed']['strict_coexisting']==[11913]
+    assert d['full_active']['mixed']['physical_path_or_contact_coexisting']==[11913,4361]
+    assert all(q['exact_opening_received_and_result'] for q in d['pairs'])
+    assert sum(not q['opening_existed'] for q in d['pairs'])==2
+
+
+def test_single_command_benchmark_verifies_completed_native_checkpoint_without_replaying(tmp_path):
+    from shutil import copyfile
+    from scripts.experimental import tt381_play
+    p=tmp_path/'mixed.json.gz'
+    copyfile(t.ROOT/'mixed.json.gz',p);copyfile(t.G.weights(t.ROOT/'mixed.json.gz'),t.G.weights(p))
+    d=tt381_play.play(t.SOURCE,p,'mixed')
+    assert d['total']==[26,32] and d['strict_coexisting']==[11913]
+    assert d['tape_sha256']==_hash(t.ROOT/'mixed.json.gz')

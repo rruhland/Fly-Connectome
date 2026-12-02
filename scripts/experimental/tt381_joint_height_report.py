@@ -40,7 +40,7 @@ def ledger(card,r):
                         contact_censors_lower_depth=truth['actual_contact_before_end_of_deep_slab']).items():
             c[k]+=v
             c[f'{follow}_{k}']+=v
-        c[label]+=1
+        if label!='paid':c[label]+=1
         answer.update(dict(**truth,lower_or_contact=lower,upper_or_contact=upper,actual_paid=native_paid,actual_powered_answer=powered,
                            actual_near_result=label,far_struck_after_commit=q['commit_time_s'] is not None and
                            q['commit_time_s']<o['far_contact']['time'],selected_special=selected_special))
@@ -48,7 +48,8 @@ def ledger(card,r):
         assessed.append(answer)
     unassigned=[e for e in r['events'] if e['kind']=='legal_return' and e['side']==1 and e['time'] not in eligible_times]
     for a in by.values():counts.update(a)
-    if set(observed)!=set(taken) or counts['scored_offers']!=len(taken) or h.old.base.native.audit(r['events'],opening_side=1)!=r['score']:
+    if (set(observed)!=set(taken) or counts['scored_offers']!=len(taken) or counts['paid']!=r['score']['learner']
+        or h.old.base.native.audit(r['events'],opening_side=1)!=r['score']):
         raise ValueError('Dropped a physical ball or native score')
     later=[v for v in assessed if v['leg']>0 and v['actual_delivered']]
     def dual(a,b,require_invites=False):

@@ -17,3 +17,29 @@ The technical commission fixes six archived command prefixes before opening new 
 | Existing upper | 6 | 5 | 5 | 4 | 1 |
 
 All four original certified lower or upper observations reproduced the exact incoming ball. The source states on 14836 and 13259 yielded either physically verified lower or upper trajectories in separate paired branches. This is causal supply from the same feed, not coexistence within a complete point. 4564 remained enrolled, but had no prior own award and therefore no special receipt in any role. No eligible far feed was failed. The main stages that cut special availability were the original independent receipt/timing geometry requirements, not simply table legality. Lower slots recorded 180 isolated legal bounce evaluations and only six correctly qualified height/pace/location candidates, with three actual successful special deliveries. Upper slots qualified four and delivered those four, and otherwise retained an ordinary fallback. Solver stage counts include repeated numerical checks and are not numbers of distinct balls. [All exact branch outcomes and stage diagnostics](commission-diagnostics.json)
+
+## Full points, with real low and high shots in one game
+
+| Same genuine frozen near bank on eight measured starts | Own score vector | Own / far | Median | Points ≥5 |
+| --- | --- | ---: | ---: | ---: |
+| Stock opponent | 3, 11, 12, 3, 0, 0, 19, 7 | 55 / 61 | 5 | 4 / 8 |
+| Mixed-height opponent | 3, 1, 8, 6, 0, 0, 5, 3 | 26 / 32 | 3 | 3 / 8 |
+
+The order is `[9529,8665,5753,11913,4377,5385,4361,11177]`. Each role completed all eight points naturally, with six physically identical stock opening receipts and learned returns. The two retained 0/0 starts were different faults. On 4377 the actual opponent failed on an eligible opening feed. On 5385 there was no legal opening feed. Both arms retained both outcomes and had no unassigned legal feed. The other no-feed requests were terminal branches, not failures to hit a legal incoming ball. The paired mixed-minus-stock mean was −3.625 own returns with a descriptive eight-card interval of −7.5 to −0.25. That quantifies this benchmark's relative difficulty on one fixed bank, not a new skill or a general performance bound.
+
+In the mixed game **11913**, three distinct upper timed paths occurred at later legs 2, 3 and 4 (zero-based), followed by a strict observed deep-lower flight at leg 6. All four were genuinely delivered by the respective specialized slots, not requested positions. The upper shots each paid and received an actual legal powered answer, with an actual upper interception at z=1.276 m. The full lower flight crossed x=.168–.181 m and z=.974–.980 m across the deep slab. It got a physical contact at z=.970 m further back but no legal return, ending a complete 6-own/7-far point. The separate full 5/6 game **4361** also included a powered answered z=1.282 m high hit and then an actual z=.981 m deep-middle hit that faulted. Its observed low path ended before full depth because of contact, so it is a second real coexistence under the contact-inclusive definition, not a second strict full-depth example. Stock had one independently measured strict lower and one timed upper on different points, never both in one. [Full replay of 11913](media/11913-upper-and-lower.mp4) · [Exact paths and contacts from both independent native reissues](media/verification.json)
+
+Among the nine lower requests, eight received a legitimate actual feed and all eight produced legal far replies. Six used special slots, three produced a strict lower path or genuine deep-lower contact, and two fell back to the unchanged ordinary menu. One actual lower-special deep contact on 11177 paid and got a powered answer. All six upper requests received legal feeds, all six returned legally, five used specialist slots, and four achieved timed upper paths. All those verified upper trajectories paid and were answered, two at actual high contact. A special selection may be cut short by the physical arm or miss the intended height despite producing a legal ball. The 30% invitation probability is not a promise of a height on every point. This is a single opponent delivering confirmed height variation in actual rallies, not full-area coverage or reliable extreme returns by the current learner. [Per-request scores, faults and actual path evidence](results.json)
+
+## Benchmark invocation
+
+Run in the project environment. Point `BANK` at the candidate's original carried `.json.gz` with its adjacent `.npz`. These are complete frozen trials, never training on the test cards. The runner saves all controls, native receipt and payout evidence, an accompanying NPZ, and a `.summary.json`. It resumes only the same role and bank.
+
+```sh
+export PYTHONPATH=.:src MUJOCO_GL=egl PYOPENGL_PLATFORM=egl OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+BANK=artifacts/tt360_high_vs_ordinary/ordinary-train.json.gz
+python -m scripts.experimental.tt381_play --opponent ordinary --bank "$BANK" --out comparison/ordinary.json.gz
+python -m scripts.experimental.tt381_play --opponent mixed --bank "$BANK" --out comparison/mixed.json.gz
+```
+
+Judge a candidate against the same law and all eight starts, especially the median and the number at five or more, not its best point. Keep the fixed opponent and use a separately presealed independent cohort for a generalization claim after tuning. For new actor code rather than a new achieved checkpoint, `coach(draw, counter)` in the opponent module is the full mixed-law context around the same TT273 arena. Ordinary needs no context. [Baseline raw ordinary tape](ordinary.json.gz) · [Baseline raw mixed tape](mixed.json.gz)
