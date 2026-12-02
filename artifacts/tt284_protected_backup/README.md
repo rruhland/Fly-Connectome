@@ -1,0 +1,42 @@
+# TT284. Keep the stock search unless learned experience offers a legal backup
+
+A zero legal search is a reason to look for another movement, not a diagnosis that the shot is lost. TT278 had real returns whose early predictive searches offered zero candidates but whose later searches paid. TT284 gives the old controller a second repertoire only when it cannot find a legal plan. A failed second search cannot change even a preparatory command. The alternative can still cause harm if its nominally legal plan displaces an ordinary preparation that would later have worked. The preserved late-developing returns and full-point comparison are therefore part of the test.
+
+## Decision and controls
+
+The incumbent is the attained TT267 bank. A first-time opportunity in a receive must be an early optically projected wing, `|x| ≥ .265 m` on the public projection to `y = −1.10 m`, with current observed `y > −1.12 m`. The ordinary search runs first. The backup may run only if that search offers **zero** nominal legal plans and no earlier search on that receive found a legal plan. The accepted candidate uses the normal stock scoring and acceptance rules. A nominal candidate with zero robust votes is eligible only because the untouched elastic controller already accepts it. If successful, the backup search's approved repertoire remains in use until that return pays. The controller restores the incumbent for subsequent receives. All training was prior TT275 physical experience, not new learning during these assessments.
+
+There is one backup attempt per paid-receive epoch, at most four per point, with at most 128 extra logical rollout candidates per attempt. The CPU budget is .48 s per attempt and 1.30 s per point, checked at native-batch boundaries and again before committing. The code reports actual CPU and wall durations, including copies and fallback attempts. A native batch cannot be preempted, and this is **not** a hard wall-clock deadline or proof of real-time 60 Hz control. The simulated table waits for each normal control action as it did previously.
+
+Mutable plan choices, RNG, notes, counters, ranking scratch and temporal state are copied before the ordinary search. The second search runs in independent nominal MuJoCo data, body state, geometric scratch and native continuation cache. It cannot see the live plant, the opponent's private state, or a future ball. A rejected backup does not write the primary planner state. The placebo performs the same metered procedure with the original memory. The learned comparison uses the actual frozen +12 bank, which replaces 95 earlier FIFO rows with 95 earned fragments. This design attributes the difference to that practice checkpoint, not uniquely to the insertions rather than their matched evictions.
+
+Related older experiments already used a no-legal gate for timing perturbations (TT52) and derivative-based repairs (TT74). TT284 uses the complete early-earned repertoire inside the ordinary accepted search, with explicit isolation and a matched control. [TT52 timing candidates](../../scripts/experimental/tt52_margin_play.py) · [TT74 conditional repair](../../scripts/experimental/tt74_sensitivity_bank.py)
+
+## Archived, not held
+
+Both placebo source games reproduce every archived command and event. On `7113` the learned backup also declines and preserves the complete first miss. On `4227` the optical state and earlier commands are the same. The incumbent models five contacts but no legal return. The +12 backup models thirteen contacts and selects one nominally legal `refine` candidate at tick 64. It spends about .245 CPU seconds and matches the earlier successful policy's complete control and event tape. The arm pays twice and the actual opponent pays twice under the short cap. Its existing independent CAD proof remains valid for those identical commands. [TT282 native witness](../tt282_delayed_wing_choices/native-witness.json)
+
+Both deliberately selected archived TT273 preservation games finished naturally and both placebo tapes match their original control tapes. `4977` stays at 19 own/20 far exactly. A rejected backup at tick 1134 leaves the same later legal wing stroke. `10003` goes from 18 own to 21. Seventeen unchanged actual incoming deliveries all paid in both conditions. The leg-15 wing backup declines and leaves the later legal stock stroke intact. On leg 16 the backup accepts with two nominal legal candidates and two robust votes. It preserves the payment on the identical incoming left ball, then elicits a different reply. The later +3 belongs to differing game paths, not to three rescues of identical physical balls. Across both games none of the 36 common paid slots was lost. These recordings are targeted hazard checks, not a sample from the fresh cohort.
+
+## Fresh whole points
+
+All twelve new paired points used the full TT273 wide physical opponent, no fixed first stratum or qualification preview, and the ordinary 240-return safety cap. Each ended naturally, including the start that never delivered a legal ball. The release generation excluded previous roster and qualification IDs, the corresponding measured launch fingerprints, and used distinct opening and reply seeds. Both comparison arms used the identical genuinely measured releases, board, stock body, and later reactive law. Nothing beyond the backup motor memory changed.
+
+| Outcome across all twelve assigned points | Pre-practice backup | +12 practice backup |
+| --- | ---: | ---: |
+| Own / far returns | 43 / 54 | 43 / 54 |
+| Median / best own returns | 1 / 11 | 1 / 11 |
+| Zero-return starts | 4 | 4 |
+| Starts at five or more own returns | 5 | 5 |
+| Starts at 15 or more own returns | 0 | 0 |
+| Backup searches attempted / accepted | 3 / 0 | 3 / 0 |
+| CPU spent inside backup snapshots and attempts | 0.405 s | 0.411 s |
+| Total rollout CPU / native game time | 164.751 / 92.665 s | 165.973 / 92.665 s |
+
+Every issued command and every native event matched on every point, including all 54 exact shared incoming shots (43 returned and 11 missed) and one no-ball start. Eleven physical openings matched, eight with an immediate legal return and three without. The far player supplied legal replies on **all 54 legal feeds** in each arm. The other four of 58 far requests never received a legal feed. These include the untouched opening `4938`, whose initial feed went long past the endline, and three requests after an invalid near flight. None was dropped or counted as a learner return opportunity. No observed physical far-delivery failure followed a legal feed.
+
+There were 73 nominal-zero searches among 244 stock searches. Only three passed the full backup rule, all in `6274`. None yielded an admissible alternative, so there were **no distinct issued backup trajectories**. The trial searches predicted 0, 1 and 5 contacts in both arms with zero legal candidates. Only at tick 1094 did the speculative preparation label change, from `credited_sample` to `credited`, and that proposal was never issued. The first two declined backups preserved two identical future-paying wings on legs 9 and 10. Leg 11 remained a miss. No time or rollout-candidate guard stopped any of the three attempts. The learned backup used 0.25% of total point CPU, about 0.014 to 0.215 s per actual attempt. [Signed attempts, later-paying guards and paired full points](results.json)
+
+The protected gate and the learned option are established locally. The latter did not find a legal alternative on the fresh broad panel. Do not interpret these identical tapes as evidence that more generally applicable alternative movements would be useless, or that the gate is always harmless when a false-positive candidate is accepted. Keep the incumbent and the bounded backup as a proven special case. Leave the thresholds alone. The next discriminating question is whether ordinary online TT273 experience or an independently generated joint family can supply more physically different admissible movements, tested separately in TT287 and TT288.
+
+The immutable rollout assignment is [protocol.json](protocol.json). Raw before/after records are `source-*.json.gz`, `protection-*.json.gz`, and `held-*.json.gz`. No held action-only replay was selected because there was no changed native return to witness. The preplanned original gate source has a complete independent physical replay in TT282, matched here bit for bit. Targeted tests check the known positive, decline, cap, immutable case roster, and cost accounting.

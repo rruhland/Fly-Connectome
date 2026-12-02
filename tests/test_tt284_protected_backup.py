@@ -44,3 +44,27 @@ def test_measured_cost_and_candidate_budget_cover_both_source_roles():
         assert metered['backup_candidates']<=2*t.MAX_CANDIDATES
         assert metered['backup_cpu_s']<metered['total_cpu_s']
         assert metered['backup_accepts']==int(role=='after')
+
+
+def test_unfiltered_held_actions_and_all_censored_or_paid_returns_are_unchanged():
+    a,b=(_read(t.ROOT/f'held-{role}.json.gz') for role in ('before','after'))
+    rows=paired(a,b)
+    for x,y in zip(a['rows'],b['rows'],strict=True):
+        assert t.BASE.exact_controls(x,y)
+    assert len(rows)==12 and all(r['first_accept'] is None for r in rows)
+    assert sum(sum(x['paid']) for r in rows for x in r['matches'])==86
+    assert sum(len(r['matches']) for r in rows)==54
+    assert sum(all(r['no_first_ball']) for r in rows)==1
+    assert [(r['id'],len(r['actual_attempts'])) for r in rows if r['actual_attempts']]==[(6274,3)]
+    q=stats(b)
+    assert (q['total'],q['median'],q['backup_accepts'],q['nominal_zero_searches'])==(43,1,0,73)
+    assert q['far_delivery_accounting']==dict(requests=58,legally_fed=54,actual_delivered=54,failures_after_legal_feed=0)
+    assert len(q['no_legal_deliveries'])==4
+    assert next(r for r in q['no_legal_deliveries'] if r['leg']==0)['reason']=='long_past_endline'
+
+
+def test_archived_late_developing_payments_survive_real_backup_gate():
+    q=_read(t.ROOT/'results.json')['decks']['protection']
+    guards=q['later_paid_exact_wing_guards']
+    assert [(r['id'],r['leg'],r['backup_accepted_on_leg']) for r in guards]==[(10003,15,False),(10003,16,True),(4977,10,False)]
+    assert all(r['backup_looked_up_on_leg'] and r['same_arrival']['paid']==[True,True] for r in guards)

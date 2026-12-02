@@ -50,9 +50,24 @@ def stats(doc):
     extra=[v['cpu_s'] for v in attempts]
     offers=Counter(o['selected_sector'] for r in rows for o in r['placements']['delivered'])
     pay=Counter(o['selected_sector'] for r in rows for o in r['placements']['delivered'] if o['near_landed'])
+    deliveries,missing=Counter(),[]
+    for r in rows:
+        req=r['placements']['requested']
+        legal_opportunities={o['leg'] for o in r['placements']['delivered']}
+        for j,w in enumerate(req):
+            end=req[j+1]['time_s'] if j+1<len(req) else float('inf')
+            fed=any(e['kind']=='legal_return' and e['side']==1 and w['time_s']<=e['time']<end for e in r['events'])
+            deliveries['requests']+=1
+            deliveries['legally_fed']+=int(fed)
+            deliveries['actual_delivered']+=int(j in legal_opportunities)
+            deliveries['failures_after_legal_feed']+=int(fed and j not in legal_opportunities)
+            if j not in legal_opportunities:
+                missing.append(dict(id=r['shot']['id'],leg=j,legal_feed=fed,selected=w['selected_sector'],
+                                    endpoint=r['events'][-1]['kind'],reason=r['events'][-1].get('reason')))
     return dict(scores=own,far=far,total=sum(own),median=float(np.median(own)),zero=own.count(0),
                 at_least={str(p):sum(x>=p for x in own) for p in (5,15,30,100)}, best=max(own),
                 no_open=sum(not r['placements']['delivered'] for r in rows),offered_by_actual_sector=dict(offers),
+                nominal_zero_searches=sum(z.get('legal_trials')==0 for r in rows for z in r['searches']),
                 paid_by_actual_sector=dict(pay), searched=sum(r['tt284']['searches'] for r in rows),
                 eligible_snapshots=eligible,backup_attempts=len(attempts),backup_accepts=sum(q['accepted'] for q in attempts),
                 stopped_by_budget=sum(q['stopped'] for q in attempts),
@@ -60,6 +75,7 @@ def stats(doc):
                 backup_cpu_s=cpu,backup_wall_s=sum(r['tt284']['backup_wall_s'] for r in rows),
                 backup_cpu_quantiles=[float(np.quantile(extra,p)) for p in (0,.5,.9,1)] if attempts else [],
                 total_cpu_s=total_cpu,compute_share=cpu/total_cpu,
+                far_delivery_accounting=dict(deliveries), no_legal_deliveries=missing,
                 actual_play_s=sum(r['tt243']['native_game_s'] for r in rows))
 
 
@@ -94,8 +110,11 @@ def run():
             continue
         ps=paired(a,b); d=[b-a for a,b in (r['near'] for r in ps)]
         cross=Counter(f"{int(z['paid'][0])}_to_{int(z['paid'][1])}" for q in ps for z in q['matches'])
-        probes[deck]=dict(before=stats(a),after=stats(b),pairs=ps,match_pay=dict(cross),whole_point=paired_delta(d),deltas=d,
-                          later_paid_exact_wing_guards=later_paid(a,ps) if deck=='protection' else [])
+        opening=Counter(f"{int(z['paid'][0])}_to_{int(z['paid'][1])}" for q in ps for z in q['matches'] if z['opening'])
+        probes[deck]=dict(before=stats(a),after=stats(b),pairs=ps,match_pay=dict(cross),exact_opening_pay=dict(opening),
+                          whole_point=paired_delta(d),deltas=d,
+                          excluding_best_gain=sum(d)-max(0,max(d)),
+                          later_paid_exact_wing_guards=later_paid(a,ps) if deck!='source' else [])
     _write(OUT,dict(protocol=_hash(test.PLAN),analysis_sha256=_hash(Path(__file__)),decks=probes))
     print('TT284', {k:(v['before']['scores'],v['after']['scores'],v['whole_point'],v['match_pay']) for k,v in probes.items()},flush=True)
 
