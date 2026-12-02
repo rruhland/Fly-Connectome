@@ -55,7 +55,17 @@ def sectors(doc):
 
 def physical_summary(doc):
     scope=physical.exposure([physical.receipts(c,r,'ordinary') for c,r in zip(doc['cards'][:len(doc['rows'])],doc['rows'],strict=True)])
-    return dict(**scope,coverage=sectors(doc),legal_streaks=[legal_streak(r) for r in doc['rows']])
+    unresolved_far=[]
+    for r in doc['rows']:
+        pos=r['placements']; delivered={o['leg'] for o in pos['delivered']}; requested={o['leg'] for o in pos['requested']}
+        for o in pos['delivered']:
+            k=o['leg']+1
+            if o['near_landed'] and k not in delivered:
+                unresolved_far.append(dict(id=r['shot']['id'],leg=k,legitimate_preceding_own_landing=True,
+                                           next_request_exists=k in requested,native_end=r['tt287']['physical_terminal'],
+                                           safety_cap=r['tt287']['normal_cap'],event=r['events'][-1]))
+    return dict(**scope,coverage=sectors(doc),unanswered_legal_near_returns=unresolved_far,
+                legal_streaks=[legal_streak(r) for r in doc['rows']])
 
 
 def legal_streak(r):
