@@ -1,5 +1,6 @@
 """Independently reissue signed new terminal tracks using TT373's physical reach assay."""
 from argparse import ArgumentParser
+from collections import Counter
 from contextlib import closing
 from pathlib import Path
 
@@ -38,6 +39,26 @@ def replay(role):
     return stats
 
 
+def compare():
+    result={}
+    for role in ('six','final'):
+        f=ROOT/f'{role}-results.json';d=_read(f); groups={}
+        if d['protocol']!=_hash(t.PLAN):raise ValueError('Cohort or reach grading changed')
+        for path,sha in d['native_proof_hashes'].items():
+            tape=Path(path)
+            if _hash(tape)!=sha:raise ValueError('An independently witnessed game changed')
+            for r in _read(tape)['game']['requests']:
+                if not r['delivery']:continue
+                for label in review.coverage.proof.regions(r):
+                    groups.setdefault(label,Counter())[r['outcome']]+=1
+        result[role]=dict(source=_hash(f),stats=d['coverage'],primary_location={k:dict(v) for k,v in groups.items()})
+    _write(ROOT/'comparison.json',dict(roles=result,phase='Unconditioned fresh full points; actual locations and later path '
+           'frequencies depend on earlier legal departures. A low primary trajectory and a contact below 1 m are distinct.'))
+    print('TT371 physical comparison',[(r,v['primary_location']) for r,v in result.items()],flush=True)
+    return result
+
+
 if __name__=='__main__':
-    cli=ArgumentParser(description=__doc__);cli.add_argument('role',choices=('six','final','reuse-final'))
-    replay(cli.parse_args().role)
+    cli=ArgumentParser(description=__doc__);cli.add_argument('role',choices=('six','final','reuse-final','compare'))
+    role=cli.parse_args().role
+    compare() if role=='compare' else replay(role)
