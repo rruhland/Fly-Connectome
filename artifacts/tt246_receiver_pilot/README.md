@@ -1,0 +1,14 @@
+# TT246 tested the receiver-window explanation
+
+The 12 frozen TT243 pairs finished **1 legal near return each**, with the same 13 legal far deliveries. Every command, native referee event, contact receipt and frozen memory digest matched. The stock-body fallback proposed 270 simulations over nine screens and found 85 nominal blade separations, but no nominal legal landing and no issued command. The fallback cost about 12 CPU seconds over all 12 games. This is a null result, not a new player.
+
+An exact replay of the original tapes reconstructed the public stereo estimates from the existing two RGB cameras and recorded encoders. All nine physically non-excluded deliveries, including all eight missed, passed the legacy optical gate and triggered a search. The first eligible frame was the first search in every non-excluded case, 35–288 ms before the relaxed body window began. Six unconverted arrivals generated no nominal paddle contact and seven generated no nominal legal landing. Four deliveries were geometrically excluded even when joint angles, actuation, orientation and clearance were relaxed. Being inside this outer bound does not establish a playable return.
+
+The deployed reference clamps use the six stock joint ranges, as checked against the native MuJoCo actuator joint table. The elastic receiver does still hard-code `−1.62 < y < −.49`, `z > .77`, `vy < −.9` and five ticks between searches. Its transport samples only `y < −.78` and declines a center correction beyond `.34 m`. Untouched nominal branches stop after 350 ms or beyond `y = −1.82 m`. None of the nine non-excluded arrivals had an outer window lying only behind that back line. TT216's 1,165 actual paid near contacts on the original opponent were at `y = −1.652 … −1.448 m`. Neither observation establishes that the legacy values are generally optimal.
+
+The trial used the same stock torque/speed/clearance model and real, already reward-earned motion fragments under the same TT211 checkpoint. It added stereo forecasts pruned by the relaxed body envelope, encoder-local pose proposals and retargeted rewarded waveforms. A mere touch never got authority. The full-table dataset is the same exploratory paired screen, not a second independent held confirmation. Do not replace the actor or remove its safety limits on this result. An informative follow-up would separate usable contact timing and face orientation from velocity-estimation error on the geometrically non-excluded misses, using native legal returns as the outcome.
+
+- [Exact RGB replay and eligibility counts](../tt246_receiver_audit/full.json.gz)
+- [Historical TT216 paid-contact ranges](../tt246_receiver_audit/tt216-contacts.json)
+- [Frozen pilot protocol](protocol.json) · [Native pilot tape](body.json.gz) · [Pair summary](summary.json)
+- [TT243 stationary delivery grid and physical games](../tt243_full_table/README.md) · [TT244 geometric diagnostics](../tt244_fixed_stock_reach/stationary.json)
