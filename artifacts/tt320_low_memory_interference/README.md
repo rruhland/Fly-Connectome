@@ -1,0 +1,25 @@
+# TT320 — why two exact low returns were lost
+
+The two losses had different causes. On right `2985`, adding the newly earned motions **without deleting anything** was sufficient to lose the return. Deleting the displaced old experience **without adding anything** also produced the loss. On left `3129`, eviction alone was sufficient. Keeping the old bank and appending all the new motions preserved every issued command and the actual powered answer. A larger undifferentiated bank could therefore address the left loss but not the right one.
+
+TT314 wrote 421 genuine motion fragments across twelve right-low practice points, 187 in the first point. We reconstructed each point's entrance and exit digest from the exact earned tags and final checkpoint. All 347 shared rows, including their order, public query keys, issued movements and tags, matched byte for byte. The two frozen counterfactuals keep either all 768 old rows and append the exact 421 new ones, or keep just the 347 factual survivors. No motion was added during these tests. [Fixed factorization and input hashes](protocol.json)
+
+| Same actual opening | Original old, 768 | Full trained, 768 | Append only, 1,189 | Evict only, 347 |
+|---|---|---|---|---|
+| Right `2985` | Paid, powered reply | Untouched, out | Untouched, out | Untouched, out |
+| Left `3129` | Paid, powered reply | Untouched, out | Paid, same powered reply | Untouched, out |
+
+Every run uses the original card, measured release, commissioned opponent opening, ordinary TT273 replies, and complete real camera/encoder control path. The actual far strike, powered separation, and near bounce match within each release in all conditions. For the archived endpoints, signed commands and all native events match through the diagnostic boundary. All misses played out to the natural out ruling. Paid points stop on the actual third alternating legal return, which verifies the far reply, not the near arm returning that next ball. The original longer games are not rerun or counted as new wins. [Both complete first-answer contrasts and hashes](factorization.json)
+
+## Where the movements changed
+
+- **Right `2985`, tick 55.** The input key and public values were unchanged. In the original bank, the sole nominally legal finalist was a transported motion from shared group `605/2`, distance 1.47844, with agreement on both uncertainty trials. In append-only, four strictly closer earned groups took four of seven retrieval slots and `605/2` fell outside the shortlist despite still being in memory. There was no nominally legal finalist. The learner issued a preparatory movement from new group `615/1` and never touched the ball. Evict-only still retrieved `605/2`, but removing the old support changed the anchor list and the selected motion was instead a sampled demo descendant. An old group used in the successful movement at tick 60, `582/1`, was also absent in the eviction arms. This does not establish which old row or combination was necessary.
+- **Left `3129`, tick 70.** Eviction removed `594/1`, the only online fragment group among the original seven seeds. The original accepted path was not that fragment. It was a sampled and transported descendant of offline demo `661`, and the only nominally legal finalist had uncertainty agreement zero. Without `594/1`, the altered proposal search produced no legal finalist and actually issued preparation descended from a different offline demo, `5943`. Newly earned groups did not enter the seven alternatives at this fork. Append-only later changed the lists at tick 75, but selected the same movement and reproduced both the original 164 signed controls and all events. This is loss of candidate context, not proof of a directly copied old stroke.
+
+Read-only reversal of online insertion order never changed selected retrieval through either fork. There were no exact ties at the six-anchor or eight-nominal-finalist boundaries at those forks. The audit records the chosen uncertainty agreement, not the entire separate TT43 risk rerank score vector. In the right append-only and both left eviction arms, there was no legal finalist for a risk rerank to rescue. The left reference's actual legal payment despite nominal agreement zero also argues against requiring agreement on both uncertainty trials.
+
+These two local diagnoses support protecting older candidate context, not merely preserving the last issued fragment. On the right, stronger protection would need to keep an older proposal route eligible through native nomination, expansion, and issue. Simply increasing storage or changing tie order is not supported. We do not nominate a replacement controller from these postselected cases. Any later protection needs an equal-budget, unfiltered prospective comparison that also measures useful new motions and typical whole points.
+
+## Reproduce
+
+Use the ordinary native one-worker environment and run `python -m scripts.experimental.tt320_low_memory_interference run`, then `report`. Raw `2985-*` and `3129-*` gzip tapes contain native events and the read-only stock search windows. The four raw tapes per release retain both positives and failures.
