@@ -1,5 +1,8 @@
 # TT374 — one continually updated bank with functional protection
 
+
+![Legal arm returns on every held launch for the two learning rules and their common entrance](held-comparison.png)
+
 **Do not replace ordinary FIFO with this guard.** On the eight fresh full points it raised the median to 4.5 own legal returns, from 3.5 at entrance and 2.5 after the matched FIFO course. Its entire total advantage came from one verified 31-return point. On the separate earlier eight it fell to a median of 3, versus 5 at entrance and 7 after FIFO, and lost an exact already paid-and-answered opening. The exact read protection worked as designed but did not preserve broad play. [All scored comparisons](results.json)
 
 | Complete frozen cohort | Bank | Own / far legal | Median own | ≥5 / ≥15 | Best own |
