@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current research, resumed 2026-12-02 UTC
+## Paused at user request, 2026-12-02
+
+Research workers stopped. Resume only on user request. The table-tennis milestone remains open. The best central point had 22 legal returns, while typical held games remained short. The 100-return and broad-coverage goals are still outstanding.
+
+The latest direct joint-rate learner reproduced all six practiced legal, answered shots when given the demonstrated outgoing goal (previously four of six). On distinct nearby launches with a measurable goal it reproduced two of four, previously one. One of five assigned neighboring shots lacked a usable two-plane goal. The earlier goal-conditioned controller scored one legal return across 12 fresh mixed games versus four for the starting controller. Start from the preserved direct-control checkpoints and test whether goal selection and joint-rate feedback can improve actual repeated returns on independent, mixed launches. Practice demonstrations are allowed and held games use the direct learner. [Joint control and transfer](../../artifacts/tt416_achieved_intents/README.md)
+
+Choosing between controllers gave one return across 16 new mixed games, versus four from the stronger single alternative. Changing post-hit recovery lengthened one practice rally from one to 13, then lowered held central returns from 27/41 to 21/36 over 16 starts. Keep the original recovery. The separate wider comparison paused with all 16 historical comparisons and all 24 fresh baseline games saved, plus 15 of 24 fresh damping games. The wider comparison is incomplete. No TT419 experiment was launched. [Controller choices](../../artifacts/tt415_student_choices/README.md) · [Recovery](../../artifacts/tt417_recovery_learning/README.md) · [Paused wider comparison](../../artifacts/tt418_wider_recovery)
+
+## Earlier research, 2026-12-02 UTC
 
 The active milestone is table tennis. Train the direct joint controller to sustain rallies consistently when the powered opponent independently varies shots across the arm’s demonstrated reach. Measure the distribution of full-game returns on independent launches, preserve every miss and far delivery failure, and physically replay an uninterrupted 100 legal arm returns. The planner can teach by demonstration and provide a comparison score. Cross-skill reuse guides the choice of learner inputs, memory and outputs. Transfer testing is deferred. TT390 inferred 33 ms of previously undisclosed delay from commands and encoders, then recovered its original timing estimate 1.13 simulated seconds into switch-back. Delayed returns stayed at five across eight held games. [General architecture and transfer criteria](../plans/2026-11-21-continual-world-and-body-learning.md) · [Actual lag-to-normal switch-back](../../artifacts/tt390_switchback/README.md)
 
