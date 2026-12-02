@@ -1,0 +1,25 @@
+# Legal flights into witnessed cells outside the original five zones
+
+The first native commissioning of the cell portfolio kept **12/12 legal openings** on the exact same twelve stationary launch recordings as TT263. Five used newly requested three-dimensional cells and **all five crossed their exact planned native witness**. The other seven used the original TT263 portfolio as an explicit pre-impact fallback, and all seven reproduced the original complete referee tape. Five timed three-dimensional cells appeared in the new real flight paths where none appeared in a full rescan of the prior native paths under the same stricter TT259 witness rule. This is positive flight evidence, not a claim that a moving arm can return all five or that the sampled arm workspace is fully offered. [Sealed assignment](protocol.json) · [Native tapes, all attempts, and actual flight atlas](stationary.json.gz)
+
+We start with the TT272 10 cm lateral × 5 cm height grid, then keep separate contact-depth bands with boundaries −1.85, −1.60, −1.40, −1.20, −1.00 and −.85 m. A candidate three-dimensional cell needs native attained geometry from at least two independent TT259 motion programs. Gates retain the original finite 30 mm patch radius, direction neighborhood of an actually tested ingress ray, conservative face approach direction and timing with no enlarging of the existing TT261 tolerances. Cells never previously observed by TT272's selected patch or early contact convention are distinguished from a new depth band at the same x/z. Qualifying candidates are based on 83 sampled cells with multiple independent route programs. The prospective proposed set covers 63 of those cells in several moderate strata. The exact commissioned portfolio tried only 23 distinct cells. [TT272 sampled workspace](../tt272_reachable_coverage/README.md) · [TT259 independently executed joint routes](../tt259_stock_sweep/README.md)
+
+The physically loaded far paddle draws three different cells with continuous aim variations from the assigned stratum before any impact. It plans in order on the actual current far incoming ball and verifies legal native bounce and exact cell ingress before committing a stroke. If no novel option is currently feasible, it tries the original independently seeded TT263 portfolio in its original order. A selected option cannot be swapped afterward, even during a model refresh. The policy does not read future near behavior or score, change the referee, or replace a released ball. The stationary commission uses three starts per prespecified stratum and counts every naturally completed start. In normal active use the opening and each reply draw a random stratum from the per-reception stream. [Drop-in far opponent](../../scripts/experimental/tt273_cell_opponent.py)
+
+| Prospective first stratum | Exact novel-cell opens / assigned | Original-portfolio opens |
+| --- | ---: | ---: |
+| Higher new x/z | 0/3 | 3 |
+| Moderate new x/z | 1/3 | 2 |
+| Lower or wider new x/z | 2/3 | 1 |
+| Same x/z, different depth | 2/3 | 1 |
+
+The real new selected flight proofs included a negative wing at (−.348, −1.359, 1.181) m, a positive wing at (+.289, −1.244, 1.197) m, and a high-central ball at (+.017, −1.294, 1.171) m. The same lateral-height cell at x = −.30…−.20 and z = 1.05…1.10 m was physically delivered in a different depth band on two independent launches. Its two exact crossings were at y = −1.131 and −1.151 m. This was already an x/z cell in TT272's broad *single-observation* audit, but not one seen through a timed independent TT259 patch on any prior full path. One complete positive flight crossed an additional adjoining depth band while staying in the new high-central x/z cell. Against TT272's broader observation convention there are three new x/z cells and two extra depth bands at the same x/z. Under the same-gate full-path rescan the difference is five three-dimensional cells and four x/z cells. The rescan includes both known active panels and both historical TT263 stationary cohorts and does not count a mere early touch as a timed patch crossing.
+
+The upper stratum at z ≥1.25 m failed on all three planned openings. Nine primary high-cell searches returned 162 native first-bounce candidates, none qualified for a timed high ingress in their requested cell. That identifies a present far-delivery limitation, not proof that the high poses are unreachable or that no stronger far trajectory exists. Keep those prospectively failed asks visible. Across all 14 requests, including two later requests after incidental stationary contacts without resulting legal far offers, 25 of 30 cell searches failed. Commissioning used 17.82 CPU seconds versus 8.08 in the unchanged TT263 runs. That supports a limited active assessment of the new arrivals, not installing the more expensive planner in longer training runs without evidence the near arm can use them.
+
+```sh
+export PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+python -m scripts.experimental.tt273_cell_commission run
+python -m scripts.experimental.tt273_cell_commission report
+python -m pytest -q tests/test_tt273_cell_opponent.py
+```
