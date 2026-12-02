@@ -1,0 +1,7 @@
+{
+  "physical_trials_before_correction": 0,
+  "outcomes_used": false,
+  "failed_scope": "Unsealed phase-bank inventory only, before any stock or changed reissue",
+  "reason": "The first implementation used the ball depth at the first confidently outgoing optical sample as the impulse depth. The detector explicitly needs multiple later images to recognize a direction change, so that position is downstream along the outgoing arc. It created widely incompatible comparisons between estimated incoming travel time and the outgoing detector's recognition clock: only two donor phases passed even their own donor alignment check.",
+  "correction": "Use existing optical-only tt39 turn_time to estimate the reversal from both earlier recorded trajectory pieces. Extrapolate the past saved incoming observations to that clock to obtain the archived phase depth. No native strike time, blade geometry, hidden ball state or target outcome enters the acting candidate. The originally declared three deficit cases, deterministic paid-control assignment, same-tail joint solve, same public query/rate thresholds and physical gate are unchanged."
+}
