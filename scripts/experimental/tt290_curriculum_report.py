@@ -7,6 +7,7 @@ import numpy as np
 
 from . import tt290_interleaved_curriculum as design
 from .tt290_resume import checked
+from .tt19_view_full_game import digest_json
 from .tt111_course_report import paired_delta
 from .tt4_transfer_trial import _hash, _read, _write
 from .tt49_cumulative_memory import load_rows, identical
@@ -154,14 +155,19 @@ def held_stats(d):
 
 
 def pair(a,b):
-    out=[]; changes=Counter(); transitions=Counter()
+    out=[]; changes=Counter(); transitions=Counter(); after_outer=Counter(); outer_matches=Counter()
     for c,u,v in zip(a['cards'],a['rows'],b['rows'],strict=True):
         exact=NORMAL.same_offers(u,v)
         ua=u['placements']['delivered']; va=v['placements']['delivered']
+        um={p['leg']:box_outer(p,q) for p,q in zip(ua,u['tt278'],strict=True)}
+        vm={p['leg']:box_outer(p,q) for p,q in zip(va,v['tt278'],strict=True)}
         for e in exact:
             tag=f'{int(e["near_paid"][0])}_to_{int(e["near_paid"][1])}'
             changes[tag]+=1
             i,j=e['before_leg'],e['after_leg']
+            e['spatial']=[um[i],vm[j]]
+            if all(s.startswith('outer_') for s in e['spatial']):
+                outer_matches[tag]+=1
             if i and j:
                 # Require that both previous actual arrivals were also the
                 # same and paid before identifying a matched recovery transition.
@@ -169,11 +175,16 @@ def pair(a,b):
                 if started and started['near_paid']==[True,True]:
                     e['previous_common_paid']=True
                     transitions[tag]+=1
+                    e['previous_spatial']=[um[i-1],vm[j-1]]
+                    if all(s.startswith('outer_') for s in e['previous_spatial']):
+                        after_outer[tag]+=1
         out.append(dict(id=c['id'],own=[r['score']['learner'] for r in (u,v)],far=[r['score']['opponent'] for r in (u,v)],
                         exact=exact,blank=[not ua,not va]))
     d=[v['own'][1]-v['own'][0] for v in out]
     large=max(range(len(d)),key=lambda i:abs(d[i])); pos=max(range(len(d)),key=lambda i:d[i])
-    return dict(rows=out,matched_actual_pay=dict(changes),matched_after_previous_common_paid=dict(transitions),delta=paired_delta(d),
+    return dict(rows=out,matched_actual_pay=dict(changes),matched_actual_outer_pay=dict(outer_matches),
+                matched_after_previous_common_paid=dict(transitions),matched_after_previous_common_outer_paid=dict(after_outer),
+                delta=paired_delta(d),
                 without_largest_abs=dict(id=out[large]['id'],delta=paired_delta(d[:large]+d[large+1:])),
                 without_largest_gain=dict(id=out[pos]['id'],delta=paired_delta(d[:pos]+d[pos+1:])) if d[pos]>0 else None)
 
@@ -227,7 +238,27 @@ def verify():
             if q['clearance']['penetration_samples'] or q['clearance']['samples']<=0:
                 raise ValueError('New identical arrival differed in independent replay')
             proof[role]=q
-    _write(VERIFY,dict(result_sha256=_hash(OUT),first_exact_new_paid_match=item,proof=proof))
+    aliased=None
+    oldproof=NORMAL.ROOT/'native-witness.json'
+    if oldproof.exists():
+        archive=_read(oldproof); match=archive.get('match') or {}
+        ident=match.get('id')
+        lost=next((dict(id=r['id'],**q) for r in result['mixed_vs_ordinary']['rows'] for q in r['exact']
+                   if r['id']==ident and q['incoming_sha256']==match.get('incoming_sha256') and q['near_paid']==[True,False]),None)
+        if lost and archive.get('replays'):
+            verified={k:next(r for r in _read(path)['rows'] if r['shot']['id']==ident) for k,path in PANELS.items()}
+            entrance,mixed=(verified[k] for k in ('entrance','mixed_exit'))
+            if entrance['actions']==mixed['actions'] and all(digest_json(entrance[k])==digest_json(mixed[k])
+                                                       for k in ('events','placements','score')):
+                for role,name in (('before','entrance'),('after','ordinary_exit')):
+                    v=archive['replays'][role]
+                    if v['native_sha256']!=digest_json(verified[name]['events']) or v['clearance']['penetration_samples']:
+                        raise ValueError('Reused native replay does not match both archived physical outcomes')
+                aliased=dict(against_ordinary=lost,original_witness=str(oldproof),original_witness_sha256=_hash(oldproof),
+                             exact_mixed_equals_entrance_actions_events_placements_scores=True,
+                             common_action_sha256=digest_json(mixed['actions']),
+                             native_sha256=digest_json(mixed['events']),mode='Existing replay reused, no new held rollout')
+    _write(VERIFY,dict(result_sha256=_hash(OUT),first_exact_new_paid_match=item,proof=proof,same_miss_as_verified_entrance=aliased))
 
 
 if __name__=='__main__':
