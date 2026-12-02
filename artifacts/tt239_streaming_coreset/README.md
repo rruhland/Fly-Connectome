@@ -117,3 +117,16 @@ checkpoint files. The source decision derivation is
 original `scripts.experimental.tt239_memory_replay exam` resumes from
 the saved complete pair, with the same bank hashes and docket. Do not
 rerun the completed source ancestry stage.
+
+## Completed paired assessment after resumption
+
+All sixteen assigned games finished. Each group used one fixed-capacity motor memory and an identical native TT37 opponent stream on each release. The diverse bank retained more performance than simply taking the newest 768 movements. Much of its advantage could also be obtained by retaining a random age-matched collection.
+
+| Frozen bank | Legal arm returns | Median | Reached 5 | Reached 15 | Best |
+|---|---:|---:|---:|---:|---:|
+| Starting age-32 bank | 158 | 9 | 10 | 3 | 27 |
+| Age-96 most recent | 88 | 3 | 6 | 1 | 22 |
+| Age-96 age-matched random | 128 | 6 | 10 | 2 | 33 |
+| Age-96 diverse bank | 137 | 6.5 | 8 | 4 | 25 |
+
+In the first eight, the diverse bank scored 70 against 35 for recent-only and 31 for age-matched random. It met the prospective condition for the second block. In the next eight it scored 67 against 53 recent-only and 97 random. It actually issued later learned roots followed by a legal return and opponent answer on 13 distinct releases across the 16 games. On exactly shared arrivals it rescued one against random, and changed no immediate outcomes against recent-only or the age-32 bank. These data concern the bounded opponent and one factual learning history. [All native paired games, action lineage, and full assessment](assessment.json.gz)
