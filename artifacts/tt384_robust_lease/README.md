@@ -1,0 +1,14 @@
+# Keep an already selected motion through its predicted contact
+
+On the reused eight-game mixed-height panel, an impact-length motor lease raised legal arm returns from **26 to 43**, median **3 to 5**. Four games lengthened and four tied. The improvement remained +12 after dropping the largest pair. Ordinary play rose from 55 to 65 and median 5 to 8, but fell by five returns without its largest gain. One ordinary game shortened from 19 to five. **No exact incoming ball changed from paid to missed or vice versa** on either panel. Keep the stock reference. The treatment improved actual rally paths under mixed play on these repeated starts, but did not pass its separate gate for rescuing the same hard ball and has not been tested on a fresh panel. [Complete comparison](results.json)
+
+| Opponent and policy | Arm / powered opponent legal returns | Median own | At least five | Scores by launch |
+|---|---:|---:|---:|---|
+| Mixed stock | 26 / 32 | 3 | 3 | 3, 1, 8, 6, 0, 0, 5, 3 |
+| Mixed lease | 43 / 49 | 5 | 5 | 5, 1, 13, 11, 0, 0, 5, 8 |
+| Ordinary stock | 55 / 61 | 5 | 4 | 3, 11, 12, 3, 0, 0, 19, 7 |
+| Ordinary lease | 65 / 71 | 8 | 5 | 18, 11, 13, 3, 0, 0, 5, 15 |
+
+The normal planner kept searching every five controls. Once it selected an already screened two-vote motion, the treatment kept that exact sequence through the rounded-up predicted contact clock, at most the original 21-control sequence. Another two-vote winner, visible outbound motion, or expiry released it. The existing powered opponent, sensors, command rails and frozen six-game motor memory stayed fixed. No additional candidate was generated. Five of eight points under each opponent had a changed command. Respectively 22 ordinary and 27 mixed controls were overridden with a different issued rate vector. All sixteen treatment points terminated naturally. Each comparison had 17 identical matched incoming balls and zero changed legality on those balls. The mixed-height 11913 again contained both independently witnessed strict heights in its full natural point, now with 11 arm returns. [Sealed comparison](protocol.json) · [Mixed action tapes](mixed.json.gz) · [Ordinary action tapes](ordinary.json.gz)
+
+In both opponent comparisons on 9529, the first physical change was not an interception. First touch was identical at control 88.75, the changed continuation was issued at 89, and racket separation occurred at 89.375. Signed forward and upward separation speeds changed by +.0048 and +.0110 m/s. The following ball bounced 5.5 cm further inward. Both arms paid and got a powered response to that first ball. The ordinary point went from three to 18 and mixed from three to five. A small change during actual contact can cause a large change in a whole point even when the receiver's ability on that same incoming ball has not changed. The resulting longer points are real, but should not be read as direct evidence of learning new interceptions.
