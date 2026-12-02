@@ -1,0 +1,24 @@
+# TT375 — actual exploration around a backward physical contact
+
+Four new continuous motions all issued on the exact ordinary 6908/13 ball. None touched, scored, or earned an answer. The new trajectories did bring the blade closer laterally, but brought it too far down. Actual stereo supplied no new signed departure to learn from, so the two reserved refinements and the held and paid roles never opened. [Actual learning gate](practice-results.json) · [All five physical branches](physical/)
+
+TT369's previously rejected stock movement had actually touched this ball, but sent it backward. The old final slate contained no predicted legal option. Here it is just a measured motor exploration seed. The original 30 Hz detector and encoder clocks were reconstructed from its true signed tape. Its distinct public stereo deflection used four pre and two post images, giving a backward y velocity of −2.808 m/s. The policy didn't get actual contact time or placement from the physical evaluator. It used the observed public search packet and its own state. The baseline exact zero reproduced the original backward contact, physical event stream, command and placement ledger. [Source observer tape](seed-camera.json.gz) · [Source and observer plan](sensor-protocol.json)
+
+At the same exact causal stock search, each new trajectory used a small phase warp, a smooth in-plane joint reference displacement inferred from projected public flight and own kinematics, and an outward terminal drive ramp. There was no nominal legal or geometric action admission. A checked single-thread COW worker recreated the intact earlier native state only once for all five physical rehearsals. Actual encoder difference at handoff was zero and actual/reference difference was (2.33\times10^{-14}) rad. The stock limiter, normal net, body guard and powered far actor stayed unchanged. This is repeatable simulation practice on one difficult ball, not a valid held result. [Prespecified physical population and rules](practice-protocol.json)
+
+The observed outcome is the physical difference between these attempted corrections, not a rejected simulation. All four changed the common actual action tape on 31–32 controls. At the fixed shared actual photo time just before the original contact, the new motions reduced the lateral ball-to-center gap from 61.7 mm to 4–8 mm, but the vertical gap grew from 74.1 mm to 187–229 mm. The design's intended displacement was nearly entirely lateral. The error arose in the realized whole-arm movement, not from a failure to send commands or a difference in the actual incoming ball. These four alternatives all explore a coupled physical neighborhood. They do not identify other useful directions or prove that the ball is in principle unreachable. [Actual cross-axis camera and encoder measurements](cross-axis-audit.json)
+
+The four revised sensor replays retain the complete native events and original public camera selection up to the treatment. There were no new resolvable signed departures. No native state or unseen forecast score was used to fill in an optical result. All 1,567 detailed-CAD states in the altered windows were checked, with no penetration (minimum separation 16.77 mm including zero). Two startup manifests preserve a too-strict raw last-bit reference check and a raw Python placement comparison before any changed treatment ran. The successful replay uses the same strict canonical native ledger digest as the independent camera reissue. The roster, phase/shape amplitudes and authorization stayed fixed. [Initial startup](practice-startup-draft.json) · [Reference-only startup](practice-reference-startup-draft.json)
+
+This is not TT318's paired reward derivative, since every sample could have earned independently and actual camera effects supply intermediate feedback. It does not use TT48's privileged exact contact state or TT357's one-coordinate late pitch correction. It does show why untethered absolute-reference deformations of one already marginal approach are not yet a practical way to expand the contact library. No paid reference entries were added, and the paid 11100/6 and untouched 5612/6 receipts were left unmodified. [TT318](../tt318_paired_reward_search/README.md) · [TT48](../tt48_exact_repair/README.md) · [TT357](../tt357_public_departure/README.md)
+
+```sh
+export PYTHONPATH=.:src
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1
+export MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 LP_NUM_THREADS=1
+MUJOCO_GL=egl PYOPENGL_PLATFORM=egl python -m scripts.experimental.tt375_stereo_practice seed
+MUJOCO_GL=disable python -m scripts.experimental.tt375_visual_practice first
+MUJOCO_GL=egl PYOPENGL_PLATFORM=egl python -m scripts.experimental.tt375_visual_practice first-camera
+python -m scripts.experimental.tt375_visual_practice learn-first
+python -m scripts.experimental.tt375_path_audit
+```
