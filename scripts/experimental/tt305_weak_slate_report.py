@@ -1,10 +1,15 @@
 """Grade the paired TT305 information-acquisition games, never a policy."""
 from collections import Counter
+from contextlib import closing
 
+import mujoco
 import numpy as np
 
 from . import tt299_failed_contact_information as native, tt302_original_stereo_replay as optics
 from . import tt305_random_weak_slate as trial
+from .tt19_view_full_game import digest_json
+from .tt29_arm_clearance import ArmClearance
+from .tt31_ready import centered
 from .tt4_transfer_trial import _hash, _read, _write
 
 
@@ -15,15 +20,19 @@ def offer(row,tick):
     d=local[-1]
     nxt=next((x for x in row['placements']['delivered'] if x['leg']==d['leg']+1),None)
     out=native.outgoing(row['events'],d)
+    far_sep=next(x for x in row['events'] if x['kind']=='separation' and x.get('collider')=='rival_racket'
+                 and d['far_contact']['time']<=x['time']<=d['near_bounce']['time'])
     observations=optics.grade(row,d,optics.classify(row['tt305']))
     return dict(leg=d['leg'],incoming_sha256=native.incoming(row['events'],d),physical_paid=d['near_landed'],
                 physical_touch=bool(d['near_contact']),hit=None if d['near_contact'] is None else d['near_contact']['time'],
                 separation=None if out is None else out['velocity'],far_answer=nxt is not None,
+                native_incoming=dict(far_contact=d['far_contact'],far_separation=far_sep,near_bounce=d['near_bounce'],
+                                     common_line=d['receive_line']),
                 observation=observations['observer'])
 
 
-def physical_effect(left,right):
-    if not left or not right or left['incoming_sha256']!=right['incoming_sha256']:
+def physical_effect(left,right,*,allow_nonidentical=False):
+    if not left or not right or left['incoming_sha256']!=right['incoming_sha256'] and not allow_nonidentical:
         return None
     a,b=[r['observation'] for r in (left,right)]
     if a['label']!='timed_deflection' or b['label']!='timed_deflection':
@@ -35,6 +44,51 @@ def physical_effect(left,right):
     return dict(optical_delta_mps=diff.tolist(),independent_interval_gap_mps=supported.tolist(),
                 large_distinct_axis=bool(np.any(supported>=.25)),
                 native_delta_mps=np.subtract(right['separation'],left['separation']).tolist())
+
+
+def numerical_difference(a,b):
+    """Record raw discrepancies without replacing the preregistered physical hash."""
+    if not a or not b:
+        return None
+    x,y=[r['native_incoming'] for r in (a,b)]
+    outs={k:x[k]==y[k] for k in ('far_contact','far_separation')}
+    for key in ('time','location','ball','velocity','spin'):
+        outs['near_bounce_'+key+'_max_abs']=float(np.max(np.abs(np.subtract(x['near_bounce'][key],y['near_bounce'][key]))))
+    if x['common_line'] and y['common_line']:
+        for key in ('xyz','velocity'):
+            outs['common_line_'+key+'_max_abs']=float(np.max(np.abs(np.subtract(x['common_line'][key],y['common_line'][key]))))
+    return outs
+
+
+def cad_prefix(docs, cases):
+    wanted={r['id'] for r in cases if r.get('actually_exercised')}
+    if not wanted:
+        return []
+    ready=next(iter(docs.values()))['ready']
+    out=[]
+    open_arena=trial.normal.opponent.arena
+    with centered(ready),closing(open_arena()) as a,closing(open_arena(detail='cad')) as full:
+        for role,d in docs.items():
+            for r in d['rows']:
+                if r['shot']['id'] not in wanted:
+                    continue
+                k=r['tt305']['choice']['tick']; end=min(len(r['actions']),k+75)
+                c=r['placements']['card']
+                a.launch(r['shot'],card=c);a.partner.reset(seed=c['seed'])
+                a.sample_clearance(True)
+                a._cad_reader=(ArmClearance(full.model,tolerance=0.),mujoco.MjData(full.model))
+                for u in r['actions'][:end]:
+                    a.exchange(u,np.zeros(5))
+                expect=r['events'][:len(a.events)]
+                clearance=a.clearance_result()
+                actual_hash,expected_hash=digest_json(a.events),digest_json(expect)
+                exact=actual_hash==expected_hash
+                out.append(dict(id=c['id'],role=role,through_control=end,clearance=clearance,
+                                event_prefix_matches=exact,native_event_sha256=actual_hash,
+                                independent_expected_event_sha256=expected_hash))
+                print('TT305 CAD', role,c['id'],clearance['samples'],
+                      clearance['penetration_samples'],exact,flush=True)
+    return out
 
 
 def report():
@@ -67,11 +121,13 @@ def report():
             before=[i for i,row in enumerate(enc[0]) if row[0]*optics.DT<hit]
             motion=np.linalg.norm(enc[1][:,7:10]-enc[0][:,7:10],axis=1)
             actual_delta_radius=float(max(motion[before],default=0.))
+            exact=bool(u and v and u['incoming_sha256']==v['incoming_sha256'])
             s.update(choice=l,same_issued_prefix=True,first_actual_changed_control=first,
                      actually_exercised=first is not None and first<k+5,
                      max_achieved_precontact_blade_shift_m=actual_delta_radius,
-                     matched_actual_incoming=bool(u and v and u['incoming_sha256']==v['incoming_sha256']),offers=[u,v],
-                     supported_echo_contrast=physical_effect(u,v))
+                     matched_actual_incoming=exact, offers=[u,v], supported_echo_contrast=physical_effect(u,v),
+                     nonidentical_incoming=None if exact else numerical_difference(u,v),
+                     nonidentical_echo_contrast=None if exact else physical_effect(u,v,allow_nonidentical=True))
         elif not s['same_all_commands'] or not s['same_all_events']:
             raise ValueError('An untriggered branch changed ordinary play')
         result.append(s)
@@ -87,7 +143,8 @@ def report():
                  matched_actual_incoming=sum(bool(x.get('matched_actual_incoming')) for x in result),
                  visible_signed_contrasts=sum(bool((x.get('supported_echo_contrast') or {}).get('large_distinct_axis')) for x in result),
                  opening_ledger={k:dict(v) for k,v in opens.items()},promotion=False)
-    _write(trial.ROOT/'practice-results.json',dict(plan_sha256=_hash(trial.PLAN),summary=summary,paired=result))
+    _write(trial.ROOT/'practice-results.json',dict(plan_sha256=_hash(trial.PLAN),summary=summary,paired=result,
+                                                 changed_prefix_cad=cad_prefix(docs,result)))
     print(summary,flush=True)
 
 
