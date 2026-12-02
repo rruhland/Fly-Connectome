@@ -71,12 +71,12 @@ def seal():
                   reply_seed=unused_seed()) for j, i in enumerate(chosen)]
     ref = np.asarray([vector(r) for r in recordings.values()])
     ref = ref[np.all((bounds[0] < ref[:, :6]) & (ref[:, :6] < bounds[1]), axis=1)]
-    eligible = np.asarray([vector(rotate(recordings[i])) for i in ids])
+    transformed_states = np.asarray([vector(rotate(recordings[i])) for i in ids])
     p = dict(source=str(reference.FEEDS), source_sha256=_hash(reference.FEEDS),
              TT297_sha256=_hash(reference.PLAN), seed=SEED, bounds=bounds.tolist(),
              possible=len(ids), eligible_ids_sha256=digest_json(ids), axes=AXES,
              historical_position_velocity_spin_median=np.median(ref, axis=0).tolist(),
-             new_position_velocity_spin_median=np.median(eligible, axis=0).tolist(),
+             new_position_velocity_spin_median=np.median(transformed_states, axis=0).tolist(),
              ready=_read(native.PLAN)["ready"], cards=cards,
              raw={str(i): recordings[i] for i in chosen}, shots={str(i): rotate(recordings[i]) for i in chosen},
              method="Uniform among unique previously unassigned opposite-end original measurements within the "
