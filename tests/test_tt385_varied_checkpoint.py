@@ -27,3 +27,12 @@ def test_complete_full_comparisons_and_actual_matched_shots():
         for r in law['cohorts'].values():
             assert r['all']['far_failure_on_legal_feed']==1
             assert all(x['native_end']['physical_terminal']=='point' for x in r['rows'])
+
+
+def test_two_actual_heights_earned_powered_replies_in_one_reproduced_full_point():
+    d=_read(t.ROOT/'4361-both-heights-native.json')
+    assert d['trial_protocol']==_hash(t.PLAN) and d['archive_sha256']==_hash(t.tape('mixed'))
+    assert d['release']==4361 and d['actual_counted']==[7,8]
+    lower=[x for x in d['height_hits'] if x['actual_lower'] and x['powered']]
+    upper=[x for x in d['height_hits'] if x['actual_upper'] and x['powered']]
+    assert len(lower)==2 and len(upper)==1 and upper[0]['independent_timed_upper']
