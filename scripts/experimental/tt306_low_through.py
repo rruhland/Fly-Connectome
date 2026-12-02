@@ -15,6 +15,8 @@ DT=1/60.
 ROOT=Path('artifacts/tt306_low_acquisition')
 DRY=ROOT/'rehearsal.json'
 SOURCE=Path('artifacts/tt287_ordinary_cell_learning/live.json.gz')
+DEMO=Path('artifacts/tt292_face_curriculum/ordinary-pace-3514-replay.json.gz')
+DEMO_REWARD=Path('artifacts/tt292_face_curriculum/ordinary-pace.json.gz')
 # Signed parameter level one, applied in independent *relative* joint-rate
 # directions. Encoder-only rehearsal measures whether they remain independent.
 LEVELS=((0,0),(-1,0),(1,0),(0,-1),(0,1))
@@ -46,8 +48,13 @@ def swing(ik, b, incoming, q, dq, time, eta):
     if (radial>.065 or abs(face_vector@face-.026)>.025 or face@n<.88 or
             np.max(abs(q1-q))/max(eta,.06)>5.6):
         return None
+    return construct(ik,q1,b,incoming,q,dq,time,eta)
+
+
+def construct(ik,q1,b,incoming,q,dq,time,eta,known_rate=None):
+    actual,face,J,Jn=ik.pose(q1,jacobian=True)
     jac=np.r_[J,.085*Jn]
-    rate=solve(jac,np.r_[.68*n+[0.,0.,.08],np.zeros(3)])
+    rate=(solve(jac,np.r_[.68*face+[0.,0.,.08],np.zeros(3)]) if known_rate is None else known_rate)
     qset=q1+solve(jac,np.r_[[0.,-.058,-.033],np.zeros(3)])
     early=solve(jac,np.r_[[0.,.008,-.038],np.zeros(3)])
     pitch=np.array([0.,-face[2],face[1]])
@@ -55,6 +62,20 @@ def swing(ik, b, incoming, q, dq, time, eta):
     return dict(start=time,hit=time+eta,q=q.copy(),dq=dq.copy(),q1=q1,qset=qset,
                 rate=np.clip(rate,-4.1,4.1),early=np.clip(early,-.25,.25),late=np.clip(late,-1.7,1.7),
                 b=b,incident=incoming,center=actual,normal=face)
+
+
+def observed_demo():
+    """Single public paid pose/twist, not a teacher path or a native contact clock."""
+    demo=_read(DEMO)['public']; matches=[r['tt292'] for r in _read(DEMO_REWARD)['rows'] if r['shot']['id']==3514]
+    if len(matches)!=1 or not matches[0]['qualification']:
+        raise ValueError('The public scaffold donor must have paid and drawn a legal reply')
+    cert=matches[0]['face_visual']; tick=cert['estimated_tick']
+    a,b=next((a,b) for a,b in zip(demo,demo[1:]) if a['tick']<=tick<b['tick'])
+    f=(tick-a['tick'])/(b['tick']-a['tick'])
+    qa,qb=[np.asarray(w['q'])[:5] for w in (a,b)]
+    return (qa+f*(qb-qa),(qb-qa)/((b['tick']-a['tick'])*DT),
+            dict(release=3514,estimated_tick=tick,interpolation_ticks=[a['tick'],b['tick']],
+                 optical_point=cert['forecast_xyz'],encoder_source=_hash(DEMO),reward_source=_hash(DEMO_REWARD)))
 
 
 def desired(shot, level, t, q, dq, ref, bounds, model):
@@ -87,7 +108,7 @@ def rehearsal():
         return v
     secs=process_time();br=_read(SOURCE)['ready'];model,source=body.body_fit()
     results=[]
-    p=np.array([-.060,-1.57,.984]); incoming=np.array([.3,-3.22,.71]); hit=.37
+    pose,rate,source_demo=observed_demo(); p=np.asarray(source_demo['optical_point']); hit=.37
     with centered(br),closing(far.arena()) as a,closing(far.arena(detail='cad')) as cad:
         ik=BladeIK(a); bounds=(ik.low,ik.high); controls=a._arm_ids[1][2]
         stride=a._joint_increments[controls]*a.frameskip
@@ -96,9 +117,7 @@ def rehearsal():
             a.sample_clearance(True)
             a._cad_reader=(ArmClearance(cad.model,tolerance=0.),mujoco.MjData(cad.model))
             q=a.joints.copy();ref=np.array(br);prev=q.copy();log=[]
-            shot=swing(ik,p,incoming,q[:5],np.zeros(5),0.,hit)
-            if shot is None:
-                break
+            shot=construct(ik,np.clip(pose,*bounds),p,np.zeros(3),q[:5],np.zeros(5),0.,hit,known_rate=rate)
             for t in range(29):
                 q=a.joints.copy();dq=(q-prev)/DT;prev=q.copy()
                 ans=desired(shot,level,t*DT,q[:5],dq[:5],ref[:5],bounds,model)
@@ -123,7 +142,8 @@ def rehearsal():
     else:
         pass_=False
     report=dict(code=_hash(Path(__file__)),entrance=_hash(SOURCE),separate_public_motor_fit=source,
-                context=dict(point=p.tolist(),incident=incoming.tolist(),target_clock_s=hit),
+                context=dict(demonstration=source_demo,point=p.tolist(),target_clock_s=hit,
+                             demonstrated_configuration=pose.tolist(),demonstrated_rate=rate.tolist()),
                 actual_rehearsals=results,contrast_rows_by_columns=None if contrasts is None else contrasts.tolist(),
                 pass_distinct_attained_authority=pass_,legal_reward_or_credit_count=0,cpu_s=process_time()-secs)
     ROOT.mkdir(exist_ok=True,parents=True);_write(DRY,report)
