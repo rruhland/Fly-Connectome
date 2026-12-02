@@ -34,10 +34,16 @@ def segment(q0,d0,q1,d1,elapsed,duration):
 def swing(ik, b, incoming, q, dq, time, eta):
     """Plan the hand-designed scaffold without input from the ordinary stroke bank."""
     n=desired_shot(b,incoming,1,(0.,.44),3.75)
-    q1,(actual,face,J,Jn)=ik.fit(b-.026*n,n,q)
+    # Offset the desired center along the face so the incoming ball is aimed
+    # at the lower interior; the 42 mm patch leaves 34 mm to the metal rim.
+    up=np.array([0.,0.,1.])-n[2]*n
+    target=b-.026*n+.042*up/np.linalg.norm(up)
+    q1,(actual,face,J,Jn)=ik.fit(target,n,q)
+    face_vector=b-actual
+    radial=np.linalg.norm(face_vector-(face_vector@face)*face)
     # A fixed geometry and body speed feasibility check, not a prediction
     # of a return. Keep the measurement of the signed exit empirical.
-    if (np.linalg.norm(actual-(b-.026*n))>.052 or face@n<.88 or
+    if (radial>.065 or abs(face_vector@face-.026)>.025 or face@n<.88 or
             np.max(abs(q1-q))/max(eta,.06)>5.6):
         return None
     jac=np.r_[J,.085*Jn]
@@ -81,7 +87,7 @@ def rehearsal():
         return v
     secs=process_time();br=_read(SOURCE)['ready'];model,source=body.body_fit()
     results=[]
-    p=np.array([-.115,-1.445,.981]); incoming=np.array([.3,-3.22,.71]); hit=.37
+    p=np.array([-.060,-1.57,.984]); incoming=np.array([.3,-3.22,.71]); hit=.37
     with centered(br),closing(far.arena()) as a,closing(far.arena(detail='cad')) as cad:
         ik=BladeIK(a); bounds=(ik.low,ik.high); controls=a._arm_ids[1][2]
         stride=a._joint_increments[controls]*a.frameskip
