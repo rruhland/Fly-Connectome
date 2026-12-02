@@ -21,9 +21,25 @@ The table includes every assigned start. Across both panels there were 36 issued
 
 For actual active encounters, use an all-assigned action-only trace after the full panel has finished. It runs without the learner, checks original native events, physical placements, and score, and then records each actual offered path. [Active native auditor](../../scripts/experimental/tt263_reactive_native_audit.py)
 
+## Full active entrance-panel audit
+
+A single action-only replay graded all twelve assigned TT264 entrance points without the near learner. It reproduced all **7,038 issued controls**, the native referee and contact events, physical placements and scores. There were **70 prospective requests**, 69 legal far feeds and **69 legal deliveries**, including 24 selected alternatives. There were zero far delivery failures after a legal feed. The remaining request followed a near strike that did not supply a legal feed. The arm paid 57 of the 69. This is an independently replayed entrance-panel description, not the effect of later learning. [Complete active native evidence](entry-native-audit.json.gz) · [Source full games](../tt264_reactive_games/entry.json.gz)
+
+| Observed receiving result | Legal offers | Arm legal returns | Distinct source launches with confirmed patch |
+| --- | ---: | ---: | ---: |
+| Core patch | 20 | 20 | 8 |
+| Left patch | 13 | 9 | 8 |
+| Right patch | 7 | 1 | 6 |
+| High patch | 5 | 5 | 4 |
+| Forward-low patch | 9 | 8 | 5 |
+| Native arm contact before observing the timed patch | 15 | 14 | — |
+
+Confirmed non-core paths were **34/69** of all legal balls. The 54 confirmed paths spread across every sector and give 4.46 effective sectors. Their high patches reached z = 1.244 m and low patches reached .921 m. Outer wings reached x = −.401 and +.426 m. Fifty-three paths also met the exact requested-target check. One high path entered a timed high patch but the observed target did not meet precision margins. The 15 early contacts are separately retained, not called misses or counted as timed patch support. Of the 12 right-selected legal offers, seven were observed at the timed right patch and one of those was paid. Five more had earlier native blade contact and four paid, for **5/12** by selected sector. Right was therefore an actual demonstrated weakness rather than an unavailable requested lane. The contact-censored rows contained ten core-selected and five right-selected balls, and no untouched legal flight lacked a timed physical proof. [Active replay implementation](../../scripts/experimental/tt263_reactive_native_audit.py)
+
 ```sh
 export PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 python -m scripts.experimental.tt263_reactive_commission run
 python -m scripts.experimental.tt263_reactive_commission report
+python -m scripts.experimental.tt263_reactive_native_audit artifacts/tt264_reactive_games/entry.json.gz artifacts/tt263_reactive_opponent/entry-native-audit.json.gz
 python -m pytest -q tests/test_tt263_reactive_opponent.py
 ```

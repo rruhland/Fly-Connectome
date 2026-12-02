@@ -1,6 +1,7 @@
 """Trace all actual native offers from a sealed active TT263 tape, without the learner."""
 
 import argparse
+from collections import Counter, defaultdict
 from contextlib import closing
 from pathlib import Path
 from time import process_time
@@ -10,6 +11,22 @@ from .tt19_view_full_game import digest_json
 from .tt31_ready import centered
 from . import tt263_reactive_commission as test
 from . import tt263_reactive_opponent as opponent
+
+
+def realized_pay(rows):
+    """Keep paid labels distinct from a path observed at the chosen patch."""
+    table = defaultdict(Counter)
+    for r in rows:
+        p = {row['leg']: row for row in r['placements']['delivered']}
+        for reply in r['replies']:
+            if reply['legal_delivery']:
+                offer = p[reply['leg']]
+                label = reply['actual_sector']
+                table[label]['offers'] += 1
+                table[label]['touched'] += offer['near_contact'] is not None
+                table[label]['paid'] += offer['near_landed']
+                table[label]['first_choice'] += reply['rank']==0
+    return {k:dict(v) for k,v in table.items()}
 
 
 def run(source, output):
@@ -35,6 +52,7 @@ def run(source, output):
     output.parent.mkdir(parents=True,exist_ok=True)
     _write(output,dict(source=str(source),source_sha256=source_hash, profile=opponent.PROFILE,
                        opponent_sha256=_hash(Path(opponent.__file__)), rows=rows,summary=test.summarize(rows),
+                       pay_by_actual_proof=realized_pay(rows),
                        cpu_s=process_time()-t))
 
 
