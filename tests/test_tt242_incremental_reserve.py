@@ -88,3 +88,10 @@ def test_sealed_independent_legacy_draws_and_unchanged_assignment_after_clock_fi
     assert p["practice"] == before["practice"] and p["assessment"] == before["assessment"]
     assert len({c[k] for c in cards for k in ("seed","reply_seed")}) == 2*len(cards)
     assert p["training_cap"] == 240 and all(c["profile"] == "reach" for c in cards)
+
+
+def test_same_microtime_final_separation_does_not_erase_natural_point():
+    old = _read(tt.ROOT / "terminal-preflight.json.gz")["row"]
+    assert old["events"][-1]["kind"] == "separation"
+    assert tt.terminal_event(old["events"]) == old["events"][-2]
+    assert tt.terminal_event(old["events"])["step"] == len(old["actions"])

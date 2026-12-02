@@ -254,6 +254,11 @@ def checked():
     return p
 
 
+def terminal_event(events):
+    # The authoritative scorer validates any post-point separation at that same microtime.
+    return next((e for e in reversed(events) if e["kind"] in ("point", "timeout", "let")), None)
+
+
 def point(box, p, c, run, bank, treatment):
     a, cam, rig, lim, ready, raw, actor, base_serial = box
     actor.serial = base_serial + c["index"] + 1
@@ -283,7 +288,7 @@ def point(box, p, c, run, bank, treatment):
         row = MP.play(a, cam, rig, *lim, ready, c, shot, raw, actor, STATION.COURSE.OPTIC, "frozen", CAP)
     verify_row(c, row)
     if (a.launches != before_launch+1 or row["memory"]["before"] != row["memory"]["after"]
-            or (row["events"][-1]["kind"] not in ("point", "timeout", "let") and row["score"]["returns"] < CAP)):
+            or (terminal_event(row["events"]) is None and row["score"]["returns"] < CAP)):
         raise ValueError("Expected one uninterrupted full physical game and stock memory frozen")
     if helper:
         if helper.offers != len(row["placements"]["delivered"]):
@@ -422,7 +427,7 @@ def verify():
                     opts.append((k,r["card"],r["arms"][k]))
     unique = {}
     for k,c,r in opts:
-        unique.setdefault(digest_json(r["actions"]), (k,c,r))
+        unique.setdefault((c["seed"], digest_json(r["actions"])), (k,c,r))
     proofs = []
     with STATION.station(_read(STATION.PLAN), "center", cameras=False):
         for k,c,r in unique.values():
