@@ -132,14 +132,19 @@ def quality_table(rows):
 
 
 def quality_groups(rows):
-    pairs={}
-    for po in ('arm','opponent','alternating'):
-        n=np.asarray([{ 'arm':r['arm'], 'opponent':r['opponent'], 'alternating':r['arm']+r['opponent']}[po]
-                      for r in rows],dtype=int)
-        pairs[po]=dict(total=int(n.sum()),zero=int(sum(n==0)),median=float(np.median(n)) if len(n) else None,
-                       best=int(n.max()) if len(n) else 0, survival={str(k):int(sum(n>=k)) for k in (5,15,30,100)})
-    pairs.update(assigned_games=len(rows),actual_legal_openings=sum(bool(r['offers']) for r in rows),
-                 zero_from_legal_opening=sum(bool(r['offers']) and r['arm']==0 for r in rows),
+    def distribution_(n):
+        n=np.asarray(n,dtype=int)
+        return dict(total=int(n.sum()),zero=int(sum(n==0)),median=float(np.median(n)) if len(n) else None,
+                    best=int(n.max()) if len(n) else 0,survival={str(k):int(sum(n>=k)) for k in (5,15,30,100)})
+
+    pairs={'arm':distribution_([r['arm'] for r in rows]),
+           'opponent':distribution_([r['opponent'] for r in rows]),
+           'alternating':distribution_([r['arm']+r['opponent'] for r in rows])}
+    legally_offered=[r['arm'] for r in rows if r['offers']]
+    pairs.update(assigned_games=len(rows),actual_legal_openings=len(legally_offered),
+                 no_legal_opening=len(rows)-len(legally_offered),
+                 zero_from_legal_opening=legally_offered.count(0),
+                 descriptive_given_actual_opening={'sample_size':len(legally_offered),**distribution_(legally_offered)},
                  terminal_reasons=dict(Counter(r['terminal'] for r in rows)),
                  all_requests=dict(Counter(a['kind'] for r in rows for a in r['requests'])),
                  opening_requests=dict(Counter(a['kind'] for r in rows for a in r['requests'] if a['leg']==0)),

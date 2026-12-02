@@ -38,3 +38,12 @@ def test_conditional_dynamic_counts_retain_overflow_cells_and_missing_plane():
     assert result['all']['measured_plane_crossings']==1
     node=result['all']['actual_placement_by_dynamics']['4/5']
     assert node['dynamic_band_occupancy']=={'pace':{0:1},'rise':{4:1},'spin_x':{4:1}}
+
+
+def test_primary_denominator_keeps_the_point_with_no_legal_offer():
+    games=[dict(arm=8,opponent=9,offers=[{}],requests=[],terminal='floor'),
+           dict(arm=0,opponent=0,offers=[],requests=[],terminal='out')]
+    score=contract.quality_groups(games)
+    assert score['arm']['zero']==1 and score['arm']['median']==4.
+    assert score['no_legal_opening']==1 and score['assigned_games']==2
+    assert score['descriptive_given_actual_opening']['median']==8.
