@@ -35,3 +35,23 @@ def test_censored_or_unanswered_is_not_a_verified_complement():
     assert x["n"]==1 and x["disagreements"][0]["actual_sector"]=="unobserved"
     assert t.complement(x)==[] and not x['wing_disagreements']
     assert t.correlate([0,1],[1,1]) is None
+
+
+def test_archived_actual_trajectory_intersections_reject_switching():
+    d=t._read(t.OUT)
+    main=d['primary_common']
+    assert main['n']==14 and main['openings']==12 and main['later']==2
+    assert main['signatures']=={'111':11,'101':2,'000':1}
+    assert main['same_paid_counts']==[13,11,13] and main['any_policy_pays']==13
+    assert d['screen_complementary']==[]
+    assert d['pairwise']['entry_vs_age216']['signatures']=={'11':14,'00':1}
+    wing=main['wing_disagreements']
+    assert [(q['release'],q['actual_sector'],q['touched'],q['paid']) for q in wing]==[
+        (11023,'right',[True,True,True],[True,False,True])
+    ]
+    assert [d['cohorts'][a]['native']['legal_deliveries'] for a in t.base.AGES]==[49,63]
+    p,docs,native=t.actual_docs()
+    for a in t.base.AGES:
+        assert len(docs[a]['rows'])==len(native[a]['rows'])==12
+        assert docs[a]['plan_sha256']==t._hash(t.PLAN)
+        assert docs[a]['checkpoint_sha256']==t._hash(t.base.bank(t.ROOT/(a+'.json.gz')))
