@@ -1,6 +1,7 @@
 """Audit actual TT326 deliveries, conserved reward receipts and frozen held transfer."""
 from ast import literal_eval
 from collections import Counter, defaultdict
+from itertools import combinations
 from pathlib import Path
 from sys import argv
 
@@ -60,6 +61,10 @@ def summarized(r, c, stage, archived_primary=None):
         partial=bool(a and a['contact_censors_remaining_depth'])
         xyz=primary_position(a,n,contact,archived_primary,j)
         win=j in paid and j+1 not in offers and (final or {}).get('winner')==1
+        next_time=offers[j+1]['far_contact']['time'] if j+1 in offers else (final or events[-1])['time']
+        search_stop=h['time'] if h else next_time
+        searches=([{k:s[k] for k in ('tick','contact_trials','legal_trials','chosen','robust','best_separation_m') if k in s}
+                   for s in r['searches'] if o['far_contact']['time']<=s['tick']/60<=search_stop] if not j else None)
         receipts.append(dict(leg=j,mode=mode,selected=part,rank=menu_choice,known_primary=xyz,
                              primary_band=position(xyz),actual_left_footprint=left,
                              strict_contact=t.old.strict(contact),covered_full_depth=full,
@@ -67,7 +72,8 @@ def summarized(r, c, stage, archived_primary=None):
                              early_touch_temporal_censor=partial,contact=contact,paid=j in paid,
                              paid_and_answered=j in paid and j+1 in offers,
                              paid_winner_without_answer=win,following_own_paid=j+1 in paid,
-                             arrival=t.arrival(events,o), native_bounce=o['near_bounce']['location']))
+                             arrival=t.arrival(events,o), native_bounce=o['near_bounce']['location'],
+                             opening_candidate_diagnostics=searches))
     actual_s=events[-1]['time'] if events else 0
     return dict(id=c['id'], own=raw['learner'], far=raw['opponent'], cpu_s=r['runtime_cpu_s'], actual_s=actual_s,
                 wall_s=r['tt287']['wall_s'], controls=len(r['actions']),
@@ -199,7 +205,7 @@ def phase_summary(records):
 
 def comparison(a,b,wing=None):
     diff=[]; rows=[]; first=Counter(); exact=Counter(); rescue=[]; missed=[]
-    held_count=Counter()
+    held_count=Counter(); continuing=[]; continued_second=[]
     for u,v in zip(a,b,strict=True):
         if u['id']!=v['id']:raise ValueError('Not paired on assigned measured starts')
         delta=v['own']-u['own'];diff.append(delta)
@@ -212,6 +218,10 @@ def comparison(a,b,wing=None):
             k=(outcome(p),outcome(q))
             (first if opened else exact)[k]+=1
             pair=dict(legs=[p['leg'],q['leg']],arrival=q['arrival'],from_=p,to=q)
+            if opened and p['paid'] and q['paid']:
+                continuing.append((v['id'],delta))
+                if p['paid_and_answered'] and q['paid_and_answered']:
+                    continued_second.append([v['id'],p['following_own_paid'],q['following_own_paid']])
             if opened and wing:
                 hit=lambda x: x['paid_and_answered'] and x['contact'] is not None and x['contact'][2]<1 and ((x['contact'][0]>.24) if wing=='right' else (x['contact'][0]<-.24))
                 held_count['control_true_low_answered']+=hit(p)
@@ -226,6 +236,9 @@ def comparison(a,b,wing=None):
                                                      paired=t.g.paired_delta(diff[:i]+diff[i+1:]) if len(diff)>1 else None),
                 common_exact_opening=sum(first.values()),first=[[*k,v] for k,v in sorted(first.items())],
                 common_exact_later=sum(exact.values()),later=[[*k,v] for k,v in sorted(exact.items())],
+                after_both_paid_exact_opening=dict(starts=continuing,
+                    paired=t.g.paired_delta([v for _,v in continuing]) if continuing else None,
+                    second_own_payment_among_both_answered=continued_second),
                 true_low_answered_count=dict(held_count), rescue=rescue, lost_exact_paid=missed)
 
 
@@ -271,6 +284,52 @@ def promotion(live, exams, paired):
                 open_mixed=ordinary and all(dose.values()) and all(wings.values()))
 
 
+def allocation(p):
+    categories=dict(practice=dict(assessment=p['practice'],shots=p['shots']),
+                    fresh_commission=dict(assessment=p['fresh'],shots=p['fresh_shots']), **p['assessment'])
+    make=lambda k,x:f'{k}:{x}'
+    def ledger(q):
+        ids={c['id'] for c in q['assessment']}
+        return (ids,
+                {digest_json({k:v for k,v in q['shots'][str(i)].items() if k!='id'}) for i in ids},
+                {make(k,c[k]) for c in q['assessment'] for k in ('seed','reply_seed')})
+    return {'__'.join([a,b]):dict(shared_raw_ids=sorted(k[0]&w[0]),shared_measurement=len(k[1]&w[1]),
+                                   shared_seed_fields=len(k[2]&w[2]))
+            for a,b in combinations(categories,2) for k,w in ((ledger(categories[a]),ledger(categories[b])),)}
+
+
+def continuation_witness(paths):
+    """Post-hoc inspect 6397 as a diagnostic, not an assessment selection."""
+    table={}; bank_rows={}
+    for role,path in paths.items():
+        r=next(r for r in _read(Path(path))['rows'] if r['shot']['id']==6397)
+        o=r['placements']['delivered']; hittime=o[0]['near_contact']['time']; events=r['events']
+        own_out=next(e for e in events if e['kind']=='separation' and e.get('collider')=='learner_racket' and e['time']>=hittime)
+        paid_event=next(e for e in events if e['kind']=='legal_return' and e['side']==1 and e['time']>own_out['time'])
+        detail=[]
+        for b,n in zip(o,r['tt278'],strict=True):
+            h=b['near_contact']
+            if not h or not b['near_landed']:continue
+            preceding=[q for q in r['searches'] if b['far_contact']['time']<=q['tick']/60.<=h['time'] and q.get('chosen')]
+            detail.append(dict(leg=b['leg'],ball_contact=h['ball'],
+                               contact_delay_s=h['time']-b['far_contact']['time'],
+                               last_logged_prior=preceding[-1]['chosen'] if preceding else None,
+                               last_logged_robust=preceding[-1].get('robust') if preceding else None,
+                               actual_outgoing=next((e['velocity'] for e in events if e['kind']=='separation' and
+                                    e.get('collider')=='learner_racket' and h['time']<=e['time']<=h['time']+.06),None),
+                               physical_primary=(n.get('tt324') or {}).get('primary')))
+        table[role]=dict(tape_sha256=_hash(Path(path)),score=[r['score']['learner'],r['score']['opponent']],
+                         cpu_s=r['runtime_cpu_s'],simulated_s=events[-1]['time'],
+                         first_arrival=t.arrival(events,o[0]), next_arrival=t.arrival(events,o[1]),
+                         first_paddle=hittime,first_legal_departure=own_out,its_first_legal_bounce=paid_event,
+                         next_far_contact=o[1]['far_contact'],all_paid_receipts=detail)
+        bank_rows[role]=r['actions']
+    pairs={k:next((i for i,(u,v) in enumerate(zip(bank_rows[k],bank_rows['trained'])) if u!=v),None)
+           for k in ('entry','whole')}
+    return dict(id=6397,first_control_divergence_tick=pairs,roles=table,
+                interpretation='A common physical opening, but own legal departure, resulting body history and second '+                               'far reply differ. More downstream paid movement itself is real. Prior-source and delay '+                               'summaries do not attribute the extra returns to the inherited vs acquired row families. '+                               'No first paid event attribution is needed to count complete point performance.')
+
+
 def report(only_practice=False):
     p=t.checked(); q=t.old.checked(); live_path=ROOT/'live.json.gz'
     cut=_read(t.GATE)
@@ -292,6 +351,7 @@ def report(only_practice=False):
         raise ValueError('Ordinary primary position used a different original native tape')
     original={r['id']:{q['leg']:q.get('xyz') for q in r['requests'] if q['delivery']} for r in anchors['games']}
     result=dict(protocol=_hash(t.PLAN),analysis=_hash(PLAN),report_source=_hash(Path(__file__)),
+                archived_allocation_overlap=allocation(p),
                 commencement={k:_read(f)['result'] for k,f in (('development',t.CAL),('fresh',t.TEST))},
                 course=dict(standard=control,curriculum=actual,paired=comparison(stock,treatment),
                             actual_fifo=turnover(treatment),
@@ -314,7 +374,9 @@ def report(only_practice=False):
         if s in WINGS and any(d['common_exact_opening']!=len(cards) for d in paired[s].values()):
             raise ValueError('The original physically matched wing opening schedule did not reproduce')
     pick=promotion(actual,exams,paired)
-    _write(ROOT/'results.json',dict(**result,exams=exams,paired=paired,qualifications=pick,open_mixed=pick['open_mixed']))
+    inspect=continuation_witness({**q['baselines']['right'],'trained':ROOT/'right-trained.json.gz'})
+    _write(ROOT/'results.json',dict(**result,exams=exams,paired=paired,diagnostic_6397=inspect,
+                                  qualifications=pick,open_mixed=pick['open_mixed']))
     print('TT326 decision',pick)
     for s,o in exams.items():
         for k,a in o.items(): print(s,k,a['own'],a['median'],a['counters'])

@@ -1,7 +1,9 @@
 from pathlib import Path
 
 from scripts.experimental import tt326_supported_left_course as t
+from scripts.experimental import tt326_common_reply as common
 from scripts.experimental import tt326_training_report as report
+from scripts.experimental.tt19_view_full_game import digest_json
 from scripts.experimental.tt4_transfer_trial import _hash, _read
 
 
@@ -11,6 +13,10 @@ def test_sealed_identity_and_original_fallback_budget():
     denied={c['id'] for c in p['practice']}
     denied.update(c['id'] for role in p['assessment'].values() for c in role['assessment'])
     assert not denied.intersection(c['id'] for c in p['fresh'])
+    digest=lambda x:digest_json({k:v for k,v in x.items() if k!='id'})
+    locked=[p['shots'],*(a['shots'] for a in p['assessment'].values())]
+    existing={digest(x) for a in locked for x in a.values()}
+    assert not existing.intersection(digest(x) for x in p['fresh_shots'].values())
     for c in p['practice'][:2]:
         assert t.composite(c,0)==t.old.FIRST.menu(c,0)
         assert t.composite_mixed_assess(c,0)==t.old.ORDINARY(c,0)
@@ -79,3 +85,28 @@ def test_paid_low_is_not_broad_left_and_training_points_do_not_repeat():
     assert deep==[(9287,6),(9287,7)]
     assert report.turnover(finished)['retained_fragments']['later_strict_low_left']==9
     assert report.phase_summary(finished)['exposed']['left']['paid']==29
+
+
+def test_submitted_endpoint_shape_and_restarted_prefix():
+    r=_read(t.ROOT/'results.json'); v=_read(t.ROOT/'assessment-resume.json')
+    assert r['protocol']==_hash(t.PLAN) and v['sealed_protocol']==r['protocol']
+    q=_read(t.ROOT/'right-trained.json.gz')
+    k=v['resume_from_assessed_rows']
+    assert [digest_json([o['actions'],o['events']]) for o in q['rows'][:k]]==v['prefix_control_event_hashes']
+    for a,n in (('right',16),('left',6),('ordinary',8)):
+        assert all(r['exams'][a][b]['n']==n for b in report.ROLES)
+        assert all(r['paired'][a][b]['common_exact_opening']==n for b in ('entry','whole'))
+    assert r['open_mixed']==r['qualifications']['open_mixed']
+    assert not r['open_mixed']
+    assert len(r['archived_allocation_overlap']['right__left']['shared_raw_ids'])==5
+    audit=_read(report.exact_native.OUT)
+    assert audit['complete'] and len(audit['roles']['standard']['games'])==12
+    assert len(audit['roles']['ordinary_whole']['games'])==8
+    ca=audit['roles']['mixture_cad']['games'][0]
+    assert ca['id']==9287 and ca['clearance']['samples']>10000 and ca['clearance']['penetration_samples']==0
+
+
+def test_common_reply_fixed_invitation_independent_of_new_outcome():
+    p=_read(common.PLAN)
+    assert p['cap']==4 and p['closed_diagnostics'] and p['pins'][str(common.reference())]==_hash(common.reference())
+    assert [v['id'] for v in p['assessment']]==[q['id'] for q in p['all_archived_invitations'] if q['physical_second_possible']][:4]

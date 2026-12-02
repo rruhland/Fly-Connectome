@@ -42,9 +42,9 @@ def replay(doc,r,c,menu,clearance=False):
 
 def verify():
     t.checked();old=t.old.checked()
-    selected=dict(standard=(t.old.BASE,t.old.FIRST.menu,None),
-                  ordinary_whole=(Path(old['baselines']['ordinary']['whole']),t.old.ORDINARY,None),
-                  mixture_cad=(ROOT/'live.json.gz',t.composite,(9287,)))
+    selected=dict(mixture_cad=(ROOT/'live.json.gz',t.composite,(9287,)),
+                  standard=(t.old.BASE,t.old.FIRST.menu,None),
+                  ordinary_whole=(Path(old['baselines']['ordinary']['whole']),t.old.ORDINARY,None))
     d=dict(schema='tt326-exact-action-only-native-v1',replay_source=_hash(Path(__file__)),roles={})
     if OUT.exists():
         prior=_read(OUT)
