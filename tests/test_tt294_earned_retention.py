@@ -1,5 +1,5 @@
 from scripts.experimental import tt294_earned_retention as t
-from scripts.experimental.tt294_retention_report import source_probes
+from scripts.experimental.tt294_retention_report import source_probes, RESULT, NATIVE
 from scripts.experimental.tt4_transfer_trial import _read
 from scripts.experimental.tt49_cumulative_memory import load_rows
 
@@ -42,3 +42,19 @@ def test_actual_core_fault_rescued_by_distinct_origin_but_known_wing_preserved()
     assert any(not a['already_in_factual_fifo'] for a in core['coverage']['chosen_memory_roots'])
     assert any(a['tag']==['live',609,2] and a['already_in_factual_fifo'] for a in core['age_random']['chosen_memory_roots'])
     assert all(r['answered'] for r in wing.values())
+
+
+def test_fully_blind_eight_actual_matched_wing_gain_and_zero_penetration():
+    a=_read(RESULT); group=a['held']
+    assert [(m['total'],m['median']) for m in group.values()]==[(27,3.5),(109,9.0),(36,3.5)]
+    assert all(len(r['own'])==8 and r['delivery']['far_failure_after_legal_feed']==0 for r in group.values())
+    for k,n in (('coverage_vs_fifo',61),('coverage_vs_age_random',47)):
+        s=a['comparisons'][k]
+        assert s['minus_largest_absolute']['summary']['sum']==n
+        assert s['actual_matched_pay']['all']['0_to_1']==1
+        assert not s['actual_matched_pay']['all'].get('1_to_0',0)
+    b=_read(NATIVE)
+    assert b['earliest_new_factual_match']['id']==15034
+    assert len(b['replayed'])==5
+    assert all(v['native']['clearance']['samples']>0 and v['native']['clearance']['penetration_samples']==0
+               for v in b['replayed'].values())
