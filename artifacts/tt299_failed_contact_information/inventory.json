@@ -1,0 +1,630 @@
+{
+  "hashes": {
+    "artifacts/tt215_local_effect_support/inventory.json": "a03701298c075f84f939fa91551ed36b814592bad465df01155afba3e4a22458",
+    "artifacts/tt277_signed_echo/innovation.json": "d0b9641749afc64cd52385d10bc90fafead221fbca6f379587900e044f5e5574",
+    "artifacts/tt277_signed_echo/native-results.json": "d22a3cf13e62805756992efe8198d4980b97adc6a35fcf750600e2f3121889d7",
+    "artifacts/tt278_fresh_cell_transfer/after.json.gz": "0636a0183400c70bdfdf36402c1b90e43c92620e15b4a748484cb3f4acf832b5",
+    "artifacts/tt278_fresh_cell_transfer/before.json.gz": "ced599dedc5a9f58fcbf6cc361f79961eeb8e3ecbd407c011ca7a93fee19560d",
+    "artifacts/tt287_ordinary_cell_learning/after.json.gz": "0636db591306abb97438750324e4a0da59d9998eb511b20886ad1600bb290a0c",
+    "artifacts/tt287_ordinary_cell_learning/before.json.gz": "28ec61d7a477fcbbc5c2688cdb0028777ebc0d5973bfec22d2bcdfc4ffcb5f7c",
+    "artifacts/tt287_ordinary_cell_learning/live.json.gz": "9cf4ab2ac58bcbf02c23d571dc0134ffc16fa04b293bc610c9777085fe157ed7",
+    "artifacts/tt291_full_memory_course/after.json.gz": "477a82349a754728c3a2e0a49ed7d435116b75996d2a4f9906121a7812a56b8d",
+    "artifacts/tt291_full_memory_course/before.json.gz": "59ee39d874fc74151334e81484ac6ca8ddab6dd0ae01cb301937cad4c04e1ebf",
+    "artifacts/tt291_full_memory_course/live.json.gz": "ae19ec69ed95f7dc29c99024f87dae2604bda33a70b5c711d2341857ae22443b",
+    "artifacts/tt294_earned_retention/held-age_random.json.gz": "5e999f7296073d57e32af01bef69aa6c42d7c2895876660d1d979da6e95880d1",
+    "artifacts/tt294_earned_retention/held-coverage.json.gz": "983ce5f5b9bf5c8c1a4a7be5996cefd9c86d8b6ec5875dbfe451fc3d49c0cf72",
+    "artifacts/tt294_earned_retention/held-fifo.json.gz": "d70e666601af83592302f93b42c0c7ede40b2d978956fee9af015ab7e412937a"
+  },
+  "pairs": {
+    "all_material_releases_are_geometric_native_upper_support_only": true,
+    "independently_deployable_signed_labels_on_both_motion_branches": 0,
+    "material_distinct_releases": 2,
+    "material_rows": 2,
+    "ordinary_pair_rows_with_failed_and_two_contacts": 3,
+    "releases_and_exact_flights": {
+      "10756": [
+        "4ad98bde94bdc3d801a77331c34a36c905dfa637e534124a3ccbe6b26221fcd7"
+      ],
+      "11352": [
+        "720f36b41544135ec25d057a5377c7f9897021c7729693f4e3971f6e4dfd1228"
+      ]
+    },
+    "same_approach_prefix_rows": 2
+  },
+  "practice": {
+    "tt287_ordinary_cell_learning": {
+      "legal_offers": 71,
+      "missed": 8,
+      "ordinary_raw_postimpact_rgb_archived": false,
+      "paid": 63,
+      "possible_freeflight_frames_at_least_two": 0,
+      "separation_count": 0,
+      "starts": 8,
+      "touch_count": 0,
+      "touch_miss_rows": []
+    },
+    "tt291_full_memory_course": {
+      "legal_offers": 115,
+      "missed": 19,
+      "ordinary_raw_postimpact_rgb_archived": false,
+      "paid": 96,
+      "possible_freeflight_frames_at_least_two": 5,
+      "separation_count": 5,
+      "starts": 21,
+      "touch_count": 5,
+      "touch_miss_rows": [
+        {
+          "departure": [
+            -0.06395191748117775,
+            -2.6963040964085327,
+            -1.6604867337151268
+          ],
+          "id": 15348,
+          "leg": 5,
+          "opportunity": {
+            "full_free_flight_s": 0.31249999999998224,
+            "next_event": 10.32916666666624,
+            "scheduled_30hz_between": [
+              301,
+              302,
+              303,
+              304,
+              305,
+              306,
+              307,
+              308,
+              309
+            ],
+            "separation": 10.016666666666257
+          },
+          "paid": false,
+          "touched": true
+        },
+        {
+          "departure": [
+            1.2290467009056074,
+            -3.811701143927442,
+            -0.5628333235822822
+          ],
+          "id": 5169,
+          "leg": 1,
+          "opportunity": {
+            "full_free_flight_s": 0.3083333333333158,
+            "next_event": 3.043749999999987,
+            "scheduled_30hz_between": [
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91
+            ],
+            "separation": 2.735416666666671
+          },
+          "paid": false,
+          "touched": true
+        },
+        {
+          "departure": [
+            3.0755760488588018,
+            3.5877101876058792,
+            0.006077698968368333
+          ],
+          "id": 5442,
+          "leg": 10,
+          "opportunity": {
+            "full_free_flight_s": 0.46666666666703804,
+            "next_event": 19.239583333335162,
+            "scheduled_30hz_between": [
+              564,
+              565,
+              566,
+              567,
+              568,
+              569,
+              570,
+              571,
+              572,
+              573,
+              574,
+              575,
+              576,
+              577
+            ],
+            "separation": 18.772916666668124
+          },
+          "paid": false,
+          "touched": true
+        },
+        {
+          "departure": [
+            -2.0093777875294827,
+            3.826280846902708,
+            -0.9256606058160692
+          ],
+          "id": 5808,
+          "leg": 4,
+          "opportunity": {
+            "full_free_flight_s": 0.1249999999999929,
+            "next_event": 7.591666666666395,
+            "scheduled_30hz_between": [
+              225,
+              226,
+              227
+            ],
+            "separation": 7.466666666666402
+          },
+          "paid": false,
+          "touched": true
+        },
+        {
+          "departure": [
+            1.1527396694425172,
+            0.7169213855835384,
+            -3.2225345018651668
+          ],
+          "id": 8815,
+          "leg": 0,
+          "opportunity": {
+            "full_free_flight_s": 0.23541666666667838,
+            "next_event": 1.6458333333333621,
+            "scheduled_30hz_between": [
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49
+            ],
+            "separation": 1.4104166666666837
+          },
+          "paid": false,
+          "touched": true
+        }
+      ]
+    }
+  },
+  "scope": "read-only archived ordinary TT273 actions, placements and events, no plant, capture, simulator truth as learner labels, new draw or alteration",
+  "separate_camera_control": {
+    "absolute_axis_errors_p90": [
+      0.04435763953224719,
+      0.03630813511580806,
+      0.08844081784622704
+    ],
+    "all_branches": 9,
+    "caveat": "Summary of the seven richly logged scout contacts, not a release-held sensor estimate. The 30 Hz ordinary TT273 course runner saves issued controls, referee entries and selected search history, not independently timestamped stereo detections of both sides of a contact. Processed live tracker summaries do not certify new image observations or a sign-blind fit.",
+    "dataset": "TT277 fixed diagnostic physical scout, not an independent ordinary failure cohort",
+    "detected_contacts": 7,
+    "false_departures": 0,
+    "observed_departures": [
+      {
+        "mode": "zero",
+        "native_for_grading": [
+          0.9754109141459899,
+          2.737182033378962,
+          4.2140123851183215
+        ],
+        "observer_s": 2.9,
+        "optical": [
+          0.9951958791624975,
+          2.705412729660599,
+          4.235883085503451
+        ],
+        "optical_interval_width_mps": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "photos": 4,
+        "signed_error_mps": [
+          0.019784965016507616,
+          -0.03176930371836306,
+          0.021870700385129282
+        ]
+      },
+      {
+        "mode": "scout-02",
+        "native_for_grading": [
+          0.39833299192597893,
+          0.7074373777191493,
+          4.824172218884998
+        ],
+        "observer_s": 2.9,
+        "optical": [
+          0.39771621722653117,
+          0.6854887901581442,
+          4.910193417491768
+        ],
+        "optical_interval_width_mps": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "photos": 4,
+        "signed_error_mps": [
+          -0.0006167746994477641,
+          -0.02194858756100504,
+          0.08602119860676982
+        ]
+      },
+      {
+        "mode": "scout-03",
+        "native_for_grading": [
+          2.9310468805589998,
+          -1.88287527791714,
+          -2.609380105024689
+        ],
+        "observer_s": 2.8333333333333335,
+        "optical": [
+          2.9720889961432353,
+          -1.8715258284286538,
+          -2.600602823212622
+        ],
+        "optical_interval_width_mps": [
+          0.08882009063740748,
+          0.08948514712864886,
+          0.1217558876699707
+        ],
+        "photos": 2,
+        "signed_error_mps": [
+          0.04104211558423554,
+          0.011349449488486263,
+          0.008777281812067272
+        ]
+      },
+      {
+        "mode": "scout-04",
+        "native_for_grading": [
+          2.3298245794570667,
+          -2.945874795601036,
+          -1.4769995597868009
+        ],
+        "observer_s": 2.8333333333333335,
+        "optical": [
+          2.3791555049113313,
+          -2.930360175807118,
+          -1.4563489826574003
+        ],
+        "optical_interval_width_mps": [
+          0.15256319909362492,
+          0.1124994142489597,
+          0.17255282447108256
+        ],
+        "photos": 2,
+        "signed_error_mps": [
+          0.04933092545426465,
+          0.015514619793917994,
+          0.02065057712940055
+        ]
+      },
+      {
+        "mode": "scout-05",
+        "native_for_grading": [
+          2.443539156948443,
+          -1.3466260691273926,
+          -3.1468791827463893
+        ],
+        "observer_s": 2.8333333333333335,
+        "optical": [
+          2.4766743950767305,
+          -1.303509686915417,
+          -3.1324106746340057
+        ],
+        "optical_interval_width_mps": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "photos": 2,
+        "signed_error_mps": [
+          0.03313523812828745,
+          0.04311638221197556,
+          0.014468508112383649
+        ]
+      },
+      {
+        "mode": "scout-07",
+        "native_for_grading": [
+          4.4749189553071105,
+          0.036705824072376075,
+          -1.4192354748326865
+        ],
+        "observer_s": 2.9,
+        "optical": [
+          4.466855709827916,
+          0.017590622105104266,
+          -1.3271652281272737
+        ],
+        "optical_interval_width_mps": [
+          0.0743560372878278,
+          0.08434471930814635,
+          0.046207086676490094
+        ],
+        "photos": 4,
+        "signed_error_mps": [
+          -0.008063245479194237,
+          -0.01911520196727181,
+          0.09207024670541286
+        ]
+      },
+      {
+        "mode": "scout-08",
+        "native_for_grading": [
+          2.1821826801088187,
+          -2.8288407602608285,
+          -2.0059084766955224
+        ],
+        "observer_s": 2.8333333333333335,
+        "optical": [
+          2.20632714038497,
+          -2.8173900853959526,
+          -1.9677156853743563
+        ],
+        "optical_interval_width_mps": [
+          0.12578713648156992,
+          0.11310105269009751,
+          0.20276673158986624
+        ],
+        "photos": 2,
+        "signed_error_mps": [
+          0.024144460276151136,
+          0.011450674864875943,
+          0.03819279132116615
+        ]
+      }
+    ],
+    "post_photos": [
+      4,
+      4,
+      2,
+      2,
+      2,
+      4,
+      2
+    ],
+    "release_units": 1
+  },
+  "static_panels": {
+    "TT278": {
+      "before--after": {
+        "rows": [],
+        "summary": {
+          "complete_starts": 16,
+          "exact_failure_receipts": 7,
+          "exact_receipts": 18,
+          "exact_two_contacts_with_failure": 0,
+          "first_changed_approach_with_two_contacts_and_failure": 0
+        }
+      }
+    },
+    "TT287": {
+      "before--after": {
+        "rows": [
+          {
+            "actual_excitation": true,
+            "after_leg": 0,
+            "before_leg": 0,
+            "common_controls": 21,
+            "common_event_and_command_prefix": true,
+            "first_change_on_named_approach": true,
+            "first_changed_control": 67,
+            "first_physical_far_contact": 0.5666666666666649,
+            "first_signed_command_delta": [
+              -0.41298353926380527,
+              -0.01129191606169122,
+              -0.5836451046939795,
+              1.6,
+              1.0243314527639398
+            ],
+            "id": 10756,
+            "incoming": "4ad98bde94bdc3d801a77331c34a36c905dfa637e534124a3ccbe6b26221fcd7",
+            "legal_bounce": 1.235416666666675,
+            "native_material": true,
+            "normalized_action_rms": 0.7807382209978413,
+            "outgoing": [
+              [
+                -0.16644793802595667,
+                -2.0643984694732094,
+                0.5778950213322835
+              ],
+              [
+                1.178092217479775,
+                2.290266289089542,
+                3.91922439111443
+              ]
+            ],
+            "paid": [
+              false,
+              true
+            ],
+            "raw_public_postcontact_label_for_each_arm": false,
+            "scheduled_30hz_counts": [
+              17,
+              26
+            ],
+            "signed_delta_mps": [
+              1.3445401555057317,
+              4.354664758562752,
+              3.3413293697821462
+            ],
+            "signed_mean_rate_delta": [
+              0.15079290418312055,
+              -0.08388472667736514,
+              0.1747324873964556,
+              0.04440190383913199,
+              -0.13916764001505846
+            ],
+            "start_same_measured_card": true,
+            "touches": [
+              1.520833333333356,
+              1.4750000000000203
+            ]
+          },
+          {
+            "after_leg": 0,
+            "before_leg": 0,
+            "common_event_and_command_prefix": null,
+            "first_change_on_named_approach": false,
+            "first_changed_control": null,
+            "first_physical_far_contact": 0.6208333333333313,
+            "id": 14903,
+            "incoming": "bbc75d163ac90a713fb080986a5856c3b1a0eb4f28957904c49c8accd60b6ecc",
+            "legal_bounce": 1.0291666666666648,
+            "outgoing": [
+              [
+                1.326116714574127,
+                -0.8899032430420771,
+                -3.1555485810994797
+              ],
+              [
+                1.326116714574127,
+                -0.8899032430420771,
+                -3.1555485810994797
+              ]
+            ],
+            "paid": [
+              false,
+              false
+            ],
+            "raw_public_postcontact_label_for_each_arm": false,
+            "scheduled_30hz_counts": [
+              7,
+              7
+            ],
+            "signed_delta_mps": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "start_same_measured_card": true,
+            "touches": [
+              1.2750000000000103,
+              1.2750000000000103
+            ]
+          }
+        ],
+        "summary": {
+          "complete_starts": 12,
+          "exact_failure_receipts": 2,
+          "exact_receipts": 14,
+          "exact_two_contacts_with_failure": 2,
+          "first_changed_approach_with_two_contacts_and_failure": 1
+        }
+      }
+    },
+    "TT291": {
+      "before--after": {
+        "rows": [
+          {
+            "actual_excitation": true,
+            "after_leg": 0,
+            "before_leg": 0,
+            "common_controls": 17,
+            "common_event_and_command_prefix": true,
+            "first_change_on_named_approach": true,
+            "first_changed_control": 73,
+            "first_physical_far_contact": 0.6020833333333314,
+            "first_signed_command_delta": [
+              -0.2470946302310709,
+              5.1209037010835345e-15,
+              0.3752811658970644,
+              0.2993719374556306,
+              0.5882643190515642
+            ],
+            "id": 11352,
+            "incoming": "720f36b41544135ec25d057a5377c7f9897021c7729693f4e3971f6e4dfd1228",
+            "legal_bounce": 1.154166666666671,
+            "native_material": true,
+            "normalized_action_rms": 0.6418498586578064,
+            "outgoing": [
+              [
+                -0.20521877946279965,
+                3.3920975648338842,
+                2.8353396009205993
+              ],
+              [
+                -0.2799177754191305,
+                3.397121269530262,
+                2.2528010116221955
+              ]
+            ],
+            "paid": [
+              true,
+              false
+            ],
+            "raw_public_postcontact_label_for_each_arm": false,
+            "scheduled_30hz_counts": [
+              20,
+              16
+            ],
+            "signed_delta_mps": [
+              -0.07469899595633084,
+              0.0050237046963776955,
+              -0.5825385892984039
+            ],
+            "signed_mean_rate_delta": [
+              0.139850036051209,
+              -0.046021786278063886,
+              0.050064345616754574,
+              0.11256365088165081,
+              -0.1578472061954805
+            ],
+            "start_same_measured_card": true,
+            "touches": [
+              1.5187500000000225,
+              1.5145833333333556
+            ]
+          }
+        ],
+        "summary": {
+          "complete_starts": 12,
+          "exact_failure_receipts": 3,
+          "exact_receipts": 14,
+          "exact_two_contacts_with_failure": 1,
+          "first_changed_approach_with_two_contacts_and_failure": 1
+        }
+      }
+    },
+    "TT294": {
+      "held-age_random--held-coverage": {
+        "rows": [],
+        "summary": {
+          "complete_starts": 8,
+          "exact_failure_receipts": 1,
+          "exact_receipts": 9,
+          "exact_two_contacts_with_failure": 0,
+          "first_changed_approach_with_two_contacts_and_failure": 0
+        }
+      },
+      "held-fifo--held-age_random": {
+        "rows": [],
+        "summary": {
+          "complete_starts": 8,
+          "exact_failure_receipts": 1,
+          "exact_receipts": 10,
+          "exact_two_contacts_with_failure": 0,
+          "first_changed_approach_with_two_contacts_and_failure": 0
+        }
+      },
+      "held-fifo--held-coverage": {
+        "rows": [],
+        "summary": {
+          "complete_starts": 8,
+          "exact_failure_receipts": 1,
+          "exact_receipts": 8,
+          "exact_two_contacts_with_failure": 0,
+          "first_changed_approach_with_two_contacts_and_failure": 0
+        }
+      }
+    }
+  },
+  "thresholds": {
+    "interpretation": "Excitation below .04 RMS is less than the .057\u2013.097 observed TT221 probes. .25 m/s is about .10 m spatial movement in .4 s. These set inventory thresholds, not proofs of robust controllability, legal clearance, timing, output accuracy or choice. For a prospective optical label also require separated onset-sensitivity intervals on its relevant axis, larger than twice the calibrated held axis error if that is larger.",
+    "nominal_axis_effect_mps": 0.25,
+    "normalized_approach_RMS": 0.04
+  }
+}
