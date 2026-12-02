@@ -1,0 +1,27 @@
+# TT410 — Earlier authority and a learned whole-joint response
+
+**Earlier authority can produce a real wider save, but transferring that authority into a teacher-free controller did not improve typical points.** The actual teacher rescued an identical left-wing opening when allowed to start four to five controls earlier. The learned whole-joint controller saved two other exact fresh openings after the teacher was removed. It also lost two previously good ones. Both direct policies made seven returns in twelve full broad points and had median 0.5. Neither reached five in any point. [Full independent and matched physical results](results.json)
+
+## Real earlier control versus late control
+
+The unchanged TT404 pupil brought the real arm toward each receive. At the new optical cue, −.505 m on approach, the genuine TT352 high-varied training teacher physically took control. Under the old rule it would wait until −.78 m. All 20 new measured starts played naturally under the intact TT381 mixed law. Six preassigned among them repeated with the same launch, same physical opponent seeds, and old later cue, as a timing control. Those six points supplied no separate late training labels. No near teacher, search, queued trajectory or motor tape ran when comparing the frozen learned policies.
+
+Across the paired timing subset, five openings had exactly the same actual incoming ball. The sixth had no delivery under either role. The actor's signed prefix before early coaching was unchanged. The earlier authority produced actual joint-state differences of .056–.220 rad norm at the later cue. Four openings retained the same payment. One changed from touched fault to paid and answered, and none changed the other way. On the verified left-wing opening 13977 the two starts touch at native x −.410 and −.398 m. Starting early changes the signed lateral velocity immediately out of the paddle from −1.39 to +.30 m/s, enough to land legally and receive a powered reply. The point grew from 0/1 to 3/4. This was actual teacher control, not a standalone pupil score. Both complete points independently replayed with exact native events, placements and scores. The .220-rad difference on a different shared opening still did not earn anything. [Exact native witness](early-13977-exact.json) · [All six timing comparisons and modes](fit.json)
+
+The new actor discarded the late signed-residual target. It learned a full five-joint absolute reference conditioned on the current measured ball, current/joint previous clocks and actually issued reference. The factual labels come from 40 genuinely paid and answered early movements (798 observed reference windows, 16 distinct release IDs). Three empirical coordination modes split entire successful motions to avoid averaging dissimilar directions. The controller selects a supported mode from current feedback and produces one new command at every inbound clock. The existing TT404 controller handles unsupported observations and recovery. This is offline fitting from actual physical practice, not weight updates during play. The qualification distances came only from old release-excluded training queries. [Immutable course](protocol.json) · [Model and actual lesson ledger](fit.json)
+
+## What happened after withdrawing the teacher
+
+| Twelve fresh whole mixed points per role | Prior TT404 | Learned whole joint |
+|---|---:|---:|
+| Own legal returns / far legal deliveries | 7 / 19 | 7 / 17 |
+| Own returns with a real powered answer | 7 | 5 |
+| Point median / points reaching five | 0.5 / 0 | 0.5 / 0 |
+| Untouched / touched-fault offers | 7 / 5 | 7 / 3 |
+| Far failed on an eligible feed | 0 | 2 |
+
+Both roles received all 12 planned openings. Every natural score, miss, or missing far delivery is retained. Point scores were `[0,2,1,0,1,1,1,0,0,1,0,0]` and `[0,0,1,1,1,2,0,0,0,1,1,0]`, respectively. Three points grew, two shrank, and seven tied. Four identical native openings changed result. The new controller turned touched faults into legal and powered-answered returns at 11753 and 6507, but lost paid and answered openings at 9696 (touched fault) and 8981 (untouched). The extra later score at 13209 follows different outgoing play and is not an exact-ball rescue. Every point had 38–108 actually issued command changes above .02 normalized units. The new policy’s per-point p95 controller CPU, after camera, was 0.76–1.28 ms. Neither path called near-side candidate search or a teacher. [All raw signed controls and scores, prior](wide-base.json.gz) · [Learned](wide-taught.json.gz)
+
+**An independent real search-free left return.** On identical native incoming 11753 both controllers contacted the ball about x −.364 m, but the learned version changed lateral/forward departure from −1.29/.80 to +.52/3.86 m/s. It landed legally and got a powered reply. Both complete game traces independently reproduced, including the old fault and the exact new return. This is a specific transferred capability, not improvement across the full reachable area. [Exact teacher-free action-only proof](wide-11753-exact.json)
+
+Do not replace TT404 or test another model variant on these points. This experiment separates insufficient physical start time from insufficient learning fidelity. Extra early authority was sometimes valuable and the learned actor physically used it, but did not retain the incumbent's good strokes reliably enough. It does not establish that the same skill generalizes to a different lateral body configuration.
