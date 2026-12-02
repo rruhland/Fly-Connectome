@@ -224,6 +224,35 @@ def report():
                                          mean=float(diff.mean()),mean_release_bootstrap95=np.quantile(boot,[.025,.975]).tolist())))
 
 
+def replay_record(role, doc, r):
+    with centered(doc['ready']),closing(opponent.arena()) as arm,closing(opponent.arena(detail='cad')) as cad:
+        c=r['placements']['card']; arm.launch(r['shot'],card=c);arm.partner.reset(seed=c['seed'])
+        arm.sample_clearance(True);arm._cad_reader=(ArmClearance(cad.model,tolerance=0.),mujoco.MjData(cad.model));trace=active.Trace(arm)
+        with patch.object(arm,'_contacts',trace.capture):
+            for ctl in r['actions']:
+                arm.exchange(ctl,np.zeros(5))
+        pos=arm.point_placements(); q=trace.result(pos,arm.events)
+        if digest_json([pos,arm.events,audit(arm.events,opening_side=1),q])!=digest_json([r['placements'],r['events'],r['score'],r['tt278']]):
+            raise ValueError('Fresh active exact native witness diverged')
+        return dict(role=role,release=c['id'],score=r['score'],clearance=arm.clearance_result(),controls=len(r['actions']),
+                    native_sha256=digest_json(arm.events))
+
+
+def verify_high():
+    check=checked(); doc=_read(ROOT/'after.json.gz')
+    if len(doc['rows'])!=len(check['assessment']):
+        raise ValueError('Wait for the complete post-training panel')
+    found=next(((r,q) for r in doc['rows'] for q in r['tt278'] if q['paid'] and q['exact_new_cell']
+                and q['exact_new_cell']['state'][3]>=1.25),None)
+    out=ROOT/'high-native-witness.json'
+    if found is None:
+        _write(out,dict(plan=_hash(PLAN),high_paid_witness=None))
+        return
+    r,q=found
+    print('Independent high witness',r['shot']['id'],q['leg'],len(r['actions']),flush=True)
+    receipt=replay_record('after',doc,r)
+    _write(out,dict(plan=_hash(PLAN),high_paid_witness=q,whole_point=receipt))
+
 def verify():
     p=checked(); docs={r:_read(ROOT/(r+'.json.gz')) for r in BANKS}; report_doc=_read(RESULT)
     changed=next((q for q in report_doc['exact_same_incoming']['arrivals'] if q['transition']=='0_to_1' and
@@ -232,25 +261,14 @@ def verify():
         release=changed['release']; selected=[(r,next(x for x in v['rows'] if x['shot']['id']==release)) for r,v in docs.items()]
     else:
         prepare=docs['after']['rows']; selected=[('after',max(prepare,key=lambda x:x['score']['learner']))]
-    out=[]
-    for role,r in selected:
-        with centered(docs[role]['ready']),closing(opponent.arena()) as arm,closing(opponent.arena(detail='cad')) as cad:
-            c=r['placements']['card']; arm.launch(r['shot'],card=c);arm.partner.reset(seed=c['seed'])
-            arm.sample_clearance(True);arm._cad_reader=(ArmClearance(cad.model,tolerance=0.),mujoco.MjData(cad.model));trace=active.Trace(arm)
-            with patch.object(arm,'_contacts',trace.capture):
-                for ctl in r['actions']:
-                    arm.exchange(ctl,np.zeros(5))
-            pos=arm.point_placements(); q=trace.result(pos,arm.events)
-            if digest_json([pos,arm.events,audit(arm.events,opening_side=1),q])!=digest_json([r['placements'],r['events'],r['score'],r['tt278']]):
-                raise ValueError('Fresh active exact native witness diverged')
-            out.append(dict(role=role,release=c['id'],score=r['score'],clearance=arm.clearance_result(),controls=len(r['actions']),
-                            native_sha256=digest_json(arm.events)))
+    out=[replay_record(role,docs[role],r) for role,r in selected]
     _write(WITNESS,dict(plan=_hash(PLAN),matched_novel_gain=changed,witnesses=out))
 
 
 if __name__=='__main__':
-    cli=ArgumentParser(description=__doc__);cli.add_argument('stage',choices=('seal',*BANKS,'report','verify'));v=cli.parse_args()
+    cli=ArgumentParser(description=__doc__);cli.add_argument('stage',choices=('seal',*BANKS,'report','verify','verify-high'));v=cli.parse_args()
     if v.stage=='seal':seal()
     elif v.stage=='report':report()
     elif v.stage=='verify':verify()
+    elif v.stage=='verify-high':verify_high()
     else:play(v.stage)
