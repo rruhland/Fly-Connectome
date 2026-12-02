@@ -1,0 +1,31 @@
+# TT416 — Teach an observed outgoing goal rather than a nominal stroke
+
+**The real teacher produced different legal departures on the same wide balls. The pupil did not make better full points.** The paired physical course produced 48 legal powered-answered branches out of 54 issued, including measured lateral alternatives at least 65 mm apart on 15 of 18 arrived balls. The goal-conditioned direct pupil made one return on 12 wholly fresh mixed points. The unchanged TT412 pupil made four. Both medians were zero, and both retained the real opening no-feed. [All physical teacher and held results](results.json)
+
+## Actual supported alternatives
+
+The practice experiment freezes 18 previously attained active receipts from 13 enrolled earlier practice releases. It includes known paid left/middle/right and touched failures on each. An exact TT405-style checkpoint carries the actual plant and referee only in the environment harness. The teach role sees the original public stereo state, encoders and its own issued reference. The stock teacher chooses differently ranked motions by three training-only **intended** far landing directions. Identical motion-generator and nominal legality status do not earn any score. Each chosen alternative was reissued through the fixed real arm, with the original native referee and powered far opponent. All 18 three-way inputs match the exact recorded physical incoming hash. A branch counts as answered only after the far arm physically sends another legal receipt.
+
+The teaching goal is not the intended direction. It measures the ball's actually observed outbound x/z at two camera-visible world planes and the travel interval between them. Using the independently checked stereo crossing descriptor avoids fitting a short velocity window that accidentally spans impact. All 48 paid/answered branches have both planes, but the six physical failures do not. This dataset supports conditional imitation of known good goal trajectories, not a learned rejection model for observed faults reaching those same planes. The two acquisition shards took about 241 process seconds in total. [Two-plane measurement validation](../tt416_optical_check/README.md) · [Exact learning plan and archived inputs](protocol.json)
+
+On the exact 13039 leg-one input the three physically enacted motions all landed legally and drew a powered reply. Their far-plane x values were .009, .128 and .286 m. An independent native reissue from the original measured prefix reproduced all three different issued actions and complete suffix events. [Independent physical three-way replay](native-13039-alternatives.json)
+
+## Transfer under full mixed play
+
+The trained pupil conditions one current-tick absolute joint-reference readout on the selected empirical goal and actual optical/encoder/history state. One thousand and eighteen physically earned command labels feed that non-backpropagating readout. The achieved goal is chosen from context-supported genuinely earned descriptors and actual history, never from a hidden contact or the teacher's requested aim. There is no teacher, nominal simulator, future-action sequence or native outcome input. Recovery and unsupported states still use the TT412 skill.
+
+| Twelve fresh runs per role | Legal returns / far deliveries | Typical own | Games reaching five |
+|---|---:|---:|---:|
+| TT412 unchanged | 4 / 15 | 0 | 0 |
+| Goal-conditioned pupil | 1 / 12 | 0 | 0 |
+
+Both roles finished all starts. One point per role had no eligible opening delivery. Of eleven significantly comparable exact openings, the trained actor gained one paid-and-powered opening (3164), lost four old ones, and retained six misses. This does not support most-game improvement. [Unchanged actual tape](wide-base.json.gz) · [Goal-conditioned actual tape](wide-learned.json.gz)
+
+## Localize the teacher-to-pupil loss
+
+A separate, prospective diagnostic chose six different actually previously paid sources, two in each left/middle/right group. Each was restored to its exact attained physical and public state. The correct already-achieved goal was supplied to the direct pupil as a diagnostic only. The original pupil returned four of six legally and got a real powered reply on each paid branch. All six touched. Median issue error on the teacher's own unchanged public state stream was .307 normalized per-joint RMS before any closed-loop pupil drift. On the two touched failures, observed height at y = −.65 m fell from 1.426 to 1.202 m and 1.230 to 1.148 m. The failure exists even where original labels were fitted and the goal information is perfect.
+
+A direct actuator-field repair fits the exact one-tick signed rate with causal history, actual previous command and visibility status rather than averaging 28 absolute next goals. It includes 170 genuinely blind teaching clocks and six non-inward clocks out of 1,194 labels. On the six exact known inputs this repair produced a zero command error on the own teacher input stream, all six real paid and answered motions, and exactly the same two-plane departure measurements. It does not contain a command queue or clock input, but evaluating on the same acquired history is a representability check, not independent skill transfer. [Frozen original on-source](on-source-frozen.json.gz) · [Exact interpolation diagnostic](on-source-interpolation.json.gz)
+
+
+The release-disjoint close-neighbor diagnostic ran all five separate assigned prior practice histories. On four the original earned teacher goal could be remeasured and supplied to both frozen policies. On the remaining source 10370 the public two-plane descriptor was unavailable, so no pupil branch and no reward label were fabricated. The old smoother paid and was answered on one of the four, the rate interpolant on two. The shared actually paid case was 12921. The exact distinct neighbor on 3105 went from unpaid to legally powered-answered. Because the optically observed goal was supplied and these opportunities were selected for proximity and historical teacher competence, this is a narrow tracking result, not an independently selected live goal or another broad physical exam. Paused here. No extra practice or second wide test was run. [Release-excluded neighbor assessment and non-label](near-neighbor.json.gz)
