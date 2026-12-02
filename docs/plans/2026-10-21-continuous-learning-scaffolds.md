@@ -80,7 +80,7 @@ and tested from its beginning; preserve all interventions in the research record
   inspect relevant primary research, identify what evidence would change the plan,
   select the next experiment and interpret results. Do not reduce this role to
   provenance review or approving implementation details.
-- **Sol 6.1 XHigh explores and challenges:** reuse the established agent by default;
+- **Sol 6.2 xhigh explores and challenges:** reuse the established agent by default;
   ask for independent alternatives before sharing Astra's preferred explanation
   when useful. Give goals and examples without prematurely fixing the solution.
   Use its deeper reasoning for synthesis, difficult mechanisms and debugging.
