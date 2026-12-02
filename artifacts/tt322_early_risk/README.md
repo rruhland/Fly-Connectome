@@ -16,3 +16,11 @@ The 28 assessment starts are all disjoint by measured launch ID from the histori
 Of the four TT321 physical stress openings, the two-search model singles out 7333 (untouched) and 9983 (already paid). It passes through 8751 (touched fault) and 12055 (already paid). A risk estimate alone would still be wrong in both directions. Native referee times delimit the retrospective evaluation intervals. A deployed detector must use public observations to reset across incoming flights.
 
 [Every score, outcome, coefficient and source hash](results.json) · [Untrained timing comparison](../tt321_early_opportunities/README.md) · [Reproducible fit](../../scripts/experimental/tt322_early_risk.py)
+
+## What the fixed checkpoint can already return
+
+![Actual incoming locations and games reaching each rally length](actual-shot-map.png)
+
+Across the 28 distinct unfiltered starts, the physical opponent delivered 226 balls. The arm made 202 legal returns and missed 24. Thirteen misses occurred at primary measured locations below 1.00 m, eight in the middle (within 0.25 m of center) and five on the right. No primary measured location was low-left on these starts. Each location is the verified timed paddle patch or actual paddle touch on that flight; a ball can pass through more than one location. The reach plots in TT296 and TT307 retain the detailed three-dimensional native witnesses.
+
+The arm returned a ball in **39 of the 67** sampled lateral-height cells supported by two independent calibration sources. This is slightly more than half of the demonstrated area at this resolution. Only **13 of 67** had at least five distinct game starts and at least 90% legal returns. Fourteen of 28 games reached five returns, five reached fifteen, and one reached thirty. Three starts never produced an opening. The 43-return wider record comes from a different checkpoint. [Individual scores, reach map, and delivery exceptions](physical-map.json)
