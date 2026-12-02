@@ -1,0 +1,12 @@
+# Correct the direct policy on states it actually reaches
+
+One round of on-policy correction did not improve the search-free actor. Against the same powered mixed-height opponent on all eight reused TT381 launches, the original direct actor made **9/15** legal arm/far returns and the aggregate made **4/10**. Both had median zero and no game at five. Six games tied, two shortened and none lengthened. The aggregate got one previously untouched opening to touch but not land. It lost one exact previously legal, powered-answered opening (4361) and gained none. Keep the original comparison and do not promote the new packet. [Complete paired results](results.json)
+
+| Full physical mixed games | Near / far | Own by launch | Median | ≥5 |
+|---|---:|---|---:|---:|
+| TT386 original direct | 9 / 15 | 4, 0, 0, 0, 0, 0, 2, 3 | 0 | 0 |
+| TT387 aggregate | 4 / 10 | 1, 0, 0, 0, 0, 0, 0, 3 | 0 | 0 |
+
+TT386 itself drove the unchanged stock arm through all eight new TT388 practice-only launches, with 3 legal arm returns out of 10 actual powered far deliveries. The stock teacher saw the student's real optical estimate, encoders and reference after the student had already selected its command. The teacher did not actuate the real arm. It used 2,265 virtual candidate trials at 42 search clocks, taking 8.802 process CPU seconds. Its 419 labels (311 inbound, 108 outbound) were appended to the exact 12,789 original TT386 samples. The same local linear readout used the new data without backpropagation. No TT381 comparison launch or TT388 fresh held launch was used for this acquisition. Both agents used no teacher, native planning, rollout or training observer on the complete scored comparison. [Sealed rule and assignments](protocol.json) · [Acquired data receipt](dataset.json) · [Actual student training tape](student-practice.json.gz) · [Search-free evaluation tape](mixed.json.gz)
+
+This is one finite adaptation of DAgger, not a test of the full iterative algorithm. Labels consist of the first teacher rate command and a two-control target. The next eligible waypoint of the teacher's current lease supplied that target on only 104 of 419 packets. The other 315 held the first reference, so the readout's 54% immediate and 46% endpoint blend would attenuate the signed demonstration by 23% if the readout matched the label exactly. That is a limit of this particular teacher-to-student interface and does not establish the cause of the live decline. [Ross, Gordon and Bagnell, 2011](https://proceedings.mlr.press/v15/ross11a.html)
