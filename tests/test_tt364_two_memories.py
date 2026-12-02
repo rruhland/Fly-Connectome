@@ -34,3 +34,15 @@ def test_actual_complementary_and_protected_targets_all_answered():
     assert (accepted[0]['primary']['robust'],accepted[0]['ordinary']['robust'])==(1,2)
     equal=known_action_identity(k.seal(),d)
     assert len(equal)==2 and all(x['actual_signed_prefix_equal'] and x['all_current_native_events_equal'] for x in equal)
+
+
+def test_fresh_selector_conserves_every_incumbent_action_but_has_no_novel_save():
+    d=_read(k.ROOT/'results.json')
+    assert d['protocol_sha256']==_hash(k.PLAN) and d['held_status']=='complete'
+    assert not d['held_gate']['passed']
+    assert d['held']['combined']['total']==[42,50] and d['held']['ordinary']['total']==[36,44]
+    assert d['selector']['totals']['attempts']==14 and d['selector']['totals']['adopted']==0
+    assert d['selector']['shadow_outcomes']=={'shadow_weak':13,'shadow_strong_not_lower_score':1}
+    assert d['terminal_fault_search_evidence']['combined']['counts']['searched_but_zero_nominal_legal']==6
+    assert all(r['signed_controls_identical'] and r['native_events_identical']
+               for r in d['incumbent_combined_native_identity'])
