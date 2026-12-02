@@ -1,0 +1,31 @@
+# Qualify actual incoming flights against the fixed stock blade
+
+The new powered opponent accepts a proposed reply only if its native post-bounce flight crosses an interior patch of a blade pose the **unchanged table-edge SO-101 physically attained**. It is a conservative played region, not a description of everything the mechanism can reach. On twelve release-disjoint stationary qualification points, eleven legal balls reached the arm. Nine crossed the *same* signed, timed patch that qualified the shot in planning. The other two physically hit the stationary arm before they could reach that plane and landed on their own half. The remaining assigned point ended in an opening double hit before the incoming ball got to the far paddle. No outcome was discarded. [Native qualification tape](qualification.json.gz) · [Assignment](qualification-protocol.json)
+
+## Witnessed geometry and timing
+
+The development evidence is all twelve original ordinary TT235 action tapes, replayed headlessly with exact archived referee events and placements. The atlas contains **358 outcome-agnostic clock poses** and **87 actual legal strike poses**. On each real attempted far reply, the clock samples the current stock mechanism at fixed times after far separation, whether or not the incoming ball will be hit or returned. Keep the first sample in a fixed position, normal and clock tile and retain earned strikes separately. Every retained pose has an authoritative physics snapshot with the actual six encoders, paddle weld state, velocities, and issued servo reference. A separate detailed-CAD reader checks arm, paddle and fixture clearances. All retained clock poses clear the fixture by at least 15.7 mm and all retained earned poses by at least 16.6 mm within the checked geometry pairs. [Atlas including native poses and original event hashes](atlas.json.gz) · [Replay and CAD builder](../../scripts/experimental/tt256_reachable_atlas.py)
+
+| Retained samples | Blade center x (m) | Blade center y (m) | Blade center z (m) | Time after far separation (s) |
+| --- | --- | --- | --- | --- |
+| 358 fixed-clock poses | −.342 to +.313 | −1.705 to −1.489 | .964 to 1.144 | .481 to .873 |
+| 87 actual paid strikes | −.343 to +.313 | −1.654 to −1.456 | 1.009 to 1.145 | .483 to .888 |
+
+The clock poses supply 21 blade centers under 1.00 m, where the paid set alone supplies none. All seven 0.10 m lateral bins around center, including outer wings beyond |x| = .25 m, contain both classes. This is positive attained stock geometry and still samples the historically played motion family. It does not turn an unsampled pose into an impossibility. [Outer exclusions for comparison](../tt244_fixed_stock_reach/README.md)
+
+The geometric screen uses a signed front-face plane offset from the native cylinder center by its half-thickness and the ball radius. The ball center must cross from the near side of that face inward at ≥0.55 m/s, with a projected contact no farther than 46 mm radially from blade center. This leaves a **30 mm physical rim reserve** on a 76 mm blade. No reward is needed to establish that local finite geometry. The timed screen adds a 0.42–0.98 s post-far phase and at most 0.27 s from the attained witness clock, pace 2.15–4.85 m/s toward the arm, |lateral speed| ≤1.50 m/s, and vertical speed −2.00 to +1.55 m/s. The candidate forecast itself uses its existing native path horizon of 0.9 s. These timing and velocity allowances are proposal context, not proof the live learner can reach an arbitrary witness in time or give the ball a legal impulse. [Method and application interface](../../scripts/experimental/tt256_reachable_opponent.py)
+
+## Independent physical replies
+
+One deterministic, continuously uniform four-dimensional request is drawn at each real new opponent reception. The opening seed is separate from the later reply seed and reply index. At its historical approach reference, the request is x ∈ [−.30, .30] m, y ∈ [−1.34, −1.22] m, z ∈ [1.01, 1.12] m, pace ∈ [3.15, 4.05] m/s. These are preferred approach descriptors, neither prescribed landing points nor simulator writes. The actual opponent uses the existing finite-mass far carriage and normal force limits. It screens each prospective stroke with a tracked native far impact, TT253's compiled native first bounce, and a separately integrated native post-bounce path that must satisfy the blade-patch test. A refresh or net rescue may try a different powered stroke for the *same* request. If no candidate qualifies it uses no replacement delivery. There is no reset between exchanges, trajectory kick, privileged near observation, changed scoring, or rejection of a live result. [TT253 acceleration evidence](../tt253_bounce_screen_speed/README.md)
+
+The nine uncensored stationary paths entered supported patches at x = −.295…+.193 m, y = −1.656…−1.515 m, z = 1.009…1.139 m and 698–789 ms after actual far separation. All nine actual best patches came from the fixed-clock class. The median projected-vs-actual first-bounce spatial error was 0.0108 mm and the worst was 0.0167 mm across eleven legal deliveries. The untruncated paths did not escape the signed support. Two earlier arm contacts correctly end their observed incoming trace. An arm sitting still can touch this region but is not capable of qualifying legal rally play here. The full native learner verification is separate. These are finite measurements for twelve launches and are not calibrated odds for other openings or later rallies.
+
+An initial commissioning atlas had clock carryover at the transition between old replay games. The geometry samples themselves were attained but nine clock labels were stale. The recorder now invalidates the prior snapshot at game launch and every far separation and accepts a probe only at a correctly shared native step. It independently regenerated all twelve action replays. The final atlas rejects clocks outside its declared range, and the stationary qualification was rerun on that new version. Provisional learner points are not pooled with the repaired assessment.
+
+```sh
+export PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+python -m scripts.experimental.tt256_reachable_atlas
+python -m scripts.experimental.tt256_reachable_qualification run
+python -m pytest -q tests/test_tt256_reachable_opponent.py
+```
