@@ -1,6 +1,7 @@
 """Summarize a single guarded bank against the exactly matched ordinary FIFO course."""
 from argparse import ArgumentParser
 from collections import Counter
+from copy import deepcopy
 from pathlib import Path
 
 import numpy as np
@@ -19,9 +20,16 @@ def practice_summary():
     walks=[]; counters=Counter(); total=Counter(); old=set(map(row_id,load_rows(t.SOURCE))); end={row_id(q):q[-1] for q in load_rows(d)}
     for i,r in enumerate(seq['rows'],1):
         a=r['tt374']; sc=r['score']; v=Counter()
-        for q in a['receipts']:
+        payments=[v for v in sc['shots'] if v['side']==1]; searches={v['tick']:v for v in r['searches']}
+        for q,pay in zip(a['receipts'],payments,strict=True):
             v[q['status']]+=1; v['guards/'+q['guard']]+=1; v['verify/'+q['verify_status']]+=1
-            if q['guard']=='new_actual_paid_anchor':v['actually_guarded_leases']+=1
+            if q['guard']=='new_actual_paid_anchor':
+                g=q['new_guard']; tick=g['tick']; use=searches.get(tick,{}).get('chosen')
+                if (not use or not use.startswith('credited') or use!=g['used_source'] or not any(r['actions'][tick]) or
+                    tick*h.DT>=pay['landing'] or not 0<q['optical_turn_tick']-tick<=t.CREDIT_WINDOW or
+                    len(g['ordered_goal_fingerprints'])!=7 or not g['locked_rows']):
+                    raise ValueError('The saved guard does not belong to a real issued paid-lease observation')
+                v['actually_guarded_leases']+=1
             v['would_offer_rows']+=q['ordinary_would_write'];v['admitted_rows']+=q['written'];
             v['all_unadmitted_rows']+=q['ordinary_would_write']-q['written']
             v['crowding_blocked_rows']+=q['ordinary_would_write'] if q['status']=='protected_slate_crowding' else 0
@@ -60,8 +68,14 @@ def full():
     for u,v in zip(fifo['rows'],doc['rows'],strict=True):
         if u['shot']!=v['shot']:raise ValueError('Real parallel practice release mismatch')
         k=next((i for i,(q,r) in enumerate(zip(u['actions'],v['actions'])) if q!=r),None)
+        shared_enter=u['memory']['before']==v['memory']['before']
+        if shared_enter:
+            win=next((a['landing'] for a in u['score']['shots'] if a['side']==1),None)
+            protected_prefix=int(np.ceil(win/h.DT-1e-8)) if win is not None else len(u['actions'])
+            if u['actions'][:protected_prefix]!=v['actions'][:protected_prefix] or (k is not None and k<protected_prefix):
+                raise ValueError('Treatment changed a true common entrance before any genuine write')
         norm.append(dict(id=u['shot']['id'],first_different_control=k,complete_native_tape_equal_when_controls_equal=bool(k is None and u['events']==v['events']),
-                         entering_bank_exact=u['memory']['before']==v['memory']['before'],
+                         entering_bank_exact=shared_enter,
                          learner=[u['score']['learner'],v['score']['learner']],far=[u['score']['opponent'],v['score']['opponent']]))
     for scope in ('fresh','reuse'):
         G=t.G; pool=t.shared.ROOT;want=baseline['decks'][scope]; w=t.scope_plan(scope);
@@ -69,7 +83,8 @@ def full():
         earlier=t.shared.t.deck('fresh-ordinary') if scope=='reuse' else w
         docs={'after-six':fair.frozen(before,t.SOURCE,want,earlier),
               'fifo':fair.frozen(pool/(scope+'-final.json.gz'),t.shared.LIVE,want,w),
-              'guard':t.verify_frozen(scope)}
+              'guard':fair.frozen(t.file(scope),t.file('practice'),want,w)}
+        if t.verify_frozen(scope)!=docs['guard']:raise ValueError('Treatment observer and common frozen verifier disagree')
         srcs={'after-six':before,'fifo':pool/(scope+'-final.json.gz'),'guard':t.file(scope)}
         if scope=='reuse':
             srcs['entrance']=Path(baseline['base']['reuse']['fresh-entry']);
@@ -87,6 +102,22 @@ def full():
     return out
 
 
+def witness():
+    doc=t.verify_frozen('fresh')
+    row=max(doc['rows'],key=lambda q:fair.legal_streak(q)['longest_native_alternating_legal'])
+    factual=deepcopy(row)
+    for label in factual['tt278']:label.pop('tt352')
+    with h.old.base.native.driver.enabled():
+        proof=t.G.fresh.replay_record('tt374-guard-frozen-fresh',doc,factual)
+    if proof['clearance']['penetration_samples']:
+        raise ValueError('Exact saved 4260 controls penetrate the CAD fixture or body')
+    out=dict(protocol_sha256=_hash(t.PLAN),source_tape_sha256=_hash(t.file('fresh')),
+             streak=fair.legal_streak(row),verification=proof)
+    _write(t.ROOT/'longest-native-witness.json',out)
+    print('TT374 witness',out['streak'],proof['clearance'],proof['native_sha256'],flush=True)
+    return out
+
+
 if __name__=='__main__':
-    p=ArgumentParser(description=__doc__);p.add_argument('stage',choices=('practice','full'));s=p.parse_args().stage
-    {'practice':practice_summary,'full':full}[s]()
+    p=ArgumentParser(description=__doc__);p.add_argument('stage',choices=('practice','full','witness'));s=p.parse_args().stage
+    {'practice':practice_summary,'full':full,'witness':witness}[s]()
