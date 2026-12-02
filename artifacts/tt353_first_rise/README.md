@@ -1,0 +1,23 @@
+# TT353 — can a single fresh height improve immediate post-bounce velocity?
+
+The first-photo update lowered average vertical forecast error, but only four of eight separate releases improved and all three measurable untouched failures got worse. It failed the predeclared breadth gate. Waiting for one additional photo and replacing the stock velocity with a finite difference did not help reliably either. No modified game was run. [Predeclared comparison](protocol.json) · [Full forecasts and offer denominator](results.json)
+
+The actual stock TT37/TT38 optical readout already anticipates a rebound from older images and a learned table model. It can update the current three-dimensional position when a new stereo photo arrives and blends measured velocity after multiple apparent post-bounce photos. The new question was whether to update the vertical component of **velocity** at the very first informative photo. A tentative crossing comes from three older actual contiguous stereo exposures, supported by the independent TT342 plane and restitution (learned from the 21 original acquisition releases). The current frame must agree horizontally and show real evidence against an unbroken descending arc. For the projected rise over elapsed time (t), a bounded gain converts the measured height residual into a vertical-rate correction. It is deliberately weaker when the estimate of (t) is very short. The gain uses independent scatter with 4 mm material/registration and .18 m/s velocity floors. The horizontal estimates, position, quality gates, learned rotation and native admissibility remain stock. No measured ball time or native event labels are inputs. [Material and fit coverage](material.json)
+
+All 69 actual delivered opportunities on the eight distinct earlier archived TT302 examination launches remain in the denominator. There were 61 paid, four touched failures, and four untouched failures. The causal gate marked 64 correctly associated rebounds at actor-visible clocks, 56 at the first valid stereo exposure after the actual rebound. There were no unmatched optical detections on this docket. Five marks were absent, not filled with native state. There were 22 marks at an actual stock search clock, including one untouched and one touched failure. Median first-mark time was 22.9 ms after the rebound versus 56.2 ms for the second image comparator and therefore 33.3 ms sooner. The exposure clock is the ordinary 30 Hz stream, not extra images. Offer type and whether a subsequent photo is still before touch use the evaluator's independently replayed physical ledger after estimator emission.
+
+| At prediction clock | Later stereo horizon | Usable episodes | Stock vertical MAE | Reflected only | First-height update | Two measured heights |
+|---|---:|---:|---:|---:|---:|---:|
+| First fresh image | 33 ms | 64 | 4.11 mm | 2.99 mm | 3.20 mm | Not yet available |
+| First fresh image | 67 ms | 64 | 8.60 mm | 5.40 mm | 5.55 mm | Not yet available |
+| Next fresh image | 33 ms | 64 | 2.07 mm | — | 3.04 mm, propagated | 2.03 mm |
+| Next fresh image | 67 ms | 63 | 2.88 mm | — | 6.09 mm, propagated | 3.22 mm |
+
+These are equal-release means of absolute vertical forecast errors on genuinely later actor-selected stereo centroids. The two-photo and propagated-only comparisons use the same available observations and horizons as stock at the later clock, including 64 identical target frames across the 67 ms early and 33 ms later predictions. The initial photo is never used as a forecast label. Only the vertical component is tested, anchored to the same stock position. The archived next odd clock recovers the already-issued stock propagation damping for accurate baseline scoring only. It is not part of the first-photo estimator and adds no image. No improved physical return follows from these numbers.
+
+On the six first-paid controls with support, first-height error was 2.69 mm instead of 3.12. On the three untouched failures it worsened from 1.02 to 5.17 mm at 33 ms and from 1.52 to 10.33 mm at 67 ms. Simple reflection alone beat stock on six releases at 33 ms and seven at 67 ms, but also worsened the measured untouched mean (2.26 mm at 33 ms). In particular, these millimetric errors do not explain the tens of millimeters of off-center real contact measured in TT347, and no net-score clipping was bypassed. We are not opening either alternate under this protocol. [TT347 physical contact offsets](../tt347_departure_rate/README.md)
+
+```sh
+PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 python -m scripts.experimental.tt353_first_rise assess
+PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 python -m pytest -q tests/test_tt353_first_rise.py
+```
