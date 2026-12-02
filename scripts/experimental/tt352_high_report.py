@@ -184,5 +184,48 @@ def report():
     for name,r in pairs.items():print(name,r['counts'],flush=True)
 
 
+def verify():
+    p=h.seal(); expected={}
+    for name,(scope,learn,mode,_) in h.ROLES.items():
+        source=h.tape('live') if name=='ordinary-carried' else h.SOURCE
+        expected[name]=(h.path_for(scope),source,learn,mode)
+    for m in p['match']:
+        for mode,learn in (('frozen',False),('live',True)):
+            k=m['id'];expected[f'matched-{mode}-{k}']=(h.path_for('matched-'+str(k)),h.bank(k),learn,'matched')
+    result={}
+    for name,(plan,source,learn,mode) in expected.items():
+        q=_read(plan); dst=h.tape(name); d=h.finished(dst,len(q['assessment'])); origin=_read(source)
+        if (d['cards']!=q['assessment'] or d['cap']!=q['cap'] or d['plan_sha256']!=_hash(plan) or
+            d['carry_sha256']!=_hash(source) or d['mode']!=('live' if learn else 'frozen')):
+            raise ValueError('The full point roles differ from allocation')
+        with np.load(h.GAME.weights(source)) as before,np.load(h.GAME.weights(dst)) as after:
+            if int(after['serial'])!=int(before['serial'])+len(d['rows']):raise ValueError('Lost complete point at checkpoint boundary')
+            if not learn and any(not np.array_equal(before[k],after[k]) for k in ('states','goals','tags')):
+                raise ValueError('A protected frozen bank was changed')
+        signature=origin['rows'][-1]['memory']['after']; windows=[]
+        for c,r in zip(d['cards'],d['rows'],strict=True):
+            if (r['memory']['before']!=signature or r['shot']!=q['shots'][str(c['id'])] or
+                h.old.base.native.audit(r['events'],opening_side=1)!=r['score'] or
+                any(x['portfolio']!=h.portfolio(mode,c,x['leg']) for x in r['placements']['requested'])):
+                raise ValueError('Evidence changed in armed motion, official score or high request')
+            signature=r['memory']['after']; windows.append(r['tt352']['first_own_score_control'])
+        result[name]=dict(points=len(d['rows']),actual_tape_sha256=_hash(dst),actual_checkpoint_sha256=_hash(h.GAME.weights(dst)),
+                          source_sha256=_hash(source),prior_after=signature,first_own_public_score_control=windows)
+    later_source=h.tape('later-entry'); f=_read(h.tape('live'))['rows'][-1]['memory']['after']
+    a=h.finished(later_source,h.N);b=h.finished(h.tape('later-carried'),h.N)
+    for c,u,v in zip(a['cards'],a['rows'],b['rows'],strict=True):
+        n=u['tt352']['first_own_score_control']; w=_read(reference(c['id']))
+        if (n!=v['tt352']['first_own_score_control'] or (n and (u['actions'][:n]!=v['actions'][:n] or
+                v['tt352']['effective_later_digest']!=f or not v['tt352']['switched_after_own_score'])) or
+            w['source_sha256']!=_hash(later_source) or not w.get('prefix_exact',not w['eligible'])):
+            raise ValueError('Held same-receipt/observer boundary changed')
+    _write(h.ROOT/'verification.json',dict(roles=result,results_sha256=_hash(h.ROOT/'results.json'),
+           protocol_sha256=_hash(h.PLAN),actor_runner_sha256=_hash(Path(h.__file__)),verification_source_sha256=_hash(Path(__file__)),
+           inactive_reference_sha256={str(c['id']):_hash(reference(c['id'])) for c in a['cards']},
+           physical_points=sum(r['points'] for r in result.values())))
+    print('complete native point and checkpoint verification',sum(r['points'] for r in result.values()),flush=True)
+
+
 if __name__=='__main__':
-    p=ArgumentParser(description=__doc__);p.add_argument('role',choices=('inactive','report')); a=p.parse_args(); (inactive if a.role=='inactive' else report)()
+    p=ArgumentParser(description=__doc__);p.add_argument('role',choices=('inactive','report','verify')); a=p.parse_args()
+    {'inactive':inactive,'report':report,'verify':verify}[a.role]()
