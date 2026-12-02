@@ -4,6 +4,7 @@ from collections import Counter
 from pathlib import Path
 
 from . import tt296_online_retention as t, tt294_retention_report as measure
+from .tt279_wing_diagnosis import response
 from .tt4_transfer_trial import _hash, _read, _write
 from .tt49_cumulative_memory import load_rows
 
@@ -20,6 +21,22 @@ def retained(file,initial):
         records[name]+=1
         distinct.setdefault(name,set()).add(e)
     return {k:dict(rows=v,distinct_paid_groups=len(distinct[k])) for k,v in records.items()}
+
+
+def exact_offline_overlap():
+    fingerprint=t.previous.earlier.signature
+    stored={fingerprint(r) for r in load_rows(t.previous.FILES['coverage'])}
+    lower=t.previous.stamp(t.previous.OLDER); upper=t.previous.stamp(t.SOURCE)
+    c=Counter()
+    for row in load_rows(t.LIVE):
+        if fingerprint(row) not in stored:
+            continue
+        tag=row[2]
+        k=('actual_shared_later' if tag[0]=='live' and tag[1]>upper else
+           'TT287' if tag[0]=='live' and tag[1]>lower else 'pre_TT287')
+        c[k]+=1
+    return dict(exact_row_overlap=sum(c.values()),parts=dict(c),
+                scope='Archive signature intersection only. No TT294 endpoint or motion was loaded for online selection.')
 
 
 def measure_training(p):
@@ -57,7 +74,8 @@ def measure_training(p):
     s['coverage']['extra_per_capture_ms']=elapsed/offered*1000. if offered else None
     s['coverage']['admission_by_actual_start']=visits
     fork=t.t.matched_fork(0,ordinary['rows'][0],diverse['rows'][0])
-    return dict(roles=s,same_initial_reward_fork=fork,independent_evolving_practice=measure.pair(ordinary,diverse))
+    return dict(roles=s,same_initial_reward_fork=fork,independent_evolving_practice=measure.pair(ordinary,diverse),
+                comparison_with_off_policy_archive=exact_offline_overlap())
 
 
 def diagnostics(p):
@@ -89,6 +107,33 @@ def assay(p):
     return roles
 
 
+def changed_paid_departures(first,second,pair):
+    """Describe the first matched arrival with two distinct physical legal responses."""
+    out=[]
+    for a,b,g in zip(first['rows'],second['rows'],pair['per_start'],strict=True):
+        streams=[{w['leg']:w for w in r['placements']['delivered']} for r in (a,b)]
+        for m in g['actual_shared']:
+            if m['near_paid']!=[True,True]:
+                continue
+            legs=[m['before_leg'],m['after_leg']]
+            w=[stream[leg] for stream,leg in zip(streams,legs,strict=True)]
+            re=[response(r,s) for r,s in zip((a,b),w,strict=True)]
+            if re[0]==re[1]:
+                continue
+            following=[]
+            for r,stream,leg in zip((a,b),streams,legs,strict=True):
+                s=stream.get(leg+1)
+                following.append(dict(leg=leg+1,sector=s['selected_sector'],receive_line=s['receive_line'],
+                                      incoming_sha256=measure.arrival(r['events'],s),
+                                      paid=bool(s['near_landed'])) if s is not None else None)
+            out.append(dict(**m,id=g['id'],own=g['own'],near_responses=re,
+                            following_physical_offers=following,
+                            exact_following_offer=all(following) and (
+                                following[0]['incoming_sha256']==following[1]['incoming_sha256'])))
+            break
+    return out
+
+
 def report(training=False):
     p=t.checked(); acquired=measure_training(p)
     if training:
@@ -96,8 +141,11 @@ def report(training=False):
         print('TT296 training', {k:(v['total'],sum(v['far']),v['median']) for k,v in acquired['roles'].items()},flush=True)
         return
     held=assay(p);physical={k:measure.held_stats(d) for k,d in held.items()}
-    r=dict(protocol=_hash(t.PLAN),analysis=_hash(Path(__file__)),training=acquired,held=physical,
-           comparisons={f'{b}_vs_{a}':measure.pair(held[a],held[b]) for a,b in (('fifo','coverage'),('entry','coverage'),('entry','fifo'))},
+    pairs={}
+    for a,b in (('fifo','coverage'),('entry','coverage'),('entry','fifo')):
+        pair=measure.pair(held[a],held[b]); pairs[f'{b}_vs_{a}']=pair
+        pair['first_shared_paid_but_different_native_departure_by_start']=changed_paid_departures(held[a],held[b],pair)
+    r=dict(protocol=_hash(t.PLAN),analysis=_hash(Path(__file__)),training=acquired,held=physical,comparisons=pairs,
            probes=diagnostics(p),sources={k:_hash(t.ROOT/f'held-{k}.json.gz') for k in held})
     _write(RESULT,r)
     print('TT296 held', {k:(v['own'],v['total'],v['median']) for k,v in physical.items()},flush=True)
@@ -107,17 +155,37 @@ def verify():
     p=t.checked(); ends=assay(p); r=_read(RESULT)
     if r['protocol']!=_hash(t.PLAN):
         raise ValueError('Exact prospective examination changed')
-    pairing=r['comparisons']['coverage_vs_fifo']['per_start']
-    good=next((dict(id=g['id'],**w) for g in pairing for w in g['actual_shared'] if w['near_paid']==[False,True]),None)
+    changed=[]; requested={}
+    def book(role,ident,scope):
+        requested.setdefault((role,ident),[]).append(scope)
+    for base in ('fifo','entry'):
+        pair=r['comparisons'][f'coverage_vs_{base}']
+        for g in pair['per_start']:
+            for w in g['actual_shared']:
+                if w['near_paid'][0]==w['near_paid'][1]:
+                    continue
+                changed.append(dict(control=base,id=g['id'],**w))
+                for role in (base,'coverage'):
+                    book(role,g['id'],f'exact held payoff change versus {base}')
+        if base=='fifo' and not changed:
+            # Independently replay the strongest FIFO win with a demonstrated earlier
+            # change in two paid responses. The longest coverage win has a separate witness.
+            shorter=[v for v in pair['first_shared_paid_but_different_native_departure_by_start']
+                     if v['own'][1]<v['own'][0] and all(v['following_physical_offers']) and not v['exact_following_offer']]
+            if shorter:
+                loss=min(shorter,key=lambda v:v['own'][1]-v['own'][0])
+                for role in ('fifo','coverage'):
+                    book(role,loss['id'],'Largest shortened point with different legal departures on a shared arrival')
     receipts={}
-    if good:
-        for k in ('fifo','coverage'):
-            d=ends[k];r=next(x for x in d['rows'] if x['shot']['id']==good['id'])
-            got=t.t.fresh.replay_record(k,d,r)
-            if got['clearance']['penetration_samples'] or not got['clearance']['samples']:
-                raise ValueError('Fresh exact candidate differs in independent physical replay')
-            receipts[k]=got
-    _write(VERIFY,dict(results=_hash(RESULT),matched=good,cad=receipts))
+    for (k,j),scopes in requested.items():
+        d=ends[k];row=next(x for x in d['rows'] if x['shot']['id']==j)
+        got=t.t.fresh.replay_record(k,d,row)
+        if got['clearance']['penetration_samples'] or not got['clearance']['samples']:
+            raise ValueError('Fresh comparison differs in independent physical replay')
+        # The long event/action tape remains separate from compact receipt scores.
+        got['score']={side:got['score'][side] for side in ('learner','opponent')}
+        receipts[f'{k}-{j}']=dict(scopes=scopes,native=got)
+    _write(VERIFY,dict(results=_hash(RESULT),exact_pay_changes=changed,cad=receipts))
 
 
 if __name__=='__main__':

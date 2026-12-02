@@ -1,6 +1,7 @@
 from scripts.experimental import tt296_online_retention as t
+from scripts.experimental import tt296_online_report as report
 from scripts.experimental.tt296_verified_session import stable_event_encoding
-from scripts.experimental.tt4_transfer_trial import _read
+from scripts.experimental.tt4_transfer_trial import _hash, _read
 
 
 def test_factual_prefix_uses_shared_actual_tt287_entrance_and_eight_fixed_games():
@@ -34,3 +35,36 @@ def test_commission_validator_preserves_physics_while_canonicalizing_vector_enco
     prefix=t.t.matched_fork(0,stable_event_encoding(factual),stable_event_encoding(actual))
     assert prefix['first_changed_control'] is None and len(set(prefix['event_hashes']))==1
     assert prefix['own_frozen_live']==[7,7] and len(prefix['exact_arrivals'])==8
+
+
+def test_every_actual_online_offer_and_retained_slot_reconstructs_complete_training():
+    p=t.checked(); d=_read(t.LIVE); b=_read(t.BR)
+    ctrl=t.Controller(t.load_rows(t.SOURCE))
+    state=p['entrance']
+    for i,row in enumerate(d['rows'],1):
+        state=t.after_point(row,ctrl,p['entry_serial']+i,state)
+    assert b['state']==state and ctrl.protocol_state()==b['slot_state']
+    assert (b['actual_starts'],b['offer_count'],b['retained_online'])==(8,197,165)
+    assert all(t.identical(a,c) for a,c in zip(ctrl.logical_bank(),t.load_rows(t.LIVE),strict=True))
+    assert sum(r['score']['learner'] for r in d['rows'])==39
+
+
+def test_full_held_result_counts_blanks_and_no_claimed_identical_ball_changes():
+    p=t.checked(); d=report.assay(p); stored=_read(report.RESULT)
+    assert stored['protocol']==_hash(t.PLAN) and all(len(w['rows'])==8 for w in d.values())
+    assert [stored['held'][k]['median'] for k in ('entry','fifo','coverage')]==[3.5,8.5,5.5]
+    for role,counts in [('entry',(31,1)),('fifo',(83,4)),('coverage',(95,3))]:
+        s=stored['held'][role]; law=s['delivery']
+        assert s['zeros']==2 and law['far_failure_after_legal_feed']==0
+        assert (law['actual'],law['no_legal_feed'])==counts
+    pair=stored['comparisons']['coverage_vs_fifo']
+    assert pair['actual_matched_pay']['all']=={'1_to_1':9,'0_to_0':1}
+    assert pair['minus_largest_absolute']['summary']['sum']==-26
+    signed=pair['first_shared_paid_but_different_native_departure_by_start']
+    assert len(signed)==6 and not any(x['exact_following_offer'] for x in signed)
+    assert {x['id'] for x in signed}=={6856,9432,5238,11749,12629,9035}
+    witness=_read(report.VERIFY)
+    assert witness['results']==_hash(report.RESULT) and not witness['exact_pay_changes']
+    assert list(witness['cad'])==['fifo-11749','coverage-11749']
+    clearance=[r['native']['clearance'] for r in witness['cad'].values()]
+    assert sum(r['samples'] for r in clearance)==24379 and not any(r['penetration_samples'] for r in clearance)

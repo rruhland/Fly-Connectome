@@ -37,6 +37,7 @@ def validated_training():
             no_credit_checkpoint_from_commissioning=True,
             scope='JSON-versus-live tuples in metadata tripped initial strict object comparison. The native '
                   'event hash is computed in the comparison copy because the outer validator stamps it later. '
+                  'The boundary count is cast from NumPy integer to JSON integer after the full bank verifies. '
                   'Read-only normalization preserves the physical prefix check. The actual learner, roster, '
                   'training gate, bank, and protocol bytes are untouched. Commissioning attempts did not carry '
                   'any state into the one official training stream.'))
@@ -44,7 +45,10 @@ def validated_training():
     def canon(i,a,b):
         return control(i,stable_event_encoding(a),stable_event_encoding(b))
 
-    with patch.object(t.t,'matched_fork',canon):
+    def encode(path,doc):
+        return _write(path,dict(doc,retained_online=int(doc['retained_online'])) if path==t.BR else doc)
+
+    with patch.object(t.t,'matched_fork',canon),patch.object(t,'_write',encode):
         t.train()
 
 
