@@ -47,3 +47,13 @@ def test_primary_denominator_keeps_the_point_with_no_legal_offer():
     assert score['arm']['zero']==1 and score['arm']['median']==4.
     assert score['no_legal_opening']==1 and score['assigned_games']==2
     assert score['descriptive_given_actual_opening']['median']==8.
+
+
+def test_pairing_uses_far_separation_not_near_reaction():
+    from scripts.experimental.tt258_matched_receives import arrival
+
+    offer=dict(far_contact={'time':1.},near_bounce={'time':2.},near_contact={'time':2.4})
+    departing={'time':1.01,'kind':'separation','collider':'rival_racket','velocity':[.1,-3.,.5]}
+    x=arrival([departing],offer)
+    assert arrival([departing],dict(offer,near_contact=None))==x
+    assert arrival([dict(departing,velocity=[.1,-4.,.5])],offer)!=x
