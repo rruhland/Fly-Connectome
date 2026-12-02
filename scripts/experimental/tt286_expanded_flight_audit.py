@@ -171,8 +171,8 @@ def movie(source, output, title, shot=None):
 
 if __name__ == "__main__":
     p=ArgumentParser(description=__doc__)
-    p.add_argument("stage",choices=("before","after","held-fifo","held-age_random","held-coverage","report","movie"))
-    p.add_argument("--study", choices=("wing","ordinary","retention"), default="wing")
+    p.add_argument("stage",choices=("before","after","held-fifo","held-age_random","held-coverage","held-entry","report","movie"))
+    p.add_argument("--study", choices=("wing","ordinary","retention","live-retention"), default="wing")
     opts=p.parse_args()
     source, output, label = FRESH, ROOT, "40 wing-practice points"
     panels = None
@@ -185,11 +185,22 @@ if __name__ == "__main__":
         output = source / "coverage"
         panels = {"held-fifo": "Most recent movements", "held-age_random": "Random within each practice game",
                   "held-coverage": "Retain diverse movements"}
+    elif opts.study == "live-retention":
+        source = Path("artifacts/tt296_online_retention")
+        output = source / "coverage"
+        panels = {"held-entry": "Before eight more games", "held-fifo": "Online, keep recent movements",
+                  "held-coverage": "Online, keep diverse movements"}
     if opts.stage == "report":
         report(source, output, label, panels=panels)
     elif opts.stage=="movie":
         if opts.study == "wing":
             movie(source / "after.json.gz", output / "watch", "Wider opponent  |  Best of 16 held starts")
+        elif opts.study == "live-retention":
+            tape = source / "held-coverage.json.gz"
+            d = _read(tape)
+            if len(d["rows"]) != len(d["cards"]):
+                raise ValueError("Wait for the complete independent course assessment")
+            movie(tape, output / "longest-held", "Online diverse retention  |  Longest of 8 held starts")
         elif opts.study == "retention":
             for role, title in (("fifo", "Recent movements"), ("coverage", "Diverse movements")):
                 movie(source / f"held-{role}.json.gz", output / f"wing-{role}",
