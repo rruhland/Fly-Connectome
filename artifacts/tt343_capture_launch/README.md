@@ -1,0 +1,28 @@
+# TT343 — early absolute joint capture and separate launch
+
+Two genuine deep-middle natural misses in TT336 remained identical under the entry, TT326 and TT296 earned archives. TT337 moved the nominal model through an eight-offset slate, but the real commands never changed. TT343 is a deterministic engineering pilot for a different basin of movement, not a held estimate or new learning run.
+
+The fixed known cases are untouched 11302/8 and 4213/3, and paid controls 8030/7 and 12799/7. The untouched joint reserves 12055/17 and 5766/5 remain unopened. All starts use the exact archived ordinary opponent, camera, joint readings, ready pose, prior bank and measured launch. The harness can examine only the target receive after its preceding genuine official own reward. The acting policy does not get card identity, target selection, a native touch state, current true ball state or future image. A finally recorded target receipt must match its original physical far contact, departure and legal near bounce.
+
+Start once earlier than the second stock search, if two real optical packets are fresh and agree when precisely aligned to the same observation/command clock, the estimated time to reach the receiving region is 130–350 ms, and no ordinary legal branch is active. Do not reuse a pre-bounce fit if its stale ballistic position and velocity contradict a newer rebound or bounce status. This uses no TT342 learned phase correction. A separate frozen stock snapshot handles the speculative native model work, so failed alternatives cannot change ordinary planner state or commands.
+
+The first two batches use absolute joint-reference knots from low-discrepancy targets and their capture-ranked refinements, with present timed rate limits and smooth joins. The capture loss uses the estimated active disk's radial and normal gaps, not a fixed Cartesian point or a stored elbow choice. A separate uncurated terminal-knot batch derives physically possible launch motions from the four promising capture routes. Issue only when the nearest legitimate modeled touch is inboard, outward and legal both under the current fit and the independent time-consistent earlier fit. Short rollout geometry can rank a no-contact arm approach but cannot be counted as getting a return. Require renewed observed support every four issued ticks. Record actual CPU, every nominal candidate and actual control, natural failure or the first genuine powered answer to the target stroke, and no eligible far deliveries as a separate outcome.
+
+This differs from stock TT38's seeded field/warm/prior transport around a received state, TT274's late unvalidated perturbation of the issued rates, TT72's privileged contact-geometry donor retargeting, and TT337's limited offsets about an empty second-search slate. It does not inherit a learned trajectory or claim that an attainable pose alone supplies the proper outgoing impulse. TT289 had measured roughly 230 ms per stock near search and could not claim real-time control. This pilot measures added cost directly before considering any larger population or full evaluation.
+
+## Result
+
+Every charged search ran *before* the first stock search on its receive. The first real incoming ball, all four target physical arrivals, recorded commands and native referee events remained exactly the same. All four tests rejected every new option and issued no changed command. There were no eligible far-delivery failures.
+
+| Exact case | Beam / first stock tick | Estimated lead | Nominal launch-stage touch / legal | Actual target |
+| --- | ---: | ---: | ---: | --- |
+| 11302/8 | 895 / 898 | 266 ms | 1 / 0 | Untouched |
+| 4213/3 | 347 / 349 | 289 ms | 0 / 0 | Untouched |
+| 8030/7 | 735 / 737 | 253 ms | 10 / 0 | Same legal return and powered reply |
+| 12799/7 | 795 / 796 | 228 ms | 11 / 0 | Same legal return and powered reply |
+
+On 11302/8 the best nominal short shape improved the in-board approach loss from 102 to 87 mm, and the stronger launch batch reduced it to 46 mm. The lone nominal actual collision was at a 74.2 mm rim radius and exited backward and downward (y,z = −1.49, −2.69 m/s). No actual collision was attempted. The stronger batch on 4213/3 did not touch even in the model. Searches began about 27 and 123 ms before the actual near-bounce clocks in those two source tapes, which are offline diagnostics, not actor inputs.
+
+The positive controls are especially informative. Many new motions reached the nominal blade on both, some with a much better radial patch, and still not one legally cleared and landed on the other half. At 8030/7 the best three nominal inboard forward exits had y speeds about 1.92–2.63 m/s and upward speeds about 3.63–4.16 m/s, rather than a suitable balance of forward and upward launch. The estimate was not yet the same clock as the later actual winning ordinary decisions. These observations do not isolate optical timing error from weak launch/terminal parameterization, do not show the known physical strokes were unreachable, and do not justify more unconditioned CEM rounds or a control replacement.
+
+Added independent batch CPU costs were **.149 / .128 / .172 / .161 s**, totaling .610 s once per targeted receive. Full native execution through the target and its actual resolution consumed 90.95 CPU s including the historical legal prefixes. Neither metric is a real-time hardware claim. No held or reserved miss was used. A stronger follow-up would first require a public-timed positive-control route that genuinely reproduces a known good early launch, then consider applying its validated timing/impulse range on independent hard receives. Another geometry-only improvement is insufficient.
