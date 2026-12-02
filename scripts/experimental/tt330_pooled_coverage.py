@@ -23,6 +23,7 @@ def run():
     inputs = {}
     fixed = None
     zones = defaultdict(Counter)
+    low_miss_phase = defaultdict(Counter)
     for tape, path in files:
         arena, verified = _read(tape), _read(path)
         if verified["source_sha256"] != _hash(tape):
@@ -40,6 +41,7 @@ def run():
             receipts = [q for q in game["requests"] if q["delivery"]]
             if game["score"] != [sum(q["paid"] for q in receipts), len(receipts)]:
                 raise ValueError("Omitted a return or legal incoming ball")
+            actual = {o["leg"]: o for o in row["placements"]["delivered"]}
             releases[shot] = game["score"]
             for q in game["requests"]:
                 if not q["delivery"]:
@@ -51,15 +53,25 @@ def run():
                 x, _, z = xyz
                 side = "left" if x < -.25 else "right" if x > .25 else "middle"
                 height = "low" if z < 1 else "high" if z >= 1.25 else "mid"
-                zones[f"{height}_{side}"]["paid" if q["paid"] else "miss"] += 1
+                if q["paid"]:
+                    outcome = "paid"
+                elif actual[q["leg"]]["near_contact"]:
+                    outcome = "touch_fault"
+                else:
+                    outcome = "no_touch"
+                zones[f"{height}_{side}"][outcome] += 1
+                if height == "low" and outcome != "paid":
+                    phase = "opening" if q["leg"] == 0 else "later"
+                    low_miss_phase[phase][outcome] += 1
                 offers.append((shot, xyz, q["paid"]))
-    grids = {g[0]: area.analyze(area.calibration(), offers, g) for g in area.GRIDS}
+    poses = area.calibration()
+    grids = {g[0]: area.analyze(poses, offers, g) for g in area.GRIDS}
     grid = grids["standard"]
     scores = [s[0] for s in releases.values()]
     result = dict(inputs=inputs, frozen_memory=fixed[1], exposures=len(offers), paid=sum(scores),
                   released=len(scores), scores=releases, median=float(np.median(scores)),
                   survival={n: sum(s >= n for s in scores) for n in (1, 5, 15, 30, 100)},
-                  undelivered=failed, zones=dict(zones), grids=grids)
+                  undelivered=failed, zones=dict(zones), low_miss_phase=dict(low_miss_phase), grids=grids)
     _write(new.ROOT / "pooled-stock.json", result)
     fig, (ax, bx) = plt.subplots(1, 2, figsize=(10, 4.8), width_ratios=[1.3, 1], layout="constrained")
     labels = ("No measured offer", "Under 5 starts", "5+ starts, below 90%", "5+ starts, 90%+ returned")
