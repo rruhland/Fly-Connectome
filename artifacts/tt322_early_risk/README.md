@@ -1,0 +1,18 @@
+# Predicting a miss while there is still time for a different movement
+
+After two consecutive weak searches, a small model trained on previous games identified **all 12 untouched misses and 5 of 10 touched faults** in the weak-search group on distinct assessment releases. It would also have interrupted 7 already-successful returns. Triggering on every such pair would have interrupted 30 successes. These are predictions about the ordinary arm's next return. Actual rescue requires a physically useful alternative movement.
+
+| Available decision | Misses flagged | Successful returns flagged | Median time remaining on flagged balls with actual contact |
+| --- | ---: | ---: | ---: |
+| First weak search, learned risk | 18/22 | 59/100 | 369 ms |
+| Two weak searches, learned risk | 17/22 | 7/30 | 244 ms |
+| Two weak searches, always intervene | 22/22 | 30/30 | 244 ms |
+| Three weak searches, always intervene | 22/22 | 8/8 | 129 ms |
+
+The first-search and second-search models use the same historical source pools. The latter uses the camera position and its change, camera-observed bounce, and the ordinary search's own contact count, legal count, closest predicted separation and selection flag. Closed-form ridge fitting assigns each historical release equal aggregate weight. The cutoff comes from leaving out each training release in turn and requiring at least 85% detection among historical weak-search misses. One model used 76 training releases with a pair of weak searches; the first-search comparison used 77. Each training tape contributed at most one point per distinct initial release across the entire fit. The sources span multiple earned checkpoints.
+
+The 28 assessment starts are all disjoint by measured launch ID from the historical fit and use the same frozen FIFO. The parent analysis had already established the marginal weak-search counts on this panel. The first-search variant was added after inspecting the second-search result to assess the cost of acting earlier. Across the whole panel there were 226 actual offers, 202 returns and 24 misses. Two misses were outside all the weak-search gates. Different rows in the table cover overlapping events, and the successful-return denominators differ because the triggers operate at different clocks. Contact lead can be measured only for touched balls.
+
+Of the four TT321 physical stress openings, the two-search model singles out 7333 (untouched) and 9983 (already paid). It passes through 8751 (touched fault) and 12055 (already paid). A risk estimate alone would still be wrong in both directions. Native referee times delimit the retrospective evaluation intervals. A deployed detector must use public observations to reset across incoming flights.
+
+[Every score, outcome, coefficient and source hash](results.json) · [Untrained timing comparison](../tt321_early_opportunities/README.md) · [Reproducible fit](../../scripts/experimental/tt322_early_risk.py)
