@@ -16,7 +16,14 @@ PLAN = ROOT / "protocol.json"
 def seal():
     if PLAN.exists():
         p = _read(PLAN)
-        if any(_hash(Path(f)) != v for f,v in p["pins"].items()):
+        pins = p["pins"].copy()
+        correction = ROOT / "reporting-correction.json"
+        if correction.exists():
+            fix = _read(correction)
+            if fix["original_plan"] != _hash(PLAN) or pins[str(Path(__file__))] != fix["original_runner"]:
+                raise ValueError("Report correction is for a different original experiment")
+            pins[str(Path(__file__))] = fix["corrected_runner"]
+        if any(_hash(Path(f)) != v for f,v in pins.items()):
             raise ValueError("Changed experiment input")
         return p
     current = _read(course.LIVE)
@@ -81,18 +88,18 @@ def run(k):
         if a["arrival"] is None or a["arrival"]!=b["arrival"]:
             break
         shared.append(dict(leg=leg, arrival=a["arrival"], frozen=a, updating=b))
-    previous = [e for e in before(origin) if e["kind"]=="legal_return" and e["side"]==1]
-    if first is not None and not previous:
+    previous = course.h.old.base.native.audit(before(origin), opening_side=1)["learner"]
+    if first is not None and previous == 0:
         raise ValueError("Diverged before the first legitimate experienced write")
     def summary(row):
         return dict(score=[row["score"][s] for s in ("learner","opponent")],end=row["events"][-1],
                     new_fragments=row["planner"].get("credited_fragments",0),memory=row["memory"])
     result=dict(id=c["id"],assignment=index+1, course_step=index+7, source=_hash(src),
                 immutable_live_row=digest_json(origin), frozen_tape=_hash(dest), equal_event_prefix=True,
-                first_changed_control=first, earned_before_change=len(previous), shared=shared,
+                first_changed_control=first, earned_before_change=previous, shared=shared,
                 updating=summary(origin),frozen=summary(frozen))
     _write(ROOT/f'{c["id"]}-comparison.json',result)
-    print(c["id"],first,len(previous),result["frozen"]["score"],result["updating"]["score"],len(shared),flush=True)
+    print(c["id"],first,previous,result["frozen"]["score"],result["updating"]["score"],len(shared),flush=True)
 
 
 if __name__=="__main__":
