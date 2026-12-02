@@ -43,3 +43,20 @@ def test_different_native_ball_is_never_reported_as_a_matched_rescue():
     a=dict(leg=0,near_landed=False,near_bounce=[.012,0.],far_contact=[0.,0.],receive_line=[.1,-1.1])
     b=dict(a,near_landed=True,receive_line=[.11,-1.1])
     assert t.fingerprint(a)!=t.fingerprint(b)
+
+
+def test_record_is_one_continuous_exact_frozen_cap_replay():
+    p=t._read(t.ROOT/'first-pair.json.gz')
+    r=t._read(t.ROOT/'record-13905.json.gz')
+    row=p['rows']['age0']
+    assert r['receipt_digest']==t.digest_json([p['card'],row])
+    assert r['event_hash']==row['tt243']['event_sha256']
+    assert r['arm']==r['opponent']==120 and r['alternating']==240
+    assert r['record_window_continuous'] and r['one_native_launch'] and not r['online_updates']
+    assert r['clearance']['samples']==91472 and r['clearance']['penetration_samples']==0
+    assert len(r['paths'])==120 and sum(r['crossing']['sector_counts'].values())==120
+    assert all(q['paid'] and q['touched'] and q['native_path'] for q in r['paths'])
+    assert r['crossing']['request_categories']=={
+        'legal_delivery':120,'last_return_cutoff_before_next_opponent_reply':1,
+    }
+    assert p['comparison']['exact_offers'][0]['paid']==[True,True]

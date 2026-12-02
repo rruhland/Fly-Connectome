@@ -10,6 +10,21 @@ The test uses the corrected TT256 atlas and its independently verified stationar
 
 No changes were made to camera measurements, actuators, policy selection, bank capacity or the corrected far player. Both ages run the same controller that had been used for the original TT216 held assessments. Later actual shots can diverge when the arm changes its own successful stroke. Exact matched actual incoming balls and full-game survival are different measurements. [Prospective protocol](protocol.json)
 
+## Independently verified 120 / 120
+
+The first sealed measured release, **13905**, produced **120 consecutive legal arm returns and 120 consecutive legal opponent returns** with the frozen age-zero entrant. It reached the existing 240-alternation safety cutoff after **190.57 seconds of continuous native play**. It is one point, not a match win and not evidence of learning during play. The old motor and reuse memories were already acquired. The age-216 learner returned the same actual opening ball, but made only 25 arm returns and 26 opponent returns overall. The different later ball paths are not individually matched interceptions. [Both complete command and event tapes for this release](first-pair.json.gz)
+
+An independent headless reissue of all 11,434 near commands reproduced the complete native referee, physical placements and score digests. No learner ran during this replay. No arm penetration was measured at any of 91,472 CAD states, with nearest checked clearance 15.1 mm. The original control loop used 326.81 CPU seconds. The reissue and detailed inspection used 143.79 CPU seconds. [Quick exact witness](record-13905-summary.json) · [Full recorded flight and contact evidence](record-13905.json.gz)
+
+The opponent received 121 independently drawn requests. The first 120 produced actual legal incoming shots. The final request was made before the latest own ball legally landed but was cut off by that landing's safety-cap endpoint. It is censored, not a failed delivery. All 120 selected shots had a planned supported blade patch. Of those, 88 actual trajectories reached a timing-qualified patch before interception and 32 were already physically touched before any such crossing was observable. Ninety-one crossed a geometrically qualified patch without the timing screen. No full precontact trajectory was outside the padded stock envelope. These do not imply any withheld ball was made easier by selection after its outcome. [Actual flight traces by sector](record-13905.png)
+
+| Actual ball at y = −1.52 m | x < −.09 m | x within ±.09 m | x > +.09 m |
+| --- | ---: | ---: | ---: |
+| Height 1.00 to under 1.08 m | 21 | 23 | 16 |
+| Height at least 1.08 m | 16 | 10 | 10 |
+
+There were 24 actual touches before that plane and no measured path under 1.00 m at that plane. Of the 96 measured crossings, x ranged from −.345 to +.314 m, height from 1.008 to 1.127 m, and inbound pace from 2.34 to 4.49 m/s. This is a varied **mechanically supported receiving-region** rally, not independent full-table placement coverage. The absolute 100-per-side point milestone is separate from the twelve-pair consistency test.
+
 ## Reproduction
 
 ```sh
@@ -19,5 +34,7 @@ nice -n 8 python -m scripts.experimental.tt260_reachable_transfer age0
 nice -n 8 python -m scripts.experimental.tt260_reachable_transfer age216
 python -m scripts.experimental.tt260_reachable_transfer report
 nice -n 8 python -m scripts.experimental.tt260_reachable_transfer verify
+nice -n 5 python -m scripts.experimental.tt260_record_witness
+python -m scripts.experimental.tt260_record_figure
 python -m pytest -q tests/test_tt260_reachable_transfer.py
 ```
