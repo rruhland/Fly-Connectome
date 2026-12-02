@@ -25,6 +25,27 @@ The opponent received 121 independently drawn requests. The first 120 produced a
 
 There were 24 actual touches before that plane and no measured path under 1.00 m at that plane. Of the 96 measured crossings, x ranged from −.345 to +.314 m, height from 1.008 to 1.127 m, and inbound pace from 2.34 to 4.49 m/s. This is a varied **mechanically supported receiving-region** rally, not independent full-table placement coverage. The absolute 100-per-side point milestone is separate from the twelve-pair consistency test.
 
+## All twelve held pairs
+
+**The extra 216 bounded games did not establish a consistency gain on corrected TT256.** Both frozen checkpoints were already capable of long points in the reachable region. The later checkpoint added one game at the five-return floor, but median play was essentially unchanged, both six-pair blocks lost total returns, and both had nine games at fifteen.
+
+| Frozen checkpoint | Arm / opponent | Median arm returns | At least 5 | At least 15 | At least 30 | At least 100 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Age 0 | 542 / 550 | 26.5 | 9/12 | 9/12 | 6/12 | 3/12 |
+| Age 216 | 450 / 458 | 26 | 10/12 | 9/12 | 5/12 | 1/12 |
+
+The exact assigned difference was −92 returns, or −7.67 per release. The paired release-bootstrap interval was **−28.5 to +10.75**. Four games lengthened, five shortened and three tied. Changes by half were −50 and −42. Omitting just the 13905 match changes the difference to +3, so this panel does not establish a stable regression either. Both checkpoints hit the 240-return cutoff on 5335. The earlier checkpoint also capped on 13905 and 10762. Cap games were still alive at their recorded endpoint, so lengths and durations there are lower bounds on naturally possible play.
+
+All **eleven** actual opening deliveries were exactly shared by the two learners, paid by both and followed by a real legal far reply in both. The twelfth had no legal first offer in either arm and remains a zero in both denominators. There were no identical later incoming signatures and no opening rescue or loss. Different outgoing strokes changed the rally. On 13905 the same first incoming yielded outgoing speeds of 5.02 versus 4.83 m/s and far landing depths of .729 versus .620 m. The next opponent request was identical, but the actual incoming height at y = −1.10 m changed by 6.4 cm. This is a paired comparison of realized complete play, not 92 fewer hits on identical balls.
+
+Median in-game duration was 43.33 s at entry and 43.56 s at exit. Total durations were 884.15 versus 735.34 s, and both were elapsed native clocks. The played comparison consumed 1,456 and 1,232 control-loop CPU seconds on the two roles, without any in-exam learning. [All paired outcomes, elapsed durations and uncertainty](results.json) · [Age-zero motor and action/event receipts](age0.json.gz) · [Age-216 motor and action/event receipts](age216.json.gz)
+
+### A next learning target
+
+Both checkpoints missed eight actual legal offers. **Fifteen of those sixteen losses still made real blade contact.** On release 12259's third played ball, the later checkpoint contacted it but produced a departure with −2.33 m/s lateral and −.28 m/s vertical velocity, ending with an own-half fault. The lone untouched later ball at age zero on that same release was a different actual flight. Its independent native replay crossed a timing-supported blade patch just 10.6 mm from center while moving toward the arm at 4.38 m/s. A physical stock contact region still does not establish control success at the required time. [Independent miss-family replays](misses.json)
+
+I would keep the healthy opening and recovery behavior, then learn a small correction to the **attained** blade normal and velocity on late high-risk contacts. Use its own post-contact stereo departure and the eventual actual legal landing to learn understrength versus misdirected corrections. Keep interception misses as a separate clock and body-alignment credit problem. Test one finite real dose, on new independent full TT256 releases, with later touches, legal returns and answered returns reported separately. This is more directly supported than another blind global reserve or additional bounded repetitions. The result is a single paired panel on one attained reachable-law region, not proof of full-table or two-panel match consistency.
+
 ## Reproduction
 
 ```sh
@@ -33,7 +54,8 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1 LP_NUM_THREAD
 nice -n 8 python -m scripts.experimental.tt260_reachable_transfer age0
 nice -n 8 python -m scripts.experimental.tt260_reachable_transfer age216
 python -m scripts.experimental.tt260_reachable_transfer report
-nice -n 8 python -m scripts.experimental.tt260_reachable_transfer verify
+nice -n 8 python -m scripts.experimental.tt260_final_verification
+nice -n 8 python -m scripts.experimental.tt260_reachable_misses
 nice -n 5 python -m scripts.experimental.tt260_record_witness
 python -m scripts.experimental.tt260_record_figure
 python -m pytest -q tests/test_tt260_reachable_transfer.py

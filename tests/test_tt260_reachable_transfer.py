@@ -60,3 +60,29 @@ def test_record_is_one_continuous_exact_frozen_cap_replay():
         'legal_delivery':120,'last_return_cutoff_before_next_opponent_reply':1,
     }
     assert p['comparison']['exact_offers'][0]['paid']==[True,True]
+
+
+def test_cutoff_does_not_become_a_spurious_far_miss():
+    from scripts.experimental import tt260_reachable_misses as m
+    r=t._read(t.ROOT/'first-pair.json.gz')['rows']['age0']
+    k=m.control_counts(r)
+    assert k['opening/paid']==1 and k['later/paid']==119
+    assert k['far/legal_delivery']==120 and k['far/cutoff_censored']==1
+    assert len(k)==4
+
+
+def test_fixed_paired_cohorts_show_no_consistency_lift_and_no_matched_rescue():
+    q,docs=t.documents()
+    d=t._read(t.RESULT)
+    assert d['complete'] and d['n_paired']==12 and not d['consistency_screen']
+    assert [d['cohorts'][k]['own'] for k in t.AGES]==[542,450]
+    assert d['paired_blocks']==[-50,-42] and d['paired_leave_one_out_range']==[-133,3]
+    assert d['exact']=={'opening/1_to_1':11} and not d['changed_opening']
+    for age in t.AGES:
+        rowpath=t.ROOT/(age+'.json.gz')
+        assert docs[age]['checkpoint_sha256']==t._hash(t.bank(rowpath))
+        assert docs[age]['plan_sha256']==t._hash(t.PLAN)
+    m=t._read(t.ROOT/'misses.json')
+    assert m['diagnostic_shortest']['untouched']['actual']['kind']=='attained_atlas_offer_not_returned'
+    c=[m['group_counts'][k]['total']['later/touched_no_pay'] for k in t.AGES]
+    assert c==[7,8]
