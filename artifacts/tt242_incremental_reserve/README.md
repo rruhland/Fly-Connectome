@@ -13,6 +13,13 @@ The first preflight game's opening was physically returned, but the adapter had 
 
 The corrected experiment saved three games, then the completion checker rejected a real net fault in game 4 because a net separation at the exact terminal microtime followed the point event in the log. The retained trace ends naturally at step 309. The adapter now reads the terminal referee event after verifying the full score trace, which already accepted trailing same-time separations. Physical play, decision inputs, learner state, the first three complete games, and all assignments are unchanged. [Terminal trace](terminal-preflight.json.gz) · [Earlier completion check protocol](pre-terminal-protocol.json)
 
+
+## Completed practice
+
+The 20 uninterrupted games scored **87 own / 106 opponent** returns. Median 2.5, four zeros, seven games with at least five, and one with at least 15 (best 16). The two practice halves scored 52/61 and 35/45. These halves have different assigned releases and are not a causal learning comparison.
+
+The arm settled 104 actual labels. Reserve was issued in 59 of 105 choices. Of 58 associated legal offers, 50 paid and drew a real powered legal reply. Stock paid 36 of 46 credited offers. One reserve opening drew no legal incoming ball and donated no motor label. All 58 credited reserve starts preceded the corresponding actual far strike. The learned rule preferred reserve on 17/61 eligible cues in the first half and 41/44 in the second. Different incoming shots and selection exposure can change these raw reward rates, and late support concentrated heavily on reserve. These are practice observations, not a transferable gain or evidence that comparing public contexts beats a fixed global mixing rule. [All timed practice actions and selector snapshot](practice.json.gz) · [Incremental credit replay](credit-audit.json)
+
 ## Reproduction
 
 ```sh
