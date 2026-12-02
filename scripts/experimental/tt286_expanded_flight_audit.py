@@ -103,11 +103,13 @@ def shot_variation(row):
                 pre_bounce_speed_mps=np.quantile(speed,[0,.5,1]).tolist())
 
 
-def report(source_root=FRESH, output=ROOT, training_label="40 wing-practice points"):
+def report(source_root=FRESH, output=ROOT, training_label="40 wing-practice points", *, panels=None):
+    if panels is None:
+        panels = {"before": "Before practice", "after": f"After {training_label}"}
     base = coverage.calibration()
     result = {}
-    fig, axs = plt.subplots(1, 2, figsize=(10, 4.9), layout="constrained", sharex=True, sharey=True)
-    for ax, role in zip(axs, ("before","after"), strict=True):
+    fig, axs = plt.subplots(1, len(panels), figsize=(5 * len(panels), 4.9), layout="constrained", sharex=True, sharey=True)
+    for ax, (role, title) in zip(axs, panels.items(), strict=True):
         games = _read(output/f"{role}.json.gz")["games"]
         all_requests = [r for g in games for r in g["requests"]]
         offered = [(g["id"],o["xyz"],o["paid"]) for g in games for o in g["requests"] if o["delivery"]]
@@ -134,7 +136,7 @@ def report(source_root=FRESH, output=ROOT, training_label="40 wing-practice poin
             p = np.array([xyz for _,xyz,win in offered if xyz is not None and win == paid]).reshape(-1,3)
             ax.scatter(p[:,0],p[:,2],s=26 if paid else 45,c=color,marker=marker,label=name,alpha=.85)
         ax.set(aspect="equal",xlim=(-.58,.58),ylim=(.70,1.47),xlabel="Lateral position (m)",
-               title="Before practice" if role=="before" else f"After {training_label}")
+               title=title)
     axs[0].legend(loc="upper left",fontsize=8)
     axs[0].set_ylabel("Height (m)")
     fig.suptitle(f"Actual incoming shots on {len(games)} fresh starts per checkpoint",fontsize=14)
@@ -144,13 +146,13 @@ def report(source_root=FRESH, output=ROOT, training_label="40 wing-practice poin
     _write(output/"results.json",result)
 
 
-def movie():
+def movie(source, output, title, shot=None):
     from . import tt31_replay as broadcast
 
-    ROOT.mkdir(exist_ok=True, parents=True)
-    source = FRESH / "after.json.gz"
+    output.parent.mkdir(exist_ok=True, parents=True)
     doc = _read(source)
-    row = max(doc["rows"], key=lambda r: r["score"]["learner"])
+    row = (max(doc["rows"], key=lambda r: r["score"]["learner"]) if shot is None else
+           next(r for r in doc["rows"] if r["shot"]["id"] == shot))
     doc["opening_side"] = 1
     frame = broadcast.draw_frame
 
@@ -160,28 +162,41 @@ def movie():
     def label(arena, renderer, observer, _, total):
         # The measured opening can land legally before the arm has ever hit it.
         own = audit(arena.events, opening_side=1)["learner"]
-        return frame(arena, renderer, observer, "Wider opponent  |  Best of 16 held starts", own)
+        return frame(arena, renderer, observer, title, own)
 
     with centered(doc["ready"]), patch.object(broadcast, "make_arena", make_arena), patch.object(broadcast, "draw_frame", label):
-        broadcast.replay_game(doc, source, row["shot"]["id"], ROOT / "watch.json",
-                              ROOT / "watch.mp4", cad=True, seed=row["opponent_seed"])
+        broadcast.replay_game(doc, source, row["shot"]["id"], output.with_suffix(".json"),
+                              output.with_suffix(".mp4"), cad=True, seed=row["opponent_seed"])
 
 
 if __name__ == "__main__":
     p=ArgumentParser(description=__doc__)
-    p.add_argument("stage",choices=("before","after","report","movie"))
-    p.add_argument("--study", choices=("wing","ordinary"), default="wing")
+    p.add_argument("stage",choices=("before","after","held-fifo","held-age_random","held-coverage","report","movie"))
+    p.add_argument("--study", choices=("wing","ordinary","retention"), default="wing")
     opts=p.parse_args()
     source, output, label = FRESH, ROOT, "40 wing-practice points"
+    panels = None
     if opts.study == "ordinary":
         source=Path("artifacts/tt287_ordinary_cell_learning")
         output=source/"coverage"
         label="8 full practice games"
-    if opts.stage=="report":
-        report(source, output, label)
+    elif opts.study == "retention":
+        source = Path("artifacts/tt294_earned_retention")
+        output = source / "coverage"
+        panels = {"held-fifo": "Most recent movements", "held-age_random": "Random within each practice game",
+                  "held-coverage": "Retain diverse movements"}
+    if opts.stage == "report":
+        report(source, output, label, panels=panels)
     elif opts.stage=="movie":
-        if opts.study != "wing":
-            p.error("The verified movie uses the original wing panel")
-        movie()
+        if opts.study == "wing":
+            movie(source / "after.json.gz", output / "watch", "Wider opponent  |  Best of 16 held starts")
+        elif opts.study == "retention":
+            for role, title in (("fifo", "Recent movements"), ("coverage", "Diverse movements")):
+                movie(source / f"held-{role}.json.gz", output / f"wing-{role}",
+                      f"Same right-wing opening  |  {title}", shot=15034)
+        else:
+            p.error("There is no preselected movie for this study")
     else:
+        if opts.stage not in (panels or ("before", "after")):
+            p.error("Evaluation group does not belong to this study")
         audit_file(source / f"{opts.stage}.json.gz", output / f"{opts.stage}.json.gz")
