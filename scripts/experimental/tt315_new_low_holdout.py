@@ -1,6 +1,7 @@
 """Select a previously unplayed right-low assessment by physical shot geometry only."""
 from argparse import ArgumentParser
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 import numpy as np
@@ -46,9 +47,44 @@ def seal():
     return p
 
 
+def repair_parent_header(p):
+    saved=ROOT/"practice.json.gz"
+    if not saved.exists():
+        return
+    archived=_read(saved)
+    if archived["plan_sha256"] == _hash(PLAN):
+        return
+    if archived["plan_sha256"] != _hash(course.PLAN):
+        raise ValueError("Unrecognized stationary tape source")
+    original_sha=_hash(saved)
+    with TemporaryDirectory() as tmp:
+        with (patch.object(course,"ROOT",Path(tmp)), patch.object(course,"PLAN",PLAN),
+              patch.object(course,"seal",lambda:p)):
+            course.run("practice")
+        checked=_read(Path(tmp)/"practice.json.gz")
+    hashes=[]
+    for left,right in zip(archived["rows"],checked["rows"],strict=True):
+        sig=lambda r:course.digest_json({k:v for k,v in r.items() if k!="cpu_s"})
+        a,b=sig(left),sig(right)
+        if a!=b:
+            raise ValueError("Original and independently recommissioned physics differed")
+        hashes.append(a)
+    if len(hashes)!=len(p["cards"]) or checked["plan_sha256"]!=_hash(PLAN):
+        raise ValueError("Incomplete recommissioning")
+    archived["plan_sha256"]=_hash(PLAN)
+    corrected=ROOT/"verified-header.tmp.json.gz"
+    _write(corrected,archived);corrected.replace(saved)
+    _write(ROOT/"header-verification.json",dict(original_archive_sha256=original_sha,
+           corrected_archive_sha256=_hash(saved), plan_sha256=_hash(PLAN), row_sha256=hashes,
+           basis="Every entire native row except CPU time exactly matches an independent full recommission "
+                 "on the original fixed TT315 cards. Corrected only the stale parent-plan identifier."))
+
+
 def run():
     p=seal()
-    with patch.object(course,"ROOT",ROOT), patch.object(course,"seal",lambda:p):
+    repair_parent_header(p)
+    with (patch.object(course,"ROOT",ROOT), patch.object(course,"PLAN",PLAN),
+          patch.object(course,"seal",lambda:p)):
         course.run("practice")
         course.report()
     evidence=_read(ROOT/"results.json")["practice"]
