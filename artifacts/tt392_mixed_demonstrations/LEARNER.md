@@ -1,0 +1,24 @@
+# TT392 — more mixed-opponent experience for the same search-free pupil
+
+**The extra demonstrations taught two exact opening saves, but did not make the pupil more consistent.** On the original mixed panel it scored 5 instead of 9 own returns. On the independent held panel it scored 4 instead of 3, with one improvement and no losses. Neither pupil reached five legal own returns in any of these points. Keep the new experience as evidence, not the expanded model as a replacement. [Original-panel result](learner-tt381-results.json) · [Independent result](learner-held-results.json)
+
+| Mixed physical panel | Original own / far | Expanded own / far | Median before → after | Better / worse / tied |
+|---|---:|---:|---:|---:|
+| TT381, eight starts | 9 / 15 | 5 / 11 | 0 → 0 | 1 / 2 / 5 |
+| TT388 held, eight wholly separate starts | 3 / 11 | 4 / 12 | 0 → 0.5 | 1 / 0 / 7 |
+
+Every legal near return in those four roles drew a real powered legal response. Neither variant matches the stock teacher's sustained play. On TT381 two starts had no legal opening feed in either role. In the resulting 14 exactly shared opening deliveries across both panels, the expanded model added two legal powered replies and lost one old powered reply. Whole-point scores changed further after different outgoing strokes led to different later offers.
+
+- **5753, original panel.** The old pupil made contact but sent the ball onto its own half. With the new demonstrations, the exact same incoming ball left at `(-.039, 4.072, 2.362)` m/s instead of `(-1.087, 3.212, 1.646)`, landed legally, and was answered. The full point was 0 → 2 own returns.
+- **2798, independent held panel.** Both pupils touched at 1.475 s and within 1.35 mm of each other's ball center. The original hit did not pay. The new motion increased outgoing forward/upward speeds from `4.057/0.887` to `4.345/1.120` m/s and earned a real legal landing and answer. Whole point 0 → 1. The other seven held points tied.
+- **11177, original panel.** The previously answered opening became a touched fault even though the physical ball centers at contact differed by about 3.6 mm. Whole point 3 → 0. This loss and the shorter 9529 point more than offset the save.
+
+## Learner and demonstration source
+
+The pupil is the exact TT386 direct controller. Compare its original model against the same model with only new factual teacher examples appended. The teacher is the already acquired high-practiced stock actor. It played all eight independent TT388 practice starts against the unchanged mixed TT381 powered opponent. The teacher exists only during this offline demonstration collection. Neither assessed pupil invokes a teacher, near planning engine, simulator candidate, or retained command sequence. [Learner seal](learner-protocol.json) · [Original TT386 pupil](../tt386_direct_rehearsal/README.md) · [Teacher recording](teacher.json.gz)
+
+Each new label consists of the actual next issued joint delta and the observed two-clock issued reference. The corresponding input uses the original TT386 features at the current clock, including backward derivatives of the actual encoders. None of the logged teacher raw-base vectors enters the fit or the pupil. The original TT386 paid-window selection rules, joint limits, public camera/depth features, state history, fitting and blending are unchanged, with no hyperparameter change. The added examples use official legal scores only to mark earned demonstration windows. All teacher starts and native outcomes remain in the archive, including those that contribute no earned label. The two held cohorts and the original teaching releases are disjoint from the new teacher course.
+
+The expansion preserves all 12,789 original rows byte-for-value and appends 2,251 actual issued-command rows representing 39 paid windows from seven new paying releases. The eighth teacher point remains a zero in the source. Across the eight original teacher games, the reference stock actor scored 39 own / 47 far, all 39 powered-answered, with two strictly witnessed lower paths and six strictly witnessed upper paths among the actual incoming paths. Heights used for evaluation do not enter the fit. [Frozen expanded model](learner-policy.npz)
+
+Both frozen pupils are compared on every physical start in the original TT381 eight and the separate TT388 held eight. The original pupil's TT388 controls are from TT389's verified zero-delay role. The two panels are reported independently and were both run regardless of the result of the other. The same near sensor pipeline and independently randomized far law remained in force. Near outgoing differences can change all subsequent arrivals, so the same-flight referee comparisons are separate from whole-point duration and score. [TT381 comparison](learner-tt381-results.json) · [TT388 comparison](learner-held-results.json)
