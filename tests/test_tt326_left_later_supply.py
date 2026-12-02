@@ -1,0 +1,81 @@
+from pathlib import Path
+
+from scripts.experimental import tt326_supported_left_course as t
+from scripts.experimental import tt326_training_report as report
+from scripts.experimental.tt4_transfer_trial import _hash, _read
+
+
+def test_sealed_identity_and_original_fallback_budget():
+    p=t.checked()
+    assert len(p['fresh'])==8 and all(c['id']%16==8 for c in p['fresh'])
+    denied={c['id'] for c in p['practice']}
+    denied.update(c['id'] for role in p['assessment'].values() for c in role['assessment'])
+    assert not denied.intersection(c['id'] for c in p['fresh'])
+    for c in p['practice'][:2]:
+        assert t.composite(c,0)==t.old.FIRST.menu(c,0)
+        assert t.composite_mixed_assess(c,0)==t.old.ORDINARY(c,0)
+        for i in range(1,12):
+            r=t.composite(c,i);normal=t.old.ORDINARY(c,i)
+            assert r==t.composite(c,i) and len(r)==len(normal)
+            assert r[3:]==normal[3:]
+            if t.old.mode(c,i)=='left':
+                assert len({v['stratum'] for v in r[:3]})==3
+                assert all(v['target'][0]<=-.24 for v in r[:3])
+
+
+def test_physically_real_commission_reaches_three_bands_without_dropping_ineligible_start():
+    calibration=_read(t.CAL);fresh=_read(t.TEST)
+    assert all(f['protocol']==_hash(t.PLAN) and f['result']['opens'] for f in (calibration,fresh))
+    assert len(fresh['rows'])==16
+    old,new=fresh['result']['observations'].values()
+    assert (old['observations'],new['observations'])==(8,8)
+    assert (old['genuine_feed'],new['genuine_feed'])==(7,7)
+    assert (old['left_shaped'],new['left_shaped'])==(1,5)
+    assert (old['strict_true_low_left'],new['strict_true_low_left'])==(0,2)
+    assert len({r[1] for r in fresh['result']['actual_varied_attained']})==3
+    for i in range(0,16,2):
+        a,b=fresh['rows'][i:i+2]
+        assert a['id']==b['id'] and a['previous_own_award']==b['previous_own_award']
+        if a['previous_own_award']:
+            assert a['exact_initial']==b['exact_initial'] and a['later'] and b['later']
+
+
+def test_threshold_requires_real_transition_and_gate_is_not_a_ranking():
+    opp=dict(offers=4,starts=[11,22,33],paid=2)
+    practice={'exposed':{'left':dict(opp),'right':dict(opp)}}
+    exams={'ordinary':{k:{'median':5} for k in report.ROLES}}
+    unchanged=dict(lost_exact_paid=[],rescue=[],true_low_answered_count={'control_true_low_answered':2,'new_true_low_answered':2})
+    changed=dict(unchanged,rescue=[11])
+    pair={s:{'entry':dict(unchanged),'whole':dict(changed)} for s in report.WINGS}
+    assert report.promotion(practice,exams,pair)['open_mixed']
+    pair['left']['entry']['lost_exact_paid']=[22]
+    assert not report.promotion(practice,exams,pair)['open_mixed']
+    pair['left']['entry']['lost_exact_paid']=[]
+    practice['exposed']['right']['paid']=1
+    assert not report.promotion(practice,exams,pair)['open_mixed']
+
+
+def test_archived_control_has_all_exact_starts_and_auditable_middle_low_geometry():
+    p=t.checked()
+    exp=p['assessment']['ordinary']
+    a=_read(report.ARCH)
+    by_id={r['id']:{q['leg']:q.get('xyz') for q in r['requests'] if q['delivery']} for r in a['games']}
+    q=Path(t.old.checked()['baselines']['ordinary']['entry'])
+    d=report.load(q,exp['assessment'],exp['shots'],'ordinary',by_id,t.old.SOURCE)
+    s=report.phase_summary(d)
+    assert s['n']==8 and s['own']==75
+    assert s['counters']['physical_primary_unknown']==0
+    assert any(k[0]=='middle_low' and k[2]!=0 for k in s['primary_spatial'])
+
+
+def test_paid_low_is_not_broad_left_and_training_points_do_not_repeat():
+    p=t.checked(); f=t.ROOT/'live.json.gz'; end=_read(t.GATE)
+    assert end['tape']==_hash(f) and end['npy']==_hash(t.g.weights(f)) and end['complete_n']==12
+    finished=report.load(f,p['practice'],p['shots'],'live')
+    assert len({r['id'] for r in finished})==12
+    assert sum(r['own'] for r in finished)==76
+    deep=[(r['id'],q['leg']) for r in finished for q in r['receipts']
+          if q['leg'] and q['paid'] and q['strict_contact']=='left']
+    assert deep==[(9287,6),(9287,7)]
+    assert report.turnover(finished)['retained_fragments']['later_strict_low_left']==9
+    assert report.phase_summary(finished)['exposed']['left']['paid']==29
