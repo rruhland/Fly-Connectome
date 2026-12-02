@@ -95,3 +95,25 @@ def test_same_microtime_final_separation_does_not_erase_natural_point():
     assert old["events"][-1]["kind"] == "separation"
     assert tt.terminal_event(old["events"]) == old["events"][-2]
     assert tt.terminal_event(old["events"])["step"] == len(old["actions"])
+
+
+def test_held_result_keeps_typical_games_distinct_from_total_and_exact_arrivals():
+    d = _read(tt.REPORT)
+    assert d["practice_complete"] and d["held_complete"]
+    assert d["paired"]["sum"] == 5 and d["paired"]["mean_interval"][0] < 0
+    assert [d["held"][k]["median"] for k in ("ordinary", "learned")] == [5, 4]
+    assert [d["held"][k]["thresholds"]["5"] for k in ("ordinary", "learned")] == [6, 5]
+    assert not d["matched"]["flips"] and d["matched"]["shared"]["opening/1_to_1"] == 9
+    q = _read(tt.EXAM)
+    assert tt.matched_changes(q["rows"]) == d["matched"]
+
+
+def test_completed_native_witnesses_replay_both_arms_on_largest_score_changes():
+    d = _read(tt.WITNESS)
+    assert d["practice"] == tt.N and d["held"] == tt.H
+    assert {(x["id"], x["group"]) for x in d["proofs"] if x["group"] != "practice"} == {
+        (11886, "ordinary"), (11886, "learned"), (13976, "ordinary"), (13976, "learned")
+    }
+    assert sum(x["proof"]["clearance"]["samples"] for x in d["proofs"]) == 49330
+    assert all(x["proof"]["launches"] == 1 and not x["proof"]["clearance"]["penetration_samples"]
+               for x in d["proofs"])

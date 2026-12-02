@@ -66,6 +66,33 @@ def game_labels(card, row, bank, live, totals, target):
             totals["actual_incremental_labels_rebuilt"] += 1
 
 
+def departures(pair):
+    """Report why total score differences do not identify matched-receive ability."""
+    base, policy = (pair["arms"][k] for k in ("ordinary", "learned"))
+    sides = [base, policy]
+    phys = [r["placements"]["delivered"] for r in sides]
+    score = [r["score"]["learner"] for r in sides]
+    ans = dict(id=pair["card"]["id"], score=score, delta=score[1]-score[0],
+               shared_prefix=0, earliest_changed_own_legal_shot=None, first_unshared_offer=None)
+    for a, b in zip(*phys):
+        if run.camera.fp(a) != run.camera.fp(b):
+            ans["first_unshared_offer"] = dict(leg=a["leg"], same_requested_aim=a["target"] == b["target"],
+                ordinary_deep=a["receive_line"], learned_deep=b["receive_line"],
+                near_paid=[a["near_landed"], b["near_landed"]])
+            break
+        ans["shared_prefix"] += 1
+        if not a["near_landed"] or not b["near_landed"] or ans["earliest_changed_own_legal_shot"]:
+            continue
+        strikes = []
+        for row, offer in zip(sides, (a,b), strict=True):
+            hit = offer["near_contact"]["time"]
+            shot = next(s for s in row["score"]["shots"] if s["side"] == 1 and s["hit"] == hit)
+            strikes.append({k:shot[k] for k in ("outgoing_mps", "spin_rad_s", "contact_xyz", "landing_xyz")})
+        if strikes[0] != strikes[1]:
+            ans["earliest_changed_own_legal_shot"] = dict(leg=a["leg"], ordinary=strikes[0], learned=strikes[1])
+    return ans
+
+
 def audit():
     run_plan = run.checked()
     p = run.read_progress(run.COURSE, "practice")
@@ -88,7 +115,7 @@ def audit():
         raise ValueError("Held outcomes changed the learned checkpoint")
     result = dict(protocol=_hash(run.PLAN), practice=len(p["rows"]), held=len(h["rows"]),
                   receipts={str(x): _hash(x) for x in (run.COURSE, run.EXAM) if x.exists()},
-                  reconstructed=dict(totals))
+                  reconstructed=dict(totals), held_score_departures=[departures(q) for q in h["rows"]])
     _write(OUTPUT, result)
     print("TT242 rebuilt chronological causal trace", result, flush=True)
 

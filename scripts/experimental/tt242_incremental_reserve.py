@@ -374,6 +374,12 @@ def counts(rows):
     return dict(out)
 
 
+def matched_changes(rows):
+    # TT235's comparison helper calls the intervention "public".
+    return full.changes([dict(card=e["card"], arms=dict(ordinary=e["arms"]["ordinary"],
+                              public=e["arms"]["learned"])) for e in rows])
+
+
 def report():
     p = checked()
     o = read_progress(COURSE, "practice")
@@ -397,7 +403,7 @@ def report():
         result.update(held={k: summarize(c, v) for k, v in group.items()},
                       held_choices=counts(two), held_exact_actions=differ.count(False),
                       paired=paired_delta([b["score"]["learner"] - a["score"]["learner"]
-                                           for a, b in zip(one, two, strict=True)]), matched=full.changes(h["rows"]),
+                                           for a, b in zip(one, two, strict=True)]), matched=matched_changes(h["rows"]),
                       held_blocks={k:[summarize(c[i:i+H//2], v[i:i+H//2])
                                       for i in range(0, len(c), H//2)] for k,v in group.items()},
                       held_offers={k:dict(sum((full.divided(r) for r in v), Counter())) for k,v in group.items()})
@@ -422,8 +428,10 @@ def verify():
         close = {q["id"] for q in s["matched"]["flips"]}
         for k in ("ordinary", "learned"):
             a = max(h["rows"], key=lambda r:r["arms"][k]["score"]["learner"])
-            for r in h["rows"]:
-                if r == a or r["card"]["id"] in close:
+            close.add(a["card"]["id"])
+        for r in h["rows"]:
+            if r["card"]["id"] in close:
+                for k in ("ordinary", "learned"):
                     opts.append((k,r["card"],r["arms"][k]))
     unique = {}
     for k,c,r in opts:
