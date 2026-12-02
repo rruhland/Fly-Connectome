@@ -130,7 +130,16 @@ def validate_row(a, number, c, row, profile, cap):
     steps = len(row['actions'])
     if not ((steps - 1)*a.control_dt - 1e-6 <= t <= steps*a.control_dt + 1e-6):
         raise ValueError('Native time reset, point skipped, or command count changed')
-    end = row['events'][-1]['kind']
+    events = row['events']
+    last = len(events) - 1
+    # MuJoCo can report the end of a contact on the same substep as the
+    # referee's final bounce. Keep all of these events in the hash and score.
+    if a.terminated or a.truncated:
+        while last > 0 and events[last]['kind'] == 'separation' and events[last]['time'] == t:
+            last -= 1
+    end = events[last]['kind']
+    if last < len(events) - 1 and events[last]['time'] != t:
+        raise ValueError('Recorded physical actions continued after the final event')
     if end not in ('point', 'timeout', 'let') and row['score']['returns'] < cap:
         raise ValueError('Only natural finish or full 240-return game ceiling is authorized')
     row['tt243'] = dict(profile=profile, stop=end, wall_s=None, native_game_s=t, native_steps=a.steps,

@@ -74,3 +74,26 @@ def test_physical_far_carriage_achieves_both_deep_wing_targets_from_one_measured
             row = dict(actions=actions, events=a.events, score=physical, placements=a.point_placements())
             bench.validate_row(a,k,c,row,'full',240)
             assert list(bench.exchange_attempts(c,row,'full'))[0]['status']=='legal_within_10cm'
+
+
+def test_natural_terminal_with_simultaneous_net_separation():
+    from types import SimpleNamespace
+    from scripts.experimental.tt19_view_full_game import digest_json
+
+    t = 0.38125
+    events = [
+        dict(kind='point', side=-1, reason='own_half', time=t),
+        dict(kind='separation', collider='net', time=t),
+    ]
+    arena = SimpleNamespace(launches=1, data=SimpleNamespace(time=t), control_dt=1/60,
+                            terminated=True, truncated=False, steps=23,
+                            partner=SimpleNamespace(reports=[], max_speed=0, max_angular_speed=0, max_force=0))
+    card = dict(id=8753)
+    row = dict(actions=[0]*23, events=events, score=audit(events, opening_side=1),
+               placements=dict(card=card, requested=[]))
+    bench.validate_row(arena, 0, card, row, 'full', 240)
+    assert row['tt243']['stop'] == 'point'
+    assert row['tt243']['event_sha256'] == digest_json(events)
+    events[0] = dict(events[0], time=t-.002)
+    with pytest.raises(ValueError, match='following point termination'):
+        bench.validate_row(arena, 0, card, row, 'full', 240)
