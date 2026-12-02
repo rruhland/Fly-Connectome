@@ -2,6 +2,14 @@
 
 A useful transfer is a faster improvement in play after the world changes. Keep the general task, reward, controller limits and stream of observations fixed across the comparison. Give the player its sensor frames, its previous public commands and the ordinary point reward. Reserve true arm state, camera poses, installed masses, bounce settings, contact labels and the change schedule for simulation and evaluation.
 
+## The deployed learner across skills
+
+The primary actor issues one joint command on each control tick using its recent camera observations, its measured joint angles, its own commands and the history of ordinary rewards. Carry its learned parameters and memory when the task changes. A short sensory and action history lets it distinguish an approaching ball from a departing one and recognize that the body has started responding late. A table-tennis planner can supply practice demonstrations or a comparison score. Record that assistance and its cost. Qualify rally milestones on the direct actor playing independently.
+
+Test which experience is reusable when the goal changes. For example, track how quickly an arm with prior rally experience learns to keep the ball bouncing upward compared with an otherwise identical arm without that experience. Match the target practice, camera inputs, body and evaluation starts. Compare the initial score, the learning curve, and performance when the same learner returns to the first task. Use each environment’s public task reward to communicate success. If a task provides a visible cue for its goal, give it to both learners and document it. With only reward and no cue, count the interactions needed to discover the switch.
+
+Track public sensing assumptions alongside controller results. The current TT386 pupil has a table-depth projection and hand-set flight-phase logic. Any such logic supplied for a specific task is scaffolding. For a claim of general learning, run the same sensing and control code across tasks and identify what the source experience contributed. TT397 starts this comparison.
+
 ## The unit of experience
 
 At deployment, one checkpoint plays one uninterrupted chronological stream. Carry memory through points, games and unannounced changes. Count dry movements, resets used for learning and repeated views as interaction costs. The primary self-directed comparison uses zero target-side calibration movements before scoring. A separate calibration study may use visible landmarks or known camera layout if the experiment explicitly identifies that assistance. Track seconds of simulated interaction independently of wall-clock throughput.
