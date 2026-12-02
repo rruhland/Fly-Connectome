@@ -8,6 +8,8 @@ On known ordinary opening `4083`, the effective full tracking teacher changed it
 
 ## Physical acquisition
 
+The offline training ledger used simulator far-contact and near-contact times to delimit which already recorded public camera, encoder and command packets were eligible for credit. A real own score and subsequent powered answer qualified an episode. Thus acquisition had event-timing assistance as well as the motion teacher. The frozen student ran on public observations and the ordinary controller.
+
 The frozen stock bank and full tracking teacher played the original first four same-card TT307 practice starts. The old frozen entry is the exact archived comparison. During new physical play, pre-action packets preserve the normal stereo position/velocity estimate, joint encoders and secants, issued reference, the ordinary current command on that *same visited state*, and the actual command sent to the native arm. All misses are retained. A received episode supplies labels only if the arm really pays and draws a legal powered reply. The labels are the signed five-joint corrections that actually issued, not a geometric target or a desired correction the arm could not send. No stock memory writes are allowed in any role.
 
 | Complete source start | Frozen entry own | Tracking teacher own | Physically earned corrected episodes |
