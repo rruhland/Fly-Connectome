@@ -1,0 +1,14 @@
+{
+  "prior_plan": "3430810009fd37d7ddc848f6d7447f62d473a588afb74eaf06725b6f8ce907c2",
+  "new_plan": "b44af9a10579274bd5629bb00bbb5fecdcda8ca432fac67e7dd8b084c6a6690e",
+  "prior_implementation": "49373dc9ccb7828524757cb8b801056deb286dc50005476dac17339bd2ed9b12",
+  "new_implementation": "07e5360e292af3455ccd5701b8060553fa584ab29894f0696eeabb4c87a29002",
+  "previous_completed": {
+    "entry": 12,
+    "plus": 6
+  },
+  "mirrored_legacy_points": 6,
+  "archive_bytes_unchanged": "94cce1d832ceb94483bedc5d120568cc988388a10b54853dc46b807743d086ea",
+  "no_distribution_or_bound_changes": true,
+  "reason": "The original engine reused one pseudorandom exploration stream in every full point. To collect varied continuous joint differences at different body states, later points now have independent reproducible per-ordinal streams. Previously completed plus discovery uses exactly the original stream, and the mirrored minus role keeps that same stream for those ordinals. Earlier point scores did not determine the change, which uses only the number of saved complete points. No other protocol allocation changed."
+}
