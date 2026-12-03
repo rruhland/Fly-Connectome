@@ -1,5 +1,9 @@
 # M1B research handoff
 
+## Resumed on user request, 2026-12-03
+
+The direct-joint table-tennis goal is active again. The nine remaining TT418 games finished. The original direct controller made 35 legal returns from 57 deliveries across 24 fresh points, versus 27 from 48 after post-hit damping. Both medians were one. Keep the original recovery. TT419 is testing joint corrections against measured flight, TT420 tests autonomous use of the learned joint rates, and TT421 learns a direct rate adjustment from whole-point legal returns. [Completed wider recovery comparison](../../artifacts/tt418_wider_recovery/README.md)
+
 ## Paused at user request, 2026-12-02
 
 Research workers stopped. Resume only on user request. The table-tennis milestone remains open. The best central point had 22 legal returns, while typical held games remained short. The 100-return and broad-coverage goals are still outstanding.
