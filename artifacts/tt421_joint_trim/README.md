@@ -1,0 +1,7 @@
+# Train five signed joint-rate offsets using only rally scores
+
+A single update from 64 simulated practice games changed the direct policy from 12 to 14 legal returns on 16 separate, paired wider starts. Both medians were one, seven games per policy ended at zero, and neither reached five. Three games lengthened and one shortened. All 16 exact opening outcomes stayed the same. This result supports a small change in later play and leaves consistency open.
+
+Eight orthogonal motor directions were each tried with opposite signs on four identical launches. The update used only the official number of arm returns per game, capped at five during training so one long point could not dominate. That fits five joint-rate offsets without backpropagation. The existing direct controller and ordinary camera-based input remain in use. A fixed ramp applies the offsets late in the observed approach. This was simulator-based paired practice followed by a frozen assessment. It did not test adaptation within one live game. Parameter-space random search in continuous control motivated this baseline. [Research reference](https://arxiv.org/abs/1803.07055)
+
+On the 32 matched practice starts, 30 had an opening delivery in both branches. Only one opening had different legality between the two opposite motor adjustments. Increasing the number of repeated global-trim updates is a low priority. [Assignments](protocol.json) · [Learned rates](trim.json) · [Both assessments and exact openings](results.json)
