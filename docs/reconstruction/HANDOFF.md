@@ -1,5 +1,13 @@
 # M1B research handoff
 
+## Active direct-joint research, 2026-12-03 UTC
+
+The six-block recurrent controller TT425 genuinely changed exact returns, but the first group's 33→43 legal returns were exactly offset by 45→35 on a separately reserved 40-game confirmation. Across 64 previously unseen wider points both policies scored 78. Keep the entrance checkpoint and the original recovery. TT423's history readout itself had moved 41→44 on 32 wider starts but 9→8 on 24 harder mixed points. Inference remains direct and training uses no backpropagation. [Complete carried course, replication and replay](../../artifacts/tt425_carried_history/README.md) · [History readout](../../artifacts/tt423_state_history/README.md)
+
+TT419 discrete swing corrections and TT417/418 post-hit damping did not transfer. TT420 could autonomously rescue exact wider balls but scored the same nine returns across its 24-game replication. TT422 differential supervision rescued two exact openings but left median zero. TT424's six-clock intervention rescued one exact loss after withdrawal and spoiled both protected successes. TT421's global trim moved 12→14 on 16 wider games, with no opening gains. Do not run parameter sweeps on those variants. [Outcome-guided swing results](../../artifacts/tt419_signed_motor/README.md) · [Support comparison](../../artifacts/tt420_autonomous_rate/README.md) · [Paired body supervision](../../artifacts/tt422_paired_body_feedback/README.md) · [Withdrawal after loss of motor support](../../artifacts/tt424_support_dropout/README.md)
+
+The current direction is to practice under the actual mixed opponent that causes the largest failure, using the learner's own attained states. TT426 separately tests conditioning direct feedback on measured past departures including non-scoring ones. TT427 is the broad assisted practice course. Before starting more jobs, check their reports, progress files and live processes. The independent, consistent 100-return milestone remains open.
+
 ## Resumed on user request, 2026-12-03
 
 The direct-joint table-tennis goal is active again. The nine remaining TT418 games finished. The original direct controller made 35 legal returns from 57 deliveries across 24 fresh points, versus 27 from 48 after post-hit damping. Both medians were one. Keep the original recovery. TT419 is testing joint corrections against measured flight, TT420 tests autonomous use of the learned joint rates, and TT421 learns a direct rate adjustment from whole-point legal returns. [Completed wider recovery comparison](../../artifacts/tt418_wider_recovery/README.md)
