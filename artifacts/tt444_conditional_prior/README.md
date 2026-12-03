@@ -38,3 +38,21 @@ Both learned endpoints earned real longer play without a training-time replay. O
 Every point reached the native referee, and the one point with no actual opening feed was retained under each role. Eleven delivered openings matched exactly. Cold repaired exact opening 6497 and drew a real powered answer, starting a nine-return point where G5 had scored none. It also retained the exact paid later receipt on 14209 and newly drew a powered answer. No previously paid exact receipt was lost by cold. On the remaining ten delivered openings no legal score changed. Three cold points lengthened, two shortened and seven tied. Removing the largest single gain still leaves 17 versus 14 total returns on the remaining 11 points.
 
 Warm’s acquired wrist-flex+ changed actual later receives on 6097 and 10593, growing the points from 2 to 7 and 2 to 6. The exact later receipt on 14209 went from legally paid without an answer to a fault. Because ball trajectories evolved after earlier interventions, the remaining new later scores are genuine whole-game performance but not same-ball rescues. Neither arm explored, refit, or consulted the terminal-fault prior in the held assessment. [Full comparison and physical matches](results.json) · [Cold acquired memory](endpoint-cold.json.gz) · [Warm acquired memory](endpoint-warm.json.gz)
+
+## When the acquired motion began to help
+
+We reconstructed every chronological checkpoint of the independently explored player and played it on the same 12 held starts. Each checkpoint sees only the original practice outcomes through that time. On all 12 games the initial and final commands and native events matched the original independent evaluations exactly. The live plant needed 35 distinct full executions for the 300 checkpoint/game combinations. A result could be shared only when the frozen controller selected the identical action on every successive public observation and feasible joint range of that complete execution. This retrospective learning curve did not select the deployed endpoint.
+
+| Completed practice points | Actual probes | Simulated practice time | Returns across 12 | Median | No return | Five or more |
+|---|---:|---:|---:|---:|---:|---:|
+| 0 | 0 | 0 s | 14 | 1 | 5 | 0 |
+| 12 | 7 | 97 s | 13 | 1.5 | 5 | 0 |
+| 19 | 12 | 122 s | 28 | 2 | 4 | 2 |
+| 23 | 15 | 135 s | 21 | 1.5 | 4 | 1 |
+| 24 | 16 | 139 s | 26 | 1.5 | 4 | 2 |
+
+The arm already had its coached direct controller at the start of this course. On the previously missed 6497 opening, it went from zero through point 18 to eight returns after point 19, six after 21, four after 22 and nine after 24. A different previously playable opening went from two to six and eventually one. The acquired opening survived further practice while the quality of later exchanges sometimes declined. The held games did not feed the updates. One of the twelve consistently received no opening delivery.
+
+![Number of legal own returns at every frozen practice checkpoint](checkpoint-learning.png)
+
+[All checkpoint scores and times](checkpoint-curve.json) · [Independent full-rate physical replay of the unseen opening](opening-6497.mp4) · [Replay and clearance receipt](opening-6497.json)
