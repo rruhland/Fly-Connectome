@@ -132,8 +132,8 @@ def seal(path=PLAN, model=MODEL, seed_value=SEED, residue=4, before=456):
     paths=set(g.manifests(before=before))
     for folder in ROOT.parent.glob("tt4[345][0-9]_*"):
         paths.update(folder.glob("*plan.json"));paths.update(folder.glob("**/protocol.json"))
-    for path in paths:
-        for v in g.fresh.records(_read(path)):
+    for manifest in paths:
+        for v in g.fresh.records(_read(manifest)):
             i=v.get("id",v.get("release"))
             if isinstance(i,int):deny.add(i)
             seeds.update(v[k] for k in ("seed","reply_seed") if isinstance(v.get(k),int))
