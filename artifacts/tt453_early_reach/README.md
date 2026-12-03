@@ -1,0 +1,16 @@
+# Reusing rewarded movement on a ball the arm previously missed altogether
+
+On training launch 15627 the carried wide direct player failed to touch a real incoming ball. A continuous joint correction based on measured ball-to-blade displacement and a camera-calibrated motor map learned to touch it. Across 30 altered physical attempts, 14 made contact and none earned a legal return. We also tried archive-guided late movement, using 432 actual joint commands from 20 other launches on strokes that had earned a legal return and a powered answer. The archive includes earlier teacher-assisted practice. At each clock, the arm compares current ball motion, blade orientation and encoder state with recorded observations. It can issue the corresponding previous joint command with adjustable authority. No near stroke planner runs during the game.
+
+Two of twelve ways of combining the acquired reach with this previous experience earned an actual powered return at x = −0.344 m. Separate complete executions on the identical physical arrival established which part mattered. The selected motor retrieval also returned this shot when used alone. Randomly reassigning the same earlier commands to the old observations produced a contact and a fault. The second untouched training opening, 12235, remained untouched under all five conditions. During development the simulator restored each launch for physical practice. The online player never sees the archived shot ID, a physical contact location, a future opponent request, or an alternate outcome for its current action. [All five actual executions per opening](factor.json.gz) · [Acquired movement with camera observations, encoders, actual commands and public scores only](earned-public-movement.json.gz)
+
+| 16 fresh full mixed-opponent points | Original wide direct player | Learned local correction and memory | Motor memory used throughout play |
+|---|---:|---:|---:|
+| Legal arm returns / far deliveries | 3 / 18 | 3 / 18 | 2 / 17 |
+| Legal opening returns | 1 | 2 | 2 |
+| No arm returns | 15 | 14 | 14 |
+| Median own returns | 0 | 0 | 0 |
+
+The combined lesson changed an independent touched fault on 5565 into a legal and powered return at x = +0.310 m on the other side. One earlier three-return game shortened to two. Every own return in this table drew a powered reply. The stored movement is useful for subsequent motor training; consistent play on the wider opponent is still missing. The extra unrestricted motor-memory role was added after its independent contribution was identified on the training case. [Full physical score and matched opening analysis](summary.json) · [Sealed roster](transfer-plan.json)
+
+The signed reaching course used five initial controls, fourteen random continuous proposals and twelve proposals around the strongest early responses under the actual outcome and observed ball-to-blade distance. The ruler for actual touch and the measured contact x positions appears only in the audit. The reaching search and twelve late combinations took place on previously failed development inputs. The scoped learned policy for new points selects the lesson by current incoming motion and its distance to prior supported successful contexts. It recomputes direct joint output on every control clock.
