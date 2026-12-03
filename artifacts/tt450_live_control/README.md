@@ -1,0 +1,7 @@
+# Using new motor experience within the same rally
+
+The starting arm is the direct camera/encoder player that learned from 24 ordinary TT444 practice points. Both copies start with its exact earned movements. They choose from the same feasible joint changes and can use earlier successes on any supported receive, including later balls. Each can also explore on later exchanges. The visual inputs, independent opponent requests, and normal point endings are identical.
+
+The live learner adds the actual chosen action and its outcome when the referee and measured outgoing motion resolve it. A recently powered alternative can be used again on a compatible body/flight state if separate earlier experience supports it. The comparison player buffers each outcome until the point ends. Each player then carries its own resulting experience into subsequent points. Exploration uses a common seeded generator per point. Their actual experiences can differ after their actions diverge. Occasional independently sampled unmodified actions teach ordinary motor competence. No restored ball or unissued alternative supplies training data.
+
+Both learn for 24 new points. The evaluation freezes their resulting memories and the original acquired player on the same 16 additional starts. The pictured arm has a fixed base; the opponent’s placements vary continuously in the same central reachable family used by TT444. [Prospective allocations and exact inputs](protocol.json) · [Controller and training](../../scripts/experimental/tt450_live_control.py)
