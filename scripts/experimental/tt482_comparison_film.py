@@ -19,12 +19,10 @@ CASES=(7842,14754)
 W,H=480,360
 
 
-def render():
-    records=_read(study.HELD)["rows"]
+def render_pairs(records, cases, movie, titles, proof_path, source_hash):
     motor=native.motor
     ready=_read(motor.T.b.SOURCE)["ready"]
-    ROOT.mkdir(exist_ok=True)
-    movie=ROOT/"direct-arm-before-after.mp4"
+    movie.parent.mkdir(exist_ok=True)
     temp=movie.with_suffix(".tmp.mp4")
     encoder=Popen(["ffmpeg","-y","-v","error","-f","rawvideo","-pix_fmt","rgb24","-s",f"{2*W}x{H+70}",
                    "-r","20","-i","-","-an","-c:v","libx264","-preset","veryfast","-threads","1",
@@ -32,7 +30,7 @@ def render():
     fonts=font(16,True),font(13,False)
     proof=[]
     try:
-        for ident in CASES:
+        for ident in cases:
             pair=[next(r for r in records if r["role"]==role and r["id"]==ident) for role in ("base","trained")]
             if any(len(r["points"])!=1 for r in pair):
                 raise ValueError("Expected one uninterrupted native point per side")
@@ -62,7 +60,7 @@ def render():
                         for j,(a,renderer,g,times) in enumerate(courts):
                             sec=float(a.data.time)
                             count=bisect_right(times,sec+1e-8)
-                            title=("Before practice","After practice")[j]
+                            title=titles[j]
                             status="Point ended" if t>=len(g["actions"]) else f"{sec:.1f} s"
                             pen.text((W*j+9,34),f"{title}     {count} legal returns",font=fonts[0],fill="#88ecca")
                             pen.text((W*(j+1)-12,36),status,font=fonts[1],anchor="rt",fill="white")
@@ -77,7 +75,7 @@ def render():
         encoder.stdin.close()
         if encoder.wait():raise RuntimeError("Video encoding failed")
         temp.replace(movie)
-        _write(ROOT/"proof.json",dict(source_sha256=_hash(study.HELD),sha256=_hash(movie),pairs=proof,fps=20))
+        _write(proof_path,dict(source_sha256=source_hash,sha256=_hash(movie),pairs=proof,fps=20))
     finally:
         if encoder.poll() is None:
             encoder.kill()
@@ -86,4 +84,5 @@ def render():
 
 
 if __name__=="__main__":
-    render()
+    render_pairs(_read(study.HELD)["rows"],CASES,ROOT/"direct-arm-before-after.mp4",
+                 ("Before practice","After practice"),ROOT/"proof.json",_hash(study.HELD))
