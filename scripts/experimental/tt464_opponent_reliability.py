@@ -18,10 +18,14 @@ STARTS = 240
 SEED = 4641203
 
 
-def seal():
-    if PLAN.exists():
-        return _read(PLAN)
-    ROOT.mkdir(exist_ok=True)
+def seal(root=ROOT):
+    reserve = root != ROOT
+    path = root/"protocol.json"
+    if path.exists():
+        return _read(path)
+    root.mkdir(exist_ok=True)
+    starts = STARTS//2 if reserve else STARTS
+    seed = SEED+1 if reserve else SEED
     motor = match.motor
     pool, raw = match.measured()
     _, _, seeds, used, limits, _ = pool.reference.candidate_pool()
@@ -29,8 +33,8 @@ def seal():
     for folder in ROOT.parent.glob("tt4[3456][0-9]_*"):
         for pattern in ("*plan.json", "*starts.json", "**/protocol.json", "streak-*.json.gz", "witness.json.gz"):
             manifests.update(folder.glob(pattern))
-    for path in sorted(manifests):
-        for row in motor.G.fresh.records(_read(path)):
+    for manifest in sorted(manifests):
+        for row in motor.G.fresh.records(_read(manifest)):
             index = row.get("id", row.get("release"))
             if isinstance(index, int):
                 used.add(index)
@@ -38,7 +42,7 @@ def seal():
     def fingerprint(index):
         return digest_json({k: v for k, v in pool.rotate(raw[index]).items() if k != "id"})
     denied = {fingerprint(i) for i in used if i in raw}
-    rng = np.random.default_rng(SEED)
+    rng = np.random.default_rng(seed)
     candidates = sorted(pool.eligible(raw, used, limits))
     rng.shuffle(candidates)
     def new_seed():
@@ -56,24 +60,28 @@ def seal():
         j = len(cards)
         cards.append(dict(pool.card(i, "full", j, new_seed()), index=j, opening="random", profile="reach",
                           exposure=("compact", "lateral")[j % 2], reply_seed=new_seed()))
-        if len(cards) == STARTS:
+        if len(cards) == starts:
             break
-    if len(cards) != STARTS:
+    if len(cards) != starts:
         raise ValueError("Not enough distinct fresh measured serves")
     plan = dict(assessment=cards, shots={str(c["id"]):pool.rotate(raw[c["id"]]) for c in cards},
                 checkpoint=_hash(match.checkpoint("carried")), feeds=_hash(motor.G.FEEDS),
-                threshold=.99, minimum_arm_returns=400, seed=SEED,
+                threshold=.99, minimum_arm_returns=400, seed=seed,
                 description="Chance that a legal arm return draws a subsequent legal far landing before the "
                 "point ends. Synthetic feeds, arm misses and no-feeds do not enter the denominator. "
                 "All 240 complete native points are included, with compact and lateral targets balanced. "
                 "Report uncertainty by resampling whole games within exposure. Track opening-feed supply separately.")
-    _write(PLAN, plan)
+    if reserve:
+        plan["description"] = ("Use all 120 additional fresh points for both opponents if either first panel of 240 "
+                               "contains fewer than 400 legal arm shots. Use the same arm, widths and scoring.")
+        plan["primary_sha256"] = _hash(PLAN)
+    _write(path, plan)
     return plan
 
 
 def job(args):
-    role, card, shot, plan_hash, opponent_hash = args
-    path = ROOT / role / f"{card['index']:03d}.json.gz"
+    root, role, card, shot, plan_hash, opponent_hash = args
+    path = root / role / f"{card['index']:03d}.json.gz"
     pins = dict(id=card["id"], plan_sha256=plan_hash, opponent_sha256=opponent_hash)
     if path.exists():
         saved = _read(path)
@@ -153,47 +161,70 @@ def flight_report(rows):
     return dict(landing_zones=geometry, actual_reply_quantiles_10_50_90=ranges)
 
 
-def grade(role):
-    plan = seal()
-    rows = [_read(ROOT/role/f"{c['index']:03d}.json.gz") for c in plan["assessment"]]
-    if any(r["plan_sha256"]!=_hash(PLAN) or r["id"]!=c["id"]
+def checked_rows(role,root):
+    plan = seal(root)
+    plan_hash = _hash(root/"protocol.json")
+    rows = [_read(root/role/f"{c['index']:03d}.json.gz") for c in plan["assessment"]]
+    if any(r["plan_sha256"]!=plan_hash or r["id"]!=c["id"]
            for r,c in zip(rows,plan["assessment"],strict=True)):
         raise ValueError("Results do not match the assigned games")
+    return rows
+
+
+def grade(role,root=ROOT):
+    plan = seal(root)
+    rows = checked_rows(role,root)
+    write_grade(root/f"{role}.json",rows,plan)
+    if root != ROOT:
+        if plan["primary_sha256"] != _hash(PLAN):
+            raise ValueError("Reserve belongs to a different starting panel")
+        first = checked_rows(role,ROOT)
+        if {r["id"] for r in first} & {r["id"] for r in rows}:
+            raise ValueError("Reserve contains repeated games")
+        if len({r["opponent_sha256"] for r in first+rows}) != 1:
+            raise ValueError("Cannot combine different opponents")
+        write_grade(ROOT/f"{role}-combined.json",first+rows,plan)
+
+
+def write_grade(path,rows,plan):
     all_games = stats(rows)
-    _write(ROOT/f"{role}.json",dict(all=all_games,widths={w:stats([r for r in rows if r["exposure"]==w])
+    _write(path,dict(all=all_games,widths={w:stats([r for r in rows if r["exposure"]==w])
                     for w in ("compact","lateral")}, flight=flight_report(rows),
                     meets_rate_and_volume=all_games["legal"]>=plan["minimum_arm_returns"]
                     and all_games["rate"]>=plan["threshold"]))
 
 
-def run(role, cores):
-    plan = seal()
+def run(role, cores, root=ROOT):
+    plan = seal(root)
     motor = match.motor
     if plan["feeds"] != _hash(motor.G.FEEDS) or plan["checkpoint"] != _hash(match.checkpoint("carried")):
         raise ValueError("Changed measured serves or arm")
-    (ROOT/role).mkdir(exist_ok=True)
+    (root/role).mkdir(exist_ok=True)
     files = [Path(motor.C.core.__file__), Path(motor.T.b.__file__)]
     if role == "candidate":
         from . import tt463_reactive_repair as partner
         from . import tt457_far_net_recovery as net
         files += [Path(partner.__file__), Path(net.__file__)]
     identity = digest_json({str(f):_hash(f) for f in files})
-    jobs = [(role,c,plan["shots"][str(c["id"])],_hash(PLAN),identity) for c in plan["assessment"]]
+    plan_hash = _hash(root/"protocol.json")
+    jobs = [(root,role,c,plan["shots"][str(c["id"])],plan_hash,identity) for c in plan["assessment"]]
     with get_context("spawn").Pool(len(cores), initializer=motor.worker, initargs=(cores,)) as workers:
         for n,_ in enumerate(workers.imap_unordered(job,jobs),1):
             if n % 24 == 0:
                 print(role,n,flush=True)
-    grade(role)
+    grade(role,root)
 
 
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=("seal","stock","candidate","grade-stock","grade-candidate"))
     parser.add_argument("--cores", nargs="+", type=int, default=[0])
+    parser.add_argument("--reserve",action="store_true")
     args = parser.parse_args()
+    root = ROOT/"reserve" if args.reserve else ROOT
     if args.mode=="seal":
-        seal()
+        seal(root)
     elif args.mode.startswith("grade-"):
-        grade(args.mode.split("-")[1])
+        grade(args.mode.split("-")[1],root)
     else:
-        run(args.mode,args.cores)
+        run(args.mode,args.cores,root)
