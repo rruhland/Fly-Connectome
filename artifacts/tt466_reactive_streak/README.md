@@ -12,7 +12,9 @@ The independent TT462 native replay applies only the issued joint command tape w
 
 ## Status and commands
 
-The deck and integration are ready. Until `qualification.json` records a pass, there is no official TT466 result. The gate stage reads only existing files and never starts a physics worker. The all stage refuses to play a failed or pending qualification. Both original TT462 and TT464 artifacts are read-only here.
+**TT464 did not qualify.** Independent recount of the complete 240 paired points found **468/476 answers (98.32%)** for the candidate versus **466/476 (97.90%)** for stock. Reaching the prespecified 99% on the same denominator would have required 472 answers. Variation passed, with 99.60%, 99.31% and 99.15% of the stock central-80% ranges in lateral position, depth and speed, respectively. The candidate recovered two extra compact replies, but no extra lateral replies. [Independent gate receipt](qualification.json)
+
+The deck and integration remain experimental. **No TT466 fresh streak or replay was run, and there is no official streak result.** The gate stage reads only existing files and never starts a physics worker. The all stage refuses to play a failed or pending qualification. Both original TT462 and TT464 artifacts are read-only here.
 
 ```sh
 python -m scripts.experimental.tt466_reactive_streak gate --core 2
