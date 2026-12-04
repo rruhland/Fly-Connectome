@@ -26,3 +26,14 @@ def test_opening_prefix_cannot_be_changed_in_second_comparison():
     t.through_opening(a,b)
     with pytest.raises(AssertionError):
         t.through_opening(a,point([2.]*6))
+
+
+def test_resume_normalizes_only_the_summary_count(tmp_path,monkeypatch):
+    from scripts.experimental import tt473_induced_run as run
+    from scripts.experimental.tt4_transfer_trial import _read
+    f=tmp_path/"model.json"
+    monkeypatch.setattr(t,"MODEL",f)
+    data=dict(learned=np.int64(1),samples=[dict(key=[.15],theta=[-.36,0.])])
+    run.write(f,data)
+    assert _read(f)==dict(learned=1,samples=data["samples"])
+    assert isinstance(data["learned"],np.int64)

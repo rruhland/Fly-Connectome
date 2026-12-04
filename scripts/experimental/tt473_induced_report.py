@@ -85,6 +85,11 @@ def summarize():
             a,b=(r[k] for k in ("before","after"))
             q=e.compare(a,b)
             assert q==r["comparison"]
+            if s=="controls":
+                c=r["assignment"]["card"]
+                original=_read(e.SOURCE/"candidate"/f"{c['index']:03d}.json.gz")["point"]
+                assert all(digest_json(a["point"][k])==digest_json(original[k])
+                           for k in ("actions","events","placements"))
             stats=dict(id=a["id"],alpha=a["alpha"],changed_opening_mixture=bool(a["trace"]["first"]),
                        second_control_ticks=len(b["trace"]["second"]),exact_point=a["point"]["events"]==b["point"]["events"],
                        **q)
