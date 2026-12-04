@@ -1,6 +1,7 @@
 """Measure physical answers to the arm's legal returns on disjoint, preassigned games."""
 from argparse import ArgumentParser
 from contextlib import nullcontext
+from math import sqrt
 from multiprocessing import get_context
 from pathlib import Path
 
@@ -108,8 +109,19 @@ def stats(rows):
     totals = sum(g[rng.integers(len(g), size=(2000, len(g)))].sum(axis=1) for g in groups)
     eligible = totals[:, 1] > 0
     interval = np.quantile(totals[eligible, 0]/totals[eligible, 1], [.025,.975]).tolist() if eligible.any() else None
+    # The bootstrap alone degenerates when an opponent answers every shot.
+    # The per-shot Wilson interval assumes independent shots. Retain the clustered
+    # result separately because an entire series of shots comes from one game.
+    wilson = None
+    if earned:
+        rate = answered/earned
+        z = 1.959963984540054
+        divisor = 1 + z*z/earned
+        center = (rate + z*z/(2*earned))/divisor
+        radius = z*sqrt(rate*(1-rate)/earned + z*z/(4*earned**2))/divisor
+        wilson = [max(0., center-radius), min(1., center+radius)]
     return dict(games=len(rows), legal=earned, answered=answered, missed=earned-answered,
-                rate=answered/earned if earned else None, game_bootstrap_interval=interval,
+                rate=answered/earned if earned else None, per_shot_wilson_interval=wilson, game_bootstrap_interval=interval,
                 no_feeds=sum(r["no_feed"] for r in rows))
 
 
