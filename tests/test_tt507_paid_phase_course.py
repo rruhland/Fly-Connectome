@@ -42,3 +42,19 @@ def test_checkpoint_append_respects_actual_precontact_paid_teacher_clocks():
             for v in grades:
                 if not v['legal']:assert not (chosen&set(v['claim']))
             assert all(C[k]['actual_owned'] and C[k]['opponent_x'][4]<-.9 for k in chosen)
+
+
+def test_full_report_separates_retention_and_verified_exact_opening_regression():
+    if not exam.OUT.exists():return
+    d=_read(exam.OUT);N=d['total'];P=d['prior'];
+    assert (N['original']['returns'],N['after18']['returns'])==(105,69)
+    assert N['after18']['complete']==N['original']['complete']==16
+    assert d['matched']['after18']['new']==0 and d['matched']['after18']['lost']==2
+    assert P['after18']['returns']==45 and P['after18']['noted_powered']==44 and P['after18']['won_points']==1
+    for name,scope,scores,legal in [('exact-held-witness','13066',[3,15],[True,True]),
+                                   ('exact-held-regression','4474',[3,0],[True,False])]:
+        f=exam.ROOT/f'{name}.json';
+        if not f.exists():continue
+        z=_read(f);assert z['clear'] and z['transfer']==_hash(exam.OUT) and str(z['comparison']['id'])==scope
+        assert [z['independent'][k]['returns'] for k in ('original','after18')]==scores
+        assert z['comparison']['same']['after18'][0]['legal']==legal
