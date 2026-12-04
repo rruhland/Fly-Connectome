@@ -297,15 +297,20 @@ def report():
         for r in rr:censor_sidecar(r)
     def summarize(rr):
         s=[r["summary"] for r in rr]
-        return dict(points=len(s),legal=sum(v["legal"] for v in s),median=median(v["legal"] for v in s),
+        def censored(v):return v.get("native_truncated",v["terminal"]["kind"]=="timeout")
+        med=median(v["legal"] for v in s)
+        upper=median(float("inf") if censored(v) else v["legal"] for v in s)
+        return dict(points=len(s),legal=sum(v["legal"] for v in s),median=med,
+                    median_range_given_censoring=[med,upper if np.isfinite(upper) else None],
+                    legal_is_lower_bound=any(censored(v) for v in s),
                     powered=sum(v["powered"] for v in s),longest=max(v["legal"] for v in s),
                     failed_playable_openings=sum(v["missed_opening"] for v in s),
                     absent_feeds=sum(not v["eligible_opening"] for v in s),at_least_five=sum(v["legal"]>=5 for v in s),
                     first_pay=sum(v["opening"]==1 for v in s),later_pay=sum(v["legal"]-(v["opening"]==1) for v in s),
                     point_winning_returns=sum(v["point_winning_returns"] for v in s),
-                    native_timeouts=sum(v.get("native_truncated",v["terminal"]["kind"]=="timeout") for v in s),
+                    native_timeouts=sum(censored(v) for v in s),
                     lets=sum(v["terminal"]["kind"]=="let" for v in s),
-                    censored_count_lower_bounds=[v["legal"] for v in s if v.get("native_truncated",v["terminal"]["kind"]=="timeout")],
+                    censored_count_lower_bounds=[v["legal"] for v in s if censored(v)],
                     total_actual_ticks=sum(v["ticks"] for v in s),
                     total_cpu_s=sum(v["cpu_s"] for v in s),median_cpu_s=median(v["cpu_s"] for v in s),
                     near_search_calls=sum(v["near_effort"]["search_calls"] for v in s),
@@ -347,7 +352,10 @@ def report():
                 "independent student-induced-state curriculum. Nominal plans are separate and unfit as physical rewards.",
               receipts=witness)
     showcase=max(rows["teacher"],key=lambda z:z["summary"]["legal"])
+    diffs=[v["earned"][1]-v["earned"][0] for v in physical]
     result=dict(protocol=pin,totals=totals,by_exposure=by_exposure,physical=physical,
+                observed_point_deltas=dict(teacher_higher=sum(x>0 for x in diffs),equal=sum(x==0 for x in diffs),
+                                           teacher_lower=sum(x<0 for x in diffs),median=median(diffs)),
                 longest_teacher_point=dict(id=showcase["id"],**measured_variety(showcase)),
                 varied_teacher_points=[dict(id=z["id"],legal=z["summary"]["legal"],**measured_variety(z))
                                        for z in rows["teacher"] if z["summary"]["legal"]>=15],
