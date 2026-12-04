@@ -1,5 +1,11 @@
 # M1B research handoff
 
+## Paused at the user's request, 2026-12-04
+
+TT506–TT510 are closed and saved. No training or evaluation jobs remain. The thread goal and the recurring table-tennis automation are stopped. Wait for an explicit resume. TT487 and TT503 are the retained direct players.
+
+On resume, TT512 is a design only. First check whether a direct joint correction learned from two matched previously missed openings can preserve the exact commands on earlier successful movements and still produce useful action on a different release. No training or test starts were allocated. The TT511 alternative for tilting the blade at fixed center had less than one degree of available tilt in every one of 84 archived late intervals after actuator clipping. Reconsider its movement direction before spending physical trials on it.
+
 ## Qualified opponent, physical coaching and retention, 2026-12-04
 
 Keep TT487 and TT503. The goal is still a median of 30 over 24 fresh complete streaks and independent native and clearance verification of 100. The strongest verified unassisted direct-arm point is 29. TT478 previously answered 431/435 over 240 assigned qualification points (game bootstrap 95% interval 98.09–99.79%). In the newest 16-start matched full-streak test it physically answered 105/105 for the TT503 entrant and 69/69 for the newly coached pupil. Both arms touched every playable delivery. The first version hit its own half on 11 of 16 final faults, the second on 10. More tracking alone would leave all those faults. [Native recount and lane breakdown](../../artifacts/tt507_paid_phase_course/transfer/physical-coverage.json)
