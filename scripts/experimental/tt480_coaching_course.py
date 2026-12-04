@@ -31,7 +31,8 @@ def budget():
             paid += _read(f)['summary']['cpu_s']
     if (ROOT/'parity.json').exists():
         paid += _read(ROOT/'parity.json')['summary']['cpu_s']
-    if paid >= _read(PLAN)['maximum_campaign_cpu_s']:
+    limit = _read(PLAN).get('maximum_campaign_cpu_s')
+    if limit is not None and paid >= limit:
         _write(ROOT/'bounded-stop.json', dict(completed_native_cpu_s=paid,
             reason='Campaign bound checked between complete native points'))
         raise BudgetComplete()
@@ -225,7 +226,7 @@ def practice():
     current = fit.MODEL
     initial = actor.load(fit.MODEL)
     root = ROOT/'practice';root.mkdir(exist_ok=True)
-    for block in range(2):
+    for block in range(1):
         for j, c in enumerate(p['practice'][2*block:2*block+2]):
             dest = root/f'{block}-{j}.json.gz'
             if not dest.exists():
@@ -253,24 +254,23 @@ def practice():
 
 def exam():
     p = initialize()
-    warm = ROOT/'block-2.npz'
+    warm = ROOT/'block-1.npz'
     if not warm.exists():raise ValueError('Complete scheduled actual coaching first')
     root = ROOT/'exam';root.mkdir(exist_ok=True)
     for c in p['source_diagnostics']:
         dest = root/f"source-final-{c['id']}.json.gz"
         if not dest.exists():
-            budget()
             write_result(dest, native(c, p['shots'][str(c['id'])], warm))
     gains = sum(_read(root/f"source-final-{c['id']}.json.gz")['summary']['legal']
                 for c in p['source_diagnostics']) > sum(
         _read(ROOT/'source'/f"initial-{c['id']}.json.gz")['summary']['legal'] for c in p['source_diagnostics'])
-    fresh = p['fresh'] if gains else [*p['fresh'][:2], *p['fresh'][4:6]]
+    fresh = p['fresh']  # Parent amendment: all8, independent of source outcomes.
     for scope, cards in (('fresh', fresh), ('retention', p['retention'])):
         for c in cards:
             for role, model in (('direct', None), ('initial', fit.MODEL), ('final', warm)):
                 dest = root/f"{scope}-{c['id']}-{role}.json.gz"
                 if dest.exists():continue
-                budget()
+                # Finish every parent-assigned frozen test; native episode caps stay original.
                 if model is None:
                     got = source.run_one((c, p['shots'][str(c['id'])], 'direct'))
                 else:

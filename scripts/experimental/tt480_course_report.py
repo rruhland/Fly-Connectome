@@ -15,6 +15,9 @@ def grade(rows):
     if not s:return None
     calls = sum(v.get('pupil_calls', 0) for v in s)
     decision = sum(v.get('pupil_cpu_s', 0.) or 0. for v in s)
+    offered = sum(v['offers'] for v in s)
+    openings = sum(v['opening'] is not None for v in s)
+    first_paid = sum(v['opening'] == 1 for v in s)
     low = float(np.median([v['legal'] for v in s]))
     upper = float(np.median([np.inf if v['terminal']['kind'] == 'timeout' else v['legal'] for v in s]))
     return dict(points=len(s), legal=sum(v['legal'] for v in s),
@@ -25,6 +28,8 @@ def grade(rows):
         median_range_given_censoring=[low, upper if np.isfinite(upper) else None],
         eligible_openings=sum(v['opening'] is not None for v in s),
         opening_pay=sum(v['opening'] == 1 for v in s),
+        actual_deliveries=offered, later_opportunities=offered-openings,
+        later_pay=sum(v['legal'] for v in s)-first_paid,
         terminal_counts=dict(Counter(v['terminal']['kind'] for v in s)),
         ticks=sum(v['ticks'] for v in s), cpu_s=sum(v['cpu_s'] for v in s),
         near_search_calls=sum(v.get('search_calls', v.get('near_effort', {}).get('search_calls', 0)) for v in s),
@@ -100,6 +105,16 @@ def main():
     result['worker_clocks'] = clocks
     result['all_native_worker_cpu_s'] = sum(s['cpu_s'] for v in clocks.values() for s in v['segments'])
     result['all_native_worker_wall_s'] = sum(s['wall_s'] for v in clocks.values() for s in v['segments'])
+    files = [f for scope in ('source', 'practice', 'exam') for f in (ROOT/scope).glob('*.json.gz')]
+    result['actual_campaign_control_steps'] = sum(_read(f)['summary']['ticks'] for f in files)+_read(ROOT/'parity.json')['actual_control_ticks']
+    if (ROOT/'gain-native-witness.json').exists():
+        proof = _read(ROOT/'gain-native-witness.json')
+        result['selected_gain_native_witness'] = dict(
+            cpu_s=proof['cpu_seconds'], wall_s=proof['wall_seconds'],
+            controls=sum(r['proof']['controls'] for r in proof['rows']),
+            all_clear=all(r['proof']['clearance']['clear'] for r in proof['rows']),
+            scores=[r['proof']['stats']['near'] for r in proof['rows']],
+            independent_draw=False)
     _write(ROOT/'results.json', result)
     print('complete', result['complete'], 'source', [(r['id'], r['before']['legal'], r.get('after', {}).get('legal')) for r in result['source']])
     print({k: v['metrics'] for k, v in result['panels'].items()})
