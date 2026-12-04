@@ -17,10 +17,25 @@ PLAN = ROOT / "new-starts.json"
 SEED = 4561203
 
 
+def native_point(events):
+    """Find a scored endpoint, allowing the solver's same-time separation tail."""
+    end = next((i for i,e in enumerate(events) if e["kind"] in ("point","let","timeout")),None)
+    if end is None or events[end]["kind"]!="point":
+        return None
+    terminal = events[end]
+    # TT29's physical auditor uses the same timestamp boundary. Preserve
+    # those diagnostic events in all hashes and tapes, but never let later
+    # scores or a second point silently leak into a one-point grade.
+    if any(e["kind"]!="separation" or abs(e["time"]-terminal["time"])>=1e-9
+           for e in events[end+1:]):
+        raise ValueError("Unexpected native events after a scored point")
+    return terminal
+
+
 def grade(row):
     receipts = rally_outcomes(row["events"])
     delivered = row["placements"]["delivered"]
-    if len(receipts) != len(delivered) or row["events"][-1]["kind"] != "point":
+    if len(receipts) != len(delivered) or native_point(row["events"]) is None:
         raise ValueError("Complete native point and public score disagree")
     for result, physical in zip(receipts,delivered,strict=True):
         if result["legal"] != bool(physical["near_landed"]):
