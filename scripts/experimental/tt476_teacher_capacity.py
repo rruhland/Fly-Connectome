@@ -304,6 +304,7 @@ def report():
                     median_range_given_censoring=[med,upper if np.isfinite(upper) else None],
                     legal_is_lower_bound=any(censored(v) for v in s),
                     powered=sum(v["powered"] for v in s),longest=max(v["legal"] for v in s),
+                    longest_natural=max((v["legal"] for v in s if v["terminal"]["kind"]=="point"),default=0),
                     failed_playable_openings=sum(v["missed_opening"] for v in s),
                     absent_feeds=sum(not v["eligible_opening"] for v in s),at_least_five=sum(v["legal"]>=5 for v in s),
                     first_pay=sum(v["opening"]==1 for v in s),later_pay=sum(v["legal"]-(v["opening"]==1) for v in s),

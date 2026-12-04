@@ -24,3 +24,18 @@ On compact launch 8524 the frozen planning teacher made **112 consecutive legal 
 The root-owned [native reissue and clearance witness](../tt476_teacher_witness/README.md) measures the original physical returns independently of this capacity runner.
 
 Compact launch 14236 reached the native **24,000-clock timeout** after **250 legal arm landings and 249 actually powered replies**, versus TT458's two on the same measured opening. This is a right-censored lower bound, neither an arm fault nor a point win. The complete signed tape still contains real motion through the native 400-second endpoint. Among actual far replies after the feed, near bounce contact locations covered x −.165 to +.165 m and y −.910 to −.346 m, with receive-line speed 2.936 to 5.001 m/s. The last legal arm landing is credited even though the clock limit did not allow another physical answer.
+
+## Complete paired benchmark
+
+| Fixed near controller | Legal arm returns | Actual powered replies | Median | Failed playable openings | Points with ≥5 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| TT458 direct | 29 | 29 | 1 | 5 | 3/12 |
+| TT360/TT381 planning teacher | 1,210 observed | 1,208 | 54.5 | 0 | 10/12 |
+
+The teacher's total is a lower bound because the 250-return point was right-censored at the native timeout. Its median is **exactly 54.5 even allowing that point to continue indefinitely**, since it already ranks well above the middle. All 12 first-flight fingerprints are bit-identical across the two controllers. The teacher rescued all five previously failed openings, and all five earned actual powered replies. Eleven complete point comparisons improved and one tied. There were no absent opening feeds. Later incoming balls are not generally paired, because the arms struck different outgoing flights.
+
+The compact scores were 13 vs at least 1,022, medians .5 vs 208.5. The lateral scores were 16 vs 188, medians 1.5 vs 32, with six natural endings in each role. In sealed panel order the teacher scored **1, 48, ≥250, 14, 190, 227, 19, 1, 61, 112, 45, 242**. Both natural 190 and 242 records, and the final natural 227 record, have full signed command tapes. The high compact counts do not establish a typical 100-return lateral game.
+
+TT458 required 62.93 CPU-s for 4,254 actual clocks without near search. The teacher required 2,979.87 CPU-s for 117,026 actual clocks, 1,198.05 CPU-s of it in 4,853 near searches over 262,198 nominal candidates. These totals include radically different game lengths. They are not a comparison of control latency holding trajectory fixed.
+
+The teacher supplies **1,210 physically scored strokes with complete public late-inward body-pose/rate and early-outgoing camera-plane witnesses**, plus ten actual faults, seven with measured outgoing flight. This is a productive source for distilling a direct controller. The shapes to preserve are the physically achieved approach/strike state and real outgoing direction, pace and clearance, not the planner's requested target. A student still needs actual closed-loop correction on its own induced states and fresh independent complete games. Nothing here promotes the privileged planner to the learned-player objective or establishes that the marks and one-step command labels are sufficient on their own.
