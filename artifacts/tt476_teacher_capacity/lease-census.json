@@ -1,0 +1,104 @@
+{
+  "contact_clocks": {
+    "fault": 10,
+    "fault_contact_clock_cold_accepted_lease": 0,
+    "fault_contact_clock_leased": 5,
+    "fault_last_10_clocks": 100,
+    "fault_last_10_leased": 59,
+    "paid": 1210,
+    "paid_contact_clock_cold_accepted_lease": 0,
+    "paid_contact_clock_leased": 1208,
+    "paid_last_10_clocks": 12100,
+    "paid_last_10_leased": 12036
+  },
+  "control_clocks": {
+    "changed_target": 38122,
+    "changed_target_leased": 22304,
+    "changed_target_nonlease": 15818,
+    "clocks": 117026,
+    "eligible_accepted_lease": 20411,
+    "eligible_leased": 20829,
+    "inward": 45940,
+    "inward_leased": 21560,
+    "leased": 22708,
+    "leased_accepted": 22282,
+    "leased_preparation": 426,
+    "search_eligible_before_cadence": 21696,
+    "temporal_leased": 1159,
+    "temporal_steps": 16977
+  },
+  "files": [
+    {
+      "file": "teacher/000.json.gz",
+      "release": 6668,
+      "sha256": "0a187123c3abddd319712f39d5ca0b699ae00bbb75e95ce49846224ff6620038"
+    },
+    {
+      "file": "teacher/001.json.gz",
+      "release": 11820,
+      "sha256": "4fca566ef5d587c0b88a5baec19fb542226df0f7265f901a6ee4ead312857307"
+    },
+    {
+      "file": "teacher/002.json.gz",
+      "release": 14236,
+      "sha256": "f23d3818faff52672fd11932cd056710a0d83eb08db9b13477ad8ec7df8b24b0"
+    },
+    {
+      "file": "teacher/003.json.gz",
+      "release": 5516,
+      "sha256": "ce6d46ebcea57c7e5654e1b0f6e69a64548411cca3d9f486b7af4b15d4a0e4c7"
+    },
+    {
+      "file": "teacher/004.json.gz",
+      "release": 4284,
+      "sha256": "af155f6dac15d5ae0d99efa5bb0d3e3f06ec62be29767957abcf54c35f3e3a24"
+    },
+    {
+      "file": "teacher/005.json.gz",
+      "release": 14140,
+      "sha256": "e3f61ac4b5cc086afe1f7e9a7f977c5bf39de08aa870cd3ca301465630f0576a"
+    },
+    {
+      "file": "teacher/006.json.gz",
+      "release": 12828,
+      "sha256": "8a6f23b47a96c7169961988d3df7d844d555c6147643d2582e979360586f6a20"
+    },
+    {
+      "file": "teacher/007.json.gz",
+      "release": 4268,
+      "sha256": "514a6478678d404102d748e4099252d8d8a69722675d86d53aa15dab2e889c42"
+    },
+    {
+      "file": "teacher/008.json.gz",
+      "release": 2988,
+      "sha256": "694ecf35ab2948a92f6932b3808cd6ded890d64cd27ec7afb42c55b00e5f85cf"
+    },
+    {
+      "file": "teacher/009.json.gz",
+      "release": 8524,
+      "sha256": "d31e7fdd499e1e27f8a72bc4cbf82b14576403c9ecad741db8dfb15799481e49"
+    },
+    {
+      "file": "teacher/010.json.gz",
+      "release": 4092,
+      "sha256": "d43945d401d2b941253a27a4b632db35f5ab2b54c2a0c8e54daa58f04877885b"
+    },
+    {
+      "file": "teacher/011.json.gz",
+      "release": 11068,
+      "sha256": "016a4884d665a43346f00d0410d9fbfa4ddc7604af44de224fc891a0ed19c936"
+    }
+  ],
+  "nominal_searches": {
+    "accepted": 4491,
+    "from_earned_or_derivative": 2203,
+    "from_warm_or_derivative": 1638,
+    "no_warm_root": 1289,
+    "no_warm_root_accepted": 1096,
+    "no_warm_root_robust_both": 898,
+    "robust_both": 4176,
+    "warm_root_available": 3564,
+    "warm_root_available_accepted": 3395,
+    "warm_root_available_robust_both": 3278
+  }
+}
