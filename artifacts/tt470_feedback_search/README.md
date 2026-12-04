@@ -12,6 +12,22 @@ At each clock the frozen TT458 direct actor issues its ordinary prediction. The 
 
 The antithetic update is inspired by simple random search for continuous control. Unlike that baseline this learning problem preserves an existing policy and perturbs a structured feedback residual under a single fixed arm. [Mania, Guy and Recht](https://arxiv.org/abs/1803.07055)
 
+## Physical result
+
+| Full-point panel | Legal returns / deliveries | Median | Zero-return points | At least 5 |
+| --- | --- | --- | --- | --- |
+| Separate development, incumbent | 27/34 | 1.5 | 3 | 1 |
+| Separate development, first update | 10/17 | 1 | 3 | 0 |
+| Separate development, second update chosen for assessment | 17/24 | 1 | 3 | 1 |
+| 16 fresh held starts, incumbent | 29/41 | 1 | 7 | 2 |
+| 16 fresh held starts, learned | 25/37 | 1 | 7 | 1 |
+
+Neither update cleared the preassigned development guard, so wave two started again from the incumbent. Its nonzero fit was the better of the two and was frozen before held play. The 16 held points include one non-delivery on each arm. Both paid 9/15 actual openings. All first physical incoming fingerprints matched. The shared feedback changed 13 of 16 event tapes, turning one exact same-ball miss into a legal winning shot (12349, 0→1) and losing another exact previously paid opening (8798, 4→0). The 12349 pair independently reproduced all incumbent and learned native events and placements under issued commands only. Both physically touched nearly the same point on the ball's path. The ordinary stroke fell on its own half, whereas the learned one legally landed and won before another powered answer. Other held score changes occurred after the trajectories diverged.
+
+All six archived paid retention openings remained legal. Their full-point total rose 21→28 across a mix of four gains and two regressions, including an actual 4→10. This selected older group does not override the fresh decline or the unchanged median. One development point similarly rose 1→8, while another declined 17→4 once the legal opening changed the following trajectory. **Do not promote the residual.** This continuous shared rule can make real useful movements, but it did not make fresh points more reliable.
+
+The study spent 142 simulated full points and 40,922 ordinary action clocks, about 671 CPU seconds of measured game execution (before packaging and the independent replay). [Complete outcomes](results.json) · [Independent native reissue](native-reissue.json)
+
 ## Reproduction
 
 Use the project Python, EGL and one CPU. `protocol.json` fixes the real launches, independent seeds, score objective, paired directions, carry checkpoint and public observation calibration.
