@@ -34,6 +34,8 @@ Actual reply variation retained 103.5% of the historical central-80% lateral spa
 
 An independent recount of all 240 native event streams confirms 435 legal arm returns and 431 powered answers, with 655 actual far deliveries including initial replies. Eleven of the twelve staged receptions physically yielded a legal reply, and all eleven actual departures crossed a timed finite stock paddle patch. These are exposures under TT478, not eleven causal gains against TT463. Issued-command-only replays on a compact point, a lateral point and the first staged delivery reproduced exact events and placements, with zero CAD penetrations in 8,027 clearance samples including final checks. [Complete qualification](qualification-results.json) · [Independent recount and reach proof](qualification-native-audit.json)
 
+In the separate TT476 teaching-trajectory check, replaying all signed actions on launch 11820 under TT478 reproduced the entire archived **48-return, 48-answer** ordinary point, including every native event and placement. The 48 replies spanned approximately 54 cm of lateral and 50 cm of depth variation. TT478 never needed to stage on that intact point, and the replay found zero CAD penetrations across 37,608 clearance samples including the terminal check. This is a preserved demonstration from a different near controller, not an extra point in the qualifying sample. [Long-point command replay](rich-teacher-11820-native.json)
+
 ```sh
 python -m scripts.experimental.tt478_short_commission run --core 3
 python -m scripts.experimental.tt478_short_verify --core 3
