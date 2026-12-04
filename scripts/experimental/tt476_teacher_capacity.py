@@ -147,6 +147,30 @@ def direct_one(c,shot):
     return row
 
 
+def terminal_metadata(events, *, truncated=False, seconds=None, clocks=None):
+    official=next((e for e in reversed(events) if e["kind"] in ("point","let","timeout")),None)
+    if official is not None:return official, bool(truncated or official["kind"]=="timeout")
+    if truncated:
+        # Wrapper metadata only. Never invent a native score or insert an event into the real tape.
+        return dict(kind="timeout",reason="native_truncated_flag",time=seconds,step=clocks,metadata_only=True),True
+    raise ValueError("Point ended without a referee event or a native truncation flag")
+
+
+def censor_sidecar(row):
+    q=row["summary"];term=q["terminal"]
+    if not q.get("native_truncated",term["kind"]=="timeout"):return
+    part=ROOT/"censored"
+    part.mkdir(exist_ok=True)
+    raw=next((ev for ev in reversed(row["record"]["events"]) if ev["kind"]=="timeout"),None)
+    public=rally_outcomes(row["record"]["events"])
+    last="none" if not public else ("unresolved_not_arm_fault" if public[-1]["reward"] is None
+                                        else "legal_last_return" if public[-1]["legal"] else "scored_arm_fault")
+    data=dict(id=row["id"],role=row["role"],native_truncated=True,official_timeout_event=raw,metadata=term,
+              actual_signed_clocks=len(row["record"]["actions"]),
+              physical_legal_lower_bound=q["legal"],last_offer_status=last,tape_digest=digest_json(row["record"]["actions"]),event_digest=digest_json(row["record"]["events"]))
+    _write(part/f"{row['role']}-{row['id']}.json",data)
+
+
 def run_one(job):
     c,shot,role=job
     intervention=[];a=motor.WORLD[0][0];prev=a.launches
@@ -160,16 +184,15 @@ def run_one(job):
     if (len(outcome)!=len(place["delivered"]) or
             sum(v["legal"] for v in outcome)!=row["score"]["learner"]):
         raise ValueError("Publicly scored responses diverge from physical adjudication")
-    terminal=next((e for e in reversed(events) if e["kind"] in ("point","let","timeout")),None)
-    if terminal is None:raise ValueError("Physical point has no terminal referee event")
+    terminal,censored=terminal_metadata(events,truncated=bool(a.truncated),seconds=float(a.data.time),clocks=len(row["actions"]))
     points=sum(v["legal"] for v in outcome)
     powered=sum(v["powered"] for v in outcome)
     if terminal["kind"]=="point" and sum(v["won_on_return"] for v in outcome)!=points-powered:
         raise ValueError("A well-scored unpowered return lacks an actual opponent fault")
     summary=dict(legal=points,powered=powered,point_winning_returns=sum(v["won_on_return"] for v in outcome),
                  missed_opening=bool(outcome and outcome[0]["reward"]==0),opening=None if not outcome else outcome[0]["reward"],
-                 offers=len(outcome),eligible_opening=bool(outcome),terminal=terminal,
-                 played_s=events[-1]["time"],control_dt=a.control_dt,ticks=len(row["actions"]),cpu_s=process_time()-begin,wall_s=perf_counter()-wall,
+                 offers=len(outcome),eligible_opening=bool(outcome),terminal=terminal,native_truncated=censored,
+                 played_s=float(a.data.time),control_dt=a.control_dt,ticks=len(row["actions"]),cpu_s=process_time()-begin,wall_s=perf_counter()-wall,
                  far_recovery_cpu_s=sum(x.get("cpu_s",0.) for x in intervention),far_recovery_attempts=len(intervention),
                  near_effort=row["near_effort"])
     return dict(id=c["id"],field=c["exposure"],role=role,summary=summary,record=row,far_interventions=intervention)
@@ -183,12 +206,13 @@ def run(role,cores,start=0,stop=None):
         if path(c).exists():
             q=_read(path(c))
             if q["plan"]!=pin or q["id"]!=c["id"]:raise ValueError("Existing point differs from registration")
+            censor_sidecar(q)
         else:cases.append((c,p["shots"][str(c["id"])],role))
     if not cases:return
     with get_context("spawn").Pool(len(cores),initializer=worker,initargs=(cores,role)) as pool:
         for r in pool.imap_unordered(run_one,cases,chunksize=1):
             c=next(q for q in p["assessment"] if q["id"]==r["id"])
-            _write(path(c),dict(r,plan=pin));v=r["summary"]
+            _write(path(c),dict(r,plan=pin));censor_sidecar(r);v=r["summary"]
             print(role,r["id"],v["legal"],v["powered"],v["ticks"],round(v["cpu_s"],2),v["near_effort"]["search_calls"],flush=True)
 
 
@@ -270,6 +294,7 @@ def report():
     for a,rr in rows.items():
         if [(r["id"],r["plan"]) for r in rr]!=[(c["id"],pin) for c in cards]:
             raise ValueError("Result is not the exact prospectively enrolled panel")
+        for r in rr:censor_sidecar(r)
     def summarize(rr):
         s=[r["summary"] for r in rr]
         return dict(points=len(s),legal=sum(v["legal"] for v in s),median=median(v["legal"] for v in s),
@@ -278,7 +303,10 @@ def report():
                     absent_feeds=sum(not v["eligible_opening"] for v in s),at_least_five=sum(v["legal"]>=5 for v in s),
                     first_pay=sum(v["opening"]==1 for v in s),later_pay=sum(v["legal"]-(v["opening"]==1) for v in s),
                     point_winning_returns=sum(v["point_winning_returns"] for v in s),
-                    timeouts=sum(v["terminal"]["kind"]!="point" for v in s),total_actual_ticks=sum(v["ticks"] for v in s),
+                    native_timeouts=sum(v.get("native_truncated",v["terminal"]["kind"]=="timeout") for v in s),
+                    lets=sum(v["terminal"]["kind"]=="let" for v in s),
+                    censored_count_lower_bounds=[v["legal"] for v in s if v.get("native_truncated",v["terminal"]["kind"]=="timeout")],
+                    total_actual_ticks=sum(v["ticks"] for v in s),
                     total_cpu_s=sum(v["cpu_s"] for v in s),median_cpu_s=median(v["cpu_s"] for v in s),
                     near_search_calls=sum(v["near_effort"]["search_calls"] for v in s),
                     near_search_cpu_s=sum(v["near_effort"]["search_cpu_s"] for v in s),
