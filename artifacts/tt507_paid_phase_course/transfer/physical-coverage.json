@@ -1,0 +1,177 @@
+{
+  "original": {
+    "streaks": [
+      21,
+      7,
+      11,
+      1,
+      1,
+      3,
+      19,
+      3,
+      6,
+      1,
+      7,
+      1,
+      6,
+      1,
+      13,
+      4
+    ],
+    "median": 5.0,
+    "zeros": 0,
+    "counts": {
+      "legal": 105,
+      "answered": 105,
+      "offered": 121,
+      "points": 17
+    },
+    "by_assigned_width": {
+      "compact": {
+        "legal": 84,
+        "answered": 84,
+        "offered": 92,
+        "points": 9
+      },
+      "lateral": {
+        "legal": 21,
+        "answered": 21,
+        "offered": 29,
+        "points": 8
+      }
+    },
+    "by_observed_lane": {
+      "middle": {
+        "offered": 55,
+        "touched": 55,
+        "legal": 47
+      },
+      "left": {
+        "offered": 31,
+        "touched": 31,
+        "legal": 29
+      },
+      "right": {
+        "offered": 35,
+        "touched": 35,
+        "legal": 29
+      }
+    },
+    "arm_faults": {
+      "own_half": 11,
+      "floor": 3,
+      "long_past_endline": 2
+    },
+    "opponent_legal_replies_wilson95": [
+      0.9647059230708901,
+      1.0
+    ],
+    "tapes": {
+      "new-00-original.json.gz": "12792e6321823e2dc64cbf58b2513a5b8f550fe318e71536e56f6e83e4e1914b",
+      "new-01-original.json.gz": "493b13a2fbb655eeca5af37f597342f1cf39eab47a759f2fcacdb9f20d435a0c",
+      "new-02-original.json.gz": "a09f15b0385ba1d10c3d099c2aa8be29ed91083a35d83d99ac9da091c784dab6",
+      "new-03-original.json.gz": "d35bb6e121b9d6d57d1cf4e5a928510ca1b9f2e6a87ad0527f243ceacc6113fe",
+      "new-04-original.json.gz": "dd434ae195e700619fb38dfc51697172a370e2a85830323a436cc63a55dd9a5b",
+      "new-05-original.json.gz": "dec9744c5dab2fd6cc29280d0601f7c4218f3257d2d75225f150f45fcd65c342",
+      "new-06-original.json.gz": "2f27f97c8d3de0257d725d9f04719f467c1057634e9b0b2880dea00164d218fe",
+      "new-07-original.json.gz": "de42b24b1e9222f48c13940398290f12dc2c8ee0ae0fd1f07d6e8969d7d90c80",
+      "new-08-original.json.gz": "cd0a88501515d9a29b36d93f5db893bc18aa925a3d2c160624f9d8497c12bdd2",
+      "new-09-original.json.gz": "d1f13261426d6015219bb7dd58113f33f9f8805bffb795d650615ab080f74294",
+      "new-10-original.json.gz": "f5ceb02eaf70b51dbcb4b8a18bb5e7419d67781ebc7e9af4653f6aece9342efe",
+      "new-11-original.json.gz": "bf500cfb7ff2752ac5bdf1c65024feb76c937729c7df79c29e6bbc9c2740b81c",
+      "new-12-original.json.gz": "08b06c3f624900322cd7ab7e974aae895891dbf01756bcec5790625b38bff1ea",
+      "new-13-original.json.gz": "891683d9b609b73012dddc4b7ffc25225dbb962115e0a936b1b7339b296e6436",
+      "new-14-original.json.gz": "30bd73b631a6ea842e2c046583f8f11f8e81d437f999bdb6393654669bee02b1",
+      "new-15-original.json.gz": "a747b41da8a51f68b9e0b458ff6bf3c2fb1a2a5f8bc6ca25f1cdcafe23424d5c"
+    }
+  },
+  "after18": {
+    "streaks": [
+      6,
+      9,
+      1,
+      5,
+      10,
+      0,
+      2,
+      15,
+      2,
+      1,
+      12,
+      0,
+      3,
+      1,
+      1,
+      1
+    ],
+    "median": 2.0,
+    "zeros": 2,
+    "counts": {
+      "legal": 69,
+      "answered": 69,
+      "offered": 85,
+      "points": 17
+    },
+    "by_assigned_width": {
+      "compact": {
+        "legal": 37,
+        "answered": 37,
+        "offered": 45,
+        "points": 9
+      },
+      "lateral": {
+        "legal": 32,
+        "answered": 32,
+        "offered": 40,
+        "points": 8
+      }
+    },
+    "by_observed_lane": {
+      "middle": {
+        "offered": 35,
+        "touched": 35,
+        "legal": 28
+      },
+      "left": {
+        "offered": 22,
+        "touched": 22,
+        "legal": 20
+      },
+      "right": {
+        "offered": 28,
+        "touched": 28,
+        "legal": 21
+      }
+    },
+    "arm_faults": {
+      "long_past_endline": 1,
+      "out": 1,
+      "table_side": 1,
+      "floor": 3,
+      "own_half": 10
+    },
+    "opponent_legal_replies_wilson95": [
+      0.9472627418109483,
+      1.0
+    ],
+    "tapes": {
+      "new-00-after18.json.gz": "3b100a0821756b942d002cb7c01e1499ccf80f7dfd748df2d49f21735c56de72",
+      "new-01-after18.json.gz": "9ff460ea4a5fc7492dffc4f73b68f4797768c472c096715afa0dc3812b6772d6",
+      "new-02-after18.json.gz": "efa5adce6120951ab11a28590e4cd3c66b2a32d8139025c96ed877db38c2c205",
+      "new-03-after18.json.gz": "998b641f1474ccf28040bbcc3ec3acaafb54405c49d1f3e0e23cf4d9117d5cef",
+      "new-04-after18.json.gz": "bb082f077abf4261aee71aebdc70d36e6e5095e593e12f4477462ca38ad19274",
+      "new-05-after18.json.gz": "9b1099287749efd36ef42ef7978423d59914ded317df2d7ee72a08373ad4bacb",
+      "new-06-after18.json.gz": "8989a418e6ff96379dfb4d6d2c0beedc614613be8f5a07322cf57d5075570888",
+      "new-07-after18.json.gz": "9a2f961071837565c5fde28dac46fce3ef4bdf27e07d2bd8bcffc2877a66ca66",
+      "new-08-after18.json.gz": "3861150e62d58600d572bdd3805c7f50ee683cca98b39ee0abf49f254d402b49",
+      "new-09-after18.json.gz": "d38bb3420cc4f84dac4762c55e44ccc10bf569fc47795817eb3d518e87944dc7",
+      "new-10-after18.json.gz": "f09d0dd75c9627da4b9f8a6a8c0dcafbf9609bc3886332243fc9660533de0e57",
+      "new-11-after18.json.gz": "4e0169e2b39167ef7e86d2ad7c26fd4a961337dda962ae1a76a79e6cb4835f7f",
+      "new-12-after18.json.gz": "81fc5252b7417f9cdf2adc49c5c621d0f7a0724ce900c5dc1916861447141b61",
+      "new-13-after18.json.gz": "f11ced6b7824779951714b6974ceb599bb03e53f7e83297c0041d21980a409f0",
+      "new-14-after18.json.gz": "791ff49bedb57126b1c8a6f791069f3f7aba59dfc75ecc76f801d6ff109b4435",
+      "new-15-after18.json.gz": "0f7f677370b811fe322a0c0f278c3002852c48982ec5ccf6188bd554c3d61233"
+    }
+  },
+  "uncertainty": "Shot-level Wilson intervals are descriptive. Shots within a game are dependent. The two policy arms reuse all 16 initial assignments."
+}
