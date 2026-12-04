@@ -171,10 +171,36 @@ def checked_rows(role,root):
     return rows
 
 
+def paired_games(stock,candidate):
+    counts = dict(games=len(stock),exact_points=0,common_arm_landings=0,
+                  previously_unanswered_now_returned=0,previously_returned_now_missed=0)
+    for left,right in zip(stock,candidate,strict=True):
+        base,trial=left["point"],right["point"]
+        if base["card"] != trial["card"] or base["shot"] != trial["shot"]:
+            raise ValueError("Paired points started from different trajectories")
+        counts["exact_points"] += int(base["events"]==trial["events"] and
+                                      base["actions"]==trial["actions"] and
+                                      base["placements"]==trial["placements"])
+        def receipt(point):
+            events=point["events"]
+            own=[e for e in events if e["kind"]=="legal_return" and e["side"]==1][1:]
+            offers=[r for r in rally_outcomes(events) if r["legal"]]
+            return zip(own,offers,strict=True)
+        for (a,x),(b,y) in zip(receipt(base),receipt(trial)):
+            if a != b:
+                break
+            counts["common_arm_landings"] += 1
+            counts["previously_unanswered_now_returned"] += int(y["powered"] and not x["powered"])
+            counts["previously_returned_now_missed"] += int(x["powered"] and not y["powered"])
+    return counts
+
+
 def grade(role,root=ROOT):
     plan = seal(root)
     rows = checked_rows(role,root)
     write_grade(root/f"{role}.json",rows,plan)
+    if (root/"stock.json").exists() and (root/"candidate.json").exists():
+        _write(root/"paired.json", paired_games(checked_rows("stock",root),checked_rows("candidate",root)))
     if root != ROOT:
         if plan["primary_sha256"] != _hash(PLAN):
             raise ValueError("Reserve belongs to a different starting panel")
@@ -192,6 +218,28 @@ def write_grade(path,rows,plan):
                     for w in ("compact","lateral")}, flight=flight_report(rows),
                     meets_rate_and_volume=all_games["legal"]>=plan["minimum_arm_returns"]
                     and all_games["rate"]>=plan["threshold"]))
+
+
+def confirm_first_recovery(root):
+    from . import tt462_streak_witness as witness
+    from . import tt463_reactive_repair as partner
+    stock = checked_rows("stock",root)
+    candidate = checked_rows("candidate",root)
+    ready = _read(match.motor.T.b.SOURCE)["ready"]
+    for left,right in zip(stock,candidate,strict=True):
+        if not paired_games([left],[right])["previously_unanswered_now_returned"]:
+            continue
+        proofs = {}
+        with witness.court(ready) as (arena,clearance):
+            for role,record in (("stock",left),("candidate",right)):
+                with partner.enabled([]) if role=="candidate" else nullcontext():
+                    proof=witness.replay_point(arena,clearance,record["point"],role)
+                if not proof["clearance"]["clear"]:
+                    raise ValueError("Far recovery replay failed court clearance")
+                proofs[role]=proof
+        _write(root/"first-matched-recovery.json",dict(id=left["id"],roles=proofs))
+        return
+    _write(root/"first-matched-recovery.json",dict(id=None,roles={}))
 
 
 def run(role, cores, root=ROOT):
@@ -217,13 +265,15 @@ def run(role, cores, root=ROOT):
 
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=("seal","stock","candidate","grade-stock","grade-candidate"))
+    parser.add_argument("mode", choices=("seal","stock","candidate","grade-stock","grade-candidate","confirm"))
     parser.add_argument("--cores", nargs="+", type=int, default=[0])
     parser.add_argument("--reserve",action="store_true")
     args = parser.parse_args()
     root = ROOT/"reserve" if args.reserve else ROOT
     if args.mode=="seal":
         seal(root)
+    elif args.mode=="confirm":
+        confirm_first_recovery(root)
     elif args.mode.startswith("grade-"):
         grade(args.mode.split("-")[1],root)
     else:
