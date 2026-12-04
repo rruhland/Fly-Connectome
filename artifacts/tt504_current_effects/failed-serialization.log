@@ -1,0 +1,24 @@
+site 10151 64 True False 10 10 7 9.273
+site 10151 160 True False 10 10 10 198.417
+site 10151 1198 False True 11 11 10 12.21
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/Fly-Connectome-m1b/scripts/experimental/tt504_calibration.py", line 156, in <module>
+    seal() if a.mode == 'seal' else run()
+                                    ^^^^^
+  File "/workspace/Fly-Connectome-m1b/scripts/experimental/tt504_calibration.py", line 122, in run
+    _write(ROOT/f"calibration-{case['card']['id']}.json.gz", dict(native=got, sites=sites, parity=parity))
+  File "/workspace/Fly-Connectome-m1b/scripts/experimental/tt4_transfer_trial.py", line 34, in _write
+    body = json.dumps(data, separators=(',', ':'), allow_nan=False).encode() + b'\n'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+ValueError: Out of range float values are not JSON compliant: nan
