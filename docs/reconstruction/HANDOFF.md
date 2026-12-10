@@ -1,6 +1,6 @@
 # M1B research handoff
 
-## Earlier misses now correct two genuinely new opening balls; the long-rally skill still regresses · 2026-12-10
+## Earlier play now corrects two genuinely new opening balls; the long-rally skill still regresses · 2026-12-10
 
 TT580 deployed one actual direct joint response per observed receive, updating only after real points. Its exploit policy started at the retained TT553, with paired exploration tickets across the stochastic roles. Across 16 new complete streaks the unchanged TT553 earned 27 (seven immediate faults), frozen and reset earned 35 (seven), carried binary score credit earned 36 (five), and carried score plus the actual observed flight earned 41 (five). Every median remained one. On releases 2872 and 9627, genuine earlier experience corrected the very same opening balls that TT553 and frozen both missed. On 9627, the carried learner changed the signed joint action after 67 identical controls, with the same camera/body cue and no exploration at the decision. It made four returns. Both full points replayed without the learner and passed CAD. The score-only learner also returned both openings, so this evidence establishes learning from previous play but does not establish that optical shaping was necessary. [Native 0-to-4 opening witness](../../artifacts/tt580_branchless_flight/signed-opening-9627.json.gz)
 
