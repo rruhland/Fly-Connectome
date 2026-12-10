@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/Fly-Connectome-m1b/scripts/experimental/tt529_native_witness.py", line 64, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/Fly-Connectome-m1b/scripts/experimental/tt529_native_witness.py", line 48, in main
+    raise ValueError('Early native replay ending; first divergence receipt saved')
+ValueError: Early native replay ending; first divergence receipt saved
