@@ -1,0 +1,7 @@
+# Train the direct motor on its own earlier predictions
+
+On twelve whole held teaching releases, training with the pupil's own earlier joint predictions lowered late command error from 0.459 to 0.429. The simpler controller that responds to each current observation independently still scored 0.391. On 9,680 late control clocks, the new fit gave 6,430 strongly wrong joint signs versus 5,611 for that simpler controller. It beat the simpler controller on one of twelve releases. No physical games or additional gain trials were warranted. [Per-release data](held-command-results.json)
+
+TT547's recurrent model saw the teacher's previous signed action during fitting. At play time its previous action was its own. Here earlier actions on the training examples are generated chronologically with whole-release omission, starting with an independent signed onset and applying the real actuator limits at each subsequent step. Only the innovation target changes. The same paid examples, public sensory key, five previously determined history gains, neighboring-example readout and actuator clipping are used. Every outer evaluation release stays separate at every stage. This tests learning from the actor's own prediction history on recorded sensory sequences. It does not provide a pupil-induced physical path. [Earlier matched controls](../tt547_signed_innovation/README.md)
+
+Run `python -m scripts.experimental.tt569_closed_history` with the project interpreter, single-thread BLAS and `PYTHONPATH=src:.`.
