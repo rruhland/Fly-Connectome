@@ -1,0 +1,55 @@
+"""Describe actual blade contact locations on ordinary retained-arm games for motor practice."""
+from collections import Counter
+from math import dist
+from pathlib import Path
+from statistics import median
+
+from .tt4_transfer_trial import _read, _write
+from .tt571_reference_survey import PANELS
+from .tt_rally_credit import rally_outcomes
+
+
+def summarize(rows):
+    touched = [r for r in rows if r["offset_mm"] is not None]
+    by_offset = {}
+    for lo, hi in ((0,35),(35,60),(60,1000)):
+        a = [r for r in touched if lo <= r["offset_mm"] < hi]
+        by_offset[f"{lo}_to_{hi}_mm"] = dict(legal=sum(v["legal"] for v in a), contacted=len(a))
+    return dict(offers=len(rows), legally_returned=sum(r["legal"] for r in rows), touched=len(touched),
+        terminal_faults=dict(Counter(r["terminal"] for r in rows if not r["legal"])),
+        contact_offset_mm={k:median(v["offset_mm"] for v in touched if v["legal"] == success)
+                           for k,success in (("paid",True),("fault",False))}, bands=by_offset)
+
+
+def main():
+    rows = []
+    for panel, directory, prefix, role in PANELS:
+        for index in range(24):
+            path = Path("artifacts") / directory / f"{prefix}-{index:02d}-{role}.json.gz"
+            game = _read(path)
+            for pi, point in enumerate(game["points"]):
+                offers = rally_outcomes(point["events"])
+                by_step = {d["near_bounce"]["step"]:d for d in point["placements"]["delivered"] if d["near_bounce"]}
+                bounces = [e for e in point["events"] if e["kind"]=="legal_return" and e["side"]==-1]
+                for o, e in zip(offers, bounces, strict=True):
+                    d = by_step[e["step"]]
+                    hit = d["near_contact"]
+                    if hit and hit["time"] < e["time"]:
+                        raise ValueError("Contact predates actual receive")
+                    if bool(d["near_landed"]) != o["legal"]:
+                        raise ValueError("Inconsistent per-delivery legal award")
+                    rows.append(dict(panel=panel,index=index,point=pi,leg=d["leg"],width=point["card"]["exposure"],
+                        legal=o["legal"], terminal=None if o["legal"] else point["terminal"]["reason"],
+                        offset_mm=None if not hit else 1000*dist(hit["location"],hit["racket"])))
+    if sum(r["legal"] for r in rows)!=551 or sum(not r["legal"] for r in rows)!=96:
+        raise ValueError("Contact audit must match the complete score denominator")
+    out = dict(all=summarize(rows),width={w:summarize([v for v in rows if v["width"]==w]) for w in ("compact","lateral")},
+        interpretation="Distance from native racket geometry center to its physical contact location. "
+        "Used for retrospective explanation only. Correlation is observational and cannot establish that "
+        "commanding center contact would improve a shot. No native distance is fed to the learner.", rows=rows)
+    _write(Path("artifacts/tt571_actuated_course/ordinary-contact-offsets.json"),out)
+    print(out["all"],out["width"])
+
+
+if __name__ == "__main__":
+    main()
