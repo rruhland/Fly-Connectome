@@ -4,6 +4,8 @@ On a previously unused compact serve, the arm made **36 uninterrupted legal retu
 
 The 36-return point lasted 58.18 simulated seconds. Its 36 measured incoming trajectories crossed the receive line over a 35.8 cm lateral span at speeds of 3.30–4.35 m/s. They included eight observed left, 22 middle and six right deliveries. This is a compact-distribution record. Later deliveries in the two games depended on how each arm hit its previous shot.
 
+[Watch both points at original speed with the carried return count](record-39-native.mp4) · [Video replay verification](record-39-film-proof.json)
+
 ## What repeated across complete games
 
 The controller keeps the original arm's internally accumulated command reference separate from the added joint movement. The original arm still senses actual joint angles and camera frames. On the previous 16 fresh starts this change raised the median. The same weights, dose and public trigger entered the following 24 fresh starts. The 24 initial release IDs are disjoint from the 92 earlier retained-arm starts. Each arm faced the same initial serve and reactive opponent seed on each comparison.
