@@ -85,6 +85,10 @@ Shutter opens on about 39% of its possible odd exposures. Compared with full den
 
 [Individual signed streak results and deadlines](results.json) · [Independent signed gained/lost openings](signed-opening-transfer.json)
 
+## Same lateral serve at real-time playback speed
+
+On 6725, the original arm touched its first incoming ball and faulted. With selective stereo the same motor policy earned 19 uninterrupted legal returns. The opponent answered all 19. This is the longest lateral example for selective stereo in this cohort. The two courts replay their actual signed commands from the same physical serve. The left image freezes once its point ends. Independent reissue reproduced the original events, placements and counts with zero penetrations in 16,341 clearance samples across both arms’ runs. [Watch the 32-second comparison](lateral-19-native.mp4) · [Signed physics replay](lateral-film.json)
+
 ## Physical coverage of the incoming shots
 
 On selective stereo the opponent physically delivered 144 replies after the opening exchanges. Actual bounce positions spanned 68.0 cm sideways and 56.3 cm in depth on the near half. The middle 80% of lateral bounce positions were −17.3 to +18.9 cm. Ball speed at the receive line ranged from 3.34 to 4.89 m/s. Of 33 replies crossing that line more than 15 cm left or right of center, the arm returned 28 legally. These are the replies induced by this arm on these starts. The figure shows the full near half so the narrower reach of this benchmark is visible. [Map of every physical reply](incoming-coverage.png) · [Distributions by role and width](incoming-coverage.json)
