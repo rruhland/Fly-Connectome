@@ -1,4 +1,5 @@
 """Replay the first strict repair and regression caused by optical arbitration."""
+from argparse import ArgumentParser
 from unittest.mock import patch
 
 from . import tt462_streak_witness as native
@@ -6,9 +7,9 @@ from . import tt554_optical_arbitration as pupil
 from .tt4_transfer_trial import _hash, _read, _write
 
 
-def run():
+def run(extension=False):
     game = pupil.game
-    grades = _read(pupil.ROOT/"results.json")
+    grades = _read(pupil.ROOT/("results-24.json" if extension else "results.json"))
     chosen = {}
     for panel, result in grades.items():
         for i, (points, _) in enumerate(result["paired"]):
@@ -40,9 +41,11 @@ def run():
                     raise ValueError("Official counted returns differ")
                 pair[role] = dict(source=str(path),sha256=_hash(path),returns=count,points=proof)
             output[kind] = dict(panel=panel,index=i,point=point_id,receive=receive,roles=pair)
-    _write(pupil.ROOT/"signed-comparison.json", output)
+    _write(pupil.ROOT/("signed-comparison-24.json" if extension else "signed-comparison.json"), output)
     print({k:(v["panel"],v["index"],v["receive"]) for k,v in output.items()})
 
 
 if __name__=="__main__":
-    run()
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--extension", action="store_true")
+    run(parser.parse_args().extension)

@@ -133,6 +133,8 @@ def rollout(core, part, parts, extension=False):
             game.match.verify_stream(game_data, plan, i)
             with patch.object(game, "Shutter", Arbitration):
                 while not game_data["complete"]:
+                    if game_data["points"] and game_data["points"][-1]["reason"] == "timeout":
+                        raise ValueError("An unresolved timeout cannot start a new point")
                     j = len(game_data["points"])
                     card, shot = game.match.serve(plan,i,j)
                     p = game.point("shutter",card,shot,j,game_data["returns"])
