@@ -1,0 +1,124 @@
+{
+  "fields": [
+    "lateral m/s",
+    "forward m/s",
+    "upward m/s",
+    "height m",
+    "contact-to-racket-origin distance m"
+  ],
+  "current": {
+    "legal": {
+      "offers": 225,
+      "with_measured_departure": 225,
+      "median": [
+        0.0446,
+        3.7293,
+        2.7855,
+        1.0912,
+        0.0336
+      ]
+    },
+    "own_half": {
+      "offers": 25,
+      "with_measured_departure": 25,
+      "median": [
+        0.4261,
+        2.8398,
+        2.1456,
+        1.0733,
+        0.0477
+      ]
+    },
+    "out": {
+      "offers": 2,
+      "with_measured_departure": 1,
+      "median": [
+        -1.142,
+        -1.4482,
+        3.8844,
+        1.0977,
+        0.0685
+      ]
+    },
+    "fixture_contact": {
+      "offers": 1,
+      "with_measured_departure": 1,
+      "median": [
+        -0.2813,
+        0.4492,
+        -2.9573,
+        1.0037,
+        0.0761
+      ]
+    },
+    "floor": {
+      "offers": 6,
+      "with_measured_departure": 5,
+      "median": [
+        1.46,
+        3.0597,
+        3.2158,
+        1.0493,
+        0.0379
+      ]
+    },
+    "long_past_endline": {
+      "offers": 6,
+      "with_measured_departure": 6,
+      "median": [
+        -0.3278,
+        5.1816,
+        3.213,
+        1.1284,
+        0.0495
+      ]
+    }
+  },
+  "mentor": {
+    "legal": {
+      "offers": 1210,
+      "with_measured_departure": 1210,
+      "median": [
+        -0.0118,
+        4.0088,
+        2.6942,
+        1.0929,
+        0.032
+      ]
+    },
+    "own_half": {
+      "offers": 8,
+      "with_measured_departure": 8,
+      "median": [
+        -0.1845,
+        3.597,
+        1.9442,
+        1.0394,
+        0.0758
+      ]
+    },
+    "fixture_contact": {
+      "offers": 1,
+      "with_measured_departure": 1,
+      "median": [
+        -1.218,
+        1.2717,
+        -2.9496,
+        0.9779,
+        0.0745
+      ]
+    },
+    "floor": {
+      "offers": 1,
+      "with_measured_departure": 1,
+      "median": [
+        -2.3305,
+        -1.9152,
+        -0.7687,
+        1.0116,
+        0.0744
+      ]
+    }
+  },
+  "note": "Each receipt is owned by its official opposing legal award. Shot-weighted medians, different induced trajectories; native diagnostics only. Mentor includes points ending at its time cap."
+}
