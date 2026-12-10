@@ -12,10 +12,9 @@ from .tt4_transfer_trial import _hash, _read, _write
 
 A = T.A
 ROOT = Path('artifacts/tt579_effect_servo')
-DESIGN = ROOT / 'design.json'
+DESIGN = ROOT / 'expanded-design.json'
 FIT = ROOT / 'effect-fit.json'
 REPORT = ROOT / 'leave-release-out.json'
-PARTIAL = ROOT / 'live-fit.json'
 REF = Path('artifacts/tt576_observed_effect/held-camera.json')
 EXPANDED = T.ROOT / 'expanded-protocol.json'
 PURE = tuple(range(1, 9))
@@ -32,8 +31,9 @@ MIN_GAIN = .09
 
 
 def design():
-    p = dict(schema='tt579-supported-continuous-optical-effect-feedback-v1',
+    p = dict(schema='tt579-supported-continuous-optical-effect-feedback-v2-expanded',
         source=str(EXPANDED), forbidden_tt573_holdout=[q['id'] for q in T.check()['held']],
+        commissioning=_hash(ROOT/'design.json'),
         effect='Estimate the signed change in current outward optical flight from actual pure-axis '
                'feedback laws, subtracting the exact physically paired zero law before fitting. '
                'Local bounded smooth kernel over current public ball/body context, quadratic feasible '
@@ -49,15 +49,19 @@ def design():
                'physically tested ray. Each actual control recomputes the correction from current ball, '
                'q and reference exactly as the original direct geometry. No trajectory, force, contact '
                'annotation, after-action motion or simulator rollout enters the player. Multiple ray '
-               'averaging is excluded by design; no independent dual-axis actuator claim.',
+               'averaging is excluded by design. The compound directions are held diagnostics only, '
+               'not selectable player rays after the commissioning compound forecast missed no-effect.',
         preserve='Physical zero-flight model and adjudicated paid score model separate from optical '
                  'response. Already likely to pay remains untouched. Require local coverage and positive '
                  'conservative estimated distance improvement on a measured paid optical neighborhood. '
+                 'The ordinary outcome-unconditioned cohort calibrates the default paid prior separately '
+                 'from the deliberately enriched difficult/paid training roots. '
                  'Effect RMS direction and authority diagnose identify, actual trial endpoint awards and '
                  'old paid protection assess usefulness. No reward fabricated for a continuous untried gain.',
         fixed=dict(ridge=RIDGE,stock_ridge=STOCK_RIDGE,risk_max=RISK_MAX,min_gain=MIN_GAIN,
                    pure=PURE,compound=COMPOUND,seed=SEED),
-        pins={str(p):_hash(p) for p in (Path(__file__),Path(T.__file__),T.PLAN,A.skill.MODEL,REF)})
+        pins={str(p):_hash(p) for p in (Path(__file__),Path(T.__file__),T.PLAN,A.skill.MODEL,
+                                      REF,EXPANDED)})
     p['fixed']['pure']=list(PURE);p['fixed']['compound']=list(COMPOUND)
     if DESIGN.exists():
         if _read(DESIGN)!=p:raise ValueError('The effect-learning design is already sealed')
@@ -234,20 +238,31 @@ def input_rows(kind):
     else:
         # Import only to locate already-settled practice files; never run workers here.
         from . import tt573_expanded_course as E
-        info=_read(EXPANDED)
+        info=E.check()
         cases=info['practice']
-        dest=E.path
-    rows=[]
+        dest=E.dest
+        past={q['card']['id'] for f in A.ROOT.glob('public-online-carried-??.json.gz')
+              for q in _read(f)['points']}
+        if past & {c[k] for c in cases for k in ('id','parent_id')}:
+            raise ValueError('Earlier optical scale and expanded practice share a physical launch')
+    rows=[];settled=[]
     for c in cases:
         if c['id'] in forbidden:
             raise ValueError('TT573 held release has entered fitting scope')
         f=[dest(c,k)for k in range(len(T.NAMES))]
+        if kind=='expanded' and (E.OUT/f"unreached-{c['index']:03}.json").exists():
+            settled.append(dict(id=c['id'],available=False,reason='no_reached_public_cue'))
+            continue
+        if not all(p.exists() for p in f):
+            continue
         q=compile_group(c,f,old,rails)
         if q is not None:
             rows.append(q)
+        settled.append(dict(id=c['id'],available=q is not None,
+                       reason='settled' if q is not None else 'no_scorable_paired_zero'))
     if len({a['id']for a in rows})!=len(rows):
         raise ValueError('Branches from one release cannot count as several training roots')
-    return rows,len(cases)
+    return rows,len(cases),settled
 
 
 class Regressor:
@@ -260,6 +275,10 @@ class Regressor:
         self.keep0=np.array([r['v']is not None for r in self.baseline])
         self.y0=np.array([r['v']if r['v']is not None else [0.,0.,0.]for r in self.baseline])
         self.pay=np.array([r['result']['legal']for r in self.baseline],float)
+        ordinary=np.array([r['source_group']=='ordinary' for r in rows])
+        all_prior=(sum(self.pay)+1.25)/(len(rows)+1.7)
+        normal_prior=(sum(self.pay[ordinary])+1.25)/(sum(ordinary)+1.7)
+        self.risk_shift=float(self.logit(normal_prior)-self.logit(all_prior))if sum(ordinary)>=6 else 0.
         coords=[];targets=[];owners=[]
         goals=[];goals_owner=[]
         for j,row in enumerate(rows):
@@ -299,6 +318,11 @@ class Regressor:
         w=np.exp(-.5*(d/rad)**2)*(d<=2.2*rad) if local else np.ones(len(d))
         return w,d
 
+    @staticmethod
+    def logit(p):
+        p=np.clip(p,.015,.985)
+        return np.log(p/(1.-p))
+
     def slope(self,w):
         a=w[self.I]*self.split
         wsum=a.sum()
@@ -328,7 +352,8 @@ class Regressor:
         goal=np.average(means,axis=0,weights=w[self.J])
         # Labels indicating stock competence come from actual zero-law receipts only,
         # never the set of handpicked better nonzero options.
-        risk=float((float(w@self.pay)+1.25)/(sum(w)+1.7))
+        posterior=(float(w@self.pay)+1.25)/(sum(w)+1.7)
+        risk=float(1./(1.+np.exp(-self.logit(posterior)-self.risk_shift)))
         eff=float(sum(w)**2/max(1.e-9,sum(w*w)))
         valid=bool(eff>=5 and min(d)<=1.65*self.radius)
         local_slope=self.slope(w) if local else self.flat
@@ -348,7 +373,7 @@ class Regressor:
         raw=action_features(u)@z['slope']
         a=z['base']-z['goal']
         candidates={}
-        for k in (*PURE,*COMPOUND):
+        for k in PURE:
             p=u[k]
             if np.linalg.norm(p)<.12:
                 continue
@@ -447,16 +472,16 @@ def evaluate(rows):
 
 def fit(kind):
     design()
-    rows,n=input_rows(kind)
+    rows,n,settled=input_rows(kind)
     if len(rows)<7:
         print('TT579 waiting for at least seven complete paired roots',len(rows),'/',n,flush=True)
         return
     result=evaluate(rows)
     source=T.PLAN if kind=='legacy' else EXPANDED
-    full=kind=='expanded' and len(rows)==n
+    full=kind=='expanded' and len(settled)==n
     header=dict(design=_hash(DESIGN),source_protocol=_hash(source),kind=kind,
                 complete_roots=len(rows),admitted_roots=n,final=full,
-                root_ids=[r['id'] for r in rows])
+                root_ids=[r['id'] for r in rows],finished_roots=len(settled),availability=settled)
     f=FIT if full else ROOT/(f'{kind}-partial.json')
     _write(f,dict(**header,fit_rows=rows))
     dest=REPORT if full else ROOT/(f'{kind}-diagnostic.json')
