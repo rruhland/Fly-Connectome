@@ -1,0 +1,13 @@
+TT535 train 1 5728 2 lateral paid_control [('learned', 1, 1, False)]
+TT535 train 3 10490 3 compact paid_control [('learned', 1, 1, False)]
+TT535 train 5 6362 1 lateral fault [('learned', 0, 0, False)]
+TT535 train 7 12083 0 lateral fault [('learned', 0, 0, False)]
+TT535 train 9 13630 2 lateral fault [('learned', 0, 0, False)]
+TT535 train 11 9806 2 lateral paid_control [('learned', 1, 1, False)]
+TT535 held 1 13617 2 compact paid_control [('zero', 1, 1, False), ('fixed', 1, 1, False), ('learned', 1, 1, False)]
+TT535 held 3 11774 2 lateral paid_control [('fixed', 1, 1, False), ('zero', 1, 1, False), ('learned', 1, 1, False)]
+TT535 held 5 5539 2 compact fault [('fixed', 0, 0, False), ('zero', 0, 0, False), ('learned', 0, 0, False)]
+TT535 held 7 13562 4 lateral fault [('fixed', 0, 0, False), ('zero', 0, 0, False), ('learned', 0, 0, False)]
+TT535 held 9 3153 4 lateral fault [('zero', 0, 0, False), ('fixed', 0, 0, False), ('learned', 0, 0, False)]
+TT535 held 11 12675 5 compact fault [('learned', 0, 0, False), ('fixed', 0, 0, False), ('zero', 0, 0, False)]
+TT535 elapsed 77.95612261099996
