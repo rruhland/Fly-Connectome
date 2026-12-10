@@ -70,3 +70,5 @@ python -m scripts.experimental.tt528_credit_report held
 python -m scripts.experimental.tt528_continuation_witness --core 2
 python -m pytest -q tests/test_tt528_next_receipt.py
 ```
+
+**Qualification boundary.** TT528's choice clock uses the announced far legal landing in addition to the naturally observed camera and encoder/arm state. Current and following settlements are also tracked from public point scoring. This is an interactive research scaffold. It is not evidence of a camera/body-only controller, even though no hidden simulator signals enter the near-side choice.
