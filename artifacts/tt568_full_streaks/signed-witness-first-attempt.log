@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/Fly-Connectome-m1b/scripts/experimental/tt568_full_streaks.py", line 224, in <module>
+    elif o.task=='reissue':reissue(o.core)
+                           ^^^^^^^^^^^^^^^
+  File "/workspace/Fly-Connectome-m1b/scripts/experimental/tt568_full_streaks.py", line 199, in reissue
+    witness100=next((r for r in pairs if r['roles']['paired']['max_unbroken']>=100),None)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/Fly-Connectome-m1b/scripts/experimental/tt568_full_streaks.py", line 199, in <genexpr>
+    witness100=next((r for r in pairs if r['roles']['paired']['max_unbroken']>=100),None)
+                                         ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+KeyError: 'max_unbroken'
