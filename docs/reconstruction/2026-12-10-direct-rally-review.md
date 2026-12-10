@@ -8,6 +8,8 @@ Across 116 distinct previously assigned full streaks, the retained direct arm re
 | Lateral | 58 | 50 | 16 | 2 | 0 | 0 | 3 |
 | Combined | 116 | 104 | 45 | 16 | 6 | 0 | 3 |
 
+Across those completed streaks there were 607 paid receives and 116 terminal playable misses, for an observed 84.0% return rate. As an illustration of the distance to median 30, a player with the same independent success probability on every ball would need to return about 97.7% of them for half of streaks to reach 30. Actual trajectories and shot difficulty are correlated, so the target is still measured on whole native streaks.
+
 The 39-return direct record belongs to a different controller. That controller produced 36 in one continuous point and added three after winning it. On the same 24 fresh starts its median was two, compared with 2.5 for the retained player. Of the 39-return run, using only its improved opening produced six returns. Using only its later correction produced one. A movement changes the incoming ball the player must deal with next. [Record and replay](../../artifacts/tt527_shadow_replication/README.md) · [Same-serve crossover](../../artifacts/tt530_role_crossover/README.md)
 
 ## What has carried into real games
