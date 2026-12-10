@@ -83,7 +83,7 @@ and one paid loss; it does not establish generalization. Serialized JSON trees
 match scikit-learn predictions within 1e-12. Fitting used scikit-learn 1.10.0;
 native control uses the explicit JSON readout.
 
-## Expanded course (preassigned; acquisition and frozen exam in progress)
+## Expanded course (complete)
 
 `expanded-protocol.json` seals **64 new distinct actual games and target
 releases**, excluding all nine held states and all earlier TT571 matched roots:
@@ -114,6 +114,87 @@ to natural end or disclosed native cap. Parent-approved ordinary stock controls
 run on idle cores 3/4 during practice; their outcomes never train a candidate.
 Point-end branchless online carry would be a separate future comparison.
 
+All 64 roots reached the public cue and all **832** actual branches completed
+and were scorable. Newly actual zero paid on 40 roots and missed 24; a new
+action can repair **15/24**, with a following payment on 14. In the 32 ordinary
+roots specifically, zero missed nine and a new action repairs six. This broad
+coverage includes both widths. Conversely **24/40** paid roots can be spoiled
+by at least one option. Thus actual negative labels matter; capability alone
+cannot license replacing a competent stroke. Every root has 13 distinct
+first-five-command sequences, and the median maximum achieved five-tick
+encoder difference is .0743 rad L2. These are actual movements, not duplicate
+nominal requests after clipping. `expanded-results.json` retains every sign,
+gain/loss and current tie with differing following outcome.
+
+Acquisition used 95,414 suffix controls, 16,852 original-prefix controls, and
+480 duplicate proof controls. It cost 1,160.016 CPU seconds including cameras,
+physics, feedback and serialization; summed worker wall was 1,209.159 seconds
+and the longest of the three concurrent workers took 428.164 seconds. The
+fixed final forest trained on all 962 actual labels from 74 roots (initial ten
+plus new 64). It used 11.817 CPU / 11.864 wall seconds. Cached public feature
+preprocessing is exactly equal to the first readout; JSON predictions agree
+with the fitted forest within 7.8e-16. No prior nine-held or exam data entered
+that fit. Final endpoint: `frozen-endpoints.json`, sealed before candidate play.
+
+## Autonomous full-game result (complete; do not promote)
+
+| Complete assigned streaks | TT553 | Trained choice |
+| --- | ---: | ---: |
+| Fresh 24: total returns | 84 | 108 |
+| Fresh median | 2 | 1 |
+| Fresh zero streaks | 6 | 7 |
+| Fresh streaks reaching five | 4 | 7 |
+| Fresh compact total / median | 26 / 2 | 80 / 2.5 |
+| Fresh lateral total / median | 58 / 1.5 | 28 / 1 |
+| Old 12: total returns | 161 | 64 |
+| Old median | 9 | 5.5 |
+| Old zero streaks | 0 | 1 |
+| Former 53 / 19 skills | 53 / 19 | 2 / 7 |
+
+All 24 fresh starts and all 12 old continuations finished naturally, with no
+native cap or replacement. Fresh pairs are 9 better, 7 worse, 8 tied. Old
+pairs are 4 better, 7 worse, 1 tied. A strict shared-incoming opening is newly
+paid on 3184 (0→2) and lost on 12719 (8→0). The best new actual point is 28
+powered returns on 9163, against stock two. Improved aggregate fresh count
+does not satisfy the goal when median, zeros and old skill regress.
+
+Twenty-three fresh first incoming packets match bit for bit. On 9959 the
+packet hash differs after the first changed actuator at clock 62: the largest
+numeric difference is 6.83e-12 in bounce spin (velocity <7.1e-13; position
+<1.5e-15). Original shot and card are exactly equal. This remains a separately
+reported 2→0 whole-stream regression and is excluded from the strict exact-
+incoming opening comparison. `incoming-rounding-audit.json` preserves that
+distinction; numeric proximity is not renamed bit equality.
+
+The 3184 gain, 28-return 9163 point, both opening losses, and 53→2 old loss
+were independently reissued using only recorded signed actions, including
+their original legitimate carry points. All referee/placement/stream counts
+match, with zero penetrations in 28,119 sampled CAD checks plus terminal
+checks. Those five proofs contain 3,517 controls and cost 35.825 CPU / 37.517
+wall seconds. These are outcome-selected validation witnesses, not new exams.
+
+The new stock controls used 107.962 worker CPU seconds; the 36 candidate
+streaks used 221.256. Point-only CPU averages are 9.54 ms/control for stock
+fresh and 10.02 ms/control for trained fresh; whole-loop work includes actual
+pixels, physics and joint output. Logged worker wall and full point costs are
+retained. Historical 12-old stock scores are reused verified baselines, not
+counted as newly acquired compute. The unqualified TT579 effect model is
+explicitly **not run**, rather than scored as zero: its final 64-root preflight
+ties zero policy and provides no observed improvement. There is no sign,
+threshold, forest or held-result sweep after this frozen assessment.
+
+This establishes a broader teachable direct motor family and real novel
+returns, but **fails as a reliable whole-game policy**. More actual matched
+practice did not by itself solve choosing changes that retain competent play.
+No new ordinary controller is enabled by this study.
+
+The measured stages total **1,824.786 CPU seconds** and **173,316 actual
+controls**, including paid original prefixes and duplicate/replay proofs. The
+initial small chooser fit and cheap reports were not independently timed;
+TT579 offline work and root-owned witnesses are separate. The unmeasured
+pieces are not represented as zero cost. `tt573_finalize` writes this scope
+and the explicit unassessed auxiliary status into `whole-results.json`.
+
 ## Reproduction
 
 Run from repository root with `PYTHONPATH=.:src`, `MUJOCO_GL=egl`,
@@ -128,6 +209,13 @@ Expanded acquisition uses `tt573_expanded_course seal/play --core C --part P
 --parts 3`. Three workers take parts 0, 1, 2 on cores 0, 1, 2.
 `tt573_fit_expanded` fits only when the declared acquisition is complete.
 `tt573_whole_games` owns the shared full-game evaluator and natural carry.
+Use `tt573_frozen_endpoints` to seal the final primary checkpoint and mark the
+auxiliary unqualified; this integration helper uses TT579's `FIT` interface
+while preserving the already-run stock evaluator bytes. The older unused
+`tt573_whole_games endpoints` helper predates that interface and is superseded.
+`tt573_whole_witness` performs the separate signed whole-game proofs.
+`tt573_expanded_report` checks all 95,414 aligned public/control suffix records;
+`tt573_finalize` rebuilds the complete fixed-course summary and measured costs.
 All modules are under `scripts/experimental/`. The machine-readable
 `first-stage-results.json` is the first-stage summary; it is not an expanded
 or full-game outcome.
