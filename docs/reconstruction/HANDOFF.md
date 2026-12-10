@@ -1,5 +1,9 @@
 # M1B research handoff
 
+## Next course for learning from an actual miss while preserving a paid stroke
+
+TT571 is the next active research course. Practice the exact direct joint feedback laws the pupil can issue. Start with the retained TT553 movement and the two TT568 alternatives. Use reached states from both the original pupil and the new movements' own resulting rallies. Compare them on the same actual incoming ball, then use a few genuinely reactive alternative futures on selected previously paid strokes to distinguish a reliable repair from a fortunate next delivery. Give previously good strokes enough training weight to expose the cost of changing them. Compare sequentially carried updates with a frozen start and a learner that resets its updates, then grade full streaks and older skills. A newly correct return in a held cut earns credit for the local skill. Promotion still depends on actual sustained games. Check the current job and sealed roster before starting another acquisition run.
+
 ## The movement repairs are real, but applying them throughout a streak loses earlier skill · 2026-12-10
 
 TT568 trained a direct correction on eight reached physical situations. An instructional controller kept the same coordinated movement while the actual joints were nudged in opposite directions. All 24 physical training branches earned a legal return and an opponent reply. In four separate received balls, the new direct readout rescued both net faults and retained both previous legal returns. The old arm took the following shot in this cut test. Independent command-only physics and CAD checks verified all eight stock/new receipts. The compact and lateral repairs increased upward departure speed from 1.77 to 2.58 and from 1.26 to 1.54 m/s respectively. [Actual flight paths](../../artifacts/tt568_fixed_lineage/repaired-departures.png) · [Independent signed witness](../../artifacts/tt568_fixed_lineage/held-signed-witness.md)
