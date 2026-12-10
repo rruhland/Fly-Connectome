@@ -1,5 +1,13 @@
 # M1B research handoff
 
+## Goal resumed, 2026-12-10
+
+The user resumed the thread goal. TT487 and TT503 remain the retained direct-joint policies. The recurring automation is a separate paused task. On TT503's combined 40 fresh streaks, 25 own-half faults left the blade at median 2.84 m/s forward and 2.15 m/s upward, versus 3.73 and 2.79 on 225 legal shots. Six long faults were faster in both components. These are achieved states for diagnosis, unavailable before action. The direct arm needs to condition its motor corrections on which error it is about to make.
+
+TT512 protected every one of 1,115 practiced commands and could represent either of two source repairs. A correction fitted to one produced zero useful commands on the other. TT514's larger weight on high-clearance *executed* teacher shots gave one 1-to-23 streak but reduced the median from five to three over 16 complete development streaks and opened two new immediate faults. Neither replaces the incumbent. [Exact protection and lack of transfer](../../artifacts/tt512_protected_correction/README.md) · [Flight, outcomes and complete comparisons](../../artifacts/tt514_flight_margin/README.md)
+
+Check current TT511, TT513 and TT515 jobs before allocating more. TT511 tests whether the arm can adjust the departure earlier with a physically useful, bounded movement. TT513 changes how the practice teacher chooses among comparably good actions so that a direct pupil can reproduce them. TT515 optimizes the breadth of the original direct fit from actual rallies. TT516 and TT517 are investigating whether many real, matched movement/outcome examples from older practice can teach reusable corrections.
+
 ## Paused at the user's request, 2026-12-04
 
 TT506–TT510 are closed and saved. No training or evaluation jobs remain. The thread goal and the recurring table-tennis automation are stopped. Wait for an explicit resume. TT487 and TT503 are the retained direct players.
