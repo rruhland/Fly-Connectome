@@ -1,0 +1,349 @@
+"""Physical central-to-ordinary practice with one genuinely online direct actor."""
+from argparse import ArgumentParser
+from collections import Counter
+from pathlib import Path
+from statistics import median
+from time import process_time
+from unittest.mock import patch
+
+import numpy as np
+
+from . import tt537_dense_streaks as S, tt537_streak_report as R
+from .tt4_transfer_trial import _hash,_read,_write
+from .tt19_view_full_game import digest_json
+from .tt_rally_credit import rally_outcomes
+
+ROOT=Path('artifacts/tt551_rally_curriculum')
+PLAN=ROOT/'protocol.json';GATE=ROOT/'commission.json';RESULT=ROOT/'results.json'
+SEED=5511209
+CENTER=np.array([0., -1.2875, 1.0655, 3.585])
+EASY=.16
+CURVE=(EASY, .55, 1.)
+ORD=S.C.plan.DRAW
+BASE=S.C.servo.phase.Player
+ROLES=('curriculum','ordinary')
+PRACTICE=12
+HELD=8
+LIMIT=.19
+NOISE=.115
+
+
+def law(c,leg,width):
+    request=ORD(c,leg)
+    return request if width==1. else tuple(CENTER+width*(np.asarray(request)-CENTER))
+
+
+def collect_used():
+    pool,raw=S.match.measured();_,_,seeds,deny,limits,_=pool.reference.candidate_pool()
+    g=S.C.NEAR.source.G;paths=set(g.manifests(before=551))
+    for z in ROOT.parent.glob('tt[345][0-9][0-9]_*'):
+        if z==ROOT:continue
+        for pattern in ('**/protocol.json','**/*plan.json','*allocation*.json','*starts.json'):
+            paths.update(z.glob(pattern))
+    def reserve(d):
+        if not isinstance(d,dict):return
+        R=d.get('continuation_ids',[])
+        # Historical universes with thousands of possible continuations are
+        # not frozen assignments. Actual played shots are registered below.
+        if isinstance(R,list) and len(R)<=256:
+            deny.update(i for i in R if isinstance(i,int))
+        for k in ('decks','development','fresh','practice','held','retention','allocation'):
+            v=d.get(k)
+            if isinstance(v,dict):
+                reserve(v)
+                if k=='decks':
+                    for x in v.values():reserve(x)
+    for f in sorted(paths):
+        d=_read(f);reserve(d)
+        for q in g.fresh.records(d):
+            i=q.get('id',q.get('release'))
+            if isinstance(i,int):deny.add(i)
+            seeds.update(q[k] for k in ('seed','reply_seed') if isinstance(q.get(k),int))
+    return pool,raw,seeds,deny,limits
+
+
+def seal():
+    parent=S.seal()
+    if PLAN.exists():
+        p=_read(PLAN)
+        if any(_hash(Path(k))!=v for k,v in p['pins'].items()):
+            raise ValueError('Changed registered curriculum, law or physical comparator')
+        return p
+    pool,raw,seeds,deny,limits=collect_used()
+    key=lambda shot:digest_json({k:v for k,v in shot.items() if k!='id'})
+    used={key(pool.rotate(raw[i])) for i in deny if i in raw}
+    rng=np.random.default_rng(SEED)
+    arrived=[]
+    # Prefer one preallocated residue but take a deterministic second band only if needed.
+    for residue in (9,11,8,10,6,7,1,2,3,4,12,13,14,15,0,5):
+        for j in rng.permutation(sorted(i for i in pool.eligible(raw,deny,limits) if i%16==residue)):
+            i=int(j);fp=key(pool.rotate(raw[i]))
+            if fp not in used:used.add(fp);arrived.append(i)
+            if len(arrived)>=PRACTICE+HELD:break
+        if len(arrived)>=PRACTICE+HELD:break
+    if len(arrived)!=PRACTICE+HELD:
+        raise ValueError('Insufficient unencountered measured release fingerprints')
+    def seed():
+        while (x:=int(rng.integers(1,2**30))) in seeds:pass
+        seeds.add(x);return x
+    def cards(ids):
+        return [dict(pool.card(i,'full',j,seed()),index=j,opening='random',profile='reach',
+                     exposure=('compact','lateral')[j%2],reply_seed=seed()) for j,i in enumerate(ids)]
+    sources=[Path(__file__),S.PLAN,Path(S.__file__),S.C.servo.phase.WEIGHTS,S.V.CAM_CHECKPOINT,
+             Path(S.C.NEAR.local.partner.__file__),S.M.G.FEEDS,*[S.dest(i,'stock') for i in range(6)]]
+    d=dict(schema='tt551-reactive-tt478-natural-play-central-widen',
+           pins={str(f):_hash(f) for f in sources},commission=[dict(index=i,card=c,
+            shot=parent['shots'][str(c['id'])]) for i,c in enumerate(parent['assessment'][:6])],
+           practice=cards(arrived[:PRACTICE]),held=cards(arrived[PRACTICE:]),
+           shots={str(i):pool.rotate(raw[i]) for i in arrived},schedule=list(CURVE),center=CENTER.tolist(),
+           gates=dict(easy='Six complete paired original TT503 native points. Contracted law must earn >=.5 more median '
+                     'returns and strictly higher capped-five average, without >=2 extra opening non-deliveries. '
+                     'If not, no 12-point contracted course, only short ordinary online lesson for novel update proof.',
+                     progression='Four chronological points at each fixed width .16, .55, 1.0; the ordinary control '
+                     'uses precisely the same draws/seeds and motor exploration budget, all at original width.'),
+           register='No retries, no expert, no chosen receive replay. Fit only actual independently perturbed '
+                    'earlier native points; official legal rewards dominate plus .40 for the next legal arm '
+                    'return after a genuine new powered opponent reply. All earlier outcomes kept. '
+                    'Freeze before final ordinary assessment with fresh seeds, both endpoints and unaltered entrance. '
+                    'Eight paired ordinary points, no continuation holdout used for fit. Report delivered volume and failures. '
+                    'Source shots and scheduled requests remain hidden to near controller.',
+           learner='At an early apparent arrival draw two independent continuous signed gains. They modulate the '
+                   'original current joint drive and measured proprioceptive tracking error through a smooth visual '
+                   'approach envelope. Ridge models use the entire chronological observed context/action/reward '
+                   'trajectory, including faults. Regularize to unchanged controller and use each actuator rail. '
+                   'No near planning, regress old stored commands, stroke library, branch, or backpropagation.')
+    ROOT.mkdir(exist_ok=True);_write(PLAN,d);return d
+
+
+def cue(x):
+    return np.array([1.,np.tanh(x[0]/.30),np.tanh((abs(x[4])-4.)/1.20),np.tanh(x[5]/2.8)])
+
+
+def feature(phi, z):
+    return np.r_[phi,(z[:,None]*phi[None,:]).ravel()/NOISE]
+
+
+class Readout:
+    def __init__(self, data=()):
+        self.records=list(data)
+        self.params=np.zeros(12)
+        if self.records:
+            X=np.asarray([feature(np.asarray(r['cue']),np.asarray(r['gain'])) for r in self.records])
+            y=np.asarray([r['objective'] for r in self.records])
+            self.params=np.linalg.solve(X.T@X+np.diag([2.]*4+[7.]*8),X.T@(y-.75))
+
+    def mean(self,phi):
+        return np.clip(.58*(self.params[4:].reshape(2,4)@phi),-.13,.13)
+
+
+def smooth(z):
+    u=min(1.,max(0.,z));return u*u*(3.-2.*u)
+
+
+class Learner:
+    def __init__(self,model,rng,practice):
+        self.actor=BASE('phased')
+        self.model=model;self.rng=rng;self.practice=practice
+        self.tick=0;self.rows=[];self.current=None;self.previous_q=None
+        self.waiting=False;self.paid=0
+
+    def credit(self, public_events):
+        for kind,side in public_events:
+            if kind=='legal_return':
+                if side==-1:self.waiting=True
+                elif self.waiting:
+                    self.paid+=1;self.current=None;self.waiting=False
+
+    def command(self,x,q,ref,stride,lo,hi):
+        u=self.actor.command(x,q,ref,stride,lo,hi)
+        prev=self.previous_q;self.previous_q=q.copy();t=self.tick;self.tick+=1
+        if x is None or x[4]>=-1.10:
+            if self.current is not None and x is not None and x[4]>.9:
+                self.current['closed']=True
+            return u
+        if self.current is None and -1.23<x[1]<.15:
+            f=cue(x);center=self.model.mean(f)
+            noise=self.rng.uniform(-NOISE,NOISE,2) if self.practice else np.zeros(2)
+            z=np.clip(center+noise,-LIMIT,LIMIT)
+            self.current=dict(t=t,slot=self.paid,cue=f.tolist(),center=center.tolist(),
+                              noise=noise.tolist(),gain=z.tolist(),applied=0,material=0,closed=False,
+                              packet=x.tolist())
+            self.rows.append(self.current)
+        a=self.current
+        if a is None or prev is None or a['closed']:
+            return u
+        w=smooth((.15-x[1])/.46)*smooth((x[1]+1.73)/.26)
+        if not w or not any(a['gain']):return u
+        # Both channels act on the original continuously recalculated command,
+        # not a stroke direction inferred from any external pose or ball target.
+        tracking=np.clip(u[:5]-(q[:5]-prev[:5])/stride[:5],-.8,.8)
+        v=u.copy();d=w*(a['gain'][0]*u[:5]+a['gain'][1]*tracking)
+        v[:5]=np.clip(u[:5]+d,np.maximum(-.8,(lo-ref)[:5]/stride[:5]),np.minimum(.8,(hi-ref)[:5]/stride[:5]))
+        a['applied']+=int(np.any(v!=u));a['material']+=int(np.max(abs(v-u))>.02)
+        return v
+
+
+def receipt_credit(point,choices):
+    P=point['placements']['delivered'];D=rally_outcomes(point['events'])
+    for r in choices:
+        i=r['slot'];t=r['t']/60.;r.update(objective=None,legal=None,powered=None,next_legal=None,disposition='no-delivery')
+        if i>=len(D):continue
+        d=P[i];hit=d['near_contact']
+        if d['far_contact']['time']>t+1.e-9 or hit and hit['time']<=t:
+            r['disposition']='not-causal-for-this-delivered-ball';continue
+        if D[i]['reward'] is None:
+            r['disposition']='unresolved';continue
+        legal,power=D[i]['legal'], D[i]['powered']
+        later=bool(power and i+1<len(D) and D[i+1]['legal'])
+        r.update(legal=legal,powered=power,next_legal=later,objective=float(legal)+.40*later,disposition='actual')
+    actual=[r['slot'] for r in choices if r['objective'] is not None]
+    if len(actual)!=len(set(actual)):
+        raise ValueError('Multiple stochastic choices matched one actual delivery')
+    return choices
+
+
+def play(c,stock,spread,model=None,rng=None,practice=False):
+    ct=lambda card,leg:law(card,leg,spread)
+    if model is None:
+        with patch.object(S.C.plan,'DRAW',ct):
+            q=S.point('stock',c,stock,0,0)
+        return q
+    # Only official side/time-independent public legal signal is used by
+    # the trained policy at play time, not any internal physics object.
+    actor=Learner(model,rng,practice)
+    a,_=S.M.WORLD[0];exchange=a.exchange
+    def published(*args,**kw):
+        before=len(a.events);ans=exchange(*args,**kw)
+        actor.credit([(e['kind'],e['side'])for e in a.events[before:] if e['kind']=='legal_return'])
+        return ans
+    with (patch.object(S.C.plan,'DRAW',ct),
+          patch.object(S.C.servo.phase,'Player',lambda *args:actor),
+          patch.object(a,'exchange',published)):
+        q=S.point('stock',c,stock,0,0)
+    q['experiences']=receipt_credit(q,actor.rows);q['frozen_coefficients']=model.params.tolist()
+    return q
+
+
+def file(stage,role,i):
+    return ROOT/f'{stage}-{role}-{i:02d}.json.gz'
+
+
+def summary(T):
+    g=[z['point'] for z in T]
+    paid=[len(z['counted_times']) for z in g]
+    outcomes=[r for z in g for r in rally_outcomes(z['events'])]
+    return dict(returns=paid,median=median(paid),legal=sum(paid),total_offers=sum(z['offers'] for z in g),
+                capped5=sum(min(5,n) for n in paid),powers=sum(r['powered'] for r in outcomes),
+                zeroes=paid.count(0),five=sum(n>=5 for n in paid),ten=sum(n>=10 for n in paid),
+                opening_no_feed=sum(not z['offers'] for z in g),best=max(paid),
+                endings=dict(Counter(z['reason'] for z in g)),cpu_s=sum(z['point_cpu_s'] for z in g))
+
+
+def commission(p):
+    A,B=[],[]
+    for c in p['commission']:
+        i=c['index'];f=file('commission','easy',i);source=S.dest(i,'stock');old=_read(source)
+        S.match.verify_stream(old,S.seal(),i)
+        x=old['points'][0]
+        if f.exists():
+            z=_read(f)
+            if z['protocol_sha256']!=_hash(PLAN):raise ValueError('Changed easy commissioning')
+        else:
+            y=play(c['card'],c['shot'],EASY)
+            z=dict(protocol_sha256=_hash(PLAN),point=y,old_sha256=_hash(source));_write(f,z)
+        A.append(dict(point=x));B.append(z)
+        print('TT551 commission',i,c['card']['id'],len(x['counted_times']),len(z['point']['counted_times']),flush=True)
+    a,b=summary(A),summary(B)
+    ok=b['median']>=a['median']+.5 and b['capped5']>a['capped5'] and b['opening_no_feed']<a['opening_no_feed']+2
+    _write(GATE,dict(protocol_sha256=_hash(PLAN),stock=a,easy=b,advance=ok))
+    print('TT551 easy',a,b,ok,flush=True)
+    return ok
+
+
+def verify(f):
+    d=_read(f)
+    if d['protocol_sha256']!=_hash(PLAN):raise ValueError('Different saved chronology')
+    return d
+
+
+def train(p,role,eligible):
+    D=[];data=[]
+    for j,c in enumerate(p['practice'][:PRACTICE if eligible else 6]):
+        spread=CURVE[j//4] if role=='curriculum' else 1.
+        model=Readout(data);f=file('practice',role,j)
+        if f.exists():
+            z=verify(f)
+            if model.params.tolist()!=z['point']['frozen_coefficients'] or z['spread']!=spread:
+                raise ValueError('Changed chronological online experience')
+        else:
+            rng=np.random.default_rng([SEED,17,j])
+            q=play(c,p['shots'][str(c['id'])],spread,model,rng,True)
+            z=dict(protocol_sha256=_hash(PLAN),point=q,spread=spread);_write(f,z)
+        D.append(z);data.extend(r for r in z['point']['experiences'] if r['objective'] is not None)
+        print('TT551 practice',role,j,c['id'],spread,len(z['point']['counted_times']),len(data),flush=True)
+    W=Readout(data)
+    _write(ROOT/f'endpoint-{role}.json',dict(protocol_sha256=_hash(PLAN),rows=data,coefficients=W.params.tolist()))
+    return W,D
+
+
+def assess(p,fit):
+    H={role:[] for role in fit}
+    for j,c in enumerate(p['held']):
+        roles=tuple(fit)
+        for role in roles[j%len(roles):]+roles[:j%len(roles)]:
+            f=file('held',role,j)
+            if f.exists():z=verify(f)
+            else:
+                x=play(c,p['shots'][str(c['id'])],1.,fit[role])
+                z=dict(protocol_sha256=_hash(PLAN),point=x);_write(f,z)
+            H[role].append(z)
+            print('TT551 ordinary held',j,c['id'],role,len(z['point']['counted_times']),flush=True)
+    return H
+
+
+def pair(a,b):
+    rows=[];matches=Counter()
+    for x,y in zip(a,b,strict=True):
+        P,Q=x['point'],y['point']
+        first=next((i for i,(u,v) in enumerate(zip(P['actions'],Q['actions'])) if u!=v),None)
+        end=float('inf') if first is None else first/60.+1.e-9
+        if [r for r in P['events'] if r['time']<=end]!=[r for r in Q['events'] if r['time']<=end]:
+            raise ValueError('Physics changed before direct action changed')
+        if [r for r in P['even'] if r['t']/60.<=end]!=[r for r in Q['even'] if r['t']/60.<=end]:
+            raise ValueError('Optical input differs before direct action changed')
+        d=dict(id=P['card']['id'],width=P['card']['exposure'],scores=[len(v['counted_times']) for v in (P,Q)],
+               first_different_issued=first,matched=[])
+        for i,(u,v) in enumerate(zip(P['placements']['delivered'],Q['placements']['delivered'])):
+            if not u['near_bounce'] or not v['near_bounce']:continue
+            h=S.V.T.origin.arrival(P['events'],u);g=S.V.T.origin.arrival(Q['events'],v)
+            if h!=g or P['actions'][:u['far_contact']['step']]!=Q['actions'][:v['far_contact']['step']]:continue
+            z=[u['near_landed'],v['near_landed']]
+            matches[(i==0,tuple(z))]+=1
+            d['matched'].append(dict(leg=i,legal=z,arrival=h))
+        rows.append(d)
+    dif=[x['scores'][1]-x['scores'][0] for x in rows]
+    return dict(gains=sum(v>0 for v in dif),losses=sum(v<0 for v in dif),ties=dif.count(0),
+                common_physical={f'{int(a)}:{int(t[0])}>{int(t[1])}':n for (a,t),n in matches.items()},rows=rows)
+
+
+def run(stage,core):
+    p=seal()
+    if stage=='seal':return
+    S.C.worker([core])
+    if stage=='commission':commission(p);return
+    e=_read(GATE)
+    if e['protocol_sha256']!=_hash(PLAN):raise ValueError('Need original easy commissioning')
+    approved=e['advance'];trained={'stock':None};course={}
+    for role in ROLES if approved else ['ordinary']:
+        learn,B=train(p,role,approved);trained[role]=learn;course[role]=summary(B)
+    H=assess(p,trained)
+    out=dict(protocol_sha256=_hash(PLAN),narrow_commission=e,course=course,
+        held={r:dict(all=summary(v),compact=summary(v[::2]),lateral=summary(v[1::2])) for r,v in H.items()},
+        paired={r:pair(H['stock'],v) for r,v in H.items() if r!='stock'})
+    if approved:out['direct_equal_budget']=pair(H['ordinary'],H['curriculum'])
+    _write(RESULT,out)
+
+
+if __name__=='__main__':
+    p=ArgumentParser(description=__doc__);p.add_argument('stage',choices=('seal','commission','course'))
+    p.add_argument('--core',type=int,default=4);a=p.parse_args();run(a.stage,a.core)
