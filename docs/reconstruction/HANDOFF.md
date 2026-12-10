@@ -1,5 +1,13 @@
 # M1B research handoff
 
+## Where the retained arm loses rallies, 2026-12-10
+
+Across three distinct complete-game cohorts, TT503 reached one return on 59/64 starts, five on 31/64, ten on 9/64 and thirty on 0/64. All nine ten-return streaks came from the compact opponent distribution. The 32 lateral starts had median three and best nine, versus median five and best 28 on 32 compact starts. The arm touched 59/64 of the final playable shots. Of the 64 terminal faults 39 bounced on the arm's own half. This is a width-conditioned scoring problem even when contact is achieved. These are retained checkpoints playing in simulation, without weight updates during these evaluations. [Three-cohort native recount](../../artifacts/tt519_fresh_replication/retained-consistency.json)
+
+TT516 finished. At the smaller positive inclination correction, seven previously missed exact arrivals paid and eight previously paid arrivals failed, across the 47 matched practice/held arrivals. On seven independently held ordinary arrivals, the arm saved one and lost one. The saved ball was returned by the opponent and the stock arm paid the next reply. A separate pre-contact risk model found seven of 14 short faults among its top 34/170 ordinary receives. Risk is observable but does not tell us which joint correction will help. No full-game starts were spent on these variants. [Signed paired continuations](../../artifacts/tt516_recurring_error/README.md) · [Both withheld trajectory changes](../../artifacts/tt516_recurring_error/held-flight-comparison.png) · [Public early-risk measurement](../../artifacts/tt520_short_fault_risk/README.md)
+
+TT521 isolates feedback through the arm's command reference. TT522 changes the speed along a joint motion the arm is actually making. Both require paired physical improvements and retention of paid controls before new full matches. Check their native runs before allocating further comparisons. The goal remains active.
+
 ## Direct motion correction after the fresh-game replication, 2026-12-10
 
 Keep TT503 and TT487. TT519 played all 24 preassigned fresh full streaks. TT503 earned 146 legal returns, median 4.5, two immediate faults and best 28. The reactive opponent physically answered 145/146. TT518, which had raised a prior 12-start median from 1.5 to four, scored 72, median one, four immediate faults and best 14 on this new cohort. It lost two exactly matched paid openings and repaired none. Signed native replay and clearance confirmed the 28-to-six loss and four-to-14 gain. The strongest previously verified direct point is still 29. [Fresh games and signed replay](../../artifacts/tt519_fresh_replication/README.md)
