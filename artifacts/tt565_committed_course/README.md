@@ -2,6 +2,14 @@
 
 TT562's sign 2+ made two big lateral gains on six original examples, with a loss and three ties. That does not establish a useful wider specialist. TT565 first replays the exact two direct experts on 24 independently assigned new starts. No TT562 outcomes become choice labels. If the alternate does not improve at least three courses and remain positive after removing its best capped result within at least one prespecified 12-start group, stop before opening the final test.
 
+## Result
+
+**The proposed alternate did not replicate. Keep TT553.** Across 24 newly assigned native pairs, exact 2+ dropped the median from 4 to 2.5 and total legal returns from 112 to 83. Compact returns fell 66→44 and lateral returns fell 46→39. The alternate won five pairs, lost nine and tied ten. Capping each full streak at eight still gave −4 returns per width, or −7 compact and −10 lateral after removing each width's best gain. There was no admitted expert or fitted selector. The last 24 and the older retention panel were not opened.
+
+All first playable balls and signed preparations matched. Both experts missed the same five openings, producing the same five zero-return streaks. There were 19 exact shared later decision opportunities. The two acquisition arms were forced to their respective expert at all 19 (79.2% of all starts), not selected by a fitted chooser. On 10623, a lateral case, 2+ repaired an exactly matched second ball and grew the score from 1 to 7. It lost an exactly matched second ball on another lateral start, 3424 (4→1), and likewise on compact 7773 (2→1). The far paddle physically answered 193 of 195 legal returns in the acquisition panel. The two unanswered legal shots retained full credit. These results reject reliable usefulness of 2+ as the candidate specialist in this sample. They do not establish that public visual history could or could not choose between two independently qualified skills.
+
+[Paired acquisition and preregistered stop](acquisition.json) · [Exact physical examples and uncapped legal counts](acquisition-audit.json)
+
 ## Shared action opportunity
 
 Both experts have the exact same camera history and issued commands until the first clock on which their present commands differ. At that clock the chooser uses stereo position and velocity, the optically calibrated encoder estimate of the current blade, and a short causal summary of visually observed incoming and outgoing lateral motion. The two genuine feedback maps are already available, so the state and both possible current motor commands are fully specified. There is one commitment for the rest of the naturally carried streak, not an expert switch on each tick. If no difference is encountered, the two controls are identical and supply no decision example. The selector does not read width tags, reward or contact clocks, release identities, future trajectories, or simulator body/ball coordinates.
