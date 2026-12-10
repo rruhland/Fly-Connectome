@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/Fly-Connectome-m1b/scripts/experimental/tt511_physical_course.py", line 249, in <module>
+    seal()if arg.mode=='seal'else run()
+                                  ^^^^^
+  File "/workspace/Fly-Connectome-m1b/scripts/experimental/tt511_physical_course.py", line 209, in run
+    begin=process_time();snap=prepare(case)
+                              ^^^^^^^^^^^^^
+  File "/workspace/Fly-Connectome-m1b/scripts/experimental/tt511_physical_course.py", line 110, in prepare
+    if not np.array_equal(u,np.asarray(original['actions'][t])):raise ValueError('Disabled TT503 command changed')
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Disabled TT503 command changed
