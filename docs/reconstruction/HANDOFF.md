@@ -1,5 +1,9 @@
 # M1B research handoff
 
+## Representative opponent and direct-arm baseline across 200 full streaks · 2026-12-10
+
+Across 200 distinct prospectively assigned releases with unchanged TT503, the actual reactive TT478 opponent answered **1,016 of 1,023** legal arm returns (99.32%, seven misses; whole-streak stratified 95% interval 98.76–99.80%). On compact assignments it answered 647/649, and on lateral assignments 369/374. All legal arm winners counted. Every opening fingerprint, prescribed shot draw, official near award, opponent reply and won-point carry was rechecked. The arm itself paid 83.65% of playable opportunities, reached ten in 31/200 streaks, and had 29 immediate faults. Its median was three, with a compact median of four and lateral median of three. None of these **reference** streaks reached 30. The separate direct-policy record of 39 stands. [Physical opponent and whole-streak ledger](../../artifacts/tt530_role_crossover/opponent-followup.json)
+
 ## Easier practice produced a transferable opening save · 2026-12-10
 
 On eight new ordinary points, the arm trained on a widening course earned 27 legal returns, versus 19 after the same number of ordinary practice points. Their medians were three and 1.5. The unchanged entrance arm still earned 43, median 3.5. The curriculum kept all seven previously legal openings and returned the eighth, but shortened the two longest prior continuations. Native replay confirmed the saved opening on 10889. The ball separated from the blade at 4.11 m/s forward versus 3.81 m/s before, with less than 1 mm difference in where the blade was struck. The training and evaluation actor used camera and body inputs. Official scoring was attached after each point. [Curriculum, split by width, and replay](../../artifacts/tt551_rally_curriculum/README.md)
