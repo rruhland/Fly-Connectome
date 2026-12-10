@@ -36,3 +36,37 @@ TT517 is the independently joined comparison pool for action consequences. It ha
 The next fit will use the dense archive for a source-balanced current joint motor prior and the actual paired outcomes to separate candidate movement lessons from paid retention. Any chart must select using causal current/onset observation, then emit only the current signed joint output from actual input, not a sequence or a teacher target. The useful-output holdout is whole release first, then actual independent retained and fresh games. Unless the new body commands solve physically distinct receipts, genuinely new on-policy current-body intervention data are required before scaling adaptation.
 
 [Exact census, source files and hashes](archive-census.json). Recompute with `PYTHONPATH=.:src python -m scripts.experimental.tt577_archive`. No replay or near simulator is initialized in this step.
+
+## Source-balanced current feedback, with a contextual chart rather than a mean
+
+The physical model uses 2,029 distinct paid stroke histories and 34,817 signed-label rows in its actual public operating band. The 42 separately positive intervention histories form their own weighted source, while the dense ordinary cases teach current attainable motion without endorsing a change to TT553. First balance among source types, then among original release groups and strokes within each source, never treating a point with 250 returns as 250 independent prior trajectories.
+
+Four learned readouts model whole-receive coordination. After subtracting a shared current-command model, cluster the physically issued residual programs using their contemporaneous joint motion across three observed ball-depth bands. This is an offline description of a complete action; no residual sequence runs at inference. A small closed-form contextual classifier selects one chart from early public camera/body feedback. The chart then has its own learned current optical/body-to-joint map, and responds to current q, measured backward encoder change and servo lag. No teacher reference, actual contact time, prior hidden mode, future trajectory or scorer reaches the deployed action. Before the first relevant camera cue, on lack of support or visibility, and during outward recovery, use literal TT553. The equal-capacity pooled control uses the same physically verified labels, scaling, support logic and signed action rails. Neither learner updates during this experiment.
+
+Both learn with fixed features and weighted ridge, not backpropagation. On four whole-start holdouts, the chart lost to the pooled map in current signed-command error in all five source types. The results classify what a body actually did, not whether replaying such a command on a different body would score.
+
+| Held actual source | Final-eight-clock joint RMS pooled | Final-eight-clock joint RMS chart |
+|---|---:|---:|
+| TT476 mentor | .346 | .355 |
+| TT555 ordinary | .309 | .318 |
+| TT488 independent roll-in | .264 | .275 |
+| TT480 real assisted | .338 | .345 |
+| Better matched physical interventions | .334 | .346 |
+
+At the last eight clocks on the matched intervention data, the exact recorded base command was .337 RMS from the newly earned coach labels. Both predictions aligned positively with the signed physical correction on all 42 held histories, which does not mean their magnitude suffices or they outperform that prior command in a rally. [Whole-release diagnostics and fit identity](release-held-issued.json)
+
+## Complete physical play decides
+
+| Fixed candidate | Eight genuinely fresh streaks, legal / median | Fresh playable opening faults | Four stronger prior streaks, legal / median | Prior playable opening faults |
+|---|---:|---:|---:|---:|
+| Unchanged TT553 | 23 / 1 | 2 | 117 / 27.5 | 0 |
+| Same-data pooled motor | 13 / 1.5 | 2 | 30 / 8 | 0 |
+| Coordinated chart | 24 / 1.5 | 2 | 9 / 2 | 1 |
+
+Every legal return in this test was actually answered by TT478. New chart scores were 0/0/5/2/8/1/1/7 compared with 1/0/9/5/6/1/0/1 for TT553 and 0/0/2/2/5/1/1/2 for pooled. The chart beat pooled on three fresh streaks and never lost to it, despite worse observational imitation. It repaired one exactly matched fresh failed opening and lost one previously paid opening. None of this compensates for the older paid regressions. The old original scores 53/19/36/9 became 2/2/5/0 for chart and 11/1/13/5 for pooled. Old baselines reuse the verified earlier legitimate plays, with every actual carry release excluded from this fit. [Complete physical games and comparisons](full-games.json)
+
+The native archive confirms that on all 12 assigned starts the earliest changed command followed the same issued control and referee prefix and the same actually arrived ball. Both learned actors recorded exactly the same camera/body packet at this decision. On old release 4032 at clock 73, support from 11 other beneficial practice groups versus eight tied or nonhelpful groups approved the change. The first chart command changed by .198 normalized on one joint. The original paid, while chart sent the ball more sideways (v_x +.282→−.724 m/s) and with less forward carry (v_y 3.27→2.50 m/s). Pooled paid that very same opening. On old 3719, approval at clock 62 drew on 21 positive and 17 nonbeneficial groups. The chart paid the exact first ball while lowering upward departure 2.98→2.41 m/s and changing later physical feeds. It did not lose an identical 53rd ball. On fresh 3589 at clock 68 both learned motors genuinely rescued the common opening, sending the ball forward rather than the original strongly sideways motion. On fresh 9794 the same support mechanism approved a change that reduced the already legal upward departure 2.09→.64 m/s for chart (and .39 for pooled). [Shared reached cues, signed changes and actual departures](shared-first-receive.json)
+
+**Decision. Keep TT553.** The archive can give a deployable feedback law actual new authority and coherent selection can beat a mean even with worse imitation error. It did not give either law reliable evidence that it should replace a specific strong existing stroke. In these held bodies, broad neighbor support licensed 12 of 13 old optical windows of the chart and 32 of 34 of the pooled arm. Actual physical action coverage and good contemporaneous departure support are needed, not another chart hyperparameter or more copies of long successful teacher sequences.
+
+Run `python -m scripts.experimental.tt577_joint_atlas fit`, then `python -m scripts.experimental.tt577_atlas_games seal`, `play --core CPU --part K --parts 2`, `report`, and `python -m scripts.experimental.tt577_shared_cue_audit`. The last step only reads signed physical archives. The current experiment does not train on any of these new games, promote either candidate, or open another cohort.
