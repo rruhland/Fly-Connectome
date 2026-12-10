@@ -1,5 +1,9 @@
 # M1B research handoff
 
+## Faster stereo corrected a missed bounce on the direct arm · 2026-12-10
+
+On eight paired historical native points, a second independently phased 30 Hz stereo filter increased total legal returns from nine to 23 with the frozen direct controller. The opponent answered all 23. Three points lengthened and five tied. Median rose from 0.5 to three and zero-return points fell from four to three. The lateral opening on 9899 went from a touched fault to six answered legal returns, independently verified by signed-action replay and clearance. On separate fixed-action tapes, 12 incoming clocks immediately after table contact showed mean position error falling from 30.3 to 1.2 mm and velocity error from 3.55 to 0.28 m/s. Full-loop compute rose from 12.8 to 21.5 ms per control, over the 16.67 ms real-time budget. TT537 follows on prospective full streaks and TT538 investigates learning the missing observation from past camera frames. The 39-return record and retained policy stand. [Native point outcomes and physical replay](../../artifacts/tt536_interleaved_vision/README.md) · [Representative bounce](../../artifacts/tt536_interleaved_vision/bounce-camera-timing.png)
+
 ## Camera-only online-policy transfer, opening retention and the next motor experiment · 2026-12-10
 
 The direct record remains 39 (36 in one point and three after winning it). TT530 separated the opening and later corrections on that same serve. The four native scores were one (original), six (opening only), one (later only) and 39 (both). On 24 preassigned new starts, preserving the opening and applying the correction later protected all opening commands but dropped median 2.5 to two and total 98 to 81. The two later controllers must handle balls caused by their own preceding returns. [Crossover and exact replay](../../artifacts/tt530_role_crossover/README.md)

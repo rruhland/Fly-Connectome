@@ -22,6 +22,8 @@ Both methods supplied a valid input at all 165 tested odd approaches. The new mo
 
 The strongest optical effect is avoiding stale pre-bounce propagation while the independently timed odd exposure already **sees** the real bounce. Better state estimates alone cannot guarantee a match to the frozen motor field. That is why the separate native points determine whether the change is useful.
 
+On the post-bounce clock closest to the median original position error, the native ball rose at 2.19 m/s. Stock estimated a descent of 2.77 m/s. The extra exposure estimated a rise of 2.11 m/s. This comparison reuses identical arm commands on serve 7047. [View the bounce at both camera rates](bounce-camera-timing.png)
+
 ## Native direct pilot
 
 | Old assigned start | Width | Stock → interleaved legal returns |
