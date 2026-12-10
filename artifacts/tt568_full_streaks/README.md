@@ -1,0 +1,13 @@
+# TT568 autonomous follow-up — Can the proved local feedback survive ordinary full rallies?
+
+The preceding received-state experiment's fixed teacher family paid on all 24 actual signed/zero branches, with 22 actual next returns. The paired direct change then paid all four independent reached target balls, including two genuine old faults, and paid three following returns. The unchanged arm paid two targets and two next returns. The equal-data absolute head paid three targets and two following returns. This observed skill justifies testing exactly those two matrices on entire fresh games. [Preceding physical and fitted evidence](../tt568_fixed_lineage/README.md)
+
+## Frozen actors and roster
+
+All 24 genuinely new measured releases are sealed before play, 12 compact and 12 lateral, with a separate measured continuation reserve. Each sees the actual physical TT478 opponent under the same public history 30 Hz ROI sensor and original 60 Hz signed-control timing. The three entrants are unchanged TT553, the absolute comparison and the paired-response candidate. The full old-history comparison separately tests TT553 and paired on 12 previously paid complete streaks, six per width. It includes the independent historical 53 and the longest available old lateral, and excludes fit or reached-test source releases. Their original TT553 action, event and placement sequences must reproduce exactly.
+
+There is **no weight refit**. At the original public phase-zero incoming cue, the same window that enabled the reached-state tests, the controller arms the unchanged learned residual formula for the current received motion. Visible outward motion disarms it. It can arm on the opening of a fresh serve and on later receives. It has no known root, intervention pulse, native contact input, release ID, reward-triggered handoff, teacher or saved trajectory to execute. The nominal rate and all physical rails are unchanged TT553. Point scoring, legal winner handling, unplayed offers and natural win carry retain the standard court adjudication. Outcome differences after different returned paths are not counted as matched later balls.
+
+## Reproduce
+
+Use the usual native environment with `PYTHONPATH=.:src`, EGL and one thread per process. `python -m scripts.experimental.tt568_full_streaks seal` verifies the frozen sources, then `play --core CPU --part N --parts 3` runs each of the three separate shards in `N=0..2`. `report` checks and stores the ordered scores for all arms. `reissue` is independent action-only native playback of the first exact powered gain, or the strongest eligible uninterrupted fresh point if no exact rescue, using the published signed controls and full physical CAD clearance.
