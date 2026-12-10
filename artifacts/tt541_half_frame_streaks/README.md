@@ -47,3 +47,33 @@ taskset -c 3 python -m scripts.experimental.tt541_half_frame_streaks play --core
 python -m scripts.experimental.tt541_half_frame_report
 python -m pytest -q tests/test_tt541_half_frame_streaks.py tests/test_tt538_learned_half_frame.py tests/test_tt537_dense_streaks.py
 ```
+
+## Independent native verification
+
+The signed controls alone reproduced compact 2965's 1→13 and lateral 15781's 22→7, including exact scored events, placements and active opponent behavior. No camera or near policy ran in these reissues. On 2965 the second arrival was exactly the same and both arms touched it. Only the learned condition returned it legally and received a powered reply. On 15781 the original first five matched arrivals all paid under both conditions. The first altered command was clock 437 and the large later loss was not an immediate opening failure. The four signed replays had zero penetrations in 36,256 monitored native substeps and checked their terminal configurations. The closest sampled clearance was 15.61 mm. [Independent signed receipts](signed-witness.json)
+
+## Retention on the same older points as TT542
+
+The fresh panel met the registered condition to test all 24 originally paid TT489/TT503 starts. The forecaster remained frozen. The real-image shutter comparison is an independent result furnished by TT542 on the exact same original tapes, not an additional TT541 training mode.
+
+| Retained cohort | Original stock | Learned half-frame | Actual-image shutter |
+| --- | ---: | ---: | ---: |
+| Actual legal returns / offered balls | 118 / 142 | 103 / 127 | 101 / 125 |
+| Powered answers | 117 | 102 | 100 |
+| Median streak | 4 | 4 | 2.5 |
+| Paid first playable arrival | 24/24 | 23/24 | 21/24 |
+| Zero-return streaks | 0 | 1 | 3 |
+| At least five | 9 | 9 | 7 |
+| Compact returns | 71 | 57 | 79 |
+| Lateral returns | 47 | 46 | 22 |
+
+All 24 first playable flights were exactly matched across the three roles. They included assignments whose first service did not provide a playable feed. All roles kept the three actual no-feed points and recorded one won legal return after a failed far answer. The learned model had 10 paired gains, seven losses, and seven ties. It rescued three later matched balls but lost the exact formerly paid first playable ball 5049 at an actual touch. It protected far more old lateral play than the shutter but did not retain the old total or its stronger compact tail. These older outcomes and the mixed fresh width result argue against general promotion despite the narrow, real successes.
+
+The retained learned role incurred no odd renders and 4.38 μs mean model CPU per control. Old stock files do not have per-control timing or RGB hashes, so no like-for-like timing comparison is claimed there. The shared TT542 native baseline sentinel reproduced its actual signed actions, events, placements and legal clock. [Retained learned results](retention/results.json) · [Exact three-role first-playable ledger](retention/same-roster-comparison.json) · [TT542 shutter result](../tt542_shutter_retention/results.json)
+
+```bash
+taskset -c 3 python -m scripts.experimental.tt541_half_frame_retention play --core 3
+python -m scripts.experimental.tt541_half_frame_retention report
+python -m scripts.experimental.tt541_half_frame_retention_compare
+taskset -c 3 python -m scripts.experimental.tt541_half_frame_witness --core 3
+```
