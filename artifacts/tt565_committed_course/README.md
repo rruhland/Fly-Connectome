@@ -1,0 +1,15 @@
+# TT565 — Can public camera cues select the better later-rally motor map?
+
+TT562's sign 2+ made two big lateral gains on six original examples, with a loss and three ties. That does not establish a useful wider specialist. TT565 first replays the exact two direct experts on 24 independently assigned new starts. No TT562 outcomes become choice labels. If the alternate does not improve at least three courses and remain positive after removing its best capped result within at least one prespecified 12-start group, stop before opening the final test.
+
+## Shared action opportunity
+
+Both experts have the exact same camera history and issued commands until the first clock on which their present commands differ. At that clock the chooser uses stereo position and velocity, the optically calibrated encoder estimate of the current blade, and a short causal summary of visually observed incoming and outgoing lateral motion. The two genuine feedback maps are already available, so the state and both possible current motor commands are fully specified. There is one commitment for the rest of the naturally carried streak, not an expert switch on each tick. If no difference is encountered, the two controls are identical and supply no decision example. The selector does not read width tags, reward or contact clocks, release identities, future trajectories, or simulator body/ball coordinates.
+
+One fixed small ridge predicts the signed difference of actual complete legal totals, capped separately at eight. Ties are zero. The original TT553 is the default unless the learned expected difference is greater than .20. Both forced experts use the same actual camera and action-opportunity code in acquisition; their hidden proposal is not actuated when TT553 is chosen. A pair is eligible only when the observed camera history, encoders, command reference, two proposed commands and already executed signed prefix all match at the decision. Each later ball belongs to its own actual motor history.
+
+The final 24 and separate continuation deck are sealed before acquisition. If admitted, the frozen chooser and both frozen experts will physically play them. Every chosen streak must reproduce the full action, placement and referee tape of its corresponding factual expert. The constant expert reference is chosen from capped acquisition scores, never from final outcomes. Twelve old already paid TT553 continuations check actual retention separately. This is simulator-paired acquisition, not continuous learning during the final games.
+
+## Reproduce
+
+Use the project simulation Python environment, EGL, and one CPU thread per process. `python -m scripts.experimental.tt565_committed_course seal` verifies source pins and the reserved roster. Run `proof` for the two earlier complete TT562 native witnesses. Run `play --stage train --core CPU --part N --parts 2` for each of the two separate parts, then `acquire`. Only an admitted alternate can use `play` and `assess` on `final` and `old`. The saved full-streak files are checked and never replaced on resume.
