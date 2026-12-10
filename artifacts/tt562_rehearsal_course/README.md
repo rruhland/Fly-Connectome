@@ -2,6 +2,28 @@
 
 This is a comparison with the stronger frozen TT553 direct policy. TT557's actual score updates improved play against an exploratory reset, but hurt 11 of 12 old paid continuations even without exploration. Here old-skill retention must be demonstrated in actual play, not by keeping the coefficients or emitted commands within a small output-space distance. The trial optimizes neither a mentor action nor a one-step predicted return.
 
+## Result
+
+**No child advanced.** All eight proposed feedback maps materially changed real play. Several raised the new practice median or gave the wider opponent more returnable balls, but every such map lost established play on at least one width. Keep TT553. The separate repeat, validation and final decks were deliberately left unopened.
+
+| Signed map | New compact, 4 | New lateral, 4 | Old compact, 2 | Old lateral, 2 | New overall median |
+|---|---:|---:|---:|---:|---:|
+| Unchanged TT553 | 35 | 8 | 12 | 6 | 4.5 |
+| 0+, informed | 40 | 11 | 15 | 3 | 5.5 |
+| 0− | 16 | 13 | 10 | 5 | 4 |
+| 1+ | 36 | 13 | 13 | 5 | 6 |
+| 1− | 36 | 7 | 6 | 7 | 4 |
+| 2+ | 27 | 17 | 6 | 15 | 3 |
+| 2− | 22 | 6 | 9 | 6 | 2.5 |
+| 3+ | 36 | 12 | 6 | 3 | 6 |
+| 3− | 34 | 12 | 30 | 5 | 3.5 |
+
+Counts are all uncapped legal returns. The nearest trade was 1+, which raised the median from 4.5 to 6 on all eight new practice starts combined, and kept the sum and median of the four old points combined. It still reduced the old lateral median from 3 to 2.5. The informed 0+ preserved the combined old total only by trading old lateral points for compact ones. Its new release 6706 went 7→19, while old lateral 3056 went 5→2. Both arms paid and drew answers to the first and second exactly matched balls in each case. These are later changes in the sequences they induced, not evidence that one arm missed the same third delivery. The opposite compact/lateral trade in 2+ improved old 3056 from 5 to 14 but reduced old compact 12800 from 10 to 4.
+
+All 96 variant runs had the same first playable ball and signed arm preparation as TT553. No previously paid opening was lost. Each map materially changed at least one physical motor control on 11 of 12 starts. Beyond the opening, exact later comparisons contained six gained and six lost legal returns across the eight signs. On the four old rehearsal starts no later exact match changed the current legality, so the old regressions were in the subsequent paths through play, not proven erasure of the exact same available shot. The unchanged physical opponent answered 542 of 543 legal learner returns across 108 complete streaks. No-feed and the single legal unanswered winner are preserved under the ordinary win-carry rubric. The longest uninterrupted point was 19. The measured points used 626.10 CPU seconds for 1064.61 simulated seconds, excluding parity commissioning. These are training results, not qualification of a new entrant or a fresh performance estimate.
+
+[Complete uncapped paired grade](search-results.json) · [Exact first and later physical matches](search-audit.json)
+
 ## Motor and acquisition
 
 Keep exact TT553 commands through the first publicly observed incoming/outgoing cycle. Initial outgoing service alone cannot unlock the addition. After that, one 12-coefficient matrix changes the present command during later observed incoming flight. The four inputs are a bias, actual stereo ball-to-blade lateral and vertical gaps, and relative closing speed. The blade center is estimated only from encoders via the previously optically calibrated TT395 map. Three joint-space axes come from attained useful motor changes. The residual tapers at the ends of the incoming optical band and uses the original joint rails. It has no stored stroke, proposed future joint targets, native contact input, official score input, or simulator planner at play.
@@ -21,4 +43,4 @@ The capped-at-eight score is used only for choosing a policy that improves commo
 
 ## Reproduce and resume
 
-Use the common simulation Python environment with one BLAS and renderer thread per process. `python -m scripts.experimental.tt562_rehearsal_course seal` verifies the locked allocations. `parity --core 3` verifies the two archived engineering points if needed. Run `play --stage search --part N --parts 4 --core CPU` with unique part/core ownership through `N=0..3`, then `review --stage search`. Apply the same `play` and `review` commands to `repeat`, `validation`, and, only for a qualified endpoint, `final`. The recorder verifies and resumes atomically saved native points without reopening completed games. Do not start a second process for an active part.
+Use the common simulation Python environment with one BLAS and renderer thread per process. `python -m scripts.experimental.tt562_rehearsal_course seal` verifies the locked allocations. `parity --core 3` verifies the two archived engineering points if needed. Run `play --stage search --part N --parts 4 --core CPU` with unique part/core ownership through `N=0..3`, then `review --stage search` and `python -m scripts.experimental.tt562_search_audit`. The recorder verifies and resumes atomically saved native points without reopening completed games. Do not start a second process for an active part. The later stages are implemented only for physically qualified endpoints and do not open under the recorded result.
