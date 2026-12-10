@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/Fly-Connectome-m1b/scripts/experimental/tt572_report.py", line 60, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/Fly-Connectome-m1b/scripts/experimental/tt572_report.py", line 32, in main
+    controls+=len(z['actions']);photos+=z['roi_counts']['scheduled_stereo']+z['roi_counts']['reacquired_full'];cpu+=z['point_cpu_s'];executions+=1
+                                                                            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+KeyError: 'reacquired_full'
