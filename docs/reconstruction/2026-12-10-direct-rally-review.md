@@ -24,3 +24,16 @@ The 39-return direct record belongs to a different controller. That controller p
 - **Protecting the opening leaves the rest of the rally exposed.** A camera-only correction preserved all 64 paired openings over three panels. In its prospective 24 it scored 87 against the original's 103, median 2.5 against three. The same intervention made one streak 3→19 and another 16→1. [Native positive and negative replays](../../artifacts/tt534_camera_selector/README.md)
 
 The next investment is in getting the right visual input to the actor at the time it moves, and using that signal to learn the motor response after a bad landing. Judge each by real full streaks, separately on lateral and compact arrivals. Keep the current motor checkpoint available for retention. The most informative training improvement would be an earlier legal save that also increases the chance of paying the opponent's ensuing reply across independent starts.
+
+## What happened when we changed vision
+
+The motor weights were identical across all four fresh roles. Each role played the same 24 assigned starts against the reactive TT478. The lower-cost forecaster learned its apparent bounce surface and velocity change from ten observed rebounds, with no additional camera frames at run time. The selective camera took additional real stereo exposures on the visually observed approach. [Fresh camera comparison](../../artifacts/tt537_dense_streaks/README.md) · [Learned rebound comparison](../../artifacts/tt541_half_frame_streaks/README.md)
+
+| Observation available to the direct arm | Fresh median | Fresh zeroes | Total | Longest | Median on 24 older starts | Older zeroes |
+|---|---:|---:|---:|---:|---:|---:|
+| Original outside stereo, 30 Hz | 1 | 4 | 109 | 22 | 4 | 0 |
+| Learned missing half-frame, 30 Hz | 2.5 | 3 | 109 | 14 | 4 | 1 |
+| Actual stereo every control, 60 Hz | 3 | 2 | 106 | 14 | — | — |
+| Actual extra stereo on visually detected approaches | 4 | 4 | 144 | 37 | 2.5 | 3 |
+
+The strongest fresh camera result also produced the largest retention loss. On the older panel, three previously legal lateral openings all became touched shots landing on the arm's own half. The learned 30 Hz estimate produced three true same-ball rescues on the fresh panel, two on the second return. Its fresh lateral total fell, and it lost one formerly legal opening on the older panel. A stronger model needs to use the new observations while preserving the movements that already land reliably. [Earlier skill check](../../artifacts/tt542_shutter_retention/README.md) · [Cheaper model's prior cohort](../../artifacts/tt541_half_frame_streaks/retention/results.json) · [Watch the lateral 0→19 comparison](../../artifacts/tt537_dense_streaks/lateral-19-native.mp4)
