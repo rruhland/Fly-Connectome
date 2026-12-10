@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/Fly-Connectome-m1b/scripts/experimental/tt539_dense_benchmark.py", line 169, in <module>
+    elif args.stage=='native':native()
+                              ^^^^^^^^
+  File "/workspace/Fly-Connectome-m1b/scripts/experimental/tt539_dense_benchmark.py", line 160, in native
+    for i,mode in enumerate(p['order']):run_point(p,controller,mode,i)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/Fly-Connectome-m1b/scripts/experimental/tt539_dense_benchmark.py", line 116, in run_point
+    _write(ROOT/f'{repeat:02d}-{mode}.json.gz',row)
+  File "/workspace/Fly-Connectome-m1b/scripts/experimental/tt4_transfer_trial.py", line 34, in _write
+    body = json.dumps(data, separators=(',', ':'), allow_nan=False).encode() + b'\n'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type bool is not JSON serializable
