@@ -1,5 +1,15 @@
 # M1B research handoff
 
+## Direct motion correction after the fresh-game replication, 2026-12-10
+
+Keep TT503 and TT487. TT519 played all 24 preassigned fresh full streaks. TT503 earned 146 legal returns, median 4.5, two immediate faults and best 28. The reactive opponent physically answered 145/146. TT518, which had raised a prior 12-start median from 1.5 to four, scored 72, median one, four immediate faults and best 14 on this new cohort. It lost two exactly matched paid openings and repaired none. Signed native replay and clearance confirmed the 28-to-six loss and four-to-14 gain. The strongest previously verified direct point is still 29. [Fresh games and signed replay](../../artifacts/tt519_fresh_replication/README.md)
+
+TT513 made a planning teacher's issued actions easier to imitate and conserved its 30 powered practice returns. Its pupil still fell from 59 to 34 legal returns on ten fresh starts. TT515 selected a narrower fit by actual practice score, raised the practice median from two to four, then fell behind on both repeat panels. Stop spending independent cohorts on indiscriminately changing the full feedback field. [Executed teaching comparison](../../artifacts/tt513_consistent_teacher/README.md) · [Bandwidth training and replication](../../artifacts/tt515_physical_bandwidth/README.md)
+
+TT517 combined 730 factual same-ball motor contrasts from seven studies. In 724 pairs, more commands differed before contact after the first separating command. An initial command alone does not identify the treatment that produced the eventual outcome. Future practice should record the intended correction, dose, duration and the policy used after release. First-command predictors missed the independent TT503 transfer criterion. [Corpus, uncertainty and transfer tests](../../artifacts/tt517_physical_contrasts/README.md)
+
+The main constructive route now is a direct, bounded correction issued earlier in the approach. The first TT511 commissioning physically repaired two of four selected touched misses and kept both paid controls under the positive settings. TT516 tests transfer on broader, actually reached TT503 shots, recurring mistake families and separate paid controls, with ordinary joint feedback resuming after the correction. Assess repair and spoilage at the natural frequency of faults. Keep the exact paired branch evidence distinct from autonomous progress on a full streak. TT520 independently grades whether public signals can identify a short fault on a different roster. Check in-progress jobs before repeating any work.
+
 ## Goal resumed, 2026-12-10
 
 The user resumed the thread goal. TT487 and TT503 remain the retained direct-joint policies. The recurring automation is a separate paused task. On TT503's combined 40 fresh streaks, 25 own-half faults left the blade at median 2.84 m/s forward and 2.15 m/s upward, versus 3.73 and 2.79 on 225 legal shots. Six long faults were faster in both components. These are achieved states for diagnosis, unavailable before action. The direct arm needs to condition its motor corrections on which error it is about to make.
