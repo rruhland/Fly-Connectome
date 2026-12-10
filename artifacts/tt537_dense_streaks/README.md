@@ -84,3 +84,7 @@ Shutter opens on about 39% of its possible odd exposures. Compared with full den
 **Decision.** Real, better-timed imagery warrants treating the shutter as a promising experimental input for further direct motor practice, while preserving stock and recording prior paid actions. It is not a deployment-ready or uniformly stronger arm. Full dense's smaller zero-return count is useful evidence, as is shutter's extra later depth. Keep both adverse exact translations and their costs as regression controls when deciding whether new motor learning is warranted. Do not tune the shutter on this exam.
 
 [Individual signed streak results and deadlines](results.json) · [Independent signed gained/lost openings](signed-opening-transfer.json)
+
+## Physical coverage of the incoming shots
+
+On selective stereo the opponent physically delivered 144 replies after the opening exchanges. Actual bounce positions spanned 68.0 cm sideways and 56.3 cm in depth on the near half. The middle 80% of lateral bounce positions were −17.3 to +18.9 cm. Ball speed at the receive line ranged from 3.34 to 4.89 m/s. Of 33 replies crossing that line more than 15 cm left or right of center, the arm returned 28 legally. These are the replies induced by this arm on these starts. The figure shows the full near half so the narrower reach of this benchmark is visible. [Map of every physical reply](incoming-coverage.png) · [Distributions by role and width](incoming-coverage.json)

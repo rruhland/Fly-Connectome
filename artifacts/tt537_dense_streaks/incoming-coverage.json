@@ -1,0 +1,580 @@
+{
+  "sources": {
+    "streak-00-stock.json.gz": "dd6317f0746569f8d2ecf39d7226f879f61bb5e0bca21f163b463e3d0b4a5111",
+    "streak-01-stock.json.gz": "5e9ac6d195f3298a3677c5175bad2377eca6c9d47c12c5b55f6651e54895f130",
+    "streak-02-stock.json.gz": "5bdcaf8dc45f73fe3a8d08a970b3c830a9200004176ceea4aa449d0c5daacb48",
+    "streak-03-stock.json.gz": "d8c59b5ed5b5b96c3b2cede35965c2f5272d8eada0472af94bbeee94b62621d3",
+    "streak-04-stock.json.gz": "77078c5854365f99e993e11af72eee9241602f8b7af4c0f9aecaec1897fc5769",
+    "streak-05-stock.json.gz": "cae4d8036d609b8d462a52e2b797c325ece8ff60de4d2ede130ab349c0f44ec3",
+    "streak-06-stock.json.gz": "9ffd32849ca9eb1a6320ba6e5e8d6280c63c62e0a73ff034e6d11772c5cfaf0d",
+    "streak-07-stock.json.gz": "37b4a00b9e80a9c886540fd015bef0f767482bc72d84f958f913e9a0970c5534",
+    "streak-08-stock.json.gz": "82dc8fe6e644c39d3866ac751a853f524d48856faa0e98acb2f94441b06ca822",
+    "streak-09-stock.json.gz": "f44d1bdc4f2b8078caefc6f118e18bb300227b9493da9ebfdb6ba4860d0a1d39",
+    "streak-10-stock.json.gz": "59096e324d4be0ac4c113b2a78a19c059cd3e408bf8098fcf3f1bb61f5850b63",
+    "streak-11-stock.json.gz": "7898f0e56bb965bb0a23b80e7a2500a444b2940f0743051c792635afa4429930",
+    "streak-12-stock.json.gz": "5420f8bbeb9d289405b070b9086bbb3ae6f75891f8ec64605a0ded224922e899",
+    "streak-13-stock.json.gz": "a051e5ab045e71256a7a9ad7aab3ebad36f1a8a5991508b342afcf5bdb8e5f98",
+    "streak-14-stock.json.gz": "671895e3d56779b629d13c3d41b898c8192ec6ceafa284cb20c1a80118ffcb36",
+    "streak-15-stock.json.gz": "05c465d795f47ca4a206279b66ad644afd12270baf470834174f960110ddff5f",
+    "streak-16-stock.json.gz": "6ab4673ec5c401c2150cc7234c2877b95ce092cd2af45a2809aab4063f5d8735",
+    "streak-17-stock.json.gz": "e24ec4e859b212fd22d750f5736e4dec7570f552cb858be485b55d9b9887c55b",
+    "streak-18-stock.json.gz": "3fa5c89d1025c83da7b5c77f68f2fb5a19987b9bbe15b553b2e3bbc083ccacd7",
+    "streak-19-stock.json.gz": "0bac76f010bfa1df0d4fc54753d75afa538b5a853b44f1c46fb2dd157200c557",
+    "streak-20-stock.json.gz": "bda5630829eac0d51514283cd298692ec9684d8f6e196eb5d44b9572fbc3c0fa",
+    "streak-21-stock.json.gz": "5d1a63290a76f7a1d299bc1fae4fa8a82ca38ddb4006a21ad9489293f1413be0",
+    "streak-22-stock.json.gz": "002b381f9fd4956a582e84ccb99b61c9bebd46c39a3d07f5ea959bc8fe40a7de",
+    "streak-23-stock.json.gz": "d185f06eef3415f30021ae9f3389b0707970486e9578577e898177cd88bf8960",
+    "streak-00-dense.json.gz": "94be40ba12d648f66bf414dd2fc4c7297d52d9567740c8e23a13ee03f8b71235",
+    "streak-01-dense.json.gz": "76c58125f4c7d8088e8560b5eafc69b3538ef69d0c8c660e39a31c80e5f34b1e",
+    "streak-02-dense.json.gz": "b2cc831c69bfcb0fa40d3b5186d00bcd29bc4f5baecdfc622154a27e10e893aa",
+    "streak-03-dense.json.gz": "e5a3cef57ffff013afb0e2f8c10ffde51e5e75f72507d3432987df9a056384b4",
+    "streak-04-dense.json.gz": "00a43e366c8d8b4d33d5af38bd1b27bb9151d526f26dd8b0b969992dc89aedac",
+    "streak-05-dense.json.gz": "f15fa174b9cc1bcd5c8bab991c1d59fd3e566d0295d9c77cc6a2bd3fa62815f5",
+    "streak-06-dense.json.gz": "a9fb22f9c023618949edf6f0c28949cb321b3ad0502ea2bf6358f2d048f1a685",
+    "streak-07-dense.json.gz": "2fd4e259f562b3f419035b624eb6a01134ead3a778013436ac4526d7352e7fe6",
+    "streak-08-dense.json.gz": "bc8600a7b27c5c3c4ced1e34c29c2767edad597bd98ca463ac079934936000c9",
+    "streak-09-dense.json.gz": "99ac19892f1984baad830ce118ed74e16d4d75c402cdc0af3539147eacb0e767",
+    "streak-10-dense.json.gz": "6ca7e3820762546af51a3b87127cdd773529b0d3e48182ffeb2655d31111f007",
+    "streak-11-dense.json.gz": "21107f66be6c8ab73a6c1b66f6294c81ebbe1cfc9dae28fb34abcb30a6e55d0a",
+    "streak-12-dense.json.gz": "b00dddcb9a5f55647b0ada526ae464201a9b0b52c8a6820b8c10c08c0038f183",
+    "streak-13-dense.json.gz": "9ea3b3428b2e93d40010e58431700129949afc1ce805cbdbbaa7652965d49681",
+    "streak-14-dense.json.gz": "962c111467088f420f06dda370e80028be81f518ca5ef8177abf6cb48a29f394",
+    "streak-15-dense.json.gz": "45f70739206d4206b5b5c5acfc55f992ddcfa4a41c44f69e5d5fbed2af11fcc5",
+    "streak-16-dense.json.gz": "9a54bb1030519b01bab679a66c44864795e7682a15cc8a6d6340d09e1610f9cc",
+    "streak-17-dense.json.gz": "a04bd6d904bca6ceb7f13a2fd7176a1f1d7ed0facc4bd0eb13ee43e6a471ba0f",
+    "streak-18-dense.json.gz": "91ae4f36c3bb6d96f725ead6856eef40e025c9f79642f85400d5a0fdf83564a7",
+    "streak-19-dense.json.gz": "2ec6984dc0199689a7f81b79bf29fdb9d453837b50a73ed3d8b64e62b5f28f08",
+    "streak-20-dense.json.gz": "16477d5a506fd30ad649ff2a4589a4252b4693f4d41e35ab5784efb0df3923d7",
+    "streak-21-dense.json.gz": "ee17fef7fac400337c2a03e79d7eb03f4961e807f3ec4d1e92e0a2ded6e639f1",
+    "streak-22-dense.json.gz": "7692028f34c850a0455d71db2aed8e47528f8aaf87e7222a1e1331e886f18320",
+    "streak-23-dense.json.gz": "9e713a81aaf956ddf665d177ca0bdaaf6959982db6d25edbb1a1fb5b00050483",
+    "streak-00-shutter.json.gz": "f0014e29e31a0d9f543ea12424dc07a59ac8f09e581cf37bc4882fb2a46485e1",
+    "streak-01-shutter.json.gz": "3e9d74b8008a48fd5bde9011c34b579ac5fd7013c618f7d44096c9a25f03e8a4",
+    "streak-02-shutter.json.gz": "45fbce42222c20bdfce46704510bd4d42ab44b252ad35a2eb2d1fa88a31d709f",
+    "streak-03-shutter.json.gz": "78b6d9855ea12e715483e96ce4c9ec94ed2858b2c471efb164298ca3fad63763",
+    "streak-04-shutter.json.gz": "bf69e6f1fc38662bc6b219665224d4ce71cd5d3751fbd7f60b0e82114bff0081",
+    "streak-05-shutter.json.gz": "7a5d4c276a46625658d4c199165f9528338d4dc2a8925857d84db973fe26e2b3",
+    "streak-06-shutter.json.gz": "f0520cd3d2fd47a627abbd4678c26bdb07e1ccf190151749ea76f7f6f75a89b6",
+    "streak-07-shutter.json.gz": "32a40cfe2c9fef06b29d2549701203bd678866c9883173f87a0776b3a08c3bdf",
+    "streak-08-shutter.json.gz": "1be815f1df58c9ae409838dfed9cd577bf94054d0cbb094650b021cf4b82b5a5",
+    "streak-09-shutter.json.gz": "13db9bfe595c901308510b010bf59ff7b4f2603f85b44e423094b5ad916f0c97",
+    "streak-10-shutter.json.gz": "f7fed815e119a3fa3eb344b43a7223408ae388bf58b9a973cc34c35110bbe084",
+    "streak-11-shutter.json.gz": "cc0d73d244fc1af218b86ddbd5e6f2bb9d265a36ebecdea436a18725a9567d7f",
+    "streak-12-shutter.json.gz": "df6edf07ecfba4ded3a8c5c95800ff452c9c29f8f2a9b9fdc49be6684767a555",
+    "streak-13-shutter.json.gz": "a8c9c5b5d9760039bd2dd5d58e307d4d5e5a1219f5599178c9f07dd53920e80e",
+    "streak-14-shutter.json.gz": "9d0177f809270167ba8dc01ac648a792fa37891a4794477eed36ff2a7407a702",
+    "streak-15-shutter.json.gz": "bc0fde5950d90ab6e65d210f0a02598466b40324a36ced2b314b30f0e9990bfb",
+    "streak-16-shutter.json.gz": "37ff22a2bb2446fb72947e61c67817612ede9e902f71d8dc3aec2d1f80ae049e",
+    "streak-17-shutter.json.gz": "7395b96d753828af85ce08339fc0866a9f4466ca8172b1dd09c587badc2909ac",
+    "streak-18-shutter.json.gz": "bd9bc63c4f2c6e6f23c73b1217387efb44e19534b7118256651947dbddc0610e",
+    "streak-19-shutter.json.gz": "6b9a348ae547e9e985400ab4b183fa767d0563a8fc9ae2da6f1b24653e031c45",
+    "streak-20-shutter.json.gz": "621aab78ac045113b43038bdb48c866bf1e4e2a9cda38cd11323371bf0e6fb77",
+    "streak-21-shutter.json.gz": "65d864471665c43e43c2dc5c68cb0bb914e1f0cf6811009ce574609492099d3c",
+    "streak-22-shutter.json.gz": "c0f6be162bbbaa9766b0681efe494257d86b527cc20918061fc521d511f5f83a",
+    "streak-23-shutter.json.gz": "56ef3140231aadeeec2e3e34deec76e99520e8afdd0b61282011f2dc01511c20"
+  },
+  "roles": {
+    "stock": {
+      "all": {
+        "deliveries": 109,
+        "legal_arm_returns": 89,
+        "lateral_receive_line_bins": {
+          "x_below_minus_15_cm": {
+            "delivered": 19,
+            "legal_arm_returns": 18
+          },
+          "x_within_15_cm": {
+            "delivered": 74,
+            "legal_arm_returns": 59
+          },
+          "x_above_plus_15_cm": {
+            "delivered": 16,
+            "legal_arm_returns": 12
+          }
+        },
+        "receive_line_observed": 109,
+        "lateral_bounce_m": {
+          "min": -0.5503820276164574,
+          "p10": -0.2022525338552832,
+          "median": -0.007117323570390353,
+          "p90": 0.15377306771422253,
+          "max": 0.4014502161176492
+        },
+        "longitudinal_bounce_m": {
+          "min": -0.9198099523050192,
+          "p10": -0.7124672384703675,
+          "median": -0.5685757595637062,
+          "p90": -0.413121554597919,
+          "max": -0.29568339487297396
+        },
+        "lateral_at_receive_line_m": {
+          "min": -0.35226922514047015,
+          "p10": -0.2268037656049255,
+          "median": 0.018063727558008443,
+          "p90": 0.18676656556546786,
+          "max": 0.2849322293459741
+        },
+        "ball_speed_at_receive_line_mps": {
+          "min": 2.8721269642873994,
+          "p10": 3.463660015829604,
+          "median": 3.853505333157142,
+          "p90": 4.444210928565707,
+          "max": 5.078308293455652
+        },
+        "absolute_change_in_lateral_bounce_m": {
+          "min": 0.00034279012120050356,
+          "p10": 0.033928983802988456,
+          "median": 0.16757406280647746,
+          "p90": 0.420143475939314,
+          "max": 0.8059654947056452
+        },
+        "n_successive_lateral_steps": 109
+      },
+      "compact": {
+        "deliveries": 50,
+        "legal_arm_returns": 39,
+        "lateral_receive_line_bins": {
+          "x_below_minus_15_cm": {
+            "delivered": 1,
+            "legal_arm_returns": 1
+          },
+          "x_within_15_cm": {
+            "delivered": 47,
+            "legal_arm_returns": 36
+          },
+          "x_above_plus_15_cm": {
+            "delivered": 2,
+            "legal_arm_returns": 2
+          }
+        },
+        "receive_line_observed": 50,
+        "lateral_bounce_m": {
+          "min": -0.22900120868867213,
+          "p10": -0.1394695679672568,
+          "median": 0.002408041927648613,
+          "p90": 0.12931630959909,
+          "max": 0.24426843240345522
+        },
+        "longitudinal_bounce_m": {
+          "min": -0.9198099523050192,
+          "p10": -0.7123377398213596,
+          "median": -0.5977345384970586,
+          "p90": -0.41398001238874294,
+          "max": -0.3728315833220375
+        },
+        "lateral_at_receive_line_m": {
+          "min": -0.1563875033965866,
+          "p10": -0.10928448425092288,
+          "median": 0.022032053831795212,
+          "p90": 0.11994227397948153,
+          "max": 0.17291893778142003
+        },
+        "ball_speed_at_receive_line_mps": {
+          "min": 2.8721269642873994,
+          "p10": 3.4784955320689095,
+          "median": 3.824317532622778,
+          "p90": 4.08962205343153,
+          "max": 4.845584086602244
+        },
+        "absolute_change_in_lateral_bounce_m": {
+          "min": 0.005022224187775488,
+          "p10": 0.0333726423389573,
+          "median": 0.12745817023345818,
+          "p90": 0.2694351697621292,
+          "max": 0.3033329110179474
+        },
+        "n_successive_lateral_steps": 50
+      },
+      "lateral": {
+        "deliveries": 59,
+        "legal_arm_returns": 50,
+        "lateral_receive_line_bins": {
+          "x_below_minus_15_cm": {
+            "delivered": 18,
+            "legal_arm_returns": 17
+          },
+          "x_within_15_cm": {
+            "delivered": 27,
+            "legal_arm_returns": 23
+          },
+          "x_above_plus_15_cm": {
+            "delivered": 14,
+            "legal_arm_returns": 10
+          }
+        },
+        "receive_line_observed": 59,
+        "lateral_bounce_m": {
+          "min": -0.5503820276164574,
+          "p10": -0.28125216427812716,
+          "median": -0.0488678441311366,
+          "p90": 0.1920201750394646,
+          "max": 0.4014502161176492
+        },
+        "longitudinal_bounce_m": {
+          "min": -0.8973811723558575,
+          "p10": -0.7188900707688807,
+          "median": -0.5347386883057856,
+          "p90": -0.41260656848553434,
+          "max": -0.29568339487297396
+        },
+        "lateral_at_receive_line_m": {
+          "min": -0.35226922514047015,
+          "p10": -0.28445508467543706,
+          "median": -0.003160668527381531,
+          "p90": 0.21063353127962536,
+          "max": 0.2849322293459741
+        },
+        "ball_speed_at_receive_line_mps": {
+          "min": 3.37601651343415,
+          "p10": 3.4581325376942145,
+          "median": 3.9082102782818215,
+          "p90": 4.449800939884732,
+          "max": 5.078308293455652
+        },
+        "absolute_change_in_lateral_bounce_m": {
+          "min": 0.00034279012120050356,
+          "p10": 0.03435807315219172,
+          "median": 0.21966045166426867,
+          "p90": 0.5167715434887726,
+          "max": 0.8059654947056452
+        },
+        "n_successive_lateral_steps": 59
+      }
+    },
+    "dense": {
+      "all": {
+        "deliveries": 106,
+        "legal_arm_returns": 84,
+        "lateral_receive_line_bins": {
+          "x_below_minus_15_cm": {
+            "delivered": 15,
+            "legal_arm_returns": 10
+          },
+          "x_within_15_cm": {
+            "delivered": 81,
+            "legal_arm_returns": 68
+          },
+          "x_above_plus_15_cm": {
+            "delivered": 10,
+            "legal_arm_returns": 6
+          }
+        },
+        "receive_line_observed": 106,
+        "lateral_bounce_m": {
+          "min": -0.41023596939922674,
+          "p10": -0.153843450393562,
+          "median": -0.0021042165792262285,
+          "p90": 0.16960113917316944,
+          "max": 0.26977172628611823
+        },
+        "longitudinal_bounce_m": {
+          "min": -1.0225441488174367,
+          "p10": -0.7442448456122106,
+          "median": -0.5820677262307794,
+          "p90": -0.42641925588632534,
+          "max": -0.31722617306388345
+        },
+        "lateral_at_receive_line_m": {
+          "min": -0.2800543834626595,
+          "p10": -0.17608472937443603,
+          "median": -0.01090684657505693,
+          "p90": 0.14469412353081734,
+          "max": 0.29802083421216596
+        },
+        "ball_speed_at_receive_line_mps": {
+          "min": 2.68405918397811,
+          "p10": 3.544486328038876,
+          "median": 3.8828751902387513,
+          "p90": 4.404352917630754,
+          "max": 4.86088486869712
+        },
+        "absolute_change_in_lateral_bounce_m": {
+          "min": 0.0028481389851522376,
+          "p10": 0.01800220765264162,
+          "median": 0.11822692816741645,
+          "p90": 0.28023208650492637,
+          "max": 0.5087882472896142
+        },
+        "n_successive_lateral_steps": 106
+      },
+      "compact": {
+        "deliveries": 66,
+        "legal_arm_returns": 54,
+        "lateral_receive_line_bins": {
+          "x_below_minus_15_cm": {
+            "delivered": 2,
+            "legal_arm_returns": 2
+          },
+          "x_within_15_cm": {
+            "delivered": 62,
+            "legal_arm_returns": 51
+          },
+          "x_above_plus_15_cm": {
+            "delivered": 2,
+            "legal_arm_returns": 1
+          }
+        },
+        "receive_line_observed": 66,
+        "lateral_bounce_m": {
+          "min": -0.21393589052891115,
+          "p10": -0.09320359115689285,
+          "median": 2.4614387369360172e-05,
+          "p90": 0.10718268301980356,
+          "max": 0.2394751389238143
+        },
+        "longitudinal_bounce_m": {
+          "min": -1.0225441488174367,
+          "p10": -0.7570115474242587,
+          "median": -0.5914558790851561,
+          "p90": -0.4444121140726405,
+          "max": -0.35559876573500865
+        },
+        "lateral_at_receive_line_m": {
+          "min": -0.1699606796260852,
+          "p10": -0.11711333871091231,
+          "median": -0.004926413998106826,
+          "p90": 0.1208158142523923,
+          "max": 0.17461252958923368
+        },
+        "ball_speed_at_receive_line_mps": {
+          "min": 2.969675320450682,
+          "p10": 3.544486328038876,
+          "median": 3.85195684201325,
+          "p90": 4.223766540793914,
+          "max": 4.808965358895765
+        },
+        "absolute_change_in_lateral_bounce_m": {
+          "min": 0.0028481389851522376,
+          "p10": 0.02123361070465688,
+          "median": 0.11247652554819873,
+          "p90": 0.23300279482665343,
+          "max": 0.3707790910870544
+        },
+        "n_successive_lateral_steps": 66
+      },
+      "lateral": {
+        "deliveries": 40,
+        "legal_arm_returns": 30,
+        "lateral_receive_line_bins": {
+          "x_below_minus_15_cm": {
+            "delivered": 13,
+            "legal_arm_returns": 8
+          },
+          "x_within_15_cm": {
+            "delivered": 19,
+            "legal_arm_returns": 17
+          },
+          "x_above_plus_15_cm": {
+            "delivered": 8,
+            "legal_arm_returns": 5
+          }
+        },
+        "receive_line_observed": 40,
+        "lateral_bounce_m": {
+          "min": -0.41023596939922674,
+          "p10": -0.2295889184517818,
+          "median": -0.022297657064155513,
+          "p90": 0.20374520341110686,
+          "max": 0.26977172628611823
+        },
+        "longitudinal_bounce_m": {
+          "min": -0.8075047638117552,
+          "p10": -0.7047089395092897,
+          "median": -0.5369773374365927,
+          "p90": -0.410765978148725,
+          "max": -0.31722617306388345
+        },
+        "lateral_at_receive_line_m": {
+          "min": -0.2800543834626595,
+          "p10": -0.2528387130578256,
+          "median": -0.06574223275872124,
+          "p90": 0.24760189540730101,
+          "max": 0.29802083421216596
+        },
+        "ball_speed_at_receive_line_mps": {
+          "min": 2.68405918397811,
+          "p10": 3.562484599994254,
+          "median": 3.94039146842956,
+          "p90": 4.423620550378538,
+          "max": 4.86088486869712
+        },
+        "absolute_change_in_lateral_bounce_m": {
+          "min": 0.005012784693298137,
+          "p10": 0.01643294111814175,
+          "median": 0.128881048081891,
+          "p90": 0.3502290662455055,
+          "max": 0.5087882472896142
+        },
+        "n_successive_lateral_steps": 40
+      }
+    },
+    "shutter": {
+      "all": {
+        "deliveries": 144,
+        "legal_arm_returns": 124,
+        "lateral_receive_line_bins": {
+          "x_below_minus_15_cm": {
+            "delivered": 14,
+            "legal_arm_returns": 13
+          },
+          "x_within_15_cm": {
+            "delivered": 111,
+            "legal_arm_returns": 96
+          },
+          "x_above_plus_15_cm": {
+            "delivered": 19,
+            "legal_arm_returns": 15
+          }
+        },
+        "receive_line_observed": 144,
+        "lateral_bounce_m": {
+          "min": -0.36795253791379023,
+          "p10": -0.1733127823614279,
+          "median": -0.021594251410003852,
+          "p90": 0.18871526354280801,
+          "max": 0.3123866656072397
+        },
+        "longitudinal_bounce_m": {
+          "min": -0.9149328967345,
+          "p10": -0.6972244510162042,
+          "median": -0.5772147448982339,
+          "p90": -0.4294103175137842,
+          "max": -0.35173031308544633
+        },
+        "lateral_at_receive_line_m": {
+          "min": -0.27249866348369145,
+          "p10": -0.14805178871703667,
+          "median": 0.011132812367464162,
+          "p90": 0.18794577537492288,
+          "max": 0.3137306886434399
+        },
+        "ball_speed_at_receive_line_mps": {
+          "min": 3.3366533823836924,
+          "p10": 3.613363735754302,
+          "median": 3.9149358916313304,
+          "p90": 4.565486266517944,
+          "max": 4.889641159882774
+        },
+        "absolute_change_in_lateral_bounce_m": {
+          "min": 0.002954090019437503,
+          "p10": 0.03010618736199929,
+          "median": 0.13765240350571928,
+          "p90": 0.35402705184023137,
+          "max": 0.5522664633232154
+        },
+        "n_successive_lateral_steps": 144
+      },
+      "compact": {
+        "deliveries": 95,
+        "legal_arm_returns": 83,
+        "lateral_receive_line_bins": {
+          "x_below_minus_15_cm": {
+            "delivered": 4,
+            "legal_arm_returns": 4
+          },
+          "x_within_15_cm": {
+            "delivered": 88,
+            "legal_arm_returns": 76
+          },
+          "x_above_plus_15_cm": {
+            "delivered": 3,
+            "legal_arm_returns": 3
+          }
+        },
+        "receive_line_observed": 95,
+        "lateral_bounce_m": {
+          "min": -0.3513804275970317,
+          "p10": -0.14140999100825763,
+          "median": -0.03451507094570055,
+          "p90": 0.1412253488349169,
+          "max": 0.2661702918706753
+        },
+        "longitudinal_bounce_m": {
+          "min": -0.9149328967345,
+          "p10": -0.7003949690174468,
+          "median": -0.601092619059168,
+          "p90": -0.4348234378496378,
+          "max": -0.37767079874146836
+        },
+        "lateral_at_receive_line_m": {
+          "min": -0.19350816607052856,
+          "p10": -0.1321366167934188,
+          "median": -0.011174665163386013,
+          "p90": 0.12506271466516672,
+          "max": 0.19922931991819043
+        },
+        "ball_speed_at_receive_line_mps": {
+          "min": 3.3366533823836924,
+          "p10": 3.6294684684616176,
+          "median": 3.9052174069821417,
+          "p90": 4.531118431014697,
+          "max": 4.889641159882774
+        },
+        "absolute_change_in_lateral_bounce_m": {
+          "min": 0.002954090019437503,
+          "p10": 0.027446730710881495,
+          "median": 0.12597520410219584,
+          "p90": 0.28253782123277116,
+          "max": 0.5215881526223192
+        },
+        "n_successive_lateral_steps": 95
+      },
+      "lateral": {
+        "deliveries": 49,
+        "legal_arm_returns": 41,
+        "lateral_receive_line_bins": {
+          "x_below_minus_15_cm": {
+            "delivered": 10,
+            "legal_arm_returns": 9
+          },
+          "x_within_15_cm": {
+            "delivered": 23,
+            "legal_arm_returns": 20
+          },
+          "x_above_plus_15_cm": {
+            "delivered": 16,
+            "legal_arm_returns": 12
+          }
+        },
+        "receive_line_observed": 49,
+        "lateral_bounce_m": {
+          "min": -0.36795253791379023,
+          "p10": -0.2135059538056124,
+          "median": 0.0402435543935819,
+          "p90": 0.2427026240177872,
+          "max": 0.3123866656072397
+        },
+        "longitudinal_bounce_m": {
+          "min": -0.7436200053082881,
+          "p10": -0.6767981594494872,
+          "median": -0.5169644905211405,
+          "p90": -0.4265950070077115,
+          "max": -0.35173031308544633
+        },
+        "lateral_at_receive_line_m": {
+          "min": -0.27249866348369145,
+          "p10": -0.25105583598329584,
+          "median": 0.04970431963141104,
+          "p90": 0.2563292422892009,
+          "max": 0.3137306886434399
+        },
+        "ball_speed_at_receive_line_mps": {
+          "min": 3.4098989673739393,
+          "p10": 3.5991064108694903,
+          "median": 3.9160597426266723,
+          "p90": 4.596266470644352,
+          "max": 4.7173416079835135
+        },
+        "absolute_change_in_lateral_bounce_m": {
+          "min": 0.0036860507444797797,
+          "p10": 0.046212209205840564,
+          "median": 0.18208510416541085,
+          "p90": 0.4245067265893896,
+          "max": 0.5522664633232154
+        },
+        "n_successive_lateral_steps": 49
+      }
+    }
+  },
+  "meaning": "Actual post-opening legal far deliveries, separately for each complete native trajectory. Steps compare consecutive actual bounces within a point. The near paddle can change the next opponent reply. This describes coverage, not equality of later trajectories or all-table reach."
+}
