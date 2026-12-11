@@ -82,3 +82,25 @@ same correction on every eligible later receive. An explicit, separately
 logged same-checkpoint crossover tests whether repeating the fitted law
 or the learned single-receive motion itself accounts for the loss.
 [Actual physical bank](physical-summary.json) · [Native checkpoint and stop](results.json)
+
+### Match a single use to the training duration
+
+A separately pinned post-result crossover applied the identical fitted
+coefficients only on each of the same eight original painted receipts.
+When the camera next saw the ball moving outward, literal continuously
+advanced TT553 took over for the remainder, including carried points.
+The opponent's incoming shot and all initial body/camera observations
+matched exactly. Only intervention duration changed.
+
+Stock scored 51, repeating the field scored 39, and one use scored 36.
+Each learned arm lengthened one streak and shortened three. One use
+moderated the two long deteriorations (21 to 13 instead of 8, and 16 to
+9 instead of 7), but the 6 to 17 repeated-field gain disappeared (one use
+scored 5). Median material-clocks per trial were 18.5 under the actual
+training probes, 34.5 under the repeated fit, and 14 under the once-only
+fit. The 570 repeated material clocks fell to 124 for one use. The
+median post-rails RMS of the actually enacted training sign was .074,
+compared with .027 repeated and .029 one use. Removing repetition
+alone is therefore insufficient. Do not retrofit the defeated ridge or
+open the held roster. Keep the actually successful coordinated commands
+as demonstrated physical motor variants. [Exact timing crossover](crossover-results.json)
