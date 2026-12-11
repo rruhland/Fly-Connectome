@@ -1,5 +1,11 @@
 # M1B research handoff
 
+## Direct online updates now occur within rallies; sustained play remains the bottleneck · 2026-12-11
+
+TT595 completed 192 chronological starts per arm, plus 24 untouched original-arm comparisons and 12 earlier games. The carry arm used 783 genuine later receipts. It made 16 choices because of learning earlier in the very same point. On the closing 24 its median was 2.5 against 2 for reset, frozen and original. Totals were 79/74/117/100, with identical eight opening faults. Four carried games reached five, versus eight original. On old starts carry/frozen/original earned 94/88/161. The first-return motor was deliberately shared in all roles, so this course cannot reduce opening faults. Keep TT553. The new independent original-arm opponent sample answered 100/100 on sixteen exposed games; the broader previous survey was 624/635. [Course and learning curve](2026-12-11-rally-progress.md) · [Reachable-table coverage](../../artifacts/tt599_reached_coverage/README.md)
+
+TT597 runs the same entire chronology with the new explicit loss labels removed, to distinguish their net contribution from a few individual rescues. Its shared-physics implementation matched all independent controls, awards and learned states on the first 48 starts before the intervention. TT596 tests genuinely new direct actions learned from the observed optical consequences of earlier attempted movements. Check the actual jobs, staged results and signed witnesses before resuming or promoting. [Chronological fault comparison](../../artifacts/tt597_live_miss_ablation/README.md) · [Continuous motor search](../../artifacts/tt596_optical_motor_search/protocol.json)
+
 ## Use every later ball for learning; measure prior-skill retention under new replies · 2026-12-11
 
 The retained arm remains TT553. On 120 preassigned starts its median was 3 and two reached 30; the separately verified best under these rules remains 57. TT585's episodic protection kept 112 of the 161 older returns, median 9.5 and zero immediate faults, compared with 38 for the unprotected new motor. On 24 fresh games its median stayed 2. TT588's opening-only learner produced median 3 vs 2.5 on an independent 24, but two of the longest previous games still collapsed. [Rally survival, results and film references](2026-12-11-rally-progress.md)
