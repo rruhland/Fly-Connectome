@@ -33,3 +33,45 @@ There is no fitting or tuning on the prospective panel.
   comparison.
 - `results.json` includes full scores, width strata, openings, scores after
   initial pay and matched whole-streak uncertainty when complete.
+
+## Completed comparison, do not promote
+
+| All assigned complete streaks | TT553 total / median | Earn once total / median | TT553 / earn once paid openings |
+|---|---:|---:|---:|
+| Prior TT584 24, development | 115 / 2.5 | 115 / 3.5 | 21 / 24, 24 / 24 |
+| Independent 24 | 85 / 2.5 | 94 / 3 | 20 / 24, 21 / 24 |
+| Older 12 previously paid | 161 / 9 | 43 / 2.5 | 12 / 12, 11 / 12 |
+
+All 24 old TT584 command prefixes repeat bit for bit through the first
+actual published arm award. Each of its three rescued openings again
+legally lands and draws a physical answer (whole scores 2, 5 and 4).
+All 24 genuinely new first deliveries match the measured incumbent
+receipts. The new policy repairs two failed returns and loses one, with
+3 versus 4 initial zeros. The new medians differ by +0.5 returns
+(95% matched width-stratified bootstrap, −2 to +1.5). The change in mean
+is +0.375 returns (−1.54 to +2.58). New five-return games fall from 8 to
+5 and 12 games shorten versus 7 lengthened. The older total after
+removing initial earned awards falls from 149 to 32.
+
+This loss is not attributable to resetting the controller or continuing
+the overlay after it should release. On 3719 both first awards are legal
+from the same incoming ball, but the returned far landing shifts from
+(x,y) (+.220,+.434) m to (−.108,+.491) m. The same next request yields a
+near bounce shifted by .178 m. The same advanced TT553 controller took all
+171 clocks after the published award, but the first arm fault moved from
+receive 54 (long past the endline) to receive 3 (own half). Across the
+older 11 jointly observed second deliveries, all requested targets agree
+but none of the realized incoming flights match and the typical near
+bounce moves .242 m. On the independent panel the corresponding count is
+0/19, a .135 m median shift. A setup shot changes the subsequent motor
+problem even if no rule is allowed to change the continuation's commands.
+
+The independent signed CAD audit reissued genuine new 12487 (0 to 1)
+and the long old regression 3719 (53 to 2), both with exact native action,
+event, physical placement and official counts. None of the new 24 and
+16 measured carry reserves overlap either TT584 or the independently
+sealed final TT585 allocation. No physics was censored. Use TT553 for
+ordinary play. Retain the corrected paid-opening examples as demonstrated
+motor authority, not as a new general player. [Independent comparison](results.json)
+· [Physical transition evidence](handoff-audit.json)
+· [Signed native verification](signed-witness.json.gz)
