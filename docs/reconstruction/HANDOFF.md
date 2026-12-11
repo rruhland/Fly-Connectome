@@ -1,5 +1,9 @@
 # M1B research handoff
 
+## Paused by user after the completed 192-game comparisons
+
+All native workers have stopped. TT595 is fully scored and signed. TT597 also completed all 192 chronological starts. On the final 24 the arm trained without new explicit fault labels earned 102 returns with median 3.5; the full learner earned 79 with median 2.5. Each had eight opening faults. Keep TT553 as the benchmark. TT597's separate comparison of matched decisions, new native witness, and check of older skills remain pending. All 192 actual game records and the terminal model digest are saved. TT600 has a proposal only and no training has started. Wait for the user to resume. [TT597 closing record](../../artifacts/tt597_live_miss_ablation/no_faults-192-summary.json) · [TT600 practice proposal](../../artifacts/tt600_local_practice/PROPOSAL.md) · [Overview and figures](2026-12-11-rally-progress.md)
+
 ## Direct online updates now occur within rallies; sustained play remains the bottleneck · 2026-12-11
 
 TT595 completed 192 chronological starts per arm, plus 24 untouched original-arm comparisons and 12 earlier games. The carry arm used 783 genuine later receipts. It made 16 choices because of learning earlier in the very same point. On the closing 24 its median was 2.5 against 2 for reset, frozen and original. Totals were 79/74/117/100, with identical eight opening faults. Four carried games reached five, versus eight original. On old starts carry/frozen/original earned 94/88/161. The first-return motor was deliberately shared in all roles, so this course cannot reduce opening faults. Keep TT553. The new independent original-arm opponent sample answered 100/100 on sixteen exposed games; the broader previous survey was 624/635. [Course and learning curve](2026-12-11-rally-progress.md) · [Reachable-table coverage](../../artifacts/tt599_reached_coverage/README.md)
