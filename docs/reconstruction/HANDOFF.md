@@ -1,5 +1,9 @@
 # M1B research handoff
 
+## A later camera look leaves physical repair time, but the pupil still intervenes on paid movements · 2026-12-11
+
+After six identical TT553 control clocks (100 ms), delayed direct commands could still rescue six of eight enrolled previously repairable misses, all physically answered. On 24 different held parents the later camera/body readout changed seven motor choices but no current payoffs versus the original readout. Both earned 16 legal returns against 19 for the unchanged arm, saving one and losing four. The late pupil intervened on 21/24. Drop this chooser. Whole-game population learning with earlier skills rehearsed (TT584) and memory of the baseline's own successful trajectories (TT585) address over-intervention more directly. A signed side-by-side film of the earlier TT583 gains and losses is now available. [Delayed physical trials](../../artifacts/tt586_late_reobservation/README.md) · [Watch the learned rescue and regression](../../artifacts/tt583_neighboring_arrivals/opening-correction.mp4)
+
 ## Some earlier corrections transfer to new arrivals, while previous long rallies regress · 2026-12-11
 
 Across 24 preassigned new full games the TT583 twelve-example direct correction earned 95 legal returns versus 69 for TT553, median 2.5 versus 2, seven versus eight immediate faults. Five formerly zero starts earned a return and four formerly positive ones became zero. The paired whole-game 95% interval for the median difference was −2 to +4. Older games exposed major regression, 38 versus 161 legal returns and median 2 versus 9. Keep TT553. Independent signed physics and clearance reproduced a 0 to 10 rescue, a 6 to 0 regression and a 2 to 21 gain. Actual practice on neighboring opponent placements made the chooser less effective than the original twelve examples. [Matched practice, full games and witness](../../artifacts/tt583_neighboring_arrivals/README.md)
