@@ -37,7 +37,7 @@ def paired(baseline,pupil,role):
 def audit():
     p=T.check();b=_read(T.BANK);score=_read(T.REPORT)
     initial=T.F.Readout(b,updates=False);active=T.F.Readout(b)
-    hist=[];pairs=[];eligible={};changed=[];whole=0
+    hist=[];pairs=[];eligible={};changed=[];within=[];whole=0
     for i in range(T.N):
         modes=(*T.ROLES,'stock')if i>=T.PRACTICE else T.ROLES
         q={m:_read(T.destination('live',i,m))for m in modes}
@@ -55,6 +55,7 @@ def audit():
             for y in h:y['source']=[str(T.destination('live',i,v))for v in (role,'carry')]
             matches+=h
         for point in q['carry']['points']:
+            at_point_start=active.clone(updates=False)
             transactions=point['feedback'];ix=0
             for v in point['visits']:
                 t=v['t']
@@ -65,9 +66,15 @@ def audit():
                 own=active.decision(f,False,0.)[0];prior=initial.decision(f,False,0.)[0]
                 if own!=v['arm']:raise ValueError('Public record cannot reconstruct the actual active choice')
                 if own!=prior:changed.append(dict(i=i,point=point['point_index'],t=t,from_initial=prior,actual=own))
+                without=at_point_start.decision(f,False,0.)[0]
+                if without!=own:
+                    u=dict(i=i,point=point['point_index'],clock=t,would_be=without,actual=own,
+                           paid=v['legal'],issued_update_count=ix)
+                    within.append(u)
                 for k in matches:
                     if k['point']!=point['point_index']or k['clock']!=t:continue
-                    k.update(prior_arm=prior,history_changed=own!=prior)
+                    k.update(prior_arm=prior,history_changed=own!=prior,
+                             point_updates_changed_choice=own!=without)
                     if own==prior or k['legal']!=[False,True]:continue
                     nofail=T.F.Readout(b)
                     for e in hist:
@@ -100,6 +107,7 @@ def audit():
                    median=np.quantile(np.median(a,axis=1)-np.median(x,axis=1),[.025,.975]).tolist())
     result=dict(protocol=_hash(T.PLAN),opening_prefixes=whole,exact_old_openings=len(p['old']),actual_public_labels=eligible,
           every_end_exact=True,in_point_model_changes=changed,changed_noexplore_closing=sum(x['i']>=T.PRACTICE for x in changed),
+          changed_due_to_same_point_public_updates=within,
           actual_matched_choice_points=pairs,earlier_earned_experience_paid=true,closing_ci=ci)
     _write(AUDIT,result)
     print('TT595 actual public labels',eligible,'matched no-exploration acquired pays',[(v['i'],v['raw'],v['role'],v['closing'],v.get('earlier_misses_required'))for v in true],flush=True)
