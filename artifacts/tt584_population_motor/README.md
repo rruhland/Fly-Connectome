@@ -74,3 +74,44 @@ Run with the repository venv and the usual EGL, OMP, and BLAS settings:
 python -m scripts.experimental.tt584_population_course seal
 python -m scripts.experimental.tt584_population_course run --cores 0 2 3 4
 ```
+
+## Completed result
+
+The accepted parameter moves were generation 2's 3+, generation 3's 1+,
+generation 4's 0− and generation 5's 3+. The first ARS-combined child improved
+the six main routine median from 6 to 10.5, but shortened all four confirmation
+games and was rejected. None of the fitted ARS combinations was adopted. The
+four accepted signs instead became the exact centers of the remaining search.
+This produced an actually iterated policy, not evidence that the fitted
+ARS gradient generalized. The practice used 516 newly played complete streaks
+and 2,854 point CPU seconds, with 14m36s across six generations and 16m23s
+including native endpoint assessment. The incumbent was literal TT553.
+
+| Complete physical streaks | TT553 legal / median | TT584 legal / median | TT553 initial paid | TT584 initial paid |
+|---|---:|---:|---:|---:|
+| 24 new mixed | 115 / 2.5 | 80 / 2 | 21 / 24 | 24 / 24 |
+| 12 new compact | 84 / 6.5 | 42 / 2 | 11 / 12 | 12 / 12 |
+| 12 new lateral | 31 / 2 | 38 / 2 | 10 / 12 | 12 / 12 |
+| 12 older paid skill | 161 / 9 | 40 / 3 | 12 / 12 | 11 / 12 |
+
+Every first measured flight matched its paired incumbent exactly. Three
+genuinely failed new opening balls became legal and drew real replies
+(10652, 11696 and 12152). No new paid opening was lost. There were 9
+longer, 6 tied and 9 shorter whole streaks. New games of at least five
+fell from 10 to 6. The longest new uninterrupted physical point fell
+from 21 to 13. The 12 older games were 3 longer and 9 shorter, with one
+exact paid opener now hitting the net. The full candidate changed
+2,060 clocks by at least .025 on fresh games. Joint-normalized applied RMS
+was .164 across 2,156 eligible clocks, with .299 peak after the command
+rails. Win-carry remained prospective and initial missing feeds did not
+count as mistakes.
+
+Independent native replay with articulated CAD, no near actor or camera,
+reproduced both routes on new 11696 (0 to 9) and previously paid 3719 (53
+to 3). No promotion. The four accepted updates acquired genuine opening
+authority, but the same global field was harmful across later ordinary
+responses. This is a limitation of this field and training objective,
+not a null action or no-learning result. The controller never uses the
+native flight details underlying this audit. [Assigned results](results.json)
+· [Matched opening audit](matched-openings.json)
+· [Independent signed replay](signed-full-witness.json.gz)
