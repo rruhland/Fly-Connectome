@@ -1,5 +1,16 @@
 # M1B research handoff
 
+## Persistent goal active · 2026-12-11
+
+The user resumed research with autonomous short pilots and early stopping, balancing Sol 6.2 with selective Astra 6.3 independent reasoning. Carry memory across fresh starts for qualification. See [agreed criteria](2026-12-11-so101-review.md#qualification-agreed-with-the-user). TT553 remains the benchmark. No fresh qualification starts have been consumed since the takeover and no new policy has been promoted.
+
+- [TT601](../../artifacts/tt601_movement_transfer/README.md) verified a real local repair at 4558 with a 3.5 cm bounce shift, a powered reply and a legal next return. Four of ten small opponent request changes produced local physical arrivals, five landed outside the chosen neighborhood and one produced no contact. Only one qualifying donor variation was a TT553 miss. Count realized recurrence when testing practice.
+- [TT602](../../artifacts/tt602_motion/README.md) used 832 earlier physical attempts. By about three controls before contact, the calibrated moving paddle predicted only a small share of signed forward and vertical changes.
+- [TT603](../../artifacts/tt603_finish/README.md) tested the independent Astra suggestion to teach the finish first. Ten mixed coaching controls then ordinary TT503 repaired five of eight and preserved six of eight. A finish trained on all successful half-coach movements earned 7/16 versus 11/16 for ordinary handoff and 10/16 erasing tied movements. Stop this finish fit.
+- [TT604](../../artifacts/tt604_pulse/README.md) directly intervened near contact. Ten of 14 visible pairs met the desired signed speed effect, below the required eleven. Neither sign repaired a failure. Stop this pulse.
+
+Next priority is actual chronological acquisition and reuse from a single issued action. [TT600](../../artifacts/tt600_local_practice/PROPOSAL.md) remains an unimplemented local pilot. Include a matched frozen A assessment before and after B, intact previously successful fields, a learning control with blind directions and original TT553. Capture whether the requested jitter actually revisits a similar public state. Keep the broad held rosters closed until an effect is demonstrated. No training worker is running at this checkpoint. Use the existing checkout, .venv, PYTHONPATH=.:src and one BLAS, OpenMP and LP thread per CPU worker with MUJOCO_GL=egl.
+
 ## Independent review and qualification criteria · 2026-12-11
 
 Keep TT553. The [independent review](2026-12-11-so101-review.md) records the new audit, qualification criteria and recommended short pilot. The online learner must carry memory across fresh starts. Require median ≥30 across at least 24 complete streaks, at most one immediate failure in the first 24, then confirmation on a larger roster, plus a separately native-verified 100. Preserve the count through opponent misses, skip serves and stop only on a playable arm failure. Run short autonomous pilots once persistence starts. No new training or fresh qualification has started.
