@@ -1,0 +1,110 @@
+{
+  "faults_by_exit_frame_count": {
+    "0": 50,
+    "3": 105
+  },
+  "randomized": {
+    "n": 347,
+    "legal": 286,
+    "mean_predicted": 0.75498,
+    "brier": {
+      "tt595": 0.15506,
+      "pooled": 0.14859,
+      "per_action": 0.15595
+    }
+  },
+  "by_deck": {
+    "learning": {
+      "n": 329,
+      "legal": 272,
+      "mean_predicted": 0.75341,
+      "brier": {
+        "tt595": 0.15398,
+        "pooled": 0.14711,
+        "per_action": 0.15397
+      }
+    },
+    "closing": {
+      "n": 18,
+      "legal": 14,
+      "mean_predicted": 0.78374,
+      "brier": {
+        "tt595": 0.17476,
+        "pooled": 0.17559,
+        "per_action": 0.19216
+      }
+    }
+  },
+  "by_action": {
+    "zero": {
+      "n": 109,
+      "legal": 96,
+      "mean_predicted": 0.78849,
+      "brier": {
+        "tt595": 0.11732,
+        "pooled": 0.11817,
+        "per_action": 0.11266
+      }
+    },
+    "1": {
+      "n": 46,
+      "legal": 35,
+      "mean_predicted": 0.79285,
+      "brier": {
+        "tt595": 0.19707,
+        "pooled": 0.179,
+        "per_action": 0.20106
+      }
+    },
+    "2": {
+      "n": 38,
+      "legal": 32,
+      "mean_predicted": 0.77762,
+      "brier": {
+        "tt595": 0.12982,
+        "pooled": 0.13557,
+        "per_action": 0.15018
+      }
+    },
+    "3": {
+      "n": 51,
+      "legal": 36,
+      "mean_predicted": 0.68702,
+      "brier": {
+        "tt595": 0.20383,
+        "pooled": 0.22427,
+        "per_action": 0.22711
+      }
+    },
+    "4": {
+      "n": 36,
+      "legal": 29,
+      "mean_predicted": 0.72188,
+      "brier": {
+        "tt595": 0.19214,
+        "pooled": 0.16122,
+        "per_action": 0.17019
+      }
+    },
+    "5": {
+      "n": 31,
+      "legal": 26,
+      "mean_predicted": 0.70693,
+      "brier": {
+        "tt595": 0.18196,
+        "pooled": 0.1363,
+        "per_action": 0.15918
+      }
+    },
+    "6": {
+      "n": 36,
+      "legal": 32,
+      "mean_predicted": 0.75199,
+      "brier": {
+        "tt595": 0.11296,
+        "pooled": 0.10632,
+        "per_action": 0.11762
+      }
+    }
+  }
+}

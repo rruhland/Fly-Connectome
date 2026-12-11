@@ -1,6 +1,12 @@
 # M1B research handoff
 
-## Paused by user after the completed 192-game comparisons
+## Independent review and qualification criteria · 2026-12-11
+
+Keep TT553. The [independent review](2026-12-11-so101-review.md) records the new audit, qualification criteria and recommended short pilot. The online learner must carry memory across fresh starts. Require median ≥30 across at least 24 complete streaks, at most one immediate failure in the first 24, then confirmation on a larger roster, plus a separately native-verified 100. Preserve the count through opponent misses, skip serves and stop only on a playable arm failure. Run short autonomous pilots once persistence starts. No new training or fresh qualification has started.
+
+Completed the three TT597 checks pending at `91d1ea2a`. Training with new fault labels saved 15 and spoiled six matched practice shots, then saved one and spoiled three on the closing panel. Native reissue verified a gain and a loss. Removing those labels improved the closing 24 but lost more of the twelve older games' total returns (62 versus 94 with labels and 161 for TT553). [Matched decisions, signed replay and old games](../../artifacts/tt597_live_miss_ablation/README.md#matched-decisions-and-earlier-skills)
+
+## Historical pause after the completed 192-game comparisons
 
 All native workers have stopped. TT595 is fully scored and signed. TT597 also completed all 192 chronological starts. On the final 24 the arm trained without new explicit fault labels earned 102 returns with median 3.5; the full learner earned 79 with median 2.5. Each had eight opening faults. Keep TT553 as the benchmark. TT597's separate comparison of matched decisions, new native witness, and check of older skills remain pending. All 192 actual game records and the terminal model digest are saved. TT600 has a proposal only and no training has started. Wait for the user to resume. [TT597 closing record](../../artifacts/tt597_live_miss_ablation/no_faults-192-summary.json) · [TT600 practice proposal](../../artifacts/tt600_local_practice/PROPOSAL.md) · [Overview and figures](2026-12-11-rally-progress.md)
 
