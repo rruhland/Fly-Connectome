@@ -13,6 +13,8 @@ The arm has acquired movements that can rescue balls that defeated all thirteen 
 | Is the main fault still missing the ball? | On 647 genuine opportunities the paddle made contact 642 times, including 91 of 96 terminal faults. Sixty-two faults landed on the arm’s own side. In this sample the priority is controlling the flight that comes *after* contact and coping with the opponent’s resulting reply. [Contact and departure measurements](../../artifacts/tt571_actuated_course/ordinary-contact-offsets.json) |
 | How big is the gap? | On five preassigned cohorts, 100 of 120 got an opening return, 44 reached five, 20 reached ten, and two reached thirty. The first 30 returns would each need about 97.7% success if the per-ball rate were constant and independent. The survival counts above are measured and do not assume independence. [All five cohorts and denominators](../../artifacts/tt573_new_motor_effects/retained-progress.json) |
 
+The arm's misses were spread across the reachable playing area. Across nine regions of actual bounce location on those 120 starts, it returned 79–89% in each region. On 24 later starts the opponent physically answered all 100 legal arm returns, while the arm itself lost 24 playable deliveries, eight at the opening. Focusing on a single difficult corner would leave most of the gap. [Return map with counts](../../artifacts/tt599_reached_coverage/return-coverage.png) · [Methods and uncertainty](../../artifacts/tt599_reached_coverage/README.md)
+
 ## What changed in the learner
 
 | Change | Actual result | Decision |
