@@ -48,3 +48,46 @@ or safe old retention.
   supplied to the controller.
 - The live tapes keep exact issued commands, native referee evidence and
   the separate public-only outcome record learning actually saw.
+
+## Complete native result
+
+| Enrolled comparison | Carry total / median | Reset total / median | Frozen total / median | Literal TT553 total / median |
+|---|---:|---:|---:|---:|
+| All 72 | 316 / 2 | 319 / 2 | 298 / 2 | — |
+| Independent closing 24 | 98 / 3 | 98 / 3 | 97 / 2 | 87 / 2.5 |
+| Old paid 12 | 69 / 4 | — | 69 / 4 | 161 / 9 |
+
+All opening prefixes through first official arm award or fault reproduce.
+The entire carried and equally explored reset trajectories match on 69/72
+starts, including all 24 closing starts. There are five closing zeros in
+every arm. Carry versus literal TT553 has a paired median difference of
++0.5, with a width-stratified bootstrap interval of −1.5 to +3. There
+is no closing contribution from carried experience versus equal exploration
+and no independently sustained old skill. Old openings remain unchanged,
+but continuation differences reduce the old total by 92.
+
+The earlier, nonclosing 12224 provides one genuine learned isolated gain.
+After exactly 166 common signed controls the same actual incoming ball
+earned a legal, powered continuation with carry (whole score 2), and
+failed with the frozen and reset decision (whole score 1). Neither explored.
+The crossed decision is reconstructed by retaining the actual earlier
+public experience; it also remains crossed when previous misses are
+removed, so this is earlier rewarded experience, **not** a demonstrated
+miss-dependent held gain. The full signed native reissue and CAD match
+both trajectories. No learned replacement is promoted.
+
+The carried actor saw 316 real later deliveries but chose or recorded feedback
+on only 59 (18.7%). Every one of the 59 physical points that had later play
+contributed exactly one such choice. There was one streak with two distinct
+choices on two separate points, never two choices in one physical point.
+257 later offers, including 43 actual failures, never updated anything.
+In the closing 24 only 20 of 98 later opportunities updated. It had
+within-bandwidth same-action previous successes and failures on 11/12
+nonexploring closing choices, but nearby live neutral failure evidence on
+only 3/12. Learning overrode no closing decision. The next direct learner
+must use the actual public outcomes throughout a physical point, with
+genuine comparable neutral exposure and separate delayed continuation
+credit, rather than simply collect more of the same one-visit streams.
+[Full results](results.json) · [Opportunity bandwidth](decision-bandwidth.json)
+· [Public-label audit](physical-online-audit.json)
+· [Independent signed witness](signed-public-learner-witness.json.gz)
