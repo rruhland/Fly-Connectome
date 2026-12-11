@@ -52,3 +52,69 @@ attempts are a disclosed practice scaffold, not an autonomous match ability.
 Registration, fit, source hashes and zero-native checks precede collection.
 The physical course uses one nice-5 worker on CPU 0 with original 30 Hz stereo,
 60 Hz encoder feedback, TT478, TT546 ROI and exact TT510 runtime.
+
+
+## Completed native test: the learned mean failed
+
+All twelve assigned roots were reached; all 108 suffix trials were actuated.
+The deterministic mean repaired **0/8** stock faults and retained **3/4** paid
+controls. It failed the preassigned whole-game criterion. No whole games,
+amplitude change, kernel sweep or further variant was opened.
+
+The four-attempt learned portfolio and matched-dose blind portfolio each
+returned the same six of eight stock-failed balls. This is new actual trial
+capacity relative to the unchanged arm, not a learning advantage. The
+36 non-mean learned samples produced nine exact paid-and-answered fault
+returns in 24 attempts; matched-dose blind samples produced eleven exact
+payments, ten physically answered. Both portfolios spoiled at least one
+attempt on the same two paid controls. Choosing the best result afterward is
+practice-only authority, not a usable actor.
+
+| Native group | Median coefficient L2 per phase | Requested RMS before rails | Actual added RMS | Median material clocks |
+| --- | ---: | ---: | ---: | ---: |
+| Deterministic mean, all 12 | .01671 | .00506 | .00488 | 0 |
+| Mean, eight faults | .01459 | .00415 | .00394 | 0 |
+| Mean, four paid | .04307 | .01446 | .01311 | 8.5 |
+| Learned covariance samples, 36 | .25003 | .07676 | .06875 | 18 |
+| Blind at mean doses, 12 | .01671 | .00455 | .00439 | 0 |
+| Blind at sample doses, 36 | .25003 | .07553 | .06772 | 18 |
+
+RMS is normalized signed actuator rate over the active current-receive
+command trace, with the ordinary actual-state nominal subtracted. A material
+clock has at least .025 added rate on one joint. Five-control encoder
+separation from zero was median 4.14 mrad for the mean and 32.63 mrad for
+samples. The 40 paid zero anchors and opposing exploratory outcomes produced
+a small mean away from the learned successful contexts. The rails account for
+much less reduction than that learned shrinkage. This was not a strong new
+mean movement being silently clipped away. It also was not exact stock:
+a small mean correction still spoiled paid 11516.
+
+Every root had nine distinct actual first-five signed command sequences:
+zero plus all eight proposals. Coefficients were new (minimum L2 distance to
+any old field .01223), but numerical novelty does not make their effect large.
+All 48 learned trials and 47/48 blind trials have bit-identical incoming and
+public cuts. Blind 7501/sample1 physically paid and earned its following
+return, but its near-bounce values differed by at most 6.91e-12; far contact
+and separation were exact. That assigned result remains recorded and is
+excluded from strict paired gains. Another exact blind candidate already
+returns 7501, so excluding it does not change the six-root portfolio count.
+No invalid case was replaced.
+
+The read-only `tt596_motor_audit.py` verifies proposal provenance, equal dose,
+actual public x/q/reference, real nominal and issued signed deltas, before/after
+rails authority, training-parent separation and all 96 intervention traces.
+There are no audit errors or root attritions. The native ledger contains
+9,466 intervention suffix controls and 1,016 zero suffix controls, plus all
+physically replayed source prefixes. Native whole-worker cost was **138.134
+CPU / 141.590 wall seconds**, including initialization and prefix reconstruction
+(19.495 CPU seconds within the recorded prefixes). Frozen fitting took .416
+CPU / .513 wall seconds; the read-only audit is timed separately. This uses
+prior actual acquired data, not free learning from scratch. No independent
+signed/CAD reissue or new autonomous record is claimed for these practice
+trials.
+
+This closes the cross-context Gaussian-mean route as registered. Larger
+random physical changes did repair many ordinary faults, while fitting a mean
+did not teach their useful directions or preserve every payment. The next
+useful test is local chronological learning that maintains a coherent motor
+hypothesis before asking it to generalize across different situations.
