@@ -25,10 +25,12 @@ def paired(baseline,pupil,role):
             hit=[T.F.A.receipts.pair_result(q,z['before']-q['opening_count'])
                       for q,z in ((a,c),(b,d))]
             if not all(hit)or hit[0]['incoming']!=hit[1]['incoming']:continue
+            first=next((i for i,(x,y)in enumerate(zip(a['actions'],b['actions']))if x!=y),None)
             rows.append(dict(point=b['point_index'],clock=t,receipt=hit[0]['incoming'],role=role,
                  i=pupil['i'],closing=pupil['i']>=T.PRACTICE,raw=b['card']['id'],
                  played=[c['arm'],d['arm']],explore=[c['choice']['explore'],d['choice']['explore']],
                  legal=[q['legal']for q in hit],answered=[q['powered']for q in hit],
+                 first_changed_signed_clock=first,signed_material=[c['motion'],d['motion']],
                  following=[q['next_legal']for q in hit],total=[baseline['returns'],pupil['returns']]))
         if a['actions']!=b['actions']or a['events']!=b['events']:break
     return rows
