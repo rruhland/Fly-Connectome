@@ -1,0 +1,103 @@
+{
+  "complete": true,
+  "pass_all": true,
+  "summary": {
+    "expected_families": 12,
+    "earned_parent_families": 9,
+    "opening_feed_families": 3,
+    "expected_variant_flights": 48,
+    "saved_flights": 48,
+    "actual_trials": 176,
+    "status": {
+      "scorable": 44,
+      "unoffered": 4
+    },
+    "strata": [
+      {
+        "kind": "earned_preceding_stroke",
+        "split": "fit",
+        "status": "scorable",
+        "n": 17
+      },
+      {
+        "kind": "earned_preceding_stroke",
+        "split": "fit",
+        "status": "unoffered",
+        "n": 1
+      },
+      {
+        "kind": "earned_preceding_stroke",
+        "split": "test",
+        "status": "scorable",
+        "n": 17
+      },
+      {
+        "kind": "earned_preceding_stroke",
+        "split": "test",
+        "status": "unoffered",
+        "n": 1
+      },
+      {
+        "kind": "opening_feed",
+        "split": "fit",
+        "status": "scorable",
+        "n": 5
+      },
+      {
+        "kind": "opening_feed",
+        "split": "fit",
+        "status": "unoffered",
+        "n": 1
+      },
+      {
+        "kind": "opening_feed",
+        "split": "test",
+        "status": "scorable",
+        "n": 5
+      },
+      {
+        "kind": "opening_feed",
+        "split": "test",
+        "status": "unoffered",
+        "n": 1
+      }
+    ],
+    "preceding_contact_separation_award_checks": 36,
+    "unchanged_own_signed_commands_through_prior_award": 36,
+    "request_already_drawn_before_prior_award": 36,
+    "exact_public_cuts": 44,
+    "exact_incoming_action_sets": 44,
+    "distinct_non_designated_request_slots_checked": 173,
+    "actual_incoming_changed_from_center": 44,
+    "assigned_additional_fit_attempts": 24,
+    "valid_additional_fit_contexts": 22,
+    "observed_position_delta_mm": {
+      "median": 54.76601836394019,
+      "max": 94.88898487156281
+    },
+    "observed_velocity_delta_mps": {
+      "median": 0.19911239666231106,
+      "max": 1.0512111524613679
+    },
+    "held_actual_x_inside_training_interval": 12,
+    "held_actual_x_interval_evaluable": 22,
+    "held_x_by_label": {
+      "test_inner": {
+        "valid": 11,
+        "inside": 11
+      },
+      "test_outer": {
+        "valid": 11,
+        "inside": 1
+      }
+    },
+    "requested_absolute_component_delta_median": [
+      0.05162231829021684,
+      0.0056486618944062705,
+      0.0045908255850799495,
+      0.03504578185145446
+    ]
+  },
+  "errors": [],
+  "pending": []
+}
