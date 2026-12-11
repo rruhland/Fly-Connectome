@@ -51,3 +51,34 @@ trajectory or inspects future ball flight.
 - The fitting checkpoints and complete native output retain unfavorable as
   well as favorable outcomes. No learned field is promoted on an
   enriched checkpoint or only on newly earned openings.
+
+## The motor bank has actual continuing value, but the first fitted actor failed
+
+All 40 reached prefixes were realized with the original current incoming
+fingerprint, and every no-op reproduced the original signed remaining
+commands, native events, placements and final full score. The 32 paired
+training roots included 10 currently failed balls. Five of these failures
+could be turned into real legal returns by a tested signed change. On 19
+of 32 roots at least one physically enacted sign increased the locked
+whole-streak training utility. The eight disjoint checkpoint roots tested
+the one fitted field itself, not a hindsight sign, and all eight had
+material motion.
+
+The checkpoint total nevertheless fell **51 to 39**, and median **2.5
+to 2**. One continuation grew, three shortened, and four tied. Candidate
+5426 grew 6 to 17, while 11462 fell 21 to 8 and 3664 fell 16 to 7.
+The score worsened even though both arms earned the exact current
+ball and the next arm return on all three of those routes. Neither
+arm returned the three current faults in this checkpoint. Median
+post-award applied RMS was .0274 and 570 material clocks were changed.
+The 112 native suffixes took 224 s wall; recorded physical point CPU
+was 518 s, excluding prefix setup. No scores were censored.
+
+This failed the registered real-play admission criterion. The reserved
+on-policy starts and the fresh/old exam draws remain unopened. No policy
+is promoted. The initial intervention taught a one-receive change and
+released before later shots. The first fitted actor instead applied the
+same correction on every eligible later receive. An explicit, separately
+logged same-checkpoint crossover tests whether repeating the fitted law
+or the learned single-receive motion itself accounts for the loss.
+[Actual physical bank](physical-summary.json) · [Native checkpoint and stop](results.json)
