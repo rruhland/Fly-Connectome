@@ -4,7 +4,9 @@ The experiment keeps literal TT553 and the frozen TT583 center-only repair
 chooser intact. It learns an episodic record of **what the baseline actually
 did**, together with its observed own reward, and decides whether a repair is
 warranted before each receive. No control weights, signs or targets are tuned.
-The full new-population and old-skill examination is in progress.
+The frozen full examination is complete. The memory preserves much more prior
+skill than repair-only, but does not beat the original arm on the fresh
+population or recover its entire old streak score.
 
 ## Actual prior experience and the boundary
 
@@ -94,3 +96,69 @@ physical course, and `tt585_report` reads the receipts. Sources are under
 `scripts/experimental/`. Use the project one-thread EGL environment and
 `PYTHONPATH=.:src`. Source and checkpoint hashes are sealed; no unqualified
 checkpoint is enabled as the production arm.
+
+
+## Completed complete-game results
+
+| Cohort / frozen actor | Total | Median | Zero streaks | Best |
+| --- | ---: | ---: | ---: | ---: |
+| Fresh 24, TT553 | 111 | 2 | 4 | 16 |
+| Fresh 24, repair-only | 68 | 2 | 5 | 10 |
+| Fresh 24, episodic arbiter | 99 | 2 | 3 | 16 |
+| Older 12, TT553 | 161 | 9 | 0 | 53 |
+| Older 12, repair-only | 38 | 2 | 2 | 10 |
+| Older 12, episodic arbiter | 112 | 9.5 | 0 | 19 |
+
+All enrolled games completed naturally, with no censors. Fresh episodic vs
+TT553 has two higher scores, two lower and twenty ties; thirteen full action,
+event and placement paths are identical. Older episodic has one higher, two
+lower and nine tied scores; seven complete paths are identical. The old 3719
+score of 18 comprises a legitimately won 17-return point and one return on its
+original carry serve. It remains a strict streak regression from 53. A changed
+paid stroke induces a different next arrival, so every later score loss is not
+an identical-state forgetting observation.
+
+Exact same-incoming, same-public-cue, same-prior-command comparisons identify
+two genuinely new paid and physically answered repairs (fresh 14199 opening,
+lateral; fresh 9209 leg 1, compact). The memory preserves six actual baseline
+payments that repair-only loses. One identical-current paid loss is established
+on fresh 15734 leg 9. The other fresh score regression follows a changed legal
+stroke and different subsequent ball. Detailed per-shot evidence and nearest
+paid/failed source provenance are in `whole-results.json`.
+
+The true-reference diagnostic covers 308 actual baseline decisions, including
+272 paid receives. All actual-reference twins reproduce the real baseline
+command exactly. All 272 successful real references are nonzero, and all 272
+unissued zero-reference queries produce different commands; thirteen would
+change the memory decision. The real memory keeps TT553 on 259/272 paid cues.
+`decision-audit.json` independently reconstructs all 697 role decisions and
+checks 63,960 new actual signed commands, with no errors. Historical repair
+receipts are explicitly marked and checked separately.
+
+## Independent physical reissue and costs
+
+`tt585_signed_witness.py` reissues eight whole saved signed streams with the
+near policy and camera disabled. They include both sides of a true fresh
+repair, a prevented repair-only loss and a fresh paid regression, plus the old
+3719 win-carry and an exactly preserved old game. All actions, referee events,
+placements, physical return counts and legitimate carries match. Across 7,892
+commands and 63,094 CAD samples there are no penetrations, including terminal
+checks. Both nearest evidence nodes for the three representative decisions are
+also reconstructed from actual baseline-owned public frames and own rewards.
+No contact is forced. `independent-signed-witness.json` records all hashes.
+
+The main native course used 97 newly played streams, 111 physical points and
+63,960 controls: 663.691 CPU seconds / 782.867 wall seconds on core 1. This
+includes all twelve exact old baseline replays and one repair parity sentinel;
+the other eleven historical old repair scores are reused, not counted as new
+physics. Independent signed verification adds 80.545 CPU / 82.444 wall seconds.
+Memory extraction took 2.733 CPU / 3.593 wall seconds, the parent-omission audit
+0.639 / 0.646, and final decision audit 2.351 / 2.941. Prior TT573 practice is
+real shared acquisition, not free learning from scratch; its cost is reported
+in that experiment rather than charged again. Tiny unclocked fit/report/import
+work is not represented as zero-cost computation.
+
+The endpoint is not promoted as a general controller improvement: 99 fresh
+returns remain below 111, and 112 old returns below 161. It establishes a useful
+retention mechanism and two actual repairs, with a remaining repair/retention
+tradeoff. No exam-driven refit or gate sweep was performed.
