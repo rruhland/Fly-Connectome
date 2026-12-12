@@ -82,3 +82,11 @@ finally:
 ```
 
 For table tennis, feed observations and public events as documented for [TT937](../../artifacts/tt937_public_player/README.md). For bouncing no hidden referee events are supplied. This is a research interface for simulation. Real-arm success, gripper fit under load, sensing and communication latency, actuator variation and robustness over arbitrary releases remain unverified.
+
+## Oblique wrist views and first drops on the shared assembly
+
+[TT1265](../../scripts/experimental/tt1265_oblique.py) accepts elongated wrist silhouettes when fully visible and uses the external ray near the bounce. [TT1266](../../artifacts/tt1266_oblique_pilot/summary.json) reduced median position error from 6.92 to 3.89 mm and the 90th percentile from 52.70 to 23.16 mm on 135 matched ticks. In [six fresh TT478 games](../../artifacts/tt1290_oblique_streaks/README.md), the revised tracker earned 1, 6, 15, 5, 17, 12 compared with 5, 6, 9, 9, 3, 3. Median rose from 5.5 to 9. The final two starts account for the aggregate gain. [Replay](../../artifacts/tt1291_oblique_witness/README.md) verified 10,098 commands and 91/91 opponent replies.
+
+[TT1295](../../artifacts/tt1295_coupled_shift/README.md) switched from that table history to an unseen combination of changed ball mass, contact response, drive and wind. The same first drop produced 31 bounces with either camera arrangement and 27 frozen. All reached ten seconds. The nominal-arm ablation lost both after one bounce. This tests an engineered skill with transferred camera, body and impact knowledge under simulated dynamics. No physical arm has been tested.
+
+[TT1297](../../artifacts/tt1297_height_pairs/README.md) failed a strict first-flight equality check because the paddle moved after launch. [TT1298](../../artifacts/tt1298_apex_check/README.md) repeated on four new wrist releases, requiring identical launch and ball flight while allowing the paddle to move differently after launch. Updating online cut mean absolute error from the requested 120 mm rise from 39.9 to 22.8 mm over the first 15 flights, improving every pair. Survival remained tied. [TT1296](../../artifacts/tt1296_shared_revisit/README.md) matched 1,081 subsequent table commands with and without the hybrid drop. The four historical mixed games scored 1, 1, 1, 3. Task memory survived the switch. Broad play remains weak.
