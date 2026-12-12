@@ -1,5 +1,11 @@
 # Table tennis to consecutive paddle bounces
 
+## Learning the rebound from both sides of contact
+
+[TT1710](../../artifacts/tt1710_departure_view/README.md) reopened the wrist view two controls after the estimated strike. With a wrist and external camera this recovered both tracks on ten gentle table feeds. [TT1711](../../artifacts/tt1711_separate_flights/README.md) fitting separate flights reduced median absolute error in normal response from .079 to .020. The two estimates were .822 spanning contact and .901 with separate fits.
+
+[TT1712](../../artifacts/tt1712_downward_response/README.md) verified 40 first flights from eight new releases with gusts. The primary combination of .901 and a wider downward speed request improved mean absolute rise error from 37.54 to 24.43 mm but improved only four releases. The .822 estimate plus wider requests improved seven and averaged 19.17 mm. [TT1714](../../artifacts/tt1714_launch_accounting/README.md) measured mean excess launch speed +.199 m/s in the original and −.140 m/s with the primary combination. All shared nominal paddle contact and drive. This exploratory benefit needs replication under different physics. No bounce examples entered the fit.
+
 ## Returning the wrist on new approaches
 
 [TT1670](../../artifacts/tt1670_new_approach/README.md) verified 36 table contacts on 12 new feeds. With a wrist and external camera, rolling back on a stereo cue tracked 128/144 final observations within 15 mm including brief forecasts, against 41 in the original pose and 134 held rolled. Mean absolute lateral exit speed was 0.082 m/s vs 0.816 held and 0.016 original. These are calibration strokes.
