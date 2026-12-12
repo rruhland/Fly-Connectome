@@ -1,5 +1,11 @@
 # Table tennis to consecutive paddle bounces
 
+## Matching impact speed alone did not improve the first bounce
+
+[TT1510](../../artifacts/tt1510_gentle_feed/README.md) recorded 12 centered passive blocks at 1.238–2.075 m/s. Their median optical rebound estimate of 0.77090 was close to the faster TT1066 table estimate of 0.76954. All blocks landed short. [TT1511](../../artifacts/tt1511_table_response/README.md) measured a higher response for the firm paddle than the soft one on all four matched feeds.
+
+[TT1530](../../artifacts/tt1530_feed_transfer/README.md) tested those estimates on four matched releases per setting, without bounce updates. Mean first-rise error increased from 24.5 to 29.0 mm on soft and from 34.2 to 36.0 mm on firm. All 16 native flights exceeded the 120 mm target. Keep TT1066. A moving table stroke could identify how much upward paddle velocity a command actually produces at contact. The feed used two fixed cameras. The drop used wrist plus external, changed drive and gusts, the same paddle setting and nominal ball. Transfer under wholly new physics on one camera assembly remains open.
+
 ## Latest evidence on the shared camera assembly
 
 [TT1485](../../artifacts/tt1485_wrist_transfer/README.md) restored the same starting motor for each of eight fresh TT478 games on the corrected wrist assembly. Three trackers each scored 2+, 2+, 2+, 0, 2+, 0, 1, 2+. The plus marks a two-return cap. Reconstructed all 1,572 controls of the cutoff variant from wrist RGB, encoders and public feedback. All three tied. There were two immediate losses per player.

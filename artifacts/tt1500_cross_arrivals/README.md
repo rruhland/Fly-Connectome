@@ -1,0 +1,9 @@
+# Does motor stability predict a useful response to a different shot?
+
+**No advantage in this sample.** Compare two kinds of earlier recovery of the same missed shot. One survived at least 10 of 12 signed rate perturbations in [TT1478](../tt1478_motion_stability/README.md). The other fell below that threshold. On the eight nearest other launches the more stable recoveries earned 15.9% of returns versus 18.8% for the rest. Across all other launches the averages were 12.5% and 12.7%.
+
+Fourteen source shots had at least one movement in each group. Within a source, score each group on exactly the same physical arrivals, average over variants, then average equally across sources. Neighbors use the public TT1453 camera and joint features, with at most one of each launch ID in the nearest eight. All transfer comparisons exclude the source launch ID and physical release. Training and evaluation folds overlap. This test addresses the usefulness of the stability screen, with no claim that stability itself impairs transfer.
+
+The [trial matrix](summary.json) has 76 distinct within-source demonstrations from 34 previously missed arrivals and 72 evaluation rows. Each demonstration is a reflected joint reference history from [TT1476](../tt1476_rehearsal/README.md), tracked within the current rate limits. Reproduction on its own source succeeded in every case. On a different launch, always using the nearest demonstration earned 16/72 versus 24 for the incumbent. Filtering to the stable set earned 12. With hindsight, the incumbent and all eligible demonstrations together offered a legal action on 64 of 72. This ceiling motivated [paired learning](../tt1501_paired_policy/README.md).
+
+[Protocol](protocol.json) · [Runner](../../scripts/experimental/tt1500_cross_arrivals.py) · [Tests](../../tests/test_tt1500_cross_arrivals.py)
