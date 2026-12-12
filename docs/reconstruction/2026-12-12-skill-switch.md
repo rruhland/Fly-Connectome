@@ -1,5 +1,11 @@
 # Table tennis to consecutive paddle bounces
 
+## Does the first-rise gain keep the ball up?
+
+[TT1790](../../artifacts/tt1790_sustained_transfer/README.md) extended play to 4.5 s on two fresh releases under new simulated dynamics. TT1750 reached 14 verified consecutive flights at cutoff on C and five before a rim strike on D. The old table estimate with the same request range reached 13 and seven. The original player reached nine and seven. One drop per profile limits inference. No bounce practice or updates.
+
+[TT1792](../../artifacts/tt1792_drift_controls/README.md) on the same D release, TT1750 drifted from −9 to +84 mm relative to paddle center. Near-still air gave 13 flights at cutoff. Substituting C drive parameters alone gave seven before a rim strike. Test online centering separately from vertical calibration.
+
 ## First drops under two unseen combinations of contact and drive settings
 
 [TT1750](../../artifacts/tt1750_changed_contact/README.md) froze the exploratory TT1712 combination and enrolled eight fresh releases across two new settings. The simulator varied ball mass, paddle stiffness, damping, friction, motor gain, torque, armature, polling, delay and play. The controller had no profile identity or bounce practice. With a wrist and external camera, mean absolute first-rise error fell from 41.48 to 24.24 mm. All eight improved, one by only 0.039 mm. [Controls](../../artifacts/tt1753_first_rise_factors/README.md) changing only the estimate or only the minimum requested speed gave 35.10 and 41.09 mm.
