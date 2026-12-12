@@ -39,6 +39,16 @@ Twelve paired opening assignments per player gave 70, 26 and 20 arm returns acro
 
 [Late coaching](../../artifacts/tt1200_switch_coach/README.md) rescued six of eight historical slow faults. The enlarged motor index saved three on held-out launches from that same panel. On [twelve other assignments](../../artifacts/tt1205_blocked_feed/README.md), none of the seven matched first command changes saved a fault and one cost a win. The earlier raw comparison had charged the player for an immediately blocked delivery. The corrected prior player scored 31 and the expanded one 25. Use [TT1220](../../scripts/experimental/tt1220_clamp_guard.py) to screen future opponent actions. Keep the record of blocked deliveries and preserve both memory and score through them.
 
+### Adding the missing extremes
+
+The [earlier switching panels](../../artifacts/tt1235_switch_coverage/README.md) barely sampled the highest and widest contacts. [TT1250](../../scripts/experimental/tt1250_mixed_pressure.py) combines earlier counters with targeted attempts through timed, physically attained high and outer patches. [TT1251](../../artifacts/tt1251_mixed_pressure/README.md) replayed the same 12 starting assignments, earning median 3 and 36/36 physical opponent replies with no immediate failures. The arm legally returned 10/12 outer contacts and 4/5 high contacts. All four shots touched less than 150 ms after the bounce failed. Later shots with multiple large changes earned 10/21, consecutive multiple changes only 2/6. The incumbent player was unchanged. These scores primarily test exposure.
+
+![Position and timing across the 36 earned replies](../../artifacts/tt1252_pressure_audit/shots.png)
+
+The faster TT1189 historical arrivals give a useful discriminator. [Earlier initiation](../../artifacts/tt1210_rapid_onset/README.md) raised legal returns from seven to eight. Learning [pitch from strong returns](../../artifacts/tt1212_native_pitch/README.md) and using [transfer from bouncing](../../artifacts/tt1230_rebound_normal/README.md) both improved forward speed but did not increase the number of legal returns. [Optical coaching](../../artifacts/tt1245_early_coach/README.md) starting at normal onset reached 13/19, losing one previous win. The [common early joint direction](../../artifacts/tt1246_joint_transfer/README.md) recovered none across launch IDs. Keep these controls for future tests of learned stroke coordination.
+
+The slow response has a separate failure mode. Predicting the actual joint drive early and respecting individual rate limits saved one prior miss on [launch 15284](../../artifacts/tt1243_early_game/README.md). On [12 prospective starts](../../artifacts/tt1255_early_transfer/README.md), the proposed rule did not activate. Both policies had a median of two, one immediate failure and identical command histories. Treat the save as a demonstration of physical feasibility.
+
 ## From observation to joint commands
 
 Use [OnlinePlayer](../../artifacts/tt937_public_player/README.md) to run the standard controller. The 2,216-command parity test covers whole games including recovery, awards and a specialist activation.
