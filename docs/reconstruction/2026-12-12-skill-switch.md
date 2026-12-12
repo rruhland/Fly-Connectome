@@ -1,5 +1,11 @@
 # Table tennis to consecutive paddle bounces
 
+## Which table estimates transfer?
+
+[TT1900](../../artifacts/tt1900_wrist_priors/README.md) tested three new simulated releases with different dynamics. Full table calibration reached 13, 12 and 13 verified flights at 4.5 seconds, cold lost the ball after one each. Removing only camera registration reproduced those losses. All used the same designed wrist-only bounce controller and online tilt correction. The earlier table calibration included the external camera. No table gameplay memory or previous bounce records entered the player.
+
+[TT1902](../../artifacts/tt1902_round_rebound/README.md) fixed rebound at 0.8 after seeing the table estimate. Calibrated camera and arm still reached the cutoff on all three, rough camera and arm on none. Using the precise table estimate reduced first-ten height error from 26.89 to 18.89 mm. Survival beyond 4.5 seconds and hardware transfer remain untested on these settings.
+
 ## Online centering with one wrist camera
 
 [TT1840](../../artifacts/tt1840_optical_drift/README.md) updates a bounded paddle tilt once per descending optical track after a reversal. The memory retains 90% of the last correction and resets at each drop. With wrist and external cameras, four fresh paired releases reached ten verified flights in 4/4 online vs 1/4 frozen. [Latest correction alone](../../artifacts/tt1842_latest_flight/README.md) also lasted the full 4.5 seconds.
