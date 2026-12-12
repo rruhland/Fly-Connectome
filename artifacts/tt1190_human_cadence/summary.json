@@ -1,0 +1,203 @@
+{
+  "revision": "36471a76b969a0340df59258a813bf8214e68e7c",
+  "fps": 120,
+  "human_sources": {
+    "data/raw/game_data/train/game_1.json": {
+      "sha256": "ef0fdbf0a2dcb0bf1004a2f6a55c71e6dc1fc87939e5fa9aa7a14750dc8c25e0",
+      "windows": 61,
+      "same_side_s": [
+        0.78333,
+        0.84167,
+        1.0
+      ],
+      "reply_s": [
+        0.36667,
+        0.40833,
+        0.56667
+      ],
+      "after_bounce_s": [
+        0.075,
+        0.10833,
+        0.26667
+      ],
+      "reply_time_change_s": [
+        0.0,
+        0.01667,
+        0.06667
+      ]
+    },
+    "data/raw/game_data/train/game_2.json": {
+      "sha256": "7466f1f8c46316406ae224a17491354eac89f9cc2de858633b6f893573db4fe7",
+      "windows": 74,
+      "same_side_s": [
+        0.96083,
+        1.19167,
+        1.61583
+      ],
+      "reply_s": [
+        0.33583,
+        0.5625,
+        0.79583
+      ],
+      "after_bounce_s": [
+        0.09167,
+        0.21667,
+        0.38083
+      ],
+      "reply_time_change_s": [
+        0.0275,
+        0.125,
+        0.35667
+      ]
+    },
+    "data/raw/game_data/train/game_3.json": {
+      "sha256": "b15160849fb31d18147faacb81aa45284155064f9c590468a2e7933dba8f60bb",
+      "windows": 14,
+      "same_side_s": [
+        1.02333,
+        1.17917,
+        1.43333
+      ],
+      "reply_s": [
+        0.36917,
+        0.70417,
+        0.89333
+      ],
+      "after_bounce_s": [
+        0.15083,
+        0.23333,
+        0.38417
+      ],
+      "reply_time_change_s": [
+        0.03583,
+        0.19167,
+        0.38333
+      ]
+    },
+    "data/raw/game_data/train/game_4.json": {
+      "sha256": "9d6a558a1a933341b9c9beabc8561327da928e387d4fe743a492f76627207271",
+      "windows": 5,
+      "same_side_s": [
+        0.97833,
+        1.39167,
+        1.51167
+      ],
+      "reply_s": [
+        0.52333,
+        0.74167,
+        0.77
+      ],
+      "after_bounce_s": [
+        0.22,
+        0.45,
+        0.68333
+      ],
+      "reply_time_change_s": [
+        0.08,
+        0.15,
+        0.225
+      ]
+    },
+    "data/raw/game_data/train/game_5.json": {
+      "sha256": "df691b76600bd8e417322d3732e60507200c6e1d35507b9848ed66deccf44c3f",
+      "windows": 51,
+      "same_side_s": [
+        0.93333,
+        1.225,
+        1.43333
+      ],
+      "reply_s": [
+        0.35833,
+        0.575,
+        0.75
+      ],
+      "after_bounce_s": [
+        0.1,
+        0.14167,
+        0.275
+      ],
+      "reply_time_change_s": [
+        0.00833,
+        0.075,
+        0.26667
+      ]
+    }
+  },
+  "percentiles": [
+    10,
+    50,
+    90
+  ],
+  "human": {
+    "windows": 205,
+    "same_side_s": [
+      0.8,
+      1.15,
+      1.475
+    ],
+    "reply_s": [
+      0.35833,
+      0.525,
+      0.76333
+    ],
+    "after_bounce_s": [
+      0.08333,
+      0.15,
+      0.34667
+    ],
+    "reply_time_change_s": [
+      0.00833,
+      0.06667,
+      0.29667
+    ]
+  },
+  "human_forehand_backhand_changes": 63,
+  "human_technique_changes": 71,
+  "human_when_technique_changes": {
+    "windows": 71,
+    "same_side_s": [
+      0.90833,
+      1.225,
+      1.63333
+    ],
+    "reply_s": [
+      0.375,
+      0.56667,
+      0.85833
+    ],
+    "after_bounce_s": [
+      0.1,
+      0.20833,
+      0.39167
+    ],
+    "reply_time_change_s": [
+      0.03333,
+      0.175,
+      0.425
+    ]
+  },
+  "tt905_concatenated_sha256": "8c97cf7bb3e0d9a27fa9695baed46200253ef9dbb88aa92e452fb744248bafb5",
+  "tt905": {
+    "windows": 2923,
+    "same_side_s": [
+      1.5,
+      1.59583,
+      1.68333
+    ],
+    "reply_s": [
+      0.58167,
+      0.67292,
+      0.74583
+    ],
+    "after_bounce_s": [
+      0.22917,
+      0.2625,
+      0.29792
+    ],
+    "reply_time_change_s": [
+      0.01042,
+      0.05625,
+      0.15
+    ]
+  }
+}
