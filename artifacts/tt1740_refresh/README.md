@@ -1,0 +1,9 @@
+# Restoring the joint controller during practice
+
+**The refreshed evaluator reproduced 16/16 legal outcomes on the eight matched [TT1703](../tt1703_live_elbow/README.md) interventions and controls.** This includes 7346, where the previous fixed-command replay missed the observed save. Each arm used the same optical estimates through control ten. Across 138 command vectors from control six through the impact command, maximum normalized joint error was below 2×10⁻¹¹. The largest precontact joint and exit velocity errors were below 10⁻⁷ in radians and m/s respectively.
+
+The [TT1740 runner](../../scripts/experimental/tt1740_refresh.py) reads the original controller drive before servo correction, restores its gain, clips the ordinary rate, adds the edit and clips again. The training referee simulates the resulting joint and reference history with native actuators and table contact continuity. At control ten the policy can revise its remaining drive from that new history. Recompute the drive and repeat from the same control-six cut. Only training trials can see snapshots. All controller readouts use public camera and body inputs and the learner's own memory.
+
+[TT1742 audit](../tt1742_refresh_audit/summary.json) reconstructed the memory digest at each of 85 original onsets, including the empty extra credit array in TT1605 and TT1652. It checked actual commanded rates on both sides of the eight live pairs. Retaining the previous optical packets is still an approximation outside these validated pairs. Three contacts occurred by control ten, leaving some camera readings vulnerable to altered contact timing. Four other windows ended within one tick of contact. Full games remain necessary.
+
+[Protocol](protocol.json) · [Paired results](summary.json) · [Independent command checks](../../scripts/experimental/tt1742_refresh_audit.py) · [Broader practice](../tt1741_servo_practice/README.md)

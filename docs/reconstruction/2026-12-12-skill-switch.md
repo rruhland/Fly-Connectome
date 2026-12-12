@@ -1,5 +1,13 @@
 # Table tennis to consecutive paddle bounces
 
+## First drops under two unseen combinations of contact and drive settings
+
+[TT1750](../../artifacts/tt1750_changed_contact/README.md) froze the exploratory TT1712 combination and enrolled eight fresh releases across two new settings. The simulator varied ball mass, paddle stiffness, damping, friction, motor gain, torque, armature, polling, delay and play. The controller had no profile identity or bounce practice. With a wrist and external camera, mean absolute first-rise error fell from 41.48 to 24.24 mm. All eight improved, one by only 0.039 mm. [Controls](../../artifacts/tt1753_first_rise_factors/README.md) changing only the estimate or only the minimum requested speed gave 35.10 and 41.09 mm.
+
+Both primary arms produced three consecutive credited flights on every release. Flights two and three improved from 28.20 to 22.84 mm, a 19% reduction against a 20% criterion. These were 76-command tests with a specified task, known ball size and ready pose. They do not measure uncapped runs, learning from bounce rewards or hardware transfer.
+
+[TT1754](../../artifacts/tt1754_wrist_recheck/README.md) wrist-only during the same eight drops improved first-rise error from 34.05 to 15.35 mm with both cameras retained for earlier table calibration. [TT1752](../../artifacts/tt1752_alternating_revisit/README.md) alternated drops and four historical table starts with one player. All 304 drop commands and 1,081 table commands reproduced, including the table learning state. Table scores stayed 1, 1, 1 and 3 under the usual table settings.
+
 ## Learning the rebound from both sides of contact
 
 [TT1710](../../artifacts/tt1710_departure_view/README.md) reopened the wrist view two controls after the estimated strike. With a wrist and external camera this recovered both tracks on ten gentle table feeds. [TT1711](../../artifacts/tt1711_separate_flights/README.md) fitting separate flights reduced median absolute error in normal response from .079 to .020. The two estimates were .822 spanning contact and .901 with separate fits.
