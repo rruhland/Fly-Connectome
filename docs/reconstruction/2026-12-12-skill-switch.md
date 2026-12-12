@@ -1,5 +1,11 @@
 # Table tennis to consecutive paddle bounces
 
+## Looking around the paddle before touch
+
+[TT1621](../../artifacts/tt1621_roll_transfer/README.md) rotated the initial wrist reference by 0.30 radians on the same corrected wrist and left camera assembly. Across eight new lateral feeds, stereo plus short forecasts tracked the ball within 15 mm on 91/96 final frames vs 18/96 at the old pose. Direct stereo reached 61/96 vs 12/96 and wrist-only detection reached 51/96 vs one. The changed paddle angle introduced sideways velocity.
+
+[TT1623](../../artifacts/tt1623_release_roll/README.md) returned the wrist toward its original angle over five commands when stereo placed the ball beyond y = −0.73 m. On the reused lateral feeds, mean absolute lateral departure speed fell from 0.838 to 0.103 m/s. The original pose gave 0.003 m/s. This is a visibility and control result on simulated table calibration strokes. It still needs evaluation under varied gameplay and transfer to drops.
+
 ## Moving table contacts and forecast timing
 
 [TT1570–72](../../artifacts/tt1570_moving_table/README.md) used the corrected wrist and left camera assembly. Adjusting elbow and wrist preserved blade orientation and cleared the camera support. All 12 table contacts replayed. Fitting achieved paddle velocity reduced retrospective mean error from 0.055 to 0.040 m/s on eight held approaches. Restricting the estimate to observations through control 25, 79–219 ms before contact, increased error from 0.042 to 0.048 m/s. Seven of eight held strokes relied on the left camera and a centerline assumption. No new bounce tests or changes to the deployed response.

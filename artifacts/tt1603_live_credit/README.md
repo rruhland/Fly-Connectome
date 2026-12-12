@@ -1,0 +1,9 @@
+# A previous error changed a later live return
+
+In twelve historical TT1543 games with independent online memory, the value learner earned **30 returns versus 29** with its value updates frozen. Both had median 2, no immediate failures and all physical opponent replies. The only extra return came on launch 11157, the third game. The next incoming ball ended the streak. All 4,526 online and 4,423 frozen commands passed native reissue. The original TT1543 prior also scored 29.
+
+Before that opportunity the learner experienced a win and a loss on 13448, followed by a loss on 9198. The opening feed on 10141 failed before any arm opportunity. The two players received matching observations through decision +6 on 11157. The updated player used program 17. The frozen player kept the ordinary movement. Forward departure speed increased from 0.83 to 3.31 m/s. Leaving out just the loss on 9198 in the recorded history preserves all earlier choices and makes the learner choose the ordinary movement.
+
+[TT1606](../tt1606_reward_trace/summary.json) traces the updates to the two scores. Neither shot had positive net evidence for program 17 from the new rewards. The earlier losses reduced confidence in the ordinary stroke by more. The intervention carried risk, as shown by the [new panel](../tt1605_new_learning/README.md).
+
+The rosters had been studied before this diagnostic. Both roles use ordinary TT994 online updates except when another stroke took over. Only the new value readout is frozen in the control. The [audit](../tt1604_credit_audit/historical.json) independently regenerates every value decision, the selected joint commands and the stored feedback from the ordered public stream. [Player](../../scripts/experimental/tt1603_live_credit.py) · [Audit code](../../scripts/experimental/tt1604_credit_audit.py) · [Reward analysis](../../scripts/experimental/tt1606_reward_trace.py)
