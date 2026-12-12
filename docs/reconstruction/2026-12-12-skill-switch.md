@@ -1,0 +1,60 @@
+# Table tennis to consecutive paddle bounces
+
+## What transferred
+
+The first player recovered the direction of the paddle and the arm response from table tennis. It also learned how fast the ball leaves the face relative to its incoming speed. We supplied a different objective, a horizontal starting posture, a ball drop and a direct return rule. The rule asks for another flight above the paddle. No bounce examples or fitted bounce weights enter the initial checkpoint. The version that reached long runs was designed after inspecting the first, weaker pilot. It can adapt during the very first drop.
+
+- [TT1065](../../artifacts/tt1065_rotary_transfer/summary.json) fitted a rotary arm model to 1,542 previous pairs of encoders and visible paddle markers from [TT395](../../scripts/experimental/tt395_optical_board.py). On 525 held-out observations before the final fit, median center error was 1.05 mm and normal error 1.88°. The body model assumes a pan joint, three coplanar bends and wrist roll. The response to commands comes from [TT653](../../artifacts/tt653_body_feedback/README.md).
+- [TT1066](../../artifacts/tt1066_collision_transfer/table_tennis.json) estimated normal restitution of 0.770 from 320 usable approaches in the verified TT905 340. It uses encoders, estimated face pose and optical flight before and after contact. No hidden collision record enters the fit.
+- [TT1067](../../scripts/experimental/tt1067_return_skill.py) estimates gravity and relative rebound response from new camera and encoder histories. The first approach asked the arm to follow independent targets for position and tilt. Near the level posture, small vertical changes demand large joint excursions to hold tilt fixed. The heavier and slower arm moved down at several impacts.
+- [TT1069](../../scripts/experimental/tt1069_oriented_return.py) uses the measured coupling between tilt and height. A small change in pitch supplies the upward strike. A local inverse at the starting pose turns tilt and lateral requests into five direct joint commands. The learned arm response sets the phase lead. A gravity fit, observed rebound and horizontal drift update the next stroke. No rollout or backpropagation. This is an engineered task rule using shared experience. The player has not learned to invent a new objective or controller unaided.
+
+## What was measured
+
+The [court](../../artifacts/tt1060_bounce_world/README.md) scores individual free flights with at least 45 mm of rise, 65 ms of upward flight and 10 mm clearance after a valid strike. The gripper stays held. The initial ball center is 20–28 cm above the blade with ±12 mm horizontal variation per axis. This is a small near-vertical release range. The desired rise is 12 cm. RGB silhouettes and encoders supply the measurements at 60 Hz. The [wrist-only path](../../scripts/experimental/tt1061_wrist_bounce.py) uses the known 40 mm ball diameter for depth. The two-camera version uses one wrist and one external camera. Both assume calibrated camera geometry. These drops use a different wrist aim from the early table tennis camera study.
+
+**First pilot.** [TT1068](../../artifacts/tt1068_first_switch/summary.json) used external stereo. Three consecutive drops earned 3, 5, 4 in native physics, 1, 1, 1 under load and 7, 3, 7 in the lighter setup. Passive scores were 3, 3, 4 then 3, 3, 3 then 3, 3, 4. Both failures and the response design change matter when interpreting subsequent results.
+
+**After the controller change.** [TT1070](../../artifacts/tt1070_wrist_switch/summary.json) used three different releases per condition. Memory carried over drops within each setting. Both cameras survived all nine seven-second caps. Wrist alone survived seven and ended the other two at two and three bounces. An [independent audit](../../artifacts/tt1063_bounce_replay/README.md) reproduced RGB, command and flight evidence on eleven selected trials including both first loaded drops.
+
+**Previously unplayed physics.** [TT1071](../../artifacts/tt1071_unseen_switch/summary.json) used one matched new release per configuration. Each run started with table tennis experience alone. The controller never receives the [physics settings](../../artifacts/tt1075_held_physics/README.md). Researchers could see the benchmark specifications. All use one MuJoCo model family. A plus sign denotes play still in progress at the 40-second limit.
+
+| Simulated equipment | Wrist and exterior | Wrist alone |
+|---|---:|---:|
+| Worn, Earth gravity, 16.7 ms motor delay | 129+ | 128+ |
+| Stiff, 1.19 g, 12.5 ms motor delay | 140+ | 53 |
+
+[TT1073](../../artifacts/tt1073_transfer_witness/summary.json) independently reissued commands, reconstructed contact and free-flight awards and checked geometry at solver frequency. TT1071 also reconstructed commands from all recorded public observations. The long physics replay did not rerender RGB. All early runs inherit [an overlap](../../artifacts/tt1062_bounce_optics/README.md) of the blade and adjacent jaw. The original TT905 clearance audit covers nonadjacent parts only. [TT1064](../../artifacts/tt1064_clear_grasp/README.md) spaced the blade another 6 mm from the jaw, kept the same weld, recomputed inertia and reproduced 22 bounces in each of two shorter loaded trials with at least 2.53 mm clearance at that attachment.
+
+**Controls.** [TT1072](../../artifacts/tt1072_switch_controls/summary.json) compares survival over the first 210 commands of two releases in each development setting. Each surviving first drop continued to 420 commands before memory passed to the second. All six trained and all six frozen trials survived the comparison. With the fitted arm but a neutral collision coefficient only one survived. A simple nominal arm with no learned lag or prior experience survived five. A stationary paddle survived zero. The two required gains over cold and over frozen were absent. These results support effectiveness under the specific tests. They do not establish a reliable learning speed advantage over simple controllers.
+
+## Retention
+
+[TT1074](../../artifacts/tt1074_revisit/summary.json) started immediately after the TT905 340, reconstructed 2,400 commands and 129 updates against the archived two-camera worn-arm observations, then saved and loaded both memories. On switching back to the original table tennis camera rig and court, the same player reproduced all 2,716 controls, native events, 27 returns and ending table memory in the next historical game. The bounce estimates stayed unchanged. This checks isolated memory retention. The initial check used the table action stride for both tasks and found a one-unit floating-point discrepancy. Using each task's public stride restored exact parity.
+
+[Player](../../scripts/experimental/so101_return_tasks.py) accepts an explicit task at episode boundaries. Use the Python environment in the repository, with the repository and src on PYTHONPATH. The default table memory is the end of TT905. The player loads the table tennis body and collision fits separately and checks their hashes on restore.
+
+```python
+from pathlib import Path
+from scripts.experimental.so101_return_tasks import Player
+from scripts.experimental.tt1060_bounce_world import CENTER, RISE
+from scripts.experimental.tt1061_wrist_bounce import WristWorld
+from scripts.experimental.tt1064_clear_grasp import longer_neck
+
+with longer_neck():
+    world = WristWorld(view='wrist')
+try:
+    player = Player(world.limits, CENTER, RISE)
+    world.reset(42)
+    player.begin('bounce')
+    for _ in range(420):
+        if world.step(player.step(*world.observe())):
+            break
+    print(world.score, world.reason)
+    player.save(Path('return-memory.json'))
+    player.begin('table')
+finally:
+    world.close()
+```
+
+For table tennis, feed observations and public events as documented for [TT937](../../artifacts/tt937_public_player/README.md). For bouncing no hidden referee events are supplied. This is a research interface for simulation. Real-arm success, gripper fit under load, sensing and communication latency, actuator variation and robustness over arbitrary releases remain unverified.
