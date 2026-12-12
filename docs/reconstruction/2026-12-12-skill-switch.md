@@ -1,5 +1,9 @@
 # Table tennis to consecutive paddle bounces
 
+## Moving table contacts and forecast timing
+
+[TT1570–72](../../artifacts/tt1570_moving_table/README.md) used the corrected wrist and left camera assembly. Adjusting elbow and wrist preserved blade orientation and cleared the camera support. All 12 table contacts replayed. Fitting achieved paddle velocity reduced retrospective mean error from 0.055 to 0.040 m/s on eight held approaches. Restricting the estimate to observations through control 25, 79–219 ms before contact, increased error from 0.042 to 0.048 m/s. Seven of eight held strokes relied on the left camera and a centerline assumption. No new bounce tests or changes to the deployed response.
+
 ## Matching impact speed alone did not improve the first bounce
 
 [TT1510](../../artifacts/tt1510_gentle_feed/README.md) recorded 12 centered passive blocks at 1.238–2.075 m/s. Their median optical rebound estimate of 0.77090 was close to the faster TT1066 table estimate of 0.76954. All blocks landed short. [TT1511](../../artifacts/tt1511_table_response/README.md) measured a higher response for the firm paddle than the soft one on all four matched feeds.
