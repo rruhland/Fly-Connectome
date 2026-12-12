@@ -4,10 +4,11 @@
 
 | Test | What it establishes | Remaining limitation |
 |---|---|---|
-| [TT905](../../artifacts/tt905_confirmation/VERIFIED.md) | Verified 340 uninterrupted legal returns with 340 replies. | Wait for the full 48-start confirmation. |
-| [TT892](../../artifacts/tt892_fresh_adjustment/README.md) | **Online median 47.5**, no immediate failures in 24 fresh complete streaks. 1,596/1,599 replies and a [verified 232](../../artifacts/tt892_fresh_adjustment/VERIFIED.md). | Frozen reproduced every command. Only 31 of 67 sampled support cells had touches. [48-start confirmation](../../artifacts/tt905_confirmation/METHOD.md) under way. |
+| [TT905](../../artifacts/tt905_confirmation/VERIFIED.md) | **Online median 40.5**, one immediate failure in 48 additional complete streaks, 2,923/2,930 replies. Verified 340 uninterrupted. | Only 31/67 cells with touches. [One matched save against frozen](../../artifacts/tt939_online_difference/README.md). |
+| [TT892](../../artifacts/tt892_fresh_adjustment/README.md) | **Online median 47.5**, no immediate failures in 24 fresh complete streaks. 1,596/1,599 replies and a [verified 232](../../artifacts/tt892_fresh_adjustment/VERIFIED.md). | Frozen reproduced every command. Only 31 of 67 sampled support cells had touches. The wider partner remains a separate challenge. |
 | [TT872](../../artifacts/tt872_fresh_competence/README.md) | Online median 21.5 in 24 fresh complete streaks. TT553 median 3 on the same roster. 949/952 replies. | Two immediate failures. The frozen learner matched all 24 online scores. |
 | [TT872 independent verification](../../artifacts/tt872_fresh_competence/VERIFIED.md) | 147 and 194 uninterrupted returns against TT478. Full command replay and positive CAD clearance. | Both on a partner with limited variation in height. |
+| [TT934](../../artifacts/tt934_early_games/README.md) | Earlier high stroke raised mixed median from 3.5 to 6.5 on twelve historical games. [High flights](../../artifacts/tt935_mixed_transfer/README.md) improved from 2/8 to 6/9. | 70/71 replies. [Only two of six lateral losses](../../artifacts/tt936_lateral_options/README.md) had a winning movement in the player. |
 | [TT933](../../artifacts/tt933_label_actions/README.md) | TT905 first half, both success and fault history contributed to decisions that beat cold on matched shots. | Frozen TT892 memory also made those decisions. |
 | [TT931](../../artifacts/tt931_high_retention/README.md) | Earlier high skill earned 32 of 40 vs 25 historical, 26 without previous lessons. | These are developmental single responses on the same arrivals. |
 | [TT930](../../artifacts/tt930_early_high/README.md) | High movement starting at +6 learned from other launches saved six of seven selected failures. | Only faults that could be rescued by coaching. Success retention untested in this sample. |
@@ -21,6 +22,8 @@
 For qualification, score the actual online player with memory carried through at least 24 unseen preassigned starts, median ≥30 and at most one zero, then confirm on a larger fresh roster. Count each legal arm return. Opponent misses preserve the count. A serve adds zero. Only an arm failure ends a streak. Check actual physical workspace as well as the partner's answer rate. [TT892](../../artifacts/tt892_fresh_adjustment/METHOD.md) enrolled the adjusted player with the TT872 endpoint, excluding the historical TT889 practice updates.
 
 ## From observation to joint commands
+
+Use [OnlinePlayer](../../artifacts/tt937_public_player/README.md) to run the standard controller. The 2,216-command parity test covers whole games including recovery, awards and a specialist activation.
 
 1. The camera tracker feeds an estimate of ball position and velocity. At the first usable incoming cue, the player has joint angles, previous angles, the current joint target and a history of observations. During play it has no launch label, physical contact forecast from the court or future image.
 2. On a leftward projected crossing beyond 30 cm, [the selector](../../scripts/experimental/tt823_competence.py) compares success rates for two movements among nearby past cues. The specialized movement aligns [nine demonstrated joint sequences](../../artifacts/tt822_left_transfer/README.md) to the current optical time remaining. On other strokes the ordinary motor uses its learned movement model. A cue wider than 20 cm recruits [two extra estimates](../../artifacts/tt847_projection_consensus/README.md) using projected flight.
