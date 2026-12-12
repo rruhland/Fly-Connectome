@@ -4,6 +4,7 @@
 
 | Test | What it establishes | Remaining limitation |
 |---|---|---|
+| [TT905](../../artifacts/tt905_confirmation/VERIFIED.md) | Verified 340 uninterrupted legal returns with 340 replies. | Wait for the full 48-start confirmation. |
 | [TT892](../../artifacts/tt892_fresh_adjustment/README.md) | **Online median 47.5**, no immediate failures in 24 fresh complete streaks. 1,596/1,599 replies and a [verified 232](../../artifacts/tt892_fresh_adjustment/VERIFIED.md). | Frozen reproduced every command. Only 31 of 67 sampled support cells had touches. [48-start confirmation](../../artifacts/tt905_confirmation/METHOD.md) under way. |
 | [TT872](../../artifacts/tt872_fresh_competence/README.md) | Online median 21.5 in 24 fresh complete streaks. TT553 median 3 on the same roster. 949/952 replies. | Two immediate failures. The frozen learner matched all 24 online scores. |
 | [TT872 independent verification](../../artifacts/tt872_fresh_competence/VERIFIED.md) | 147 and 194 uninterrupted returns against TT478. Full command replay and positive CAD clearance. | Both on a partner with limited variation in height. |
