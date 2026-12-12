@@ -49,3 +49,38 @@ def test_native_340():
     assert count == 340 and z['controls'] == sum(a['controls'] for a in z['points']) == 32697
     assert z['samples'] == sum(a['clearance']['native_steps_and_final'] for a in z['points']) == 261568
     assert z['nearest'] == min(a['clearance']['nearest']['signed_m'] for a in z['points']) > .01015
+
+
+def test_complete_confirmation():
+    from pathlib import Path
+    from statistics import median
+    s = _read(H.ROOT/'summary.json')
+    assert s['panel_pass'] and s['acceleration'] and s['opponent_target']
+    assert s['protocol']==_hash(H.PLAN) and s['auditor']==_hash(Path(H.A.__file__))
+    with H.context():
+        p = H.E.check()
+        for role in H.ROLES:
+            audit = _read(H.ROOT/f'audit-{role}.json')
+            assert (audit['protocol'],audit['auditor'])==(s['protocol'],s['auditor'])
+            a = s['results'][role]
+            assert a==dict(audit['result'],different_openings=[])
+            assert a['openings']==s['results']['carry']['openings']
+            assert a['files']==[_hash(H.E.path(role,i)) for i in range(48)]
+            assert a['counts']['faults']==len(a['scores'])==48
+            assert a['total']==sum(a['scores']) and a['median']==median(a['scores'])
+        a = s['results']['carry']
+        state = p['start']
+        for i,score in enumerate(a['scores']):
+            g = _read(H.E.path('carry',i))
+            assert g['complete'] and g['start']==state and not g['donor']
+            assert g['protocol']==s['protocol'] and g['points'][-1]['reason']=='arm_fault'
+            assert H.E.S.match.verify_stream(g,p['deck'],i)==score
+            state = g['end']
+    assert state['n']==a['end']==[244,10167] and len(state['lessons'])==345
+    assert a['median']==40.5 and a['reached']==30 and a['zeros']==1
+    assert [(h['median'],h['zeros']) for h in a['halves']]==[(30.5,1),(46.5,0)]
+    assert a['total']==2930 and sum(a['replies']['answers'])==2923
+    assert a['workspace']['grid']['offered']==31
+    assert a['workspace']['contacts']['z']['touch']==[14,2964,0]
+    assert s['results']['cold']['first_net']==3
+    assert s['results']['locked']['changes'][0]['scores']==[80,1]
