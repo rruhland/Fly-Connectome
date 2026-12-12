@@ -1,5 +1,11 @@
 # Table tennis to consecutive paddle bounces
 
+## Learning rebound from the wrist
+
+[TT1990–92](../../artifacts/tt1991_wrist_rebound/README.md) timed ten table strikes using wrist observations alone and fit nine. Their median effective response of 0.929 replaced the assumed 0.8. First-rise mean error on J/K/L fell from 35 to 13 mm, while errors on flights two through ten rose from 12 to 25 mm. All three reached the cutoff in both conditions. The contact speed estimate ran high on faster table feeds.
+
+[TT2000](../../artifacts/tt2000_height_memory/README.md) corrected the effective response after each observed apex on four fresh simulated releases. On matched later flights, mean error fell from 25.46 to 18.30 mm. Both measured variants reached ten consecutive flights on three of four. Starting the update at 0.5 reached ten once. Fixed 0.8 reached ten on all four. Every role retained table motor timing and tilt correction. The R adaptive trial recorded ten total awards with only four consecutive from release.
+
 ## Removing external camera inputs
 
 [TT1960](../../artifacts/tt1960_wrist_registration/README.md) estimated wrist orientation from a removable surveyed target and encoders, with 1.19 px RMS error on three later frames from the same sweep. It matched TT1900's 13, 12 and 13 flights using the earlier externally fitted paddle and rebound priors.
