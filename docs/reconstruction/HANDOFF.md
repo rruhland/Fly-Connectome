@@ -247,6 +247,9 @@ The user resumed research with autonomous short pilots and early stopping, balan
 
 - [TT923](../../artifacts/tt923_high_reuse/README.md) adding four high lessons from +10 saved only one of seven TT910 failures. [TT924](../../artifacts/tt924_protected_cues/README.md) earlier cue support exposed six protected wins per group on withheld launches. Stop both.
 
+- [TT925](../../artifacts/tt925_left_revisit/README.md) after TT892 estimated 24/36 left, 58 powered replies on 58 returns. [TT927](../../artifacts/tt927_left_exact/README.md) finished paired TT926 with one unequal bounce removed. Earlier selection did not retain its advantage. 24/35 carried, 26 empty, 25 ordinary and 29 achievable from these movements.
+- [TT928](../../artifacts/tt928_high_handoff/README.md) seven known coachable high misses, exact teacher feedback drive at +6 recovered six vs one at +10. [TT929](../../artifacts/tt929_slew_warning/README.md) early energy detects all seven plus 25 archived wins, but predicted reference deadlines did not help. [TT930](../../artifacts/tt930_early_high/README.md) other-launch lessons in the TT910 field at +6 recovered six. Test all earlier high exposures under [TT931](../../artifacts/tt931_high_retention/protocol.json) before broad adoption. No historical control or practice feeds TT905.
+
 ### Next research cycle
 
 The first panel passed. TT892 carried from TT872 through 24 preassigned starts. Continue [TT905](../../artifacts/tt905_confirmation/METHOD.md) enrolled in a2a2d0fe from TT892 carry-23 (196 faults, 7,237 legal, 253 skill records). Unchanged motor and learning rules, 48 disjoint TT478 starts. No practice updates enter the confirmation. Keep all results separate. Preserve TT553, previous motor, locked, cold and reset controls. Run to actual arm faults. Require median ≥30, at most one zero on the first 24 and at most two overall. Wider play is still unresolved.
