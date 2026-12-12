@@ -1,5 +1,13 @@
 # Table tennis to consecutive paddle bounces
 
+## Removing external camera inputs
+
+[TT1960](../../artifacts/tt1960_wrist_registration/README.md) estimated wrist orientation from a removable surveyed target and encoders, with 1.19 px RMS error on three later frames from the same sweep. It matched TT1900's 13, 12 and 13 flights using the earlier externally fitted paddle and rebound priors.
+
+[TT1970](../../artifacts/tt1970_wrist_chain/README.md) replaced the paddle fit with a surveyed kinematic chain and the instructed level home pose. Delay came from a fit to table-tennis encoder and reference records alone. The older table data were generated with other cameras. The actor assumes 0.8 rebound based on previous studies. Three fresh matched releases yielded 13, 14 and 13 verified flights at cutoff. Removing the delay estimate yielded 12, 13 and six. Mean absolute first-rise error fell from 78.89 to 35.02 mm. The externally informed reference achieved 22.20 mm.
+
+[TT1972](../../artifacts/tt1972_wrist_stress/summary.json) tested the same direct player on four more extreme combinations. Online tilt correction and frozen each reached ten on three, including both altered-gravity settings. Different failures mean no reliable adaptation gain. These simulations do not establish transfer to hardware.
+
 ## Which table estimates transfer?
 
 [TT1900](../../artifacts/tt1900_wrist_priors/README.md) tested three new simulated releases with different dynamics. Full table calibration reached 13, 12 and 13 verified flights at 4.5 seconds, cold lost the ball after one each. Removing only camera registration reproduced those losses. All used the same designed wrist-only bounce controller and online tilt correction. The earlier table calibration included the external camera. No table gameplay memory or previous bounce records entered the player.
