@@ -1,0 +1,7 @@
+# Two-phase arm motion under rapid returns
+
+A single correction failed to protect the two previous wins. The [TT1210 camera cue](../tt1210_rapid_onset/README.md) marked 11 of 19 incoming replies on TT1189, with two wins and nine misses. In training, each of 96 motions changed shoulder, elbow and wrist drive together for 14 controls, reversing direction after four, six or eight controls. The base and wrist roll retained ordinary feedback. We tested each pulse at 80%, 100% and 120% strength. [TT1105](../tt1105_replay_physics/README.md) reproduced the 11 original awards. It refreshed joint feedback while retaining the original camera-derived drive during practice.
+
+Across 3,168 altered practice shots, no pulse shape preserved both wins even at nominal strength. After excluding each target launch from practice, the rule required retention of all remaining wins at all three doses and two nominal saves. Only one of 11 active arrivals qualified for a change. In [TT1271 native replay](../tt1271_pulse_replay/summary.json), that change spoiled the prior win on launch 6381. Reversing it also spoiled the win. Total legal responses fell from 7 to 6 of 19. Stop the shared pulse.
+
+[Protocol](protocol.json) · [Practice records](practice.json.gz) · [Held-launch policies](policies.json) · [Training](../../scripts/experimental/tt1270_two_phase.py) · [Native replay](../../scripts/experimental/tt1271_pulse_replay.py) · [Follow-up using nearby outcomes](../tt1272_local_reward/README.md)
