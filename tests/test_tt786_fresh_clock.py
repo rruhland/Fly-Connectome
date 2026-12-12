@@ -56,3 +56,23 @@ def test_reply_interval_is_weighted_by_legal_returns():
     a = A.replies([0,1,9],[0,0,9])
     assert a['rate']==.9 and a['bootstrap95']==[0.,1.]
     assert A.replies([0],[0])['rate'] is None
+
+
+def test_sealed_online_result_and_continuations():
+    s = _read(M.ROOT/'summary.json')
+    assert s['protocol']==_hash(M.PLAN) and s['audit']==_hash(Path(A.__file__))
+    assert not s['panel_pass'] and s['opponent_target'] and not s['acceleration']
+    d = _read(M.PLAN)['deck']
+    a = s['results']['carry']
+    assert a['counts']['live']==len(a['scores'])==24
+    assert a['end']==[72,2459] and a['counts']['faults']==24
+    assert a['total']==831 and a['median']==17.5 and a['zeros']==1
+    assert a['counts']['answers']==830 and a['coverage']['unique']==855
+    assert a['scores']==s['results']['cold']['scores']==s['results']['locked']['scores']
+    assert all(r['openings']==a['openings'] for r in s['results'].values())
+    for role,r in s['results'].items():
+        assert r['files']==[_hash(M.path(role,i)) for i in range(24)]
+    for index,expected in ((12,[(0,0),(0,65)]),(23,[(0,8),(8,10)])):
+        _,g = M.resolve('carry',index)
+        assert [(p['opening_count'],p['closing_count']) for p in g['points']]==expected
+        assert M.S.match.verify_stream(g,d,index)==expected[-1][1]
