@@ -1,5 +1,13 @@
 # Table tennis to consecutive paddle bounces
 
+## Returning the wrist on new approaches
+
+[TT1670](../../artifacts/tt1670_new_approach/README.md) verified 36 table contacts on 12 new feeds. With a wrist and external camera, rolling back on a stereo cue tracked 128/144 final observations within 15 mm including brief forecasts, against 41 in the original pose and 134 held rolled. Mean absolute lateral exit speed was 0.082 m/s vs 0.816 held and 0.016 original. These are calibration strokes.
+
+[TT1671](../../artifacts/tt1671_early_clock/README.md) fit a shoulder response from 202 earlier encoder samples. Mean timing error fell from 10.23 to 8.02 ms. [TT1673](../../artifacts/tt1673_clock_inputs/README.md) substituting an assumed centerline at the same stereo trigger gave 9.14 ms. This still requires stereo.
+
+[TT1672](../../artifacts/tt1672_delay_transfer/README.md) applied the difference in shoulder lag to a multi-joint bounce. On eight new matched first drops with gusts, mean absolute rise error increased from 32.77 to 33.15 mm. Substituting shoulder lag alone gave 37.79 mm. All overshot the 120 mm target. No bounce training preceded those attempts. This test retained nominal contact physics. The unexplained vertical excess under changed actuation remains a stronger target than this lag adjustment.
+
 ## Looking around the paddle before touch
 
 [TT1621](../../artifacts/tt1621_roll_transfer/README.md) rotated the initial wrist reference by 0.30 radians on the same corrected wrist and left camera assembly. Across eight new lateral feeds, stereo plus short forecasts tracked the ball within 15 mm on 91/96 final frames vs 18/96 at the old pose. Direct stereo reached 61/96 vs 12/96 and wrist-only detection reached 51/96 vs one. The changed paddle angle introduced sideways velocity.
