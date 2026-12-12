@@ -60,3 +60,26 @@ def test_native_century_evidence_and_memory_continuity():
         assert c['eligibility']['cutoff']==memory.cutoff()
         memory.update(c['eligibility'],c['legal'])
     assert memory.n==86 and memory.state()==a['end']
+
+
+def test_complete_roles_and_first_divergences():
+    from scripts.experimental.tt4_transfer_trial import _hash,_read
+    f = P.ROOT/'summary.json'
+    s = _read(f)
+    c = _read(P.ROOT/'contrast.json')
+    assert c['summary']==_hash(f)
+    for name in P.ROLES:
+        r = s['results'][name]
+        assert len(r['scores'])==r['audit']['arm_fault']==24
+        assert r['audit']['paid']==sum(r['scores'])==r['total']
+        assert r['zeros']==0
+        assert r['files']==[_hash(P.ROOT/f'{name}-{i:02}.json.gz') for i in range(24)]
+    assert c['result']['frozen']['counts']==dict(both=10,other=1)
+    assert c['result']['reset']['counts']==dict(both=5,other=1)
+    assert s['motor'] and not s['learning']
+
+
+def test_measured_delay_stops_on_first_eligible_frame():
+    from scripts.experimental import tt755_slow_sight as S
+    ticks = [None]*11+[dict(x=[0.,-1.53+.06*d,1.,0.,-3.6,1.]) for d in (9.,7.,6.,4.)]
+    assert S.wait(ticks,6.)==3

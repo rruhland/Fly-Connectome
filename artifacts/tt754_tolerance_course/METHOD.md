@@ -29,3 +29,32 @@ All games use the historical TT595 closing assignments in order within each lear
 For each start first try to reconstruct the incoming branch from the corresponding TT747 point for frozen, or the frozen point for the two learners. Recompute each movement command and all threshold decisions from the recorded public inputs. The controller outside the movement windows is identical across all roles. Only a complete point with every command matching can be reused. On any difference discard the speculative memory, run the full point from its original launch with live cameras and continue natively on every subsequent serve. The audit verifies matching event, placement, control and assignment data on reused points and recalculates the reward, cutoff and memory timeline throughout. CPU totals in the course report exclude historical simulation time on reused points.
 
 [Game 0](VERIFIED.md) additionally has an independent signed-command replay without any learner or optical computation, including articulated clearance checks at every native physics step and the final state.
+
+## Handling the long fixed point
+
+The original fixed game at index 20 hit the inherited 24,000-control cutoff. The worker rejected this censored result before writing a game file. The rerun uses the identical assignment, seed, physics and policy and increases only the non-scoring time ceiling to 1,000,000 controls. Both online roles run that start independently with the same longer limit so that a delayed frozen point cannot block their comparison. No arm failure is manufactured at a clock limit. The running progress log is diagnostic only. The completed game and its event ledger determine credit. The report permits a missing donor hash only for these two independently played points and requires zero reuse there.
+
+All three controllers' other games started with the original or extended clock limit and completed below 24,000 controls per point. The script below shows a reproduction schedule including the horizon adjustment. Already complete assignments are skipped with protocol and memory checks. Use a separate checkout or preserve archived outputs if recomputing from scratch.
+
+```bash
+m=scripts.experimental.tt754_tolerance_course
+r=scripts.experimental.tt754_report
+for i in 0 1 2 3; do python -m "$m" "$i" & done
+wait
+for role in carry reset; do python -m "$m" "$role" & done
+wait
+python -m "$r" frozen-gate
+python -m "$r" pilot
+python -m scripts.experimental.tt754_long_point 0 &
+for i in 1 2 3; do python -m "$m" "$i" extend & done
+wait
+```
+
+```bash
+for role in carry reset; do python -m scripts.experimental.tt754_finish "$role" & done
+wait
+python -m scripts.experimental.tt754_report report
+python -m scripts.experimental.tt754_report witness
+python -m scripts.experimental.tt754_checkpoint
+python -m scripts.experimental.tt754_fixed_witness 16
+```
