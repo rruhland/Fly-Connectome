@@ -199,3 +199,24 @@ def test_old_grasp_overlaps_both_jaws_at_reset():
         assert parts['learner_moving_jaw_so101_v1']['gap_m'] < -.002
         assert parts['learner_wrist_camera_mount']['gap_m'] > .05
         assert parts['learner_wrist_camera']['gap_m'] > .06
+
+
+def test_long_pairs_memory_chain_and_live_openings():
+    from scripts.experimental import tt1054_review as summary
+    check = summary.review()
+    assert check == _read(summary.race.ROOT/'paired.json')
+    assert check['omitted'] == ['fixed']
+    hybrid = check['results']['online']
+    wrist = check['results']['wrist']
+    assert hybrid['scores'] == [253, 87, 45, 8, 51, 22, 151, 44]
+    assert hybrid['total'] == 661 and hybrid['median'] == 48
+    assert wrist['total'] == 32 and wrist['median'] == 2
+    assert hybrid['longest_point'] == 187 and wrist['longest_point'] == 13
+    assert hybrid['games'][-1]['calibration_pairs'] == 22145
+    assert hybrid['games'][-1]['timing_counts'] == [204, 7892]
+    assert hybrid['games'][-1]['routing_examples'] == 273
+    for a, b in zip(hybrid['games'], wrist['games'], strict=True):
+        assert a['opening_events'] == b['opening_events']
+        assert a['returns'] > b['returns']
+        assert a['regenerated'] > 0 and b['regenerated'] > 0
+        assert b['calibration_pairs'] == 82
