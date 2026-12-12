@@ -2,6 +2,8 @@
 
 ## Results to keep separate
 
+The original gripper has [up to 3.50 mm interference](../../artifacts/tt1062_bounce_optics/README.md) between the blade and adjacent jaws. Earlier CAD clearance checks cover nonadjacent pairs. The original scores still describe native play in that model. [The transfer study](2026-12-12-skill-switch.md) identifies results using the separate corrected attachment and moving cameras.
+
 | Test | What it establishes | Remaining limitation |
 |---|---|---|
 | [TT905](../../artifacts/tt905_confirmation/VERIFIED.md) | **Online median 40.5**, one immediate failure in 48 additional complete streaks, 2,923/2,930 replies. Verified 340 uninterrupted. | Only 31/67 cells with touches. [One matched save against frozen](../../artifacts/tt939_online_difference/README.md). |
