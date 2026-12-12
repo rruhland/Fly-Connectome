@@ -1,5 +1,9 @@
 # Table tennis to consecutive paddle bounces
 
+## New wrist-only dynamics and table retention
+
+[TT2180–2184](../../artifacts/tt2182_gravity_transfer/README.md) measured vertical acceleration from wrist images and carried it with the height response through four fresh simulated physics combinations. Consecutive flights were 13/14/12/3 with carry, 13/7/13/0 on reset and 13/14/10/0 with gravity fixed. First rise mean absolute error was 26.51 mm with carry, 33.51 on reset and 187.92 with a cold rebound estimate. These are follow-up measurements including unqualified flights. All four hybrid table revisits on the same attachment matched exactly. The fourth carried drop ended at 65 commands. Both reset variants survived it despite an initial unqualified rise.
+
 ## Does the next drop benefit?
 
 [TT2020–21](../../artifacts/tt2020_second_drop/README.md) carried the previous drop's effective rebound into a new release under the same simulated physics. It reached ten consecutive flights on three of four releases vs two on reset, but rotating estimates between setups reached ten on all four. First-rise error rose to 34.09 mm vs 27.02 mm on reset. Waiting until after the first rise to restore the estimate tied rotated memory on three of four. R with immediate carry earned 12 total awards but the second strike missed a qualifying rise. Only one counted from release.
