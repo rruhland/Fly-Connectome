@@ -1,0 +1,7 @@
+# Depth control from the wrist
+
+Reconstructed all commands in 22 archived TT1070 and TT1071 trials using just the observed camera measurements, encoders, references and carried estimates. On the three wrist losses the arm model estimated a peak descent **44–62 mm** below the initial paddle position in the last second. Every capped wrist trial stayed within 16 mm in its last second. One loss had seven consecutive missing readings midflight. The other two had no missing velocity packets after the opening acquisition. This is a retrospective comparison. The descent is an encoder estimate.
+
+The TT1065 model predicts that each radian of pitch correction also shifts the paddle vertically by about 277 mm at the starting posture. To reduce large reversals, [Damped](../../scripts/experimental/tt1095_depth_feedback.py) changes the requested outgoing depth velocity. Let y be the forecast depth error, v the incoming depth velocity and T the desired free flight time. TT1069 requests −y/T. The new request is (v − y/T)/4. Assuming the requested velocity is attained and constant for a flight, both eigenvalues of the discrete position and velocity response are ½. The real moving paddle only approximates that model. The other axis, timing, rebound learning and public sensor interface are unchanged. No parameter was fit to bounce examples.
+
+[Protocol](protocol.json) · [Data](summary.json) · [Pilot](../tt1096_damped_pilot/README.md) · [Replication](../tt1097_depth_transfer/README.md)
