@@ -1,5 +1,11 @@
 # Table tennis to consecutive paddle bounces
 
+## Online centering with one wrist camera
+
+[TT1840](../../artifacts/tt1840_optical_drift/README.md) updates a bounded paddle tilt once per descending optical track after a reversal. The memory retains 90% of the last correction and resets at each drop. With wrist and external cameras, four fresh paired releases reached ten verified flights in 4/4 online vs 1/4 frozen. [Latest correction alone](../../artifacts/tt1842_latest_flight/README.md) also lasted the full 4.5 seconds.
+
+[TT1830](../../artifacts/tt1830_wrist_drift/README.md) tested wrist-only deployment after the original two-camera table calibration. Online reached ten on 4/4 fresh releases vs 2/4 frozen. The first rise stayed identical within each pair. On E and F the player faced new combinations of wind, contact and actuator dynamics. Later TT1832 wrist-only pairs on D and F yielded **44 verified consecutive flights each** at a 15-second cutoff with memory. Latest-only yielded 43 each, also capped. Memory reduced depth errors from 35.98 and 37.32 mm to 10.33 and 10.08 mm. This is a precision improvement. Survival differences at longer durations, cold controls, wrist-only calibration and hardware remain open.
+
 ## Does the first-rise gain keep the ball up?
 
 [TT1790](../../artifacts/tt1790_sustained_transfer/README.md) extended play to 4.5 s on two fresh releases under new simulated dynamics. TT1750 reached 14 verified consecutive flights at cutoff on C and five before a rim strike on D. The old table estimate with the same request range reached 13 and seven. The original player reached nine and seven. One drop per profile limits inference. No bounce practice or updates.
