@@ -1,5 +1,11 @@
 # Table tennis to consecutive paddle bounces
 
+## Latest evidence on the shared camera assembly
+
+[TT1485](../../artifacts/tt1485_wrist_transfer/README.md) restored the same starting motor for each of eight fresh TT478 games on the corrected wrist assembly. Three trackers each scored 2+, 2+, 2+, 0, 2+, 0, 1, 2+. The plus marks a two-return cap. Reconstructed all 1,572 controls of the cutoff variant from wrist RGB, encoders and public feedback. All three tied. There were two immediate losses per player.
+
+[TT1495](../../artifacts/tt1495_transfer_support/README.md) checked what changes after the latest six oblique-view games. Their 56 returns updated only the table field, which the bouncing player does not read. The impact estimate learned earlier from 320 table strikes at 3.04–5.10 m/s is applied at 1.16–2.17 m/s in 485 recovered optical observations during six bounce trials. Four crossings were unresolved. [TT1496](../../artifacts/tt1496_table_support/README.md) found just one strike in that range among 786 accepted table measurements. It was near the rim. These observations establish a training gap. They cannot establish an impact model error. Test a shared update using centered gentle table impacts with no bounce training and measure matched first-drop performance under unknown dynamics.
+
 ## What transferred
 
 The first player recovered the direction of the paddle and the arm response from table tennis. It also learned how fast the ball leaves the face relative to its incoming speed. We supplied a different objective, a horizontal starting posture, a ball drop and a direct return rule. The rule asks for another flight above the paddle. No bounce examples or fitted bounce weights enter the initial checkpoint. The version that reached long runs was designed after inspecting the first, weaker pilot. It can adapt during the very first drop.
