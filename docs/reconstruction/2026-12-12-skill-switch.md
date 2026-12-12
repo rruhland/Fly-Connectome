@@ -108,3 +108,9 @@ For table tennis, feed observations and public events as documented for [TT937](
 ## Keeping the bounce estimate during a wrist occlusion
 
 [TT1415–19](../../artifacts/tt1417_tail_review/README.md) found a case where the ray history expired while the last valid estimate was still in use. The fallback tracked a descent after the ball bounced. Synchronizing the history and fit lifetime reduced 90th-percentile error from 167 to 62 mm over 92 matched historical incoming ticks. Availability rose to 101/107. In four historical live starts with a two-return cap the player earned two returns against four previously. One previously successful start changed command at a new estimate with 83 mm error. Distinguish retaining trajectory evidence internally from acting on a prediction during occlusion. No change to the default tracker or the prior bounce transfer results.
+
+## Internal visual memory and control reliability
+
+[TT1440–44](../../artifacts/tt1441_retained_play/README.md) kept ray support up to 240 ms but restored the 145 ms limit for supplying the predicted track. The four historical wrist games recovered the previous 0, 2+, 2+, 0 scores. On 6910, eight native runs varied all three old estimates sent to the motor. Delivering the 183 ms old estimate at tick 83 turned every matched two-return result into zero, independent of the two earlier estimates. This is evidence on one inspected approach.
+
+[TT1445](../../artifacts/tt1445_launch_error/README.md) fed wrist-observed launch errors into effective rebound estimates. On flights two through five, mean height error changed from 12.2 to 18.2 mm in soft physics and 18.0 to 16.1 mm in firm physics. All eight trials survived five flights. The prior controllers differed across conditions. The new method beat frozen settings on seven of eight releases but missed its comparison against both earlier online methods. No real-arm inference.
