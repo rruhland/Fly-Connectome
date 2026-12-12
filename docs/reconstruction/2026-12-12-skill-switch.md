@@ -1,5 +1,9 @@
 # Table tennis to consecutive paddle bounces
 
+## Does the next drop benefit?
+
+[TT2020–21](../../artifacts/tt2020_second_drop/README.md) carried the previous drop's effective rebound into a new release under the same simulated physics. It reached ten consecutive flights on three of four releases vs two on reset, but rotating estimates between setups reached ten on all four. First-rise error rose to 34.09 mm vs 27.02 mm on reset. Waiting until after the first rise to restore the estimate tied rotated memory on three of four. R with immediate carry earned 12 total awards but the second strike missed a qualifying rise. Only one counted from release.
+
 ## Learning rebound from the wrist
 
 [TT1990–92](../../artifacts/tt1991_wrist_rebound/README.md) timed ten table strikes using wrist observations alone and fit nine. Their median effective response of 0.929 replaced the assumed 0.8. First-rise mean error on J/K/L fell from 35 to 13 mm, while errors on flights two through ten rose from 12 to 25 mm. All three reached the cutoff in both conditions. The contact speed estimate ran high on faster table feeds.
