@@ -31,6 +31,14 @@ The original gripper has [up to 3.50 mm interference](../../artifacts/tt1062_bou
 
 For qualification, score the actual online player with memory carried through at least 24 unseen preassigned starts, median ≥30 and at most one zero, then confirm on a larger fresh roster. Count each legal arm return. Opponent misses preserve the count. A serve adds zero. Only an arm failure ends a streak. Check actual physical workspace as well as the partner's answer rate. [TT892](../../artifacts/tt892_fresh_adjustment/METHOD.md) enrolled the adjusted player with the TT872 endpoint, excluding the historical TT889 practice updates.
 
+## Rapid changes and human pace
+
+The [switching opponent](../../artifacts/tt1187_switch_games/README.md) samples anew from the previous shot and the observed incoming ball. It tests physical paddle paths, table bounce and timed near-arm patches before choosing a response. The player never receives these details. Measure actual consecutive arrivals against [declared thresholds](../../artifacts/tt1185_switch_audit/README.md) for lateral position, height, pace, angle and depth. Two changes can be correlated. A reset breaks the sequence of shots even when the score carries.
+
+Twelve paired opening assignments per player gave 70, 26 and 20 arm returns across the scheduled, switching and earlier partners. The median fell from 4 to 1.5 to 1. The opponents supplied 70/70, 26/26 and 19/20 replies. Only the earlier partner approached the [human sample](../../artifacts/tt1190_human_cadence/README.md) on the incoming leg. The [same arm](../../artifacts/tt1206_arm_tempo/README.md) still struck every 1.45 s at the median against 1.15 s in those recordings. All 19 of its later arrivals were touched. The issue includes how the arm departs from contact. Including timing and the whole reachable area remains important even if rallies initially shorten.
+
+[Late coaching](../../artifacts/tt1200_switch_coach/README.md) rescued six of eight historical slow faults. The enlarged motor index saved three on held-out launches from that same panel. On [twelve other assignments](../../artifacts/tt1205_blocked_feed/README.md), none of the seven matched first command changes saved a fault and one cost a win. The earlier raw comparison had charged the player for an immediately blocked delivery. The corrected prior player scored 31 and the expanded one 25. Use [TT1220](../../scripts/experimental/tt1220_clamp_guard.py) to screen future opponent actions. Keep the record of blocked deliveries and preserve both memory and score through them.
+
 ## From observation to joint commands
 
 Use [OnlinePlayer](../../artifacts/tt937_public_player/README.md) to run the standard controller. The 2,216-command parity test covers whole games including recovery, awards and a specialist activation.
