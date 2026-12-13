@@ -1,5 +1,9 @@
 # Table tennis to consecutive paddle bounces
 
+## Returning to the table with the wrist calibration
+
+[TT2250–2259](../../artifacts/tt2250_wrist_table/README.md) reused TT1960 registration on the same assembly in eight fresh table games. Median 1.5, four immediate arm losses. A more accurate scan gave a 20 on one historical opening and no median gain. Earlier table practice used other cameras. The single wrist supplied the registration and live play images in this panel. Interleaved retention with this new scan remains untested.
+
 ## New wrist-only dynamics and table retention
 
 [TT2180–2184](../../artifacts/tt2182_gravity_transfer/README.md) measured vertical acceleration from wrist images and carried it with the height response through four fresh simulated physics combinations. Consecutive flights were 13/14/12/3 with carry, 13/7/13/0 on reset and 13/14/10/0 with gravity fixed. First rise mean absolute error was 26.51 mm with carry, 33.51 on reset and 187.92 with a cold rebound estimate. These are follow-up measurements including unqualified flights. All four hybrid table revisits on the same attachment matched exactly. The fourth carried drop ended at 65 commands. Both reset variants survived it despite an initial unqualified rise.
