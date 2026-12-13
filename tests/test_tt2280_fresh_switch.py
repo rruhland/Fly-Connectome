@@ -57,6 +57,10 @@ def test_threshold_and_advantage():
     assert d['transfer']['original']['total']==83
     assert d['transfer']['relative']['total']==94
     assert d['transfer']['relative_frozen']['total']==89
+    wins = d['transfer']['relative']['rewards']
+    for role,expected in [('original',18),('relative_frozen',26)]:
+        other = d['transfer'][role]['rewards']
+        assert next(i for i,(a,b) in enumerate(zip(wins,other,strict=True),1) if a>b)==expected
 
 
 def test_memory_and_order():

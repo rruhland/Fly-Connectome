@@ -51,7 +51,7 @@ All roles encountered the same [partner miss on 11911](../tt2290_live_relative/r
 
 ## Does the order of experience matter?
 
-[TT2292](../tt2292_memory_span/summary.json) replayed the same 142 isolated approaches from TT2283. The first extra win against frozen arrived on approach 18. Resetting to the paired prior every 18 earned arrivals tests whether the apparent advantage requires longer memory than the first fresh panel provided. [TT2293](../tt2293_order_check/summary.json) then shuffled 59 whole launch groups in 32 shared orders, preserving the order within each launch. The sequential covariance update was checked against the original implementation on the chronological and first shuffled orders. Feedback uses only the chosen action. These are dependent comparisons on the same observations.
+[TT2292](../tt2292_memory_span/summary.json) replayed the same 142 isolated approaches from TT2283. The first extra win came on approach 18 against the original online rule and on approach 26 against the relative frozen selector. Resetting to the paired prior every 18 earned arrivals tests whether the apparent advantage requires longer memory than the first fresh panel provided. [TT2293](../tt2293_order_check/summary.json) then shuffled 59 whole launch groups in 32 shared orders, preserving the order within each launch. The sequential covariance update was checked against the original implementation on the chronological and first shuffled orders. Feedback uses only the chosen action. These are dependent comparisons on the same observations.
 
 | Selector | Chronological total | Orders full learning beat it | Mean difference in favor of full learning |
 |---|---:|---:|---:|
