@@ -1,5 +1,9 @@
 # Table tennis to consecutive paddle bounces
 
+## Wrist-only first drops and longer observation
+
+[TT2340–2349](../../artifacts/tt2340_wrist_drops/README.md) reused the improved TT2256 scan and added depth translation on predicted handle strikes. On four new first drops the table-initialized online controller reached ten on four versus two with frozen updates. Four separate hybrid table revisits matched. Continuing the same wrist drops to 12 seconds gave 26, 39, 35 and 38 consecutive flights. Starting from an assumed 0.8 rebound with the same table encoder timing gave 34, 39, 35 and 38, all still airborne or in play at cutoff. Follow-up runs at 0.8 without the table timing lead reached 34, 38, 4 and 18. Freezing updates while retaining the timing gave 6, 11, 28 and 22. The study tested simulation and a designed bounce skill on a surveyed assembly.
+
 ## Returning to the table with the wrist calibration
 
 [TT2250–2259](../../artifacts/tt2250_wrist_table/README.md) reused TT1960 registration on the same assembly in eight fresh table games. Median 1.5, four immediate arm losses. A more accurate scan gave a 20 on one historical opening and no median gain. Earlier table practice used other cameras. The single wrist supplied the registration and live play images in this panel. Interleaved retention with this new scan remains untested.
