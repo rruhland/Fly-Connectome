@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SO-101 · Six simulation replays</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#081520;color:#f3f8fc;font:17px/1.5 system-ui,sans-serif;max-width:1240px;padding:3vw}
+header{display:flex;align-items:center;gap:1em;justify-content:space-between}
+h1{font-size:clamp(1.5rem,3.4vw,2.4rem);line-height:1.15;letter-spacing:-.035em;margin:0}
+small{font-size:.76rem;text-transform:uppercase;letter-spacing:.1em;font-weight:bold;color:#69f3ce}
+video{width:100%;display:block;aspect-ratio:16/9;background:#0b1826;margin:1.2rem 0;border-radius:10px}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+button{color:inherit;background:#142b3c;border:1px solid #264456;font:inherit;text-align:left;padding:.8rem;cursor:pointer;border-radius:8px}
+button[aria-pressed=true]{background:#103d40;border-color:#69f3ce}button:hover{border-color:white}
+p{color:#cbdce8;max-width:86ch;margin:.5rem 0 1.4rem}a{color:#69f3ce;white-space:nowrap}footer{color:#b1c3d1;font-size:.9rem;margin-top:1em}
+@media(max-width:700px){nav{grid-template-columns:1fr 1fr}body{padding:16px;font-size:15px}}
+</style>
+<header><div><small>SO-101 &nbsp; / &nbsp; Native simulation</small><h1>From table tennis to paddle bouncing</h1></div></header>
+<video id="screen" controls playsinline preload="auto" aria-label="Selected simulation replay"></video>
+<header><small id="duration"></small><a id="save" download>Save MP4</a></header>
+<p id="caption" aria-live="polite"></p>
+<nav aria-label="Select a replay"></nav>
+<footer>Real-time simulation with an added spectator view. The task and bounce controller were supplied. These tests measure reuse of table knowledge and online adaptation. They provide no real-arm verification.</footer>
+<script>
+const clips = [
+['transfer.mp4','Table to first drop','32 s','After 56 table returns, the same player switches tasks at 21.5 seconds. It completes 31 flights on its first drop under changed dynamics. The frozen control also lasted the full 10 seconds.'],
+['adaptation.mp4','Online vs frozen','26 s','Two matched releases. Both sides see wrist images. The left side updates its estimates. These are the two cases where the frozen controller dropped the ball. It lasted the full 12 seconds in the other two.'],
+['standard.mp4','340-return excerpt','17 s','The first 16 seconds of the uninterrupted 340-return point. The two small images show the fixed camera perspectives.'],
+['hybrid.mp4','External + wrist','16 s','Eight legal returns on a lateral assignment. One camera moves with the gripper on the early 57° assembly.'],
+['rapid.mp4','Rapid shot changes','20 s','Three complete points with large changes in pace, side, depth and angle. Watch the last reply in each point. Each ends in an arm failure.'],
+['wrist.mp4','Wrist only','20 s','The corrected mount on two separate tests. Three table returns, then 35 consecutive flights on a first drop. The controller sees only the wrist camera and body readings.']
+];
+const screenEl=document.querySelector('video'), nav=document.querySelector('nav'), save=document.querySelector('#save');
+function select(i){
+ const [file,title,duration,caption]=clips[i];
+ screenEl.src=file; screenEl.setAttribute('aria-label',title);save.href=file;save.download=title+'.mp4';
+ document.querySelector('#duration').textContent=title+'   /   '+duration;
+ document.querySelector('#caption').textContent=caption;
+ [...nav.children].forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
+}
+clips.forEach(([,title],i)=>{const b=document.createElement('button');b.textContent=title;b.onclick=()=>{select(i);screenEl.play()};nav.append(b)});
+select(0);
+</script>
+</html>

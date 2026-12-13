@@ -1,6 +1,10 @@
 # M1B research handoff
 
-## Persistent goal active · 2026-12-13 UTC
+## Paused at user request · 13 December 2026
+
+**For the next session, begin with [the continual learning plan](NEXT_SESSION.md).** Keep the research goal paused until the user requests resumption. Prioritize whether online experience improves later decisions and transfers between tasks while protecting earlier skills. The original policies, signed controls and qualification criteria remain unchanged. [Decision log](continual-decisions.csv) · [Comparison tool](../../scripts/continual/score.py) · [Six simulation videos](../../artifacts/so101_replays/README.md)
+
+The last research run ended at `43c808cd`. Later replay and preparation work used only historical data. The [previous cycle's open questions](#next-research-cycle) are background for the new plan.
 
 The user ended extra research mode. Use subagents selectively, favoring efficient Sol for bounded tasks and Astra 6.3 for valuable independent reasoning. Keep short pilots and early stopping. Carry memory across fresh starts for qualification. See [agreed criteria](2026-12-11-so101-review.md#qualification-agreed-with-the-user). TT553 remains the benchmark. Read the [direct learner overview](2026-12-12-direct-learner.md) for current results, the camera-to-joint path and the distinction between historical and fresh evidence. TT872 verified uninterrupted 147 and 194. [TT892 passed](../../artifacts/tt892_fresh_adjustment/README.md) with median 47.5 and zero immediate failures. Larger confirmation passed on TT478. Breadth and transferable learning remain active. TT892 has a separate [verified 232](../../artifacts/tt892_fresh_adjustment/VERIFIED.md).
 

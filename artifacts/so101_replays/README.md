@@ -29,3 +29,18 @@ done
 ```
 
 [Capture](../../scripts/experimental/so101_replay_capture.py) checks native events against the recorded trajectories. Standard and rapid views are reconstructed from simulated camera poses. Their original games used optimized image processing, so the side views have no pixel equality claim. The other examples check original image digests. The linked replay also checks all player commands and both saved checkpoints, including identical state at the task boundary. [Composition](../../scripts/experimental/so101_replay_films.py) uses only verified captures. The JSON beside each movie records source and output hashes, counts, duration in frames and checks performed. Video encoding can change hashes across platforms.
+
+## Offline viewing
+
+Open `index.html` in a browser alongside the six MP4s. To package a self-contained copy with no network dependency, run the following from this folder.
+
+```bash
+python - <<'PY'
+from pathlib import Path
+from base64 import b64encode
+page = Path('index.html').read_text()
+for video in Path('.').glob('*.mp4'):
+    page = page.replace("'" + video.name + "'", "'data:video/mp4;base64," + b64encode(video.read_bytes()).decode() + "'")
+Path('/tmp/SO101-replays.html').write_text(page)
+PY
+```
