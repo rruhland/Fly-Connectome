@@ -1,0 +1,75 @@
+{
+  "sha256": "c86aaf63c79ebbf7fdda86beb17608b8d220d992e5cf44dbc58e356fb4bc2c01",
+  "fps": 30,
+  "frames": 768,
+  "captures": {
+    "AM-table": {
+      "source": "artifacts/tt2380_wrist_timing/AM-table.json.gz",
+      "sha256": "d5a96f5f7f2a379a57396bc65cea4465010ff4efe71e859105dff8afece9ea60",
+      "commands": 720,
+      "events": "053f2479c23479f0f5fdbe7fade2385d982f08700afae5ea2cc7f7e39998e401",
+      "rgb_checked": true,
+      "final": {
+        "e": 0.7193363493929436,
+        "g": 8.85357221653798,
+        "bias": [
+          0.0,
+          0.0
+        ],
+        "trials": 34
+      },
+      "count": 35
+    },
+    "AM-frozen": {
+      "source": "artifacts/tt2380_wrist_timing/AM-frozen.json.gz",
+      "sha256": "6e63ac18c9109acc1bef59033944deb7bf4c8018efb5b2fae7987481445b68c7",
+      "commands": 197,
+      "events": "99789d3c1d5b3c73c003e67269978506999e84f10a971460b4f2db1f85e17f1a",
+      "rgb_checked": true,
+      "final": {
+        "e": 0.8,
+        "g": 9.81,
+        "bias": [
+          0.0,
+          0.0
+        ],
+        "trials": 0
+      },
+      "count": 9
+    },
+    "AP-table": {
+      "source": "artifacts/tt2380_wrist_timing/AP-table.json.gz",
+      "sha256": "1de78a978ba4db1992c076752535e2d5c4df1e3ed7c10e9919dfeeafe97c1981",
+      "commands": 720,
+      "events": "5b9c010e758ee135be0566a9032abe5ece0dbc34b6b4ebc0c9f64beb0c8beb92",
+      "rgb_checked": true,
+      "final": {
+        "e": 0.8120058613775977,
+        "g": 10.607885584396339,
+        "bias": [
+          0.0,
+          0.0
+        ],
+        "trials": 38
+      },
+      "count": 38
+    },
+    "AP-frozen": {
+      "source": "artifacts/tt2380_wrist_timing/AP-frozen.json.gz",
+      "sha256": "e8cc29a8b484f238d597e10cfc52c76efcaf8494a09b09ce879ae2e4def554e8",
+      "commands": 493,
+      "events": "eefdae72f76647984fa9ae7802545eca056a7a47757ddb394366860bf7d5b217",
+      "rgb_checked": true,
+      "final": {
+        "e": 0.8,
+        "g": 9.81,
+        "bias": [
+          0.0,
+          0.0
+        ],
+        "trials": 0
+      },
+      "count": 26
+    }
+  }
+}

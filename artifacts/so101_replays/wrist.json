@@ -1,0 +1,34 @@
+{
+  "sha256": "50cfd5048862fdfe60ec8e935cfbfba1f2262c28e4affccdcac3b513da78d415",
+  "fps": 30,
+  "frames": 596,
+  "captures": {
+    "wrist": {
+      "source": "artifacts/tt2256_wrist_cross/game-2.json.gz",
+      "sha256": "ebf952031c53c2f4edaa1bb3a3dc784bf34ed6106934e83253980fd5ed410bfe",
+      "launch": 4722,
+      "point": 0,
+      "commands": 376,
+      "events": "2ce4e2a14b9298556e386389b008b0dc1ccb379319aeb2aedffdeb126248eb3c",
+      "rgb_checked": true,
+      "count": 3
+    },
+    "AM-table": {
+      "source": "artifacts/tt2380_wrist_timing/AM-table.json.gz",
+      "sha256": "d5a96f5f7f2a379a57396bc65cea4465010ff4efe71e859105dff8afece9ea60",
+      "commands": 720,
+      "events": "053f2479c23479f0f5fdbe7fade2385d982f08700afae5ea2cc7f7e39998e401",
+      "rgb_checked": true,
+      "final": {
+        "e": 0.7193363493929436,
+        "g": 8.85357221653798,
+        "bias": [
+          0.0,
+          0.0
+        ],
+        "trials": 34
+      },
+      "count": 35
+    }
+  }
+}
