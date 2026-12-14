@@ -1,0 +1,20 @@
+{
+  "question": "How much ball-specific evidence survives a frame-derived event proxy on the moving wrist camera, and how does global brightness change affect it?",
+  "replays": [
+    {"path":"artifacts/tt2256_wrist_cross/game-2.json.gz","sha256":"ebf952031c53c2f4edaa1bb3a3dc784bf34ed6106934e83253980fd5ed410bfe","launch":4722},
+    {"path":"artifacts/tt2256_wrist_cross/game-3.json.gz","sha256":"e51890c9caafd1686cf1721f98092397ee3e3d1d9613bf7c2e8c46c054f6906f","launch":7912},
+    {"path":"artifacts/tt2256_wrist_cross/game-4.json.gz","sha256":"950dca7af5720a46c74918681709bdc214010d6241210a20be6864a5bc4db7d8","launch":7694}
+  ],
+  "window": "Point zero. Use every even exposure after the first archived rival paddle contact and strictly before the first learner contact. Use the preceding even exposure as the reference. Reissue the complete point to verify events and placements and check measured ball position against the archive at both exposure times. No other trajectory or mounting configuration enters the screen.",
+  "sensor": {"size":[384,288],"fps":30,"camera":"native TT2256 extended wrist (134 vertical degrees)","log_epsilon":1.0,"log_threshold":0.12,"gain_current":1.15,"proposal_window_px":11,"match_radius_px":8,"ball_support_pixels":4},
+  "cases": {
+    "native": "Successive native RGB frames with natural arm, camera and court motion.",
+    "gain": "The same pairs with the current RGB image digitally multiplied by 1.15, rounded and clipped to uint8.",
+    "gain_centered": "The gained pairs with the median log-luminance difference subtracted before thresholding.",
+    "static": "Repeat the previous image for a no-motion control.",
+    "static_gain": "Repeat the previous image and apply the same digital gain to the repeat.",
+    "static_gain_centered": "Apply the same median correction to the gained repeat."
+  },
+  "method": "Compute log(1 + RGB luma) with Rec.709 weights and no radiometric linearization. A pixel contributes one signed proxy event if its log difference reaches the threshold. An event-only proposal maximizes the smaller count of positive and negative events in a square window, ties by greater total then row-major order, and abstains if the smaller count is zero. The RGB comparison uses the native orange detector on native and gained images with a minimum area of 2 px, matching the table readout's minimum for an accepted ray. Grade proposals on whether their centers land within 8 px of a current visible ball pixel. Grade target event count and fraction in the union of the previous and current rendered ball silhouettes. Report how often at least four events occur in that union, total proxy-event density, and proposal coverage and hits. Use camera rotation per frame pair only for grading native motion strata (within-launch median split). For frozen-frame controls grade proposal frequency and event density as false activity.",
+  "limits": "Simulation truth grades results only. The repeated static frame has no ball motion and represents a nuisance-only control. A 30 Hz log-difference proxy omits asynchronous timing, repeated events, contrast hysteresis, noise and intra-frame motion. No training, implementation change to the player, or hardware operation. This is a bounded sensor screen, not a real-event or gameplay comparison."
+}
