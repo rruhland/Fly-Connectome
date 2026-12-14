@@ -1,0 +1,15 @@
+{
+  "question": "Can the existing supplied bounce skill run from a compact forward-facing gripper camera on an actual closed loop in simulation? What breaks when load and drive change?",
+  "source": "TT2380 controller with table timing, TT2342 slide and assumed 0.8 rebound. No bounce updates before each release. TT1064 neck. TT20 compact board with original 124 degree vertical lens at 384 by 288. Supply the nominal drawing and calibrated chain as public setup. TT1060 public fixed left pose for hybrid. Ignore the old extended lens calibration. No CL005 motor changes.",
+  "seed": 3140601,
+  "cap": 270,
+  "profiles": {
+    "native": {},
+    "load": {"paddle_mass": 1.4},
+    "gain": {"gain": 0.7},
+    "both": {"paddle_mass": 1.4, "gain": 0.7}
+  },
+  "roles": ["hybrid", "table", "three", "frozen"],
+  "method": "One fresh matched release across all conditions. Hybrid uses the left and wrist sights for triangulation, with wrist-only range when triangulation fails. Other roles use only the wrist. Table uses TT1970 timing and within-drop learning. Three uses 50 ms lead and within-drop learning. Frozen keeps table timing but blocks adaptation. Replay issued commands in independent native dynamics with the TT1063 contact and geometry audit. Count uninterrupted independently qualified flights from initial release. Report every ending, first rise and visibility. A cap is censored.",
+  "gate": "Compact wrist warrants independent replication if the table role reaches ten uninterrupted flights in at least three cells including the combined change with positive audited clearance. Compare roles descriptively. One launch does not establish transfer. Keep all parameters fixed, no retries or tuning."
+}
