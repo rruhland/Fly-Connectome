@@ -1,0 +1,15 @@
+# CL007 · Is there recoverable action before commitment?
+
+Historical diagnosis only. The earlier TT2390 comparison delayed replacement of an entire low swing. Here ask if a small additive intervention during recovery can rescue the actual action across both high and low shots. The original outcomes and camera cue availability are known. Register before evaluating interventions.
+
+## Fixed test
+
+Take every earned reply from the TT2264 and TT2303 sources. TT2260 supplies 25 development arrivals. Hold TT2280 and TT2290 relative online apart as two panels of 18 each. Preserve launch and leg identity. Compare on each unchanged physical history, including losses and wins. Do not infer whole rallies or causal online improvement. Reissue native commands to eight ticks before the existing commitment, checking the recorded encoder and reference. Require unchanged original legal award, hit and departure velocity within 1e-7 on the nominal tape. Stop on mismatch.
+
+A public cue is the first recorded inbound estimate with y below −0.15 m and vy below −0.85 m/s in the 14-tick prehistory. It appears three to eight ticks before commitment on these records. Check that the previous sample does not already satisfy it. At that cue, at ordinary commitment, or six ticks after, add one pulse for three ticks on one of the five joint commands. Use the four amplitudes −0.42, −0.14, +0.14 and +0.42 used by TT2230. Clip to ±0.8 and hold every other issued command fixed. Reissue 40 control ticks with the TT1432 evaluator. Pad absent terminal commands with zero, flag any short original tape. Include a no-change control. For each nominal win, require a legal return by the very same tape at both +1 and −1 mm ball height at the common eight-tick cut for a paired win. This is a stress test with timing and future commands held fixed, not camera feedback from the counterfactual motion.
+
+## Decisions
+
+On original losses count any nominal and any paired rescue by time. Report paired rescues exclusive to earlier action, paired losses vs later options, original wins displaced by fixed interventions, and changes by panel. A no-change tape is always available. This union uses hindsight and is only an upper bound for this library. Prioritize precommitment if it covers at least four paired losses across the two later panels with at least two unavailable at commitment, and no fewer paired rescues overall than commitment. Otherwise prioritize the window with greatest paired coverage if at least four losses are recoverable and there is at least one on each panel. If neither holds, stop this family and inspect contact and movement-level constraints. Do not search neighboring amplitudes.
+
+For a minimal transfer check choose the best fixed pulse separately per timing on TT2260 by most paired wins, then most nominal wins then first index, including no change first. Evaluate that fixed action on both later panels without refitting. Require at least two net additional nominal wins, at least one net additional paired win and no nominal panel regression to advance a fixed pulse. No promotion to live control from an archived result.
