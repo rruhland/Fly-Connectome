@@ -1,0 +1,13 @@
+{
+  "question": "Does the velocity ramp improve the first contact on fresh compact wrist drops and preserve sustained bouncing under combined shifts? Does within-drop adaptation help?",
+  "jobs": [
+    [314171401, {"gravity": 0.90, "paddle_mass": 1.25, "gain": 0.78, "mass": 1.12, "drag": 1.10}],
+    [314171402, {"gravity": 1.10, "paddle_mass": 1.25, "gain": 0.78, "mass": 0.93, "drag": 0.88}],
+    [314171403, {"gravity": 1.07, "paddle_mass": 0.92, "gain": 1.06, "mass": 1.07, "damping": 1.07}],
+    [314171404, {"gravity": 0.94, "paddle_mass": 1.35, "gain": 0.84, "mass": 1.05, "stiffness": 1.08}]
+  ],
+  "cap": 270,
+  "roles": ["table", "three", "ramp", "static"],
+  "method": "Each seed tested in native and the listed shifted configuration. No bounce training examples. Reset all weights and adaptors between matched roles and conditions. CL006 wrist only with surveyed compact drawing, known ball size and TT1064 neck. Four new releases. TT2380 table timing, fixed 50 ms, CL016 simple first-descent ramp with table timing thereafter, and the same ramp with CL006 tilt, gravity and response updates blocked. All roles use TT2342 slide. Require exact reconstruction from public measurements and independent native contact and clearance checks with no skips. Arm failure or tick 270 ends each trial. Report verified uninterrupted flights from release and all censored scores. Count the first rise as missing on unverified initial hits and require no such missing values for a height comparison. Report all early failures. No table streaks or physical claims.",
+  "gate": "Evaluate native and combined settings separately. Require at least 20% lower first-rise absolute mean error vs both active timing controls and a strict improvement on 3 of 4 vs each, at least as many ten-flight runs and survivors at cap as each, on both panels to advance the ramp. Credit within-drop updates separately only if they add at least two ten-flight runs overall with no regression on either panel, and match initial motion through first contact. The two panels share release seeds. A design gain is distinct from learning. Stop on a failure of sustained performance and diagnose first vs subsequent contacts before any new releases."
+}
