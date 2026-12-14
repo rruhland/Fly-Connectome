@@ -1,0 +1,1384 @@
+{
+  "advance": false,
+  "pins": {
+    "artifacts/cl013_ball_drift/PROTOCOL.md": "617864c84890be887ec74731256ac1d2a3b2d28b8341691d3321b1f06f76292e",
+    "scripts/continual/ball_drift.py": "11badbe8db285508719e503fa3809a98a84361b644b65027cacc37685ed9620b",
+    "scripts/continual/coordinated.py": "ef6f6fa43d312793511df7f0719d5f5bd93e810eaa785b79c569a0a778d0f719",
+    "scripts/continual/early_warning.py": "491bcaa4f0234e9ec34d33b2bb2ba61d406e105c617a00470a982ab4e305cd20",
+    "artifacts/cl007_early_recovery/cases.json": "0f87d467aace703da6a2fada0f4ce5436c49d5cee996cedf0cd5cb96b942f0a1",
+    "artifacts/cl007_early_recovery/records.npz": "c1ebad0ef3ad7090034a035246db1fb7b813d875664721174f858f572dfc6a8a",
+    "artifacts/cl010_coordinated/probes-0.npz": "12f1a9854359bd2d8afc92b029d1489b9b5e6df8659891652ed6b80190cede2e",
+    "artifacts/cl010_coordinated/probes-1.npz": "ef19a91161b125e964435eff13b2c3f2e92b09c664fdf386b40845210f1596f2",
+    "artifacts/cl010_coordinated/probes-2.npz": "d7230b3564605db9be18a0f855980c81c104678a0651e77dbd0809f605cbb60d",
+    "artifacts/cl010_coordinated/probes-3.npz": "d1c67fff467ab73bc4b6388cb8b82d9da9e1aaa4a4ab0261fbe17fe8afb31315",
+    "artifacts/cl010_coordinated/coordinated-0.npz": "c672fd74695c0ca28386da7706a5514e00dd150dd73cbf847605449245aa1894",
+    "artifacts/cl010_coordinated/coordinated-1.npz": "88eab502706642bb5d4eaf34077d3baad8b1fcb3b2e947bd62e323d4479946f2",
+    "artifacts/cl010_coordinated/coordinated-2.npz": "2988fa67f0b8302800f9a9016e251242a183a504542cc2d78a9dd27fd11dbc3b",
+    "artifacts/cl010_coordinated/coordinated-3.npz": "6523b9422013530832af67652835cebf20bf127a6944f2075a645dbed26feed1"
+  },
+  "models": {
+    "base": {
+      "mean": [
+        0.04789951087290276,
+        3.718340881783244,
+        0.38984199348947185
+      ],
+      "scale": [
+        0.019986267546389876,
+        0.533517837685226,
+        0.1582687384462679
+      ],
+      "level": 0.6864360895629287,
+      "beta": [
+        -0.10924839877759546,
+        -0.06681065957337795,
+        0.0951328868676166
+      ]
+    },
+    "drift": {
+      "mean": [
+        0.04789951087290276,
+        3.718340881783244,
+        0.38984199348947185,
+        1.6872025449091916
+      ],
+      "scale": [
+        0.019986267546389876,
+        0.533517837685226,
+        0.1582687384462679,
+        0.7026531606782299
+      ],
+      "level": 0.6864360895629287,
+      "beta": [
+        -0.12436541279191074,
+        -0.06384179313786807,
+        -0.003944505134503796,
+        0.15979555958343833
+      ]
+    }
+  },
+  "groups": {
+    "tt2260": {
+      "arrivals": 25,
+      "launches": 11,
+      "eligible": 15,
+      "eligible_launches": 9,
+      "mixed": 9,
+      "mixed_launches": 7,
+      "contacts": 466,
+      "paired": 319,
+      "conflicts": 0,
+      "lower": 0.39860939298010234,
+      "rank": {
+        "base": 0.7116369677868533,
+        "drift": 0.7290738014422224
+      },
+      "brier": {
+        "base": 0.19322223635418237,
+        "drift": 0.17493849245200327
+      }
+    },
+    "tt2280": {
+      "arrivals": 18,
+      "launches": 12,
+      "eligible": 8,
+      "eligible_launches": 6,
+      "mixed": 6,
+      "mixed_launches": 5,
+      "contacts": 167,
+      "paired": 122,
+      "conflicts": 0,
+      "lower": 0.3488639751488049,
+      "rank": {
+        "base": 0.8549752165619039,
+        "drift": 0.8351211287279399
+      },
+      "brier": {
+        "base": 0.1410872622944477,
+        "drift": 0.13781113163455597
+      }
+    },
+    "tt2290": {
+      "arrivals": 18,
+      "launches": 10,
+      "eligible": 10,
+      "eligible_launches": 6,
+      "mixed": 7,
+      "mixed_launches": 5,
+      "contacts": 298,
+      "paired": 220,
+      "conflicts": 0,
+      "lower": 0.4195276784407219,
+      "rank": {
+        "base": 0.6379451450321014,
+        "drift": 0.7674554865424431
+      },
+      "brier": {
+        "base": 0.19165480956188224,
+        "drift": 0.156793008106677
+      }
+    },
+    "later": {
+      "arrivals": 36,
+      "launches": 22,
+      "eligible": 18,
+      "eligible_launches": 12,
+      "mixed": 13,
+      "mixed_launches": 10,
+      "contacts": 465,
+      "paired": 342,
+      "conflicts": 0,
+      "lower": 0.38691366153676027,
+      "rank": {
+        "base": 0.7381128703535489,
+        "drift": 0.7986857829357492
+      },
+      "brier": {
+        "base": 0.16918034410968913,
+        "drift": 0.1483566185635121
+      }
+    },
+    "fast": {
+      "arrivals": 17,
+      "launches": 16,
+      "eligible": 4,
+      "eligible_launches": 4,
+      "mixed": 3,
+      "mixed_launches": 3,
+      "contacts": 42,
+      "paired": 16,
+      "conflicts": 0,
+      "lower": 0.12560386473429952,
+      "rank": {
+        "base": 0.8882850241545893,
+        "drift": 0.8466183574879227
+      },
+      "brier": {
+        "base": 0.19465487547191468,
+        "drift": 0.1949956340906987
+      }
+    }
+  },
+  "rows": [
+    {
+      "i": 0,
+      "panel": "tt2260",
+      "launch": 12424,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 46,
+      "paired": 44,
+      "mixed": true,
+      "lower": 0.8295454545454546,
+      "rank": {
+        "base": 0.40340909090909094,
+        "drift": 0.3977272727272727
+      },
+      "brier": {
+        "base": 0.06540568820685749,
+        "drift": 0.06272917174258469
+      }
+    },
+    {
+      "i": 1,
+      "panel": "tt2260",
+      "launch": 12424,
+      "leg": 2,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 2,
+      "panel": "tt2260",
+      "launch": 9990,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 35,
+      "paired": 35,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": 0.04837625430298552,
+        "drift": 0.022833715826948653
+      }
+    },
+    {
+      "i": 3,
+      "panel": "tt2260",
+      "launch": 9990,
+      "leg": 2,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 47,
+      "paired": 23,
+      "mixed": true,
+      "lower": 0.6557971014492754,
+      "rank": {
+        "base": 0.3713768115942029,
+        "drift": 0.375
+      },
+      "brier": {
+        "base": 0.32202449393042704,
+        "drift": 0.3177165193104966
+      }
+    },
+    {
+      "i": 4,
+      "panel": "tt2260",
+      "launch": 9990,
+      "leg": 3,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 5,
+      "panel": "tt2260",
+      "launch": 7267,
+      "leg": 1,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 1,
+      "paired": 1,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": 0.14726749853982418,
+        "drift": 0.09783512979432803
+      }
+    },
+    {
+      "i": 6,
+      "panel": "tt2260",
+      "launch": 4539,
+      "leg": 1,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 27,
+      "paired": 8,
+      "mixed": true,
+      "lower": 0.3223684210526316,
+      "rank": {
+        "base": 0.9802631578947368,
+        "drift": 0.9276315789473684
+      },
+      "brier": {
+        "base": 0.2306429280409766,
+        "drift": 0.34468078776663047
+      }
+    },
+    {
+      "i": 7,
+      "panel": "tt2260",
+      "launch": 4539,
+      "leg": 2,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 33,
+      "paired": 31,
+      "mixed": true,
+      "lower": 0.0,
+      "rank": {
+        "base": 1.0,
+        "drift": 1.0
+      },
+      "brier": {
+        "base": 0.16169378328256112,
+        "drift": 0.17749836187050722
+      }
+    },
+    {
+      "i": 8,
+      "panel": "tt2260",
+      "launch": 4539,
+      "leg": 3,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 9,
+      "panel": "tt2260",
+      "launch": 5294,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 32,
+      "paired": 32,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": 0.08834423087486484,
+        "drift": 0.05260338409312032
+      }
+    },
+    {
+      "i": 10,
+      "panel": "tt2260",
+      "launch": 5294,
+      "leg": 2,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 11,
+      "panel": "tt2260",
+      "launch": 10950,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 41,
+      "paired": 39,
+      "mixed": true,
+      "lower": 0.39743589743589747,
+      "rank": {
+        "base": 0.641025641025641,
+        "drift": 0.8461538461538461
+      },
+      "brier": {
+        "base": 0.10309117024131806,
+        "drift": 0.10103761836044237
+      }
+    },
+    {
+      "i": 12,
+      "panel": "tt2260",
+      "launch": 10950,
+      "leg": 2,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 13,
+      "panel": "tt2260",
+      "launch": 4537,
+      "leg": 1,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 14,
+      "panel": "tt2260",
+      "launch": 14180,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 32,
+      "paired": 7,
+      "mixed": true,
+      "lower": 0.4342857142857143,
+      "rank": {
+        "base": 1.0,
+        "drift": 1.0
+      },
+      "brier": {
+        "base": 0.23784818847997696,
+        "drift": 0.12766915502040332
+      }
+    },
+    {
+      "i": 15,
+      "panel": "tt2260",
+      "launch": 14180,
+      "leg": 2,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 7,
+      "paired": 6,
+      "mixed": true,
+      "lower": 0.6666666666666666,
+      "rank": {
+        "base": 0.33333333333333337,
+        "drift": 0.33333333333333337
+      },
+      "brier": {
+        "base": 0.17950913302837979,
+        "drift": 0.17499157162172319
+      }
+    },
+    {
+      "i": 16,
+      "panel": "tt2260",
+      "launch": 14180,
+      "leg": 3,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 17,
+      "panel": "tt2260",
+      "launch": 14535,
+      "leg": 1,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 18,
+      "panel": "tt2260",
+      "launch": 2784,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 32,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": 0.43293470134750567,
+        "drift": 0.21296865108684326
+      }
+    },
+    {
+      "i": 19,
+      "panel": "tt2260",
+      "launch": 2784,
+      "leg": 2,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 32,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": 0.42782501490466507,
+        "drift": 0.3556976788457529
+      }
+    },
+    {
+      "i": 20,
+      "panel": "tt2260",
+      "launch": 2784,
+      "leg": 3,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 18,
+      "paired": 11,
+      "mixed": true,
+      "lower": 0.2337662337662338,
+      "rank": {
+        "base": 0.6753246753246753,
+        "drift": 0.6818181818181819
+      },
+      "brier": {
+        "base": 0.2559797934245671,
+        "drift": 0.32142511938877344
+      }
+    },
+    {
+      "i": 21,
+      "panel": "tt2260",
+      "launch": 2784,
+      "leg": 4,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 40,
+      "paired": 40,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": 0.035490181824410875,
+        "drift": 0.13082867153152763
+      }
+    },
+    {
+      "i": 22,
+      "panel": "tt2260",
+      "launch": 2784,
+      "leg": 5,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 23,
+      "panel": "tt2260",
+      "launch": 12592,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 43,
+      "paired": 42,
+      "mixed": true,
+      "lower": 0.047619047619047616,
+      "rank": {
+        "base": 1.0,
+        "drift": 1.0
+      },
+      "brier": {
+        "base": 0.16190048488341546,
+        "drift": 0.12356185051996693
+      }
+    },
+    {
+      "i": 24,
+      "panel": "tt2260",
+      "launch": 12592,
+      "leg": 2,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 25,
+      "panel": "tt2280",
+      "launch": 5981,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 23,
+      "paired": 11,
+      "mixed": true,
+      "lower": 0.5151515151515151,
+      "rank": {
+        "base": 0.9242424242424243,
+        "drift": 0.9242424242424243
+      },
+      "brier": {
+        "base": 0.20934145454923264,
+        "drift": 0.21304592753435186
+      }
+    },
+    {
+      "i": 26,
+      "panel": "tt2280",
+      "launch": 5981,
+      "leg": 2,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 27,
+      "panel": "tt2280",
+      "launch": 4355,
+      "leg": 1,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 28,
+      "panel": "tt2280",
+      "launch": 9006,
+      "leg": 1,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 29,
+      "panel": "tt2280",
+      "launch": 7627,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 44,
+      "paired": 25,
+      "mixed": true,
+      "lower": 0.6989473684210527,
+      "rank": {
+        "base": 0.7031578947368421,
+        "drift": 0.7221052631578948
+      },
+      "brier": {
+        "base": 0.21134310564343622,
+        "drift": 0.22907465232156704
+      }
+    },
+    {
+      "i": 30,
+      "panel": "tt2280",
+      "launch": 7627,
+      "leg": 2,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 31,
+      "panel": "tt2280",
+      "launch": 12654,
+      "leg": 1,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 32,
+      "panel": "tt2280",
+      "launch": 12833,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 33,
+      "panel": "tt2280",
+      "launch": 4921,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 29,
+      "paired": 29,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": 0.07413104385081824,
+        "drift": 0.05511473096532143
+      }
+    },
+    {
+      "i": 34,
+      "panel": "tt2280",
+      "launch": 4921,
+      "leg": 2,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 8,
+      "paired": 6,
+      "mixed": true,
+      "lower": 0.08333333333333331,
+      "rank": {
+        "base": 0.8333333333333333,
+        "drift": 0.8333333333333333
+      },
+      "brier": {
+        "base": 0.15543171446236353,
+        "drift": 0.15398783593476784
+      }
+    },
+    {
+      "i": 35,
+      "panel": "tt2280",
+      "launch": 5952,
+      "leg": 1,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 36,
+      "panel": "tt2280",
+      "launch": 5952,
+      "leg": 2,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 37,
+      "panel": "tt2280",
+      "launch": 8621,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 7,
+      "paired": 5,
+      "mixed": true,
+      "lower": 0.0,
+      "rank": {
+        "base": 1.0,
+        "drift": 1.0
+      },
+      "brier": {
+        "base": 0.12311048883667186,
+        "drift": 0.11936636000887393
+      }
+    },
+    {
+      "i": 38,
+      "panel": "tt2280",
+      "launch": 15152,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 43,
+      "paired": 34,
+      "mixed": true,
+      "lower": 0.545751633986928,
+      "rank": {
+        "base": 0.7941176470588236,
+        "drift": 0.7810457516339869
+      },
+      "brier": {
+        "base": 0.14220734237885052,
+        "drift": 0.13998405767847225
+      }
+    },
+    {
+      "i": 39,
+      "panel": "tt2280",
+      "launch": 15152,
+      "leg": 2,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 9,
+      "paired": 8,
+      "mixed": true,
+      "lower": 0.25,
+      "rank": {
+        "base": 0.875,
+        "drift": 0.75
+      },
+      "brier": {
+        "base": 0.14899957972489025,
+        "drift": 0.12921416731036242
+      }
+    },
+    {
+      "i": 40,
+      "panel": "tt2280",
+      "launch": 15152,
+      "leg": 3,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 41,
+      "panel": "tt2280",
+      "launch": 11192,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 4,
+      "paired": 4,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": 0.06413336890931842,
+        "drift": 0.06270132132273099
+      }
+    },
+    {
+      "i": 42,
+      "panel": "tt2280",
+      "launch": 9323,
+      "leg": 1,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 43,
+      "panel": "tt2290",
+      "launch": 7194,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 55,
+      "paired": 50,
+      "mixed": true,
+      "lower": 0.24,
+      "rank": {
+        "base": 0.848,
+        "drift": 0.8240000000000001
+      },
+      "brier": {
+        "base": 0.09146381696141237,
+        "drift": 0.09006646840839536
+      }
+    },
+    {
+      "i": 44,
+      "panel": "tt2290",
+      "launch": 7194,
+      "leg": 2,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 45,
+      "panel": "tt2290",
+      "launch": 5441,
+      "leg": 1,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 46,
+      "panel": "tt2290",
+      "launch": 3818,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 49,
+      "paired": 44,
+      "mixed": true,
+      "lower": 0.7863636363636364,
+      "rank": {
+        "base": 0.2909090909090909,
+        "drift": 0.25
+      },
+      "brier": {
+        "base": 0.13392199679438274,
+        "drift": 0.1275628492742562
+      }
+    },
+    {
+      "i": 47,
+      "panel": "tt2290",
+      "launch": 3818,
+      "leg": 2,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 34,
+      "paired": 25,
+      "mixed": true,
+      "lower": 0.5288888888888889,
+      "rank": {
+        "base": 0.7822222222222222,
+        "drift": 0.8
+      },
+      "brier": {
+        "base": 0.1719568467808418,
+        "drift": 0.1665922617256468
+      }
+    },
+    {
+      "i": 48,
+      "panel": "tt2290",
+      "launch": 3818,
+      "leg": 3,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 49,
+      "panel": "tt2290",
+      "launch": 5403,
+      "leg": 1,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 50,
+      "panel": "tt2290",
+      "launch": 5230,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 38,
+      "paired": 38,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": 0.10308750200859049,
+        "drift": 0.09976413403964307
+      }
+    },
+    {
+      "i": 51,
+      "panel": "tt2290",
+      "launch": 5230,
+      "leg": 2,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 52,
+      "panel": "tt2290",
+      "launch": 6116,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 37,
+      "paired": 36,
+      "mixed": true,
+      "lower": 0.8611111111111112,
+      "rank": {
+        "base": 1.0,
+        "drift": 0.9722222222222222
+      },
+      "brier": {
+        "base": 0.06718062913788743,
+        "drift": 0.04551959395672735
+      }
+    },
+    {
+      "i": 53,
+      "panel": "tt2290",
+      "launch": 6116,
+      "leg": 2,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 1,
+      "paired": 1,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": 0.10799734929393691,
+        "drift": 0.02628069629834282
+      }
+    },
+    {
+      "i": 54,
+      "panel": "tt2290",
+      "launch": 6116,
+      "leg": 3,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 2,
+      "paired": 1,
+      "mixed": true,
+      "lower": 0.0,
+      "rank": {
+        "base": 0.0,
+        "drift": 1.0
+      },
+      "brier": {
+        "base": 0.2544378264175166,
+        "drift": 0.2640907269269041
+      }
+    },
+    {
+      "i": 55,
+      "panel": "tt2290",
+      "launch": 7517,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 56,
+      "panel": "tt2290",
+      "launch": 6580,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 57,
+      "panel": "tt2290",
+      "launch": 11911,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 25,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": 0.4179259325430571,
+        "drift": 0.07252603838273976
+      }
+    },
+    {
+      "i": 58,
+      "panel": "tt2290",
+      "launch": 11911,
+      "leg": 2,
+      "fast": true,
+      "conflicts": 0,
+      "wins": 24,
+      "paired": 1,
+      "mixed": true,
+      "lower": 0.043478260869565244,
+      "rank": {
+        "base": 0.9565217391304348,
+        "drift": 0.9565217391304348
+      },
+      "brier": {
+        "base": 0.366190858406468,
+        "drift": 0.4704998368193218
+      }
+    },
+    {
+      "i": 59,
+      "panel": "tt2290",
+      "launch": 11911,
+      "leg": 3,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 0,
+      "paired": 0,
+      "mixed": false,
+      "lower": null,
+      "rank": {
+        "base": null,
+        "drift": null
+      },
+      "brier": {
+        "base": null,
+        "drift": null
+      }
+    },
+    {
+      "i": 60,
+      "panel": "tt2290",
+      "launch": 9964,
+      "leg": 1,
+      "fast": false,
+      "conflicts": 0,
+      "wins": 33,
+      "paired": 24,
+      "mixed": true,
+      "lower": 0.47685185185185186,
+      "rank": {
+        "base": 0.587962962962963,
+        "drift": 0.5694444444444444
+      },
+      "brier": {
+        "base": 0.20238533727472902,
+        "drift": 0.2050274752347929
+      }
+    }
+  ]
+}
