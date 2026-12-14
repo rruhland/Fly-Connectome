@@ -2,7 +2,9 @@
 
 ## Active research · 14 December 2026
 
-[Latest decisions and next steps](2026-12-14-continual.md#early-action-and-wrist-sensing) · [Early action](../../artifacts/cl007_early_recovery/README.md) · [Failure forecasts](../../artifacts/cl008_early_warning/README.md) · [Wrist event proxy](../../artifacts/cl009_event_visibility/README.md)
+[Latest decisions and next steps](2026-12-14-continual.md#coordinated-contact-and-one-pass-feedback) · [Coordinated contact](../../artifacts/cl010_coordinated/README.md) · [One-pass feedback](../../artifacts/cl011_one_pass/README.md)
+
+[Earlier experiments](2026-12-14-continual.md#early-action-and-wrist-sensing) · [Early action](../../artifacts/cl007_early_recovery/README.md) · [Failure forecasts](../../artifacts/cl008_early_warning/README.md) · [Wrist event proxy](../../artifacts/cl009_event_visibility/README.md)
 
 [Previous motor and camera decisions](2026-12-14-continual.md#matched-interventions-and-next-decisions) · [Motor factors](../../artifacts/cl003_motor_factors/README.md) · [Compact view](../../artifacts/cl004_compact_view/README.md) · [Conditional memory](../../artifacts/cl005_command_context/README.md) · [First compact closed loop](../../artifacts/cl006_compact_drop/README.md)
 
