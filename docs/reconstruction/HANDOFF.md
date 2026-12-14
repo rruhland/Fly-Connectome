@@ -2,7 +2,9 @@
 
 ## Active research · 14 December 2026
 
-[Latest decisions and next steps](2026-12-14-continual.md#varied-practice-and-feedback) · [Varied practice](../../artifacts/cl012_varied_practice/README.md) · [Ball traversal](../../artifacts/cl013_ball_drift/README.md) · [Feedback limits](../../artifacts/cl014_reactive_coverage/README.md)
+[Latest decisions and next steps](2026-12-14-continual.md#compact-wrist-response-and-endurance) · [First contact](../../artifacts/cl015_first_contact/README.md) · [Motor correction](../../artifacts/cl016_velocity_feedback/README.md) · [First releases](../../artifacts/cl017_compact_switch/README.md) · [Endurance and replay](../../artifacts/cl018_compact_endurance/README.md)
+
+[Earlier table feedback decisions](2026-12-14-continual.md#varied-practice-and-feedback) · [Varied practice](../../artifacts/cl012_varied_practice/README.md) · [Ball traversal](../../artifacts/cl013_ball_drift/README.md) · [Feedback limits](../../artifacts/cl014_reactive_coverage/README.md)
 
 [Previous table decisions](2026-12-14-continual.md#coordinated-contact-and-one-pass-feedback) · [Coordinated contact](../../artifacts/cl010_coordinated/README.md) · [One-pass feedback](../../artifacts/cl011_one_pass/README.md)
 
