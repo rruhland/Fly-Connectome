@@ -61,3 +61,24 @@ def test_archived_screen():
             assert value == pytest.approx(saved[name]["early"][role])
         assert panel["first"]["carry"] == panel["first"]["frozen"]
     assert all(r["count"] == 60 for r in result["wrist"]["rows"])
+
+
+def test_confidence_and_retention():
+    from scripts.continual import transfer_confidence as transfer
+
+    model = Response()
+    adapter = transfer.local(model)
+    np.testing.assert_array_equal(model.weights, adapter.weights)
+    assert not np.shares_memory(model.weights, adapter.weights)
+    assert not np.shares_memory(model.inverse, adapter.inverse)
+    assert np.all(adapter.inverse[:, 0, 0] > model.inverse[:, 0, 0])
+    saved = screen.read(screen.ROOT / "cl002_transfer_confidence/results.json")
+    for mode, panel in transfer.run().items():
+        assert len(panel["rows"]) == 8
+        assert all(row["n"] == 60 for row in panel["rows"])
+        assert panel["first"]["local"] == panel["first"]["frozen"]
+        assert panel["table_before"] == pytest.approx(panel["revisit"]["frozen"])
+        assert panel["table_regression"] == pytest.approx(saved[mode]["table_regression"])
+        assert panel["gains"]["frozen"]["fraction"] > .10
+        assert panel["table_regression"] > 1.0
+        assert not panel["passed"]

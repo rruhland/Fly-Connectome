@@ -29,7 +29,7 @@ def targets(q, ref, actions, limits):
     return commanded
 
 
-def source():
+def source(encoder=np.asarray):
     models = {name: Response() for name in ("carry", "wins", "faults")}
     ids, labels = set(), []
     # Public setpoint limits common to the SO-101. Validate against all commands.
@@ -43,6 +43,7 @@ def source():
                 assert credit["onset"] == t
                 q, ref = (np.array([v[key][:5] for v in window["ticks"]]) for key in ("q", "ref"))
                 cmd = targets(q, ref, point["actions"][t:], limits)
+                q = encoder(q)
                 role = "wins" if credit["legal"] else "faults"
                 labels.append(role)
                 for i in range(1, len(cmd)):
