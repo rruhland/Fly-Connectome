@@ -1,8 +1,14 @@
 # M1B research handoff
 
-## Paused at user request · 13 December 2026
+## Active research · 14 December 2026
 
-**For the next session, begin with [the continual learning plan](NEXT_SESSION.md).** Keep the research goal paused until the user requests resumption. Prioritize whether online experience improves later decisions and transfers between tasks while protecting earlier skills. The original policies, signed controls and qualification criteria remain unchanged. [Decision log](continual-decisions.csv) · [Comparison tool](../../scripts/continual/score.py) · [Six simulation videos](../../artifacts/so101_replays/README.md)
+[Current objectives and benchmark plan](2026-12-14-continual.md) · [Camera mount audit](2026-12-14-wrist-mount.md) · [First matched response screen](../../artifacts/cl001_joint_response/README.md)
+
+The user resumed the goal on December 14. Prior pause instructions below describe the earlier checkpoint. Prioritize continual learning with table tennis as the main test.
+
+## Archived pause · 13 December 2026
+
+**For the next session, begin with [the continual learning plan](NEXT_SESSION.md).** Prioritize whether online experience improves later decisions and transfers between tasks while protecting earlier skills. The original policies, signed controls and qualification criteria remain unchanged. [Decision log](continual-decisions.csv) · [Comparison tool](../../scripts/continual/score.py) · [Six simulation videos](../../artifacts/so101_replays/README.md)
 
 The last research run ended at `43c808cd`. Later replay and preparation work used only historical data. The [previous cycle's open questions](#next-research-cycle) are background for the new plan.
 

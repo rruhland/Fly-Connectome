@@ -1,6 +1,6 @@
 # SO-101 next research session
 
-Prepared 13 December 2026. Research is paused at the user's request. This document is preparation for a future session. It does not start a run, allocate new releases or change the goal.
+Prepared 13 December 2026. The user resumed research on December 14. See [current objectives](2026-12-14-continual.md). This document is preparation for a future session. It does not start a run, allocate new releases or change the goal.
 
 ## Primary question
 
