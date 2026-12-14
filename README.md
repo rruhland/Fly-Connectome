@@ -1,17 +1,41 @@
 # Fly-Connectome
 
-Milestone 1: efficient online visual learning and transferable reward-based control.
+Can an online learner use successes and mistakes to improve on a new task
+while retaining earlier skills? This project studies that question across
+games, robot bodies, camera positions and physics, without backpropagation.
+
+[Watch the SO-101 simulations](artifacts/so101_replays/README.md) ·
+[Research handoff](docs/reconstruction/HANDOFF.md) ·
+[Next experiments](docs/reconstruction/NEXT_SESSION.md)
+
+## Research frontiers
+
+| Objective | Results and open questions |
+|---|---|
+| Visual learning | [Production motion forecasts](docs/plans/2026-09-26-m1a5-production-review.md) and [M1B reconstruction](docs/reconstruction/2026-10-15-m1b-foundation.md) |
+| Transfer between games | [Changing Pong conditions](docs/reconstruction/2026-11-19-pong-transfer-progression.md), [alternating Pong and Breakout](docs/reconstruction/2026-11-20-arcade-alternation-results.md) and [air hockey](docs/reconstruction/2026-11-20-air-hockey-pong-wall-transfer.md) |
+| Transfer between bodies | [From carriage to arm](docs/reconstruction/2026-11-20-cross-body-transfer.md) and [adapting to a changed arm](docs/reconstruction/2026-11-21-continual-arm-adaptation.md) |
+| Direct joint control | The [SO-101 learner](docs/reconstruction/2026-12-12-direct-learner.md) achieved a [median of 40.5 across 48 fresh starts and a verified 340](artifacts/tt905_confirmation/README.md) against the standard opponent. The [rapidly varying opponent](artifacts/tt2280_fresh_switch/README.md) remains a challenge at a median of 1 across 12 fresh starts. |
+| New cameras and skills | [Wrist-only paddle bouncing](artifacts/tt2380_wrist_timing/README.md) reached 30 flights on all four simulated first drops with both table-derived and fixed timing. The [skill switch](docs/reconstruction/2026-12-12-skill-switch.md) used a supplied bounce controller. The benefit of prior table experience remains open. |
+| Continual learning | [Compare online, frozen and cold starts](docs/reconstruction/NEXT_SESSION.md) and [score retained and displaced wins](scripts/continual/score.py) to check whether new experience helps on different arrivals. |
+
+## Branches
+
+[main](https://github.com/rruhland/Fly-Connectome/tree/main) brings together verified work across objectives.
+Use [table-tennis](https://github.com/rruhland/Fly-Connectome/tree/table-tennis) for ongoing SO-101 experiments.
+Bring validated changes and their evidence back to `main`. Both branches share
+the full history through the December 13 research checkpoint.
+
+## Visual learning baseline
+
 The production M1A.5 baseline uses grayscale frames plus events, locally learned
 context and probabilistic motion forecasts. Measured MaleCNS circuitry remains a
 candidate central-learning prior for M1B. No backpropagation is used by this baseline.
 
-Repository: https://github.com/rruhland/Fly-Connectome
-
-**Status:** The hybrid probabilistic visual candidate was approved for production
-on 2026-09-27. See the [current roadmap](docs/plans/2026-09-27-m1a5-to-m1b-roadmap.md)
+The hybrid probabilistic visual candidate was approved for production
+on 2026-09-27. See the [September roadmap](docs/plans/2026-09-27-m1a5-to-m1b-roadmap.md)
 and [evidence/limits](docs/plans/2026-09-26-m1a5-production-review.md).
-The original connectome/SNN-only design is historical, not the current contract.
-Cross-game continual transfer and reward-learned control remain unproven.
+The original connectome/SNN-only design is preserved for historical comparison.
 
 ## Setup
 
@@ -200,7 +224,7 @@ Anatomical overlays match body IDs across different graph sizes. Event viewing
 supports raw latest samples and accumulated frames. Diagnostic results remain
 exploratory and separate from training.
 
-## Current empirical result
+## Original M1A pilot
 
 The first real T5 M1A pilot (3,000 training steps, seed 1) did not establish learned
 visual dynamics. On held-out seeds 1001/1002, only L1-L3 spiked; T4/T5 and projection
