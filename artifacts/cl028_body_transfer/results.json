@@ -1,0 +1,1350 @@
+{
+  "data": {
+    "rapid": {
+      "n": 61,
+      "invalid": [
+        0,
+        0
+      ],
+      "legal": {
+        "clamp": {
+          "initial": 7,
+          "average": 14,
+          "permuted": 12,
+          "learned": 16
+        },
+        "stand": {
+          "initial": 30,
+          "average": 33,
+          "permuted": 34,
+          "learned": 38
+        },
+        "gained": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          8,
+          10,
+          12,
+          13,
+          15,
+          16,
+          17,
+          22,
+          23,
+          24,
+          27,
+          28,
+          30,
+          31,
+          32,
+          35,
+          42,
+          44,
+          45,
+          46,
+          48,
+          49,
+          51,
+          56,
+          60
+        ],
+        "lost": [
+          6,
+          9,
+          11,
+          34,
+          38,
+          41,
+          52,
+          57
+        ],
+        "delta": 22,
+        "beats_all": true
+      },
+      "paired": {
+        "clamp": {
+          "initial": 6,
+          "average": 7,
+          "permuted": 6,
+          "learned": 10
+        },
+        "stand": {
+          "initial": 27,
+          "average": 28,
+          "permuted": 29,
+          "learned": 35
+        },
+        "gained": [
+          0,
+          2,
+          4,
+          5,
+          8,
+          10,
+          12,
+          13,
+          15,
+          16,
+          17,
+          19,
+          22,
+          23,
+          24,
+          27,
+          30,
+          31,
+          32,
+          35,
+          42,
+          43,
+          44,
+          45,
+          46,
+          48,
+          49,
+          51,
+          55,
+          58,
+          60
+        ],
+        "lost": [
+          9,
+          11,
+          34,
+          38,
+          41,
+          52
+        ],
+        "delta": 25,
+        "beats_all": true
+      }
+    },
+    "other": {
+      "n": 142,
+      "invalid": [
+        0,
+        0
+      ],
+      "legal": {
+        "clamp": {
+          "initial": 56,
+          "average": 69,
+          "permuted": 64,
+          "learned": 84
+        },
+        "stand": {
+          "initial": 63,
+          "average": 67,
+          "permuted": 63,
+          "learned": 84
+        },
+        "gained": [
+          61,
+          62,
+          66,
+          67,
+          71,
+          73,
+          81,
+          83,
+          91,
+          92,
+          99,
+          102,
+          110,
+          111,
+          134,
+          135,
+          137,
+          147,
+          153,
+          154,
+          158,
+          159,
+          168,
+          169,
+          173,
+          182,
+          184,
+          185,
+          188,
+          190,
+          196
+        ],
+        "lost": [
+          65,
+          70,
+          72,
+          76,
+          82,
+          87,
+          88,
+          89,
+          90,
+          93,
+          104,
+          107,
+          115,
+          117,
+          121,
+          130,
+          142,
+          143,
+          148,
+          152,
+          155,
+          161,
+          162,
+          165,
+          176,
+          186,
+          191,
+          193,
+          199,
+          200,
+          201
+        ],
+        "delta": 0,
+        "beats_all": true
+      },
+      "paired": {
+        "clamp": {
+          "initial": 41,
+          "average": 51,
+          "permuted": 42,
+          "learned": 69
+        },
+        "stand": {
+          "initial": 41,
+          "average": 46,
+          "permuted": 41,
+          "learned": 67
+        },
+        "gained": [
+          61,
+          62,
+          66,
+          71,
+          73,
+          80,
+          81,
+          83,
+          86,
+          91,
+          97,
+          102,
+          110,
+          111,
+          134,
+          137,
+          145,
+          147,
+          153,
+          154,
+          158,
+          159,
+          169,
+          183,
+          184,
+          185,
+          188,
+          190,
+          196
+        ],
+        "lost": [
+          65,
+          70,
+          72,
+          76,
+          82,
+          87,
+          89,
+          90,
+          94,
+          95,
+          107,
+          114,
+          118,
+          120,
+          121,
+          125,
+          142,
+          143,
+          148,
+          152,
+          155,
+          161,
+          162,
+          165,
+          176,
+          180,
+          186,
+          191,
+          193,
+          200,
+          201
+        ],
+        "delta": -2,
+        "beats_all": true
+      }
+    },
+    "rapid_low": {
+      "n": 34,
+      "invalid": [
+        0,
+        0
+      ],
+      "legal": {
+        "clamp": {
+          "initial": 0,
+          "average": 6,
+          "permuted": 5,
+          "learned": 7
+        },
+        "stand": {
+          "initial": 22,
+          "average": 25,
+          "permuted": 26,
+          "learned": 30
+        },
+        "gained": [
+          1,
+          4,
+          5,
+          8,
+          10,
+          12,
+          13,
+          15,
+          16,
+          17,
+          22,
+          24,
+          27,
+          28,
+          30,
+          31,
+          32,
+          35,
+          42,
+          44,
+          45,
+          48,
+          49,
+          51,
+          56
+        ],
+        "lost": [
+          6,
+          34
+        ],
+        "delta": 23,
+        "beats_all": true
+      },
+      "paired": {
+        "clamp": {
+          "initial": 0,
+          "average": 1,
+          "permuted": 3,
+          "learned": 3
+        },
+        "stand": {
+          "initial": 19,
+          "average": 20,
+          "permuted": 21,
+          "learned": 27
+        },
+        "gained": [
+          4,
+          5,
+          8,
+          10,
+          12,
+          13,
+          15,
+          16,
+          17,
+          19,
+          22,
+          24,
+          27,
+          30,
+          31,
+          32,
+          35,
+          42,
+          44,
+          45,
+          48,
+          49,
+          51,
+          55,
+          58
+        ],
+        "lost": [
+          34
+        ],
+        "delta": 24,
+        "beats_all": true
+      }
+    },
+    "rapid_upper": {
+      "n": 27,
+      "invalid": [
+        0,
+        0
+      ],
+      "legal": {
+        "clamp": {
+          "initial": 7,
+          "average": 8,
+          "permuted": 7,
+          "learned": 9
+        },
+        "stand": {
+          "initial": 8,
+          "average": 8,
+          "permuted": 8,
+          "learned": 8
+        },
+        "gained": [
+          0,
+          2,
+          23,
+          46,
+          60
+        ],
+        "lost": [
+          9,
+          11,
+          38,
+          41,
+          52,
+          57
+        ],
+        "delta": -1,
+        "beats_all": false
+      },
+      "paired": {
+        "clamp": {
+          "initial": 6,
+          "average": 6,
+          "permuted": 3,
+          "learned": 7
+        },
+        "stand": {
+          "initial": 8,
+          "average": 8,
+          "permuted": 8,
+          "learned": 8
+        },
+        "gained": [
+          0,
+          2,
+          23,
+          43,
+          46,
+          60
+        ],
+        "lost": [
+          9,
+          11,
+          38,
+          41,
+          52
+        ],
+        "delta": 1,
+        "beats_all": false
+      }
+    },
+    "other_low": {
+      "n": 59,
+      "invalid": [
+        0,
+        0
+      ],
+      "legal": {
+        "clamp": {
+          "initial": 14,
+          "average": 21,
+          "permuted": 19,
+          "learned": 25
+        },
+        "stand": {
+          "initial": 24,
+          "average": 32,
+          "permuted": 31,
+          "learned": 38
+        },
+        "gained": [
+          62,
+          66,
+          71,
+          73,
+          91,
+          92,
+          99,
+          102,
+          110,
+          111,
+          134,
+          135,
+          137,
+          147,
+          153,
+          154,
+          158,
+          159,
+          169,
+          173,
+          185,
+          188,
+          196
+        ],
+        "lost": [
+          82,
+          87,
+          89,
+          130,
+          143,
+          161,
+          176,
+          191,
+          199,
+          200
+        ],
+        "delta": 13,
+        "beats_all": true
+      },
+      "paired": {
+        "clamp": {
+          "initial": 10,
+          "average": 17,
+          "permuted": 14,
+          "learned": 19
+        },
+        "stand": {
+          "initial": 17,
+          "average": 22,
+          "permuted": 20,
+          "learned": 32
+        },
+        "gained": [
+          62,
+          66,
+          71,
+          73,
+          80,
+          86,
+          91,
+          102,
+          110,
+          111,
+          134,
+          137,
+          145,
+          147,
+          153,
+          154,
+          158,
+          159,
+          169,
+          183,
+          185,
+          188,
+          196
+        ],
+        "lost": [
+          82,
+          87,
+          89,
+          94,
+          95,
+          143,
+          161,
+          176,
+          191,
+          200
+        ],
+        "delta": 13,
+        "beats_all": true
+      }
+    },
+    "other_upper": {
+      "n": 83,
+      "invalid": [
+        0,
+        0
+      ],
+      "legal": {
+        "clamp": {
+          "initial": 42,
+          "average": 48,
+          "permuted": 45,
+          "learned": 59
+        },
+        "stand": {
+          "initial": 39,
+          "average": 35,
+          "permuted": 32,
+          "learned": 46
+        },
+        "gained": [
+          61,
+          67,
+          81,
+          83,
+          168,
+          182,
+          184,
+          190
+        ],
+        "lost": [
+          65,
+          70,
+          72,
+          76,
+          88,
+          90,
+          93,
+          104,
+          107,
+          115,
+          117,
+          121,
+          142,
+          148,
+          152,
+          155,
+          162,
+          165,
+          186,
+          193,
+          201
+        ],
+        "delta": -13,
+        "beats_all": true
+      },
+      "paired": {
+        "clamp": {
+          "initial": 31,
+          "average": 34,
+          "permuted": 28,
+          "learned": 50
+        },
+        "stand": {
+          "initial": 24,
+          "average": 24,
+          "permuted": 21,
+          "learned": 35
+        },
+        "gained": [
+          61,
+          81,
+          83,
+          97,
+          184,
+          190
+        ],
+        "lost": [
+          65,
+          70,
+          72,
+          76,
+          90,
+          107,
+          114,
+          118,
+          120,
+          121,
+          125,
+          142,
+          148,
+          152,
+          155,
+          162,
+          165,
+          180,
+          186,
+          193,
+          201
+        ],
+        "delta": -15,
+        "beats_all": true
+      }
+    },
+    "fast_rapid": {
+      "n": 30,
+      "invalid": [
+        0,
+        0
+      ],
+      "legal": {
+        "clamp": {
+          "initial": 1,
+          "average": 7,
+          "permuted": 6,
+          "learned": 7
+        },
+        "stand": {
+          "initial": 21,
+          "average": 23,
+          "permuted": 24,
+          "learned": 27
+        },
+        "gained": [
+          1,
+          5,
+          8,
+          10,
+          12,
+          13,
+          15,
+          16,
+          17,
+          22,
+          24,
+          27,
+          28,
+          30,
+          31,
+          35,
+          42,
+          44,
+          45,
+          48,
+          49,
+          51
+        ],
+        "lost": [
+          6,
+          34
+        ],
+        "delta": 20,
+        "beats_all": true
+      },
+      "paired": {
+        "clamp": {
+          "initial": 1,
+          "average": 2,
+          "permuted": 4,
+          "learned": 4
+        },
+        "stand": {
+          "initial": 18,
+          "average": 19,
+          "permuted": 19,
+          "learned": 25
+        },
+        "gained": [
+          5,
+          8,
+          10,
+          12,
+          13,
+          15,
+          16,
+          17,
+          19,
+          22,
+          24,
+          27,
+          30,
+          31,
+          35,
+          42,
+          44,
+          45,
+          48,
+          49,
+          51,
+          58
+        ],
+        "lost": [
+          34
+        ],
+        "delta": 21,
+        "beats_all": true
+      }
+    },
+    "rapid_low_fast": {
+      "n": 29,
+      "invalid": [
+        0,
+        0
+      ],
+      "legal": {
+        "clamp": {
+          "initial": 0,
+          "average": 6,
+          "permuted": 5,
+          "learned": 6
+        },
+        "stand": {
+          "initial": 20,
+          "average": 22,
+          "permuted": 24,
+          "learned": 26
+        },
+        "gained": [
+          1,
+          5,
+          8,
+          10,
+          12,
+          13,
+          15,
+          16,
+          17,
+          22,
+          24,
+          27,
+          28,
+          30,
+          31,
+          35,
+          42,
+          44,
+          45,
+          48,
+          49,
+          51
+        ],
+        "lost": [
+          6,
+          34
+        ],
+        "delta": 20,
+        "beats_all": true
+      },
+      "paired": {
+        "clamp": {
+          "initial": 0,
+          "average": 1,
+          "permuted": 3,
+          "learned": 3
+        },
+        "stand": {
+          "initial": 17,
+          "average": 18,
+          "permuted": 19,
+          "learned": 24
+        },
+        "gained": [
+          5,
+          8,
+          10,
+          12,
+          13,
+          15,
+          16,
+          17,
+          19,
+          22,
+          24,
+          27,
+          30,
+          31,
+          35,
+          42,
+          44,
+          45,
+          48,
+          49,
+          51,
+          58
+        ],
+        "lost": [
+          34
+        ],
+        "delta": 21,
+        "beats_all": true
+      }
+    },
+    "rapid_low_slower": {
+      "n": 5,
+      "invalid": [
+        0,
+        0
+      ],
+      "legal": {
+        "clamp": {
+          "initial": 0,
+          "average": 0,
+          "permuted": 0,
+          "learned": 1
+        },
+        "stand": {
+          "initial": 2,
+          "average": 3,
+          "permuted": 2,
+          "learned": 4
+        },
+        "gained": [
+          4,
+          32,
+          56
+        ],
+        "lost": [],
+        "delta": 3,
+        "beats_all": true
+      },
+      "paired": {
+        "clamp": {
+          "initial": 0,
+          "average": 0,
+          "permuted": 0,
+          "learned": 0
+        },
+        "stand": {
+          "initial": 2,
+          "average": 2,
+          "permuted": 2,
+          "learned": 3
+        },
+        "gained": [
+          4,
+          32,
+          55
+        ],
+        "lost": [],
+        "delta": 3,
+        "beats_all": true
+      }
+    },
+    "rapid_upper_fast": {
+      "n": 1,
+      "invalid": [
+        0,
+        0
+      ],
+      "legal": {
+        "clamp": {
+          "initial": 1,
+          "average": 1,
+          "permuted": 1,
+          "learned": 1
+        },
+        "stand": {
+          "initial": 1,
+          "average": 1,
+          "permuted": 0,
+          "learned": 1
+        },
+        "gained": [],
+        "lost": [],
+        "delta": 0,
+        "beats_all": false
+      },
+      "paired": {
+        "clamp": {
+          "initial": 1,
+          "average": 1,
+          "permuted": 1,
+          "learned": 1
+        },
+        "stand": {
+          "initial": 1,
+          "average": 1,
+          "permuted": 0,
+          "learned": 1
+        },
+        "gained": [],
+        "lost": [],
+        "delta": 0,
+        "beats_all": false
+      }
+    },
+    "rapid_upper_slower": {
+      "n": 26,
+      "invalid": [
+        0,
+        0
+      ],
+      "legal": {
+        "clamp": {
+          "initial": 6,
+          "average": 7,
+          "permuted": 6,
+          "learned": 8
+        },
+        "stand": {
+          "initial": 7,
+          "average": 7,
+          "permuted": 8,
+          "learned": 7
+        },
+        "gained": [
+          0,
+          2,
+          23,
+          46,
+          60
+        ],
+        "lost": [
+          9,
+          11,
+          38,
+          41,
+          52,
+          57
+        ],
+        "delta": -1,
+        "beats_all": false
+      },
+      "paired": {
+        "clamp": {
+          "initial": 5,
+          "average": 5,
+          "permuted": 2,
+          "learned": 6
+        },
+        "stand": {
+          "initial": 7,
+          "average": 7,
+          "permuted": 8,
+          "learned": 7
+        },
+        "gained": [
+          0,
+          2,
+          23,
+          43,
+          46,
+          60
+        ],
+        "lost": [
+          9,
+          11,
+          38,
+          41,
+          52
+        ],
+        "delta": 1,
+        "beats_all": false
+      }
+    },
+    "other_low_fast": {
+      "n": 42,
+      "invalid": [
+        0,
+        0
+      ],
+      "legal": {
+        "clamp": {
+          "initial": 12,
+          "average": 17,
+          "permuted": 16,
+          "learned": 21
+        },
+        "stand": {
+          "initial": 22,
+          "average": 26,
+          "permuted": 26,
+          "learned": 28
+        },
+        "gained": [
+          62,
+          66,
+          71,
+          73,
+          91,
+          110,
+          134,
+          137,
+          147,
+          153,
+          158,
+          173,
+          185,
+          188,
+          196
+        ],
+        "lost": [
+          82,
+          89,
+          130,
+          143,
+          161,
+          176,
+          199,
+          200
+        ],
+        "delta": 7,
+        "beats_all": true
+      },
+      "paired": {
+        "clamp": {
+          "initial": 8,
+          "average": 13,
+          "permuted": 11,
+          "learned": 15
+        },
+        "stand": {
+          "initial": 16,
+          "average": 19,
+          "permuted": 17,
+          "learned": 25
+        },
+        "gained": [
+          62,
+          66,
+          71,
+          73,
+          80,
+          86,
+          91,
+          110,
+          134,
+          137,
+          145,
+          147,
+          153,
+          158,
+          183,
+          185,
+          188,
+          196
+        ],
+        "lost": [
+          82,
+          89,
+          94,
+          95,
+          143,
+          161,
+          176,
+          200
+        ],
+        "delta": 10,
+        "beats_all": true
+      }
+    },
+    "other_low_slower": {
+      "n": 17,
+      "invalid": [
+        0,
+        0
+      ],
+      "legal": {
+        "clamp": {
+          "initial": 2,
+          "average": 4,
+          "permuted": 3,
+          "learned": 4
+        },
+        "stand": {
+          "initial": 2,
+          "average": 6,
+          "permuted": 5,
+          "learned": 10
+        },
+        "gained": [
+          92,
+          99,
+          102,
+          111,
+          135,
+          154,
+          159,
+          169
+        ],
+        "lost": [
+          87,
+          191
+        ],
+        "delta": 6,
+        "beats_all": true
+      },
+      "paired": {
+        "clamp": {
+          "initial": 2,
+          "average": 4,
+          "permuted": 3,
+          "learned": 4
+        },
+        "stand": {
+          "initial": 1,
+          "average": 3,
+          "permuted": 3,
+          "learned": 7
+        },
+        "gained": [
+          102,
+          111,
+          154,
+          159,
+          169
+        ],
+        "lost": [
+          87,
+          191
+        ],
+        "delta": 3,
+        "beats_all": true
+      }
+    },
+    "other_upper_fast": {
+      "n": 28,
+      "invalid": [
+        0,
+        0
+      ],
+      "legal": {
+        "clamp": {
+          "initial": 20,
+          "average": 19,
+          "permuted": 16,
+          "learned": 19
+        },
+        "stand": {
+          "initial": 14,
+          "average": 10,
+          "permuted": 9,
+          "learned": 14
+        },
+        "gained": [
+          168,
+          190
+        ],
+        "lost": [
+          76,
+          121,
+          142,
+          162,
+          186,
+          193,
+          201
+        ],
+        "delta": -5,
+        "beats_all": false
+      },
+      "paired": {
+        "clamp": {
+          "initial": 17,
+          "average": 15,
+          "permuted": 13,
+          "learned": 17
+        },
+        "stand": {
+          "initial": 8,
+          "average": 7,
+          "permuted": 5,
+          "learned": 9
+        },
+        "gained": [
+          190
+        ],
+        "lost": [
+          76,
+          114,
+          120,
+          121,
+          142,
+          162,
+          186,
+          193,
+          201
+        ],
+        "delta": -8,
+        "beats_all": true
+      }
+    },
+    "other_upper_slower": {
+      "n": 55,
+      "invalid": [
+        0,
+        0
+      ],
+      "legal": {
+        "clamp": {
+          "initial": 22,
+          "average": 29,
+          "permuted": 29,
+          "learned": 40
+        },
+        "stand": {
+          "initial": 25,
+          "average": 25,
+          "permuted": 23,
+          "learned": 32
+        },
+        "gained": [
+          61,
+          67,
+          81,
+          83,
+          182,
+          184
+        ],
+        "lost": [
+          65,
+          70,
+          72,
+          88,
+          90,
+          93,
+          104,
+          107,
+          115,
+          117,
+          148,
+          152,
+          155,
+          165
+        ],
+        "delta": -8,
+        "beats_all": true
+      },
+      "paired": {
+        "clamp": {
+          "initial": 14,
+          "average": 19,
+          "permuted": 15,
+          "learned": 33
+        },
+        "stand": {
+          "initial": 16,
+          "average": 17,
+          "permuted": 16,
+          "learned": 26
+        },
+        "gained": [
+          61,
+          81,
+          83,
+          97,
+          184
+        ],
+        "lost": [
+          65,
+          70,
+          72,
+          90,
+          107,
+          118,
+          125,
+          148,
+          152,
+          155,
+          165,
+          180
+        ],
+        "delta": -7,
+        "beats_all": true
+      }
+    }
+  },
+  "advance": false,
+  "transfer": true,
+  "overlap": {
+    "prefix": [],
+    "launch": []
+  },
+  "cpu": 78.01896481,
+  "trials": 3092,
+  "height_split": 1.04
+}

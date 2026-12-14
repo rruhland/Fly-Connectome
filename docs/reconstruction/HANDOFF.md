@@ -2,7 +2,9 @@
 
 ## Active research · 14 December 2026
 
-[Latest decisions and next steps](2026-12-14-continual.md#flight-prediction-and-rapid-stroke-transfer) · [Rapid flight forecasts](../../artifacts/cl019_flight_memory/README.md) · [Stroke transfer](../../artifacts/cl020_flight_stroke/README.md) · [Motor gain](../../artifacts/cl021_gain_control/README.md) · [Timing memory](../../artifacts/cl022_latency_memory/README.md) · [Later transfer](../../artifacts/cl023_latency_transfer/README.md)
+[Latest decisions and next steps](2026-12-14-continual.md#low-strokes-and-body-placement) · [Braking](../../artifacts/cl024_braking/README.md) · [Mount geometry](../../artifacts/cl025_mount_window/README.md) · [Loaded stand](../../artifacts/cl026_stand/README.md) · [Memory selection](../../artifacts/cl027_mount_memory/README.md) · [All heights](../../artifacts/cl028_body_transfer/README.md)
+
+[Previous rapid flight decisions](2026-12-14-continual.md#flight-prediction-and-rapid-stroke-transfer) · [Rapid flight forecasts](../../artifacts/cl019_flight_memory/README.md) · [Stroke transfer](../../artifacts/cl020_flight_stroke/README.md) · [Motor gain](../../artifacts/cl021_gain_control/README.md) · [Timing memory](../../artifacts/cl022_latency_memory/README.md) · [Later transfer](../../artifacts/cl023_latency_transfer/README.md)
 
 [Earlier compact wrist decisions](2026-12-14-continual.md#compact-wrist-response-and-endurance) · [First contact](../../artifacts/cl015_first_contact/README.md) · [Motor correction](../../artifacts/cl016_velocity_feedback/README.md) · [First releases](../../artifacts/cl017_compact_switch/README.md) · [Endurance and replay](../../artifacts/cl018_compact_endurance/README.md)
 
