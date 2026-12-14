@@ -2,7 +2,9 @@
 
 ## Active research · 14 December 2026
 
-[Latest decisions and next steps](2026-12-14-continual.md#coordinated-contact-and-one-pass-feedback) · [Coordinated contact](../../artifacts/cl010_coordinated/README.md) · [One-pass feedback](../../artifacts/cl011_one_pass/README.md)
+[Latest decisions and next steps](2026-12-14-continual.md#varied-practice-and-feedback) · [Varied practice](../../artifacts/cl012_varied_practice/README.md) · [Ball traversal](../../artifacts/cl013_ball_drift/README.md) · [Feedback limits](../../artifacts/cl014_reactive_coverage/README.md)
+
+[Previous table decisions](2026-12-14-continual.md#coordinated-contact-and-one-pass-feedback) · [Coordinated contact](../../artifacts/cl010_coordinated/README.md) · [One-pass feedback](../../artifacts/cl011_one_pass/README.md)
 
 [Earlier experiments](2026-12-14-continual.md#early-action-and-wrist-sensing) · [Early action](../../artifacts/cl007_early_recovery/README.md) · [Failure forecasts](../../artifacts/cl008_early_warning/README.md) · [Wrist event proxy](../../artifacts/cl009_event_visibility/README.md)
 

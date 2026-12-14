@@ -1,0 +1,911 @@
+{
+  "advance": false,
+  "by_time": {
+    "upward": {
+      "counts": {
+        "nominal": 14,
+        "same": 6,
+        "any": 12,
+        "gap2": 7,
+        "gap5": 6,
+        "gap10": 6
+      },
+      "ids": {
+        "nominal": [
+          1,
+          3,
+          4,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18
+        ],
+        "same": [
+          4,
+          6,
+          8,
+          12,
+          15,
+          18
+        ],
+        "any": [
+          1,
+          3,
+          4,
+          6,
+          8,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          18
+        ],
+        "gap2": [
+          4,
+          6,
+          8,
+          11,
+          12,
+          15,
+          18
+        ],
+        "gap5": [
+          4,
+          6,
+          8,
+          12,
+          15,
+          18
+        ],
+        "gap10": [
+          4,
+          6,
+          8,
+          12,
+          15,
+          18
+        ]
+      },
+      "extra": [],
+      "saves": [],
+      "panels": [],
+      "passed": false
+    },
+    "next": {
+      "counts": {
+        "nominal": 13,
+        "same": 5,
+        "any": 10,
+        "gap2": 7,
+        "gap5": 6,
+        "gap10": 5
+      },
+      "ids": {
+        "nominal": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          8,
+          10,
+          11,
+          12,
+          14,
+          15,
+          16,
+          18
+        ],
+        "same": [
+          6,
+          8,
+          14,
+          15,
+          18
+        ],
+        "any": [
+          0,
+          3,
+          4,
+          6,
+          8,
+          11,
+          12,
+          14,
+          15,
+          18
+        ],
+        "gap2": [
+          3,
+          6,
+          8,
+          12,
+          14,
+          15,
+          18
+        ],
+        "gap5": [
+          6,
+          8,
+          12,
+          14,
+          15,
+          18
+        ],
+        "gap10": [
+          6,
+          8,
+          14,
+          15,
+          18
+        ]
+      },
+      "extra": [
+        12
+      ],
+      "saves": [
+        12
+      ],
+      "panels": [
+        "tt2290"
+      ],
+      "passed": false
+    }
+  },
+  "union": {
+    "nominal": [
+      0,
+      1,
+      3,
+      4,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18
+    ],
+    "same": [
+      4,
+      6,
+      8,
+      12,
+      14,
+      15,
+      18
+    ],
+    "any": [
+      0,
+      1,
+      3,
+      4,
+      6,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      18
+    ],
+    "gap2": [
+      3,
+      4,
+      6,
+      8,
+      11,
+      12,
+      14,
+      15,
+      18
+    ],
+    "gap5": [
+      4,
+      6,
+      8,
+      12,
+      14,
+      15,
+      18
+    ],
+    "gap10": [
+      4,
+      6,
+      8,
+      12,
+      14,
+      15,
+      18
+    ]
+  },
+  "cpu": 336.0474252,
+  "simulations": 26730,
+  "pins": {
+    "artifacts/cl014_reactive_coverage/PROTOCOL.md": "f248e1fe52444dc4f3b1df8fc4faad1fec724d5014e1001acd7e5af7ced28da7",
+    "scripts/continual/reactive_coverage.py": "1dab7146803c153dbcdc5db35f9129d6cf71c140b9771a69ae18c12088088778",
+    "artifacts/tt2390_late_choice/protocol.json": "ecc5ac93304643c382ac61ed838278b6769574d998b12c74f8521dfa24097b3b",
+    "artifacts/tt2390_late_choice/part-0.npz": "059982dfa4ed6dcf1b8cd4634b525920130d2443711e761af4c0af9423336576",
+    "artifacts/tt2390_late_choice/part-0.json": "4a663eacf2e407a6be2fbd7f5f527a47f8c0e345b348f0e32eeb0ca0b2bcc98c",
+    "artifacts/tt2390_late_choice/part-1.npz": "82c1928324bb4eed25e5a0a47a15418b507669032d76f9237bc1c1f69d6e70bb",
+    "artifacts/tt2390_late_choice/part-1.json": "141f6fa52a73df67948855a1fd8b741c8439ad4184db42927fa2976bb4f0e8a6",
+    "artifacts/tt2390_late_choice/part-2.npz": "26d5d517a3c9eac078175a43ce54a2d6953075bee5a9528125d312c2884d6821",
+    "artifacts/tt2390_late_choice/part-2.json": "678b370a3666bc5009074fadd84f3305c0f0c1310f1b539603aef016229f11be",
+    "artifacts/cl014_reactive_coverage/part-0.npz": "53dc96114df639fdd2dc5b4e9299e4d80a9b57e3b63be87e719bbc216cd7077c",
+    "artifacts/cl014_reactive_coverage/part-0.json": "20c34442651115262496566a7da05ec3e0d00149bd9ec88717e97213da4b5f26",
+    "artifacts/cl014_reactive_coverage/part-1.npz": "77274e3b27478d246aba52b97624b405df2b0f942b9a171391e24feae2c541e0",
+    "artifacts/cl014_reactive_coverage/part-1.json": "4420dc5410b8c48c100bc0e0a71cf6bc6c71ea1ea09941a83e90d9f0532ba08b",
+    "artifacts/cl014_reactive_coverage/part-2.npz": "ccac18298e0dd8a7eb14606d8b28c5a46d561d28a6cfe70940a3d6aa60da215b",
+    "artifacts/cl014_reactive_coverage/part-2.json": "5180ef2fe39cacbcbf7d7b4751721abe5352f62d328ad2e184f4ed333356d578",
+    "artifacts/cl014_reactive_coverage/part-3.npz": "81bc379ad7ecc50a23a8e0a8485dfab964fc9e41d5ce7f0dafecf2dde523759e",
+    "artifacts/cl014_reactive_coverage/part-3.json": "840d5e0800360584f2bb8486001b6be76757cd1c2770386b803cc5fe6f77c2cc"
+  },
+  "details": [
+    {
+      "i": 1,
+      "launch": 4355,
+      "leg": 1,
+      "phase": "upward",
+      "delay": 11,
+      "z": [
+        0.8259541003479066,
+        0.825474137721483,
+        0.8264229339866253
+      ],
+      "wins": [
+        11,
+        4,
+        30
+      ],
+      "rule": null,
+      "max_heights_one_finish": 1,
+      "min_gap_mm": 0.46883363871863537
+    },
+    {
+      "i": 3,
+      "launch": 7627,
+      "leg": 2,
+      "phase": "upward",
+      "delay": 5,
+      "z": [
+        0.8137379790769187,
+        0.8167012153499967,
+        0.811893561387631
+      ],
+      "wins": [
+        44,
+        72,
+        19
+      ],
+      "rule": {
+        "actions": [
+          22,
+          86
+        ],
+        "threshold": 0.8128157702322749,
+        "gap_mm": 1.8444176892876696
+      },
+      "max_heights_one_finish": 2,
+      "min_gap_mm": 1.8444176892876696
+    },
+    {
+      "i": 4,
+      "launch": 12654,
+      "leg": 1,
+      "phase": "upward",
+      "delay": 11,
+      "z": [
+        0.8232821772089562,
+        0.8245265742319539,
+        0.8234211051112955
+      ],
+      "wins": [
+        12,
+        16,
+        22
+      ],
+      "rule": {
+        "actions": [
+          35,
+          35
+        ],
+        "threshold": null,
+        "gap_mm": null
+      },
+      "max_heights_one_finish": 3,
+      "min_gap_mm": 0.13892790233926977
+    },
+    {
+      "i": 6,
+      "launch": 4921,
+      "leg": 2,
+      "phase": "upward",
+      "delay": 4,
+      "z": [
+        0.8156634414830236,
+        0.8154069072906619,
+        0.8167441799352573
+      ],
+      "wins": [
+        117,
+        88,
+        127
+      ],
+      "rule": {
+        "actions": [
+          0,
+          0
+        ],
+        "threshold": null,
+        "gap_mm": null
+      },
+      "max_heights_one_finish": 3,
+      "min_gap_mm": 0.2565341923617126
+    },
+    {
+      "i": 8,
+      "launch": 15152,
+      "leg": 2,
+      "phase": "upward",
+      "delay": 1,
+      "z": [
+        0.7825359105215088,
+        0.7833508518463341,
+        0.7817258146919132
+      ],
+      "wins": [
+        121,
+        84,
+        150
+      ],
+      "rule": {
+        "actions": [
+          0,
+          0
+        ],
+        "threshold": null,
+        "gap_mm": null
+      },
+      "max_heights_one_finish": 3,
+      "min_gap_mm": 0.8100958295956806
+    },
+    {
+      "i": 9,
+      "launch": 9323,
+      "leg": 1,
+      "phase": "upward",
+      "delay": 12,
+      "z": [
+        0.8579938752565136,
+        0.8609927970863784,
+        0.8589710617343269
+      ],
+      "wins": [
+        1,
+        0,
+        2
+      ],
+      "rule": null,
+      "max_heights_one_finish": 1,
+      "min_gap_mm": 0.9771864778133077
+    },
+    {
+      "i": 10,
+      "launch": 7194,
+      "leg": 2,
+      "phase": "upward",
+      "delay": 6,
+      "z": [
+        0.8102087498139787,
+        0.8104310288546975,
+        0.8102679013024389
+      ],
+      "wins": [
+        2,
+        2,
+        9
+      ],
+      "rule": null,
+      "max_heights_one_finish": 1,
+      "min_gap_mm": 0.05915148846014073
+    },
+    {
+      "i": 11,
+      "launch": 5441,
+      "leg": 1,
+      "phase": "upward",
+      "delay": 11,
+      "z": [
+        0.8261199448271492,
+        0.8293346628676742,
+        0.8249380897559789
+      ],
+      "wins": [
+        16,
+        22,
+        7
+      ],
+      "rule": {
+        "actions": [
+          115,
+          21
+        ],
+        "threshold": 0.8277273038474118,
+        "gap_mm": 3.2147180405249776
+      },
+      "max_heights_one_finish": 2,
+      "min_gap_mm": 1.1818550711703013
+    },
+    {
+      "i": 12,
+      "launch": 3818,
+      "leg": 3,
+      "phase": "upward",
+      "delay": 3,
+      "z": [
+        0.7994404827804913,
+        0.799826177109972,
+        0.8001558023898641
+      ],
+      "wins": [
+        21,
+        5,
+        172
+      ],
+      "rule": {
+        "actions": [
+          143,
+          143
+        ],
+        "threshold": null,
+        "gap_mm": null
+      },
+      "max_heights_one_finish": 3,
+      "min_gap_mm": 0.32962527989210955
+    },
+    {
+      "i": 13,
+      "launch": 5403,
+      "leg": 1,
+      "phase": "upward",
+      "delay": 10,
+      "z": [
+        0.8443302309986649,
+        0.8433377018541796,
+        0.8473962707536192
+      ],
+      "wins": [
+        13,
+        4,
+        29
+      ],
+      "rule": null,
+      "max_heights_one_finish": 1,
+      "min_gap_mm": 0.9925291444853324
+    },
+    {
+      "i": 14,
+      "launch": 5230,
+      "leg": 2,
+      "phase": "upward",
+      "delay": 1,
+      "z": [
+        0.8179678149178821,
+        0.8169678149178821,
+        0.8189678149178821
+      ],
+      "wins": [
+        2,
+        1,
+        9
+      ],
+      "rule": null,
+      "max_heights_one_finish": 1,
+      "min_gap_mm": 1.0000000000000009
+    },
+    {
+      "i": 15,
+      "launch": 6116,
+      "leg": 2,
+      "phase": "upward",
+      "delay": 4,
+      "z": [
+        0.8181037465736772,
+        0.8207635874624355,
+        0.81831455917994
+      ],
+      "wins": [
+        104,
+        216,
+        197
+      ],
+      "rule": {
+        "actions": [
+          0,
+          0
+        ],
+        "threshold": null,
+        "gap_mm": null
+      },
+      "max_heights_one_finish": 3,
+      "min_gap_mm": 0.21081260626276688
+    },
+    {
+      "i": 16,
+      "launch": 7517,
+      "leg": 1,
+      "phase": "upward",
+      "delay": 14,
+      "z": [
+        0.8838765133506902,
+        0.8822627009013957,
+        0.8862697664927005
+      ],
+      "wins": [
+        73,
+        15,
+        0
+      ],
+      "rule": null,
+      "max_heights_one_finish": 1,
+      "min_gap_mm": 1.6138124492944828
+    },
+    {
+      "i": 18,
+      "launch": 11911,
+      "leg": 2,
+      "phase": "upward",
+      "delay": 7,
+      "z": [
+        0.8357786780531121,
+        0.839744461999624,
+        0.8318125029416986
+      ],
+      "wins": [
+        186,
+        232,
+        48
+      ],
+      "rule": {
+        "actions": [
+          42,
+          42
+        ],
+        "threshold": null,
+        "gap_mm": null
+      },
+      "max_heights_one_finish": 3,
+      "min_gap_mm": 3.965783946511925
+    },
+    {
+      "i": 0,
+      "launch": 5981,
+      "leg": 2,
+      "phase": "next",
+      "delay": 4,
+      "z": [
+        0.8449518314917988,
+        0.8439820726487604,
+        0.8494298680782391
+      ],
+      "wins": [
+        4,
+        1,
+        95
+      ],
+      "rule": null,
+      "max_heights_one_finish": 1,
+      "min_gap_mm": 0.9697588430384041
+    },
+    {
+      "i": 1,
+      "launch": 4355,
+      "leg": 1,
+      "phase": "next",
+      "delay": 13,
+      "z": [
+        0.8928385953589679,
+        0.8901353562209109,
+        0.8954981718250468
+      ],
+      "wins": [
+        4,
+        0,
+        23
+      ],
+      "rule": null,
+      "max_heights_one_finish": 1,
+      "min_gap_mm": 2.659576466078839
+    },
+    {
+      "i": 3,
+      "launch": 7627,
+      "leg": 2,
+      "phase": "next",
+      "delay": 7,
+      "z": [
+        0.8709370353666503,
+        0.8778658786807222,
+        0.8673133680965334
+      ],
+      "wins": [
+        35,
+        93,
+        2
+      ],
+      "rule": {
+        "actions": [
+          261,
+          86
+        ],
+        "threshold": 0.8691252017315918,
+        "gap_mm": 3.6236672701169814
+      },
+      "max_heights_one_finish": 2,
+      "min_gap_mm": 3.6236672701169814
+    },
+    {
+      "i": 4,
+      "launch": 12654,
+      "leg": 1,
+      "phase": "next",
+      "delay": 13,
+      "z": [
+        0.9022238795432405,
+        0.9040701284706094,
+        0.9044726689937481
+      ],
+      "wins": [
+        13,
+        11,
+        22
+      ],
+      "rule": {
+        "actions": [
+          12,
+          131
+        ],
+        "threshold": 0.9031470040069249,
+        "gap_mm": 1.8462489273689542
+      },
+      "max_heights_one_finish": 2,
+      "min_gap_mm": 0.4025405231387058
+    },
+    {
+      "i": 6,
+      "launch": 4921,
+      "leg": 2,
+      "phase": "next",
+      "delay": 6,
+      "z": [
+        0.8735929234625412,
+        0.8712682365191117,
+        0.8782789375339171
+      ],
+      "wins": [
+        112,
+        94,
+        129
+      ],
+      "rule": {
+        "actions": [
+          0,
+          0
+        ],
+        "threshold": null,
+        "gap_mm": null
+      },
+      "max_heights_one_finish": 3,
+      "min_gap_mm": 2.324686943429577
+    },
+    {
+      "i": 8,
+      "launch": 15152,
+      "leg": 2,
+      "phase": "next",
+      "delay": 3,
+      "z": [
+        0.8385901709433392,
+        0.8375423265779612,
+        0.8394536121066242
+      ],
+      "wins": [
+        116,
+        85,
+        145
+      ],
+      "rule": {
+        "actions": [
+          0,
+          0
+        ],
+        "threshold": null,
+        "gap_mm": null
+      },
+      "max_heights_one_finish": 3,
+      "min_gap_mm": 0.8634411632849615
+    },
+    {
+      "i": 10,
+      "launch": 7194,
+      "leg": 2,
+      "phase": "next",
+      "delay": 8,
+      "z": [
+        0.8636126000077748,
+        0.8624339839272538,
+        0.8656117786297064
+      ],
+      "wins": [
+        2,
+        0,
+        4
+      ],
+      "rule": null,
+      "max_heights_one_finish": 1,
+      "min_gap_mm": 1.1786160805210555
+    },
+    {
+      "i": 11,
+      "launch": 5441,
+      "leg": 1,
+      "phase": "next",
+      "delay": 13,
+      "z": [
+        0.898346804570387,
+        0.9055284664208603,
+        0.8967377364137594
+      ],
+      "wins": [
+        9,
+        26,
+        2
+      ],
+      "rule": null,
+      "max_heights_one_finish": 1,
+      "min_gap_mm": 1.6090681566275356
+    },
+    {
+      "i": 12,
+      "launch": 3818,
+      "leg": 3,
+      "phase": "next",
+      "delay": 5,
+      "z": [
+        0.859715188104272,
+        0.8584140619898284,
+        0.8660146535496718
+      ],
+      "wins": [
+        17,
+        5,
+        185
+      ],
+      "rule": {
+        "actions": [
+          132,
+          0
+        ],
+        "threshold": 0.8628649208269719,
+        "gap_mm": 6.299465445399721
+      },
+      "max_heights_one_finish": 2,
+      "min_gap_mm": 1.3011261144436626
+    },
+    {
+      "i": 14,
+      "launch": 5230,
+      "leg": 2,
+      "phase": "next",
+      "delay": 3,
+      "z": [
+        0.7965203436810865,
+        0.797444049545428,
+        0.7960549706358007
+      ],
+      "wins": [
+        11,
+        13,
+        26
+      ],
+      "rule": {
+        "actions": [
+          38,
+          38
+        ],
+        "threshold": null,
+        "gap_mm": null
+      },
+      "max_heights_one_finish": 3,
+      "min_gap_mm": 0.4653730452858218
+    },
+    {
+      "i": 15,
+      "launch": 6116,
+      "leg": 2,
+      "phase": "next",
+      "delay": 6,
+      "z": [
+        0.8766870688231387,
+        0.8823448722299777,
+        0.8788868710806483
+      ],
+      "wins": [
+        167,
+        230,
+        202
+      ],
+      "rule": {
+        "actions": [
+          0,
+          0
+        ],
+        "threshold": null,
+        "gap_mm": null
+      },
+      "max_heights_one_finish": 3,
+      "min_gap_mm": 2.1998022575095977
+    },
+    {
+      "i": 16,
+      "launch": 7517,
+      "leg": 1,
+      "phase": "next",
+      "delay": 16,
+      "z": [
+        0.9544932974640695,
+        0.9509013411379246,
+        0.9594823649647496
+      ],
+      "wins": [
+        219,
+        0,
+        0
+      ],
+      "rule": null,
+      "max_heights_one_finish": 1,
+      "min_gap_mm": 3.5919563261449516
+    },
+    {
+      "i": 18,
+      "launch": 11911,
+      "leg": 2,
+      "phase": "next",
+      "delay": 9,
+      "z": [
+        0.8980120644542964,
+        0.905925634667658,
+        0.8900955080878205
+      ],
+      "wins": [
+        260,
+        285,
+        62
+      ],
+      "rule": {
+        "actions": [
+          16,
+          16
+        ],
+        "threshold": null,
+        "gap_mm": null
+      },
+      "max_heights_one_finish": 3,
+      "min_gap_mm": 7.913570213361587
+    }
+  ]
+}
