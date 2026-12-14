@@ -2,7 +2,9 @@
 
 ## Active research · 14 December 2026
 
-[Latest decisions and next steps](2026-12-14-continual.md#compact-wrist-response-and-endurance) · [First contact](../../artifacts/cl015_first_contact/README.md) · [Motor correction](../../artifacts/cl016_velocity_feedback/README.md) · [First releases](../../artifacts/cl017_compact_switch/README.md) · [Endurance and replay](../../artifacts/cl018_compact_endurance/README.md)
+[Latest decisions and next steps](2026-12-14-continual.md#flight-prediction-and-rapid-stroke-transfer) · [Rapid flight forecasts](../../artifacts/cl019_flight_memory/README.md) · [Stroke transfer](../../artifacts/cl020_flight_stroke/README.md) · [Motor gain](../../artifacts/cl021_gain_control/README.md) · [Timing memory](../../artifacts/cl022_latency_memory/README.md) · [Later transfer](../../artifacts/cl023_latency_transfer/README.md)
+
+[Earlier compact wrist decisions](2026-12-14-continual.md#compact-wrist-response-and-endurance) · [First contact](../../artifacts/cl015_first_contact/README.md) · [Motor correction](../../artifacts/cl016_velocity_feedback/README.md) · [First releases](../../artifacts/cl017_compact_switch/README.md) · [Endurance and replay](../../artifacts/cl018_compact_endurance/README.md)
 
 [Earlier table feedback decisions](2026-12-14-continual.md#varied-practice-and-feedback) · [Varied practice](../../artifacts/cl012_varied_practice/README.md) · [Ball traversal](../../artifacts/cl013_ball_drift/README.md) · [Feedback limits](../../artifacts/cl014_reactive_coverage/README.md)
 
