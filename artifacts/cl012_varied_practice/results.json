@@ -1,0 +1,1123 @@
+{
+  "criteria": [
+    "nominal",
+    "paired",
+    "stringent"
+  ],
+  "gates": {
+    "source": false,
+    "later": false,
+    "fast": true,
+    "stringent": false,
+    "panels": false
+  },
+  "advance": false,
+  "fault_advantage": false,
+  "nominal_solved_by_32": 6,
+  "methods": {
+    "nominal": {
+      "choice": 5,
+      "own": {
+        "total": [
+          9,
+          3,
+          1
+        ],
+        "gained": [
+          0,
+          0,
+          0
+        ],
+        "lost": [
+          0,
+          0,
+          0
+        ]
+      },
+      "cross": {
+        "total": [
+          6,
+          3,
+          0
+        ],
+        "gained": [
+          0,
+          0,
+          0
+        ],
+        "lost": [
+          0,
+          0,
+          0
+        ]
+      },
+      "panels": {
+        "tt2280": {
+          "n": 10,
+          "unchanged": [
+            2,
+            2,
+            2
+          ],
+          "fixed_vs_unchanged": {
+            "total": [
+              0,
+              0,
+              0
+            ],
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              2,
+              2,
+              2
+            ]
+          },
+          "any_vs_nominal": {
+            "total": [
+              4,
+              3,
+              3
+            ],
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              0,
+              0,
+              0
+            ]
+          },
+          "paired": [
+            [
+              12654,
+              1
+            ],
+            [
+              4921,
+              2
+            ],
+            [
+              15152,
+              2
+            ]
+          ]
+        },
+        "tt2290": {
+          "n": 10,
+          "unchanged": [
+            3,
+            1,
+            1
+          ],
+          "fixed_vs_unchanged": {
+            "total": [
+              2,
+              0,
+              0
+            ],
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              1,
+              1,
+              1
+            ]
+          },
+          "any_vs_nominal": {
+            "total": [
+              7,
+              2,
+              1
+            ],
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              0,
+              0,
+              0
+            ]
+          },
+          "paired": [
+            [
+              6116,
+              2
+            ],
+            [
+              6580,
+              1
+            ]
+          ]
+        },
+        "later": {
+          "n": 20,
+          "unchanged": [
+            5,
+            3,
+            3
+          ],
+          "fixed_vs_unchanged": {
+            "total": [
+              2,
+              0,
+              0
+            ],
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              3,
+              3,
+              3
+            ]
+          },
+          "any_vs_nominal": {
+            "total": [
+              11,
+              5,
+              4
+            ],
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              0,
+              0,
+              0
+            ]
+          },
+          "paired": [
+            [
+              12654,
+              1
+            ],
+            [
+              4921,
+              2
+            ],
+            [
+              15152,
+              2
+            ],
+            [
+              6116,
+              2
+            ],
+            [
+              6580,
+              1
+            ]
+          ]
+        },
+        "fast": {
+          "n": 16,
+          "unchanged": [
+            4,
+            3,
+            3
+          ],
+          "fixed_vs_unchanged": {
+            "total": [
+              2,
+              0,
+              0
+            ],
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              2,
+              3,
+              3
+            ]
+          },
+          "any_vs_nominal": {
+            "total": [
+              9,
+              4,
+              4
+            ],
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              0,
+              0,
+              0
+            ]
+          },
+          "paired": [
+            [
+              12654,
+              1
+            ],
+            [
+              4921,
+              2
+            ],
+            [
+              15152,
+              2
+            ],
+            [
+              6116,
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "varied": {
+      "choice": 13,
+      "own": {
+        "total": [
+          4,
+          2,
+          1
+        ],
+        "gained": [
+          0,
+          0,
+          0
+        ],
+        "lost": [
+          5,
+          1,
+          0
+        ]
+      },
+      "cross": {
+        "total": [
+          5,
+          2,
+          1
+        ],
+        "gained": [
+          1,
+          1,
+          1
+        ],
+        "lost": [
+          2,
+          2,
+          0
+        ]
+      },
+      "panels": {
+        "tt2280": {
+          "n": 10,
+          "unchanged": [
+            2,
+            2,
+            2
+          ],
+          "fixed_vs_unchanged": {
+            "total": [
+              0,
+              0,
+              0
+            ],
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              2,
+              2,
+              2
+            ]
+          },
+          "any_vs_nominal": {
+            "total": [
+              5,
+              3,
+              2
+            ],
+            "gained": [
+              1,
+              0,
+              0
+            ],
+            "lost": [
+              0,
+              0,
+              1
+            ]
+          },
+          "paired": [
+            [
+              12654,
+              1
+            ],
+            [
+              4921,
+              2
+            ],
+            [
+              15152,
+              2
+            ]
+          ]
+        },
+        "tt2290": {
+          "n": 10,
+          "unchanged": [
+            3,
+            1,
+            1
+          ],
+          "fixed_vs_unchanged": {
+            "total": [
+              1,
+              0,
+              0
+            ],
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              2,
+              1,
+              1
+            ]
+          },
+          "any_vs_nominal": {
+            "total": [
+              5,
+              2,
+              1
+            ],
+            "gained": [
+              0,
+              1,
+              0
+            ],
+            "lost": [
+              2,
+              1,
+              0
+            ]
+          },
+          "paired": [
+            [
+              6116,
+              2
+            ],
+            [
+              11911,
+              2
+            ]
+          ]
+        },
+        "later": {
+          "n": 20,
+          "unchanged": [
+            5,
+            3,
+            3
+          ],
+          "fixed_vs_unchanged": {
+            "total": [
+              1,
+              0,
+              0
+            ],
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              4,
+              3,
+              3
+            ]
+          },
+          "any_vs_nominal": {
+            "total": [
+              10,
+              5,
+              3
+            ],
+            "gained": [
+              1,
+              1,
+              0
+            ],
+            "lost": [
+              2,
+              1,
+              1
+            ]
+          },
+          "paired": [
+            [
+              12654,
+              1
+            ],
+            [
+              4921,
+              2
+            ],
+            [
+              15152,
+              2
+            ],
+            [
+              6116,
+              2
+            ],
+            [
+              11911,
+              2
+            ]
+          ]
+        },
+        "fast": {
+          "n": 16,
+          "unchanged": [
+            4,
+            3,
+            3
+          ],
+          "fixed_vs_unchanged": {
+            "total": [
+              1,
+              0,
+              0
+            ],
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              3,
+              3,
+              3
+            ]
+          },
+          "any_vs_nominal": {
+            "total": [
+              8,
+              5,
+              3
+            ],
+            "gained": [
+              1,
+              1,
+              0
+            ],
+            "lost": [
+              2,
+              0,
+              1
+            ]
+          },
+          "paired": [
+            [
+              12654,
+              1
+            ],
+            [
+              4921,
+              2
+            ],
+            [
+              15152,
+              2
+            ],
+            [
+              6116,
+              2
+            ],
+            [
+              11911,
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "tied": {
+      "choice": 7,
+      "own": {
+        "total": [
+          3,
+          1,
+          0
+        ],
+        "gained": [
+          0,
+          0,
+          0
+        ],
+        "lost": [
+          6,
+          2,
+          1
+        ]
+      },
+      "cross": {
+        "total": [
+          5,
+          3,
+          3
+        ],
+        "gained": [
+          0,
+          1,
+          3
+        ],
+        "lost": [
+          1,
+          1,
+          0
+        ]
+      },
+      "panels": {
+        "tt2280": {
+          "n": 10,
+          "unchanged": [
+            2,
+            2,
+            2
+          ],
+          "fixed_vs_unchanged": {
+            "total": [
+              1,
+              1,
+              0
+            ],
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              1,
+              1,
+              2
+            ]
+          },
+          "any_vs_nominal": {
+            "total": [
+              4,
+              3,
+              3
+            ],
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              0,
+              0,
+              0
+            ]
+          },
+          "paired": [
+            [
+              12654,
+              1
+            ],
+            [
+              4921,
+              2
+            ],
+            [
+              15152,
+              2
+            ]
+          ]
+        },
+        "tt2290": {
+          "n": 10,
+          "unchanged": [
+            3,
+            1,
+            1
+          ],
+          "fixed_vs_unchanged": {
+            "total": [
+              2,
+              2,
+              2
+            ],
+            "gained": [
+              0,
+              1,
+              1
+            ],
+            "lost": [
+              1,
+              0,
+              0
+            ]
+          },
+          "any_vs_nominal": {
+            "total": [
+              4,
+              2,
+              2
+            ],
+            "gained": [
+              0,
+              1,
+              1
+            ],
+            "lost": [
+              3,
+              1,
+              0
+            ]
+          },
+          "paired": [
+            [
+              6116,
+              2
+            ],
+            [
+              11911,
+              2
+            ]
+          ]
+        },
+        "later": {
+          "n": 20,
+          "unchanged": [
+            5,
+            3,
+            3
+          ],
+          "fixed_vs_unchanged": {
+            "total": [
+              3,
+              3,
+              2
+            ],
+            "gained": [
+              0,
+              1,
+              1
+            ],
+            "lost": [
+              2,
+              1,
+              2
+            ]
+          },
+          "any_vs_nominal": {
+            "total": [
+              8,
+              5,
+              5
+            ],
+            "gained": [
+              0,
+              1,
+              1
+            ],
+            "lost": [
+              3,
+              1,
+              0
+            ]
+          },
+          "paired": [
+            [
+              12654,
+              1
+            ],
+            [
+              4921,
+              2
+            ],
+            [
+              15152,
+              2
+            ],
+            [
+              6116,
+              2
+            ],
+            [
+              11911,
+              2
+            ]
+          ]
+        },
+        "fast": {
+          "n": 16,
+          "unchanged": [
+            4,
+            3,
+            3
+          ],
+          "fixed_vs_unchanged": {
+            "total": [
+              3,
+              3,
+              2
+            ],
+            "gained": [
+              0,
+              1,
+              1
+            ],
+            "lost": [
+              1,
+              1,
+              2
+            ]
+          },
+          "any_vs_nominal": {
+            "total": [
+              6,
+              5,
+              5
+            ],
+            "gained": [
+              0,
+              1,
+              1
+            ],
+            "lost": [
+              3,
+              0,
+              0
+            ]
+          },
+          "paired": [
+            [
+              12654,
+              1
+            ],
+            [
+              4921,
+              2
+            ],
+            [
+              15152,
+              2
+            ],
+            [
+              6116,
+              2
+            ],
+            [
+              11911,
+              2
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "source_awards": [
+    [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ]
+  ],
+  "source_trials_by_round": [
+    [
+      0,
+      1,
+      2,
+      2
+    ],
+    [
+      0,
+      1,
+      1,
+      1
+    ]
+  ],
+  "pins": {
+    "artifacts/cl012_varied_practice/PROTOCOL.md": "4fa604195ae0b0e22b5c8756947e51aa79830c1549f1615ff998a76dfe051937",
+    "scripts/continual/varied_report.py": "32792873a2b2a4e7c75c2e48f7e7a77ec24345566dc1d664716ab8e37da01f95",
+    "scripts/continual/varied_practice.py": "81aa277521b915b795c41875c889aa05902f1d93d82618c749f5716e34d3907b",
+    "artifacts/tt2310_rapid_practice/carry.npz": "8ce6c617903a945f62e8f478b9a38ab9b2c5c3ad4efee06c75086b6ea6b9c228",
+    "artifacts/tt2310_rapid_practice/protocol.json": "d9f57176aa0899820f512419b5be1ddef3a4e486d2fd67b0a2091f322ea683cf",
+    "artifacts/cl007_early_recovery/cases.json": "0f87d467aace703da6a2fada0f4ce5436c49d5cee996cedf0cd5cb96b942f0a1",
+    "artifacts/cl012_varied_practice/grade-0.npz": "1900510782df53346679a86a40614332a70f517e23e6d429e6795f1b3a1cc50e",
+    "artifacts/cl012_varied_practice/grade-1.npz": "74b858bd8631d313b872e88afecd4dee945da04545eade272c2a105c2d2c15b4",
+    "artifacts/cl012_varied_practice/grade-2.npz": "37a9bb5283c4ce3987b5dbfab5a18e97588bd977e57ca95b206119af47ff90c0",
+    "artifacts/cl012_varied_practice/grade-3.npz": "bc10982a85399650f1cd5dd6d75fd387470c55de53aac177230ad034a8d9f2c5",
+    "artifacts/cl012_varied_practice/train-0.npz": "9cd38fc188d5b14d43db87ab6fb62ec3b37cbb80a8e7b704f0969f2937fc7af0",
+    "artifacts/cl012_varied_practice/train-1.npz": "9c65c65d368d1a9a02cc048217ba6433d72d9ecd6527c3d2437d61b40e2339ed",
+    "artifacts/cl012_varied_practice/train-2.npz": "37b18e2553d1c26597af26127c178c2a321008d7372500a18f6cc50a8b0d1fd3",
+    "artifacts/cl012_varied_practice/train-3.npz": "0e42f723100562b8a9eb71e7f8f7bb7f7d144296e42431dfcba961f5edfbea36",
+    "artifacts/cl012_varied_practice/grade-0.json": "5ce2fd288539fed385b2cef0ce344d0217f7ffdfe81b881d297a0a2b68afbaed",
+    "artifacts/cl012_varied_practice/grade-1.json": "32f392bda84cd50f46979f3a6c4ebb1a2c07f993eae6b5ac0a74195eb32424cd",
+    "artifacts/cl012_varied_practice/grade-2.json": "fe798c114db04f0048fedd5f131d8977a3d1c55992e3ce8a84ab9ec85c849a34",
+    "artifacts/cl012_varied_practice/grade-3.json": "64e4c27f3dced1e49e45cfda29d521909802161fa30da1c568afef2bd1e7d6c5",
+    "artifacts/cl012_varied_practice/train-0.json": "622c2fa707fbb6b364aa8f824a109aeaff22fa0a2a7baf09068db1787e0725bb",
+    "artifacts/cl012_varied_practice/train-1.json": "55e39fabf6605d27c039bbddde877c3c16fac5ddd6f73b20d0888c133ade77c5",
+    "artifacts/cl012_varied_practice/train-2.json": "a7d99a1b08e76f1d1aa0abead8337975ee081a50afc0727527e31c8fb88596cf",
+    "artifacts/cl012_varied_practice/train-3.json": "5ec0ca4249383feea69a9d4c90e211311b312b9e852325b706ccf5c0cdf26857"
+  },
+  "cpu": 171.342826137,
+  "native_calls": {
+    "train": 2208,
+    "grade": 1778
+  }
+}
