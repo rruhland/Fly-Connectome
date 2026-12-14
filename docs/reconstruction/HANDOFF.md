@@ -2,6 +2,8 @@
 
 ## Active research · 14 December 2026
 
+[Latest decisions and next steps](2026-12-14-continual.md#matched-interventions-and-next-decisions) · [Motor factors](../../artifacts/cl003_motor_factors/README.md) · [Compact view](../../artifacts/cl004_compact_view/README.md) · [Conditional memory](../../artifacts/cl005_command_context/README.md) · [First compact closed loop](../../artifacts/cl006_compact_drop/README.md)
+
 [CL002 adaptation and retention](../../artifacts/cl002_transfer_confidence/README.md) found substantial interference after faster wrist adaptation. See [first decisions](2026-12-14-continual.md#first-decisions) before further work.
 
 [Current objectives and benchmark plan](2026-12-14-continual.md) · [Camera mount audit](2026-12-14-wrist-mount.md) · [First matched response screen](../../artifacts/cl001_joint_response/README.md)
