@@ -1,0 +1,685 @@
+{
+  "panels": {
+    "native": {
+      "roles": {
+        "table": {
+          "errors": [
+            16.325564784405486,
+            35.056297085243386,
+            41.37872892931671,
+            25.24668667561015
+          ],
+          "mae": 29.501819368643933,
+          "counts": [
+            13,
+            13,
+            13,
+            4
+          ],
+          "tens": 3,
+          "survivors": 3,
+          "zeros": 0,
+          "clearance_mm": 2.5037661753387632
+        },
+        "three": {
+          "errors": [
+            18.077343518333123,
+            34.481326851605644,
+            23.225750501066557,
+            12.555747440736624
+          ],
+          "mae": 22.085042077935487,
+          "counts": [
+            13,
+            13,
+            13,
+            13
+          ],
+          "tens": 4,
+          "survivors": 4,
+          "zeros": 0,
+          "clearance_mm": 2.5135415394227265
+        },
+        "ramp": {
+          "errors": [
+            16.943502562400624,
+            6.620738399852556,
+            7.040819436019973,
+            11.622818457065364
+          ],
+          "mae": 10.55696971383463,
+          "counts": [
+            13,
+            13,
+            13,
+            13
+          ],
+          "tens": 4,
+          "survivors": 4,
+          "zeros": 0,
+          "clearance_mm": 2.500418403684787
+        },
+        "static": {
+          "errors": [
+            16.943502562400624,
+            6.620738399852556,
+            7.040819436019973,
+            11.622818457065364
+          ],
+          "mae": 10.55696971383463,
+          "counts": [
+            12,
+            8,
+            13,
+            10
+          ],
+          "tens": 3,
+          "survivors": 1,
+          "zeros": 0,
+          "clearance_mm": 2.5012645525937667
+        }
+      },
+      "comparisons": {
+        "three": {
+          "height": true,
+          "tens": true,
+          "survivors": true
+        },
+        "table": {
+          "height": true,
+          "tens": true,
+          "survivors": true
+        }
+      },
+      "passed": true,
+      "advantage": 1
+    },
+    "shift": {
+      "roles": {
+        "table": {
+          "errors": [
+            30.954565440548862,
+            13.289736861275998,
+            10.342436220616463,
+            3.0006474812079915
+          ],
+          "mae": 14.396846500912329,
+          "counts": [
+            13,
+            14,
+            14,
+            3
+          ],
+          "tens": 3,
+          "survivors": 3,
+          "zeros": 0,
+          "clearance_mm": 2.5143418161190545
+        },
+        "three": {
+          "errors": [
+            28.21448236440071,
+            10.258056345490047,
+            2.0126161819252673,
+            18.50453747789703
+          ],
+          "mae": 14.747423092428264,
+          "counts": [
+            13,
+            14,
+            14,
+            13
+          ],
+          "tens": 4,
+          "survivors": 4,
+          "zeros": 0,
+          "clearance_mm": 2.515092357860869
+        },
+        "ramp": {
+          "errors": [
+            22.316376893212748,
+            10.08182016602143,
+            4.130586037227928,
+            16.328539896336082
+          ],
+          "mae": 13.214330748199547,
+          "counts": [
+            13,
+            14,
+            14,
+            13
+          ],
+          "tens": 4,
+          "survivors": 4,
+          "zeros": 0,
+          "clearance_mm": 2.510219319922332
+        },
+        "static": {
+          "errors": [
+            22.316376893212748,
+            10.08182016602143,
+            4.130586037227928,
+            16.328539896336082
+          ],
+          "mae": 13.214330748199547,
+          "counts": [
+            11,
+            10,
+            11,
+            9
+          ],
+          "tens": 3,
+          "survivors": 0,
+          "zeros": 0,
+          "clearance_mm": 2.517408129583839
+        }
+      },
+      "comparisons": {
+        "three": {
+          "height": false,
+          "tens": true,
+          "survivors": true
+        },
+        "table": {
+          "height": false,
+          "tens": true,
+          "survivors": true
+        }
+      },
+      "passed": false,
+      "advantage": 1
+    }
+  },
+  "rows": {
+    "native": {
+      "table": [
+        {
+          "seed": 314171401,
+          "rise_mm": 136.3255647844055,
+          "count": 13,
+          "score": 13,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.5193723640716694,
+          "observations": 268,
+          "initial_tick": null,
+          "updates": 13
+        },
+        {
+          "seed": 314171402,
+          "rise_mm": 155.0562970852434,
+          "count": 13,
+          "score": 13,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.517937775449977,
+          "observations": 270,
+          "initial_tick": null,
+          "updates": 13
+        },
+        {
+          "seed": 314171403,
+          "rise_mm": 161.3787289293167,
+          "count": 13,
+          "score": 13,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.5037661753387632,
+          "observations": 268,
+          "initial_tick": null,
+          "updates": 13
+        },
+        {
+          "seed": 314171404,
+          "rise_mm": 94.75331332438985,
+          "count": 4,
+          "score": 4,
+          "reason": "drop",
+          "ticks": 111,
+          "clearance_mm": 2.5157412102489594,
+          "observations": 78,
+          "initial_tick": null,
+          "updates": 4
+        }
+      ],
+      "three": [
+        {
+          "seed": 314171401,
+          "rise_mm": 138.07734351833312,
+          "count": 13,
+          "score": 13,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.519185712436154,
+          "observations": 268,
+          "initial_tick": null,
+          "updates": 13
+        },
+        {
+          "seed": 314171402,
+          "rise_mm": 154.48132685160564,
+          "count": 13,
+          "score": 13,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.5271677307172244,
+          "observations": 270,
+          "initial_tick": null,
+          "updates": 13
+        },
+        {
+          "seed": 314171403,
+          "rise_mm": 143.22575050106656,
+          "count": 13,
+          "score": 13,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.5143762012885995,
+          "observations": 268,
+          "initial_tick": null,
+          "updates": 13
+        },
+        {
+          "seed": 314171404,
+          "rise_mm": 107.44425255926338,
+          "count": 13,
+          "score": 13,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.5135415394227265,
+          "observations": 263,
+          "initial_tick": null,
+          "updates": 13
+        }
+      ],
+      "ramp": [
+        {
+          "seed": 314171401,
+          "rise_mm": 136.94350256240062,
+          "count": 13,
+          "score": 13,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.521798737979903,
+          "observations": 268,
+          "initial_tick": 6,
+          "updates": 13
+        },
+        {
+          "seed": 314171402,
+          "rise_mm": 126.62073839985256,
+          "count": 13,
+          "score": 13,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.5244769149899353,
+          "observations": 270,
+          "initial_tick": 4,
+          "updates": 13
+        },
+        {
+          "seed": 314171403,
+          "rise_mm": 127.04081943601997,
+          "count": 13,
+          "score": 13,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.5085323680629283,
+          "observations": 268,
+          "initial_tick": 6,
+          "updates": 13
+        },
+        {
+          "seed": 314171404,
+          "rise_mm": 131.62281845706536,
+          "count": 13,
+          "score": 13,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.500418403684787,
+          "observations": 263,
+          "initial_tick": 11,
+          "updates": 13
+        }
+      ],
+      "static": [
+        {
+          "seed": 314171401,
+          "rise_mm": 136.94350256240062,
+          "count": 12,
+          "score": 12,
+          "reason": "drop",
+          "ticks": 242,
+          "clearance_mm": 2.517093197674037,
+          "observations": 240,
+          "initial_tick": 6,
+          "updates": 0
+        },
+        {
+          "seed": 314171402,
+          "rise_mm": 126.62073839985256,
+          "count": 8,
+          "score": 8,
+          "reason": "drop",
+          "ticks": 159,
+          "clearance_mm": 2.521787594923333,
+          "observations": 159,
+          "initial_tick": 4,
+          "updates": 0
+        },
+        {
+          "seed": 314171403,
+          "rise_mm": 127.04081943601997,
+          "count": 13,
+          "score": 13,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.5135227144842918,
+          "observations": 268,
+          "initial_tick": 6,
+          "updates": 0
+        },
+        {
+          "seed": 314171404,
+          "rise_mm": 131.62281845706536,
+          "count": 10,
+          "score": 10,
+          "reason": "drop",
+          "ticks": 201,
+          "clearance_mm": 2.5012645525937667,
+          "observations": 194,
+          "initial_tick": 11,
+          "updates": 0
+        }
+      ]
+    },
+    "shift": {
+      "table": [
+        {
+          "seed": 314171401,
+          "rise_mm": 150.95456544054886,
+          "count": 13,
+          "score": 13,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.5143418161190545,
+          "observations": 268,
+          "initial_tick": null,
+          "updates": 13
+        },
+        {
+          "seed": 314171402,
+          "rise_mm": 133.289736861276,
+          "count": 14,
+          "score": 14,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.520802959137086,
+          "observations": 270,
+          "initial_tick": null,
+          "updates": 14
+        },
+        {
+          "seed": 314171403,
+          "rise_mm": 130.34243622061646,
+          "count": 14,
+          "score": 14,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.522817255081407,
+          "observations": 267,
+          "initial_tick": null,
+          "updates": 14
+        },
+        {
+          "seed": 314171404,
+          "rise_mm": 116.99935251879201,
+          "count": 3,
+          "score": 3,
+          "reason": "drop",
+          "ticks": 77,
+          "clearance_mm": 2.5237868890273147,
+          "observations": 53,
+          "initial_tick": null,
+          "updates": 3
+        }
+      ],
+      "three": [
+        {
+          "seed": 314171401,
+          "rise_mm": 148.2144823644007,
+          "count": 13,
+          "score": 13,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.515747877986578,
+          "observations": 268,
+          "initial_tick": null,
+          "updates": 13
+        },
+        {
+          "seed": 314171402,
+          "rise_mm": 130.25805634549005,
+          "count": 14,
+          "score": 14,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.515092357860869,
+          "observations": 270,
+          "initial_tick": null,
+          "updates": 14
+        },
+        {
+          "seed": 314171403,
+          "rise_mm": 122.01261618192527,
+          "count": 14,
+          "score": 14,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.5180710064894707,
+          "observations": 267,
+          "initial_tick": null,
+          "updates": 14
+        },
+        {
+          "seed": 314171404,
+          "rise_mm": 138.50453747789703,
+          "count": 13,
+          "score": 13,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.5153537892789837,
+          "observations": 263,
+          "initial_tick": null,
+          "updates": 13
+        }
+      ],
+      "ramp": [
+        {
+          "seed": 314171401,
+          "rise_mm": 142.31637689321275,
+          "count": 13,
+          "score": 13,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.5187963005881833,
+          "observations": 268,
+          "initial_tick": 6,
+          "updates": 13
+        },
+        {
+          "seed": 314171402,
+          "rise_mm": 130.08182016602143,
+          "count": 14,
+          "score": 14,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.5263359678976443,
+          "observations": 270,
+          "initial_tick": 4,
+          "updates": 14
+        },
+        {
+          "seed": 314171403,
+          "rise_mm": 124.13058603722793,
+          "count": 14,
+          "score": 14,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.519676319191404,
+          "observations": 267,
+          "initial_tick": 7,
+          "updates": 14
+        },
+        {
+          "seed": 314171404,
+          "rise_mm": 136.32853989633608,
+          "count": 13,
+          "score": 13,
+          "reason": null,
+          "ticks": 270,
+          "clearance_mm": 2.510219319922332,
+          "observations": 263,
+          "initial_tick": 11,
+          "updates": 13
+        }
+      ],
+      "static": [
+        {
+          "seed": 314171401,
+          "rise_mm": 142.31637689321275,
+          "count": 11,
+          "score": 11,
+          "reason": "drop",
+          "ticks": 235,
+          "clearance_mm": 2.524219828653068,
+          "observations": 233,
+          "initial_tick": 6,
+          "updates": 0
+        },
+        {
+          "seed": 314171402,
+          "rise_mm": 130.08182016602143,
+          "count": 10,
+          "score": 10,
+          "reason": "drop",
+          "ticks": 196,
+          "clearance_mm": 2.5282767686896146,
+          "observations": 189,
+          "initial_tick": 4,
+          "updates": 0
+        },
+        {
+          "seed": 314171403,
+          "rise_mm": 124.13058603722793,
+          "count": 11,
+          "score": 11,
+          "reason": "drop",
+          "ticks": 213,
+          "clearance_mm": 2.5178764478463496,
+          "observations": 210,
+          "initial_tick": 7,
+          "updates": 0
+        },
+        {
+          "seed": 314171404,
+          "rise_mm": 136.32853989633608,
+          "count": 9,
+          "score": 9,
+          "reason": "drop",
+          "ticks": 188,
+          "clearance_mm": 2.517408129583839,
+          "observations": 181,
+          "initial_tick": 11,
+          "updates": 0
+        }
+      ]
+    }
+  },
+  "first_differences": {
+    "native": [
+      {
+        "table": 6,
+        "three": 6,
+        "static": 24
+      },
+      {
+        "table": 4,
+        "three": 4,
+        "static": 23
+      },
+      {
+        "table": 6,
+        "three": 6,
+        "static": 23
+      },
+      {
+        "table": 11,
+        "three": 11,
+        "static": 25
+      }
+    ],
+    "shift": [
+      {
+        "table": 6,
+        "three": 6,
+        "static": 26
+      },
+      {
+        "table": 4,
+        "three": 4,
+        "static": 23
+      },
+      {
+        "table": 7,
+        "three": 7,
+        "static": 23
+      },
+      {
+        "table": 11,
+        "three": 11,
+        "static": 26
+      }
+    ]
+  },
+  "advance": false,
+  "updates": true,
+  "pins": {
+    "artifacts/cl017_compact_switch/protocol.json": "fdd19ce9444a0ad5c3247b00643c7c15b6504b2dcefcf4f4d59bf904ed72ceb1",
+    "scripts/continual/switch_report.py": "fb8ec79b3bde7a8d8c039e2a66f449a57d746898d9c5e61e53c4efc48f7b3561",
+    "scripts/continual/compact_switch.py": "a9ed810ce465117b28e94c28c1916365f5b4134079a509db004afecfac48632b",
+    "scripts/continual/compact_drop.py": "e1d13ba5aa4cc2a8e4e92bc407045822aff35c1fb577ddfb26f50fa2a6aeb42d",
+    "scripts/continual/velocity_feedback.py": "0d5598485570d31b7a21f0f695bcf898c64e483863769d8e9e59ac87bfafeae3",
+    "artifacts/cl017_compact_switch/native-0-table.json.gz": "1fe68dfd66dce86b8151c82a8d19a45dc4f162b298da1fee47bd89e68c0c41ee",
+    "artifacts/cl017_compact_switch/native-0-three.json.gz": "06fe5782b4a57b996341a0ac60a8cda15b1c4fe037773b6223548792ab4a1445",
+    "artifacts/cl017_compact_switch/native-0-ramp.json.gz": "6bef6b50a36fc5c0bfbb2fcc2d9189effd712d14f0d440016f9c563827e6933b",
+    "artifacts/cl017_compact_switch/native-0-static.json.gz": "008fc3027a98c892a881ebffeeca9d537cb5004fa7c44d5005bb0bb082d933fb",
+    "artifacts/cl017_compact_switch/native-1-table.json.gz": "a9c6bf120e180b0f25049346212a5dc1b66151171d707f06da98bb3193eb66b7",
+    "artifacts/cl017_compact_switch/native-1-three.json.gz": "c530bd780ec7771a1137ee4afa8ab8674f119eedc1e40691c55a6267ecce13a1",
+    "artifacts/cl017_compact_switch/native-1-ramp.json.gz": "d5b16a2f987d9d56c7d50cf7b1c9b8fb0cc07c62478d8a8532c5481daab879d6",
+    "artifacts/cl017_compact_switch/native-1-static.json.gz": "f4f2b522e98f1626e8dae96a676c3e201fe0a5431977db6ca2db6cdf9a273256",
+    "artifacts/cl017_compact_switch/native-2-table.json.gz": "667fb9a1985525ea60e72f12f9c76843b8c7557471f048430f345b8f0a895572",
+    "artifacts/cl017_compact_switch/native-2-three.json.gz": "47417880a54e4d1789613cfee368e66d0d01ffd5863aab1ddd6e39de0ac0366e",
+    "artifacts/cl017_compact_switch/native-2-ramp.json.gz": "c638b0283f62565d4768858f30d5a9efe38216e930e841ddc405a2d4f53c07a7",
+    "artifacts/cl017_compact_switch/native-2-static.json.gz": "92852a530da1d58998220f7e8aa8f96087e81e60da29d985783fd50f5172f1df",
+    "artifacts/cl017_compact_switch/native-3-table.json.gz": "fed1dc2f761fc660a282d901c6b7886927011df0fb32e6d801c076119793012c",
+    "artifacts/cl017_compact_switch/native-3-three.json.gz": "6b6cfe0866867a3615b789b592864ccf1dc5c0fd2e458c10fc92c5f003f3057d",
+    "artifacts/cl017_compact_switch/native-3-ramp.json.gz": "c7fb59067d518a205acf41e4f5547dce237f2b337a1980d9bb3a88fa523d7525",
+    "artifacts/cl017_compact_switch/native-3-static.json.gz": "f81b51969b32558c153ff0c7c2600ba6356a7da7ad75fff39389c48b8ac1d0bd",
+    "artifacts/cl017_compact_switch/shift-0-table.json.gz": "4781abc83b4c37296adf0b81d0483ed86c09765f3e7f243a0511077bd6445173",
+    "artifacts/cl017_compact_switch/shift-0-three.json.gz": "faa52122b2ebb839cdfaa28670372b9be4fa47c08acd5ca0777a22d982235eff",
+    "artifacts/cl017_compact_switch/shift-0-ramp.json.gz": "fc3d4106e7b9e544c79ffea61e835be3e2f290f053f077d6ab33872870c09ab4",
+    "artifacts/cl017_compact_switch/shift-0-static.json.gz": "e31accbe79f6672daa1a4bb37b4e9df710a7484ae77b5a4f8786415311ada4c2",
+    "artifacts/cl017_compact_switch/shift-1-table.json.gz": "fc8b2735672975c9b170c3d2fba59694eaa894dc7185ba08fc87ebbfa12cee3a",
+    "artifacts/cl017_compact_switch/shift-1-three.json.gz": "b2cae917b11021747145c46f7a66b5b02808526dc56c4e8787f1c0cc8b7cb4cd",
+    "artifacts/cl017_compact_switch/shift-1-ramp.json.gz": "aa6e9d6a6303fb42091049e88f9d0880dd3c0880eff242dd79d5fcc1d685ae00",
+    "artifacts/cl017_compact_switch/shift-1-static.json.gz": "012887a486e17dcdbd6e9470ab713265302f3c1dfbceb6d604b18c5ae36522e3",
+    "artifacts/cl017_compact_switch/shift-2-table.json.gz": "9e6bcafd6963cf093336291348d5a9d565679e8f9565f9a498f0810835479718",
+    "artifacts/cl017_compact_switch/shift-2-three.json.gz": "56195f6beb862f452adaeeb5b6eca51633a91191ff488c4cbdba21171ef45fd5",
+    "artifacts/cl017_compact_switch/shift-2-ramp.json.gz": "c27c8684df7456ecad7345c9bcf5fbdfbc85201730a40774f154354b8d5da453",
+    "artifacts/cl017_compact_switch/shift-2-static.json.gz": "9c3c21eae61fae055ee1e6d247e4a9612c107c23fc507be7e69fda5cc68dc72d",
+    "artifacts/cl017_compact_switch/shift-3-table.json.gz": "0b843a2fe7ca51933a7972c7a1d9fb71462db234d1244d6918d432cbd3f81726",
+    "artifacts/cl017_compact_switch/shift-3-three.json.gz": "e3c8ebc670f567d8edb4edcf2880c1a877d6b1ac973a58ac34ca24bb93eb24f1",
+    "artifacts/cl017_compact_switch/shift-3-ramp.json.gz": "915b7601048c50922a83831f677965d2de716b81fef2e24fce59a1a2df2b01aa",
+    "artifacts/cl017_compact_switch/shift-3-static.json.gz": "3dd10018ca14d4d53a03ef2e7c1000b8d24a3e2ca90245fba4825d484b424faf"
+  }
+}
