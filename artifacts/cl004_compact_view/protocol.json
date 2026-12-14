@@ -1,0 +1,32 @@
+{
+  "question": "Does a near-gripper, forward-facing optical pose retain visibility at the same field of view on the archived first drop and table arrival?",
+  "sources": {
+    "table": {
+      "path": "artifacts/tt2256_wrist_cross/game-2.json.gz",
+      "sha256": "ebf952031c53c2f4edaa1bb3a3dc784bf34ed6106934e83253980fd5ed410bfe",
+      "launch": 4722,
+      "point": 0,
+      "sample_stride": 2,
+      "windows": {"opening": [0, 120], "incoming": [44, 84], "outgoing": [86, 120]}
+    },
+    "bounce": {
+      "path": "artifacts/tt2380_wrist_timing/AM-table.json.gz",
+      "sha256": "d5a96f5f7f2a379a57396bc65cea4465010ff4efe71e859105dff8afece9ea60",
+      "seed": 2380121301,
+      "sample_stride": 1,
+      "windows": {"first_three_flights": [0, 65], "first_descent": [0, 12], "first_three_rises": [13, 65]}
+    }
+  },
+  "camera": {
+    "resolution": [384, 288],
+    "vertical_fov_deg": 134,
+    "extended": "Native TT1057 on the replay world, with all drawn geometry",
+    "compact": "TT20 board aperture and axes substituted for image capture only, with the original camera body and extended struts omitted from the image. The permanent foot, arm, jaws, paddle and court remain visible. The compact board, bracket and any cable are omitted. The simulated arm trajectory and inertia are untouched.",
+    "compact_aperture_m": [0.006, 0.054, -0.035],
+    "compact_forward": [-0.055, -0.13, -1.0],
+    "compact_up_reference": [0.43, 0.90, 0.0]
+  },
+  "verification": "Replay each complete archived command tape once in native physics and verify the archived events. Render both camera variants from the same data state at every selected control tick. Discard all results if the replay diverges.",
+  "metrics": "For each paired window report projected ball center in view, visible ball pixels from the segmentation mask, a visible center and the center occluder when available, a native orange-blob detection of at least 12 unclipped pixels, the longest missing-detection run and paired gains and losses. Report an approximate silhouette fraction on fully framed balls by comparing segmented pixels with the ideal rectilinear sphere silhouette. Classify a detector candidate as a hit when its center lies on the visible ball mask within one pixel in either image direction. Metrics are offline only. The ball-contact and return events count the recorded motion, with no score inferred for the compact camera. Record per-frame data and the protocol hash.",
+  "budget": "One CPU. One historical opening and one historical drop. No mounting search, controller changes or added attempts. Interpret this as a visibility check for selecting what to measure next."
+}

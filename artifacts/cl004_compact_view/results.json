@@ -1,0 +1,4678 @@
+{
+  "protocol_sha256": "952817b8077fe38462975aef2bbb75e1b996b23f1638a794849a03459a19652d",
+  "mujoco": "3.17.0",
+  "sources": {
+    "table": {
+      "replay": {
+        "commands": 376,
+        "first_scored_return_tick": 120,
+        "archived_counted_returns": 3
+      },
+      "windows": {
+        "opening": {
+          "frames": 61,
+          "compact_gains": 3,
+          "compact_losses": 6,
+          "extended": {
+            "in_frame": 61,
+            "any_pixels": 44,
+            "visible_center": 38,
+            "detections": 6,
+            "longest_detection_gap": 33,
+            "other_detections": 0,
+            "fully_framed": 61,
+            "median_silhouette_fraction": 0.8012134313286386,
+            "center_occluders": {
+              "learner_wrist": 6,
+              "learner_elbow": 1,
+              "world": 1,
+              "net": 4,
+              "tt93_rear_strut_0_0": 1,
+              "learner_racket": 1,
+              "tt93_rear_strut_1_0": 1,
+              "learner_gripper": 2,
+              "learner_upper_arm": 2,
+              "learner_shoulder": 1,
+              "learner_base": 3
+            }
+          },
+          "compact": {
+            "in_frame": 7,
+            "any_pixels": 7,
+            "visible_center": 6,
+            "detections": 3,
+            "longest_detection_gap": 44,
+            "other_detections": 0,
+            "fully_framed": 7,
+            "median_silhouette_fraction": 0.9790525886484487,
+            "center_occluders": {
+              "learner_racket": 1
+            }
+          }
+        },
+        "incoming": {
+          "frames": 21,
+          "compact_gains": 0,
+          "compact_losses": 6,
+          "extended": {
+            "in_frame": 21,
+            "any_pixels": 20,
+            "visible_center": 18,
+            "detections": 6,
+            "longest_detection_gap": 11,
+            "other_detections": 0,
+            "fully_framed": 21,
+            "median_silhouette_fraction": 0.9946996665630014,
+            "center_occluders": {
+              "learner_wrist": 2,
+              "tt93_rear_strut_0_0": 1
+            }
+          },
+          "compact": {
+            "in_frame": 1,
+            "any_pixels": 1,
+            "visible_center": 1,
+            "detections": 0,
+            "longest_detection_gap": 21,
+            "other_detections": 0,
+            "fully_framed": 1,
+            "median_silhouette_fraction": 0.8929925488185543,
+            "center_occluders": {}
+          }
+        },
+        "outgoing": {
+          "frames": 18,
+          "compact_gains": 3,
+          "compact_losses": 0,
+          "extended": {
+            "in_frame": 18,
+            "any_pixels": 11,
+            "visible_center": 8,
+            "detections": 0,
+            "longest_detection_gap": 18,
+            "other_detections": 0,
+            "fully_framed": 18,
+            "median_silhouette_fraction": 0.36617859304381273,
+            "center_occluders": {
+              "learner_racket": 1,
+              "tt93_rear_strut_1_0": 1,
+              "learner_gripper": 2,
+              "learner_upper_arm": 2,
+              "learner_shoulder": 1,
+              "learner_base": 3
+            }
+          },
+          "compact": {
+            "in_frame": 6,
+            "any_pixels": 6,
+            "visible_center": 5,
+            "detections": 3,
+            "longest_detection_gap": 14,
+            "other_detections": 0,
+            "fully_framed": 6,
+            "median_silhouette_fraction": 0.9795261849393488,
+            "center_occluders": {
+              "learner_racket": 1
+            }
+          }
+        }
+      },
+      "frames": [
+        {
+          "tick": 0,
+          "ball_m": [
+            0.3700000047683716,
+            -1.190000057220459,
+            1.1900000071525574
+          ],
+          "extended": {
+            "projected_xy": [
+              182.475921093036,
+              111.75157613012539
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 11,
+            "silhouette_fraction": 0.8575773711142005,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              253.44536611001843,
+              289.3343168848338
+            ],
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 2,
+          "ball_m": [
+            0.35676997763109347,
+            -1.0347702699941672,
+            1.246961543135511
+          ],
+          "extended": {
+            "projected_xy": [
+              193.57696885208927,
+              116.29021588464565
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 8,
+            "silhouette_fraction": 0.9838056607816374,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              220.67196114648243,
+              309.8787677757839
+            ],
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 4,
+          "ball_m": [
+            0.34373562493310106,
+            -0.88274276786253,
+            1.2915324947727325
+          ],
+          "extended": {
+            "projected_xy": [
+              204.6424648163726,
+              121.69275142616968
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "learner_wrist",
+            "ball_pixels": 0,
+            "silhouette_fraction": 0.0,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              181.07521127511563,
+              333.2373085744641
+            ],
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 6,
+          "ball_m": [
+            0.33089973450497867,
+            -0.733750449528018,
+            1.3240210568990813
+          ],
+          "extended": {
+            "projected_xy": [
+              213.87324604100056,
+              126.35104871499522
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "learner_wrist",
+            "ball_pixels": 0,
+            "silhouette_fraction": 0.0,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              140.18487279066565,
+              358.8079632425168
+            ],
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 8,
+          "ball_m": [
+            0.3182663983562567,
+            -0.5876530244655581,
+            1.34470456900955
+          ],
+          "extended": {
+            "projected_xy": [
+              218.6296541717295,
+              127.18010790063916
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "learner_wrist",
+            "ball_pixels": 0,
+            "silhouette_fraction": 0.0,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              115.73756679061167,
+              389.2519080265455
+            ],
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 10,
+          "ball_m": [
+            0.30584096863273547,
+            -0.4443350966943511,
+            1.3538354827356294
+          ],
+          "extended": {
+            "projected_xy": [
+              221.86821576855772,
+              126.5361298592068
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "learner_wrist",
+            "ball_pixels": 0,
+            "silhouette_fraction": 0.0,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              95.22039526119987,
+              429.25896516436853
+            ],
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 12,
+          "ball_m": [
+            0.29362999629741365,
+            -0.30370433902099836,
+            1.351646936337849
+          ],
+          "extended": {
+            "projected_xy": [
+              225.84311182531007,
+              126.22884606548844
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 2,
+            "silhouette_fraction": 0.5932156275324357,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              60.84292360439929,
+              490.7928185856065
+            ],
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 14,
+          "ball_m": [
+            0.28164114668499385,
+            -0.16568966127135512,
+            1.3383579473888125
+          ],
+          "extended": {
+            "projected_xy": [
+              230.16771167017953,
+              125.96446106802327
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "learner_elbow",
+            "ball_pixels": 0,
+            "silhouette_fraction": 0.0,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              4.500054380712868,
+              591.5665693150025
+            ],
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 16,
+          "ball_m": [
+            0.26988308826184115,
+            -0.03023930306441794,
+            1.3141781945415036
+          ],
+          "extended": {
+            "projected_xy": [
+              234.23370386547285,
+              125.11183242516051
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 2,
+            "silhouette_fraction": 0.6563435585114361,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              -93.2039425981132,
+              782.3773192576231
+            ],
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 18,
+          "ball_m": [
+            0.2583653538086438,
+            0.10268118568200066,
+            1.2793123326174087
+          ],
+          "extended": {
+            "projected_xy": [
+              238.4704333887543,
+              124.02825405934676
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 3,
+            "silhouette_fraction": 1.006735429858527,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              -344.9037495422084,
+              1283.1711086537016
+            ],
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 20,
+          "ball_m": [
+            0.2470981763968673,
+            0.23309107899296497,
+            1.2339637755904669
+          ],
+          "extended": {
+            "projected_xy": [
+              242.8197460749639,
+              122.63151079248948
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 3,
+            "silhouette_fraction": 1.012845361049727,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 22,
+          "ball_m": [
+            0.2360923053794337,
+            0.3609966956552737,
+            1.1783378895824559
+          ],
+          "extended": {
+            "projected_xy": [
+              247.44189114413535,
+              120.97567427687872
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 4,
+            "silhouette_fraction": 1.3356902820685679,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 24,
+          "ball_m": [
+            0.2253588096451952,
+            0.48639365634908255,
+            1.1126445592044578
+          ],
+          "extended": {
+            "projected_xy": [
+              252.36809241493347,
+              119.01249288893843
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 3,
+            "silhouette_fraction": 0.9750283300126497,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 26,
+          "ball_m": [
+            0.21490887631031327,
+            0.6092691159138721,
+            1.0371001193278098
+          ],
+          "extended": {
+            "projected_xy": [
+              257.6441371439749,
+              116.74267873146405
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 3,
+            "silhouette_fraction": 0.9348607689747769,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 28,
+          "ball_m": [
+            0.20475361284775415,
+            0.7296039095597957,
+            0.9519286739430971
+          ],
+          "extended": {
+            "projected_xy": [
+              263.38153338472057,
+              114.11840094981605
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "world",
+            "ball_pixels": 1,
+            "silhouette_fraction": 0.294076033360946,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 30,
+          "ball_m": [
+            0.1949038596362328,
+            0.8473745601441167,
+            0.8573628488661417
+          ],
+          "extended": {
+            "projected_xy": [
+              269.66228569151065,
+              111.108575110284
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "net",
+            "ball_pixels": 0,
+            "silhouette_fraction": 0.0,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 32,
+          "ball_m": [
+            0.18533119717865695,
+            0.9619519088579768,
+            0.7758532479829445
+          ],
+          "extended": {
+            "projected_xy": [
+              275.26016944114747,
+              108.54116600329328
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "net",
+            "ball_pixels": 0,
+            "silhouette_fraction": 0.0,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 34,
+          "ball_m": [
+            0.1755747553806158,
+            1.0689528980157286,
+            0.871030401334163
+          ],
+          "extended": {
+            "projected_xy": [
+              270.710380616402,
+              112.57733946732974
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "net",
+            "ball_pixels": 0,
+            "silhouette_fraction": 0.0,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 36,
+          "ball_m": [
+            0.16587823367901192,
+            1.1742611253961655,
+            0.9533234922836877
+          ],
+          "extended": {
+            "projected_xy": [
+              267.4340785864284,
+              115.61915432844722
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "net",
+            "ball_pixels": 0,
+            "silhouette_fraction": 0.0,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 38,
+          "ball_m": [
+            0.15624527347551362,
+            1.2779934860862852,
+            1.0230674867474623
+          ],
+          "extended": {
+            "projected_xy": [
+              265.11371624624155,
+              117.92198604017926
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 3,
+            "silhouette_fraction": 1.3179102122935882,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 40,
+          "ball_m": [
+            0.1466802027720875,
+            1.3802498321280856,
+            1.080553182140945
+          ],
+          "extended": {
+            "projected_xy": [
+              263.53833015681016,
+              119.65542531677586
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 2,
+            "silhouette_fraction": 0.9901282325419128,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 42,
+          "ball_m": [
+            0.13718814869426432,
+            1.4811132116735881,
+            1.126033121047817
+          ],
+          "extended": {
+            "projected_xy": [
+              262.56768633398383,
+              120.93352911212622
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 2,
+            "silhouette_fraction": 1.0927336171998543,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 44,
+          "ball_m": [
+            0.12529305741011915,
+            1.4266096221288123,
+            1.1608339160606835
+          ],
+          "extended": {
+            "projected_xy": [
+              261.18331841598456,
+              122.08108708381477
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 3,
+            "silhouette_fraction": 1.6517363811466144,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 46,
+          "ball_m": [
+            0.11155409673511783,
+            1.2449913910553452,
+            1.18535489331106
+          ],
+          "extended": {
+            "projected_xy": [
+              259.3537141420877,
+              123.21764582505595
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 2,
+            "silhouette_fraction": 1.0296341742659472,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 48,
+          "ball_m": [
+            0.09811227592647845,
+            1.067752435425696,
+            1.199000056496156
+          ],
+          "extended": {
+            "projected_xy": [
+              257.8262567377583,
+              124.16855357499632
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 2,
+            "silhouette_fraction": 0.9502830970740563,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 50,
+          "ball_m": [
+            0.08496457613777281,
+            0.8946407185381442,
+            1.2020199083793373
+          ],
+          "extended": {
+            "projected_xy": [
+              256.6184483404157,
+              124.92253737454095
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 3,
+            "silhouette_fraction": 1.2966337379460453,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 52,
+          "ball_m": [
+            0.07210947504675895,
+            0.7254360637628492,
+            1.1946459127284594
+          ],
+          "extended": {
+            "projected_xy": [
+              255.76003493544437,
+              125.46077521865456
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 2,
+            "silhouette_fraction": 0.7735410200912112,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 54,
+          "ball_m": [
+            0.0595467935662073,
+            0.5599470425070298,
+            1.1770947649639858
+          ],
+          "extended": {
+            "projected_xy": [
+              255.29750768692804,
+              125.75399952593835
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 3,
+            "silhouette_fraction": 1.0189324070675372,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 56,
+          "ball_m": [
+            0.04727754177259199,
+            0.39800811207565023,
+            1.1495722422402683
+          ],
+          "extended": {
+            "projected_xy": [
+              255.30172237440505,
+              125.75772419230509
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 5,
+            "silhouette_fraction": 1.4586521698945647,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 58,
+          "ball_m": [
+            0.035303761881507,
+            0.23947693798614755,
+            1.1122766423632464
+          ],
+          "extended": {
+            "projected_xy": [
+              255.88042274369187,
+              125.40445893315453
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 3,
+            "silhouette_fraction": 0.7319917454998441,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 60,
+          "ball_m": [
+            0.023628367631600193,
+            0.08423185747637679,
+            1.0654018091999877
+          ],
+          "extended": {
+            "projected_xy": [
+              254.526275833235,
+              126.26615353455549
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 5,
+            "silhouette_fraction": 1.06487035471097,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 62,
+          "ball_m": [
+            0.012254980830379918,
+            -0.06783053951479873,
+            1.0091397377351856
+          ],
+          "extended": {
+            "projected_xy": [
+              253.11524047798778,
+              127.16379253480497
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 5,
+            "silhouette_fraction": 0.9191469167562044,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 64,
+          "ball_m": [
+            0.0011877669435630244,
+            -0.21679771966259198,
+            0.9436827537523853
+          ],
+          "extended": {
+            "projected_xy": [
+              259.9263219526737,
+              122.9061909970663
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 7,
+            "silhouette_fraction": 0.8672342543271467,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 66,
+          "ball_m": [
+            -0.00956872761794653,
+            -0.362743402008003,
+            0.8692252696745044
+          ],
+          "extended": {
+            "projected_xy": [
+              271.1090009990569,
+              115.95186552593489
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 15,
+            "silhouette_fraction": 1.0922234614018584,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 68,
+          "ball_m": [
+            -0.020009733481681058,
+            -0.5057296292263271,
+            0.7859651274049662
+          ],
+          "extended": {
+            "projected_xy": [
+              278.35952217502927,
+              111.41662725473745
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 22,
+            "silhouette_fraction": 1.0450737434957384,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 70,
+          "ball_m": [
+            -0.03035888666566182,
+            -0.6370291558562743,
+            0.8313939317972856
+          ],
+          "extended": {
+            "projected_xy": [
+              266.6126431984416,
+              116.701984672162
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 19,
+            "silhouette_fraction": 0.9635911009227837,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 72,
+          "ball_m": [
+            -0.040630975839809486,
+            -0.7633290555467019,
+            0.9009433531009322
+          ],
+          "extended": {
+            "projected_xy": [
+              251.95855095185144,
+              117.7292430350605
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 19,
+            "silhouette_fraction": 1.0660715380577004,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 74,
+          "ball_m": [
+            -0.0507847923964519,
+            -0.887223530963724,
+            0.9584994670546921
+          ],
+          "extended": {
+            "projected_xy": [
+              244.6924747757775,
+              116.55531632895352
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 21,
+            "silhouette_fraction": 1.047525524061865,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 76,
+          "ball_m": [
+            -0.06081893508313598,
+            -1.0088836142064481,
+            1.004331353332284
+          ],
+          "extended": {
+            "projected_xy": [
+              240.34974563049704,
+              113.36499792993442
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 25,
+            "silhouette_fraction": 0.98966094106755,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 78,
+          "ball_m": [
+            -0.07073093547727893,
+            -1.1284570994581467,
+            1.0386762871316588
+          ],
+          "extended": {
+            "projected_xy": [
+              236.1062925760622,
+              113.44921151315718
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 31,
+            "silhouette_fraction": 0.9946996665630014,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 80,
+          "ball_m": [
+            -0.08051723129205296,
+            -1.246069594116853,
+            1.0617452230674642
+          ],
+          "extended": {
+            "projected_xy": [
+              225.02930185315765,
+              121.89260403979995
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "learner_wrist",
+            "ball_pixels": 11,
+            "silhouette_fraction": 0.3591424080675017,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 82,
+          "ball_m": [
+            -0.0901731518438325,
+            -1.3618254544906165,
+            1.0737281594240518
+          ],
+          "extended": {
+            "projected_xy": [
+              212.33979984910064,
+              134.20961437790254
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "learner_wrist",
+            "ball_pixels": 0,
+            "silhouette_fraction": 0.0,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              108.81819661961654,
+              401.7213069746316
+            ],
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 84,
+          "ball_m": [
+            -0.09969292566107746,
+            -1.475808740539392,
+            1.0747994106950616
+          ],
+          "extended": {
+            "projected_xy": [
+              196.6571114083128,
+              145.57196039884505
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "tt93_rear_strut_0_0",
+            "ball_pixels": 5,
+            "silhouette_fraction": 0.1267776204482744,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              171.0744743524172,
+              221.22113658621774
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 519,
+            "silhouette_fraction": 0.8929925488185543,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 86,
+          "ball_m": [
+            -0.10555225803353496,
+            -1.5348299921464557,
+            1.083824262697524
+          ],
+          "extended": {
+            "projected_xy": [
+              183.2544549920097,
+              153.71000631334954
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "learner_racket",
+            "ball_pixels": 0,
+            "silhouette_fraction": 0.0,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              190.95284705531174,
+              173.21451524711617
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "learner_racket",
+            "ball_pixels": 53,
+            "silhouette_fraction": 0.1864730008025587,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 88,
+          "ball_m": [
+            -0.09726505135417839,
+            -1.3902471964584033,
+            1.152244497289309
+          ],
+          "extended": {
+            "projected_xy": [
+              192.6981187640275,
+              148.13552781334016
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 10,
+            "silhouette_fraction": 0.36424073811471724,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              176.8887414707369,
+              202.10856249782444
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 189,
+            "silhouette_fraction": 0.9790525886484487,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 90,
+          "ball_m": [
+            -0.08922070199324338,
+            -1.2485988497195588,
+            1.2083641694141918
+          ],
+          "extended": {
+            "projected_xy": [
+              197.61818972537176,
+              147.22272064903808
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "tt93_rear_strut_1_0",
+            "ball_pixels": 6,
+            "silhouette_fraction": 0.36811644797290816,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              167.35747147901913,
+              212.42768276667147
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 115,
+            "silhouette_fraction": 0.9704051130535168,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 92,
+          "ball_m": [
+            -0.08139350182998986,
+            -1.1097014903470908,
+            1.2524868146221737
+          ],
+          "extended": {
+            "projected_xy": [
+              203.3072170769882,
+              143.61788091907184
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "learner_gripper",
+            "ball_pixels": 3,
+            "silhouette_fraction": 0.28151074432339596,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              158.0154721204063,
+              233.20089708174459
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 108,
+            "silhouette_fraction": 1.0058050546059436,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 94,
+          "ball_m": [
+            -0.07376011786697137,
+            -0.9733978902048236,
+            1.2848823095425506
+          ],
+          "extended": {
+            "projected_xy": [
+              206.84654603291816,
+              141.24767032059844
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "learner_gripper",
+            "ball_pixels": 3,
+            "silhouette_fraction": 0.3872687233918132,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              151.46454509308344,
+              248.42403889435948
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 95,
+            "silhouette_fraction": 0.979999781230249,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 96,
+          "ball_m": [
+            -0.06629938499683534,
+            -0.8395554283909589,
+            1.3057927381833268
+          ],
+          "extended": {
+            "projected_xy": [
+              211.28505268756683,
+              140.1335168764856
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 5,
+            "silhouette_fraction": 0.8193342924190326,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              139.87784365160624,
+              265.1173157553747
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 98,
+            "silhouette_fraction": 0.9873534114309646,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 98,
+          "ball_m": [
+            -0.05899212953544695,
+            -0.7080646146380352,
+            1.3154379596393
+          ],
+          "extended": {
+            "projected_xy": [
+              219.99821999339238,
+              136.0065526229936
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 4,
+            "silhouette_fraction": 0.7286814398905582,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              105.25182696080674,
+              330.41993951752136
+            ],
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 100,
+          "ball_m": [
+            -0.05182101501943762,
+            -0.5788376440827616,
+            1.314020914668355
+          ],
+          "extended": {
+            "projected_xy": [
+              226.78720780855042,
+              133.9971462829874
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 4,
+            "silhouette_fraction": 0.7775961613458714,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              56.82573598004825,
+              410.4402796182026
+            ],
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 102,
+          "ball_m": [
+            -0.044770403006376656,
+            -0.45180688312758793,
+            1.3017326550756045
+          ],
+          "extended": {
+            "projected_xy": [
+              230.34468119541708,
+              134.06155698309385
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 6,
+            "silhouette_fraction": 1.2929317521257981,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              23.883053382367876,
+              452.4002096603368
+            ],
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 104,
+          "ball_m": [
+            -0.037826223191886124,
+            -0.32692321492523113,
+            1.278757034978489
+          ],
+          "extended": {
+            "projected_xy": [
+              232.2102126023255,
+              128.51112165701957
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 4,
+            "silhouette_fraction": 0.9411390703131773,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              -32.36678543613928,
+              615.2225756388347
+            ],
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 106,
+          "ball_m": [
+            -0.03097584903330727,
+            -0.20415421075417878,
+            1.2452749745289746
+          ],
+          "extended": {
+            "projected_xy": [
+              231.71181212719816,
+              121.99975203335524
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 4,
+            "silhouette_fraction": 1.0359373306389401,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              -91.21079079196272,
+              887.4716824841669
+            ],
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 108,
+          "ball_m": [
+            -0.02420797701829018,
+            -0.08348213424089683,
+            1.2014681999361714
+          ],
+          "extended": {
+            "projected_xy": [
+              232.22762673908284,
+              116.16291907885626
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "learner_upper_arm",
+            "ball_pixels": 0,
+            "silhouette_fraction": 0.0,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              -343.5347780032482,
+              1846.9726548188974
+            ],
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 110,
+          "ball_m": [
+            -0.017512509413698616,
+            0.03509817898584539,
+            1.1475223788671973
+          ],
+          "extended": {
+            "projected_xy": [
+              235.8757483840688,
+              112.93751235064778
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "learner_upper_arm",
+            "ball_pixels": 0,
+            "silhouette_fraction": 0.0,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 112,
+          "ball_m": [
+            -0.010880441496425452,
+            0.15158149984531588,
+            1.0836296019674216
+          ],
+          "extended": {
+            "projected_xy": [
+              241.49329917702144,
+              111.0381876600498
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 3,
+            "silhouette_fraction": 0.8012134313286386,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 114,
+          "ball_m": [
+            -0.004303754787990022,
+            0.2659543672396298,
+            1.009990200239633
+          ],
+          "extended": {
+            "projected_xy": [
+              245.06345366096187,
+              106.59230298984913
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "learner_shoulder",
+            "ball_pixels": 0,
+            "silhouette_fraction": 0.0,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 116,
+          "ball_m": [
+            0.0022246822369297956,
+            0.37819716150581023,
+            0.9268139252348524
+          ],
+          "extended": {
+            "projected_xy": [
+              249.69647702831952,
+              102.35308202370615
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "learner_base",
+            "ball_pixels": 0,
+            "silhouette_fraction": 0.0,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 118,
+          "ball_m": [
+            0.008711204923258055,
+            0.4882860325252506,
+            0.8343205481196354
+          ],
+          "extended": {
+            "projected_xy": [
+              254.63337671607923,
+              97.55886711940424
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "learner_base",
+            "ball_pixels": 0,
+            "silhouette_fraction": 0.0,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 120,
+          "ball_m": [
+            0.01470361505488884,
+            0.5937642847164999,
+            0.7946607130478398
+          ],
+          "extended": {
+            "projected_xy": [
+              256.74420047072886,
+              95.46017283074495
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": false,
+            "center_occluder": "learner_base",
+            "ball_pixels": 0,
+            "silhouette_fraction": 0.0,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": null,
+            "in_frame": false,
+            "full": false,
+            "visible_center": false,
+            "center_occluder": null,
+            "ball_pixels": 0,
+            "silhouette_fraction": null,
+            "detected": false,
+            "other_detection": false
+          }
+        }
+      ]
+    },
+    "bounce": {
+      "replay": {
+        "commands": 720,
+        "archived_counted_flights": 35,
+        "first_contact_tick": 13,
+        "third_award_tick": 65
+      },
+      "windows": {
+        "first_three_flights": {
+          "frames": 66,
+          "compact_gains": 0,
+          "compact_losses": 0,
+          "extended": {
+            "in_frame": 66,
+            "any_pixels": 66,
+            "visible_center": 66,
+            "detections": 61,
+            "longest_detection_gap": 5,
+            "other_detections": 0,
+            "fully_framed": 66,
+            "median_silhouette_fraction": 0.9925072489931617,
+            "center_occluders": {}
+          },
+          "compact": {
+            "in_frame": 66,
+            "any_pixels": 66,
+            "visible_center": 66,
+            "detections": 61,
+            "longest_detection_gap": 5,
+            "other_detections": 0,
+            "fully_framed": 66,
+            "median_silhouette_fraction": 0.9911735019310111,
+            "center_occluders": {}
+          }
+        },
+        "first_descent": {
+          "frames": 13,
+          "compact_gains": 0,
+          "compact_losses": 0,
+          "extended": {
+            "in_frame": 13,
+            "any_pixels": 13,
+            "visible_center": 13,
+            "detections": 8,
+            "longest_detection_gap": 5,
+            "other_detections": 0,
+            "fully_framed": 13,
+            "median_silhouette_fraction": 0.9923491975754647,
+            "center_occluders": {}
+          },
+          "compact": {
+            "in_frame": 13,
+            "any_pixels": 13,
+            "visible_center": 13,
+            "detections": 8,
+            "longest_detection_gap": 5,
+            "other_detections": 0,
+            "fully_framed": 13,
+            "median_silhouette_fraction": 0.9903772220019128,
+            "center_occluders": {}
+          }
+        },
+        "first_three_rises": {
+          "frames": 53,
+          "compact_gains": 0,
+          "compact_losses": 0,
+          "extended": {
+            "in_frame": 53,
+            "any_pixels": 53,
+            "visible_center": 53,
+            "detections": 53,
+            "longest_detection_gap": 0,
+            "other_detections": 0,
+            "fully_framed": 53,
+            "median_silhouette_fraction": 0.9938428037939785,
+            "center_occluders": {}
+          },
+          "compact": {
+            "in_frame": 53,
+            "any_pixels": 53,
+            "visible_center": 53,
+            "detections": 53,
+            "longest_detection_gap": 0,
+            "other_detections": 0,
+            "fully_framed": 53,
+            "median_silhouette_fraction": 0.9917965487469874,
+            "center_occluders": {}
+          }
+        }
+      },
+      "frames": [
+        {
+          "tick": 0,
+          "ball_m": [
+            -0.004505219080706817,
+            -1.0043188870182247,
+            1.3366448640955197
+          ],
+          "extended": {
+            "projected_xy": [
+              67.73485491319839,
+              237.09782551150454
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 1750,
+            "silhouette_fraction": 0.9940420957308143,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              239.24663141363334,
+              40.561643006633744
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 888,
+            "silhouette_fraction": 0.9900981373487379,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 1,
+          "ball_m": [
+            -0.004770738959321582,
+            -1.0046654355914841,
+            1.3343198457720682
+          ],
+          "extended": {
+            "projected_xy": [
+              70.6023968424543,
+              235.20796771523817
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 1657,
+            "silhouette_fraction": 0.9898157287941902,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              238.86379576067674,
+              41.346983111215934
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 890,
+            "silhouette_fraction": 0.991501434851582,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 2,
+          "ball_m": [
+            -0.0050459124341718535,
+            -1.005024330952444,
+            1.329601544948923
+          ],
+          "extended": {
+            "projected_xy": [
+              76.09214031063478,
+              231.40633534113778
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 1495,
+            "silhouette_fraction": 0.989506102052926,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              238.12651567977784,
+              43.17534084440507
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 885,
+            "silhouette_fraction": 0.9903772220019128,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 3,
+          "ball_m": [
+            -0.005332437015781584,
+            -1.0053977447353486,
+            1.3224942238780035
+          ],
+          "extended": {
+            "projected_xy": [
+              85.335347248458,
+              224.97832751438636
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 1234,
+            "silhouette_fraction": 0.9932968007092119,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              236.24845641975114,
+              47.76626050078339
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 839,
+            "silhouette_fraction": 0.9878338859207788,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 4,
+          "ball_m": [
+            -0.005632338936904222,
+            -1.0057882691233009,
+            1.3130031607137853
+          ],
+          "extended": {
+            "projected_xy": [
+              96.07766020993682,
+              217.45932868969922
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 969,
+            "silhouette_fraction": 0.994280758965563,
+            "detected": false,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              233.7977207272367,
+              53.853069569073185
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 789,
+            "silhouette_fraction": 0.9966444757324069,
+            "detected": false,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 5,
+          "ball_m": [
+            -0.005947906463900927,
+            -1.0061988315607613,
+            1.3011347547002072
+          ],
+          "extended": {
+            "projected_xy": [
+              107.18828103059121,
+              209.63048948571654
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 739,
+            "silhouette_fraction": 0.9899781768080567,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              231.02258309306077,
+              60.887474173267464
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 730,
+            "silhouette_fraction": 0.996654454371549,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 6,
+          "ball_m": [
+            -0.00628162949269711,
+            -1.0066326174892386,
+            1.2868965715621496
+          ],
+          "extended": {
+            "projected_xy": [
+              118.2975857297952,
+              201.77416964974879
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 558,
+            "silhouette_fraction": 0.9956863117195076,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              227.83412335757595,
+              69.04681986123653
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 660,
+            "silhouette_fraction": 0.9873274395778268,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 7,
+          "ball_m": [
+            -0.006636144637436063,
+            -1.0070930000978808,
+            1.2702973539035085
+          ],
+          "extended": {
+            "projected_xy": [
+              129.11584912436675,
+              194.11443741529428
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 410,
+            "silhouette_fraction": 0.9906633799444334,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              224.14258465102589,
+              78.501309497866
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 591,
+            "silhouette_fraction": 0.9891255830288833,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 8,
+          "ball_m": [
+            -0.007014183974216879,
+            -1.0075834747418422,
+            1.251347011207522
+          ],
+          "extended": {
+            "projected_xy": [
+              139.26526488643302,
+              186.91954267239697
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 302,
+            "silhouette_fraction": 0.9926653004108585,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              220.03900258672232,
+              89.02894517142914
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 522,
+            "silhouette_fraction": 0.9942120260840881,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 9,
+          "ball_m": [
+            -0.007418526102502706,
+            -1.0081075963201138,
+            1.2300565977686446
+          ],
+          "extended": {
+            "projected_xy": [
+              148.55854978825465,
+              180.32352773643083
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 223,
+            "silhouette_fraction": 0.9923491975754647,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              215.60295193335048,
+              100.43422383315794
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 452,
+            "silhouette_fraction": 0.9910956593669881,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 10,
+          "ball_m": [
+            -0.007851948883482654,
+            -1.0086689187950175,
+            1.206438283454079
+          ],
+          "extended": {
+            "projected_xy": [
+              156.89672780399815,
+              174.28048344897496
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 167,
+            "silhouette_fraction": 0.9956952202959996,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              211.02302036133557,
+              112.64889943914247
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 389,
+            "silhouette_fraction": 0.9860992859469055,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 11,
+          "ball_m": [
+            -0.00831718374919509,
+            -1.0092709367188966,
+            1.1805053203522127
+          ],
+          "extended": {
+            "projected_xy": [
+              163.81770776327696,
+              168.53163897366088
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 125,
+            "silhouette_fraction": 0.973580444163778,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              207.3762053353137,
+              125.3081398044814
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 346,
+            "silhouette_fraction": 0.9889271050686506,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 12,
+          "ball_m": [
+            -0.008816871817192562,
+            -1.009917029069449,
+            1.1522720073461228
+          ],
+          "extended": {
+            "projected_xy": [
+              170.291629993705,
+              163.8185235491231
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 99,
+            "silhouette_fraction": 0.9874917252187805,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              202.69004191396454,
+              138.18779681152043
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 317,
+            "silhouette_fraction": 0.9941824833456413,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 13,
+          "ball_m": [
+            -0.009338939524737822,
+            -1.0105937629372475,
+            1.122710388378307
+          ],
+          "extended": {
+            "projected_xy": [
+              176.10976651427464,
+              159.77188649810722
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 80,
+            "silhouette_fraction": 1.0087145285143242,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              197.50434680472506,
+              151.46179470626234
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 294,
+            "silhouette_fraction": 0.9805604124648054,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 14,
+          "ball_m": [
+            -0.009253652112047189,
+            -1.010270180475787,
+            1.1424024214861206
+          ],
+          "extended": {
+            "projected_xy": [
+              172.4774794260435,
+              162.46658696969513
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 94,
+            "silhouette_fraction": 1.0183950961579256,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              200.6574782947788,
+              142.67890959706352
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 309,
+            "silhouette_fraction": 0.9954366777887885,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 15,
+          "ball_m": [
+            -0.009147740761673167,
+            -1.0098726394033668,
+            1.1650757533954148
+          ],
+          "extended": {
+            "projected_xy": [
+              167.44860713659102,
+              165.9474564839344
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 113,
+            "silhouette_fraction": 1.0015497280616223,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              204.88711014273503,
+              131.99865152672723
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 333,
+            "silhouette_fraction": 0.9910934086675534,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 16,
+          "ball_m": [
+            -0.009074297695156133,
+            -1.009517550252788,
+            1.1852819826480798
+          ],
+          "extended": {
+            "projected_xy": [
+              162.2822704058851,
+              169.72202865636444
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 142,
+            "silhouette_fraction": 1.025348137906742,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              208.62224384615277,
+              121.84241073329432
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 371,
+            "silhouette_fraction": 0.9952268149925633,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 17,
+          "ball_m": [
+            -0.009030634224174555,
+            -1.0092014010606916,
+            1.2030334502690867
+          ],
+          "extended": {
+            "projected_xy": [
+              157.0594346113333,
+              173.59031766496287
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 167,
+            "silhouette_fraction": 0.9881052891188962,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              211.94521559549537,
+              112.59677347453676
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 412,
+            "silhouette_fraction": 0.9924808888876822,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 18,
+          "ball_m": [
+            -0.009014066226923372,
+            -1.008920687944902,
+            1.2183412107572056
+          ],
+          "extended": {
+            "projected_xy": [
+              152.00773866521024,
+              177.28233915930082
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 202,
+            "silhouette_fraction": 0.9987439405546424,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              214.78984888378056,
+              104.78758554518181
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 449,
+            "silhouette_fraction": 0.9891507978350096,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 19,
+          "ball_m": [
+            -0.009021956779558332,
+            -1.0086719700005413,
+            1.2312150662490609
+          ],
+          "extended": {
+            "projected_xy": [
+              147.71260715849115,
+              180.156629888696
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 229,
+            "silhouette_fraction": 0.9981456272937481,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              216.85142171685274,
+              99.78598948679391
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 470,
+            "silhouette_fraction": 1.005721254404658,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 20,
+          "ball_m": [
+            -0.009051762806631072,
+            -1.0084519295285317,
+            1.2416636056119514
+          ],
+          "extended": {
+            "projected_xy": [
+              144.08359038427542,
+              182.98383903791938
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 253,
+            "silhouette_fraction": 0.9881257632825382,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              218.0704041600586,
+              95.61457477147368
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 475,
+            "silhouette_fraction": 0.9948013558229046,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 21,
+          "ball_m": [
+            -0.009101086235920895,
+            -1.0082574382821652,
+            1.2496942548992205
+          ],
+          "extended": {
+            "projected_xy": [
+              140.2376044194962,
+              185.79834866887128
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 294,
+            "silhouette_fraction": 1.0067817040302125,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              219.90092325330158,
+              90.66061767062828
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 505,
+            "silhouette_fraction": 0.9842770714079521,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 22,
+          "ball_m": [
+            -0.009167729923172203,
+            -1.0080856301464909,
+            1.255313348940349
+          ],
+          "extended": {
+            "projected_xy": [
+              137.29037413686697,
+              187.98560595413795
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 321,
+            "silhouette_fraction": 0.994792319031996,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              221.23587322230907,
+              86.97236507927644
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 542,
+            "silhouette_fraction": 0.9994216566875228,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 23,
+          "ball_m": [
+            -0.009249757512938248,
+            -1.007933979246349,
+            1.2585262382325686
+          ],
+          "extended": {
+            "projected_xy": [
+              134.81823101979893,
+              189.83967774683836
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 351,
+            "silhouette_fraction": 0.9919447458305536,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              222.5510301572241,
+              83.43453944548148
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 578,
+            "silhouette_fraction": 0.9937497000271879,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 24,
+          "ball_m": [
+            -0.009345553506725456,
+            -1.0078003787031908,
+            1.2593374493519855
+          ],
+          "extended": {
+            "projected_xy": [
+              133.2589979004433,
+              190.8169739282295
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 379,
+            "silhouette_fraction": 1.0044532252583473,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              223.79507743059804,
+              80.81035314817919
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 622,
+            "silhouette_fraction": 0.9984511753411922,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 25,
+          "ball_m": [
+            -0.009453874493496725,
+            -1.007683208285081,
+            1.257750916410742
+          ],
+          "extended": {
+            "projected_xy": [
+              133.37866435443567,
+              190.78382474262594
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 379,
+            "silhouette_fraction": 0.9938428037939785,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              224.06975849560175,
+              80.10414413729191
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 641,
+            "silhouette_fraction": 0.994762840346587,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 26,
+          "ball_m": [
+            -0.00957387654645105,
+            -1.0075813713210695,
+            1.2537702883885453
+          ],
+          "extended": {
+            "projected_xy": [
+              135.1097843343615,
+              189.63040966109696
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 362,
+            "silhouette_fraction": 0.9941456220554686,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              223.43161737883975,
+              81.59103709211828
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 632,
+            "silhouette_fraction": 0.9893103795277063,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 27,
+          "ball_m": [
+            -0.009705103349521755,
+            -1.0074942805208222,
+            1.2473992897641013
+          ],
+          "extended": {
+            "projected_xy": [
+              138.2503014336586,
+              187.25431199784413
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 326,
+            "silhouette_fraction": 0.9904131998998215,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              222.16157076851718,
+              85.30836106144942
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 606,
+            "silhouette_fraction": 0.9945963524687758,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 28,
+          "ball_m": [
+            -0.00984743066450531,
+            -1.0074217866602189,
+            1.2386420838011822
+          ],
+          "extended": {
+            "projected_xy": [
+              142.19585095437077,
+              184.40841742309146
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 289,
+            "silhouette_fraction": 0.9959111988311685,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              220.39522999135792,
+              90.03348339215479
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 571,
+            "silhouette_fraction": 0.9927765425976262,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 29,
+          "ball_m": [
+            -0.010000980423376396,
+            -1.007364067221806,
+            1.2275035837075146
+          ],
+          "extended": {
+            "projected_xy": [
+              146.85527475792856,
+              181.07298108103367
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 245,
+            "silhouette_fraction": 0.986264399976774,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              218.0652981746837,
+              96.14793912172192
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 525,
+            "silhouette_fraction": 0.9880778831779602,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 30,
+          "ball_m": [
+            -0.010166027787254558,
+            -1.0073215053797782,
+            1.2139896816258695
+          ],
+          "extended": {
+            "projected_xy": [
+              152.13176199704003,
+              177.30353383504973
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 206,
+            "silhouette_fraction": 1.000613528130434,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              215.05651972804012,
+              103.95128169532438
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 473,
+            "silhouette_fraction": 0.9938894444372266,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 31,
+          "ball_m": [
+            -0.010342920731166811,
+            -1.0072945849250172,
+            1.1981073964583637
+          ],
+          "extended": {
+            "projected_xy": [
+              157.6303799923149,
+              173.43327294968051
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 165,
+            "silhouette_fraction": 0.9840696249725392,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              211.509124158882,
+              112.91593612846009
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 418,
+            "silhouette_fraction": 0.9976391903147508,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 32,
+          "ball_m": [
+            -0.010532021360445386,
+            -1.0072838132554882,
+            1.1798649584361336
+          ],
+          "extended": {
+            "projected_xy": [
+              163.13794317051682,
+              169.4714959705324
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 134,
+            "silhouette_fraction": 0.995438056778935,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              207.6165690634344,
+              123.04790170773956
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 359,
+            "silhouette_fraction": 0.983994655277492,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 33,
+          "ball_m": [
+            -0.010733669833638486,
+            -1.0072896736636974,
+            1.1592718503074664
+          ],
+          "extended": {
+            "projected_xy": [
+              168.52656018443585,
+              165.59356074496557
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 106,
+            "silhouette_fraction": 0.9884534969724371,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              203.36840827693982,
+              134.09070056632592
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 319,
+            "silhouette_fraction": 1.0000338021680852,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 34,
+          "ball_m": [
+            -0.010948167843533512,
+            -1.0073126030007038,
+            1.1363388203743015
+          ],
+          "extended": {
+            "projected_xy": [
+              173.52749398479946,
+              161.9954872392263
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 86,
+            "silhouette_fraction": 0.9965070297707536,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              199.0604269094216,
+              145.3307280197231
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 288,
+            "silhouette_fraction": 0.9963476474960965,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 35,
+          "ball_m": [
+            -0.010921712356069953,
+            -1.007044147570137,
+            1.1320189589209353
+          ],
+          "extended": {
+            "projected_xy": [
+              174.4793973720383,
+              161.25897046279454
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 81,
+            "silhouette_fraction": 0.9873649657932536,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              198.15740870631308,
+              147.83712929050643
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 277,
+            "silhouette_fraction": 0.9864738136828544,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 36,
+          "ball_m": [
+            -0.010572763325724687,
+            -1.0063758074089273,
+            1.1533842772446679
+          ],
+          "extended": {
+            "projected_xy": [
+              170.26186190826752,
+              164.20065030512947
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 93,
+            "silhouette_fraction": 0.9638781300457209,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              201.677035261093,
+              138.79579907345092
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 288,
+            "silhouette_fraction": 0.9918252846986911,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 37,
+          "ball_m": [
+            -0.010234888624967653,
+            -1.005722442707647,
+            1.1723001497914751
+          ],
+          "extended": {
+            "projected_xy": [
+              165.9554765051386,
+              167.33419546319473
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 111,
+            "silhouette_fraction": 0.9733197861022209,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              204.83547508428126,
+              130.21399747695125
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 309,
+            "silhouette_fraction": 1.0032100288054047,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 38,
+          "ball_m": [
+            -0.009906404133872941,
+            -1.0050818046428276,
+            1.1887777474096066
+          ],
+          "extended": {
+            "projected_xy": [
+              161.69538154213157,
+              170.40967124055229
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 135,
+            "silhouette_fraction": 1.0089165377554548,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              207.68406487875845,
+              122.56366357148025
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 323,
+            "silhouette_fraction": 0.9807407458651222,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 39,
+          "ball_m": [
+            -0.009585843718664906,
+            -1.0044519257232072,
+            1.202826752183264
+          ],
+          "extended": {
+            "projected_xy": [
+              157.75435809277195,
+              173.2497757484552
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 151,
+            "silhouette_fraction": 0.9832497492821433,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              209.99156882612567,
+              116.31441530835467
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 340,
+            "silhouette_fraction": 0.980216335191942,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 40,
+          "ball_m": [
+            -0.009271935524336895,
+            -1.0038310897989897,
+            1.214455388654595
+          ],
+          "extended": {
+            "projected_xy": [
+              153.95041037079704,
+              175.88626388363738
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 174,
+            "silhouette_fraction": 0.9941136309618612,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              212.18370939504763,
+              110.78095999345197
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 364,
+            "silhouette_fraction": 0.9917965487469874,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 41,
+          "ball_m": [
+            -0.008963582897481477,
+            -1.0032178083546486,
+            1.2236704567699177
+          ],
+          "extended": {
+            "projected_xy": [
+              149.56240806008765,
+              178.96792742974822
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 205,
+            "silhouette_fraction": 0.9827356640442331,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              215.04309994183907,
+              103.69352183843603
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 416,
+            "silhouette_fraction": 0.9966714602417129,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 42,
+          "ball_m": [
+            -0.008659856921145178,
+            -1.002610812335666,
+            1.2304773747176927
+          ],
+          "extended": {
+            "projected_xy": [
+              146.2018445236892,
+              181.35141987848144
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 234,
+            "silhouette_fraction": 0.9860911608384647,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              217.07524194320695,
+              98.57546672115805
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 452,
+            "silhouette_fraction": 0.9880534176605712,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 43,
+          "ball_m": [
+            -0.008360013300165385,
+            -1.0020090763851064,
+            1.2348802539560846
+          ],
+          "extended": {
+            "projected_xy": [
+              144.3084624396356,
+              182.53919031747833
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 249,
+            "silhouette_fraction": 0.9945824261990395,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              217.9807609967517,
+              96.6346766092746
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 462,
+            "silhouette_fraction": 0.9965293850733962,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 44,
+          "ball_m": [
+            -0.008063551680958167,
+            -1.0014118993523045,
+            1.2368820634376991
+          ],
+          "extended": {
+            "projected_xy": [
+              143.18217156637598,
+              183.17791144373126
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 257,
+            "silhouette_fraction": 0.9946393696273405,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              218.58729804754023,
+              95.52185892951897
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 463,
+            "silhouette_fraction": 0.9885497443288145,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 45,
+          "ball_m": [
+            -0.007770319584504644,
+            -1.0008190434510458,
+            1.236484988246512
+          ],
+          "extended": {
+            "projected_xy": [
+              142.23310129218862,
+              183.6446694395643
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 267,
+            "silhouette_fraction": 0.988540908710957,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              219.59612821028998,
+              93.73702077716288
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 492,
+            "silhouette_fraction": 0.9942206371174752,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 46,
+          "ball_m": [
+            -0.0074806023985675395,
+            -1.0002308533941873,
+            1.2336910368180083
+          ],
+          "extended": {
+            "projected_xy": [
+              142.50114941713582,
+              183.26569376486205
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 270,
+            "silhouette_fraction": 0.9988130149224212,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              219.94169987545894,
+              93.59994917675988
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 502,
+            "silhouette_fraction": 0.9876049121115203,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 47,
+          "ball_m": [
+            -0.0071951210416477205,
+            -0.9996482511796277,
+            1.2285027128853008
+          ],
+          "extended": {
+            "projected_xy": [
+              144.54242780721194,
+              181.7215800113531
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 251,
+            "silhouette_fraction": 0.9996351176748416,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              218.94242635631926,
+              96.48638984820562
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 481,
+            "silhouette_fraction": 0.9897859649442265,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 48,
+          "ball_m": [
+            -0.006914960579777598,
+            -0.999072638573981,
+            1.2209234867171928
+          ],
+          "extended": {
+            "projected_xy": [
+              147.9830179768815,
+              179.2544171204211
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 218,
+            "silhouette_fraction": 0.9945580244024839,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              216.82100991188994,
+              101.92341034146509
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 435,
+            "silhouette_fraction": 0.9938173561899671,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 49,
+          "ball_m": [
+            -0.006641503969383269,
+            -0.9985058068301151,
+            1.2109580271492513
+          ],
+          "extended": {
+            "projected_xy": [
+              151.5949890901868,
+              176.6266687998738
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 193,
+            "silhouette_fraction": 1.009126113783331,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              214.77207726175007,
+              107.44125664537528
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 394,
+            "silhouette_fraction": 0.9818609767580332,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 50,
+          "ball_m": [
+            -0.006376395616095712,
+            -0.9979498866153879,
+            1.1986122949241915
+          ],
+          "extended": {
+            "projected_xy": [
+              155.46246968407135,
+              173.8059412197473
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 163,
+            "silhouette_fraction": 0.9840268565273187,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              212.58438159771714,
+              113.4613123773616
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 363,
+            "silhouette_fraction": 0.98048253385774,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 51,
+          "ball_m": [
+            -0.006121525524180032,
+            -0.9974073257767591,
+            1.1838935741142413
+          ],
+          "extended": {
+            "projected_xy": [
+              159.99134552999243,
+              170.60148312667184
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 136,
+            "silhouette_fraction": 0.9856612632842279,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              209.53205754191418,
+              121.32795874014663
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 325,
+            "silhouette_fraction": 0.9889907428446708,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 52,
+          "ball_m": [
+            -0.0058790223396850486,
+            -0.9968808793115708,
+            1.166810475816599
+          ],
+          "extended": {
+            "projected_xy": [
+              165.17707241573987,
+              167.0316487750894
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 109,
+            "silhouette_fraction": 0.9948203873282517,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              205.430635455085,
+              131.37149642719416
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 275,
+            "silhouette_fraction": 0.9848507009681556,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 53,
+          "ball_m": [
+            -0.005651248099993761,
+            -0.9963736019564161,
+            1.1473729274007614
+          ],
+          "extended": {
+            "projected_xy": [
+              170.1664302569372,
+              163.54151181807222
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 87,
+            "silhouette_fraction": 0.9985732818101161,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              201.3003602274539,
+              141.7572347710318
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 240,
+            "silhouette_fraction": 0.9841364914423206,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 54,
+          "ball_m": [
+            -0.005444545726479827,
+            -0.9959399908754896,
+            1.1305059650429035
+          ],
+          "extended": {
+            "projected_xy": [
+              173.64645375726485,
+              161.06568532606008
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 72,
+            "silhouette_fraction": 0.9677200533097076,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              198.35929278499455,
+              149.42027366268397
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 222,
+            "silhouette_fraction": 0.9706730060341344,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 55,
+          "ball_m": [
+            -0.005293028367642581,
+            -0.9960445714317642,
+            1.152994271273502
+          ],
+          "extended": {
+            "projected_xy": [
+              169.63800321888777,
+              163.90088795657
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 88,
+            "silhouette_fraction": 1.0121838069446698,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              201.431762022342,
+              141.21717659166222
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 231,
+            "silhouette_fraction": 0.9826691565871551,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 56,
+          "ball_m": [
+            -0.00516182721014124,
+            -0.9961823408237714,
+            1.1736202961362505
+          ],
+          "extended": {
+            "projected_xy": [
+              165.4495302981926,
+              166.87949377209375
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 100,
+            "silhouette_fraction": 0.9844916402593551,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              204.2750117469155,
+              133.52961742913905
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 240,
+            "silhouette_fraction": 0.9830791686721589,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 57,
+          "ball_m": [
+            -0.005049870037342066,
+            -0.9963443873599218,
+            1.1917961809414308
+          ],
+          "extended": {
+            "projected_xy": [
+              161.21914679545506,
+              169.8880940343901
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 116,
+            "silhouette_fraction": 0.9795401275633232,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              206.8741388976642,
+              126.50534441593585
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 256,
+            "silhouette_fraction": 0.9989691161627633,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 58,
+          "ball_m": [
+            -0.004956570968098765,
+            -0.9965299658487202,
+            1.207531884878299
+          ],
+          "extended": {
+            "projected_xy": [
+              156.83379781341426,
+              172.97036864658878
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 137,
+            "silhouette_fraction": 0.9834294022046504,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              209.47915548307782,
+              119.68985554589935
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 273,
+            "silhouette_fraction": 0.9912513444950342,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 59,
+          "ball_m": [
+            -0.004881340468048261,
+            -0.9967383208165004,
+            1.2208360725392051
+          ],
+          "extended": {
+            "projected_xy": [
+              152.57157032823605,
+              176.02492518647318
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 161,
+            "silhouette_fraction": 0.9867364987449558,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              211.81768468542072,
+              113.42353438556256
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 296,
+            "silhouette_fraction": 0.9929743070846998,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 60,
+          "ball_m": [
+            -0.004823631376130164,
+            -0.9969687442903197,
+            1.2317162197681544
+          ],
+          "extended": {
+            "projected_xy": [
+              147.70896411426213,
+              179.66174953103544
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 200,
+            "silhouette_fraction": 1.004076614488091,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              214.56393037683847,
+              105.85423836424451
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 344,
+            "silhouette_fraction": 1.0048382832451477,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 61,
+          "ball_m": [
+            -0.004782995283643575,
+            -0.9972206467025152,
+            1.240178748899442
+          ],
+          "extended": {
+            "projected_xy": [
+              142.5894685887979,
+              183.03387926993258
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 242,
+            "silhouette_fraction": 0.9879650955103134,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              217.94564357987912,
+              98.1894285710248
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 401,
+            "silhouette_fraction": 0.9887512361327773,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 62,
+          "ball_m": [
+            -0.0047591449264731385,
+            -0.997493635474888,
+            1.246229201383703
+          ],
+          "extended": {
+            "projected_xy": [
+              138.79758865037599,
+              185.55129518619373
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 279,
+            "silhouette_fraction": 0.9863413929448022,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              220.26056382723468,
+              92.87750529755704
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 451,
+            "silhouette_fraction": 0.9940382403672795,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 63,
+          "ball_m": [
+            -0.0047520147001487295,
+            -0.9977875913786242,
+            1.2498724519658169
+          ],
+          "extended": {
+            "projected_xy": [
+              136.97111705253127,
+              186.82079268417823
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 298,
+            "silhouette_fraction": 0.9899470901874997,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              221.15043967870076,
+              90.6503505565255
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 464,
+            "silhouette_fraction": 0.9852954166563581,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 64,
+          "ball_m": [
+            -0.004761808639903486,
+            -0.9981027292746002,
+            1.251112959960475
+          ],
+          "extended": {
+            "projected_xy": [
+              135.63911476792043,
+              187.66947003924577
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 315,
+            "silhouette_fraction": 0.9904507673623303,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              222.12401846976462,
+              88.54988048620318
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 495,
+            "silhouette_fraction": 0.9956766576774125,
+            "detected": true,
+            "other_detection": false
+          }
+        },
+        {
+          "tick": 65,
+          "ball_m": [
+            -0.004789025628862189,
+            -0.9984396303361184,
+            1.2499550417260943
+          ],
+          "extended": {
+            "projected_xy": [
+              134.8213143271473,
+              188.13011489784813
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 332,
+            "silhouette_fraction": 0.9906445327329797,
+            "detected": true,
+            "other_detection": false
+          },
+          "compact": {
+            "projected_xy": [
+              223.27269066938035,
+              86.2676863490473
+            ],
+            "in_frame": true,
+            "full": true,
+            "visible_center": true,
+            "center_occluder": null,
+            "ball_pixels": 534,
+            "silhouette_fraction": 0.9890786170173892,
+            "detected": true,
+            "other_detection": false
+          }
+        }
+      ]
+    }
+  }
+}
