@@ -17,7 +17,7 @@ Keep [CL246](../cl246_tool_memory/README.md) unchanged. The blade physically tur
 
 **Cross-launch carry replicated under persistent changes.** Across both signs full saved 16 and lost one on A, saved eight and lost none on B. Removing the most favorable launch's score contribution left +10 and +5. The two signs repeat each input. These counts cover fixed historical states.
 
-**Earlier practice did not reliably accelerate adaptation.** First five per sign totaled 6 and 7 vs 6 and 6 cold. Faults added no net wins over the wins-only learner. No replicated switch retention. On a completely unchanged tool full scored 27 and 14 vs unchanged 27 and 15. The original controller made 42/62 on these neutral inputs. Its earlier trajectories supplied the states, so the new controller's outcomes cannot be chained into streaks.
+**Earlier practice did not reliably accelerate adaptation.** First five per sign totaled 6 and 7 vs 6 and 6 cold. Faults added no net wins over the wins-only learner. No replicated switch retention. On a completely unchanged tool full scored 27 and 14 vs unchanged 27 and 15. The new motor without offsets made 42/62 on these neutral inputs. The earlier CL225 controller supplied the states, so the new outcomes cannot be chained into streaks.
 
 The capture also stored red blade silhouettes from the compact gripper RGB view at the exact decision states for a separate context experiment. This virtual view moves with the gripper. Its board and wiring are omitted. No wrist image influenced the results here.
 
