@@ -2,7 +2,11 @@
 
 ## Active research · 15 December 2026
 
-[Wrist bias and retention](../../artifacts/cl148_heading_context/README.md) · [Missed returns](../../artifacts/cl147_virtual_target/README.md) · [Online aim](../../artifacts/cl146_landing_adaptation/README.md) · [Next investigation](2026-12-15-continual.md#learning-from-visible-departures-and-reaching-missed-replies)
+[Fresh high-stroke games](../../artifacts/cl152_arc_games/README.md) · [Cue and shot variation](../../artifacts/cl153_credit_cue/README.md) · [Next investigation](2026-12-15-continual.md#moving-through-high-replies)
+
+[Refreshed arc](../../artifacts/cl151_arc_family/README.md) · [Prepared upright stroke](../../artifacts/cl150_upright/README.md) · [Drive feasibility](../../artifacts/cl149_drive_budget/README.md)
+
+[Wrist bias and retention](../../artifacts/cl148_heading_context/README.md) · [Missed returns](../../artifacts/cl147_virtual_target/README.md) · [Online aim](../../artifacts/cl146_landing_adaptation/README.md)
 
 [Public camera choices](../../artifacts/cl145_camera_choices/README.md) · [Wrist actions](../../artifacts/cl144_wrist_grid/README.md) · [Contact and aiming](../../artifacts/cl143_exit_signal/README.md)
 
