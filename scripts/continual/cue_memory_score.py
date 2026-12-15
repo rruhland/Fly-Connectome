@@ -28,7 +28,7 @@ def run(train,test,role,forced):
     def pick(z):
         return agent.RULE if name=='fixed' else m.predict(z,name=='nearest')
     def retest():
-        return np.array([row[pick(z)] for z,row in zip(*train[:2])])
+        return np.array([row[pick(z)] for z,row in zip(*train[:2])],dtype=bool)
     def choose(i):
         return int(forced[i]) if role!=name and forced[i]>=0 else pick(f[i])
     before = retest()
