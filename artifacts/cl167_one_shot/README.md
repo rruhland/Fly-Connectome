@@ -1,6 +1,6 @@
 # CL167 · From one table stroke to an immediate wrist-only drop
 
-[Plan](PROTOCOL.md) · [Native table games](../../scripts/continual/single_table.py) · [Transfer](../../scripts/continual/single_drop.py) · [Checks](../../scripts/continual/single_drop_score.py) · [Results](results.json)
+[Watch every drop following a fault](after-faults.mp4) · [Plan](PROTOCOL.md) · [Native table games](../../scripts/continual/single_table.py) · [Transfer](../../scripts/continual/single_drop.py) · [Checks](../../scripts/continual/single_drop_score.py) · [Results](results.json)
 
 One public table measurement was enough to keep **15 of 16** new simulated drops going until the two-second cap. The same controller with a frozen visual calibration learned from earlier table games kept all 16 going. Both used a designed wrist-only bounce behavior with adaptation locked. The transferred skill was estimating how much to correct the tool angle. Neither player learned how to bounce from scratch.
 

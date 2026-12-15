@@ -2,7 +2,11 @@
 
 ## Active research · 15 December 2026
 
-[Native consequences of learning](../../artifacts/cl165_first_write_effect/README.md) · [Online observer](../../artifacts/cl164_shadow_errors/README.md) · [Next investigation](2026-12-15-continual.md#visual-errors-and-the-wide-sweep)
+[Lift and drive](../../artifacts/cl170_lift_drive/README.md) · [Table after first drop](../../artifacts/cl169_after_drop/README.md) · [Next investigation](2026-12-15-continual.md#learning-from-one-opening-and-taking-the-tool-to-a-new-task)
+
+[Impact response](../../artifacts/cl168_local_response/README.md) · [One shot to first drop](../../artifacts/cl167_one_shot/README.md) · [All six fault transfers on video](../../artifacts/cl167_one_shot/after-faults.mp4) · [Optical readout](../../artifacts/cl166_impact_readout/README.md)
+
+[Native consequences of learning](../../artifacts/cl165_first_write_effect/README.md) · [Online observer](../../artifacts/cl164_shadow_errors/README.md)
 
 [Fresh sweep comparison](../../artifacts/cl163_pan_games/README.md) · [13-return video](../../artifacts/cl163_pan_games/rally-4960.mp4) · [Low movement](../../artifacts/cl162_low_sweep/README.md) · [Wide drive](../../artifacts/cl161_pan_drive/README.md)
 
