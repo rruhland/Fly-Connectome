@@ -152,7 +152,7 @@ def run():
         rows,files = samples()
     data = score(rows)
     files.add(Path(__file__))
-    pins = {str(p):digest(p) for p in sorted(files)}
+    pins = {str(p.resolve().relative_to(Path.cwd())):digest(p) for p in sorted(files)}
     _write(ROOT/'results.json',dict(cpu=process_time()-start,pins=pins,rows=rows,**data))
 
 

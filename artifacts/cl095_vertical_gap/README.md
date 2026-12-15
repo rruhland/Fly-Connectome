@@ -25,7 +25,7 @@ The residual model learns the discrepancy between a fixed drag prediction and a 
 | Contact |28|26|82|19|98|41|24|
 | Fixture |1|7|204|10|150|71|1|
 
-The five height columns are medians of absolute values in mm. The signed terms in each record add to ball minus paddle height. First use the original forecast time for the joint reference, then move it to the observed crossing time, then substitute encoders. Both joint sequences use TT1065 with CL055 camera registration, leaving some uncertainty from the changed grip length. The terms often cancel. Reference angles lead moving joints by design, and this plane precedes impact. Treating the whole reference difference as a correctable motor error would be misleading. No policy was changed. Cost 5.16 CPU seconds including native replay, excluding imports before the timer.
+The five height columns are medians of absolute values in mm. The signed terms in each record add to ball minus paddle height. First use the original forecast time for the joint reference, then move it to the observed crossing time, then substitute encoders. Both joint sequences use TT1065 with CL055 camera registration, leaving some uncertainty from the changed grip length. The terms often cancel. Reference angles lead moving joints by design, and this plane precedes impact. Treating the whole reference difference as a correctable motor error would be misleading. No policy was changed. Cost about five CPU seconds including native replay, excluding imports before the timer.
 
 ```sh
 export PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MUJOCO_GL=egl LP_NUM_THREADS=1
