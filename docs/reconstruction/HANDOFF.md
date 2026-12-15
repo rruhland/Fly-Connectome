@@ -2,7 +2,11 @@
 
 ## Active research · 15 December 2026
 
-[Motion memory](../../artifacts/cl217_motion_carry/README.md) · [First-stroke adaptation](../../artifacts/cl216_first_motion/README.md) · [Next investigation](2026-12-15-continual.md#opponent-deliveries-and-adaptation-during-a-stroke)
+[Low stroke transfer](../../artifacts/cl221_low_recall/README.md) · [Aiming low](../../artifacts/cl220_low_aim/README.md) · [Next investigation](2026-12-15-continual.md#crossing-skills-and-aiming-low)
+
+[Table to first drop to table](../../artifacts/cl219_table_anchor/README.md) · [Motion on first drop](../../artifacts/cl218_drop_prefix/README.md)
+
+[Motion memory](../../artifacts/cl217_motion_carry/README.md) · [First-stroke adaptation](../../artifacts/cl216_first_motion/README.md)
 
 [Low edges](../../artifacts/cl215_low_edge/README.md) · [Stand reach](../../artifacts/cl214_stand_screen/README.md) · [Delivered variation](../../artifacts/cl213_delivery_audit/README.md)
 
