@@ -1,0 +1,5 @@
+# CL136 · New starts for the restricted motor
+
+Both CL135 development rosters passed vs the original, with conflicting results against CL133 central. One new 16-start TT1126 allocation, seed 31636000. Equal starts and reserves. Check disjoint from prior reserves and CL079 training. Compare TT2051 and the exact CL135 player on the 92 mm neutral stand against unchanged native TT2260. Do not rerun CL133 central. Reconstruct all choices, verify full games and independently reissue the changed player.
+
+Keep as a candidate for studying adaptation only if at least two matched gains and zero losses at first divergence, at least two added legal returns, no median decline, no added immediate failures or opponent misses. Check no decline vs stock on launches without misses as a sensitivity check. Report the 99% opponent target separately, coverage, first choices and fallback. No tuning if failed. No online or qualification credit. End each streak only at arm failure, including zeroes and preserving count across opponent misses and replacement serves.
