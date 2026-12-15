@@ -2,7 +2,11 @@
 
 ## Active research · 15 December 2026
 
-[Forward strikes](../../artifacts/cl237_intercept_depth/README.md) · [Drive replication](../../artifacts/cl236_drive_transfer/README.md) · [Within-stroke learning](../../artifacts/cl235_drive_observer/README.md) · [Physical changes](../../artifacts/cl234_drive_switch/README.md) · [Next investigation](2026-12-15-continual.md#drive-changes-and-forward-strikes)
+[Online carry](../../artifacts/cl244_recall_writes/README.md) · [Failure filtering](../../artifacts/cl243_nominal_bank/README.md) · [Complete recall games](../../artifacts/cl242_recall_games/README.md) · [Next investigation](2026-12-15-continual.md#from-workspace-to-direct-joint-control)
+
+[Direct joint control](../../artifacts/cl241_aim_memory/README.md) · [Optical teacher](../../artifacts/cl240_optical_practice/README.md) · [Native movements](../../artifacts/cl239_workspace_motor/README.md) · [Mount access](../../artifacts/cl238_mount_access/README.md)
+
+[Forward strikes](../../artifacts/cl237_intercept_depth/README.md) · [Drive replication](../../artifacts/cl236_drive_transfer/README.md) · [Within-stroke learning](../../artifacts/cl235_drive_observer/README.md) · [Physical changes](../../artifacts/cl234_drive_switch/README.md)
 
 [Online replication](../../artifacts/cl233_correction_transfer/README.md) · [Whole-stroke correction](../../artifacts/cl232_path_correction/README.md) · [Learning motion errors](../../artifacts/cl231_path_response/README.md)
 
