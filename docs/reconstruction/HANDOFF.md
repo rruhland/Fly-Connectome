@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Single-update interference](../../artifacts/cl091_interference/README.md) · [Demonstration recall](../../artifacts/cl090_drive_recall/README.md) · [Earlier contact after switching](../../artifacts/cl089_switched_access/README.md) · [Next investigation](2026-12-15-continual.md#reach-after-a-switch-and-interference-from-individual-outcomes)
+[Fixed lower support](../../artifacts/cl094_lower_base/README.md) · [Low face access](../../artifacts/cl093_low_face/README.md) · [Local updates](../../artifacts/cl092_local_write/README.md) · [Next investigation](2026-12-15-continual.md#local-feedback-and-the-low-edge-of-reach)
+
+[Single-update interference](../../artifacts/cl091_interference/README.md) · [Demonstration recall](../../artifacts/cl090_drive_recall/README.md) · [Earlier contact after switching](../../artifacts/cl089_switched_access/README.md) · [Reach decisions](2026-12-15-continual.md#reach-after-a-switch-and-interference-from-individual-outcomes)
 
 [Racket and camera switches](../../artifacts/cl088_grip_switch/README.md) · [Online impact learning](../../artifacts/cl087_live_impulse/README.md) · [Switch decisions](2026-12-15-continual.md#learning-in-a-rally-and-recalling-the-grip-after-a-switch)
 
