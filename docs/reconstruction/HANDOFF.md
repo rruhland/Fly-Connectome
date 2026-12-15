@@ -2,7 +2,11 @@
 
 ## Active research · 15 December 2026
 
-[Lift and drive](../../artifacts/cl170_lift_drive/README.md) · [Table after first drop](../../artifacts/cl169_after_drop/README.md) · [Next investigation](2026-12-15-continual.md#learning-from-one-opening-and-taking-the-tool-to-a-new-task)
+[Feedback reliability](../../artifacts/cl175_edge_feedback/README.md) · [Fresh camera games](../../artifacts/cl174_camera_games/README.md) · [Next investigation](2026-12-15-continual.md#torque-limits-and-remembering-the-wrist-view)
+
+[Wrist view recall](../../artifacts/cl173_camera_recall/README.md) · [Flexion drive](../../artifacts/cl172_flex_drive/README.md) · [Pan torque](../../artifacts/cl171_pan_authority/README.md)
+
+[Lift and drive](../../artifacts/cl170_lift_drive/README.md) · [Table after first drop](../../artifacts/cl169_after_drop/README.md)
 
 [Impact response](../../artifacts/cl168_local_response/README.md) · [One shot to first drop](../../artifacts/cl167_one_shot/README.md) · [All six fault transfers on video](../../artifacts/cl167_one_shot/after-faults.mp4) · [Optical readout](../../artifacts/cl166_impact_readout/README.md)
 
