@@ -1,0 +1,5 @@
+# CL279 · Repeat the paired table and racket changes
+
+Repeat CL278 as registered with its unchanged choices and learning code on CL263's 12 separate first replies. These are previously recorded stock and surface inputs, never tested with the two simultaneous changes. Hold each incoming stream fixed as in CL278. Start empty in every condition and sign. Verify disjoint launches, factual muted and regular baseline outcomes, public measurements preceding nominal contacts, and original CL278 scores after making the harness reusable.
+
+Require full to exceed reset and both single learners on the combined change after dropping the best launch contribution, and lose at most one regular win relative to reset. Report stability, early acquisition and displaced wins. Treat both types of feedback as replicated only if the full learner beats each ablation here too. Report the simple symmetric alternative separately. If performance degrades on a single change, investigate interference between memories. Do not tune to these twelve inputs.
