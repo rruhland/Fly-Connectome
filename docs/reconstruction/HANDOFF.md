@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Live surface check](../../artifacts/cl260_surface_witness/README.md) · [Informed rebound control](../../artifacts/cl259_rebound/README.md) · [Next investigation](2026-12-15-continual.md#when-the-table-changes)
+[Surface switches](../../artifacts/cl264_surface_switch/README.md) · [Independent replication](../../artifacts/cl263_surface_repeat/README.md) · [Surface learning](../../artifacts/cl262_surface_memory/README.md) · [Changing departure](../../artifacts/cl261_range_control/README.md) · [Next investigation](2026-12-15-continual.md#learning-when-to-drive)
+
+[Live surface check](../../artifacts/cl260_surface_witness/README.md) · [Informed rebound control](../../artifacts/cl259_rebound/README.md)
 
 [Timing replication](../../artifacts/cl258_timing/README.md) · [Post-bounce control](../../artifacts/cl257_midflight/README.md)
 

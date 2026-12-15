@@ -54,3 +54,28 @@ def test_feedback_sign_masks_actual_measurements_only():
     assert mem.models['online'].n==len(mem.errors)==2
     assert not mem.models['last'].read()[1]
     assert mem.models['faults'].read()[1]
+
+
+def test_recognize_return_without_forgetting_parameters():
+    from scripts.continual import surface_switch as switch
+    m = switch.Memory()
+    clear = switch.Memory(True)
+    design = np.zeros((6,2))
+    design[5,0],design[4,1] = 8.,8.
+    changed = design@[-.18,.12]
+    for model in (m,clear):
+        assert not model.read()[1]
+        model.write(design,changed)
+        assert model.read()[1]
+        model.write(design,np.zeros(6))
+        assert not model.read()[1]
+    assert m.changed.n==1 and clear.changed.n==0
+
+
+def test_switches_and_scores():
+    from scripts.continual import surface_switch_score as switch
+    d = switch.report()
+    assert d==switch._read(switch.ROOT/'results.json')
+    for k,r in d['total'].items():
+        assert r['legal']==sum(d[b][k]['legal'] for b in ('initial','regular','again'))
+        assert d['switches'][k]['legal']<=4
