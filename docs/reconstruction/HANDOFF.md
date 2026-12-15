@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Complete game transfer](../../artifacts/cl196_mapping_games/README.md) · [One win or fault](../../artifacts/cl195_isolated_writes/README.md) · [Visual mapping](../../artifacts/cl194_visual_mapping/README.md) · [Shared errors](../../artifacts/cl193_shared_outcomes/README.md) · [Next investigation](2026-12-15-continual.md#a-reusable-mapping-from-appearance-to-action)
+[First drops](../../artifacts/cl197_mapping_drop/README.md) · [Comparison video](../../artifacts/cl197_mapping_drop/first-drops.mp4) · [Next investigation](2026-12-15-continual.md#first-drops-after-learning-the-mapping)
+
+[Complete game transfer](../../artifacts/cl196_mapping_games/README.md) · [One win or fault](../../artifacts/cl195_isolated_writes/README.md) · [Visual mapping](../../artifacts/cl194_visual_mapping/README.md) · [Shared errors](../../artifacts/cl193_shared_outcomes/README.md)
 
 [Action coverage](../../artifacts/cl192_choice_limits/README.md) · [Stroke reuse](../../artifacts/cl191_stroke_reuse/README.md) · [Native folded returns](../../artifacts/cl190_native_roll/README.md)
 
