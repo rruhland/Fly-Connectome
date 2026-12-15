@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[First drop from table feedback](../../artifacts/cl086_table_drop/README.md) · [Video](../../artifacts/cl086_table_drop/transfer.mp4) · [Estimating twist at the table](../../artifacts/cl085_table_impulse/README.md) · [Optical contact](../../artifacts/cl084_face_entry/README.md) · [Practice margin](../../artifacts/cl083_margin/README.md) · [Next investigation](2026-12-15-continual.md#from-a-table-impact-to-a-wrist-only-first-drop)
+[Racket and camera switches](../../artifacts/cl088_grip_switch/README.md) · [Online impact learning](../../artifacts/cl087_live_impulse/README.md) · [Next investigation](2026-12-15-continual.md#learning-in-a-rally-and-recalling-the-grip-after-a-switch)
+
+[First drop from table feedback](../../artifacts/cl086_table_drop/README.md) · [Video](../../artifacts/cl086_table_drop/transfer.mp4) · [Estimating twist at the table](../../artifacts/cl085_table_impulse/README.md) · [Optical contact](../../artifacts/cl084_face_entry/README.md) · [Practice margin](../../artifacts/cl083_margin/README.md) · [Transfer decisions](2026-12-15-continual.md#from-a-table-impact-to-a-wrist-only-first-drop)
 
 [Contact stability](../../artifacts/cl082_contact_band/README.md) · [Online pose feedback](../../artifacts/cl081_pose_feedback/README.md) · [Two-joint steering](../../artifacts/cl080_steering/README.md) · [Optical blade targets](../../artifacts/cl079_face_map/README.md) · [Posture decisions](2026-12-15-continual.md#camera-to-blade-pose-and-stability-across-small-changes)
 
