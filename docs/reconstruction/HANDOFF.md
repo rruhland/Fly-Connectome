@@ -2,7 +2,11 @@
 
 ## Active research · 15 December 2026
 
-[First-drop repeat](../../artifacts/cl142_calibration_repeat/README.md) · [Analog calibration](../../artifacts/cl141_visual_calibration/README.md) · [Four simulated first drops](../../artifacts/cl141_visual_calibration/first-drops.mp4) · [Next investigation](2026-12-15-continual.md#wide-opening-turns-and-learned-wrist-calibration)
+[Wrist bias and retention](../../artifacts/cl148_heading_context/README.md) · [Missed returns](../../artifacts/cl147_virtual_target/README.md) · [Online aim](../../artifacts/cl146_landing_adaptation/README.md) · [Next investigation](2026-12-15-continual.md#learning-from-visible-departures-and-reaching-missed-replies)
+
+[Public camera choices](../../artifacts/cl145_camera_choices/README.md) · [Wrist actions](../../artifacts/cl144_wrist_grid/README.md) · [Contact and aiming](../../artifacts/cl143_exit_signal/README.md)
+
+[First-drop repeat](../../artifacts/cl142_calibration_repeat/README.md) · [Analog calibration](../../artifacts/cl141_visual_calibration/README.md) · [Four simulated first drops](../../artifacts/cl141_visual_calibration/first-drops.mp4)
 
 [Two fresh panels](../../artifacts/cl140_wide_games/README.md) · [Wide-angle turns](../../artifacts/cl139_wide_opening/README.md) · [Matched wrist views](../../artifacts/cl138_tool_view/README.md)
 
