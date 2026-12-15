@@ -2,6 +2,8 @@
 
 ## Active research · 15 December 2026
 
+[Earlier shoulder preparation](../../artifacts/cl044_anticipation/README.md) · [FlyVis motion transfer](../../artifacts/cl043_fly_motion/README.md) · [Next investigation](2026-12-15-continual.md#earlier-preparation-and-a-fly-vision-comparison)
+
 [Shoulder tracking](2026-12-15-shoulder-tracking.md) · [Pitch](../../artifacts/cl039_pitch/README.md) · [Pre-contact motion](../../artifacts/cl040_authority/README.md) · [Blade-height memory](../../artifacts/cl041_rate_memory/README.md) · [Unseen movements](../../artifacts/cl042_shoulder_limit/README.md)
 
 [Camera self-calibration](../../artifacts/cl037_self_view/README.md) · [First-drop transfer](../../artifacts/cl038_visual_transfer/README.md) · [Video](../../artifacts/cl038_visual_transfer/paired.mp4)

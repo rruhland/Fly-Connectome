@@ -1,0 +1,738 @@
+{
+  "panels": {
+    "practice": {
+      "ordinary": {
+        "legal": 17,
+        "paired": 16,
+        "gained": [],
+        "lost": [],
+        "height_mm": 0.0,
+        "missing": 0,
+        "shoulder_rad": 0.0,
+        "forecast_mae": null
+      },
+      "immediate": {
+        "legal": 19,
+        "paired": 13,
+        "gained": [],
+        "lost": [
+          10,
+          12,
+          15
+        ],
+        "height_mm": 7.254087208707016,
+        "missing": 0,
+        "shoulder_rad": -0.0005120601124053437,
+        "forecast_mae": 0.03239884266406915
+      },
+      "carry": {
+        "legal": 19,
+        "paired": 13,
+        "gained": [],
+        "lost": [
+          10,
+          12,
+          15
+        ],
+        "height_mm": 8.20411439363622,
+        "missing": 0,
+        "shoulder_rad": 0.013423183414073225,
+        "forecast_mae": 0.040408954985873276
+      },
+      "frozen": {
+        "legal": 19,
+        "paired": 13,
+        "gained": [],
+        "lost": [
+          10,
+          12,
+          15
+        ],
+        "height_mm": 8.20411439363622,
+        "missing": 0,
+        "shoulder_rad": 0.013423183414073225,
+        "forecast_mae": 0.040408954985873276
+      },
+      "reset": {
+        "legal": 19,
+        "paired": 13,
+        "gained": [],
+        "lost": [
+          10,
+          12,
+          15
+        ],
+        "height_mm": 8.20411439363622,
+        "missing": 0,
+        "shoulder_rad": 0.013423183414073225,
+        "forecast_mae": 0.040408954985873276
+      },
+      "wins": {
+        "legal": 19,
+        "paired": 13,
+        "gained": [],
+        "lost": [
+          10,
+          12,
+          15
+        ],
+        "height_mm": 8.101466825209291,
+        "missing": 0,
+        "shoulder_rad": 0.013223940585322058,
+        "forecast_mae": 0.03955978866338655
+      },
+      "faults": {
+        "legal": 19,
+        "paired": 13,
+        "gained": [],
+        "lost": [
+          10,
+          12,
+          15
+        ],
+        "height_mm": 8.587970418836077,
+        "missing": 0,
+        "shoulder_rad": 0.012172322951530257,
+        "forecast_mae": 0.0390553387640682
+      },
+      "additional": []
+    },
+    "before": {
+      "ordinary": {
+        "legal": 17,
+        "paired": 16,
+        "gained": [],
+        "lost": [],
+        "height_mm": 0.0,
+        "missing": 0,
+        "shoulder_rad": 0.0,
+        "forecast_mae": null
+      },
+      "immediate": {
+        "legal": 19,
+        "paired": 13,
+        "gained": [],
+        "lost": [
+          10,
+          12,
+          15
+        ],
+        "height_mm": 7.254087208707016,
+        "missing": 0,
+        "shoulder_rad": -0.0005120601124053437,
+        "forecast_mae": 0.03239884266406915
+      },
+      "carry": {
+        "legal": 19,
+        "paired": 12,
+        "gained": [],
+        "lost": [
+          10,
+          12,
+          15,
+          22
+        ],
+        "height_mm": 8.238719311608467,
+        "missing": 0,
+        "shoulder_rad": 0.013223940585322058,
+        "forecast_mae": 0.027914991373867645
+      },
+      "frozen": {
+        "legal": 19,
+        "paired": 12,
+        "gained": [],
+        "lost": [
+          10,
+          12,
+          15,
+          22
+        ],
+        "height_mm": 8.238719311608467,
+        "missing": 0,
+        "shoulder_rad": 0.013223940585322058,
+        "forecast_mae": 0.027914991373867645
+      },
+      "reset": {
+        "legal": 19,
+        "paired": 13,
+        "gained": [],
+        "lost": [
+          10,
+          12,
+          15
+        ],
+        "height_mm": 7.254087208707016,
+        "missing": 0,
+        "shoulder_rad": -0.0005120601124053437,
+        "forecast_mae": 0.03239884266406915
+      },
+      "wins": {
+        "legal": 18,
+        "paired": 13,
+        "gained": [],
+        "lost": [
+          10,
+          12,
+          15
+        ],
+        "height_mm": 10.086799611612296,
+        "missing": 0,
+        "shoulder_rad": 0.02149725734911856,
+        "forecast_mae": 0.03222303153478965
+      },
+      "faults": {
+        "legal": 19,
+        "paired": 13,
+        "gained": [],
+        "lost": [
+          10,
+          12,
+          15
+        ],
+        "height_mm": 8.587970418836077,
+        "missing": 0,
+        "shoulder_rad": 0.025414057778725185,
+        "forecast_mae": 0.03504801003722309
+      },
+      "additional": []
+    },
+    "test": {
+      "ordinary": {
+        "legal": 21,
+        "paired": 19,
+        "gained": [],
+        "lost": [],
+        "height_mm": 0.0,
+        "missing": 1,
+        "shoulder_rad": 0.0,
+        "forecast_mae": null
+      },
+      "immediate": {
+        "legal": 17,
+        "paired": 17,
+        "gained": [
+          52,
+          56
+        ],
+        "lost": [
+          30,
+          36,
+          39,
+          44
+        ],
+        "height_mm": 6.548020924234899,
+        "missing": 1,
+        "shoulder_rad": 0.0209926905358232,
+        "forecast_mae": 0.02467368499258036
+      },
+      "carry": {
+        "legal": 17,
+        "paired": 17,
+        "gained": [
+          52,
+          56
+        ],
+        "lost": [
+          30,
+          36,
+          39,
+          44
+        ],
+        "height_mm": 6.548020924234899,
+        "missing": 1,
+        "shoulder_rad": 0.022754789652154495,
+        "forecast_mae": 0.033579487279852764
+      },
+      "frozen": {
+        "legal": 17,
+        "paired": 17,
+        "gained": [
+          52,
+          56
+        ],
+        "lost": [
+          30,
+          36,
+          39,
+          44
+        ],
+        "height_mm": 6.548020924234899,
+        "missing": 1,
+        "shoulder_rad": 0.02336622078042172,
+        "forecast_mae": 0.03930363669362738
+      },
+      "reset": {
+        "legal": 17,
+        "paired": 17,
+        "gained": [
+          52,
+          56
+        ],
+        "lost": [
+          30,
+          36,
+          39,
+          44
+        ],
+        "height_mm": 6.548020924234899,
+        "missing": 1,
+        "shoulder_rad": 0.021891747674620432,
+        "forecast_mae": 0.029075878574614578
+      },
+      "wins": {
+        "legal": 17,
+        "paired": 17,
+        "gained": [
+          52,
+          56
+        ],
+        "lost": [
+          30,
+          36,
+          39,
+          44
+        ],
+        "height_mm": 6.548020924234899,
+        "missing": 1,
+        "shoulder_rad": 0.022754789652154495,
+        "forecast_mae": 0.03686005882461949
+      },
+      "faults": {
+        "legal": 17,
+        "paired": 17,
+        "gained": [
+          52,
+          56
+        ],
+        "lost": [
+          30,
+          36,
+          39,
+          44
+        ],
+        "height_mm": 7.103337239399821,
+        "missing": 1,
+        "shoulder_rad": 0.022175996161988065,
+        "forecast_mae": 0.032242982062950426
+      },
+      "additional": [
+        52,
+        56
+      ]
+    },
+    "after": {
+      "ordinary": {
+        "legal": 17,
+        "paired": 16,
+        "gained": [],
+        "lost": [],
+        "height_mm": 0.0,
+        "missing": 0,
+        "shoulder_rad": 0.0,
+        "forecast_mae": null
+      },
+      "immediate": {
+        "legal": 19,
+        "paired": 13,
+        "gained": [],
+        "lost": [
+          10,
+          12,
+          15
+        ],
+        "height_mm": 7.254087208707016,
+        "missing": 0,
+        "shoulder_rad": -0.0005120601124053437,
+        "forecast_mae": 0.03239884266406915
+      },
+      "carry": {
+        "legal": 19,
+        "paired": 12,
+        "gained": [],
+        "lost": [
+          10,
+          12,
+          15,
+          22
+        ],
+        "height_mm": 8.045618191032444,
+        "missing": 0,
+        "shoulder_rad": 0.0062947293111415,
+        "forecast_mae": 0.032674486009829806
+      },
+      "frozen": {
+        "legal": 19,
+        "paired": 12,
+        "gained": [],
+        "lost": [
+          10,
+          12,
+          15,
+          22
+        ],
+        "height_mm": 8.238719311608467,
+        "missing": 0,
+        "shoulder_rad": 0.013223940585322058,
+        "forecast_mae": 0.027914991373867645
+      },
+      "reset": {
+        "legal": 19,
+        "paired": 13,
+        "gained": [],
+        "lost": [
+          10,
+          12,
+          15
+        ],
+        "height_mm": 7.254087208707016,
+        "missing": 0,
+        "shoulder_rad": 0.00428718292992869,
+        "forecast_mae": 0.04054556925105215
+      },
+      "wins": {
+        "legal": 18,
+        "paired": 13,
+        "gained": [],
+        "lost": [
+          10,
+          12,
+          15
+        ],
+        "height_mm": 8.431679352650878,
+        "missing": 0,
+        "shoulder_rad": 0.013223940585322058,
+        "forecast_mae": 0.030513286258902414
+      },
+      "faults": {
+        "legal": 19,
+        "paired": 13,
+        "gained": [],
+        "lost": [
+          10,
+          12,
+          15
+        ],
+        "height_mm": 7.378780550407971,
+        "missing": 0,
+        "shoulder_rad": 0.006821700979965151,
+        "forecast_mae": 0.03928729144207073
+      },
+      "additional": []
+    },
+    "first5": {
+      "ordinary": {
+        "legal": 2,
+        "paired": 1,
+        "gained": [],
+        "lost": [],
+        "height_mm": 0.0,
+        "missing": 0,
+        "shoulder_rad": 0.0,
+        "forecast_mae": null
+      },
+      "immediate": {
+        "legal": 1,
+        "paired": 1,
+        "gained": [],
+        "lost": [],
+        "height_mm": 1.8396398689708438,
+        "missing": 0,
+        "shoulder_rad": 0.013414680667588108,
+        "forecast_mae": 0.01837412171531567
+      },
+      "carry": {
+        "legal": 1,
+        "paired": 1,
+        "gained": [],
+        "lost": [],
+        "height_mm": 2.1944835031981746,
+        "missing": 0,
+        "shoulder_rad": 0.023325471213247795,
+        "forecast_mae": 0.037385025024016645
+      },
+      "frozen": {
+        "legal": 1,
+        "paired": 1,
+        "gained": [],
+        "lost": [],
+        "height_mm": 1.9773764132071658,
+        "missing": 0,
+        "shoulder_rad": 0.02801933578881788,
+        "forecast_mae": 0.037533473813409796
+      },
+      "reset": {
+        "legal": 1,
+        "paired": 1,
+        "gained": [],
+        "lost": [],
+        "height_mm": 1.946442964028794,
+        "missing": 0,
+        "shoulder_rad": 0.013414680667588108,
+        "forecast_mae": 0.03724032080883455
+      },
+      "wins": {
+        "legal": 1,
+        "paired": 1,
+        "gained": [],
+        "lost": [],
+        "height_mm": 1.9478967542272407,
+        "missing": 0,
+        "shoulder_rad": 0.03748579570724919,
+        "forecast_mae": 0.038571447574249004
+      },
+      "faults": {
+        "legal": 1,
+        "paired": 1,
+        "gained": [],
+        "lost": [],
+        "height_mm": 2.2451662139699735,
+        "missing": 0,
+        "shoulder_rad": 0.022112554813698226,
+        "forecast_mae": 0.041106111373318564
+      },
+      "additional": []
+    },
+    "high": {
+      "ordinary": {
+        "legal": 4,
+        "paired": 4,
+        "gained": [],
+        "lost": [],
+        "height_mm": 0.0,
+        "missing": 0,
+        "shoulder_rad": 0.0,
+        "forecast_mae": null
+      },
+      "immediate": {
+        "legal": 4,
+        "paired": 4,
+        "gained": [
+          52
+        ],
+        "lost": [
+          36
+        ],
+        "height_mm": 19.21397478039799,
+        "missing": 0,
+        "shoulder_rad": 0.11683873338267137,
+        "forecast_mae": 0.04722449744831686
+      },
+      "carry": {
+        "legal": 4,
+        "paired": 4,
+        "gained": [
+          52
+        ],
+        "lost": [
+          36
+        ],
+        "height_mm": 19.21397478039799,
+        "missing": 0,
+        "shoulder_rad": 0.11683873338267137,
+        "forecast_mae": 0.04764268581372069
+      },
+      "frozen": {
+        "legal": 4,
+        "paired": 4,
+        "gained": [
+          52
+        ],
+        "lost": [
+          36
+        ],
+        "height_mm": 19.21397478039799,
+        "missing": 0,
+        "shoulder_rad": 0.11683873338267137,
+        "forecast_mae": 0.04949570317572441
+      },
+      "reset": {
+        "legal": 4,
+        "paired": 4,
+        "gained": [
+          52
+        ],
+        "lost": [
+          36
+        ],
+        "height_mm": 19.21397478039799,
+        "missing": 0,
+        "shoulder_rad": 0.11683873338267137,
+        "forecast_mae": 0.05094746634255576
+      },
+      "wins": {
+        "legal": 4,
+        "paired": 4,
+        "gained": [
+          52
+        ],
+        "lost": [
+          36
+        ],
+        "height_mm": 19.21397478039799,
+        "missing": 0,
+        "shoulder_rad": 0.11683873338267137,
+        "forecast_mae": 0.05529513079625555
+      },
+      "faults": {
+        "legal": 4,
+        "paired": 4,
+        "gained": [
+          52
+        ],
+        "lost": [
+          36
+        ],
+        "height_mm": 19.21397478039799,
+        "missing": 0,
+        "shoulder_rad": 0.11683873338267137,
+        "forecast_mae": 0.044967159298025486
+      },
+      "additional": [
+        52
+      ]
+    },
+    "low": {
+      "ordinary": {
+        "legal": 17,
+        "paired": 15,
+        "gained": [],
+        "lost": [],
+        "height_mm": 0.0,
+        "missing": 1,
+        "shoulder_rad": 0.0,
+        "forecast_mae": null
+      },
+      "immediate": {
+        "legal": 13,
+        "paired": 13,
+        "gained": [
+          56
+        ],
+        "lost": [
+          30,
+          39,
+          44
+        ],
+        "height_mm": 3.1146220624247434,
+        "missing": 1,
+        "shoulder_rad": -0.0012648090545491764,
+        "forecast_mae": 0.006633035027991152
+      },
+      "carry": {
+        "legal": 13,
+        "paired": 13,
+        "gained": [
+          56
+        ],
+        "lost": [
+          30,
+          39,
+          44
+        ],
+        "height_mm": 3.185701700289867,
+        "missing": 1,
+        "shoulder_rad": 0.010250219300110164,
+        "forecast_mae": 0.02232892845275842
+      },
+      "frozen": {
+        "legal": 13,
+        "paired": 13,
+        "gained": [
+          56
+        ],
+        "lost": [
+          30,
+          39,
+          44
+        ],
+        "height_mm": 4.334886280939809,
+        "missing": 1,
+        "shoulder_rad": 0.012302163917605635,
+        "forecast_mae": 0.03114998350794975
+      },
+      "reset": {
+        "legal": 13,
+        "paired": 13,
+        "gained": [
+          56
+        ],
+        "lost": [
+          30,
+          39,
+          44
+        ],
+        "height_mm": 3.1146220624254095,
+        "missing": 1,
+        "shoulder_rad": 0.0011387297005006625,
+        "forecast_mae": 0.011578608360261634
+      },
+      "wins": {
+        "legal": 13,
+        "paired": 13,
+        "gained": [
+          56
+        ],
+        "lost": [
+          30,
+          39,
+          44
+        ],
+        "height_mm": 3.5143409353037836,
+        "missing": 1,
+        "shoulder_rad": 0.001935303013120171,
+        "forecast_mae": 0.022112001247310643
+      },
+      "faults": {
+        "legal": 13,
+        "paired": 13,
+        "gained": [
+          56
+        ],
+        "lost": [
+          30,
+          39,
+          44
+        ],
+        "height_mm": 3.1146220624247434,
+        "missing": 1,
+        "shoulder_rad": 0.00212128695442082,
+        "forecast_mae": 0.022063640274890384
+      },
+      "additional": [
+        56
+      ]
+    }
+  },
+  "gaps": {
+    "immediate": {
+      "net": 0,
+      "remove": 3818,
+      "remaining": 0
+    },
+    "reset": {
+      "net": 0,
+      "remove": 3818,
+      "remaining": 0
+    },
+    "frozen": {
+      "net": 0,
+      "remove": 3818,
+      "remaining": 0
+    },
+    "wins": {
+      "net": 0,
+      "remove": 3818,
+      "remaining": 0
+    },
+    "faults": {
+      "net": 0,
+      "remove": 3818,
+      "remaining": 0
+    }
+  },
+  "available": false,
+  "advance": false,
+  "cpu": 36.43863709,
+  "script": "08380753cd7658ac00b375bb2ab98c8fc22fd8d681943458e736e2dc21de6681",
+  "trials": 2582
+}
