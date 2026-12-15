@@ -38,17 +38,17 @@ def inputs(files):
     assert all(next(it,None) is None for it in histories)
 
 
-def run(slot):
+def run(slot,root=ROOT,loader=inputs,counts=(15,13),extra=()):
     sys.setrecursionlimit(5000)
     from scripts.experimental import tt2310_rapid_practice as t,tt1432_long_cut as long,tt1065_rotary_transfer as bodymap
     start = process_time()
-    files = {ROOT/'PROTOCOL.md',Path(__file__),motor.BANK,bodymap.MODEL,Path('scripts/experimental/tt29_rally_rollout.cpp')}
+    files = {*extra,root/'PROTOCOL.md',Path(__file__),motor.BANK,bodymap.MODEL,Path('scripts/experimental/tt29_rally_rollout.cpp')}
     files.update(Path(m.__file__) for m in (agent,agent.tool,prior,source,source.job,half_table,access,blade_rotation,
                    live,policy,policy.control,policy.prior,native,native.old,native.source,motor,motor.prior,motor.cam,
                    motor.path,live.capture,live.cap,native.trial,native.trial.stand,t,t.A,long,native.advance,native.advance.a,bodymap))
     _,train,_ = source.load(files)
-    data = list(inputs(files))
-    assert len({r['launch'] for _,_,r,_,_ in data})==len(data)==28
+    data = list(loader(files))
+    assert len({r['launch'] for _,_,r,_,_ in data})==len(data)==sum(counts)
     assert not set(train['launch'])&{r['launch'] for _,_,r,_,_ in data}
     practice = agent.tool.Practice(train['forecast'],train['award'])
     core = sorted(os.sched_getaffinity(0))[slot]
@@ -57,7 +57,7 @@ def run(slot):
     rows = []
     with t.L.P.S.C.NEAR.local.partner.enabled([]),t.L.P.T.course(a):
         for mode in ('regular','muted'):
-            for panel in range(2):
+            for panel in range(len(counts)):
                 players = {k:agent.Player(base,arm,practice,k) for k in agent.ROLES}
                 for group,s,r,original,tracks in data:
                     if group!=panel:
@@ -97,7 +97,7 @@ def run(slot):
                 print(slot,mode,panel,len(rows),round(process_time()-start,1),flush=True)
     a.close()
     stock.close()
-    _write(ROOT/f'slot-{slot}.json',dict(rows=rows,cpu=process_time()-start,settings=settings,roles=agent.ROLES,
+    _write(root/f'slot-{slot}.json',dict(rows=rows,cpu=process_time()-start,settings=settings,roles=agent.ROLES,
            pins={str(f.resolve().relative_to(Path.cwd())):digest(f) for f in files}))
 
 

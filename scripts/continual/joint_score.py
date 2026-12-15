@@ -22,13 +22,13 @@ def summarize(sessions):
     return out
 
 
-def report():
+def report(root=ROOT,counts=(15,13)):
     files = {Path(__file__),Path(job.__file__),Path(agent.__file__)}
     rows = {}
     cpu,branches = 0.,0
     margins = []
     for slot in range(3):
-        path = ROOT/f'slot-{slot}.json'
+        path = root/f'slot-{slot}.json'
         files.add(path)
         d = _read(path)
         assert all(digest(k)==v for k,v in d['pins'].items())
@@ -39,9 +39,9 @@ def report():
                 margins.append(r['margin'])
             branches += r['branches']
             rows.setdefault((slot,r['mode'],r['panel']),[]).append(r)
-    assert len(rows)==12 and min(margins)>0
+    assert len(rows)==6*len(counts) and min(margins)>0
     for (slot,mode,panel),session in rows.items():
-        assert len(session)==len(set(v['launch'] for v in session))==[15,13][panel]
+        assert len(session)==len(set(v['launch'] for v in session))==counts[panel]
         assert [r['launch'] for r in session]==[r['launch'] for r in rows[0,'regular',panel]]
         assert all(r['measured'] for r in session)
         for i,role in enumerate(agent.ROLES):
@@ -53,13 +53,13 @@ def report():
     scores = {}
     for name,mode,slots in [('neutral','regular',[0]),('table','muted',[0]),
                             ('mount','regular',[1,2]),('both','muted',[1,2])]:
-        panels = [[rows[s,mode,p] for s in slots] for p in (0,1)]
-        scores[name] = [summarize(v) for v in panels+[panels[0]+panels[1]]]
+        panels = [[rows[s,mode,p] for s in slots] for p in range(len(counts))]
+        scores[name] = [summarize(v) for v in panels+[sum(panels,[])]]
     both = scores['both']
-    gain = all(x['full']['legal']>max(x[k]['legal'] for k in ('reset','surface','tool')) for x in both[:2])
-    keep = all(x['full']['legal']>=x['reset']['legal']-1 for x in scores['neutral'][:2])
-    margin = min(both[2][k]['margin'] for k in ('surface','tool'))
-    feedback = all(x['full']['legal']>max(x[k]['legal'] for k in ('wins','faults')) for x in both[:2])
+    gain = all(x['full']['legal']>max(x[k]['legal'] for k in ('reset','surface','tool')) for x in both[:-1])
+    keep = all(x['full']['legal']>=x['reset']['legal']-1 for x in scores['neutral'][:-1])
+    margin = min(both[-1][k]['margin'] for k in ('surface','tool'))
+    feedback = all(x['full']['legal']>max(x[k]['legal'] for k in ('wins','faults')) for x in both[:-1])
     return dict(scores=scores,gain=gain,keep=keep,margin=margin,feedback=feedback,passed=gain and keep and margin>0,
                 earliest=min(margins),cpu=cpu,branches=branches,
                 pins={str(f.resolve().relative_to(Path.cwd())):digest(f) for f in files})
