@@ -1,0 +1,5 @@
+# CL111 · Are the seven immediate faults specific to the changed grip?
+
+Keep CL110's roster, TT2260 rival, stand, direct motor on all strokes and ordinary recovery. Return to the original 92 mm handle at zero twist using the acquired motor with no wrist adjustment. Compare the 16 complete native games with CL110 ordinary. Recheck commands, credit and incoming first offers. Do not require equal later replies once the arm movements differ. If at least three net opening faults disappear, run a second control with a 98 mm handle at zero twist to distinguish length from the remaining combined effect of rotation and learned wrist adjustment. Otherwise investigate the opening stroke itself. Keep every case. Attribute no continual improvement to a fixed controller.
+
+This is a retrospective stress diagnosis on the same launches. The hardware has not been measured. Never count these starts as fresh qualification. Compare against the historical twelve CL048 openings separately as context only. Preserve both physical scores and sensor differences.
