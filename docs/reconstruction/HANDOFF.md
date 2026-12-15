@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Online replication](../../artifacts/cl233_correction_transfer/README.md) · [Whole-stroke correction](../../artifacts/cl232_path_correction/README.md) · [Learning motion errors](../../artifacts/cl231_path_response/README.md) · [Next investigation](2026-12-15-continual.md#learning-the-response-to-a-stroke)
+[Forward strikes](../../artifacts/cl237_intercept_depth/README.md) · [Drive replication](../../artifacts/cl236_drive_transfer/README.md) · [Within-stroke learning](../../artifacts/cl235_drive_observer/README.md) · [Physical changes](../../artifacts/cl234_drive_switch/README.md) · [Next investigation](2026-12-15-continual.md#drive-changes-and-forward-strikes)
+
+[Online replication](../../artifacts/cl233_correction_transfer/README.md) · [Whole-stroke correction](../../artifacts/cl232_path_correction/README.md) · [Learning motion errors](../../artifacts/cl231_path_response/README.md)
 
 [Delayed feedback](../../artifacts/cl230_delayed_credit/README.md) · [Changing the previous return](../../artifacts/cl229_previous_ball/README.md) · [Initial body state](../../artifacts/cl228_body_start/README.md)
 
