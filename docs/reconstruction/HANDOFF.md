@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Loaded shoulder](../../artifacts/cl184_early_faces/README.md) · [Fresh camera roster](../../artifacts/cl183_fresh_jaws/README.md) · [Next investigation](2026-12-15-continual.md#continuous-jaw-calibration-and-the-loaded-arm)
+[Shoulder recovery](../../artifacts/cl187_shoulder_recovery/README.md) · [Ranking strikes](../../artifacts/cl186_ranked_faces/README.md) · [Predicting joint travel](../../artifacts/cl185_loaded_travel/README.md) · [Next investigation](2026-12-15-continual.md#predicting-travel-under-load)
+
+[Loaded shoulder](../../artifacts/cl184_early_faces/README.md) · [Fresh camera roster](../../artifacts/cl183_fresh_jaws/README.md)
 
 [Table choices](../../artifacts/cl182_jaw_games/README.md) · [Gripper edges](../../artifacts/cl181_jaw_transfer/README.md)
 
