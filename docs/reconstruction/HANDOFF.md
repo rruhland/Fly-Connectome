@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Later shots](../../artifacts/cl227_successors/README.md) · [What past games taught](../../artifacts/cl226_arrival_writes/README.md) · [Complete games](../../artifacts/cl225_path_games/README.md) · [Next investigation](2026-12-15-continual.md#the-first-reply-and-the-rest-of-the-rally)
+[Delayed feedback](../../artifacts/cl230_delayed_credit/README.md) · [Changing the previous return](../../artifacts/cl229_previous_ball/README.md) · [Initial body state](../../artifacts/cl228_body_start/README.md) · [Next investigation](2026-12-15-continual.md#changing-the-previous-stroke)
+
+[Later shots](../../artifacts/cl227_successors/README.md) · [What past games taught](../../artifacts/cl226_arrival_writes/README.md) · [Complete games](../../artifacts/cl225_path_games/README.md)
 
 [Camera transfer](../../artifacts/cl224_position_stream/README.md) · [Early timing](../../artifacts/cl223_arrival_clock/README.md) · [Conditioned paths](../../artifacts/cl222_path_condition/README.md)
 
