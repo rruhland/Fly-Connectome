@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[White-ball video](../../artifacts/cl267_color_drop/white-ball.mp4) · [Transfer with a camera gap](../../artifacts/cl267_color_drop/README.md) · [Color benchmark](../../artifacts/cl266_ball_color/README.md) · [Next investigation](2026-12-15-continual.md#white-ball-and-interrupted-tracking)
+[Practice on complete misses](../../artifacts/cl271_miss_practice/README.md) · [Joint stops](../../artifacts/cl270_bound_recall/README.md) · [Drive choice](../../artifacts/cl269_reach_memory/README.md) · [Stroke feedback](../../artifacts/cl268_stroke_feedback/README.md) · [Next investigation](2026-12-15-continual.md#what-feedback-can-change-the-next-movement)
+
+[White-ball video](../../artifacts/cl267_color_drop/white-ball.mp4) · [Transfer with a camera gap](../../artifacts/cl267_color_drop/README.md) · [Color benchmark](../../artifacts/cl266_ball_color/README.md)
 
 [Depth goals](../../artifacts/cl265_depth_transfer/README.md) · [Surface switches](../../artifacts/cl264_surface_switch/README.md) · [Independent replication](../../artifacts/cl263_surface_repeat/README.md) · [Surface learning](../../artifacts/cl262_surface_memory/README.md) · [Changing departure](../../artifacts/cl261_range_control/README.md)
 
