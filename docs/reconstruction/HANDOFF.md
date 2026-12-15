@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Wrist image recall](../../artifacts/cl061_visual_recall/README.md) · [Score memory](../../artifacts/cl060_equipment_memory/README.md) · [Blade rotation](../../artifacts/cl059_blade_rotation/README.md) · [Early drive](../../artifacts/cl058_early_drive/README.md) · [Next investigation](2026-12-15-continual.md#earlier-drives-and-attachment-changes)
+[Continuous lateral drive](../../artifacts/cl064_live_wing/README.md) · [Movement distillation](../../artifacts/cl063_wing_drive/README.md) · [Unseen tools](../../artifacts/cl062_unseen_tool/README.md) · [Next investigation](2026-12-15-continual.md#new-tools-and-movement-coverage-in-games)
+
+[Wrist image recall](../../artifacts/cl061_visual_recall/README.md) · [Score memory](../../artifacts/cl060_equipment_memory/README.md) · [Blade rotation](../../artifacts/cl059_blade_rotation/README.md) · [Early drive](../../artifacts/cl058_early_drive/README.md) · [Attachment decisions](2026-12-15-continual.md#earlier-drives-and-attachment-changes)
 
 [Whole-stroke practice](../../artifacts/cl057_motion_response/README.md) · [Miss feedback](../../artifacts/cl056_pass_feedback/README.md) · [Stereo registration](../../artifacts/cl055_stereo_body/README.md) · [Visual feedback decisions](2026-12-15-continual.md#visual-registration-and-whole-stroke-feedback)
 
