@@ -2,7 +2,11 @@
 
 ## Active research · 15 December 2026
 
-[Fresh high-stroke games](../../artifacts/cl152_arc_games/README.md) · [Cue and shot variation](../../artifacts/cl153_credit_cue/README.md) · [Next investigation](2026-12-15-continual.md#moving-through-high-replies)
+[Paired practice](../../artifacts/cl158_paired_practice/README.md) · [Lateral relocation](../../artifacts/cl157_lateral_mount/README.md) · [Next investigation](2026-12-15-continual.md#learning-which-preparation-and-strike-to-use)
+
+[Separate panels](../../artifacts/cl156_unseen_choices/README.md) · [Early choice memory](../../artifacts/cl155_cue_memory/README.md) · [Movement combinations](../../artifacts/cl154_stroke_choices/README.md)
+
+[Fresh high-stroke games](../../artifacts/cl152_arc_games/README.md) · [Cue and shot variation](../../artifacts/cl153_credit_cue/README.md)
 
 [Refreshed arc](../../artifacts/cl151_arc_family/README.md) · [Prepared upright stroke](../../artifacts/cl150_upright/README.md) · [Drive feasibility](../../artifacts/cl149_drive_budget/README.md)
 

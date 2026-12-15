@@ -18,7 +18,7 @@ Learn a local score for each combination and for the existing CL151 decision rul
 | Forced exploration online | 34 | 24 | 19 | 15 |
 | Forced exploration cold | 28 | 18 | 16 | 13 |
 
-Online gained seven and lost two vs CL151 in A, gained five and lost none in B. First five were 1 and 3 vs 1 and 2. With matched forced choices every eight inputs the practiced learner still outperformed cold. Both feedback ablations tied online on nominal totals. Skipping each write changed **zero next choices across 101 probes**. Retesting prior practice after transfer fell 24 → 23 and 44 → 43. There is evidence for a useful learned initial choice and no convincing incremental benefit. These are known development arrivals with reciprocal reuse and fixed optical histories. The exercise took .30 CPU seconds including integrity checks. Check generalization on separate launches before live integration.
+Online gained seven and lost two vs CL151 in A, gained five and lost none in B. First five were 1 and 3 vs 1 and 2. With matched forced choices every eight inputs the practiced learner still outperformed cold. Both feedback ablations tied online on nominal totals. Skipping each write changed **zero next choices across 101 probes**. Retesting prior practice after transfer fell 24 → 23 and 44 → 43. There is evidence for a useful learned initial choice and no convincing incremental benefit. These are known development arrivals with reciprocal reuse and fixed optical histories. The exercise took .28 CPU seconds including integrity checks. Check generalization on separate launches before live integration.
 
 ```sh
 export PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
