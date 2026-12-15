@@ -1,0 +1,5 @@
+# CL190 · Test folded solutions from ordinary recovery
+
+Test CL189's five hard arrivals with projected returns and positive control 17 at the historical native cut. Count 7 and 55 as unsolved on the original seven. Use exactly the CL189 full blade, interior court, positive speed pool. Each of these six cases has such options. Keep CL186 static, capped and CL185 learned rankings with the same twelve-pose budget, bins, clearance, movement and timing choices. Match the original approach trace, include nominal and both ±1 mm launch-height checks for any nominal success, then all nine offsets if the endpoints pass. Compare successful cases per ranking, contact, estimated arrival and stability. These are offline practice options only.
+
+Continue this movement family only for at least two hard cases with legal returns at all nine heights. Treat a lack of control success as a limitation on interpreting any negative result. Do not keep widening filters. If contact is common yet legal awards rare, check the realized departures once and shift to learning from measured movement effects or body placement.
