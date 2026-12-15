@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Delayed feedback](../../artifacts/cl230_delayed_credit/README.md) · [Changing the previous return](../../artifacts/cl229_previous_ball/README.md) · [Initial body state](../../artifacts/cl228_body_start/README.md) · [Next investigation](2026-12-15-continual.md#changing-the-previous-stroke)
+[Online replication](../../artifacts/cl233_correction_transfer/README.md) · [Whole-stroke correction](../../artifacts/cl232_path_correction/README.md) · [Learning motion errors](../../artifacts/cl231_path_response/README.md) · [Next investigation](2026-12-15-continual.md#learning-the-response-to-a-stroke)
+
+[Delayed feedback](../../artifacts/cl230_delayed_credit/README.md) · [Changing the previous return](../../artifacts/cl229_previous_ball/README.md) · [Initial body state](../../artifacts/cl228_body_start/README.md)
 
 [Later shots](../../artifacts/cl227_successors/README.md) · [What past games taught](../../artifacts/cl226_arrival_writes/README.md) · [Complete games](../../artifacts/cl225_path_games/README.md)
 
