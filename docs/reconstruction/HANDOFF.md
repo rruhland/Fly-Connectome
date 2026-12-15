@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Exchanging stroke components](../../artifacts/cl078_drive_parts/README.md) · [Cross-game recall](../../artifacts/cl077_cross_drive/README.md) · [Earlier options](../../artifacts/cl076_earned_access/README.md) · [Games after a drop](../../artifacts/cl075_live_roll/README.md) · [Next investigation](2026-12-15-continual.md#complete-games-after-a-drop-and-what-to-reuse-from-a-stroke)
+[Contact stability](../../artifacts/cl082_contact_band/README.md) · [Online pose feedback](../../artifacts/cl081_pose_feedback/README.md) · [Two-joint steering](../../artifacts/cl080_steering/README.md) · [Optical blade targets](../../artifacts/cl079_face_map/README.md) · [Next investigation](2026-12-15-continual.md#camera-to-blade-pose-and-stability-across-small-changes)
+
+[Exchanging stroke components](../../artifacts/cl078_drive_parts/README.md) · [Cross-game recall](../../artifacts/cl077_cross_drive/README.md) · [Earlier options](../../artifacts/cl076_earned_access/README.md) · [Games after a drop](../../artifacts/cl075_live_roll/README.md) · [Stroke decisions](2026-12-15-continual.md#complete-games-after-a-drop-and-what-to-reuse-from-a-stroke)
 
 [Back to table play](../../artifacts/cl074_return_roll/README.md) · [First-impact estimate](../../artifacts/cl073_impulse_roll/README.md) · [New first drops](../../artifacts/cl072_unseen_drop/README.md) · [Scaling the action](../../artifacts/cl071_roll_scale/README.md) · [Drop decisions](2026-12-15-continual.md#unseen-tools-and-learning-from-a-failed-drop)
 
