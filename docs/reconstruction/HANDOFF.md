@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Contact stability](../../artifacts/cl082_contact_band/README.md) · [Online pose feedback](../../artifacts/cl081_pose_feedback/README.md) · [Two-joint steering](../../artifacts/cl080_steering/README.md) · [Optical blade targets](../../artifacts/cl079_face_map/README.md) · [Next investigation](2026-12-15-continual.md#camera-to-blade-pose-and-stability-across-small-changes)
+[First drop from table feedback](../../artifacts/cl086_table_drop/README.md) · [Video](../../artifacts/cl086_table_drop/transfer.mp4) · [Estimating twist at the table](../../artifacts/cl085_table_impulse/README.md) · [Optical contact](../../artifacts/cl084_face_entry/README.md) · [Practice margin](../../artifacts/cl083_margin/README.md) · [Next investigation](2026-12-15-continual.md#from-a-table-impact-to-a-wrist-only-first-drop)
+
+[Contact stability](../../artifacts/cl082_contact_band/README.md) · [Online pose feedback](../../artifacts/cl081_pose_feedback/README.md) · [Two-joint steering](../../artifacts/cl080_steering/README.md) · [Optical blade targets](../../artifacts/cl079_face_map/README.md) · [Posture decisions](2026-12-15-continual.md#camera-to-blade-pose-and-stability-across-small-changes)
 
 [Exchanging stroke components](../../artifacts/cl078_drive_parts/README.md) · [Cross-game recall](../../artifacts/cl077_cross_drive/README.md) · [Earlier options](../../artifacts/cl076_earned_access/README.md) · [Games after a drop](../../artifacts/cl075_live_roll/README.md) · [Stroke decisions](2026-12-15-continual.md#complete-games-after-a-drop-and-what-to-reuse-from-a-stroke)
 
