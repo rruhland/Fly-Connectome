@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Blade feedback controls](../../artifacts/cl097_blade_credit/README.md) · [Predict the ordinary stroke](../../artifacts/cl096_blade_prediction/README.md) · [Vertical gap](../../artifacts/cl095_vertical_gap/README.md) · [Next investigation](2026-12-15-continual.md#forecast-accuracy-and-selection-of-a-high-stroke)
+[Grip feedback](../../artifacts/cl102_grip_credit/README.md) · [Fresh camera and grip changes](../../artifacts/cl101_grip_recall/README.md) · [Handle angle](../../artifacts/cl100_handle/README.md) · [Lens displacement](../../artifacts/cl099_view_offset/README.md) · [Whole-game blade test](../../artifacts/cl098_live_blade/README.md) · [Next investigation](2026-12-15-continual.md#whole-games-and-the-value-of-grip-memory)
+
+[Blade feedback controls](../../artifacts/cl097_blade_credit/README.md) · [Predict the ordinary stroke](../../artifacts/cl096_blade_prediction/README.md) · [Vertical gap](../../artifacts/cl095_vertical_gap/README.md) · [Forecast decisions](2026-12-15-continual.md#forecast-accuracy-and-selection-of-a-high-stroke)
 
 [Fixed lower support](../../artifacts/cl094_lower_base/README.md) · [Low face access](../../artifacts/cl093_low_face/README.md) · [Local updates](../../artifacts/cl092_local_write/README.md) · [Reach and feedback](2026-12-15-continual.md#local-feedback-and-the-low-edge-of-reach)
 
