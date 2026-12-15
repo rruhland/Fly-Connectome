@@ -1,0 +1,5 @@
+# CL114 · Align the forecast with the demonstration
+
+The CL063 key mirrors the flight to nonnegative x. Its paired command mirrors pan and roll to aim at negative x. CL079 adds a regularized fitted residual to the positive x projection. On its 61 practice demonstrations the median pose x minus projected x was −554 mm. Adding them gave −5 mm. The linear model can recover part of that reflection from its inputs. Change only the sign of projected x, including lateral travel, during fitting and prediction. Do not change the keys, selected demonstration, velocity, clock, face, body, limits or compensation. Check the lateral error on practice with one launch out as in CL079.
+
+Reproduce CL082 full and compare this correction on both CL048 and CL064. Count nominal, endpoints, all nine, totals and gains and losses across the fixed height shifts. Only the same 18 higher earned arrivals are affected. Stop this change unless the new policy has at least two net additional all-nine replies, improves across all height variants summed within each panel, and keeps at least the old nominal total. No test roster or repeated tuning. Leave pinned historical methods unchanged.
