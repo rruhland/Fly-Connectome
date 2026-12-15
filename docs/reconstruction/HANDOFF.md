@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Back to table play](../../artifacts/cl074_return_roll/README.md) · [First-impact estimate](../../artifacts/cl073_impulse_roll/README.md) · [New first drops](../../artifacts/cl072_unseen_drop/README.md) · [Scaling the action](../../artifacts/cl071_roll_scale/README.md) · [Next investigation](2026-12-15-continual.md#unseen-tools-and-learning-from-a-failed-drop)
+[Exchanging stroke components](../../artifacts/cl078_drive_parts/README.md) · [Cross-game recall](../../artifacts/cl077_cross_drive/README.md) · [Earlier options](../../artifacts/cl076_earned_access/README.md) · [Games after a drop](../../artifacts/cl075_live_roll/README.md) · [Next investigation](2026-12-15-continual.md#complete-games-after-a-drop-and-what-to-reuse-from-a-stroke)
+
+[Back to table play](../../artifacts/cl074_return_roll/README.md) · [First-impact estimate](../../artifacts/cl073_impulse_roll/README.md) · [New first drops](../../artifacts/cl072_unseen_drop/README.md) · [Scaling the action](../../artifacts/cl071_roll_scale/README.md) · [Drop decisions](2026-12-15-continual.md#unseen-tools-and-learning-from-a-failed-drop)
 
 [First-drop transfer](../../artifacts/cl070_first_roll/README.md) · [Video](../../artifacts/cl070_first_roll/paired.mp4) · [Shared action learning](../../artifacts/cl069_relative_action/README.md) · [Paired grip views](../../artifacts/cl068_paired_grip/README.md) · [Initial failure](../../artifacts/cl067_first_view/README.md) · [Transfer decisions](2026-12-15-continual.md#transfer-of-a-learned-wrist-correction-to-bouncing)
 
