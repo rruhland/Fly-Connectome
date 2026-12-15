@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Fixed lower support](../../artifacts/cl094_lower_base/README.md) · [Low face access](../../artifacts/cl093_low_face/README.md) · [Local updates](../../artifacts/cl092_local_write/README.md) · [Next investigation](2026-12-15-continual.md#local-feedback-and-the-low-edge-of-reach)
+[Blade feedback controls](../../artifacts/cl097_blade_credit/README.md) · [Predict the ordinary stroke](../../artifacts/cl096_blade_prediction/README.md) · [Vertical gap](../../artifacts/cl095_vertical_gap/README.md) · [Next investigation](2026-12-15-continual.md#forecast-accuracy-and-selection-of-a-high-stroke)
+
+[Fixed lower support](../../artifacts/cl094_lower_base/README.md) · [Low face access](../../artifacts/cl093_low_face/README.md) · [Local updates](../../artifacts/cl092_local_write/README.md) · [Reach and feedback](2026-12-15-continual.md#local-feedback-and-the-low-edge-of-reach)
 
 [Single-update interference](../../artifacts/cl091_interference/README.md) · [Demonstration recall](../../artifacts/cl090_drive_recall/README.md) · [Earlier contact after switching](../../artifacts/cl089_switched_access/README.md) · [Reach decisions](2026-12-15-continual.md#reach-after-a-switch-and-interference-from-individual-outcomes)
 

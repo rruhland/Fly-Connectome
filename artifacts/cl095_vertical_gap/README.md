@@ -32,3 +32,5 @@ export PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MUJOCO_GL=egl L
 .venv/bin/python -m scripts.continual.vertical_gap
 .venv/bin/python -m pytest -q tests/test_vertical_gap.py
 ```
+
+**Later calibration audit.** One training example crossed the reference plane just after racket contact. No practice example received forecast credit. All evaluation samples preceded approach. Omitting the affected training example diagnostically changed online mean absolute error from 23.82 to 23.90 mm. See [CL097](../cl097_blade_credit/README.md).
