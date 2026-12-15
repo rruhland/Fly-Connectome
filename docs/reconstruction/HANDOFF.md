@@ -2,7 +2,11 @@
 
 ## Active research · 15 December 2026
 
-[Nearest failure replication](../../artifacts/cl253_risk_repeat/README.md) · [Opening risk](../../artifacts/cl252_opening_risk/README.md) · [Rally to serve transfer](../../artifacts/cl251_serve_transfer/README.md) · [Next investigation](2026-12-15-continual.md#from-later-returns-to-opening-serves)
+[Timing replication](../../artifacts/cl258_timing/README.md) · [Post-bounce control](../../artifacts/cl257_midflight/README.md) · [Next investigation](2026-12-15-continual.md#opening-games-and-feedback-during-the-stroke)
+
+[Opening coverage](../../artifacts/cl256_opening_limits/README.md) · [Paired fresh games](../../artifacts/cl255_serve_games/README.md) · [Live camera gate](../../artifacts/cl254_serve_stream/README.md)
+
+[Nearest failure replication](../../artifacts/cl253_risk_repeat/README.md) · [Opening risk](../../artifacts/cl252_opening_risk/README.md) · [Rally to serve transfer](../../artifacts/cl251_serve_transfer/README.md)
 
 [Gripper reference](../../artifacts/cl250_jaw_context/README.md) · [Camera changes](../../artifacts/cl249_camera_context/README.md) · [Appearance and switching](../../artifacts/cl248_context_recall/README.md)
 
