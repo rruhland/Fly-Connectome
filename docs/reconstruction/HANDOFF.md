@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Live low stroke](../../artifacts/cl276_live_low/README.md) · [Cross-launch stroke](../../artifacts/cl275_shared_stroke/README.md) · [Early movement](../../artifacts/cl274_pre_reply/README.md) · [Next investigation](2026-12-15-continual.md#can-the-arm-prepare-before-the-opponent-hits)
+[Feedback and protection](../../artifacts/cl280_signal_credit/README.md) · [Independent repeat](../../artifacts/cl279_joint_repeat/README.md) · [Joint changes](../../artifacts/cl278_joint_changes/README.md) · [Anticipation memory](../../artifacts/cl277_reply_memory/README.md) · [Next investigation](2026-12-15-continual.md#what-does-each-memory-learn)
+
+[Live low stroke](../../artifacts/cl276_live_low/README.md) · [Cross-launch stroke](../../artifacts/cl275_shared_stroke/README.md) · [Early movement](../../artifacts/cl274_pre_reply/README.md)
 
 [Camera warning](../../artifacts/cl273_low_notice/README.md) · [Preparation time](../../artifacts/cl272_prep_time/README.md)
 
