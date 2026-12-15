@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Nominal grip controls](../../artifacts/cl111_opening/README.md) · [Fresh early movement](../../artifacts/cl110_live_windup/README.md) · [Online windup](../../artifacts/cl109_windup/README.md) · [Posture input vs execution](../../artifacts/cl108_body_key/README.md) · [Whole-game recovery](../../artifacts/cl107_live_recovery/README.md) · [Next investigation](2026-12-15-continual.md#matching-a-recovery-movement-to-the-deployed-motor)
+[Online aiming](../../artifacts/cl116_aim_memory/README.md) · [Vertical movement](../../artifacts/cl115_vertical_drive/README.md) · [Lateral projection](../../artifacts/cl114_lateral/README.md) · [Changed commands](../../artifacts/cl113_phase_response/README.md) · [Movement memory](../../artifacts/cl112_motion_memory/README.md) · [Next investigation](2026-12-15-continual.md#movement-prediction-and-actual-control)
+
+[Nominal grip controls](../../artifacts/cl111_opening/README.md) · [Fresh early movement](../../artifacts/cl110_live_windup/README.md) · [Online windup](../../artifacts/cl109_windup/README.md) · [Posture input vs execution](../../artifacts/cl108_body_key/README.md) · [Whole-game recovery](../../artifacts/cl107_live_recovery/README.md) · [Recovery and motor](2026-12-15-continual.md#matching-a-recovery-movement-to-the-deployed-motor)
 
 [Common recovery](../../artifacts/cl106_central_recovery/README.md) · [Exit speed](../../artifacts/cl105_exit_speed/README.md) · [Stroke timing](../../artifacts/cl104_advance/README.md) · [Reach evidence](../../artifacts/cl103_reach_audit/README.md) · [Recovery decisions](2026-12-15-continual.md#what-changes-between-departure-and-the-next-stroke)
 
