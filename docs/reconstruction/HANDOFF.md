@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Continuous stand play](../../artifacts/cl048_live_stand/README.md) · [Crossed opening controls](../../artifacts/cl049_crossed_openings/README.md) · [Next investigation](2026-12-15-continual.md#continuous-play-on-the-stand)
+[Miss direction](../../artifacts/cl054_optical_gap/README.md) · [Ready posture](../../artifacts/cl053_ready_shoulder/README.md) · [Pre-apex forecast](../../artifacts/cl052_upward_crossing/README.md) · [Net cue](../../artifacts/cl051_net_cue/README.md) · [Award clock](../../artifacts/cl050_award_clock/README.md) · [Next investigation](2026-12-15-continual.md#recovery-and-visible-miss-direction)
+
+[Continuous stand play](../../artifacts/cl048_live_stand/README.md) · [Crossed opening controls](../../artifacts/cl049_crossed_openings/README.md) · [Stand decisions](2026-12-15-continual.md#continuous-play-on-the-stand)
 
 [Racket mass and balance](../../artifacts/cl045_payload/README.md) · [Stroke changes](../../artifacts/cl046_load_response/README.md) · [Online load recognition](../../artifacts/cl047_load_memory/README.md) · [Loading decisions](2026-12-15-continual.md#racket-loading-and-limits-of-adaptation)
 
