@@ -2,7 +2,11 @@
 
 ## Active research · 15 December 2026
 
-[Shoulder recovery](../../artifacts/cl187_shoulder_recovery/README.md) · [Ranking strikes](../../artifacts/cl186_ranked_faces/README.md) · [Predicting joint travel](../../artifacts/cl185_loaded_travel/README.md) · [Next investigation](2026-12-15-continual.md#predicting-travel-under-load)
+[Action coverage](../../artifacts/cl192_choice_limits/README.md) · [Stroke reuse](../../artifacts/cl191_stroke_reuse/README.md) · [Native folded returns](../../artifacts/cl190_native_roll/README.md) · [Next investigation](2026-12-15-continual.md#finding-and-reusing-folded-strokes)
+
+[Inverse roll](../../artifacts/cl189_free_roll/README.md) · [Folded workspace](../../artifacts/cl188_folded_reach/README.md)
+
+[Shoulder recovery](../../artifacts/cl187_shoulder_recovery/README.md) · [Ranking strikes](../../artifacts/cl186_ranked_faces/README.md) · [Predicting joint travel](../../artifacts/cl185_loaded_travel/README.md)
 
 [Loaded shoulder](../../artifacts/cl184_early_faces/README.md) · [Fresh camera roster](../../artifacts/cl183_fresh_jaws/README.md)
 
