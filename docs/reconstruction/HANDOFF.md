@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Low stroke transfer](../../artifacts/cl221_low_recall/README.md) · [Aiming low](../../artifacts/cl220_low_aim/README.md) · [Next investigation](2026-12-15-continual.md#crossing-skills-and-aiming-low)
+[Camera transfer](../../artifacts/cl224_position_stream/README.md) · [Early timing](../../artifacts/cl223_arrival_clock/README.md) · [Conditioned paths](../../artifacts/cl222_path_condition/README.md) · [Next investigation](2026-12-15-continual.md#learning-the-arrival-clock)
+
+[Low stroke transfer](../../artifacts/cl221_low_recall/README.md) · [Aiming low](../../artifacts/cl220_low_aim/README.md)
 
 [Table to first drop to table](../../artifacts/cl219_table_anchor/README.md) · [Motion on first drop](../../artifacts/cl218_drop_prefix/README.md)
 
