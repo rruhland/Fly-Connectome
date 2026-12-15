@@ -2,6 +2,8 @@
 
 ## Active research · 15 December 2026
 
+[Camera self-calibration](../../artifacts/cl037_self_view/README.md) · [First-drop transfer](../../artifacts/cl038_visual_transfer/README.md) · [Video](../../artifacts/cl038_visual_transfer/paired.mp4)
+
 [Wrist command calibration](../../artifacts/cl036_zero_shift/README.md)
 
 [High-shot practice](2026-12-15-continual.md#tracking-a-high-drive-from-experience) · [Earlier reach](../../artifacts/cl032_upper_access/README.md) · [Encoder feedback](../../artifacts/cl033_tracking/README.md) · [Posture learning](../../artifacts/cl034_redundancy/README.md) · [Transfer and retention](../../artifacts/cl035_posture_transfer/README.md)
