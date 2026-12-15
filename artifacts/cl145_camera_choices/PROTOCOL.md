@@ -1,0 +1,5 @@
+# CL145 · Public feedback from alternate wrist commands
+
+Recreate the opening of all 80 stock games in CL144 from the actual serve on the native TT2260 neutral stand. Reissue unchanged controls to onset then use the five CL144 roll doses from −.12 to .12. Capture the real public outgoing estimates with the deployed two-camera tracker. Keep the fifth estimate if available, otherwise mark missing. Preserve hashes, onset estimates, timing and costs. Verify all stock onsets, issued prefixes and public fifth packets against the archived games, and the signed openings where they exist. Check contact and nominal label agreement with CL144 for every branch. The task here is acquisition and validation of feedback for future chosen movements on fixed openings. It is not a learning or streak result. Never give the player an alternate result for an unchosen move, native departure, configuration identifier or hidden actuator bias.
+
+Use the data for a separate preregistered test of adapting to an unannounced command offset when goals change. Keep test order fixed, separate prior practice and report retention. No parameter search on outcomes.
