@@ -661,3 +661,11 @@ The previous 16 successful CL197 transfers had no missing detections after first
 [CL271](../../artifacts/cl271_miss_practice/README.md) tried to generate new demonstrations on the 15 misses. The current teacher found one stable solution from its timely forecast and two with either a later camera estimate supplied early or the exact no-arm flight. On eleven low arrivals all 57 populated exact-flight slots had the paddle center at least 13 cm above the ball at closest approach. Stop adjusting the same movements or generating more samples of those postures.
 
 **Next investigation.** Test whether the arm can physically achieve the low postures with more time. Isolate command timing from loading and interference with a diagnostic head start, keeping the actual body and drive limits. Measure joint and paddle motion, flag clearance failures and verify unchanged controls. A diagnostic using the future is practice only. If extra time clearly helps, check for an early public cue and test how many high and ordinary wins would be displaced before learning preparation. If extra time fails, examine steady posture feasibility, wrist clearance and a different contact configuration. Keep the physical opponent, all failure cases and the original broad target. Make no change to the deployed player on these results alone.
+
+## When must low preparation begin?
+
+[CL272](../../artifacts/cl272_prep_time/README.md) isolated time to move. Extra simulated preparation under the same motor limits gave stable legal options on five of eleven low misses at 200 ms and all eleven at 600 ms. This used the future target and added time.
+
+[CL273](../../artifacts/cl273_low_notice/README.md) counted available warning across 85 earned inputs. The first incoming packet gave a median 10 controls overall and only four on these low misses. Starting with the first packet and the future target gave two contacts and zero returns. Do not train an incoming trigger for these strokes.
+
+**Next investigation.** [CL274](../../artifacts/cl274_pre_reply/PROTOCOL.md) tests motion before the opponent hits. Separate knowing the coming stroke from preparing a general pose that can be refined later. Prior shoulder recovery cost many wins. Require a cost measurement before advancing a new anticipatory strategy.
