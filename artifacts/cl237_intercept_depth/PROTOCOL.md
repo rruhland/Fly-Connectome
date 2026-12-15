@@ -1,0 +1,7 @@
+# CL237 · Move the strike forward for descending low balls
+
+A fresh independent review of CL227 found 14 cues forecast below 1 m and falling at y = −1.53. They include nine inputs with no available award and seven of 14 uncovered later cues. All 56 retrieved demonstrations have deeper contact positions. Exploratory selection on known development cases. Hypothesis — the strike can be made earlier while the ball is higher.
+
+Use the original public forecasts on all 14. As a practice teacher, compare a front band from −1.50 to −1.43 m vs the range of the four retrieved depths. Use equal samples of depth per band, the same sampled low joint poses, analytical roll, timing, clearance, lateral landing, depth and speed requirements. Retain up to four distinct candidate programs per input per band, one per depth quartile, preferring solutions aimed at the far center. Fit a preparation and drive from the current commanded reference. Keep infeasible slots as failures and report how many fail at each screening stage. No fallback. Reissue native originals as controls and measure nominal and ±1 mm outcomes. Report actual strike depths, saves, displacement and coverage vs the original four.
+
+Require stable new coverage on at least two different previously uncovered launches and more than the donor-depth generator. If the geometry itself fails, document limits of the sample and do not infer impossibility. No search or analytic teacher is proposed for deployment.
