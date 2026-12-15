@@ -1,0 +1,5 @@
+# CL276 · Does the stroke work under live feedback?
+
+Replay complete starts in the four CL242 frozen groups containing every CL275 activation, panel A groups 0, 2 and 3 and B group 0. Use the conservative rule fixed in CL275 and one prior stroke from the opposite panel. Keep the original direct player on every other decision. Restore live camera measurements, opponent actions and subsequent continuations. No search at deployment. No observer writes in this test. All sixteen starts are development data selected by exposure.
+
+Verify matching prefixes, count changed actions, saved and displaced wins at first divergence, and compare complete scores including later losses. Require replicated live rescue on at least three of the four launches, no shortening of any original game, at least one subsequent legal reply from the physical opponent per rescued game, and a positive margin removing the best launch. Stop on any integrity failure and correct the harness. If this passes, move from hand-picked cues toward learning which actions to prepare. Do not use these starts for independent confirmation.
