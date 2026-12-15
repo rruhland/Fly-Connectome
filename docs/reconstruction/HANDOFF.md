@@ -2,7 +2,11 @@
 
 ## Active research · 15 December 2026
 
-[Online carry](../../artifacts/cl244_recall_writes/README.md) · [Failure filtering](../../artifacts/cl243_nominal_bank/README.md) · [Complete recall games](../../artifacts/cl242_recall_games/README.md) · [Next investigation](2026-12-15-continual.md#from-workspace-to-direct-joint-control)
+[Gripper reference](../../artifacts/cl250_jaw_context/README.md) · [Camera changes](../../artifacts/cl249_camera_context/README.md) · [Appearance and switching](../../artifacts/cl248_context_recall/README.md) · [Next investigation](2026-12-15-continual.md#learning-an-unknown-racket-change)
+
+[Tool replication](../../artifacts/cl247_tool_repeat/README.md) · [Chosen outcomes](../../artifacts/cl246_tool_memory/README.md) · [Wrist action effects](../../artifacts/cl245_tool_contrast/README.md)
+
+[Online carry](../../artifacts/cl244_recall_writes/README.md) · [Failure filtering](../../artifacts/cl243_nominal_bank/README.md) · [Complete recall games](../../artifacts/cl242_recall_games/README.md)
 
 [Direct joint control](../../artifacts/cl241_aim_memory/README.md) · [Optical teacher](../../artifacts/cl240_optical_practice/README.md) · [Native movements](../../artifacts/cl239_workspace_motor/README.md) · [Mount access](../../artifacts/cl238_mount_access/README.md)
 
