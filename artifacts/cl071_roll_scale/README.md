@@ -29,12 +29,12 @@ Earlier physical twist was zero or ±.12 rad and blade offset was 92 mm with a s
 | Scaled | 43 | 45 | 30 | 29 |
 | Exact | 43 | 47 | 30 | 29 |
 
-On the smaller twists, nearest beat scaled by two on the later panel. Exact alignment can also lose to another movement. The correction preserved most of the original performance through an equipment change. It cannot resolve the broader problem of missing the ball entirely. All 480 masks were valid and no initial nonadjacent clearance failed. Timing was 176.69 CPU seconds for 5,690 native trials and 1.69 for scoring. Multiple workers initially shared a CPU. Pin each worker before launch for faster regeneration.
+On the smaller twists, nearest beat scaled by two on the later panel. Exact alignment can also lose to another movement. The correction preserved most of the original performance through an equipment change. It cannot resolve the broader problem of missing the ball entirely. All 480 masks were valid and no initial nonadjacent clearance failed. Timing was 176.69 CPU seconds for 5,690 native trials and 1.69 for scoring. Multiple workers initially shared a CPU because the historical worker binds itself to core zero in stand setup. For parallel regeneration, set individual process affinities after that setup returns.
 
 ```sh
 export PYTHONPATH=.:src MUJOCO_GL=egl OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 LP_NUM_THREADS=1
 # Optional recapture changes timing metadata
-# for i in 0 1 2 3; do taskset -c "$i" .venv/bin/python -m scripts.continual.roll_scale "$i" & done
+# for i in 0 1 2 3; do .venv/bin/python -m scripts.continual.roll_scale "$i" & done
 # wait
 # .venv/bin/python -m scripts.continual.roll_scale 4
 .venv/bin/python -m scripts.continual.roll_scale_score

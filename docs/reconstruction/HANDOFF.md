@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[First-drop transfer](../../artifacts/cl070_first_roll/README.md) · [Video](../../artifacts/cl070_first_roll/paired.mp4) · [Shared action learning](../../artifacts/cl069_relative_action/README.md) · [Paired grip views](../../artifacts/cl068_paired_grip/README.md) · [Initial failure](../../artifacts/cl067_first_view/README.md) · [Next investigation](2026-12-15-continual.md#transfer-of-a-learned-wrist-correction-to-bouncing)
+[Back to table play](../../artifacts/cl074_return_roll/README.md) · [First-impact estimate](../../artifacts/cl073_impulse_roll/README.md) · [New first drops](../../artifacts/cl072_unseen_drop/README.md) · [Scaling the action](../../artifacts/cl071_roll_scale/README.md) · [Next investigation](2026-12-15-continual.md#unseen-tools-and-learning-from-a-failed-drop)
+
+[First-drop transfer](../../artifacts/cl070_first_roll/README.md) · [Video](../../artifacts/cl070_first_roll/paired.mp4) · [Shared action learning](../../artifacts/cl069_relative_action/README.md) · [Paired grip views](../../artifacts/cl068_paired_grip/README.md) · [Initial failure](../../artifacts/cl067_first_view/README.md) · [Transfer decisions](2026-12-15-continual.md#transfer-of-a-learned-wrist-correction-to-bouncing)
 
 [Height and reach](../../artifacts/cl066_arc_lift/README.md) · [Base comparison](../../artifacts/cl065_support/README.md) · [Stand decisions](2026-12-15-continual.md#height-and-movement-on-earned-shots)
 
