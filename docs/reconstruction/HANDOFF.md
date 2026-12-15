@@ -2,7 +2,11 @@
 
 ## Active research · 15 December 2026
 
-[Feedback reliability](../../artifacts/cl175_edge_feedback/README.md) · [Fresh camera games](../../artifacts/cl174_camera_games/README.md) · [Next investigation](2026-12-15-continual.md#torque-limits-and-remembering-the-wrist-view)
+[Wrist events](../../artifacts/cl180_visible_events/README.md) · [Compact visibility](../../artifacts/cl179_event_transfer/README.md) · [Next investigation](2026-12-15-continual.md#contact-limits-and-learning-across-wrist-sensors)
+
+[Native search](../../artifacts/cl178_native_discovery/README.md) · [Delayed strike](../../artifacts/cl177_delayed_strike/README.md) · [Encoder response](../../artifacts/cl176_encoder_inverse/README.md)
+
+[Feedback reliability](../../artifacts/cl175_edge_feedback/README.md) · [Fresh camera games](../../artifacts/cl174_camera_games/README.md)
 
 [Wrist view recall](../../artifacts/cl173_camera_recall/README.md) · [Flexion drive](../../artifacts/cl172_flex_drive/README.md) · [Pan torque](../../artifacts/cl171_pan_authority/README.md)
 
