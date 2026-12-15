@@ -1,0 +1,275 @@
+{
+  "groups": {
+    "any": {
+      "all": {
+        "geometry": 27,
+        "travel": 25,
+        "drive": 25,
+        "speed": 25,
+        "free": 25,
+        "n": 27,
+        "clear": 25,
+        "indices": [
+          0,
+          2,
+          3,
+          7,
+          9,
+          11,
+          14,
+          18,
+          20,
+          21,
+          23,
+          25,
+          29,
+          33,
+          36,
+          37,
+          38,
+          41,
+          43,
+          46,
+          47,
+          50,
+          52,
+          57,
+          60
+        ],
+        "failed": [
+          40,
+          54
+        ]
+      },
+      "miss": {
+        "geometry": 16,
+        "travel": 14,
+        "drive": 14,
+        "speed": 14,
+        "free": 14,
+        "n": 16,
+        "clear": 14,
+        "indices": [
+          3,
+          7,
+          9,
+          11,
+          14,
+          25,
+          29,
+          33,
+          37,
+          38,
+          41,
+          47,
+          50,
+          57
+        ],
+        "failed": [
+          40,
+          54
+        ]
+      },
+      "displaced": {
+        "geometry": 15,
+        "travel": 15,
+        "drive": 15,
+        "speed": 15,
+        "free": 15,
+        "n": 15,
+        "clear": 15,
+        "indices": [
+          3,
+          7,
+          9,
+          11,
+          14,
+          18,
+          20,
+          25,
+          29,
+          33,
+          38,
+          47,
+          50,
+          52,
+          57
+        ],
+        "failed": []
+      },
+      "win": {
+        "geometry": 8,
+        "travel": 8,
+        "drive": 8,
+        "speed": 8,
+        "free": 8,
+        "n": 8,
+        "clear": 8,
+        "indices": [
+          0,
+          2,
+          21,
+          23,
+          36,
+          43,
+          46,
+          60
+        ],
+        "failed": []
+      },
+      "touched": {
+        "geometry": 3,
+        "travel": 3,
+        "drive": 3,
+        "speed": 3,
+        "free": 3,
+        "n": 3,
+        "clear": 3,
+        "indices": [
+          18,
+          20,
+          52
+        ],
+        "failed": []
+      }
+    },
+    "earlier": {
+      "all": {
+        "geometry": 27,
+        "travel": 25,
+        "drive": 25,
+        "speed": 25,
+        "free": 25,
+        "n": 27,
+        "clear": 25,
+        "indices": [
+          0,
+          2,
+          3,
+          7,
+          9,
+          11,
+          14,
+          18,
+          20,
+          21,
+          23,
+          25,
+          29,
+          33,
+          36,
+          37,
+          38,
+          41,
+          43,
+          46,
+          47,
+          50,
+          52,
+          57,
+          60
+        ],
+        "failed": [
+          40,
+          54
+        ]
+      },
+      "miss": {
+        "geometry": 16,
+        "travel": 14,
+        "drive": 14,
+        "speed": 14,
+        "free": 14,
+        "n": 16,
+        "clear": 14,
+        "indices": [
+          3,
+          7,
+          9,
+          11,
+          14,
+          25,
+          29,
+          33,
+          37,
+          38,
+          41,
+          47,
+          50,
+          57
+        ],
+        "failed": [
+          40,
+          54
+        ]
+      },
+      "displaced": {
+        "geometry": 15,
+        "travel": 15,
+        "drive": 15,
+        "speed": 15,
+        "free": 15,
+        "n": 15,
+        "clear": 15,
+        "indices": [
+          3,
+          7,
+          9,
+          11,
+          14,
+          18,
+          20,
+          25,
+          29,
+          33,
+          38,
+          47,
+          50,
+          52,
+          57
+        ],
+        "failed": []
+      },
+      "win": {
+        "geometry": 8,
+        "travel": 8,
+        "drive": 8,
+        "speed": 8,
+        "free": 8,
+        "n": 8,
+        "clear": 8,
+        "indices": [
+          0,
+          2,
+          21,
+          23,
+          36,
+          43,
+          46,
+          60
+        ],
+        "failed": []
+      },
+      "touched": {
+        "geometry": 3,
+        "travel": 3,
+        "drive": 3,
+        "speed": 3,
+        "free": 3,
+        "n": 3,
+        "clear": 3,
+        "indices": [
+          18,
+          20,
+          52
+        ],
+        "failed": []
+      }
+    }
+  },
+  "advance": true,
+  "cpu": 31.933335796,
+  "max_error_m": 0.0048070954899923956,
+  "max_angle_deg": 0.002857184345466714,
+  "archive": "9e40260eb9075526c6756b701773d3bf6181d6c58070cf25ba4068a8d4d2b4a1"
+}
