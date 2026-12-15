@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Grip feedback](../../artifacts/cl102_grip_credit/README.md) · [Fresh camera and grip changes](../../artifacts/cl101_grip_recall/README.md) · [Handle angle](../../artifacts/cl100_handle/README.md) · [Lens displacement](../../artifacts/cl099_view_offset/README.md) · [Whole-game blade test](../../artifacts/cl098_live_blade/README.md) · [Next investigation](2026-12-15-continual.md#whole-games-and-the-value-of-grip-memory)
+[Common recovery](../../artifacts/cl106_central_recovery/README.md) · [Exit speed](../../artifacts/cl105_exit_speed/README.md) · [Stroke timing](../../artifacts/cl104_advance/README.md) · [Reach evidence](../../artifacts/cl103_reach_audit/README.md) · [Next investigation](2026-12-15-continual.md#what-changes-between-departure-and-the-next-stroke)
+
+[Grip feedback](../../artifacts/cl102_grip_credit/README.md) · [Fresh camera and grip changes](../../artifacts/cl101_grip_recall/README.md) · [Handle angle](../../artifacts/cl100_handle/README.md) · [Lens displacement](../../artifacts/cl099_view_offset/README.md) · [Whole-game blade test](../../artifacts/cl098_live_blade/README.md) · [Grip decisions](2026-12-15-continual.md#whole-games-and-the-value-of-grip-memory)
 
 [Blade feedback controls](../../artifacts/cl097_blade_credit/README.md) · [Predict the ordinary stroke](../../artifacts/cl096_blade_prediction/README.md) · [Vertical gap](../../artifacts/cl095_vertical_gap/README.md) · [Forecast decisions](2026-12-15-continual.md#forecast-accuracy-and-selection-of-a-high-stroke)
 
