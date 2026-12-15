@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Action coverage](../../artifacts/cl192_choice_limits/README.md) · [Stroke reuse](../../artifacts/cl191_stroke_reuse/README.md) · [Native folded returns](../../artifacts/cl190_native_roll/README.md) · [Next investigation](2026-12-15-continual.md#finding-and-reusing-folded-strokes)
+[Complete game transfer](../../artifacts/cl196_mapping_games/README.md) · [One win or fault](../../artifacts/cl195_isolated_writes/README.md) · [Visual mapping](../../artifacts/cl194_visual_mapping/README.md) · [Shared errors](../../artifacts/cl193_shared_outcomes/README.md) · [Next investigation](2026-12-15-continual.md#a-reusable-mapping-from-appearance-to-action)
+
+[Action coverage](../../artifacts/cl192_choice_limits/README.md) · [Stroke reuse](../../artifacts/cl191_stroke_reuse/README.md) · [Native folded returns](../../artifacts/cl190_native_roll/README.md)
 
 [Inverse roll](../../artifacts/cl189_free_roll/README.md) · [Folded workspace](../../artifacts/cl188_folded_reach/README.md)
 
