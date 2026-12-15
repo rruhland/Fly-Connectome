@@ -1,0 +1,5 @@
+# CL243 · Isolate the practice stability bonus
+
+An independent review of CL241 noted that excluding all practice faults and preferring ±1 mm stable wins were combined. The full and blind decisions and results are known. Introduce the missing middle control with nominal successes eligible and no stability bonus. Compare on the same 52 inputs to blind and full at exactly the same readout and public forecast. Reuse earlier trials when commands are identical, logging the source and requiring the same prefix. Run only missing native commands plus their ±1 mm offsets on nominal wins. Validate all blind winners keep their original choice. Verify that physically removing practice failures is equivalent to the full controller.
+
+Report first legal, stable, saved and displaced launches separately for nominal filtering and stability. Require a positive net on each panel for any claim that one component consistently improved outcomes. The comparison is exploratory on known historical arrivals. Neither effect alone qualifies as learning a transferable correction from an error. No changes to the CL242 run.
