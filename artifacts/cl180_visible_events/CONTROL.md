@@ -1,0 +1,3 @@
+# Matched teaching check
+
+The registered half-width label shift produced no updates. The main gate already failed. To measure whether labels matter, use the 30 update frames from the native extended practice view. Randomly permute binary labels among the included patches within each frame, preserving the exact number of positives, negatives and updates. Replay 64 predetermined seeds 180000 through 180063. Report the distribution of event hits on both test poses and compare the original readout to the unchanged results. This is a supplementary control on the same data. It cannot reopen promotion.
