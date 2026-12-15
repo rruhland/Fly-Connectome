@@ -2,7 +2,11 @@
 
 ## Active research · 15 December 2026
 
-[Changing tools and goals](../../artifacts/cl137_relative_response/README.md) · [Grip inference](../../artifacts/cl132_hidden_grip/README.md) · [Action conflicts](../../artifacts/cl131_grip_goals/README.md) · [Next investigation](2026-12-15-continual.md#reading-the-grip-and-preparing-the-next-stroke)
+[First-drop repeat](../../artifacts/cl142_calibration_repeat/README.md) · [Analog calibration](../../artifacts/cl141_visual_calibration/README.md) · [Four simulated first drops](../../artifacts/cl141_visual_calibration/first-drops.mp4) · [Next investigation](2026-12-15-continual.md#wide-opening-turns-and-learned-wrist-calibration)
+
+[Two fresh panels](../../artifacts/cl140_wide_games/README.md) · [Wide-angle turns](../../artifacts/cl139_wide_opening/README.md) · [Matched wrist views](../../artifacts/cl138_tool_view/README.md)
+
+[Changing tools and goals](../../artifacts/cl137_relative_response/README.md) · [Grip inference](../../artifacts/cl132_hidden_grip/README.md) · [Action conflicts](../../artifacts/cl131_grip_goals/README.md) · [Grip decisions](2026-12-15-continual.md#reading-the-grip-and-preparing-the-next-stroke)
 
 [Unseen games](../../artifacts/cl136_prepared_fresh/README.md) · [Restricting the high stroke](../../artifacts/cl135_prepared_only/README.md) · [Fresh preparation](../../artifacts/cl134_high_transfer/README.md) · [High motor](../../artifacts/cl133_live_high/README.md)
 
