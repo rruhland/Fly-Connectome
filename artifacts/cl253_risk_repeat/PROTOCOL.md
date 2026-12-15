@@ -1,0 +1,5 @@
+# CL253 · Recheck nearest failure recall before launching games
+
+Use all 32 earlier CL152 stock openings in archived order. The reported original score of 27/32 and disjointness from practice and CL251 are known. No CL152 feedback during practice. Use the CL251 procedure and the 80 CL144 original awards again. Primary policy is the CL252 nearest-only control, applied unchanged. Compare the original, wide correction, five neighbors and the same online controls. Include a nearest-only variant adding only observed outcomes from original actions for information. Keep CL251 data out of both training and all decision updates.
+
+Require at least two net rescues without losing any prior legal opening and no net stable decline vs original before considering fresh games. Show all outcomes on both panels including the four-movement bound. If negative, distinguish an unnecessary switch that displaces a win, a failure of the substitute itself even when invoked, and leaving the original action on a recoverable input. Look for corroboration across launch groups, do not optimize the neighborhood size. No qualifying streaks here.
