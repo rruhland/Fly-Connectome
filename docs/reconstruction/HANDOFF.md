@@ -2,7 +2,7 @@
 
 ## Active research · 15 December 2026
 
-[Surface switches](../../artifacts/cl264_surface_switch/README.md) · [Independent replication](../../artifacts/cl263_surface_repeat/README.md) · [Surface learning](../../artifacts/cl262_surface_memory/README.md) · [Changing departure](../../artifacts/cl261_range_control/README.md) · [Next investigation](2026-12-15-continual.md#learning-when-to-drive)
+[Depth goals](../../artifacts/cl265_depth_transfer/README.md) · [Surface switches](../../artifacts/cl264_surface_switch/README.md) · [Independent replication](../../artifacts/cl263_surface_repeat/README.md) · [Surface learning](../../artifacts/cl262_surface_memory/README.md) · [Changing departure](../../artifacts/cl261_range_control/README.md) · [Next investigation](2026-12-15-continual.md#learning-which-action-helps)
 
 [Live surface check](../../artifacts/cl260_surface_witness/README.md) · [Informed rebound control](../../artifacts/cl259_rebound/README.md)
 
