@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[First drops](../../artifacts/cl197_mapping_drop/README.md) · [Comparison video](../../artifacts/cl197_mapping_drop/first-drops.mp4) · [Next investigation](2026-12-15-continual.md#first-drops-after-learning-the-mapping)
+[Early movement](../../artifacts/cl199_far_preparation/README.md) · [Far-side cue](../../artifacts/cl198_far_cue/README.md) · [Next investigation](2026-12-15-continual.md#choosing-the-first-movement-before-the-net)
+
+[First drops](../../artifacts/cl197_mapping_drop/README.md) · [Comparison video](../../artifacts/cl197_mapping_drop/first-drops.mp4)
 
 [Complete game transfer](../../artifacts/cl196_mapping_games/README.md) · [One win or fault](../../artifacts/cl195_isolated_writes/README.md) · [Visual mapping](../../artifacts/cl194_visual_mapping/README.md) · [Shared errors](../../artifacts/cl193_shared_outcomes/README.md)
 
