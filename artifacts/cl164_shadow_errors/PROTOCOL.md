@@ -1,0 +1,9 @@
+# CL164 · Which prior outcomes change a later forecast?
+
+Use the completed CL163 candidate receipts in case order then fixed file order, with a separate continuous memory starting at each panel. Games are frozen-policy data. Log an observer learning only after ordinary earned TT2051 movements, excluding all openings, pan or arc preparation or strike and missing optical targets. Do not imply that its alternative actions were executed. Use the actual commands and trajectories of the logged behavior throughout. Require three effects to be distinguished.
+
+1. Compare forecast quality of CL160 after practice with zero, nearest, linear height only and online from cold. Report first five separately. Compare online with the same prior, win-only and fault-only writes, freezing and reset per launch.
+2. At each write hold out the next different logged stock input. Compare lateral and vertical prediction error before and after that single write and count improved, worsened and changed decisions. Keep gap feedback from actual pan and arc actions out of this test. Identify whether any changes in preparation or strike would break agreement with the behavior on the whole earned stream. The policy comparison after a divergence remains off-policy. Use camera estimates from the actual logged early cue and onset only.
+3. Measure retention on CL156 stock probes before and after the new stream with no writes. Report the opportunity cost in archived nominal wins, gain and displacement.
+
+Advance single-write adaptation if both signs improve mean next-probe error, equally practiced online beats frozen and cold in mean Euclidean error at both phases on every eligible panel, and retained probe awards do not decline. Stop before more live games otherwise. This is a test of learned prediction and decision sensitivity. Better forecasting does not count as an extra return. No optimization on CL163.
