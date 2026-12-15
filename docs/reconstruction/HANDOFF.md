@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Miss direction](../../artifacts/cl054_optical_gap/README.md) · [Ready posture](../../artifacts/cl053_ready_shoulder/README.md) · [Pre-apex forecast](../../artifacts/cl052_upward_crossing/README.md) · [Net cue](../../artifacts/cl051_net_cue/README.md) · [Award clock](../../artifacts/cl050_award_clock/README.md) · [Next investigation](2026-12-15-continual.md#recovery-and-visible-miss-direction)
+[Whole-stroke practice](../../artifacts/cl057_motion_response/README.md) · [Miss feedback](../../artifacts/cl056_pass_feedback/README.md) · [Stereo registration](../../artifacts/cl055_stereo_body/README.md) · [Next investigation](2026-12-15-continual.md#visual-registration-and-whole-stroke-feedback)
+
+[Miss direction](../../artifacts/cl054_optical_gap/README.md) · [Ready posture](../../artifacts/cl053_ready_shoulder/README.md) · [Pre-apex forecast](../../artifacts/cl052_upward_crossing/README.md) · [Net cue](../../artifacts/cl051_net_cue/README.md) · [Award clock](../../artifacts/cl050_award_clock/README.md) · [Recovery decisions](2026-12-15-continual.md#recovery-and-visible-miss-direction)
 
 [Continuous stand play](../../artifacts/cl048_live_stand/README.md) · [Crossed opening controls](../../artifacts/cl049_crossed_openings/README.md) · [Stand decisions](2026-12-15-continual.md#continuous-play-on-the-stand)
 
