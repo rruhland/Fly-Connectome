@@ -2,7 +2,13 @@
 
 ## Active research · 15 December 2026
 
-[Paired practice](../../artifacts/cl158_paired_practice/README.md) · [Lateral relocation](../../artifacts/cl157_lateral_mount/README.md) · [Next investigation](2026-12-15-continual.md#learning-which-preparation-and-strike-to-use)
+[Native consequences of learning](../../artifacts/cl165_first_write_effect/README.md) · [Online observer](../../artifacts/cl164_shadow_errors/README.md) · [Next investigation](2026-12-15-continual.md#visual-errors-and-the-wide-sweep)
+
+[Fresh sweep comparison](../../artifacts/cl163_pan_games/README.md) · [13-return video](../../artifacts/cl163_pan_games/rally-4960.mp4) · [Low movement](../../artifacts/cl162_low_sweep/README.md) · [Wide drive](../../artifacts/cl161_pan_drive/README.md)
+
+[Forecast error](../../artifacts/cl160_gap_forecast/README.md) · [Signed measurements](../../artifacts/cl159_signed_gap/README.md)
+
+[Paired practice](../../artifacts/cl158_paired_practice/README.md) · [Lateral relocation](../../artifacts/cl157_lateral_mount/README.md)
 
 [Separate panels](../../artifacts/cl156_unseen_choices/README.md) · [Early choice memory](../../artifacts/cl155_cue_memory/README.md) · [Movement combinations](../../artifacts/cl154_stroke_choices/README.md)
 
