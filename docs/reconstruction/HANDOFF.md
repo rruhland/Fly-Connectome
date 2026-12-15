@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Common recovery](../../artifacts/cl106_central_recovery/README.md) · [Exit speed](../../artifacts/cl105_exit_speed/README.md) · [Stroke timing](../../artifacts/cl104_advance/README.md) · [Reach evidence](../../artifacts/cl103_reach_audit/README.md) · [Next investigation](2026-12-15-continual.md#what-changes-between-departure-and-the-next-stroke)
+[Nominal grip controls](../../artifacts/cl111_opening/README.md) · [Fresh early movement](../../artifacts/cl110_live_windup/README.md) · [Online windup](../../artifacts/cl109_windup/README.md) · [Posture input vs execution](../../artifacts/cl108_body_key/README.md) · [Whole-game recovery](../../artifacts/cl107_live_recovery/README.md) · [Next investigation](2026-12-15-continual.md#matching-a-recovery-movement-to-the-deployed-motor)
+
+[Common recovery](../../artifacts/cl106_central_recovery/README.md) · [Exit speed](../../artifacts/cl105_exit_speed/README.md) · [Stroke timing](../../artifacts/cl104_advance/README.md) · [Reach evidence](../../artifacts/cl103_reach_audit/README.md) · [Recovery decisions](2026-12-15-continual.md#what-changes-between-departure-and-the-next-stroke)
 
 [Grip feedback](../../artifacts/cl102_grip_credit/README.md) · [Fresh camera and grip changes](../../artifacts/cl101_grip_recall/README.md) · [Handle angle](../../artifacts/cl100_handle/README.md) · [Lens displacement](../../artifacts/cl099_view_offset/README.md) · [Whole-game blade test](../../artifacts/cl098_live_blade/README.md) · [Grip decisions](2026-12-15-continual.md#whole-games-and-the-value-of-grip-memory)
 
