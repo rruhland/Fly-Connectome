@@ -6,7 +6,7 @@ def test_segment_ends_and_projection():
     x = np.array([[0.,0.],[1.,2.]])
     y = np.array([[1.,0.],[1.,2.]])
     q = np.array([[-1.,0.],[.5,1.],[2.,0.]])
-    np.testing.assert_allclose(s.distance(x,y,q,np.eye(2)),[[1.,8.],[1.,1.25],[1.,4.]])
+    np.testing.assert_allclose(s.distance(x,y,q,np.eye(2)),[[1.,8.],[1.,1.25],[1.,5.]])
 
 
 def test_rotation_invariance_in_plane():
