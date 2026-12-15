@@ -1,0 +1,775 @@
+{
+  "early": {
+    "per_arrival": [
+      {
+        "index": 2,
+        "measured_tracking": 0.30158730158730157,
+        "required_rate": 0.4126984126984127,
+        "geometry": 0.5079365079365079,
+        "intended_radius": 0.42857142857142855,
+        "needed_speed": 0.7698412698412699
+      },
+      {
+        "index": 9,
+        "measured_tracking": 0.9454545454545454,
+        "required_rate": 0.8363636363636363,
+        "geometry": 0.6545454545454545,
+        "intended_radius": 0.5454545454545454,
+        "needed_speed": 0.6
+      },
+      {
+        "index": 20,
+        "measured_tracking": 0.5396825396825397,
+        "required_rate": 0.5714285714285714,
+        "geometry": 0.3333333333333333,
+        "intended_radius": 0.2857142857142857,
+        "needed_speed": 0.38095238095238093
+      },
+      {
+        "index": 21,
+        "measured_tracking": 0.0,
+        "required_rate": 0.4444444444444444,
+        "geometry": 0.5555555555555556,
+        "intended_radius": 0.4444444444444444,
+        "needed_speed": 0.6851851851851852
+      },
+      {
+        "index": 23,
+        "measured_tracking": 0.578125,
+        "required_rate": 0.640625,
+        "geometry": 0.6875,
+        "intended_radius": 0.703125,
+        "needed_speed": 0.375
+      },
+      {
+        "index": 25,
+        "measured_tracking": 0.8545454545454545,
+        "required_rate": 0.8909090909090909,
+        "geometry": 0.2,
+        "intended_radius": 0.32727272727272727,
+        "needed_speed": 0.3181818181818182
+      },
+      {
+        "index": 29,
+        "measured_tracking": 0.7166666666666667,
+        "required_rate": 0.6333333333333333,
+        "geometry": 0.6333333333333333,
+        "intended_radius": 0.6166666666666667,
+        "needed_speed": 0.5666666666666667
+      },
+      {
+        "index": 33,
+        "measured_tracking": 0.8541666666666666,
+        "required_rate": 0.7708333333333334,
+        "geometry": 0.6458333333333334,
+        "intended_radius": 0.6666666666666666,
+        "needed_speed": 0.4166666666666667
+      },
+      {
+        "index": 36,
+        "measured_tracking": 0.6,
+        "required_rate": 0.6,
+        "geometry": 0.7,
+        "intended_radius": 0.6,
+        "needed_speed": 0.9
+      },
+      {
+        "index": 43,
+        "measured_tracking": 0.5818181818181818,
+        "required_rate": 0.5636363636363636,
+        "geometry": 0.7454545454545455,
+        "intended_radius": 0.7636363636363637,
+        "needed_speed": 0.6090909090909091
+      },
+      {
+        "index": 46,
+        "measured_tracking": 0.75,
+        "required_rate": 0.6666666666666666,
+        "geometry": 0.5208333333333334,
+        "intended_radius": 0.5,
+        "needed_speed": 0.6770833333333334
+      },
+      {
+        "index": 47,
+        "measured_tracking": 0.9333333333333333,
+        "required_rate": 0.7333333333333333,
+        "geometry": 0.5333333333333333,
+        "intended_radius": 0.8,
+        "needed_speed": 0.3
+      },
+      {
+        "index": 52,
+        "measured_tracking": 0.9090909090909091,
+        "required_rate": 0.7818181818181819,
+        "geometry": 0.4727272727272727,
+        "intended_radius": 0.5272727272727272,
+        "needed_speed": 0.37272727272727274
+      },
+      {
+        "index": 57,
+        "measured_tracking": 0.9166666666666666,
+        "required_rate": 0.375,
+        "geometry": 0.3125,
+        "intended_radius": 0.5625,
+        "needed_speed": 0.4375
+      },
+      {
+        "index": 60,
+        "measured_tracking": 0.7454545454545455,
+        "required_rate": 0.6545454545454545,
+        "geometry": 0.8545454545454545,
+        "intended_radius": 0.9454545454545454,
+        "needed_speed": 0.43636363636363634
+      }
+    ],
+    "means": {
+      "measured_tracking": 0.6817727873977873,
+      "required_rate": 0.6383757215007215,
+      "geometry": 0.5571620971620971,
+      "intended_radius": 0.5811186267436267,
+      "needed_speed": 0.5230172759339426
+    },
+    "displaced": {
+      "reset": {
+        "changed": 10,
+        "gained": [
+          25
+        ],
+        "lost": []
+      },
+      "frozen": {
+        "changed": 7,
+        "gained": [
+          52,
+          57
+        ],
+        "lost": [
+          43
+        ]
+      },
+      "geometry": {
+        "changed": 24,
+        "gained": [
+          2,
+          9,
+          20,
+          25,
+          52
+        ],
+        "lost": [
+          23,
+          43
+        ]
+      },
+      "simple": {
+        "changed": 16,
+        "gained": [
+          9,
+          52,
+          57,
+          60
+        ],
+        "lost": [
+          43
+        ]
+      },
+      "wins": {
+        "changed": 16,
+        "gained": [
+          2,
+          9,
+          52,
+          57,
+          60
+        ],
+        "lost": [
+          21,
+          23
+        ]
+      },
+      "faults": {
+        "changed": 6,
+        "gained": [],
+        "lost": [
+          23
+        ]
+      }
+    },
+    "missing": 0,
+    "actions": 360
+  },
+  "transfer": {
+    "per_arrival": [
+      {
+        "index": 61,
+        "measured_tracking": 0.9642857142857143,
+        "required_rate": 0.9285714285714286,
+        "geometry": 0.10714285714285714,
+        "intended_radius": 0.7857142857142857,
+        "needed_speed": 0.125
+      },
+      {
+        "index": 63,
+        "measured_tracking": 0.5625,
+        "required_rate": 0.625,
+        "geometry": 0.875,
+        "intended_radius": 1.0,
+        "needed_speed": 0.78125
+      },
+      {
+        "index": 64,
+        "measured_tracking": 0.8,
+        "required_rate": 0.7272727272727273,
+        "geometry": 0.5636363636363636,
+        "intended_radius": 0.7090909090909091,
+        "needed_speed": 0.38181818181818183
+      },
+      {
+        "index": 67,
+        "measured_tracking": 1.0,
+        "required_rate": 0.8666666666666667,
+        "geometry": 0.13333333333333333,
+        "intended_radius": 0.26666666666666666,
+        "needed_speed": 0.3
+      },
+      {
+        "index": 68,
+        "measured_tracking": 0.6666666666666666,
+        "required_rate": 0.6666666666666666,
+        "geometry": 0.4,
+        "intended_radius": 0.13333333333333333,
+        "needed_speed": 0.6333333333333333
+      },
+      {
+        "index": 74,
+        "measured_tracking": 0.7619047619047619,
+        "required_rate": 0.7142857142857143,
+        "geometry": 1.0,
+        "intended_radius": 0.9682539682539683,
+        "needed_speed": 1.0
+      },
+      {
+        "index": 75,
+        "measured_tracking": 0.6923076923076923,
+        "required_rate": 0.5641025641025641,
+        "geometry": 0.717948717948718,
+        "intended_radius": 0.41025641025641024,
+        "needed_speed": 0.6538461538461539
+      },
+      {
+        "index": 76,
+        "measured_tracking": 0.5,
+        "required_rate": 0.16666666666666666,
+        "geometry": 0.6666666666666666,
+        "intended_radius": 0.6666666666666666,
+        "needed_speed": 0.5
+      },
+      {
+        "index": 77,
+        "measured_tracking": 0.7948717948717948,
+        "required_rate": 0.8205128205128205,
+        "geometry": 0.6410256410256411,
+        "intended_radius": 0.717948717948718,
+        "needed_speed": 0.32051282051282054
+      },
+      {
+        "index": 79,
+        "measured_tracking": 0.5555555555555556,
+        "required_rate": 0.3333333333333333,
+        "geometry": 0.5555555555555556,
+        "intended_radius": 0.3888888888888889,
+        "needed_speed": 0.8055555555555556
+      },
+      {
+        "index": 81,
+        "measured_tracking": 0.9642857142857143,
+        "required_rate": 0.8928571428571429,
+        "geometry": 0.5357142857142857,
+        "intended_radius": 0.17857142857142858,
+        "needed_speed": 0.7678571428571429
+      },
+      {
+        "index": 83,
+        "measured_tracking": 0.5079365079365079,
+        "required_rate": 0.5555555555555556,
+        "geometry": 0.6666666666666666,
+        "intended_radius": 0.7142857142857143,
+        "needed_speed": 0.49206349206349204
+      },
+      {
+        "index": 85,
+        "measured_tracking": 0.5,
+        "required_rate": 0.4,
+        "geometry": 0.7,
+        "intended_radius": 0.7,
+        "needed_speed": 0.8
+      },
+      {
+        "index": 88,
+        "measured_tracking": 0.6153846153846154,
+        "required_rate": 0.6153846153846154,
+        "geometry": 0.6153846153846154,
+        "intended_radius": 0.46153846153846156,
+        "needed_speed": 0.6538461538461539
+      },
+      {
+        "index": 97,
+        "measured_tracking": 0.2857142857142857,
+        "required_rate": 1.0,
+        "geometry": 0.21428571428571427,
+        "intended_radius": 0.21428571428571427,
+        "needed_speed": 0.8214285714285714
+      },
+      {
+        "index": 100,
+        "measured_tracking": 0.9166666666666666,
+        "required_rate": 0.9166666666666666,
+        "geometry": 0.6041666666666666,
+        "intended_radius": 0.6875,
+        "needed_speed": 0.53125
+      },
+      {
+        "index": 104,
+        "measured_tracking": 0.46153846153846156,
+        "required_rate": 0.358974358974359,
+        "geometry": 0.8974358974358975,
+        "intended_radius": 0.8205128205128205,
+        "needed_speed": 0.7435897435897436
+      },
+      {
+        "index": 106,
+        "measured_tracking": 0.7833333333333333,
+        "required_rate": 0.38333333333333336,
+        "geometry": 0.5833333333333334,
+        "intended_radius": 0.5333333333333333,
+        "needed_speed": 0.7083333333333334
+      },
+      {
+        "index": 107,
+        "measured_tracking": 1.0,
+        "required_rate": 1.0,
+        "geometry": 0.0,
+        "intended_radius": 0.0,
+        "needed_speed": 1.0
+      },
+      {
+        "index": 109,
+        "measured_tracking": 1.0,
+        "required_rate": 0.4166666666666667,
+        "geometry": 0.5416666666666666,
+        "intended_radius": 0.4583333333333333,
+        "needed_speed": 0.8958333333333334
+      },
+      {
+        "index": 113,
+        "measured_tracking": 0.8166666666666667,
+        "required_rate": 0.8833333333333333,
+        "geometry": 0.8,
+        "intended_radius": 0.6166666666666667,
+        "needed_speed": 0.8166666666666667
+      },
+      {
+        "index": 114,
+        "measured_tracking": 0.3333333333333333,
+        "required_rate": 0.3333333333333333,
+        "geometry": 0.6666666666666666,
+        "intended_radius": 0.6666666666666666,
+        "needed_speed": 0.25
+      },
+      {
+        "index": 116,
+        "measured_tracking": 0.6944444444444444,
+        "required_rate": 0.6388888888888888,
+        "geometry": 0.6944444444444444,
+        "intended_radius": 0.6944444444444444,
+        "needed_speed": 0.7777777777777778
+      },
+      {
+        "index": 119,
+        "measured_tracking": 0.9285714285714286,
+        "required_rate": 0.5,
+        "geometry": 0.8571428571428571,
+        "intended_radius": 0.75,
+        "needed_speed": 0.8214285714285714
+      },
+      {
+        "index": 120,
+        "measured_tracking": 0.36507936507936506,
+        "required_rate": 0.2857142857142857,
+        "geometry": 0.746031746031746,
+        "intended_radius": 0.7936507936507936,
+        "needed_speed": 0.0873015873015873
+      },
+      {
+        "index": 121,
+        "measured_tracking": 0.41025641025641024,
+        "required_rate": 0.4358974358974359,
+        "geometry": 0.7435897435897436,
+        "intended_radius": 0.6923076923076923,
+        "needed_speed": 0.5897435897435898
+      },
+      {
+        "index": 123,
+        "measured_tracking": 0.16666666666666666,
+        "required_rate": 0.0,
+        "geometry": 1.0,
+        "intended_radius": 1.0,
+        "needed_speed": 0.6666666666666666
+      },
+      {
+        "index": 124,
+        "measured_tracking": 1.0,
+        "required_rate": 0.2,
+        "geometry": 0.4,
+        "intended_radius": 0.26666666666666666,
+        "needed_speed": 0.9666666666666667
+      },
+      {
+        "index": 125,
+        "measured_tracking": 0.5,
+        "required_rate": 0.5,
+        "geometry": 0.14285714285714285,
+        "intended_radius": 0.10714285714285714,
+        "needed_speed": 0.19642857142857142
+      },
+      {
+        "index": 127,
+        "measured_tracking": 0.609375,
+        "required_rate": 0.65625,
+        "geometry": 0.78125,
+        "intended_radius": 0.640625,
+        "needed_speed": 0.8359375
+      },
+      {
+        "index": 128,
+        "measured_tracking": 0.9230769230769231,
+        "required_rate": 0.9230769230769231,
+        "geometry": 0.41025641025641024,
+        "intended_radius": 0.3076923076923077,
+        "needed_speed": 0.5
+      },
+      {
+        "index": 131,
+        "measured_tracking": 0.0,
+        "required_rate": 0.125,
+        "geometry": 0.375,
+        "intended_radius": 0.375,
+        "needed_speed": 0.78125
+      },
+      {
+        "index": 132,
+        "measured_tracking": 0.07142857142857142,
+        "required_rate": 0.03571428571428571,
+        "geometry": 0.42857142857142855,
+        "intended_radius": 0.4642857142857143,
+        "needed_speed": 0.30357142857142855
+      },
+      {
+        "index": 133,
+        "measured_tracking": 1.0,
+        "required_rate": 0.6,
+        "geometry": 0.13333333333333333,
+        "intended_radius": 0.06666666666666667,
+        "needed_speed": 0.4666666666666667
+      },
+      {
+        "index": 139,
+        "measured_tracking": 0.9333333333333333,
+        "required_rate": 0.9333333333333333,
+        "geometry": 0.4,
+        "intended_radius": 0.9333333333333333,
+        "needed_speed": 0.13333333333333333
+      },
+      {
+        "index": 142,
+        "measured_tracking": 0.9,
+        "required_rate": 0.5,
+        "geometry": 0.43333333333333335,
+        "intended_radius": 0.4,
+        "needed_speed": 0.5166666666666667
+      },
+      {
+        "index": 150,
+        "measured_tracking": 0.9682539682539683,
+        "required_rate": 0.7777777777777778,
+        "geometry": 0.31746031746031744,
+        "intended_radius": 0.14285714285714285,
+        "needed_speed": 0.5634920634920635
+      },
+      {
+        "index": 157,
+        "measured_tracking": 0.1282051282051282,
+        "required_rate": 0.07692307692307693,
+        "geometry": 0.8974358974358975,
+        "intended_radius": 0.6666666666666666,
+        "needed_speed": 0.5512820512820513
+      },
+      {
+        "index": 162,
+        "measured_tracking": 0.7818181818181819,
+        "required_rate": 0.7636363636363637,
+        "geometry": 0.23636363636363636,
+        "intended_radius": 0.23636363636363636,
+        "needed_speed": 0.4090909090909091
+      },
+      {
+        "index": 164,
+        "measured_tracking": 0.9272727272727272,
+        "required_rate": 0.7454545454545455,
+        "geometry": 0.7636363636363637,
+        "intended_radius": 0.6545454545454545,
+        "needed_speed": 0.7272727272727273
+      },
+      {
+        "index": 165,
+        "measured_tracking": 0.5272727272727272,
+        "required_rate": 0.5818181818181818,
+        "geometry": 0.7090909090909091,
+        "intended_radius": 0.6363636363636364,
+        "needed_speed": 0.5454545454545454
+      },
+      {
+        "index": 166,
+        "measured_tracking": 0.7142857142857143,
+        "required_rate": 0.0,
+        "geometry": 0.8571428571428571,
+        "intended_radius": 0.8571428571428571,
+        "needed_speed": 0.9285714285714286
+      },
+      {
+        "index": 167,
+        "measured_tracking": 1.0,
+        "required_rate": 1.0,
+        "geometry": 0.9833333333333333,
+        "intended_radius": 0.9333333333333333,
+        "needed_speed": 0.9916666666666667
+      },
+      {
+        "index": 168,
+        "measured_tracking": 0.9583333333333334,
+        "required_rate": 0.9583333333333334,
+        "geometry": 1.0,
+        "intended_radius": 1.0,
+        "needed_speed": 1.0
+      },
+      {
+        "index": 171,
+        "measured_tracking": 0.359375,
+        "required_rate": 0.234375,
+        "geometry": 0.875,
+        "intended_radius": 0.828125,
+        "needed_speed": 0.578125
+      },
+      {
+        "index": 178,
+        "measured_tracking": 1.0,
+        "required_rate": 0.5909090909090909,
+        "geometry": 0.6818181818181818,
+        "intended_radius": 0.5,
+        "needed_speed": 0.7727272727272727
+      },
+      {
+        "index": 179,
+        "measured_tracking": 0.7692307692307693,
+        "required_rate": 0.7948717948717948,
+        "geometry": 0.41025641025641024,
+        "intended_radius": 0.5128205128205128,
+        "needed_speed": 0.3974358974358974
+      },
+      {
+        "index": 181,
+        "measured_tracking": 0.7708333333333334,
+        "required_rate": 0.5833333333333334,
+        "geometry": 0.7916666666666666,
+        "intended_radius": 0.625,
+        "needed_speed": 0.8854166666666666
+      },
+      {
+        "index": 186,
+        "measured_tracking": 0.39285714285714285,
+        "required_rate": 0.35714285714285715,
+        "geometry": 0.6428571428571429,
+        "intended_radius": 0.6428571428571429,
+        "needed_speed": 0.4642857142857143
+      },
+      {
+        "index": 187,
+        "measured_tracking": 0.5208333333333334,
+        "required_rate": 0.2916666666666667,
+        "geometry": 0.7708333333333334,
+        "intended_radius": 0.6041666666666666,
+        "needed_speed": 0.8125
+      },
+      {
+        "index": 189,
+        "measured_tracking": 0.2727272727272727,
+        "required_rate": 0.18181818181818182,
+        "geometry": 0.0,
+        "intended_radius": 0.0,
+        "needed_speed": 0.9545454545454546
+      },
+      {
+        "index": 190,
+        "measured_tracking": 0.5555555555555556,
+        "required_rate": 0.4444444444444444,
+        "geometry": 0.6296296296296297,
+        "intended_radius": 0.5185185185185185,
+        "needed_speed": 0.8518518518518519
+      },
+      {
+        "index": 193,
+        "measured_tracking": 0.6875,
+        "required_rate": 0.578125,
+        "geometry": 0.703125,
+        "intended_radius": 0.671875,
+        "needed_speed": 0.84375
+      },
+      {
+        "index": 194,
+        "measured_tracking": 0.8095238095238095,
+        "required_rate": 0.6507936507936508,
+        "geometry": 0.9523809523809523,
+        "intended_radius": 0.9047619047619048,
+        "needed_speed": 0.9920634920634921
+      },
+      {
+        "index": 198,
+        "measured_tracking": 1.0,
+        "required_rate": 1.0,
+        "geometry": 0.2,
+        "intended_radius": 0.06666666666666667,
+        "needed_speed": 1.0
+      },
+      {
+        "index": 201,
+        "measured_tracking": 0.4444444444444444,
+        "required_rate": 0.3611111111111111,
+        "geometry": 0.3611111111111111,
+        "intended_radius": 0.4722222222222222,
+        "needed_speed": 0.1388888888888889
+      }
+    ],
+    "means": {
+      "measured_tracking": 0.6709554706206492,
+      "required_rate": 0.5620641635150564,
+      "geometry": 0.5859746755394077,
+      "intended_radius": 0.5547252825712647,
+      "needed_speed": 0.6434650739059222
+    },
+    "displaced": {
+      "reset": {
+        "changed": 40,
+        "gained": [
+          61,
+          64,
+          67,
+          83,
+          106,
+          114,
+          179
+        ],
+        "lost": [
+          100,
+          164
+        ]
+      },
+      "frozen": {
+        "changed": 26,
+        "gained": [
+          83,
+          107
+        ],
+        "lost": [
+          77,
+          123,
+          128,
+          198
+        ]
+      },
+      "geometry": {
+        "changed": 81,
+        "gained": [
+          61,
+          64,
+          67,
+          81,
+          107,
+          114,
+          116,
+          150,
+          179
+        ],
+        "lost": [
+          74,
+          85,
+          109,
+          119,
+          120,
+          121,
+          123,
+          131,
+          157,
+          164,
+          165,
+          171,
+          186
+        ]
+      },
+      "simple": {
+        "changed": 43,
+        "gained": [
+          61,
+          63,
+          64,
+          67,
+          83,
+          106,
+          114,
+          179,
+          193,
+          194
+        ],
+        "lost": [
+          97,
+          109,
+          121,
+          125,
+          131,
+          198
+        ]
+      },
+      "wins": {
+        "changed": 29,
+        "gained": [
+          64,
+          67,
+          76,
+          83,
+          114
+        ],
+        "lost": [
+          121,
+          164
+        ]
+      },
+      "faults": {
+        "changed": 14,
+        "gained": [
+          64,
+          67,
+          83,
+          106
+        ],
+        "lost": []
+      }
+    },
+    "missing": 0,
+    "actions": 1205
+  },
+  "pins": {
+    "artifacts/cl035_posture_transfer/practice.npz": "d84add68a51d73298d9338f8125617ac9e6b04a69bc74f5ce4a786d41250217a",
+    "artifacts/cl034_redundancy/practice.npz": "87bf81b2dd184ec05cb3065b945d2187180b8ee7149b5ed2998a7c8d8302a00e",
+    "artifacts/cl035_posture_transfer/results.json": "a30457755e420091cc502841052c8478edc7f257ce8be526fa6f36c58968ec91",
+    "artifacts/cl034_redundancy/results.json": "9812c8bea4779615ab80772eb327c0170a3d9ce4adeea64d247fae7f7a4e0d73"
+  }
+}

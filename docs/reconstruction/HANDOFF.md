@@ -2,6 +2,8 @@
 
 ## Active research · 15 December 2026
 
+[High-shot practice](2026-12-15-continual.md#tracking-a-high-drive-from-experience) · [Earlier reach](../../artifacts/cl032_upper_access/README.md) · [Encoder feedback](../../artifacts/cl033_tracking/README.md) · [Posture learning](../../artifacts/cl034_redundancy/README.md) · [Transfer and retention](../../artifacts/cl035_posture_transfer/README.md)
+
 [Latest findings and next steps](2026-12-15-continual.md) · [Timing](../../artifacts/cl029_contact_phase/README.md) · [Vertical reach](../../artifacts/cl030_reach/README.md) · [Earlier game controllers](../../artifacts/cl031_archive_motor/README.md)
 
 ## Previous research · 14 December 2026
