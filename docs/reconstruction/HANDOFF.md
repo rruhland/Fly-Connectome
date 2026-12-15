@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Depth goals](../../artifacts/cl265_depth_transfer/README.md) · [Surface switches](../../artifacts/cl264_surface_switch/README.md) · [Independent replication](../../artifacts/cl263_surface_repeat/README.md) · [Surface learning](../../artifacts/cl262_surface_memory/README.md) · [Changing departure](../../artifacts/cl261_range_control/README.md) · [Next investigation](2026-12-15-continual.md#learning-which-action-helps)
+[White-ball video](../../artifacts/cl267_color_drop/white-ball.mp4) · [Transfer with a camera gap](../../artifacts/cl267_color_drop/README.md) · [Color benchmark](../../artifacts/cl266_ball_color/README.md) · [Next investigation](2026-12-15-continual.md#white-ball-and-interrupted-tracking)
+
+[Depth goals](../../artifacts/cl265_depth_transfer/README.md) · [Surface switches](../../artifacts/cl264_surface_switch/README.md) · [Independent replication](../../artifacts/cl263_surface_repeat/README.md) · [Surface learning](../../artifacts/cl262_surface_memory/README.md) · [Changing departure](../../artifacts/cl261_range_control/README.md)
 
 [Live surface check](../../artifacts/cl260_surface_witness/README.md) · [Informed rebound control](../../artifacts/cl259_rebound/README.md)
 
