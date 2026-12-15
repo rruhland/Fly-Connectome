@@ -2,7 +2,13 @@
 
 ## Active research · 15 December 2026
 
-[Feedback and protection](../../artifacts/cl280_signal_credit/README.md) · [Independent repeat](../../artifacts/cl279_joint_repeat/README.md) · [Joint changes](../../artifacts/cl278_joint_changes/README.md) · [Anticipation memory](../../artifacts/cl277_reply_memory/README.md) · [Next investigation](2026-12-15-continual.md#what-does-each-memory-learn)
+[Cross-launch low recall](../../artifacts/cl289_ready_recall/README.md) · [Common preparation](../../artifacts/cl288_ready/README.md) · [Next investigation](2026-12-15-continual.md#can-the-arm-prepare-for-either-side)
+
+[Shared angle model](../../artifacts/cl287_angle_relation/README.md) · [Selective feedback](../../artifacts/cl286_action_credit/README.md) · [Award evidence](../../artifacts/cl285_wrist_odds/README.md) · [Memory interference](../../artifacts/cl284_wrist_writes/README.md)
+
+[Fast tool switches](../../artifacts/cl283_wrist_switch/README.md) · [Single jaw edge](../../artifacts/cl282_wrist_edge/README.md) · [Wrist camera](../../artifacts/cl281_wrist_grounding/README.md)
+
+[Feedback and protection](../../artifacts/cl280_signal_credit/README.md) · [Independent repeat](../../artifacts/cl279_joint_repeat/README.md) · [Joint changes](../../artifacts/cl278_joint_changes/README.md) · [Anticipation memory](../../artifacts/cl277_reply_memory/README.md)
 
 [Live low stroke](../../artifacts/cl276_live_low/README.md) · [Cross-launch stroke](../../artifacts/cl275_shared_stroke/README.md) · [Early movement](../../artifacts/cl274_pre_reply/README.md)
 
