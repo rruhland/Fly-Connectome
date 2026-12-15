@@ -2,7 +2,11 @@
 
 ## Active research · 15 December 2026
 
-[Acquisition and retention](../../artifacts/cl130_goal_acquisition/README.md) · [Goal response](../../artifacts/cl129_goal_response/README.md) · [Half-table switches](../../artifacts/cl128_half_table/README.md) · [Next investigation](2026-12-15-continual.md#learning-a-new-table-goal-and-keeping-prior-wins)
+[Changing tools and goals](../../artifacts/cl137_relative_response/README.md) · [Grip inference](../../artifacts/cl132_hidden_grip/README.md) · [Action conflicts](../../artifacts/cl131_grip_goals/README.md) · [Next investigation](2026-12-15-continual.md#reading-the-grip-and-preparing-the-next-stroke)
+
+[Unseen games](../../artifacts/cl136_prepared_fresh/README.md) · [Restricting the high stroke](../../artifacts/cl135_prepared_only/README.md) · [Fresh preparation](../../artifacts/cl134_high_transfer/README.md) · [High motor](../../artifacts/cl133_live_high/README.md)
+
+[Acquisition and retention](../../artifacts/cl130_goal_acquisition/README.md) · [Goal response](../../artifacts/cl129_goal_response/README.md) · [Half-table switches](../../artifacts/cl128_half_table/README.md) · [Goal memory decisions](2026-12-15-continual.md#learning-a-new-table-goal-and-keeping-prior-wins)
 
 [Longer handle](../../artifacts/cl127_leverage/README.md) · [Camera preview](../../artifacts/cl126_preview/README.md) · [Preparation time](../../artifacts/cl125_high_window/README.md) · [Overlapping postures](../../artifacts/cl124_overlap_response/README.md)
 
