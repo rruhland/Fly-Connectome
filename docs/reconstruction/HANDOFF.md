@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Gripper reference](../../artifacts/cl250_jaw_context/README.md) · [Camera changes](../../artifacts/cl249_camera_context/README.md) · [Appearance and switching](../../artifacts/cl248_context_recall/README.md) · [Next investigation](2026-12-15-continual.md#learning-an-unknown-racket-change)
+[Nearest failure replication](../../artifacts/cl253_risk_repeat/README.md) · [Opening risk](../../artifacts/cl252_opening_risk/README.md) · [Rally to serve transfer](../../artifacts/cl251_serve_transfer/README.md) · [Next investigation](2026-12-15-continual.md#from-later-returns-to-opening-serves)
+
+[Gripper reference](../../artifacts/cl250_jaw_context/README.md) · [Camera changes](../../artifacts/cl249_camera_context/README.md) · [Appearance and switching](../../artifacts/cl248_context_recall/README.md)
 
 [Tool replication](../../artifacts/cl247_tool_repeat/README.md) · [Chosen outcomes](../../artifacts/cl246_tool_memory/README.md) · [Wrist action effects](../../artifacts/cl245_tool_contrast/README.md)
 
