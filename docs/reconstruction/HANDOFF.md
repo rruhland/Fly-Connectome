@@ -2,7 +2,11 @@
 
 ## Active research · 15 December 2026
 
-[Early movement](../../artifacts/cl199_far_preparation/README.md) · [Far-side cue](../../artifacts/cl198_far_cue/README.md) · [Next investigation](2026-12-15-continual.md#choosing-the-first-movement-before-the-net)
+[Direct correction](../../artifacts/cl205_center_control/README.md) · [Varied practice](../../artifacts/cl204_diverse_practice/README.md) · [Arm model](../../artifacts/cl203_motion_steps/README.md) · [Next investigation](2026-12-15-continual.md#learning-the-arm-from-varied-table-practice)
+
+[Center prediction](../../artifacts/cl202_center_memory/README.md) · [Repeated contacts](../../artifacts/cl201_repeat_contact/README.md) · [Impact differences](../../artifacts/cl200_impact_contrast/README.md)
+
+[Early movement](../../artifacts/cl199_far_preparation/README.md) · [Far-side cue](../../artifacts/cl198_far_cue/README.md)
 
 [First drops](../../artifacts/cl197_mapping_drop/README.md) · [Comparison video](../../artifacts/cl197_mapping_drop/first-drops.mp4)
 
