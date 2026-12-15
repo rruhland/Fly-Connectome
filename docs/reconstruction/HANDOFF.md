@@ -2,7 +2,11 @@
 
 ## Active research · 15 December 2026
 
-[Posture memory](../../artifacts/cl122_pose_context/README.md) · [Vertical recall](../../artifacts/cl123_vertical_recall/README.md) · [Local gain](../../artifacts/cl121_local_gain/README.md) · [Wrist transfer](../../artifacts/cl117_drop_motion/README.md) · [Next investigation](2026-12-15-continual.md#trajectory-transfer-and-memory-across-posture-changes)
+[Acquisition and retention](../../artifacts/cl130_goal_acquisition/README.md) · [Goal response](../../artifacts/cl129_goal_response/README.md) · [Half-table switches](../../artifacts/cl128_half_table/README.md) · [Next investigation](2026-12-15-continual.md#learning-a-new-table-goal-and-keeping-prior-wins)
+
+[Longer handle](../../artifacts/cl127_leverage/README.md) · [Camera preview](../../artifacts/cl126_preview/README.md) · [Preparation time](../../artifacts/cl125_high_window/README.md) · [Overlapping postures](../../artifacts/cl124_overlap_response/README.md)
+
+[Posture memory](../../artifacts/cl122_pose_context/README.md) · [Vertical recall](../../artifacts/cl123_vertical_recall/README.md) · [Local gain](../../artifacts/cl121_local_gain/README.md) · [Wrist transfer](../../artifacts/cl117_drop_motion/README.md) · [Recall decisions](2026-12-15-continual.md#trajectory-transfer-and-memory-across-posture-changes)
 
 [Stand practice](../../artifacts/cl120_refine/README.md) · [After the rebound](../../artifacts/cl119_rebound/README.md) · [Complete approach](../../artifacts/cl118_swing_path/README.md)
 
