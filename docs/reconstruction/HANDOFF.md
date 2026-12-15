@@ -2,7 +2,11 @@
 
 ## Active research · 15 December 2026
 
-[Online aiming](../../artifacts/cl116_aim_memory/README.md) · [Vertical movement](../../artifacts/cl115_vertical_drive/README.md) · [Lateral projection](../../artifacts/cl114_lateral/README.md) · [Changed commands](../../artifacts/cl113_phase_response/README.md) · [Movement memory](../../artifacts/cl112_motion_memory/README.md) · [Next investigation](2026-12-15-continual.md#movement-prediction-and-actual-control)
+[Posture memory](../../artifacts/cl122_pose_context/README.md) · [Vertical recall](../../artifacts/cl123_vertical_recall/README.md) · [Local gain](../../artifacts/cl121_local_gain/README.md) · [Wrist transfer](../../artifacts/cl117_drop_motion/README.md) · [Next investigation](2026-12-15-continual.md#trajectory-transfer-and-memory-across-posture-changes)
+
+[Stand practice](../../artifacts/cl120_refine/README.md) · [After the rebound](../../artifacts/cl119_rebound/README.md) · [Complete approach](../../artifacts/cl118_swing_path/README.md)
+
+[Online aiming](../../artifacts/cl116_aim_memory/README.md) · [Vertical movement](../../artifacts/cl115_vertical_drive/README.md) · [Lateral projection](../../artifacts/cl114_lateral/README.md) · [Changed commands](../../artifacts/cl113_phase_response/README.md) · [Movement memory](../../artifacts/cl112_motion_memory/README.md) · [Prediction decisions](2026-12-15-continual.md#movement-prediction-and-actual-control)
 
 [Nominal grip controls](../../artifacts/cl111_opening/README.md) · [Fresh early movement](../../artifacts/cl110_live_windup/README.md) · [Online windup](../../artifacts/cl109_windup/README.md) · [Posture input vs execution](../../artifacts/cl108_body_key/README.md) · [Whole-game recovery](../../artifacts/cl107_live_recovery/README.md) · [Recovery and motor](2026-12-15-continual.md#matching-a-recovery-movement-to-the-deployed-motor)
 
