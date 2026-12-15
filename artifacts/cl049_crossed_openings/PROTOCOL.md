@@ -1,0 +1,5 @@
+# CL049 · Does one opening dominate on both mounts?
+
+Complete the missing cell in CL048 on all twelve known TT2280 starts. Play direct TT2051 on the original clamp on every movement including openings. Retain the TT2260 rival, score, command checks and camera setup. Measure total and median, zeros, answered replies, acquisitions and outcomes. Compare the two mounts with the same motor, plus the two opening movements within each mount. Include every start, even an unusable first serve. Check the opening camera tracks, motor input, action differences, contacts and changed wins before interpreting any effect. Later opponent trajectories are endogenous.
+
+Consider a follow-up test of behavioral adaptation only if the better opening movement reverses by fixture and the cost of using the wrong movement on each fixture is at least four opening awards out of twelve, and at least three paired opening opportunities per fixture have the same direct command across fixtures to tolerance 1e−8. Otherwise keep the best common action as the baseline. No stand reach or qualification claim. No reclassification of CL048 as online learning.
