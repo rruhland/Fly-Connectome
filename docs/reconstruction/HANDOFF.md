@@ -2,7 +2,11 @@
 
 ## Active research · 15 December 2026
 
-[Direct correction](../../artifacts/cl205_center_control/README.md) · [Varied practice](../../artifacts/cl204_diverse_practice/README.md) · [Arm model](../../artifacts/cl203_motion_steps/README.md) · [Next investigation](2026-12-15-continual.md#learning-the-arm-from-varied-table-practice)
+[Opening angle](../../artifacts/cl212_opening_angle/README.md) · [Local dynamics](../../artifacts/cl211_local_motion/README.md) · [Next investigation](2026-12-15-continual.md#learning-effects-and-wrist-scale-from-the-arm-itself)
+
+[One experience](../../artifacts/cl210_single_scale/README.md) · [Wrist adaptation](../../artifacts/cl209_scale_memory/README.md) · [Scale test](../../artifacts/cl208_wrist_scale/README.md) · [Velocity measurement](../../artifacts/cl207_interval_limit/README.md) · [Command effects](../../artifacts/cl206_motion_effect/README.md)
+
+[Direct correction](../../artifacts/cl205_center_control/README.md) · [Varied practice](../../artifacts/cl204_diverse_practice/README.md) · [Arm model](../../artifacts/cl203_motion_steps/README.md)
 
 [Center prediction](../../artifacts/cl202_center_memory/README.md) · [Repeated contacts](../../artifacts/cl201_repeat_contact/README.md) · [Impact differences](../../artifacts/cl200_impact_contrast/README.md)
 
