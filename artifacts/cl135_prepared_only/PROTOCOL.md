@@ -1,0 +1,5 @@
+# CL135 · Does the high motor need the early preparation?
+
+A missing control suggested by the CL134 losses. Both CL133 and CL134 rosters are now development data. Freeze the same preparation cue and commands. Switch to CL079 at normal onset only on an earned shot with height above 1.04 m for which preparation was active immediately beforehand. Keep TT2051 elsewhere. No tuning, new practice or writes. Original stand, grip, public inputs and TT2260. Replay the 32 new native complete games independently.
+
+Compare on each roster against stock and central CL133/134 through the first changed command and separately on full games. To justify one new roster require on each vs stock at least two direct saves, zero direct losses, two more legal returns in total, no median decline, no added immediate failures and no added opponent misses. Report displacement vs central too. Retain the existing 99% requirement for qualification. Stop refining these thresholds on both rosters. Recount every launch and serve, shot variety and first choices. This estimates the value of the combined behavior. It cannot separate the early movement from its interaction with CL079.
