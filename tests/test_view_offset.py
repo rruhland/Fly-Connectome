@@ -12,6 +12,10 @@ def test_offset_uses_only_chosen_earlier_impact():
         keys = [c['key'] for c in h]
         assert h==s.play('align',keys,bank,traces)
         traces[0,0,h[0]['policy']]['impulse']['updates'] = []
+        for a,i in s.prior.ORDER:
+            for role in ('reset','positive','negative'):
+                if (a,i,role) not in traces:
+                    traces[a,i,role] = s._read(s.prior.job.folder(a,role)/f'fixed-{i:02}.json.gz')
         changed = s.play('align',keys,bank,traces)
         assert h[0]['policy']==changed[0]['policy']
         assert changed[1]['before']==0.
