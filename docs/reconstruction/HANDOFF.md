@@ -2,7 +2,11 @@
 
 ## Active research · 15 December 2026
 
-[Opening angle](../../artifacts/cl212_opening_angle/README.md) · [Local dynamics](../../artifacts/cl211_local_motion/README.md) · [Next investigation](2026-12-15-continual.md#learning-effects-and-wrist-scale-from-the-arm-itself)
+[Motion memory](../../artifacts/cl217_motion_carry/README.md) · [First-stroke adaptation](../../artifacts/cl216_first_motion/README.md) · [Next investigation](2026-12-15-continual.md#opponent-deliveries-and-adaptation-during-a-stroke)
+
+[Low edges](../../artifacts/cl215_low_edge/README.md) · [Stand reach](../../artifacts/cl214_stand_screen/README.md) · [Delivered variation](../../artifacts/cl213_delivery_audit/README.md)
+
+[Opening angle](../../artifacts/cl212_opening_angle/README.md) · [Local dynamics](../../artifacts/cl211_local_motion/README.md)
 
 [One experience](../../artifacts/cl210_single_scale/README.md) · [Wrist adaptation](../../artifacts/cl209_scale_memory/README.md) · [Scale test](../../artifacts/cl208_wrist_scale/README.md) · [Velocity measurement](../../artifacts/cl207_interval_limit/README.md) · [Command effects](../../artifacts/cl206_motion_effect/README.md)
 
