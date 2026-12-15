@@ -2,7 +2,11 @@
 
 ## Active research · 15 December 2026
 
-[Cross-launch low recall](../../artifacts/cl289_ready_recall/README.md) · [Common preparation](../../artifacts/cl288_ready/README.md) · [Next investigation](2026-12-15-continual.md#can-the-arm-prepare-for-either-side)
+[Individual updates](../../artifacts/cl294_stroke_writes/README.md) · [Local stroke memory](../../artifacts/cl293_stroke_credit/README.md) · [Movement options](../../artifacts/cl292_stroke_options/README.md) · [Next investigation](2026-12-15-continual.md#which-actions-transfer-between-starts)
+
+[Timed recovery](../../artifacts/cl291_expiry/README.md) · [Preparation credit](../../artifacts/cl290_prepare_credit/README.md)
+
+[Cross-launch low recall](../../artifacts/cl289_ready_recall/README.md) · [Common preparation](../../artifacts/cl288_ready/README.md)
 
 [Shared angle model](../../artifacts/cl287_angle_relation/README.md) · [Selective feedback](../../artifacts/cl286_action_credit/README.md) · [Award evidence](../../artifacts/cl285_wrist_odds/README.md) · [Memory interference](../../artifacts/cl284_wrist_writes/README.md)
 
