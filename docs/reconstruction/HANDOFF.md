@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Earlier shoulder preparation](../../artifacts/cl044_anticipation/README.md) · [FlyVis motion transfer](../../artifacts/cl043_fly_motion/README.md) · [Next investigation](2026-12-15-continual.md#earlier-preparation-and-a-fly-vision-comparison)
+[Racket mass and balance](../../artifacts/cl045_payload/README.md) · [Stroke changes](../../artifacts/cl046_load_response/README.md) · [Online load recognition](../../artifacts/cl047_load_memory/README.md) · [Next investigation](2026-12-15-continual.md#racket-loading-and-limits-of-adaptation)
+
+[Earlier shoulder preparation](../../artifacts/cl044_anticipation/README.md) · [FlyVis motion transfer](../../artifacts/cl043_fly_motion/README.md) · [Earlier decisions](2026-12-15-continual.md#earlier-preparation-and-a-fly-vision-comparison)
 
 [Shoulder tracking](2026-12-15-shoulder-tracking.md) · [Pitch](../../artifacts/cl039_pitch/README.md) · [Pre-contact motion](../../artifacts/cl040_authority/README.md) · [Blade-height memory](../../artifacts/cl041_rate_memory/README.md) · [Unseen movements](../../artifacts/cl042_shoulder_limit/README.md)
 
