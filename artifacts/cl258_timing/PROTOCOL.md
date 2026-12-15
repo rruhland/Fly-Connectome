@@ -1,0 +1,7 @@
+# CL258 · Replicate the timing-only correction on other launches
+
+After CL257, test its secondary timing-only result once on the 29 earned arrivals of the original player in CL255. These 12 launches are disjoint from the 28 used in CL257. CL255 already reported original outcomes, including 17 legal. No prior evaluation of post-bounce corrections here.
+
+Reuse the exact CL257 post-bounce cue. Use the updated time at the common reference plane while retaining the prior position and velocity. Compare against original and reversing only that timing change. Reproduce CL257's full correction with and without chosen-history residual feedback and launch reset. Also restrict those updates to the time dimension to isolate whether carry matters for timing. Use previous actual CL255 optical and outcome records exclusively. Do not use branch awards to train. Report reads and changes, displacements, contacts, ±1 mm stability and sensitivity to one launch. No eligibility for qualification.
+
+Consider timing for live follow-up only if it beats original and reversed clock in legal shots, does not lose stable shots against original and retains a positive legal gain after deleting its largest launch gain. Report carry as useful for full correction only if again above reset and direct, with separate comparison to the unchanged motor. Require timing memory to improve upon both direct timing and launch reset before further investigation. No threshold or correction-scale sweeps on these arrivals.
