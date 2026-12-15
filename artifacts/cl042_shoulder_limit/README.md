@@ -24,7 +24,7 @@ Compared with reset, carry improved 79 and worsened 46 unplayed predictions. Rem
 
 ## Reproduction
 
-The analysis used the three committed inputs at dd02c862. The JavaScript scoring and invariance checks ran directly in V8 on copies retrieved through GitHub, with ZIP CRC validation. The Node loader below is provided for reproduction from the repository with NumPy and requires no npm packages. Local CLI verification remains pending. It verifies Git blob hashes before decoding and writes a compact JSON report to standard output. Each changed prediction is identified by archive index and zero-based action number. The tests perturb unplayed feedback and later observations to detect leakage. Hindsight alone uses alternative outcomes for evaluation-time selection.
+The analysis used the three committed inputs at dd02c862. The JavaScript scoring and invariance checks ran directly in V8 on copies retrieved through GitHub, with ZIP CRC validation. The Node loader below is provided for reproduction from the repository with NumPy and requires no npm packages. The local Node and NumPy reproduction matched the original JSON byte for byte. It verifies Git blob hashes before decoding and writes a compact JSON report to standard output. Each changed prediction is identified by archive index and zero-based action number. The tests perturb unplayed feedback and later observations to detect leakage. Hindsight alone uses alternative outcomes for evaluation-time selection.
 
 ```sh
 node scripts/continual/shoulder_limit.mjs .venv/bin/python > /tmp/cl042.json
