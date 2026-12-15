@@ -1,0 +1,9 @@
+# CL225 · Standalone joint player
+
+[Protocol](PROTOCOL.md) · [Runtime](../../scripts/continual/arrival_motor.py) · [Export](../../scripts/continual/arrival_export.py) · [Data](motor.npz) · [Verification](export.json) · [Tests](../../tests/test_arrival_motor.py)
+
+The Python runtime uses NumPy, arrival_clock and path_condition. It loads 267,564 bytes of practice constants, including 248 joint paths, their local geometry and the 103-track fit. The training exporter requires the earlier native studies. At runtime no simulator, teacher, reference player, alternate action outcomes or prerecorded inputs from the test game are needed for the earned movement. A separate player must handle the opening and recovery. Supply a packet with position and velocity at the first credited incoming cue plus current encoders and references. Call observe on subsequent ticks, counting missing packets. End an unfinished measurement at the end of the incoming window. Keep the observer across launches. The controller has no change detector.
+
+The export reproduced all 114 frozen and updating forecasts and action sequences from [CL224](../cl224_position_stream/README.md) exactly using the same public body readings as the cut. Substituting the earlier game log's body readings gave identical source choices and at most 2.31 × 10⁻¹³ command difference. Every measurement matched the recorded tick. Median and 95th percentile choice time on the test host were 0.63 and 0.85 ms in a warm repeated call. This excludes camera processing and motor I/O. These are adapter checks. The changed trajectories still require live testing.
+
+From the repository root in the CL161 environment, regenerate via `python -m scripts.continual.arrival_export`. Check without replacing the model via `python -m pytest -q tests/test_arrival_motor.py`.
