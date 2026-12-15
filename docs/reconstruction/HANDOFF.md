@@ -1,8 +1,12 @@
 # M1B research handoff
 
-## Active research · 14 December 2026
+## Active research · 15 December 2026
 
-[Latest decisions and next steps](2026-12-14-continual.md#low-strokes-and-body-placement) · [Braking](../../artifacts/cl024_braking/README.md) · [Mount geometry](../../artifacts/cl025_mount_window/README.md) · [Loaded stand](../../artifacts/cl026_stand/README.md) · [Memory selection](../../artifacts/cl027_mount_memory/README.md) · [All heights](../../artifacts/cl028_body_transfer/README.md)
+[Latest findings and next steps](2026-12-15-continual.md) · [Timing](../../artifacts/cl029_contact_phase/README.md) · [Vertical reach](../../artifacts/cl030_reach/README.md) · [Earlier game controllers](../../artifacts/cl031_archive_motor/README.md)
+
+## Previous research · 14 December 2026
+
+[Prior decisions and next steps](2026-12-14-continual.md#low-strokes-and-body-placement) · [Braking](../../artifacts/cl024_braking/README.md) · [Mount geometry](../../artifacts/cl025_mount_window/README.md) · [Loaded stand](../../artifacts/cl026_stand/README.md) · [Memory selection](../../artifacts/cl027_mount_memory/README.md) · [All heights](../../artifacts/cl028_body_transfer/README.md)
 
 [Previous rapid flight decisions](2026-12-14-continual.md#flight-prediction-and-rapid-stroke-transfer) · [Rapid flight forecasts](../../artifacts/cl019_flight_memory/README.md) · [Stroke transfer](../../artifacts/cl020_flight_stroke/README.md) · [Motor gain](../../artifacts/cl021_gain_control/README.md) · [Timing memory](../../artifacts/cl022_latency_memory/README.md) · [Later transfer](../../artifacts/cl023_latency_transfer/README.md)
 

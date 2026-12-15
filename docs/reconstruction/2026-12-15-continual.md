@@ -1,0 +1,15 @@
+# Continual table research · 15 December 2026
+
+[Previous decisions](2026-12-14-continual.md#low-strokes-and-body-placement) · [Full ledger](continual-decisions.csv)
+
+## What changes when the base moves?
+
+[CL029](../../artifacts/cl029_contact_phase/README.md) measured the change in contact phase when shifting between fixtures. Advancing the original movement on the clamp by the extra travel time aligned common low rapid contacts to within 0.18 control ticks at the median. It also reduced forward face hits from 6/34 to 2/34. The unchanged stand had 32. Delaying the stand stroke similarly failed to restore higher returns. Stop clock tuning.
+
+[CL030](../../artifacts/cl030_reach/README.md) tested the independent reviewer's suggestion to cross timing with increased vertical reach on the stand. A coordinated displacement aiming 60 mm higher in a learned optical body model moved the paddle up by a median 31 mm at matched higher contacts. It also changed normal elevation by 4 degrees despite preserving commanded pitch. Neither timing condition improved paired returns for the 27 higher rapid arrivals. Stop this correction.
+
+The TT2051 comparisons concern one learned movement applied to all heights. The historical controllers used other movements too. Separate loss of an existing skill from lack of a usable high stroke in the selected generator.
+
+[CL031](../../artifacts/cl031_archive_motor/README.md) reproduced all 203 original recorded contact and award labels on the clamp. The historical controllers won 21/27 higher rapid arrivals on the clamp versus TT2051's nine. On the stand the same recorded commands produced just three, all already covered by TT2051. TT2051 on the stand wins 38/61 rapid versus 28/61 for the recorded actions on the original clamp. CL028's 16/61 clamp score was TT2051 alone. The stronger baseline matters. Recorded commands can depend on later observations on the original body. Never deploy this diagnostic as a player.
+
+**Next priority.** Establish a learnable action for the higher arrivals on one fixed body. On 15 of 16 higher rapid misses on the stand, the original TT2051 diagnostic at closest approach placed the ball above the racket center. In some the lateral error alone approaches or exceeds the blade radius. Check the reachable trajectory and clearance envelope at higher contact before adding further motor variants. Use the public optical track to find an earlier interception plane and the measured body model for rehearsal. A new action needs to change *realized* height and face alignment before testing memory. Begin with transfer from earlier practice versus a simple direct action in a small historical pilot. Track extra wins and displaced prior wins on different arrivals with no movement search during evaluation. Do not tune per-shot mounting position, repeat simple timing or vertical offsets, or spend fresh live assignments on the current stand. Keep the original qualifying setup, broad rapid challenge, online memory test and separate first-drop objectives.
