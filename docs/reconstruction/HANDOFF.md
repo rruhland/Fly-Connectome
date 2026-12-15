@@ -2,7 +2,11 @@
 
 ## Active research · 15 December 2026
 
-[Wrist events](../../artifacts/cl180_visible_events/README.md) · [Compact visibility](../../artifacts/cl179_event_transfer/README.md) · [Next investigation](2026-12-15-continual.md#contact-limits-and-learning-across-wrist-sensors)
+[Loaded shoulder](../../artifacts/cl184_early_faces/README.md) · [Fresh camera roster](../../artifacts/cl183_fresh_jaws/README.md) · [Next investigation](2026-12-15-continual.md#continuous-jaw-calibration-and-the-loaded-arm)
+
+[Table choices](../../artifacts/cl182_jaw_games/README.md) · [Gripper edges](../../artifacts/cl181_jaw_transfer/README.md)
+
+[Wrist events](../../artifacts/cl180_visible_events/README.md) · [Compact visibility](../../artifacts/cl179_event_transfer/README.md)
 
 [Native search](../../artifacts/cl178_native_discovery/README.md) · [Delayed strike](../../artifacts/cl177_delayed_strike/README.md) · [Encoder response](../../artifacts/cl176_encoder_inverse/README.md)
 
