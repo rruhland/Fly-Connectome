@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Camera transfer](../../artifacts/cl224_position_stream/README.md) · [Early timing](../../artifacts/cl223_arrival_clock/README.md) · [Conditioned paths](../../artifacts/cl222_path_condition/README.md) · [Next investigation](2026-12-15-continual.md#learning-the-arrival-clock)
+[Later shots](../../artifacts/cl227_successors/README.md) · [What past games taught](../../artifacts/cl226_arrival_writes/README.md) · [Complete games](../../artifacts/cl225_path_games/README.md) · [Next investigation](2026-12-15-continual.md#the-first-reply-and-the-rest-of-the-rally)
+
+[Camera transfer](../../artifacts/cl224_position_stream/README.md) · [Early timing](../../artifacts/cl223_arrival_clock/README.md) · [Conditioned paths](../../artifacts/cl222_path_condition/README.md)
 
 [Low stroke transfer](../../artifacts/cl221_low_recall/README.md) · [Aiming low](../../artifacts/cl220_low_aim/README.md)
 
