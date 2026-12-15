@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Visible bounce](../../artifacts/cl298_visible_bounce/README.md) · [Changing relationships](../../artifacts/cl297_relation_switch/README.md) · [Learning associations](../../artifacts/cl296_associated_changes/README.md) · [Drive and table changes](../../artifacts/cl295_drive_surface/README.md) · [Next investigation](2026-12-15-continual.md#when-can-joint-feedback-predict-the-ball)
+**Paused at [CL299](../../artifacts/cl299_long_drop/README.md).** All 56 wrist-only simulations verified. [Restart note](2026-12-15-continual.md#twelve-second-wrist-transfer). No pending runs.
+
+[Visible bounce](../../artifacts/cl298_visible_bounce/README.md) · [Changing relationships](../../artifacts/cl297_relation_switch/README.md) · [Learning associations](../../artifacts/cl296_associated_changes/README.md) · [Drive and table changes](../../artifacts/cl295_drive_surface/README.md)
 
 [Individual updates](../../artifacts/cl294_stroke_writes/README.md) · [Local stroke memory](../../artifacts/cl293_stroke_credit/README.md) · [Movement options](../../artifacts/cl292_stroke_options/README.md)
 
