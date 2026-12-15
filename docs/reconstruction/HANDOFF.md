@@ -2,9 +2,11 @@
 
 ## Active research · 15 December 2026
 
+[Live low stroke](../../artifacts/cl276_live_low/README.md) · [Cross-launch stroke](../../artifacts/cl275_shared_stroke/README.md) · [Early movement](../../artifacts/cl274_pre_reply/README.md) · [Next investigation](2026-12-15-continual.md#can-the-arm-prepare-before-the-opponent-hits)
+
 [Camera warning](../../artifacts/cl273_low_notice/README.md) · [Preparation time](../../artifacts/cl272_prep_time/README.md)
 
-[Practice on complete misses](../../artifacts/cl271_miss_practice/README.md) · [Joint stops](../../artifacts/cl270_bound_recall/README.md) · [Drive choice](../../artifacts/cl269_reach_memory/README.md) · [Stroke feedback](../../artifacts/cl268_stroke_feedback/README.md) · [Next investigation](2026-12-15-continual.md#when-must-low-preparation-begin)
+[Practice on complete misses](../../artifacts/cl271_miss_practice/README.md) · [Joint stops](../../artifacts/cl270_bound_recall/README.md) · [Drive choice](../../artifacts/cl269_reach_memory/README.md) · [Stroke feedback](../../artifacts/cl268_stroke_feedback/README.md)
 
 [White-ball video](../../artifacts/cl267_color_drop/white-ball.mp4) · [Transfer with a camera gap](../../artifacts/cl267_color_drop/README.md) · [Color benchmark](../../artifacts/cl266_ball_color/README.md)
 
