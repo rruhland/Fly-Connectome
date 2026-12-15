@@ -1,0 +1,5 @@
+# CL115 · Can the high stroke respond to vertical aiming?
+
+On the original CL079 higher movement, the ball was above the paddle center on 16 of 18 nominal encounters in CL114. For the same 18, raise the intended blade center by 40 or 80 mm or lower it by 40 mm as a direction check. Keep the original lateral treatment, donor rates, depth, normal, clock and bounds. Use the original projection around the selected demonstration. Preserve the rest of the movement. Repeat all nine displacements. No choice from the current referee state. Reproduce original awards.
+
+Ask whether any choice per input adds at least three all-nine awards including one in each panel, and measure the best fixed movement, displacements and effect on observed ball minus paddle height. If the test passes, study online calibration of vertical aim with public observations. A uniform change must add nominal and reliable wins without losses in either panel before any live test. These known samples only diagnose motion. Do not credit learned selection from hindsight. Stop this aim adjustment if the opportunity gate fails.
