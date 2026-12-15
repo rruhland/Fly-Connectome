@@ -2,7 +2,9 @@
 
 ## Active research · 15 December 2026
 
-[Height and reach](../../artifacts/cl066_arc_lift/README.md) · [Base comparison](../../artifacts/cl065_support/README.md) · [Next investigation](2026-12-15-continual.md#height-and-movement-on-earned-shots)
+[First-drop transfer](../../artifacts/cl070_first_roll/README.md) · [Video](../../artifacts/cl070_first_roll/paired.mp4) · [Shared action learning](../../artifacts/cl069_relative_action/README.md) · [Paired grip views](../../artifacts/cl068_paired_grip/README.md) · [Initial failure](../../artifacts/cl067_first_view/README.md) · [Next investigation](2026-12-15-continual.md#transfer-of-a-learned-wrist-correction-to-bouncing)
+
+[Height and reach](../../artifacts/cl066_arc_lift/README.md) · [Base comparison](../../artifacts/cl065_support/README.md) · [Stand decisions](2026-12-15-continual.md#height-and-movement-on-earned-shots)
 
 [Continuous lateral drive](../../artifacts/cl064_live_wing/README.md) · [Movement distillation](../../artifacts/cl063_wing_drive/README.md) · [Unseen tools](../../artifacts/cl062_unseen_tool/README.md) · [Live decisions](2026-12-15-continual.md#new-tools-and-movement-coverage-in-games)
 
