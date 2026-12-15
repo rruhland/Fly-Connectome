@@ -48,3 +48,14 @@ def test_native_rebound_comparisons():
         assert x['legal'][0]==57-x['lost_nominal']+x['added_nominal']
         if 'ceiling' in x:
             assert x['ceiling']==x['legal'][0]+x['rescued']==x['legal'][1]+x['displaced']
+
+
+def test_full_reissue_and_phase_screen():
+    from scripts.continual import surface_witness_score as witness
+    r = witness.report()
+    assert r==witness._read(witness.ROOT/'results.json')
+    assert r['n']==r['agreement']==8
+    assert r['legal']+sum(r['faults'].values())==r['n']
+    assert r['optical']<=r['n']
+    for x,y,z in r['ratios'].values():
+        assert 0<x<y<z
