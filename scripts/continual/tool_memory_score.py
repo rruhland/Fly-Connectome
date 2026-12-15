@@ -22,6 +22,7 @@ def stream(model,mode,x,launch,block,slots,read):
             h,table = brain.choose(x[i])
             if mode=='exact':
                 h = SHIFTS.index(-SHIFTS[slots[i]])
+                table = model.predict(x[i],mode)[h]
             side = int(read(i,h))
             updates.append((table,side))
             decisions.append((h,side,brain.prob.copy()))

@@ -24,3 +24,5 @@ Both fixed signs use the same 23 and 29 inputs from the same 14 and 13 launches.
 A fault after a reversal can mean either that the angle changed or that the arrival was hard. A stale correction can send the blade further from a usable angle and deny the learner a successful observation of the outgoing direction. Test a separate observable cue for tool recurrence. Keep the stronger simple controls.
 
 Use `python -m scripts.continual.tool_memory_score` under the CL161 environment. About .31 CPU seconds on cached interventions.
+
+**Audit note.** Review found that the unused belief trace for the supplied counter-rotation control followed the pre-override action likelihood. Reconstructed it using the executed action and checked every score, decision, award and other belief against the original output. All were unchanged. The margins remove a launch's observed score contribution and keep its effect on subsequent decisions. First five means five cues, which can include multiple decisions before the first update.
