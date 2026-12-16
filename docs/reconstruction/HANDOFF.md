@@ -2,12 +2,15 @@
 
 ## Active research · 16 December 2026
 
-[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl328)
+[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl334)
 
 The same per-cycle servo now runs full reactive games and wrist-only first drops. Contact goals still use different readouts. The eight CL312 online development starts had median one. All twelve CL317 simulated drops lasted four seconds, with no consistent benefit from further online updates. Broad qualification and hardware transfer remain open.
 
 | Question | Native tests and audits |
 |---|---|
+| Did table calibration help on a wrist drop? | [Cross-task control](../../artifacts/cl333_wrist_coordination/README.md) · [Command coverage](../../artifacts/cl334_motor_support/README.md) |
+| Can the arm redistribute motion when one joint saturates? | [Available motion](../../artifacts/cl331_free_joints/README.md) · [Native contact](../../artifacts/cl332_contact_limits/README.md) |
+| Can the learner remember without a supplied archive time? | [96 whole games](../../artifacts/cl330_active_recall/README.md) |
 | Can it correct during movement? | [Timing and public recognition](../../artifacts/cl329_midcourse/README.md) |
 | Did adaptation survive switching back? | [Weighted coordination](../../artifacts/cl327_weighted_coordination/README.md) · [64 whole-game switch trials](../../artifacts/cl328_active_switch/README.md) |
 | Can it learn changed joint controls? | [Inverse estimate](../../artifacts/cl324_joint_coupling/README.md) · [Forward calibration](../../artifacts/cl325_forward_coordination/README.md) · [Predictive evidence](../../artifacts/cl326_motor_evidence/README.md) |
