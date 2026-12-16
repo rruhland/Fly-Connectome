@@ -2,12 +2,14 @@
 
 ## Active research · 16 December 2026
 
-[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl317)
+[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl322)
 
 The same per-cycle servo now runs full reactive games and wrist-only first drops. Contact goals still use different readouts. The eight CL312 online development starts had median one. All twelve CL317 simulated drops lasted four seconds, with no consistent benefit from further online updates. Broad qualification and hardware transfer remain open.
 
 | Question | Native tests and audits |
 |---|---|
+| Did reward improve coordination? | [Shared projection](../../artifacts/cl320_effect_servo/README.md) · [Mirrored practice and opposite aims](../../artifacts/cl321_reward_coordination/README.md) · [Posture-conditioned direction](../../artifacts/cl322_rate_basis/README.md) |
+| What predicts an impact? | [Motor transfer](../../artifacts/cl318_shared_response/README.md) · [Optical impact observer](../../artifacts/cl319_contact_gain/README.md) |
 | Does the motor transfer to bouncing? | [Shared servo on wrist drops](../../artifacts/cl315_drop_velocity/README.md) · [First repeated visual flights](../../artifacts/cl316_visible_returns/README.md) · [Four-second learning comparison](../../artifacts/cl317_apex_memory/README.md) |
 | Can it play whole games? | [First complete games](../../artifacts/cl312_unassisted/README.md) · [Matched contact tests](../../artifacts/cl313_game_contrast/README.md) · [Recovery comparison](../../artifacts/cl314_reach_reserve/README.md) |
 | Does memory help on later shots? | [Persistent control screen](../../artifacts/cl310_continual_arrival/README.md) · [Live optical memory](../../artifacts/cl311_optical_servo/README.md) |
