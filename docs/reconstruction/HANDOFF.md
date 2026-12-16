@@ -2,9 +2,9 @@
 
 ## Active research · 16 December 2026
 
-[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl383)
+[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl386)
 
-A median of continuous direct commands from five recalled examples reached 48 legal returns on 55 playable development openings versus 40 for a single example. Learned source credit failed to beat that control. Whole-game comparison is next.
+The median command from five recalled movements with robust optical updates returned 23 of 24 opening shots and 34 of 57 later shots. Median streak two, one immediate failure and best seven on reused starts. Frozen and empirical comparisons failed. The robust advantage over frozen in games did not transfer to more legal openings on disjoint launches. The active hit still needs feedback from new observations.
 
 A timing and speed change let a future-informed teacher rescue all six selected low-shot misses, with two prior wins excluded. A common preparation reached 11 of 12 commanded references but returned none. The new encoder predictor also transferred poorly to wrist-only bouncing. Stop both approaches.
 
@@ -14,6 +14,7 @@ The same per-cycle servo now runs full reactive games and wrist-only first drops
 
 | Question | Native tests and audits |
 |---|---|
+| Does it work in games? | [72 games](../../artifacts/cl384_live_consensus/README.md) · [History and omitted writes](../../artifacts/cl385_consensus_carry/README.md) · [Batched controller](../../artifacts/cl386_fast_consensus/README.md) |
 | Does the recalled movement matter? | [Motor alternatives](../../artifacts/cl382_motor_neighborhood/README.md) · [Assigned reward on separate inputs](../../artifacts/cl383_earned_vote/README.md) |
 | What failed on changed actions? | [Bounded response](../../artifacts/cl379_bounded_response/README.md) · [Lateral aim](../../artifacts/cl380_aim_freedom/README.md) · [Cross-track feedback](../../artifacts/cl381_transverse/README.md) |
 | Can these movements share preparation? | [Native replay](../../artifacts/cl377_shared_preparation/README.md) · [Encoder learning and interference](../../artifacts/cl378_motion_memory/README.md) |
