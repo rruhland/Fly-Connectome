@@ -1,8 +1,12 @@
 # M1B research handoff
 
-## Active research · 15 December 2026
+## Active research · 16 December 2026
 
-**Paused at [CL299](../../artifacts/cl299_long_drop/README.md).** All 56 wrist-only simulations verified. [Restart note](2026-12-15-continual.md#twelve-second-wrist-transfer). No pending runs.
+[Shared control objective and decisions](2026-12-16-shared-control.md) · [First reach comparison](../../artifacts/cl300_shared_reach/README.md)
+
+## Previous session · 15 December 2026
+
+**Previous checkpoint at [CL299](../../artifacts/cl299_long_drop/README.md).** All 56 wrist-only simulations verified. [Restart note](2026-12-15-continual.md#twelve-second-wrist-transfer).
 
 [Visible bounce](../../artifacts/cl298_visible_bounce/README.md) · [Changing relationships](../../artifacts/cl297_relation_switch/README.md) · [Learning associations](../../artifacts/cl296_associated_changes/README.md) · [Drive and table changes](../../artifacts/cl295_drive_surface/README.md)
 
