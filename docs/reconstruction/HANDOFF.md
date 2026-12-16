@@ -2,9 +2,9 @@
 
 ## Active research · 16 December 2026
 
-[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl376)
+[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl378)
 
-A timing and speed change let a future-informed teacher rescue all six selected low-shot misses, with two prior wins excluded. Exact reference travel calculations suggest a common preparation may keep five options available until the first incoming camera reading. Native validation of that preparation and public decisions remain open.
+A timing and speed change let a future-informed teacher rescue all six selected low-shot misses, with two prior wins excluded. A common preparation reached 11 of 12 commanded references but returned none. The new encoder predictor also transferred poorly to wrist-only bouncing. Stop both approaches.
 
 One public table observation improved the next distinct shot with a rotated racket and helped on eight wrist-only first drops. Simple sign controls matched the bounce count. The wrist axis was selected manually. [Watch the eight comparisons](../../artifacts/cl372_lesson_drop/first-drops.mp4).
 
@@ -12,6 +12,7 @@ The same per-cycle servo now runs full reactive games and wrist-only first drops
 
 | Question | Native tests and audits |
 |---|---|
+| Can these movements share preparation? | [Native replay](../../artifacts/cl377_shared_preparation/README.md) · [Encoder learning and interference](../../artifacts/cl378_motion_memory/README.md) |
 | Can low contacts produce legal exits? | [Timing and speed](../../artifacts/cl375_drive_phase/README.md) · [When to react](../../artifacts/cl376_response_window/README.md) |
 | What if the tool tilts too? | [Two-axis estimation](../../artifacts/cl373_tool_frame/README.md) · [Control and interference](../../artifacts/cl374_tool_control/README.md) |
 | What can one table stroke teach? | [Native joint update](../../artifacts/cl370_single_lesson/README.md) · [Disjoint launches and shuffled controls](../../artifacts/cl371_lesson_repeat/README.md) · [Wrist transfer after wins and faults](../../artifacts/cl372_lesson_drop/README.md) |
