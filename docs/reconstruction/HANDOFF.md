@@ -1,6 +1,8 @@
 # M1B research handoff
 
 ## Active research · 16 December 2026
+[Shared servo on wrist drops](../../artifacts/cl315_drop_velocity/README.md) · [Shared motor status](2026-12-16-shared-control.md#one-servo-in-two-settings)
+
 [Recovery comparison](../../artifacts/cl314_reach_reserve/README.md)
 
 [Matched contact tests](../../artifacts/cl313_game_contrast/README.md) · [First complete games](../../artifacts/cl312_unassisted/README.md) · [What failed](2026-12-16-shared-control.md#unassisted-complete-games)
