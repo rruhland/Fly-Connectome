@@ -2,12 +2,14 @@
 
 ## Active research · 16 December 2026
 
-[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl334)
+[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl340)
 
 The same per-cycle servo now runs full reactive games and wrist-only first drops. Contact goals still use different readouts. The eight CL312 online development starts had median one. All twelve CL317 simulated drops lasted four seconds, with no consistent benefit from further online updates. Broad qualification and hardware transfer remain open.
 
 | Question | Native tests and audits |
 |---|---|
+| Did better error attribution protect persistent memory? | [Temporary versus persistent](../../artifacts/cl339_separate_surprises/README.md) · [16 active games](../../artifacts/cl340_active_attribution/README.md) |
+| Were later misses physically recoverable? | [Forecast](../../artifacts/cl335_contact_warning/README.md) · [Local contact](../../artifacts/cl336_feasible_impact/README.md) · [Posture access](../../artifacts/cl337_posture_access/README.md) · [Early recovery](../../artifacts/cl338_outbound_recovery/README.md) |
 | Did table calibration help on a wrist drop? | [Cross-task control](../../artifacts/cl333_wrist_coordination/README.md) · [Command coverage](../../artifacts/cl334_motor_support/README.md) |
 | Can the arm redistribute motion when one joint saturates? | [Available motion](../../artifacts/cl331_free_joints/README.md) · [Native contact](../../artifacts/cl332_contact_limits/README.md) |
 | Can the learner remember without a supplied archive time? | [96 whole games](../../artifacts/cl330_active_recall/README.md) |
