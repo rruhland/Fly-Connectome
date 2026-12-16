@@ -1,6 +1,8 @@
 # M1B research handoff
 
 ## Active research · 16 December 2026
+[Movement replication](../../artifacts/cl309_arrival_repeat/README.md) · [Persistent feedback](../../artifacts/cl310_continual_arrival/PROTOCOL.md)
+
 [Full movement pilot](../../artifacts/cl308_arrival_feedback/README.md) · [Steering student](../../artifacts/cl307_motion_student/README.md) · [Next test](../../artifacts/cl309_arrival_repeat/PROTOCOL.md)
 
 [Other 28 launches](../../artifacts/cl306_redirect_repeat/README.md) · [Redirection pilot](../../artifacts/cl305_steering_time/README.md) · [Velocity goals](../../artifacts/cl304_flight_goals/README.md) · [Contact audit](../../artifacts/cl303_exit_audit/README.md) · [Next investigation](2026-12-16-shared-control.md#learning-from-steering)

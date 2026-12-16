@@ -23,3 +23,8 @@ def test_change_request_after_first_command():
 
 def test_reissue_arrival():
     assert audit.report()==audit._read(audit.ROOT/'results.json')
+
+
+def test_reissue_repeat():
+    from scripts.continual import arrival_repeat_score as repeat
+    assert repeat.report()==repeat._read(repeat.ROOT/'results.json')
