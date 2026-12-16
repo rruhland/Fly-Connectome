@@ -1,23 +1,19 @@
 # M1B research handoff
 
 ## Active research · 16 December 2026
-[First repeated visual flights](../../artifacts/cl316_visible_returns/README.md)
 
-[Shared servo on wrist drops](../../artifacts/cl315_drop_velocity/README.md) · [Shared motor status](2026-12-16-shared-control.md#one-servo-in-two-settings)
+[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl317)
 
-[Recovery comparison](../../artifacts/cl314_reach_reserve/README.md)
+The same per-cycle servo now runs full reactive games and wrist-only first drops. Contact goals still use different readouts. The eight CL312 online development starts had median one. All twelve CL317 simulated drops lasted four seconds, with no consistent benefit from further online updates. Broad qualification and hardware transfer remain open.
 
-[Matched contact tests](../../artifacts/cl313_game_contrast/README.md) · [First complete games](../../artifacts/cl312_unassisted/README.md) · [What failed](2026-12-16-shared-control.md#unassisted-complete-games)
-
-[Live optical memory](../../artifacts/cl311_optical_servo/README.md) · [Persistent control screen](../../artifacts/cl310_continual_arrival/README.md) · [Current direction](2026-12-16-shared-control.md#carrying-a-measurement-into-the-next-movement)
-
-[Movement replication](../../artifacts/cl309_arrival_repeat/README.md) · [Persistent feedback](../../artifacts/cl310_continual_arrival/PROTOCOL.md)
-
-[Full movement pilot](../../artifacts/cl308_arrival_feedback/README.md) · [Steering student](../../artifacts/cl307_motion_student/README.md) · [Next test](../../artifacts/cl309_arrival_repeat/PROTOCOL.md)
-
-[Other 28 launches](../../artifacts/cl306_redirect_repeat/README.md) · [Redirection pilot](../../artifacts/cl305_steering_time/README.md) · [Velocity goals](../../artifacts/cl304_flight_goals/README.md) · [Contact audit](../../artifacts/cl303_exit_audit/README.md) · [Next investigation](2026-12-16-shared-control.md#learning-from-steering)
-
-[Shared control objective and decisions](2026-12-16-shared-control.md) · [First reach comparison](../../artifacts/cl300_shared_reach/README.md) · [First drop steering](../../artifacts/cl301_direction/README.md) · [Moving contact](../../artifacts/cl302_moving_contact/README.md)
+| Question | Native tests and audits |
+|---|---|
+| Does the motor transfer to bouncing? | [Shared servo on wrist drops](../../artifacts/cl315_drop_velocity/README.md) · [First repeated visual flights](../../artifacts/cl316_visible_returns/README.md) · [Four-second learning comparison](../../artifacts/cl317_apex_memory/README.md) |
+| Can it play whole games? | [First complete games](../../artifacts/cl312_unassisted/README.md) · [Matched contact tests](../../artifacts/cl313_game_contrast/README.md) · [Recovery comparison](../../artifacts/cl314_reach_reserve/README.md) |
+| Does memory help on later shots? | [Persistent control screen](../../artifacts/cl310_continual_arrival/README.md) · [Live optical memory](../../artifacts/cl311_optical_servo/README.md) |
+| Can it control every joint from the cue? | [Steering student](../../artifacts/cl307_motion_student/README.md) · [Full movement pilot](../../artifacts/cl308_arrival_feedback/README.md) · [Movement replication](../../artifacts/cl309_arrival_repeat/README.md) |
+| What makes contact useful? | [Contact audit](../../artifacts/cl303_exit_audit/README.md) · [Velocity goals](../../artifacts/cl304_flight_goals/README.md) · [Redirection pilot](../../artifacts/cl305_steering_time/README.md) · [Other 28 launches](../../artifacts/cl306_redirect_repeat/README.md) |
+| What transfers across goals? | [First reach comparison](../../artifacts/cl300_shared_reach/README.md) · [First drop steering](../../artifacts/cl301_direction/README.md) · [Moving contact](../../artifacts/cl302_moving_contact/README.md) |
 
 ## Previous session · 15 December 2026
 
