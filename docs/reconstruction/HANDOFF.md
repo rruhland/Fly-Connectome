@@ -2,12 +2,14 @@
 
 ## Active research · 16 December 2026
 
-[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl348)
+[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl352)
 
-The same per-cycle servo now runs full reactive games and wrist-only first drops. Contact goals still use different readouts. CL348 increased median from one to two and cut immediate failures from six to one on 16 development starts. Its 36 returns tied the same motor with updates disabled. All twelve CL317 simulated drops lasted four seconds, with no consistent benefit from further online updates. Broad qualification and hardware transfer remain open.
+The same per-cycle servo now runs full reactive games and wrist-only first drops. Contact goals still use different readouts. CL349 replicated a median rise from one to two on 24 newly assigned starts, with six immediate failures and a best streak of 12. The lead over frozen depended on one game. Altered table openings remain a major failure. All twelve CL317 simulated drops lasted four seconds, with no consistent benefit from further online updates. Broad qualification and hardware transfer remain open.
 
 | Question | Native tests and audits |
 |---|---|
+| Can the learner handle a change in table response? | [Error archive](../../artifacts/cl350_error_archive/README.md) · [Whole games](../../artifacts/cl351_active_surfaces/README.md) · [Matched opening diagnostics](../../artifacts/cl352_opening_drop/README.md) |
+| Did the movement improvement replicate? | [24 starts with uninterrupted memory](../../artifacts/cl349_center_panel/README.md) |
 | Can a change of contact posture improve actual play? | [Control authority](../../artifacts/cl346_local_effects/README.md) · [Joint limits](../../artifacts/cl347_swing_room/README.md) · [Center readout in complete games](../../artifacts/cl348_center_play/README.md) |
 | Can prediction change actual returns? | [Learned drive error](../../artifacts/cl344_drive_prediction/README.md) · [Matched interventions](../../artifacts/cl345_drive_intervention/README.md) |
 | Why do so many shots fall short? | [Impulse decomposition](../../artifacts/cl342_impulse_split/README.md) · [Physical timing](../../artifacts/cl343_contact_phase/README.md) |
