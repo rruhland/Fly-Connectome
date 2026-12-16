@@ -2,12 +2,15 @@
 
 ## Active research · 16 December 2026
 
-[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl369)
+[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl372)
+
+One public table observation improved the next distinct shot with a rotated racket and helped on eight wrist-only first drops. Simple sign controls matched the bounce count. The wrist axis was selected manually. [Watch the eight comparisons](../../artifacts/cl372_lesson_drop/first-drops.mp4).
 
 The same per-cycle servo now runs full reactive games and wrist-only first drops. Contact goals still use different readouts. CL349 replicated a median rise from one to two on 24 newly assigned starts, with six immediate failures and a best streak of 12. The lead over frozen depended on one game. CL360 traced 13 immediate failures to a single optical update. CL362 reduced immediate failures to two on the reused roster but did not improve median streak length. The four players returned just six of 38 low descending arrivals. All twelve CL317 simulated drops lasted four seconds, with no consistent benefit from further online updates. Broad qualification and hardware transfer remain open.
 
 | Question | Native tests and audits |
 |---|---|
+| What can one table stroke teach? | [Native joint update](../../artifacts/cl370_single_lesson/README.md) · [Disjoint launches and shuffled controls](../../artifacts/cl371_lesson_repeat/README.md) · [Wrist transfer after wins and faults](../../artifacts/cl372_lesson_drop/README.md) |
 | Can the learner acquire better movements? | [Joint experiments](../../artifacts/cl366_departure_inverse/README.md) · [Disjoint transfer](../../artifacts/cl367_inverse_transfer/README.md) · [96 complete games](../../artifacts/cl368_live_inverse/README.md) · [Feedback after mistakes](../../artifacts/cl369_public_lesson/README.md) |
 | Would earlier movements help? | [Full arm geometry](../../artifacts/cl364_posture_paths/README.md) · [Nine native early contacts](../../artifacts/cl365_recovery_teacher/README.md) |
 | Where do the new players still fail? | [Directional versus scalar updates in 96 games](../../artifacts/cl362_live_credit/README.md) · [Stage and shot analysis](../../artifacts/cl363_rally_losses/README.md) |
