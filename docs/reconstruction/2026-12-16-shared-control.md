@@ -121,3 +121,9 @@ Verification through CL322 covers 48 focused tests in three groups and 586 pinne
 The new actor still depends on a practiced contact request. It has shown motor inference across successive inputs with public encoders. Active recall, within-motion change of map, immediate transfer to wrist control and high standard play under this shared architecture remain unsolved. The final CL328 controller calls met the time budget under this load. Perception plus rendering missed many deadlines. Continue simulation and keep hardware operation separate.
 
 The CL300–328 focused tests passed in groups (48, 11 and 3 tests). A tracked-file audit checked 642 unique pinned paths. The four CL328 live files also match the external measured feed digest.
+
+## Within-movement correction
+
+[CL329](../../artifacts/cl329_midcourse/README.md) passed both diagnostic criteria. After six encoder transitions the arm could switch mappings and re-estimate the accumulated reference from public commands. This recovered seven legal openings that the original online player lost, displacing none. The advantage over always reverting to ordinary at that moment was a single net shot. The study supplies the time to archive knowledge. It establishes a remaining opportunity for control and provides no whole-game learning claim.
+
+Primary registered, ran and verified the diagnostic. In parallel Sol 6.2 high momentum_review independently flagged that fixed lag propagates its own commanded reference, leaving accumulated errors even when the inverse changes. It proposed a separate inverse-only comparison and a direct encoder observer on ordinary table and wrist tracking. Check these explanations before attributing all improvement to recognition. Model usage unavailable.

@@ -8,6 +8,7 @@ The same per-cycle servo now runs full reactive games and wrist-only first drops
 
 | Question | Native tests and audits |
 |---|---|
+| Can it correct during movement? | [Timing and public recognition](../../artifacts/cl329_midcourse/README.md) |
 | Did adaptation survive switching back? | [Weighted coordination](../../artifacts/cl327_weighted_coordination/README.md) · [64 whole-game switch trials](../../artifacts/cl328_active_switch/README.md) |
 | Can it learn changed joint controls? | [Inverse estimate](../../artifacts/cl324_joint_coupling/README.md) · [Forward calibration](../../artifacts/cl325_forward_coordination/README.md) · [Predictive evidence](../../artifacts/cl326_motor_evidence/README.md) |
 | Can the arm see the next shot earlier? | [Opponent paddle in stereo RGB](../../artifacts/cl323_opponent_pixels/README.md) |
