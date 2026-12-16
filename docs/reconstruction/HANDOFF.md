@@ -2,7 +2,7 @@
 
 ## Active research · 16 December 2026
 
-[Shared control objective and decisions](2026-12-16-shared-control.md) · [First reach comparison](../../artifacts/cl300_shared_reach/README.md)
+[Shared control objective and decisions](2026-12-16-shared-control.md) · [First reach comparison](../../artifacts/cl300_shared_reach/README.md) · [First drop steering](../../artifacts/cl301_direction/README.md) · [Moving contact](../../artifacts/cl302_moving_contact/README.md) · [Next decision](2026-12-16-shared-control.md#next-decision)
 
 ## Previous session · 15 December 2026
 
