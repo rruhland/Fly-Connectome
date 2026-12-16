@@ -1,6 +1,8 @@
 # M1B research handoff
 
 ## Active research · 16 December 2026
+[First repeated visual flights](../../artifacts/cl316_visible_returns/README.md)
+
 [Shared servo on wrist drops](../../artifacts/cl315_drop_velocity/README.md) · [Shared motor status](2026-12-16-shared-control.md#one-servo-in-two-settings)
 
 [Recovery comparison](../../artifacts/cl314_reach_reserve/README.md)
