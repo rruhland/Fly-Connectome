@@ -2,7 +2,9 @@
 
 ## Active research · 16 December 2026
 
-[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl378)
+[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl383)
+
+A median of continuous direct commands from five recalled examples reached 48 legal returns on 55 playable development openings versus 40 for a single example. Learned source credit failed to beat that control. Whole-game comparison is next.
 
 A timing and speed change let a future-informed teacher rescue all six selected low-shot misses, with two prior wins excluded. A common preparation reached 11 of 12 commanded references but returned none. The new encoder predictor also transferred poorly to wrist-only bouncing. Stop both approaches.
 
@@ -12,6 +14,8 @@ The same per-cycle servo now runs full reactive games and wrist-only first drops
 
 | Question | Native tests and audits |
 |---|---|
+| Does the recalled movement matter? | [Motor alternatives](../../artifacts/cl382_motor_neighborhood/README.md) · [Assigned reward on separate inputs](../../artifacts/cl383_earned_vote/README.md) |
+| What failed on changed actions? | [Bounded response](../../artifacts/cl379_bounded_response/README.md) · [Lateral aim](../../artifacts/cl380_aim_freedom/README.md) · [Cross-track feedback](../../artifacts/cl381_transverse/README.md) |
 | Can these movements share preparation? | [Native replay](../../artifacts/cl377_shared_preparation/README.md) · [Encoder learning and interference](../../artifacts/cl378_motion_memory/README.md) |
 | Can low contacts produce legal exits? | [Timing and speed](../../artifacts/cl375_drive_phase/README.md) · [When to react](../../artifacts/cl376_response_window/README.md) |
 | What if the tool tilts too? | [Two-axis estimation](../../artifacts/cl373_tool_frame/README.md) · [Control and interference](../../artifacts/cl374_tool_control/README.md) |
