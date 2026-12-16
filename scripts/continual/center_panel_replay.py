@@ -1,0 +1,45 @@
+"""CL349. Public actions and a second native game with independently drawn feeds."""
+from pathlib import Path
+import sys
+from unittest.mock import patch
+import numpy as np
+from . import center_panel as job,unassisted_replay as witness
+from .center_panel import ROOT,ROLES,game,digest,_read,_write
+
+
+def check(arm,data,deck,ready):
+    from scripts.experimental import tt462_streak_witness as feed
+    assert data['feeds_sha256']==digest(feed.motor.G.FEEDS)
+    agent = job.player(arm,data['role'])
+    stride,lo,hi = agent.player.bank.limits[:,:5]
+    assert len(data['games'])==len(deck['assessment'])==24
+    for i,g in enumerate(data['games']):
+        agent.begin((-1,1)[i%2])
+        for k,p in enumerate(g['points']):
+            card,shot = feed.required_serve(deck,i,k)
+            assert p['card']==card and p['shot']==shot
+            agent.point()
+            ref = np.asarray(ready[:5])
+            paid = {e['step'] for e in p['events'] if e['kind']=='legal_return' and e['side']==1}
+            for j,((receipt,x,q,r),u) in enumerate(zip(p['obs'],p['actions'],strict=True)):
+                assert receipt==(j in paid)
+                np.testing.assert_array_equal(ref,r)
+                cmd = agent.step(receipt,x,np.array(q),ref)
+                assert np.max(abs(cmd))<=.8
+                np.testing.assert_array_equal(u,np.r_[cmd,0.])
+                ref = np.clip(ref+stride*cmd,lo,hi)
+        assert g['requests']==agent.requests and g['history']==agent.player.memory.memory.n
+
+
+def run(slot):
+    from scripts.experimental import tt462_streak_witness as feed
+    def save(path,d):
+        for f in (__file__,feed.__file__):
+            d['pins'][str(Path(f).resolve().relative_to(Path.cwd()))] = digest(f)
+        _write(path,d)
+    with patch.multiple(witness,ROOT=ROOT/ROLES[slot],reissue=check,_write=save),patch.object(game,'source',lambda _:job.allocation.ALLOCATION):
+        witness.run(slot%4)
+
+
+if __name__=='__main__':
+    run(int(sys.argv[1]))
