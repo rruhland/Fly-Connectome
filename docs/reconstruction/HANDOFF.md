@@ -1,6 +1,8 @@
 # M1B research handoff
 
 ## Active research · 16 December 2026
+[Live optical memory](../../artifacts/cl311_optical_servo/README.md) · [Persistent control screen](../../artifacts/cl310_continual_arrival/README.md) · [Current direction](2026-12-16-shared-control.md#carrying-a-measurement-into-the-next-movement)
+
 [Movement replication](../../artifacts/cl309_arrival_repeat/README.md) · [Persistent feedback](../../artifacts/cl310_continual_arrival/PROTOCOL.md)
 
 [Full movement pilot](../../artifacts/cl308_arrival_feedback/README.md) · [Steering student](../../artifacts/cl307_motion_student/README.md) · [Next test](../../artifacts/cl309_arrival_repeat/PROTOCOL.md)
