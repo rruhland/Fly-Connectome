@@ -2,12 +2,14 @@
 
 ## Active research · 16 December 2026
 
-[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl352)
+[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl355)
 
-The same per-cycle servo now runs full reactive games and wrist-only first drops. Contact goals still use different readouts. CL349 replicated a median rise from one to two on 24 newly assigned starts, with six immediate failures and a best streak of 12. The lead over frozen depended on one game. Altered table openings remain a major failure. All twelve CL317 simulated drops lasted four seconds, with no consistent benefit from further online updates. Broad qualification and hardware transfer remain open.
+The same per-cycle servo now runs full reactive games and wrist-only first drops. Contact goals still use different readouts. CL349 replicated a median rise from one to two on 24 newly assigned starts, with six immediate failures and a best streak of 12. The lead over frozen depended on one game. The simulation teacher found only one stable return on twelve altered openings. Estimated reach from the initial posture was restrictive. All twelve CL317 simulated drops lasted four seconds, with no consistent benefit from further online updates. Broad qualification and hardware transfer remain open.
 
 | Question | Native tests and audits |
 |---|---|
+| Can the actuator memory transfer? | [Table to wrist braking prediction](../../artifacts/cl355_reversals/README.md) |
+| Can the motor reach the low openings? | [Native search](../../artifacts/cl353_native_access/README.md) · [Reach and speed](../../artifacts/cl354_speed_envelope/README.md) |
 | Can the learner handle a change in table response? | [Error archive](../../artifacts/cl350_error_archive/README.md) · [Whole games](../../artifacts/cl351_active_surfaces/README.md) · [Matched opening diagnostics](../../artifacts/cl352_opening_drop/README.md) |
 | Did the movement improvement replicate? | [24 starts with uninterrupted memory](../../artifacts/cl349_center_panel/README.md) |
 | Can a change of contact posture improve actual play? | [Control authority](../../artifacts/cl346_local_effects/README.md) · [Joint limits](../../artifacts/cl347_swing_room/README.md) · [Center readout in complete games](../../artifacts/cl348_center_play/README.md) |
