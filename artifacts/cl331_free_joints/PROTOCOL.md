@@ -1,0 +1,7 @@
+# CL331 · Does another joint have enough motion left?
+
+Use all 17 public CL312 online cues with CL313 factual controls, including four later complete misses. Reconstruct each original direct servo decision through the last command before the requested contact. Treat each tick as a separate observation under the historical commands. No simulated outcome feeds the policy. Measure local physical authority only. This precedes a decision whether to implement a new live servo.
+
+Compare independent rate and position limiting with redistributing lost motion over the remaining joints. Use TT1065 optical arm tangent at the current encoder angles. Measure signed blade travel along its normal and change of face normal scaled by .076 m usable radius. Start with the independent limits. Freeze clipped joints and use damped least squares on the others. Pin new violations one at a time. Stop after at most five passes. Include actual position limits in the feasible increments. Outside clipping, require equal commands. Use .025 m/rad damping, fixed. Do not adjust the CL312 request.
+
+Sum norms of lost task increments and report the reduction for each movement. Report potential tangential drift separately. Require at least 30% reduction on at least three of four complete misses and at least one revised command on each of them to proceed to a live contact test. Stop the approach if this fails. No learning claim based on geometric error. A live comparison would require two additional later legal returns with no displaced opening wins before studying learned gains.
