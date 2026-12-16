@@ -2,12 +2,15 @@
 
 ## Active research · 16 December 2026
 
-[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl340)
+[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl345)
 
 The same per-cycle servo now runs full reactive games and wrist-only first drops. Contact goals still use different readouts. The eight CL312 online development starts had median one. All twelve CL317 simulated drops lasted four seconds, with no consistent benefit from further online updates. Broad qualification and hardware transfer remain open.
 
 | Question | Native tests and audits |
 |---|---|
+| Can prediction change actual returns? | [Learned drive error](../../artifacts/cl344_drive_prediction/README.md) · [Matched interventions](../../artifacts/cl345_drive_intervention/README.md) |
+| Why do so many shots fall short? | [Impulse decomposition](../../artifacts/cl342_impulse_split/README.md) · [Physical timing](../../artifacts/cl343_contact_phase/README.md) |
+| Did the CL340 optical update replicate? | [128 full games](../../artifacts/cl341_long_attribution/README.md) |
 | Did better error attribution protect persistent memory? | [Temporary versus persistent](../../artifacts/cl339_separate_surprises/README.md) · [16 active games](../../artifacts/cl340_active_attribution/README.md) |
 | Were later misses physically recoverable? | [Forecast](../../artifacts/cl335_contact_warning/README.md) · [Local contact](../../artifacts/cl336_feasible_impact/README.md) · [Posture access](../../artifacts/cl337_posture_access/README.md) · [Early recovery](../../artifacts/cl338_outbound_recovery/README.md) |
 | Did table calibration help on a wrist drop? | [Cross-task control](../../artifacts/cl333_wrist_coordination/README.md) · [Command coverage](../../artifacts/cl334_motor_support/README.md) |
