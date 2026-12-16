@@ -2,12 +2,15 @@
 
 ## Active research · 16 December 2026
 
-[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl322)
+[Shared control objective and decisions](2026-12-16-shared-control.md) · [Current review and next direction](2026-12-16-shared-control.md#research-review-after-cl328)
 
 The same per-cycle servo now runs full reactive games and wrist-only first drops. Contact goals still use different readouts. The eight CL312 online development starts had median one. All twelve CL317 simulated drops lasted four seconds, with no consistent benefit from further online updates. Broad qualification and hardware transfer remain open.
 
 | Question | Native tests and audits |
 |---|---|
+| Did adaptation survive switching back? | [Weighted coordination](../../artifacts/cl327_weighted_coordination/README.md) · [64 whole-game switch trials](../../artifacts/cl328_active_switch/README.md) |
+| Can it learn changed joint controls? | [Inverse estimate](../../artifacts/cl324_joint_coupling/README.md) · [Forward calibration](../../artifacts/cl325_forward_coordination/README.md) · [Predictive evidence](../../artifacts/cl326_motor_evidence/README.md) |
+| Can the arm see the next shot earlier? | [Opponent paddle in stereo RGB](../../artifacts/cl323_opponent_pixels/README.md) |
 | Did reward improve coordination? | [Shared projection](../../artifacts/cl320_effect_servo/README.md) · [Mirrored practice and opposite aims](../../artifacts/cl321_reward_coordination/README.md) · [Posture-conditioned direction](../../artifacts/cl322_rate_basis/README.md) |
 | What predicts an impact? | [Motor transfer](../../artifacts/cl318_shared_response/README.md) · [Optical impact observer](../../artifacts/cl319_contact_gain/README.md) |
 | Does the motor transfer to bouncing? | [Shared servo on wrist drops](../../artifacts/cl315_drop_velocity/README.md) · [First repeated visual flights](../../artifacts/cl316_visible_returns/README.md) · [Four-second learning comparison](../../artifacts/cl317_apex_memory/README.md) |
