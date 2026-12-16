@@ -1,0 +1,5 @@
+# CL327 · Predictive reliability in control
+
+Repeat the CL324 native comparison with the CL326 reliability observer. Before each new movement take the convex combination of the identity and the CL325 action map using the accumulated predictive weight. Apply the same rate controller and obtain actual encoder readings under these new commands. Never condition on setting, outcome, true map or future sample. Update from all first twelve transitions per attempt. Replay unchanged carry, frozen, first, supplied and simple-lag prediction controls. Compare against weighting by only the latest predictive error and constant .5, and reversing the accumulated preference.
+
+Use the CL324 gate with at most two individual displacements on unchanged. Require also more pooled legal returns than constant weighting, reversed and automatic application on this fixed development set. Preserve per-group gains and disclose early learning. On success prioritize fresh launches and a hidden switch with retention. This is not an independent replication. Stop these weight variants after one comparison.
