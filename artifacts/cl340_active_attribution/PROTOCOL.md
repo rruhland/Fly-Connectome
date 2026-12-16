@@ -1,0 +1,5 @@
+# CL340 · Does the separated update survive active consequences?
+
+Run the same sixteen ordinary CL338 outbound games with only the CL339 separated write changed. The early recovery policy is retained solely to isolate the cause of the observed interference. Compare to CL338 outbound replay, with holding as the stronger movement baseline. Original two external camera settings, opponent and native scoring. Reconstruct all public decisions and independently replay the physics. Report saved and lost openings, totals, later opportunities, zeros and maximum latency. Memory accumulates within each group of four as before. No launch ID, switch, or truth available to the actor.
+
+Require at least two fewer zeros overall, both affected openings regained (3499 and 9880), a higher total than outbound and no loss of total compared to outbound across the other twelve starts. A pass only justifies trying different launches and longer memory with stronger control comparisons. If it fails stop this write variant and identify where the policy diverged. Do not tune its constants. The motivating launches and CL310 inputs overlap. This is an active development check.
