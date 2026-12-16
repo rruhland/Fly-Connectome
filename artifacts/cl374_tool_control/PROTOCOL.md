@@ -1,0 +1,5 @@
+# CL374 · Does observing the tool help on the next different shot?
+
+Replay the 15 second-shot pairs per CL373 setting including unobserved donors. Use the previous unadapted public reading once. Preserve CL368 target selection and motor. Convert the estimated change of normal into a single joint correction at the aim via regularized least squares on the learned body tangent. Penalize normal displacement more strongly than sideways motion. Project to joint limits. Use no action search or controller tuning on this panel.
+
+Compare unchanged, CL370 scalar correction, two-axis correction, reversed observation and a diagnostic with the true angles. Count native legal and ±1 mm stable, contacts, gains and losses and split by donor outcome. The four new changes must jointly beat frozen and scalar on both legal and stable, with no setting losing more than one net legal and at most one displaced nominal win. Report separate pure-roll controls. Stop this controller on failure. If even truth fails, revisit motor authority before improving the estimator. This tests one-step control on development openings, not continual rally performance.
