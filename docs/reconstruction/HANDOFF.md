@@ -1,6 +1,12 @@
 # M1B research handoff
 
-## Active research · 17 December 2026
+## Research paused by request · 17 December 2026
+
+[Latest review and untested next direction](2026-12-17-open-architectures.md#research-review-after-cl431) · [Conditional anticipation in play](../../artifacts/cl431_phase_preview/README.md) · [Full trajectory anticipation](../../artifacts/cl430_anticipatory_path/README.md)
+
+CL430 found that acting early helped with delayed pictures and lost ordinary wins. A learned forecast correction tied simple projection on legal shots. CL431 used the visual age estimate to decide when to anticipate. Across the same sixteen starts as CL428, within-game adaptation with timing reset between games improved from 28 to 54 returns. Carry went from 25 to 41. Median two for both and three vs two immediate failures. No advantage established for cross-game memory. Close the timing family and keep the reset integration as a control. The prior verified player is unchanged. Research and hardware remain paused pending user direction.
+
+## Earlier checkpoint · 17 December 2026
 
 [Latest review](2026-12-17-open-architectures.md#research-review-after-cl429) · [Fresh shared frames](../../artifacts/cl428_shared_frames/README.md) · [Opening interventions](../../artifacts/cl429_first_response/README.md) · [Timing during play](../../artifacts/cl427_sync_limits/README.md) · [First failed integration](../../artifacts/cl426_visual_sync/README.md) · [Matched delay](../../artifacts/cl425_image_delay/README.md)
 
