@@ -1,0 +1,15 @@
+# CL415 · Active return to table tennis after one wrist-camera drop
+
+[Plan](PROTOCOL.md) · [Game and switch](../../scripts/continual/after_wrist.py) · [Checks](../../scripts/continual/after_wrist_score.py) · [Results](results.json) · [Tests](../../tests/test_after_wrist.py)
+
+Start from the [CL413](../cl413_achieved_motion/README.md) online controller after sixteen complete games. Make eight copies and let each learn on a different [CL414](../cl414_achieved_drop/README.md) first drop under one of two new physics profiles. Reconstruct each state from public history. Play three consecutive table games per copy on CL349 launches disjoint from both practice and the sixteen games. Pair with the same controller continuing directly from the sixteen games. Updates remain active throughout each three-game sequence. The requested direction, camera trigger, contact goal and recovery still have assistance.
+
+The primary question was whether one drop damages the previous skill. Both arms lost the same four openings across 24 starts. Carry earned 40 legal returns, omit 33. Score differences by group of three were −1, +2, +5, +2, +1, 0, −2 and 0. On the first starts alone the difference was +2 total, with +5 on the rest. No interference flag. One group accounts for five of the seven additional returns. These short forks have a shared ancestor. They do not establish robust improvement, lasting retention or a 24-start qualification. No further tuning on these starts.
+
+## How much did the command really change?
+
+Exploratory checks after seeing the scores. On each of the eight immediate openings feed the same recorded joint history, integrated reference, issued actions and supplied goal to the model before and after each wrist experience. Use only those observed actions to update all versions. The largest accumulated difference in requested reference before clipping was .000272 rad or less in each case. These alternate readings are a comparison of commands. No causal outcome can be inferred from reusing the same history.
+
+On the actual two live trajectories compare measured joints from the opening cue up to contact in either run or 32 ticks. Median peak difference .000109 rad, maximum .000208 rad across eight first starts. Rounding to the CL235 encoder grid (2π/4096) changed 20 of 1,135 angle comparisons. The actual policy used continuous simulated readings. This diagnostic does not simulate a quantized feedback loop. Later trajectories can separate substantially as the opponent responds. Test actual command and observation precision in a new evaluation before interpreting a score change of this kind as transferable learning.
+
+Both medians were one. Best five with the wrist experience and three without. All 48 games replayed with native events and public action reissue. The 99th percentile active controller time was 7.03 ms with wrist experience and 5.69 ms without, with four and one missed 60 Hz deadlines respectively. Under CL161 settings run `python -m scripts.continual.after_wrist SLOT` for slots 0 and 1 then 2 and 3, then `python -m scripts.continual.after_wrist_score`. 394.43 worker CPU seconds including restoration.
