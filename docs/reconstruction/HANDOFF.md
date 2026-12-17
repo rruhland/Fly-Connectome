@@ -2,7 +2,11 @@
 
 ## Active research · 17 December 2026
 
-[Latest review](2026-12-17-open-architectures.md#research-review-after-cl419) · [Steering from observed effects](../../artifacts/cl419_ball_request/README.md)
+[Latest review](2026-12-17-open-architectures.md#research-review-after-cl424) · [Learning to revise during a swing](../../artifacts/cl424_packet_revision/README.md) · [Camera history](../../artifacts/cl423_early_curve/README.md) · [Spin](../../artifacts/cl422_spin_exchange/README.md) · [Matched mistakes](../../artifacts/cl421_pair_curvature/README.md) · [Pace](../../artifacts/cl420_motion_tempo/README.md)
+
+CL424 reached 100 legal and 88 stable on 136 matched approaches compared with 96 and 82 before revision. These counts pool historical opportunities. No new streak. The frozen controller tied both totals. CL420–421 tested learning from repeated physical actions with different outcomes. Neither improved the resulting motor. CL422–423 isolated the effect of changing spin at the initial movement cue and found a separate problem with newly reacquired camera tracks.
+
+[Previous review](2026-12-17-open-architectures.md#research-review-after-cl419) · [Steering from observed effects](../../artifacts/cl419_ball_request/README.md)
 
 CL419 retrieved movements from the public forecast and requested direction without a body goal. On 272 paired requests, observed effects earned 98 correct placements vs 71 ignoring direction and 63 shuffling labels. Using only successful examples achieved 105. Stop the single lateral label. This tests assisted acquisition and leaves the live streak result unchanged.
 
