@@ -4,7 +4,9 @@
 
 [Open architecture goal and current review](2026-12-17-open-architectures.md) · [Matched replies](../../artifacts/cl387_earned_replies/README.md) · [Reward attention](../../artifacts/cl388_action_attention/README.md) · [Active sensing](../../artifacts/cl389_active_probe/README.md) · [Motor learning](../../artifacts/cl390_motor_dictionary/README.md)
 
-Public responses to self-generated exploration restored 27/40 legal returns under each of two synthetic command changes, preserving ordinary performance. Detached calibration with a fixed initial pose. No claim for continual games yet. The earlier optical memory did not improve matched opponent replies. Reward-only attention failed fixed choices. Test conditional recall from briefer motor observations.
+[Latest review and next direction](2026-12-17-open-architectures.md#research-review-after-cl393) · [Brief recall](../../artifacts/cl391_probe_recall/README.md) · [64 complete games](../../artifacts/cl392_live_recall/README.md) · [Immediate wrist-only transfer](../../artifacts/cl393_probe_drop/README.md)
+
+A deliberately measured joint response during the first game raised later table performance on a synthetic command remapping test. 25 legal returns vs 14 over 32 starts, median one vs zero. Recurrence gains came from one panel. Broader command changes and first-drop transfer failed their tests. One wrong-memory simulation violated racket clearance. No hardware use. Next learn from ordinary in-motion experience without relying on the deliberate probe.
 
 ## Previous research · 16 December 2026
 
