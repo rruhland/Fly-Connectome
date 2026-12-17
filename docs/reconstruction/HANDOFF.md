@@ -2,7 +2,11 @@
 
 ## Active research · 17 December 2026
 
-[Latest review](2026-12-17-open-architectures.md#research-review-after-cl418) · [Rapid acquisition](../../artifacts/cl416_pulse_feedback/README.md) · [Joint slack](../../artifacts/cl417_joint_play/README.md) · [Recovery practice](../../artifacts/cl418_continuation/README.md)
+[Latest review](2026-12-17-open-architectures.md#research-review-after-cl419) · [Steering from observed effects](../../artifacts/cl419_ball_request/README.md)
+
+CL419 retrieved movements from the public forecast and requested direction without a body goal. On 272 paired requests, observed effects earned 98 correct placements vs 71 ignoring direction and 63 shuffling labels. Using only successful examples achieved 105. Stop the single lateral label. This tests assisted acquisition and leaves the live streak result unchanged.
+
+[Prior review](2026-12-17-open-architectures.md#research-review-after-cl418) · [Rapid acquisition](../../artifacts/cl416_pulse_feedback/README.md) · [Joint slack](../../artifacts/cl417_joint_play/README.md) · [Recovery practice](../../artifacts/cl418_continuation/README.md)
 
 CL416 acquired a response in 300 ms of simulated joint motion that raised legal returns from 58 to 79 on 136 matched opportunities with quantized targets. Fixed feedback earned 91. CL417 had little room to improve even with the true actuator settings. CL418's gradual and direct training schedules each restored two of twelve selected movements from a common recovery. Only one was stable. Keep the acquisition evidence. Stop these three approaches as routes to a higher streak score.
 
