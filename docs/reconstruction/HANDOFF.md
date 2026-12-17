@@ -2,13 +2,17 @@
 
 ## Active research · 17 December 2026
 
+[Latest review](2026-12-17-open-architectures.md#research-review-after-cl398) · [Earlier movement](../../artifacts/cl398_anticipation/README.md) · [Common initialization](../../artifacts/cl399_intent_transfer/PROTOCOL.md)
+
+CL398 learned to start moving before the usual decision by predicting its own later motor request. 66 legal vs 46 waiting and 54 for either simple baseline on 24 reused launches. Median two with two immediate failures, best eleven. All eleven low descending replies were lost. Test two-game transfer and continued learning in CL399 before crediting persistence.
+
 [Open architecture goal and current review](2026-12-17-open-architectures.md) · [Matched replies](../../artifacts/cl387_earned_replies/README.md) · [Reward attention](../../artifacts/cl388_action_attention/README.md) · [Active sensing](../../artifacts/cl389_active_probe/README.md) · [Motor learning](../../artifacts/cl390_motor_dictionary/README.md)
 
 [Previous review](2026-12-17-open-architectures.md#research-review-after-cl393) · [Brief recall](../../artifacts/cl391_probe_recall/README.md) · [64 complete games](../../artifacts/cl392_live_recall/README.md) · [Immediate wrist-only transfer](../../artifacts/cl393_probe_drop/README.md)
 
 A deliberately measured joint response during the first game raised later table performance on a synthetic command remapping test. 25 legal returns vs 14 over 32 starts, median one vs zero. Recurrence gains came from one panel. Broader command changes and first-drop transfer failed their tests. One wrong-memory simulation violated racket clearance. No hardware use.
 
-[Latest review and next direction](2026-12-17-open-architectures.md#research-review-after-cl397) · [Initial correction](../../artifacts/cl394_direction_memory/README.md) · [Joint evidence](../../artifacts/cl395_axis_evidence/README.md) · [Live switching](../../artifacts/cl396_live_axis/README.md) · [Context test](../../artifacts/cl397_effect_recall/README.md)
+[Motor review](2026-12-17-open-architectures.md#research-review-after-cl397) · [Initial correction](../../artifacts/cl394_direction_memory/README.md) · [Joint evidence](../../artifacts/cl395_axis_evidence/README.md) · [Live switching](../../artifacts/cl396_live_axis/README.md) · [Context test](../../artifacts/cl397_effect_recall/README.md)
 
 Without a probe, the first six commands of ordinary swings supplied enough information for substantial progress on fixed synthetic rotations. That largely disappeared in games with unannounced changes, and attention failed under changed gain and mixing. Return to early movement on ordinary rallies. No change to qualification.
 
