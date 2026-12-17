@@ -2,9 +2,13 @@
 
 ## Active research · 17 December 2026
 
-[Latest review](2026-12-17-open-architectures.md#research-review-after-cl415) · [Shared motor](../../artifacts/cl413_achieved_motion/README.md) · [Immediate wrist switch](../../artifacts/cl414_achieved_drop/README.md) · [Active return to table](../../artifacts/cl415_after_wrist/README.md)
+[Latest review](2026-12-17-open-architectures.md#research-review-after-cl418) · [Rapid acquisition](../../artifacts/cl416_pulse_feedback/README.md) · [Joint slack](../../artifacts/cl417_joint_play/README.md) · [Recovery practice](../../artifacts/cl418_continuation/README.md)
 
-CL413–415 ran the same learned joint controller through table tennis, immediate wrist-only bouncing and active table play again. Previous practice raised opening successes from three to thirteen in sixteen starts. Continued updates failed to beat freezing consistently. The short wrist drops were too easy for cold control. Both groups lost four openings on returning to table play. The shared motor still receives assisted goals and uses specialized recovery. Stop this benchmark. The latest review describes a test of faster acquisition at finite actuator precision.
+CL416 acquired a response in 300 ms of simulated joint motion that raised legal returns from 58 to 79 on 136 matched opportunities with quantized targets. Fixed feedback earned 91. CL417 had little room to improve even with the true actuator settings. CL418's gradual and direct training schedules each restored two of twelve selected movements from a common recovery. Only one was stable. Keep the acquisition evidence. Stop these three approaches as routes to a higher streak score.
+
+[Shared motor](../../artifacts/cl413_achieved_motion/README.md) · [Immediate wrist switch](../../artifacts/cl414_achieved_drop/README.md) · [Active return to table](../../artifacts/cl415_after_wrist/README.md)
+
+CL413–415 ran the same learned joint controller through table tennis, immediate wrist-only bouncing and active table play again. Previous practice raised opening successes from three to thirteen in sixteen starts. Continued updates failed to beat freezing consistently. The short wrist drops were too easy for cold control. Both groups lost four openings on returning to table play. The shared motor still receives assisted goals and uses specialized recovery. The finite-precision follow-up appears in CL416.
 
 [Movement span](../../artifacts/cl412_motion_span/README.md) · [Visual outcomes](../../artifacts/cl411_observed_effect/README.md) · [Randomized credit](../../artifacts/cl410_random_credit/README.md) · [Timing in live games](../../artifacts/cl409_live_timing/README.md) · [64 new games](../../artifacts/cl407_live_velocity/README.md) · [Streamed vision](../../artifacts/cl406_velocity_stream/README.md) · [96 full games](../../artifacts/cl405_experience_attention/README.md) · [Direct movement acquisition](../../artifacts/cl404_motion_attention/README.md)
 
