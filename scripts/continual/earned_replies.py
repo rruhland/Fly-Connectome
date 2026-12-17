@@ -46,7 +46,7 @@ def commands(player,arm,shift,h,r,memory):
     rows = []
     for name in ROLES:
         theta = np.array(memory[name])
-        goals = fast.recall(player.params,player.limits,arm,shift,f+d@theta,f,theta,h['q'],r['sign'])
+        goals = fast.recall(player.params,player.limits,arm,shift,f+d@theta,theta,h['q'],r['sign'])
         rows.append(live.ensemble.commands(player,h,goals)[5])
     return np.stack(rows)
 
@@ -59,16 +59,16 @@ def run(slot):
     def source(player,arm,shift,h,r):
         return player,arm,shift,h,r
     def actions(player,h,inputs):
-        s,p,t,j,r,_ = current[0]
+        s,p,t,j,r,_ = by_request[id(inputs[-1])]
         u = commands(*inputs,memory[p['card']['id'],j])
         n = min(46,len(p['actions'])-t,r.get('recovery',t+46)-t)
         np.testing.assert_array_equal(u[index,:n],np.asarray(p['actions'])[t:t+n,:5])
         return u
-    current = []
+    by_request = {}
     original = cuts.cases
     def cases(slot,files):
         for row in original(slot,files):
-            current[:] = [row]
+            by_request[id(row[4])] = row
             yield row
     def save(path,d):
         for f in files|{Path(__file__)}:
