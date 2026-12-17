@@ -2,7 +2,7 @@
 
 ## Active research · 17 December 2026
 
-[Latest review](2026-12-17-open-architectures.md#research-review-after-cl411) · [Visual outcomes](../../artifacts/cl411_observed_effect/README.md) · [Randomized credit](../../artifacts/cl410_random_credit/README.md) · [Timing in live games](../../artifacts/cl409_live_timing/README.md) · [64 new games](../../artifacts/cl407_live_velocity/README.md) · [Streamed vision](../../artifacts/cl406_velocity_stream/README.md) · [96 full games](../../artifacts/cl405_experience_attention/README.md) · [Direct movement acquisition](../../artifacts/cl404_motion_attention/README.md)
+[Latest review](2026-12-17-open-architectures.md#research-review-after-cl412) · [Movement span](../../artifacts/cl412_motion_span/README.md) · [Visual outcomes](../../artifacts/cl411_observed_effect/README.md) · [Randomized credit](../../artifacts/cl410_random_credit/README.md) · [Timing in live games](../../artifacts/cl409_live_timing/README.md) · [64 new games](../../artifacts/cl407_live_velocity/README.md) · [Streamed vision](../../artifacts/cl406_velocity_stream/README.md) · [96 full games](../../artifacts/cl405_experience_attention/README.md) · [Direct movement acquisition](../../artifacts/cl404_motion_attention/README.md)
 
 CL408–409 tested learned timing under simultaneous changes of the arm and camera tracker. The simple feedback control beat both learned timing methods in full games. CL410–411 tried to acquire corrections from one randomized attempt per practice input. Knowing the actual motor variation helped predict later visible outcomes. Using this estimate to control the arm lost two prior wins and saved none. Stop both small corrections. The latest review sets out the next direction.
 
