@@ -1,0 +1,5 @@
+# CL429 · How much of opening failure is due to timing?
+
+Exploratory diagnosis on the CL428 roster. Early logs show several shared opening losses. Before any counterfactual outcomes, predeclare a paired comparison from serve. Reissue the actual carry movement including recovery. Then under native physics use the same earliest triggering public forecast and direct motor at zero latency, the exact delay supplied, or no compensation at the actual delay. These three diagnostics hold after their command sequence until the award. Check positions, cue and events before divergence. Count hits, legal returns and individual gains and displacements. No new training or streak claims.
+
+If the zero-latency motor loses three or more openings, treat the underlying movement or perception of new arrivals as the priority before further timing work. If known delay gains at least three over carry, investigate whether inference or the way the motion changes on a new estimate prevents correction. Otherwise close the timing pilot with limits.
