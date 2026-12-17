@@ -2,7 +2,7 @@
 
 ## Active research · 17 December 2026
 
-[Latest review](2026-12-17-open-architectures.md#research-review-after-cl401) · [Earlier movement](../../artifacts/cl398_anticipation/README.md) · [Common initialization](../../artifacts/cl399_intent_transfer/README.md)
+[Latest review](2026-12-17-open-architectures.md#research-review-after-cl403) · [Motion timing](../../artifacts/cl402_reach_window/README.md) · [Stand placement](../../artifacts/cl403_height_recall/README.md) · [Earlier movement](../../artifacts/cl398_anticipation/README.md) · [Common initialization](../../artifacts/cl399_intent_transfer/README.md)
 
 CL398 learned to start moving before the usual decision by predicting its own later motor request. 66 legal vs 46 waiting and 54 for either simple baseline on 24 reused launches. Median two with two immediate failures, best eleven. All eleven low descending replies were lost. On 16 different launches after identical training CL399 reached median four with 59 total, compared with median four and 58 waiting. No comparison passed. Stop this early velocity readout. A [mid-swing revision](../../artifacts/cl400_active_revision/README.md) and [joint mixing](../../artifacts/cl401_rate_population/README.md) created no new contact on the four low descending common second-shot failures. Focus on acquiring motions outside the current range.
 
