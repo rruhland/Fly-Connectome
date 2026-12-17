@@ -2,7 +2,11 @@
 
 ## Active research · 17 December 2026
 
-[Latest review](2026-12-17-open-architectures.md#research-review-after-cl424) · [Learning to revise during a swing](../../artifacts/cl424_packet_revision/README.md) · [Camera history](../../artifacts/cl423_early_curve/README.md) · [Spin](../../artifacts/cl422_spin_exchange/README.md) · [Matched mistakes](../../artifacts/cl421_pair_curvature/README.md) · [Pace](../../artifacts/cl420_motion_tempo/README.md)
+[Latest review](2026-12-17-open-architectures.md#research-review-after-cl429) · [Fresh shared frames](../../artifacts/cl428_shared_frames/README.md) · [Opening interventions](../../artifacts/cl429_first_response/README.md) · [Timing during play](../../artifacts/cl427_sync_limits/README.md) · [First failed integration](../../artifacts/cl426_visual_sync/README.md) · [Matched delay](../../artifacts/cl425_image_delay/README.md)
+
+Comparing visual paddle movement with the arm's own recent movements can estimate camera lag within a swing. On CL427 and CL428 reset earned 35 vs 20 and 28 vs 15 for fixed timing. The second advantage came entirely from returning to zero lag. Across-game carry failed both comparisons. On the sixteen fresh CL428 starts, carry median two with five immediate failures. Correcting the estimated delay perfectly preserved exactly the same eleven opening wins. Removing the wait recovered three. Stop this timing comparison. No qualification or real-time claim.
+
+[Earlier review](2026-12-17-open-architectures.md#research-review-after-cl424) · [Learning to revise during a swing](../../artifacts/cl424_packet_revision/README.md) · [Camera history](../../artifacts/cl423_early_curve/README.md) · [Spin](../../artifacts/cl422_spin_exchange/README.md) · [Matched mistakes](../../artifacts/cl421_pair_curvature/README.md) · [Pace](../../artifacts/cl420_motion_tempo/README.md)
 
 CL424 reached 100 legal and 88 stable on 136 matched approaches compared with 96 and 82 before revision. These counts pool historical opportunities. No new streak. The frozen controller tied both totals. CL420–421 tested learning from repeated physical actions with different outcomes. Neither improved the resulting motor. CL422–423 isolated the effect of changing spin at the initial movement cue and found a separate problem with newly reacquired camera tracks.
 
