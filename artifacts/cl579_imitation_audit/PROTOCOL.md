@@ -1,0 +1,3 @@
+# CL579 · Check the unexpected imitation control at unseen intermediate heights
+
+CL577 failed. Its imitation control gained four nominal awards, displaced none and gained one robust award (64 to 65) in hindsight. Reuse both exact tapes for all 93 cues at nominal, ±1 and ±.5 mm. Require exact consistency with CL577 nominal and three-height results. Count paired gains, losses and stable openings. Require at least as many five-height returns overall, no net losses on either intermediate height and no more than one lost five-height opening before a new live pilot. Stop without tuning on failure. This does not add any independent live evidence.
