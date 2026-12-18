@@ -1,0 +1,3 @@
+# CL586 · Put the two very different rolling results on one movement benchmark
+
+Recover every native stock decision from the two CL486 live comparisons on CL488 and CL523. Hold out both rosters from fitting. Verify counts, every command through receipt or recovery, exposure at the cue, original launch, and correspondence with complete replay. Check the three replacement serves at zero explicitly. Save state at each cue for efficient paired control interventions. Historical states and physical labels stay in the evaluator. Expect 122 and 66 decisions, 48 complete starts and five immediate failures. Report how many of the five persist in every CL582 action. No live outcome claim.
