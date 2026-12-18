@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · within-movement feedback improved fresh play
+## Current checkpoint · December 18 · prediction transfer failed the movement test
+
+[Offline stop](../../artifacts/cl495_guarded_read/README.md) · [Prediction](../../artifacts/cl496_persistence/README.md) · [Active drops](../../artifacts/cl497_visual_transfer/README.md) · [Table revision](../../artifacts/cl498_sustained_sight/README.md) · [New drops](../../artifacts/cl499_optical_retest/README.md)
+
+Keep CL486 rolling table revision (CL488 fresh 24 median 3.5, zero immediate failures) and CL494 raw bounce observations. CL496 learned from the next camera observation across both skills. It reduced prediction error by under 1%. Keeping this table model frozen gave 10 and 6 flights vs raw 8 and 3. New changed releases reversed that to 3 and 6 vs 5 and 9. Continued updates changed the requests without a reliable gain. CL498 longer table tracks yielded one distinct stable rescue, tied raw revision and failed the stop rule. No new live median. Avoid tuning optical weights or extending the same history.
+
+Next isolate the supplied flight and contact assumptions remaining in the bounce motor. Test what can be learned from table motion and carried to the first drop with changed object dynamics against fixed physics and cold acquisition. For table play identify where the motor cannot produce a useful change given good sightings. Preserve CL488 for reporting. Prioritize behavioral changes and independent starts over forecast quality. CL495 integrates delayed stereo with disconnected expiry and quantized encoders. It retained both command prefixes at three processing budgets and stopped in 50/50 simulated outages. Hardware timing, independent stop, attachment and registration remain unverified. No device access. Keep calibration local.
+
+## Previous checkpoint · December 18 · within-movement feedback improved fresh play
 
 [Fresh 24 starts](../../artifacts/cl488_fresh_revision/README.md) · [Development games](../../artifacts/cl486_live_revision/README.md) · [Full attempt memory](../../artifacts/cl487_episode_servo/README.md) · [Subtle tool changes](../../artifacts/cl485_small_slip/README.md) · [Physical preparation](../../artifacts/so101_first_drop/REAL_TRIAL.md) · [Late stereo](../../artifacts/cl494_deferred_read/README.md)
 

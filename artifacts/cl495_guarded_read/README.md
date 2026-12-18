@@ -1,0 +1,11 @@
+# CL495 · Stop on stale vision while waiting for stereo
+
+[Plan](PROTOCOL.md) · [Rehearsal](../../scripts/continual/guarded_read.py) · [Scoring](../../scripts/continual/guarded_read_score.py) · [Evidence](results.json) · [Tests](../../tests/test_optical_persistence.py)
+
+The disconnected program processes each camera image on arrival and registers the pair once the required encoder sample is available. A usable velocity estimate goes to the first 30 Hz write at least 50 ms after exposure. At the nominal phase that is 66.7 ms. Check expiry when geometry finishes and at every 60 Hz tick. Keep the original exposure time for the 100 ms limit. A packet arriving exactly at expiry cannot restart the motor. The initial acquisition limit is 150 ms.
+
+Both [CL466](../cl466_staggered_preflight/README.md) synthetic recordings retained their [CL491](../cl491_encoder_start/README.md) command prefixes with 25–35 ms virtual transport and each of 5, 8 and 12 ms processing. Minimum optical slack was 12.26, 10.61 and 8.41 ms respectively. Replaying measured processing times also preserved those prefixes, with 5.94 and 10.03 ms minimum optical slack. Encoder quantization produces no initial motion. First changes were at tick 10, with 64 and 27 nonzero requests. Center stopped at tick 234 of 237 after the last movement at 174. The changed recording ran all 192 ticks.
+
+All 50 synthetic outages after initial motion stopped computation four ticks after the cut (66.7 ms). With 50–60 ms transport and 12 ms processing, both recordings reached the initial timeout at tick nine without any proposed movement. The optical budget excludes motor computation, transmission, actuator response and physical stopping. No hardware has been accessed. The previous actuator target might remain active even after code stops.
+
+Run `python -m scripts.continual.guarded_read /private/recording` using [CL489](../cl489_shadow/README.md) frames.json and control.json with [CL492](../cl492_image_queue/README.md) outside_ready_ns and wrist_ready_ns. The command prints aggregate timing and movement counts. For synthetic verification use `python -m scripts.continual.guarded_read_score /private/center /private/changed` with CL466 captures. Keep all physical records local. Primary, 3.87 CPU seconds.
