@@ -1,0 +1,5 @@
+# CL475 · Authority before the final 14 ticks
+
+The early_table independent review found only 3 legal of 15 low descending public forecasts on each CL463 history. In each, all twelve failures lacked a stable CL468 single-joint rescue. Shoulder and elbow commanded rates met their lower reference limits during much of these motions. With CL467 snapshots test flexion from the cue on all and only those observations (forecast height below 1 m and vertical velocity negative). Reissue all 161 originals. This is a diagnostic library, never a deployed motor.
+
+Alter wrist flexion by ±.16 rad spread over the commands before five ticks to rounded arrival. Either leave this displacement in place or repay it over the eight ticks starting five before arrival with optional additional ±.06 rad of drive. Include drive alone. Use the original clipping. Require at least three stable rescues on each history with hindsight and at least one common change (same on both histories) gaining stable outcomes in each while displacing at most one win per history. Report the split below and above .40 s. Without support stop the family. No grid expansion. Histories overlap.
