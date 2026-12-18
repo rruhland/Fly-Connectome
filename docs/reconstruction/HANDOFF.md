@@ -1,6 +1,18 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · A visible difference can still make a bad correction
+## Current checkpoint · December 18 · What transfers without a speed target
+
+[Steering](../../artifacts/cl575_free_steering/README.md) · [Effort scale](../../artifacts/cl576_effect_resolution/README.md) · [Inverse mixture](../../artifacts/cl578_inverse_mix/README.md) · [Replication](../../artifacts/cl580_fixed_retest/README.md) · [Table margins](../../artifacts/cl577_margin_readout/README.md) · [Intermediate heights](../../artifacts/cl579_imitation_audit/README.md) · [Duplicate image finding](../../artifacts/cl581_static_scene/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
+
+**Physical preparation.** Use checked_rehearsal on immutable recordings. CL562 proposed motion on a repeated image pair with fresh timestamps. The content check rejects that case. It cannot detect all false motion, including noisy held objects. Independent release evidence and physical validation are outstanding. No hardware interaction or permission.
+
+**Transfer.** After identical passive impacts the table-trained joint inverse helped on all eight matched starts. With fixed .1 m/s normal effort it scored 49 vs 16 cold and 39 vs 16 on the new panel. The simple effort removes outgoing and conservation targets but remains designed. Initial pose, survey, encounter clock, experimental first-contact mask and learned steering remain. The update advantage against frozen changed from +10 to −7. Stop the fast mixture and the learned effort scale. Keep CL580 for comparisons. Under sustained simulation load some motor p99s exceeded 20 ms.
+
+**Table.** Joint-margin regression gained three nominal and lost three robust awards. Its imitation control gained four nominal without losses but tied at five heights with two displaced openings. No live promotion or new median. CL486 unchanged. Report CL488 and CL523 separately.
+
+**Next direction.** Prioritize direct live table improvement. [Abeyruwan et al.](https://proceedings.mlr.press/v205/abeyruwan23a.html) report fast topspin exchanges that an advanced human accelerated, leading to long robot returns. Test the causal effect of learned outgoing motion on the difficulty of the next ball in this simulator. Read CL463 and earlier placement work first. Measure actual replies, reachability and variation. Preserve the opponent distribution and scoring. Budget a matched complete-game pilot, avoiding another succession of single-shot diagnostics. On transfer, the inverse is useful but its own action labels favored rapid adaptation even when the outcome deteriorated. Seek a public consequence independent of action reconstruction to learn from. Separate a control's useful early transfer from how much it subsequently updates. Follow up on CL581 by testing held-object and distractor challenges with changing pixels. No hardware.
+
+## Previous checkpoint · December 18 · A visible difference can still make a bad correction
 
 [Passive prediction](../../artifacts/cl570_passive_loss/README.md) · [Surprise weighting](../../artifacts/cl572_loss_context/README.md) · [Averaging retest](../../artifacts/cl573_loss_retest/README.md) · [Table correction](../../artifacts/cl571_height_slope/README.md) · [Changed images](../../artifacts/cl574_shifted_vision/README.md) · [First drop protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
 

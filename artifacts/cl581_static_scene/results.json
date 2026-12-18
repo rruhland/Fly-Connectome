@@ -1,0 +1,182 @@
+{
+  "cpu": 3.5663571549999995,
+  "rows": [
+    {
+      "ordinary": {
+        "check": {
+          "stop": null,
+          "reason": null,
+          "moves": 15,
+          "first": 10,
+          "last": 56,
+          "slack_ns": 7666666,
+          "peak_ns": 3000000
+        },
+        "protected": {
+          "stop": null,
+          "reason": null,
+          "moves": 15,
+          "first": 10,
+          "last": 56,
+          "slack_ns": 7666666,
+          "peak_ns": 3000000
+        },
+        "screen": {
+          "pairs": 30,
+          "outside": 0,
+          "wrist": 0,
+          "first_pair": null
+        },
+        "packets": 27,
+        "images": {
+          "outside": 2,
+          "both": 26,
+          "outside_record": 2
+        }
+      },
+      "repeated": {
+        "check": {
+          "stop": null,
+          "reason": null,
+          "moves": 23,
+          "first": 10,
+          "last": 58,
+          "slack_ns": 7666666,
+          "peak_ns": 3000000
+        },
+        "protected": {
+          "stop": 9,
+          "reason": "no_track",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": 7666666,
+          "peak_ns": 3000000
+        },
+        "screen": {
+          "pairs": 30,
+          "outside": 29,
+          "wrist": 29,
+          "first_pair": 1
+        },
+        "packets": 27,
+        "images": {
+          "outside": 28,
+          "outside_record": 2
+        }
+      },
+      "full_recording": {
+        "pairs": 118,
+        "outside": 0,
+        "wrist": 0,
+        "first_pair": null
+      }
+    },
+    {
+      "ordinary": {
+        "check": {
+          "stop": null,
+          "reason": null,
+          "moves": 15,
+          "first": 10,
+          "last": 52,
+          "slack_ns": 7666666,
+          "peak_ns": 3000000
+        },
+        "protected": {
+          "stop": null,
+          "reason": null,
+          "moves": 15,
+          "first": 10,
+          "last": 52,
+          "slack_ns": 7666666,
+          "peak_ns": 3000000
+        },
+        "screen": {
+          "pairs": 30,
+          "outside": 0,
+          "wrist": 0,
+          "first_pair": null
+        },
+        "packets": 27,
+        "images": {
+          "outside": 5,
+          "both": 23,
+          "outside_record": 2
+        }
+      },
+      "repeated": {
+        "check": {
+          "stop": null,
+          "reason": null,
+          "moves": 18,
+          "first": 10,
+          "last": 58,
+          "slack_ns": 7666666,
+          "peak_ns": 3000000
+        },
+        "protected": {
+          "stop": 9,
+          "reason": "no_track",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": 7666666,
+          "peak_ns": 3000000
+        },
+        "screen": {
+          "pairs": 30,
+          "outside": 29,
+          "wrist": 29,
+          "first_pair": 1
+        },
+        "packets": 27,
+        "images": {
+          "outside": 1,
+          "both": 27,
+          "outside_record": 2
+        }
+      },
+      "full_recording": {
+        "pairs": 95,
+        "outside": 0,
+        "wrist": 0,
+        "first_pair": null
+      }
+    }
+  ],
+  "pins": {
+    "artifacts/cl448_table_snapshot/checkpoint.json": "4c42642793c26c2b42848ef0b9e11e265107cc012ecc8c06adf1869414dceb50",
+    "scripts/continual/compact_updates.py": "b69cf79e57926476b0b14a43bbe7055515ddb731b10581f4ccb67636afc7d9ec",
+    "artifacts/cl581_static_scene/PROTOCOL.md": "43a2f848ea50d5c005067b23b7bba2e0a1c45cca30b6c774a1d7ad7d9dcc4420",
+    "scripts/continual/body_retest.py": "52273d2500885634d204b78301a14a3fb21616fff648f9529c13af276489a2f1",
+    "artifacts/cl460_six_seconds/online-1.json.gz": "5f779efba62133205aa3b01f4a4760e497375111a5e481591be17d425ce892b8",
+    "scripts/continual/deferred_read.py": "8eb9117b2f6fb9050eef0c3c70f38c0e85e4b6411eea1eef80dc20f12007e540",
+    "scripts/continual/encoder_start.py": "ec33a22de936f9590a3b32b83fb8db9da0f1ae738bb09c519ffde244971d7768",
+    "scripts/continual/transfer_audit.py": "4a1e146a134acff2063fd8cfb72f76c1e80e1ba58d308115034640dfa4e1fc3c",
+    "scripts/continual/six_seconds.py": "fd5a53932e6f5df4f657d598eac71a94f898871dcf2fa20d1aefad3e28995690",
+    "scripts/continual/compact_guard.py": "5acbe7d880ee21122de9dc4dcbe85ffafffe8e1259616e2edb6e889adf54521f",
+    "scripts/continual/consumed_guard.py": "85bbba5e80bb973af0e80f6cd7fe68b22075ccde14d08acc3648d647ce71c709",
+    "scripts/continual/image_queue.py": "9dffc6202cd321a546c8178ac3fa17827c23c472b855e72eb309764a9cfef5f6",
+    "artifacts/cl166_impact_readout/observations.npz": "f2b98778cba6b35fec2a5d8cc7165015a9a7831008c72ad5d237f089ad00dce3",
+    "scripts/continual/staggered_preflight.py": "144d939ab4e3e8d8dbba824472cb325855946accfac62995f9a214b040eede0b",
+    "scripts/continual/fast_white.cpp": "2edc03cc708d9e20fd76abb72bb2dbea65a167b8d5c5adfc1dd85c2afce07c6d",
+    "scripts/continual/static_scene.py": "5066d82822b1db048e61901f5998aae29ca4b04c5db4bb50e5b043bd0b22f081",
+    "scripts/continual/snapshot_replay.py": "401706a3daff3723ec8c5d24334bce31e44ac7eebd4a1b8b4b056f46848a8054",
+    "scripts/continual/async_views.py": "3960d4ee34bf5733419a020268e02a781b7106ab98dac10ca6a793ab51ededc1",
+    "scripts/continual/static_scene_score.py": "b6bf3794351ae2a31211d1b2165bbf3dcbbaa04b6aee5b1482a581fd61f90e1a",
+    "scripts/continual/fast_white.py": "ab0ceddd7c97362d13e8d72075b3188ae6f869c1cd8d8129fa5e7645e3b3cf2e",
+    "artifacts/cl549_impulse_pairs/results.json": "44baa6494f7ba30a76d6f7231fb8b9036a639a1dd459a3a901cdf83d187e56cc",
+    "artifacts/cl448_table_snapshot/table.npz": "e1347e6d3b892251f5cd086d9e00e5a34d3a42e52677fea51ee6ca2cd537e91c",
+    "scripts/continual/staggered_capture.py": "01dc6bd0c92a1116087cd79de27263646b9e460f949c51b1812328c12b85e543",
+    "scripts/continual/guarded_read.py": "6b7657542b1682036f16784d1a2b6bb3360166b8106e5033df703294ddfaede5",
+    "scripts/continual/surface_loss.py": "c38e668615851da7fdd7a951b0ffa483504b286bb6ea9217f8a2f886b0d85f52",
+    "scripts/continual/mount_guard.py": "aa3b4e7c1d4588e27b71e3d3fc5ea519136220171f3494d6394acb098c3ea5aa",
+    "scripts/continual/write_guard_score.py": "0f0770e2663f10455ed2be5cc9cfa818a4e3ee003ca2695e93f7d9e34d8b3140",
+    "scripts/continual/roll_memory.py": "9774f8017350b754550adaca11ced768a1a0bad822a4880b6d1db244ea7d4296",
+    "scripts/continual/table_reflex.py": "38c00977ab08e231b350992cf76037f45092d8de3f9e6ff0d01a4331ee99df69",
+    "scripts/continual/shadow.py": "13fb88af9e02f447ab420d098011dab4db9d48699b9d818afc94362df29a6da4",
+    "scripts/continual/guarded_exposure.py": "be7b9b90cfeece6ce65d0bbc6a756b15b32206a7a2f6cef056fe58b5114f2e86",
+    "artifacts/cl460_six_seconds/online-0.json.gz": "1d4f31bb408d24450fe1b60ef1f243d8bf40740b0479341c39231fb112ee5752"
+  }
+}

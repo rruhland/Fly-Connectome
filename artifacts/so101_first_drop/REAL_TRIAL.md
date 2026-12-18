@@ -2,6 +2,18 @@
 
 **Simulation preparation only.** This repository has no tested hardware bridge for this policy. No autonomous motion, USB reads, motor connection or power changes are part of the benchmark. Obtain the operator's explicit go-ahead before hardware work. Stop before any powered drop if attachment, controller limits, separation, timing or independent stopping are unverified.
 
+## Reject repeated images before disconnected rehearsal
+
+[CL581](../cl581_static_scene/README.md) found that the surveyed controller accepted a frozen pair of camera images with advancing timestamps and proposed movement at 167 ms in both scenes. The first second contained 23 and 18 nonzero proposals. Timestamp checks alone cannot establish a release. Any apparent motion request before a real release is grounds to stop. A stationary object with fresh sensor noise can still pass a duplicate check.
+
+For an **immutable local recording only**, use the [CL562 format and inputs](../cl562_mount_guard/README.md) with the additional duplicate check. Supply an independently measured bus budget and surveyed roll. Repeat with frozen if comparing adaptation.
+
+```sh
+python -m scripts.continual.checked_rehearsal /private/recording --role online --bus-ns "$BUS_NS" --roll-deg "$ROLL_DEG"
+```
+
+A repeated image in either stream rejects the file before motor replay. Review exposure counters and raw footage on the private machine. An unchanged scene can legitimately repeat. A clean result establishes neither exposure freshness nor the presence of a moving ball. Require independent release evidence and tests on empty scenes, a held ball and distractors under the actual lighting. This offline check cannot stop an arm. Historical programs below lack this preflight.
+
 ## What would count
 
 Save an immutable table-only checkpoint before any bounce experience. The first physical release after launch is the first-drop record, including a miss, dropout, override or abort. Allow changes to memory as that very first ball moves. Separate geometric calibration from practice. Record all prior bounce-specific tuning, supplied goals and controller logic. A bounce-assisted policy can evaluate a transferred motor, but cannot demonstrate independent acquisition of a new skill. Keep any later improved attempts separate.
