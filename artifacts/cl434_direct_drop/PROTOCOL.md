@@ -1,0 +1,5 @@
+# CL434 · Which memory sustains bouncing?
+
+Use CL432 unchanged with a 14 cm requested rise. Three seconds per trajectory through native unmodified contacts. Start with the elevated outside view and wrist on the same two development cases as CL432. Restore the same table snapshot at the start of each. Online updates the inverse motor memory from the first observation, frozen disables those writes, cold enables them from CL413's empty prior. Repeat online with shuffled table departures and with symmetric equal coefficients and unit lateral sensitivity as a generic comparison. Hold stays still. Recheck the old assisted CL414 result with its original rate limits for context only.
+
+Screen for at least three consecutive qualified flights and strictly exceeding stationary on both online drops. Report losses and safety failures. Separate table motor transfer (online vs cold), contact transfer (online vs shuffled and generic), within-drop benefit (online vs frozen) and the effect of supplied structure. No replication claims on two drops. Reconsider the learned representation before scaling if online fails to beat hold. No hardware commands.
