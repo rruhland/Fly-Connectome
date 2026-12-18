@@ -16,6 +16,17 @@ python -m scripts.continual.view_check /private/check
 
 Inspect suspect indices in sorted filename order starting at zero. Missing candidates on held frames or any candidate on empty frames fail this screen. Check framing, obstruction, exposure and background and repeat the same positions. Visually confirm that detections correspond to the intended ball. A clean result only establishes candidate presence and absence in the supplied samples. The [release diagnostic](../cl584_partial_rays/README.md) missed two of six simulated falls and accepted coherent replays. Neither tool clears an actual drop. Keep the separate recording and independent stopping checks below.
 
+## Rehearse the transferred vertical response on files
+
+[CL591](../cl591_first_response/README.md) removes the fixed bounce effort, the explicit outgoing target and the passive first-contact mask. This controller still requires a known starting pose and a static mount survey. The [offline timing check](../cl592_axis_rehearsal/README.md) uses the same recording format and duplicate preflight described below. In a separate process on a private, immutable recording, supply the measured bus budget and independently surveyed roll. The script returns aggregate timing and proposal counts only.
+
+```sh
+python -m scripts.continual.axis_rehearsal /private/recording --role online --bus-ns "$BUS_NS" --roll-deg "$ROLL_DEG"
+python -m scripts.continual.axis_rehearsal /private/recording --role frozen --bus-ns "$BUS_NS" --roll-deg "$ROLL_DEG"
+```
+
+Timing and visibility of the first four usable observations matter. Simulated first command at 167 ms left one or two encoder samples before impact. In eight matched recordings, omitting the first usable observation suppressed the intended first command. Omitting the fourth stopped replay **after** the first command. Real stopping and clearance must work even if both cameras disconnect immediately following a write. Reject lost frames, stale exposures and missed deadlines in disconnected rehearsal. Preserve failed runs. Do not extend tracking timeouts to obtain more proposals. No physical connection or drop is authorized by a passing report.
+
 ## Reject repeated images before disconnected rehearsal
 
 [CL581](../cl581_static_scene/README.md) found that the surveyed controller accepted a frozen pair of camera images with advancing timestamps and proposed movement at 167 ms in both scenes. The first second contained 23 and 18 nonzero proposals. Timestamp checks alone cannot establish a release. Any apparent motion request before a real release is grounds to stop. A stationary object with fresh sensor noise can still pass a duplicate check.

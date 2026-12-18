@@ -1,6 +1,18 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · Which table failures can the motor repair?
+## Current checkpoint · December 18 · Direct response from the first camera track
+
+[Intercept-free transfer](../../artifacts/cl588_gravity_axis/README.md) · [Where it fails](../../artifacts/cl589_vertical_scope/README.md) · [Immediate transfer](../../artifacts/cl591_first_response/README.md) · [Timing](../../artifacts/cl592_axis_rehearsal/README.md) · [Table rotation](../../artifacts/cl590_face_rotation/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
+
+**Bounce.** Remove average table motion, retain the slope of vertical tool velocity against vertical approach. CL588 after matched passive contacts scored 47 vs empty 19, shuffled 22 and frozen 45. CL591 unmasked the initial track. On four new combined changes the controller scored 11, 5, 11 and 5 consecutive qualifying flights vs 9 total stationary, 20 with empty joint inverse, 18 shuffled, 16 assisted, 35 frozen, 35 failure slope and 39 fixed. Both B conditions lost to empty and shuffled. The skill transfer comparison passed in aggregate. No evidence that online joint updates improved it or success-only slopes are better. One rotated grip showed the opposite relationship. No explicit height, placement, effort or speed maintenance request is needed for this variant. The selected gravity feature, calibration, starting pose, optical survey, hand-designed cue decomposition and encounter clock remain.
+
+**First drop.** After view_check, use axis_rehearsal on private files for this variant. Only 29–38 ms measured encoder lead in simulation. A single omitted packet either suppressed the first write or stopped rehearsal before impact, sometimes after a write. Measured replay included missed deadlines. No physical access or safety clearance.
+
+**Table.** CL590 decreased paddle rotation at 74/85 paired impacts. Full suppression lost 34 legal wins and saved four. Only one five-height rescue across doses. Stop. No live median change. The two CL586 rosters remain available, with trained and untrained failure classes separated.
+
+**Next.** Learn to distinguish body and object changes through observations that occur before physical outcomes diverge. Test whether the mixed vertical rule really predicts the surface response on later encounters, versus a constant or range-limited motor. Cross the two B losses against independent changes to release and damping. Seek prompt online improvements beyond frozen and fixed with active table retention. In parallel, address early misses and contact failures separately. Use disjoint practice outcomes, avoid additional readouts on the same ineffective movements, and move credible changes to full games.
+
+## Previous checkpoint · December 18 · Which table failures can the motor repair?
 
 [Live pace](../../artifacts/cl582_return_pace/README.md) · [Two rosters](../../artifacts/cl586_paired_rosters/README.md) · [Movement contrast](../../artifacts/cl587_intention_contrast/README.md) · [Release evidence](../../artifacts/cl583_release_evidence/README.md) · [Partial views](../../artifacts/cl584_partial_rays/README.md) · [Placement](../../artifacts/cl585_view_check/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
 
