@@ -1,6 +1,12 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · Direct response from the first camera track
+## Paused checkpoint · December 18 · CL593
+
+[Matched damping comparison](../../artifacts/cl593_damping_cross/README.md) · [Immediate transfer](../../artifacts/cl591_first_response/README.md) · [Offline timing](../../artifacts/cl592_axis_rehearsal/README.md)
+
+Paused at the user's request after verifying all eight new simulations and their eight controls. No pending jobs. No hardware access. The transferred inverse beat the empty inverse on both B drops after changing only damping, while retaining both A advantages under the opposite swap. The preregistered one-factor test is inconclusive. The first changed camera observations arrived 6–10 control ticks before the first changed action. If resumed, this is a useful window to test whether early learned evidence can improve later behavior over frozen and simple controls. The table median remains 2. A read-only review by missed_contact flagged that the 20 CL586 complete misses all followed prior returns. Check CL420 and CL515 before considering another timing test. Preserve the qualifications and controls below.
+
+## Previous checkpoint · December 18 · Direct response from the first camera track
 
 [Intercept-free transfer](../../artifacts/cl588_gravity_axis/README.md) · [Where it fails](../../artifacts/cl589_vertical_scope/README.md) · [Immediate transfer](../../artifacts/cl591_first_response/README.md) · [Timing](../../artifacts/cl592_axis_rehearsal/README.md) · [Table rotation](../../artifacts/cl590_face_rotation/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
 
