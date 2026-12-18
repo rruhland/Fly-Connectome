@@ -1,0 +1,3 @@
+# CL562 · Can the surveyed motor pass a disconnected rehearsal?
+
+Combine CL551 timing and compact history with CL560 fixed mount conditioning. Use only the measured roll estimate and first quantized encoder value to install a fresh motor before the recording. Keep the 100 ms watchdog and conservative simulated timing. Require exact CL560 joint changes through the stop on four online and four frozen recordings with 3 ms reserved computation and a provisional 2 ms bus. Require fail closed on all CL526 stalls and encoder arrival at write. Repeat each recording with measured motor time five times and report failures even if sporadic. Report separately from sim rollout timings. No hardware, raw command export, motion clearance or inference about the actual bus.
