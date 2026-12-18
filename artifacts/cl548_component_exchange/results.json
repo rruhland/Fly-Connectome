@@ -1,0 +1,673 @@
+{
+  "rows": [
+    {
+      "recent": {
+        "flights": 11,
+        "peak": 12.7,
+        "censored": false,
+        "ticks": 293,
+        "drift": 88.9,
+        "late": 293,
+        "first": 0,
+        "motor_p99": 3.5990646799999966,
+        "loop_p99": 132.15912231999988,
+        "reason": "rim_or_underside",
+        "motion": 10,
+        "first_contact_s": 0.21249999999999947,
+        "collider": null,
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.0025425277962325544,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 9.841890515592643,
+        "first_rise": 0.17310045325343482,
+        "count_cap": 0,
+        "first_writes": [
+          0,
+          0
+        ],
+        "seconds": 4.883333333333334,
+        "recent": {
+          "optical": null,
+          "action": null
+        }
+      },
+      "older": {
+        "flights": 17,
+        "peak": 12.2,
+        "censored": true,
+        "ticks": 360,
+        "drift": 33.2,
+        "late": 360,
+        "first": 0,
+        "motor_p99": 6.224710220000013,
+        "loop_p99": 152.84035199000007,
+        "reason": null,
+        "motion": 10,
+        "first_contact_s": 0.21249999999999947,
+        "collider": null,
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.002546859714830985,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 16.21047342148037,
+        "first_rise": 0.17294552790684525,
+        "count_cap": 0,
+        "first_writes": [
+          0,
+          0
+        ],
+        "seconds": 6.0,
+        "recent": {
+          "optical": 14,
+          "action": 10
+        }
+      },
+      "older_inverse": {
+        "flights": 18,
+        "peak": 15.6,
+        "censored": true,
+        "ticks": 360,
+        "drift": 43.5,
+        "late": 360,
+        "first": 0,
+        "motor_p99": 22.63962002000003,
+        "loop_p99": 458.2211574900009,
+        "reason": null,
+        "motion": 10,
+        "first_contact_s": 0.21249999999999947,
+        "collider": null,
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.002543866969053327,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 14.386621529652894,
+        "first_rise": 0.17319828246285263,
+        "count_cap": 0,
+        "first_writes": [
+          0,
+          0
+        ],
+        "seconds": 6.0,
+        "recent": {
+          "optical": 14,
+          "action": 10
+        },
+        "older": {
+          "optical": 14,
+          "action": 10
+        }
+      },
+      "older_effect": {
+        "flights": 7,
+        "peak": 8.7,
+        "censored": false,
+        "ticks": 262,
+        "drift": 45.6,
+        "late": 262,
+        "first": 0,
+        "motor_p99": 7.19957179999998,
+        "loop_p99": 148.38209462999995,
+        "reason": "drop",
+        "motion": 10,
+        "first_contact_s": 0.21249999999999947,
+        "collider": "learner_handle",
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.0025611949801978137,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 14.208966682335438,
+        "first_rise": 0.15694649705039154,
+        "count_cap": 0,
+        "first_writes": [
+          0,
+          0
+        ],
+        "seconds": 4.366666666666666,
+        "recent": {
+          "optical": 14,
+          "action": 10
+        },
+        "older": {
+          "optical": 14,
+          "action": 10
+        }
+      }
+    },
+    {
+      "recent": {
+        "flights": 12,
+        "peak": 11.4,
+        "censored": true,
+        "ticks": 360,
+        "drift": 52.7,
+        "late": 360,
+        "first": 0,
+        "motor_p99": 2.8770227900000003,
+        "loop_p99": 117.19408967,
+        "reason": null,
+        "motion": 10,
+        "first_contact_s": 0.2145833333333328,
+        "collider": null,
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.0025573580479375563,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 13.642095986622575,
+        "first_rise": 0.1848997084594881,
+        "count_cap": 0,
+        "first_writes": [
+          0,
+          0
+        ],
+        "seconds": 6.0,
+        "recent": {
+          "optical": null,
+          "action": null
+        }
+      },
+      "older": {
+        "flights": 18,
+        "peak": 13.2,
+        "censored": true,
+        "ticks": 360,
+        "drift": 30.2,
+        "late": 360,
+        "first": 0,
+        "motor_p99": 2.750901220000004,
+        "loop_p99": 131.92390519000023,
+        "reason": null,
+        "motion": 10,
+        "first_contact_s": 0.2145833333333328,
+        "collider": null,
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.0025446956492565878,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 16.588935878479298,
+        "first_rise": 0.19188383858606506,
+        "count_cap": 0,
+        "first_writes": [
+          0,
+          0
+        ],
+        "seconds": 6.0,
+        "recent": {
+          "optical": 14,
+          "action": 10
+        }
+      },
+      "older_inverse": {
+        "flights": 4,
+        "peak": 12.5,
+        "censored": false,
+        "ticks": 110,
+        "drift": 20.6,
+        "late": 110,
+        "first": 0,
+        "motor_p99": 17.186499260000012,
+        "loop_p99": 364.23365402,
+        "reason": "drop",
+        "motion": 10,
+        "first_contact_s": 0.2145833333333328,
+        "collider": "learner_handle",
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.0025543488266198218,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 13.93791873478924,
+        "first_rise": 0.20473106741897906,
+        "count_cap": 0,
+        "first_writes": [
+          0,
+          0
+        ],
+        "seconds": 1.8333333333333333,
+        "recent": {
+          "optical": 16,
+          "action": 12
+        },
+        "older": {
+          "optical": 14,
+          "action": 10
+        }
+      },
+      "older_effect": {
+        "flights": 9,
+        "peak": 11.6,
+        "censored": false,
+        "ticks": 237,
+        "drift": 96.1,
+        "late": 237,
+        "first": 0,
+        "motor_p99": 25.293277099999997,
+        "loop_p99": 253.82391631999994,
+        "reason": "rim_or_underside",
+        "motion": 10,
+        "first_contact_s": 0.2145833333333328,
+        "collider": null,
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.0025374108740915916,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 16.627067549932047,
+        "first_rise": 0.1977796518305448,
+        "count_cap": 0,
+        "first_writes": [
+          0,
+          0
+        ],
+        "seconds": 3.95,
+        "recent": {
+          "optical": 14,
+          "action": 10
+        },
+        "older": {
+          "optical": 14,
+          "action": 10
+        }
+      }
+    },
+    {
+      "recent": {
+        "flights": 9,
+        "peak": 30.7,
+        "censored": false,
+        "ticks": 182,
+        "drift": 74.4,
+        "late": 182,
+        "first": 0,
+        "motor_p99": 3.7865288999999955,
+        "loop_p99": 132.79671571999992,
+        "reason": "drop",
+        "motion": 10,
+        "first_contact_s": 0.21666666666666612,
+        "collider": "table",
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.002545553413494757,
+        "nearest": 0.018599998393401432,
+        "stop": 178,
+        "second_mm": 36.83365331517541,
+        "first_rise": 0.1690619121116932,
+        "count_cap": 21,
+        "first_writes": [
+          1,
+          1
+        ],
+        "seconds": 3.033333333333333,
+        "recent": {
+          "optical": null,
+          "action": null
+        }
+      },
+      "older": {
+        "flights": 11,
+        "peak": 28.5,
+        "censored": false,
+        "ticks": 359,
+        "drift": 56.6,
+        "late": 359,
+        "first": 0,
+        "motor_p99": 4.025783660000016,
+        "loop_p99": 116.71430564,
+        "reason": "drop",
+        "motion": 10,
+        "first_contact_s": 0.2145833333333328,
+        "collider": "learner_handle",
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.002555196631105793,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 16.105272944741653,
+        "first_rise": 0.15362135193799564,
+        "count_cap": 3,
+        "first_writes": [
+          1,
+          1
+        ],
+        "seconds": 5.983333333333333,
+        "recent": {
+          "optical": 14,
+          "action": 10
+        }
+      },
+      "older_inverse": {
+        "flights": 10,
+        "peak": 29.2,
+        "censored": false,
+        "ticks": 230,
+        "drift": 82.0,
+        "late": 230,
+        "first": 0,
+        "motor_p99": 24.956407759999998,
+        "loop_p99": 426.8301297600004,
+        "reason": "rim_or_underside",
+        "motion": 10,
+        "first_contact_s": 0.2145833333333328,
+        "collider": null,
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.0025495909044576785,
+        "nearest": 0.018599998393395465,
+        "stop": null,
+        "second_mm": 28.295628935483755,
+        "first_rise": 0.159604825520538,
+        "count_cap": 12,
+        "first_writes": [
+          1,
+          1
+        ],
+        "seconds": 3.8333333333333335,
+        "recent": {
+          "optical": 14,
+          "action": 10
+        },
+        "older": {
+          "optical": 14,
+          "action": 10
+        }
+      },
+      "older_effect": {
+        "flights": 5,
+        "peak": 28.5,
+        "censored": false,
+        "ticks": 262,
+        "drift": 89.7,
+        "late": 262,
+        "first": 0,
+        "motor_p99": 15.37408099999988,
+        "loop_p99": 157.4072512099999,
+        "reason": "rim_or_underside",
+        "motion": 10,
+        "first_contact_s": 0.2145833333333328,
+        "collider": null,
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.00255833860903505,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 19.451747928932594,
+        "first_rise": 0.14814621920146576,
+        "count_cap": 2,
+        "first_writes": [
+          1,
+          1
+        ],
+        "seconds": 4.366666666666666,
+        "recent": {
+          "optical": 14,
+          "action": 10
+        },
+        "older": {
+          "optical": 14,
+          "action": 10
+        }
+      }
+    },
+    {
+      "recent": {
+        "flights": 7,
+        "peak": 19.8,
+        "censored": false,
+        "ticks": 150,
+        "drift": 95.3,
+        "late": 150,
+        "first": 0,
+        "motor_p99": 5.134864720000004,
+        "loop_p99": 168.83188368999993,
+        "reason": "rim_or_underside",
+        "motion": 10,
+        "first_contact_s": 0.21874999999999944,
+        "collider": null,
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.002557915510737441,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 60.195989046460255,
+        "first_rise": 0.1949521972003354,
+        "count_cap": 0,
+        "first_writes": [
+          0,
+          0
+        ],
+        "seconds": 2.5,
+        "recent": {
+          "optical": null,
+          "action": null
+        }
+      },
+      "older": {
+        "flights": 8,
+        "peak": 18.3,
+        "censored": false,
+        "ticks": 183,
+        "drift": 90.6,
+        "late": 183,
+        "first": 0,
+        "motor_p99": 6.036636080000035,
+        "loop_p99": 105.88407962000004,
+        "reason": "drop",
+        "motion": 10,
+        "first_contact_s": 0.21666666666666612,
+        "collider": "table",
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.0025548258206220327,
+        "nearest": 0.018599998393394206,
+        "stop": 180,
+        "second_mm": 46.06408069643111,
+        "first_rise": 0.1962953223378341,
+        "count_cap": 0,
+        "first_writes": [
+          0,
+          0
+        ],
+        "seconds": 3.05,
+        "recent": {
+          "optical": 14,
+          "action": 10
+        }
+      },
+      "older_inverse": {
+        "flights": 13,
+        "peak": 29.3,
+        "censored": false,
+        "ticks": 288,
+        "drift": 99.3,
+        "late": 288,
+        "first": 0,
+        "motor_p99": 31.29781480999999,
+        "loop_p99": 379.2606923599999,
+        "reason": "rim_or_underside",
+        "motion": 10,
+        "first_contact_s": 0.21874999999999944,
+        "collider": null,
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.0025481062932768556,
+        "nearest": 0.018599998393375106,
+        "stop": null,
+        "second_mm": 59.18735426034985,
+        "first_rise": 0.23115424454555855,
+        "count_cap": 16,
+        "first_writes": [
+          0,
+          0
+        ],
+        "seconds": 4.8,
+        "recent": {
+          "optical": 14,
+          "action": 10
+        },
+        "older": {
+          "optical": 14,
+          "action": 10
+        }
+      },
+      "older_effect": {
+        "flights": 7,
+        "peak": 13.4,
+        "censored": false,
+        "ticks": 166,
+        "drift": 93.3,
+        "late": 166,
+        "first": 0,
+        "motor_p99": 4.868408939999995,
+        "loop_p99": 148.16535849999985,
+        "reason": "drop",
+        "motion": 10,
+        "first_contact_s": 0.21666666666666612,
+        "collider": "table",
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.002557404039257761,
+        "nearest": 0.018599998393401432,
+        "stop": 164,
+        "second_mm": 48.90553661170549,
+        "first_rise": 0.19379843084774429,
+        "count_cap": 0,
+        "first_writes": [
+          0,
+          0
+        ],
+        "seconds": 2.7666666666666666,
+        "recent": {
+          "optical": 14,
+          "action": 10
+        },
+        "older": {
+          "optical": 14,
+          "action": 10
+        }
+      }
+    }
+  ],
+  "cpu": 202.26906171099998,
+  "results": {
+    "older_inverse": {
+      "comparisons": [
+        {
+          "deltas": [
+            7,
+            -8,
+            1,
+            6
+          ],
+          "gains": 3,
+          "losses": 1,
+          "without_best": -1,
+          "rigs": [
+            -1,
+            7
+          ]
+        },
+        {
+          "deltas": [
+            10,
+            9,
+            6,
+            1
+          ],
+          "gains": 4,
+          "losses": 0,
+          "without_best": 16,
+          "rigs": [
+            19,
+            7
+          ]
+        }
+      ],
+      "older": false,
+      "recent": false
+    },
+    "older_effect": {
+      "comparisons": [
+        {
+          "deltas": [
+            -4,
+            -3,
+            -4,
+            0
+          ],
+          "gains": 0,
+          "losses": 3,
+          "without_best": -11,
+          "rigs": [
+            -7,
+            -4
+          ]
+        },
+        {
+          "deltas": [
+            -1,
+            14,
+            1,
+            -5
+          ],
+          "gains": 2,
+          "losses": 2,
+          "without_best": -5,
+          "rigs": [
+            13,
+            -4
+          ]
+        }
+      ],
+      "older": false,
+      "recent": false
+    }
+  },
+  "pins": {
+    "artifacts/cl545_recent_table/recent-4.json.gz": "ceab0d2767cf527cbd771de57315595a15b42a0ae0c4d1c741f35f82b5c589b5",
+    "artifacts/cl548_component_exchange/older_inverse-0.json.gz": "3d984ce399896b8b0d5dc6925f5abdd6ab60784dfbfddd939baf5920af96ac31",
+    "artifacts/cl545_recent_table/older-0.json.gz": "cb472348bb09b2a164c7e2bcf89e5e93cc7f201f8f47a4be1028de98fd0aa8c5",
+    "artifacts/cl545_recent_table/older-4.json.gz": "5f4d8aeaea6ac03b0cf40002046d41263ddfab1d33b8189715c9bc6aa07f64ac",
+    "artifacts/cl548_component_exchange/older_effect-1.json.gz": "3d1764a3a8a1227ea88091980e3d4af0f5ff38bbee35850ac200cc0c335ac9ba",
+    "artifacts/cl545_recent_table/recent-0.json.gz": "641239463a59b1675a1772f9a3ab75d6931d1c4e3843c360e815f563e95fca70",
+    "scripts/continual/scatter_score.py": "5b6e0d2a8a297f2b37ac309c66ff14c8f4bfe98f423b50fd501dfe5602981f91",
+    "scripts/continual/component_exchange.py": "6c5d0063f9951808b9bb75aa7ef5099cc46662fd8bbece7394c4a2a4dcc5010d",
+    "scripts/continual/recent_table_score.py": "7c95834b1e2d67fbee0e838fc17e21a3efc43eed9b849e51cac7f7fbae4bea09",
+    "artifacts/cl545_recent_table/older-5.json.gz": "7c77f91d5bb12d10b7ebe67b3d93464ecce60ac6f02b6b55bbf61b9ffd7c066c",
+    "scripts/continual/transfer_audit.py": "4a1e146a134acff2063fd8cfb72f76c1e80e1ba58d308115034640dfa4e1fc3c",
+    "artifacts/cl545_recent_table/older-1.json.gz": "b492341c17fcdbb4bfa8eb1179a962738a79f19808f74c6b9693eab0d4f80d78",
+    "scripts/continual/recent_table.py": "3ee3cf5ad8d8ec6e00f942938f76214f3418affb7065b8c0fda77a520681c0b4",
+    "artifacts/cl548_component_exchange/older_effect-5.json.gz": "17fd98eb4eff65dfe25d669d4f1c2e04cab6c932ae64c3851415e8cd7c626b55",
+    "scripts/continual/six_seconds_score.py": "3e1322955c84d2289d6d564a30d3af1b9bd8525a7efac0b8c753a086854fc11d",
+    "artifacts/cl548_component_exchange/older_effect-0.json.gz": "46ca27d3f31f57c997aca9ace44cb1c4dbd8f05e183684ed525a2f77d4b26d84",
+    "scripts/continual/component_exchange_score.py": "e57b42bf679704f1a929ff125c1137aa0ffc87b52e415c5cb5a1348ea7a40020",
+    "artifacts/cl548_component_exchange/older_inverse-5.json.gz": "3fb0211e416b29a0bfdfc5ce24f1cca3ee5280ec03e7eb45ccef68634417ffa8",
+    "artifacts/cl548_component_exchange/older_effect-4.json.gz": "fb3e8d7785028187531d0b07a7b19b86128e4d3e803c53b95cd3ef6e1feb7549",
+    "artifacts/cl548_component_exchange/older_inverse-1.json.gz": "7f7b3b97ede3888b67aecbca6f9d45b72bcda89f77e24608188e8ba073dd251b",
+    "artifacts/cl545_recent_table/recent-1.json.gz": "e67786c84a568dcc864ec16d6570f8074c0065fd9b7ac1579932afef25b37a49",
+    "artifacts/cl545_recent_table/recent-5.json.gz": "cefba589f366ef70fb6e4821f8e286e1a89d889a5c18d41c97d61eca7b28b93d",
+    "artifacts/cl548_component_exchange/older_inverse-4.json.gz": "b7200b365dd3122f8534c343fe2ea6c977acd5722c4c51776304ee87a983ecb2",
+    "scripts/continual/table_reflex_score.py": "c03c5fb26dd4159d1175c62eb77bdce5112cfab55cfb1ead9c298bbf5be5eccc"
+  }
+}

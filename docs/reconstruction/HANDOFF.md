@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · Transfer racket response separately from effort
+## Current checkpoint · December 18 · Short retention and mixed evidence for combining skills
+
+[Feedback branches](../../artifacts/cl544_feedback_forks/README.md) · [Relearn from play](../../artifacts/cl545_recent_table/README.md) · [Return to table](../../artifacts/cl546_return_memory/README.md) · [Binary reward](../../artifacts/cl547_paired_policy/README.md) · [Exchange memories](../../artifacts/cl548_component_exchange/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
+
+Keep CL486, CL524 and disconnected CL534. No new median. Preserve CL488 and CL523 as untouched evaluation records. CL544 adds a public joint feedback callback on the native practice referee with independent action reissue. It takes only the cue camera history and fresh joint inputs on each branch. All four alternatives together solved four of 24 terminal faults stably. Keep the evaluator and close the alternatives. CL547 made two paired controller perturbations on each of 70 separate practice offers. Only 13 pairs gave different awards. The new controller scored 54 vs 53 unchanged on 93 offers and tied reversal.
+
+CL545 relearned the joint inverse and interaction response alongside CL540. On two changed registered camera rigs and two releases, 39 flights vs 38 frozen, 36 simple gains and 54 earlier CL542. The smallest encoder lead was 2 ms. No deployment clearance. CL546 one-drop updates changed all 93 nominal table commands but no legal outcomes, 46 vs cold 29. This was a probe using assisted goals and familiar launches. CL548 matched combinations show that replacing just the response or inverse has inconsistent effects. Preserve intact memories as controls. Avoid further tuning on these releases.
+
+**Change the training objective next.** More choices between the existing strikes have a low ceiling. Use the CL544 joint callback to test a qualitatively different policy quickly. A promising test is learning to achieve a continuous object effect from the public results of paired practice even when both actions lose. Learn which changes in motor behavior predict which changes in the departing ball and whether the relation generalizes to different arrivals. For missed contacts use a separate observed closest approach. Avoid relying on binary success alone, privileged contact or a later camera history of a different action. Distinguish assistance from transferable knowledge. Keep fresh live games as the test of any real gain.
+
+## Previous checkpoint · December 18 · Transfer racket response separately from effort
 
 [Table feedback](../../artifacts/cl540_servo_flow/README.md) · [Effort imitation](../../artifacts/cl541_table_reflex/README.md) · [Object and tool](../../artifacts/cl542_surface_loss/README.md) · [Controlled drops](../../artifacts/cl543_split_transfer/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
 
