@@ -81,7 +81,8 @@ def context():
             data['pins'][str(f.resolve().relative_to(Path.cwd()))] = digest(f)
         write(path, data)
     with patch.object(game.allocation, 'ALLOCATION', prior.ALLOCATION), patch.multiple(
-            base, ROOT=ROOT, ROLES=ROLES, Rally=Rally, _write=save), base.context():
+            base, ROOT=ROOT, ROLES=ROLES, Rally=Rally, _write=save), base.context(), patch.object(
+                base.Episodes, 'read', lambda self, k: np.zeros((46, 5))):
         yield
 
 
