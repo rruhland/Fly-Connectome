@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · Measured object response and a stale vision fix
+## Current checkpoint · December 18 · Which cause generalizes to the first drop?
+
+[Separate the causes](../../artifacts/cl554_cause_grid/README.md) · [Control the disturbance](../../artifacts/cl555_roll_memory/README.md) · [Shape confound](../../artifacts/cl556_plane_check/README.md) · [Stationary check](../../artifacts/cl557_grid_pose/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
+
+In 16 crossed first drops the strongest effect on horizontal flight came from roll, then camera rig, actuator delay and finally sliding friction. A stationary optical measurement plus a table-derived response predicted the next sideways velocity more accurately than the most recent public estimate on both rigs. On four different mounts CL555 continued from that image for 62 flights vs 58 with the image held fixed, 24 with no image and continued corrections, 14 unchanged and 10 stationary. All active arms still learn joint inversion. Keep image initialization for the round blade in simulation. The extra four flights over static failed the exclusion check. No proof yet of benefit from updating the interaction memory. One missing pre-impact encoder separation, one lead of only 4 ms, two early terminations. Supplied posture, timing and speed maintenance still matter.
+
+An oval outline moved the circular estimate roughly 2° or more. CL557 offers a second disconnected calibration diagnostic for the outside camera, independent of the CL484 two-view pattern. Both can accept wrong registrations. CL551 remains the disconnected write tool. Do not infer hardware readiness or permission. No real hardware accessed.
+
+**Next experiments.** Isolate what table experience actually contributes after correcting the mount. Keep the image input, timing, motor and limits identical, replace the learned response with simple elastic coefficients or remove the learned joint inverse. Test retention when switching back. For table progress prioritize a new action family with feedback that reaches hard replies using CL544. Avoid more tuning of CL540, CL547 and CL553. CL486 remains unchanged. No live median this checkpoint. CL488 and CL523 are reporting only.
+
+## Previous checkpoint · December 18 · Measured object response and a stale vision fix
 
 [Paired optical response](../../artifacts/cl549_impulse_pairs/README.md) · [Action conditioning](../../artifacts/cl550_effect_credit/README.md) · [Disconnected guard](../../artifacts/cl551_consumed_guard/README.md) · [Lateral bias](../../artifacts/cl552_drift_bias/README.md) · [Common changes](../../artifacts/cl553_shared_direction/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
 
