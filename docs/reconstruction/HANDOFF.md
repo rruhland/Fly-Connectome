@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · direct reuse of a measured tool property
+## Current checkpoint · December 18 · opening credit and a six-second rehearsal
+
+[Opening test](../../artifacts/cl459_future_credit/README.md) · [Six-second rehearsal](../../artifacts/cl460_six_seconds/README.md) · [Command audit](../../artifacts/cl461_bus_memory/README.md) · [Confidence transfer](../../artifacts/cl462_local_inverse/README.md)
+
+The table median is still two. CL459 independently replayed 48 new complete games on 24 development launches. Reversing the first directional retrieval cue increased total returns from 42 to 57 with one immediate loss versus three. Offline learned two-return credit tied always choosing the negative cue. No claim of online learning or broad qualification. These historical motors still commit at a cue. New work should test whether the **previous action can prevent a loss throughout a rally** while revising joint commands as observations arrive. Preserve the reactive opponent and hold out launch IDs. Check actual response, spin and fallbacks.
+
+CL460's centered and changed drops scored 8 and 3 online, tied frozen, with 3 and 3 stationary. On the changed drop 52 internal actions changed but zero motor writes. CL462's temporary inverse centered on the acquired coefficients with fresh diagonal uncertainty scored 7 and 6, changing the first write at ticks 78 and 16 against frozen. Reject unconditional replacement. Look for evidence from ongoing motion of what actually changed, separate inverse learning from tool memory, test retained ability on the old environment after switching back, and count gains after rounding. Full rendered simulation missed wall-clock deadlines. Keep calibration local and the hardware gate closed. The active research priorities remain generalization, an independent bounce without supplied targets, real-arm preparation and a higher table median.
+
+## Previous checkpoint · December 18 · direct reuse of a measured tool property
 
 [One contact](../../artifacts/cl454_one_contact/README.md) · [Changed drops](../../artifacts/cl455_contact_transfer/README.md) · [New angles](../../artifacts/cl456_amount/README.md) · [Game switch](../../artifacts/cl457_bounce_table/README.md) · [Position limits](../../artifacts/cl458_issued_action/README.md)
 

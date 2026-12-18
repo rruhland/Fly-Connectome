@@ -79,3 +79,16 @@ def test_bus_caps_setpoint_without_sending_unquantized_references():
         np.testing.assert_array_equal(u,bus.player.model.recent[-1][3])
         if k%2:
             assert not u.any()
+
+
+def test_local_uncertainty_preserves_start_and_long_term_file():
+    from scripts.continual import local_inverse
+    prior = snapshot_replay.restore().model
+    for mode in local_inverse.ROLES:
+        m = snapshot_replay.restore().model
+        local_inverse.temporary(m,mode)
+        assert m.n<prior.n
+        assert np.linalg.norm(m.gram)<np.linalg.norm(prior.gram)
+        np.testing.assert_allclose(np.linalg.solve(m.gram,m.target[...,None]),
+                                   np.linalg.solve(prior.gram,prior.target[...,None]),atol=1.e-12)
+    np.testing.assert_array_equal(prior.gram,snapshot_replay.restore().model.gram)

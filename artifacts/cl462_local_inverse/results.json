@@ -1,0 +1,74 @@
+{
+  "rows": [
+    {
+      "scaled": {
+        "flights": 6,
+        "peak": 12.7,
+        "censored": false,
+        "ticks": 192,
+        "drift": 85.2,
+        "late": 192,
+        "first": 0,
+        "motor_p99": 3.637037749999986,
+        "loop_p99": 141.45960857000003,
+        "reason": "drop",
+        "changed": 30
+      },
+      "diagonal": {
+        "flights": 7,
+        "peak": 30.0,
+        "censored": false,
+        "ticks": 207,
+        "drift": 78.0,
+        "late": 207,
+        "first": 0,
+        "motor_p99": 3.785855559999998,
+        "loop_p99": 176.29170924,
+        "reason": "drop",
+        "changed": 78
+      }
+    },
+    {
+      "scaled": {
+        "flights": 3,
+        "peak": 10.7,
+        "censored": false,
+        "ticks": 180,
+        "drift": 47.1,
+        "late": 180,
+        "first": 0,
+        "motor_p99": 1.1571359499999996,
+        "loop_p99": 145.8920539400001,
+        "reason": "drop",
+        "changed": 16
+      },
+      "diagonal": {
+        "flights": 6,
+        "peak": 27.3,
+        "censored": false,
+        "ticks": 195,
+        "drift": 89.0,
+        "late": 195,
+        "first": 0,
+        "motor_p99": 3.8351283900000057,
+        "loop_p99": 201.13755,
+        "reason": "rim_or_underside",
+        "changed": 16
+      }
+    }
+  ],
+  "pins": {
+    "scripts/continual/local_inverse_score.py": "4c3e68efe1f8b9265b8010287ae1449dd24494cafee8567d028c9fb62afb1e1e",
+    "scripts/continual/six_seconds_score.py": "3e1322955c84d2289d6d564a30d3af1b9bd8525a7efac0b8c753a086854fc11d",
+    "scripts/continual/transfer_audit.py": "4a1e146a134acff2063fd8cfb72f76c1e80e1ba58d308115034640dfa4e1fc3c",
+    "artifacts/cl460_six_seconds/frozen-0.json.gz": "240b8e45f8a8ad23572bf99dcf3db6dfb8005f8f4f27ba12ff0f38e4c4326165",
+    "artifacts/cl462_local_inverse/scaled-0.json.gz": "03eddcba4af37fd0909ca5659b912e776ceff077d00f891faecdda2bbb09ff27",
+    "artifacts/cl462_local_inverse/diagonal-0.json.gz": "0e72a70254f28f27f1238c5a9c6fc59b6e4851ec39e9a93e81c1a7fc2ad1396f",
+    "artifacts/cl460_six_seconds/frozen-1.json.gz": "7242b105e33577dffb90b61300f9e4729cd89b6c1a60659f4862acb34fc8a5f5",
+    "artifacts/cl462_local_inverse/scaled-1.json.gz": "282ff58b64ff448624bd6c4ab3de222fe07c2f873f5eec3195cb39d40d72f520",
+    "artifacts/cl462_local_inverse/diagonal-1.json.gz": "2745868d31cbc0979a9335177d3cd2c6c601d45c7e09bb1f2ce80edd899a9181",
+    "artifacts/cl460_six_seconds/results.json": "7ef8f895397fe118e09e04a7eb1415d514ffbd11318b0adf117f958efb928a70"
+  },
+  "cpu": 85.40450487000001,
+  "passed": []
+}
