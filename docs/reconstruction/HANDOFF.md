@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · table body memory helped on new releases
+## Current checkpoint · December 18 · A millimeter before the table can mean centimeters at the arm
+
+[Native prefixes](../../artifacts/cl510_rolling_cuts/README.md) · [Teacher](../../artifacts/cl511_rolling_teacher/README.md) · [Transfer](../../artifacts/cl512_single_lesson/README.md) · [Selection](../../artifacts/cl513_shift_support/README.md) · [Flight](../../artifacts/cl514_phase_cost/README.md) · [First drop](../../artifacts/so101_first_drop/REAL_TRIAL.md)
+
+Keep CL486 rolling and reserve CL488 for reporting, fresh median 3.5 on 24 complete starts and zero immediate failures. No new live median. At all 24 CL486 development faults a teacher found 17 nominal solutions but just nine with one movement also winning both ±1 mm initial ball shifts. None on five previous misses. Starting eight ticks earlier traded one solution for another. One chronological lesson on 7223 gave one nominal save on three later wrist warnings, zero stable. Even perfect selection among the same paths added only one fully covered case. Stop these approaches.
+
+The isolated native table bounce amplified 1 mm to median 25 mm at the approach plane on uncovered cases and 23 mm on prior wins. Both fell below 2 mm at eight times the integration rate. Keep native games unchanged. Separate nominal and shifted outcomes. Next test an action that can respond to a visible change of trajectory within the movement. Quantify when the first informative post-bounce observation arrives vs the last useful joint change. Check prior TT2230 pulses and CL486 revision before proposing it. Avoid more small tape edits or privileged selectors. If late feedback has insufficient authority seek new broad movements tolerating multiple arrivals. Include prior wins as controls from the beginning.
+
+Prioritize first-drop readiness in parallel. The CL494 timing and CL448 inverse remain comparators. Test transfer of body experience under controlled motion coverage and remove remaining assumed timing or orientation in a common controller. Release position and the actual handle remain material risks. No physical validation, powered permission or measured real deadline. Keep calibration local.
+
+## Previous checkpoint · December 18 · table body memory helped on new releases
 
 [Outward drift](../../artifacts/cl505_scatter/README.md) · [Handle clearance](../../artifacts/cl506_release_clearance/README.md) · [Posture pairs](../../artifacts/cl507_stance_pairs/README.md) · [Diagonal retest](../../artifacts/cl508_diagonal/README.md) · [Learning from terminal attempts](../../artifacts/cl509_body_lessons/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
 
