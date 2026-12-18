@@ -1,0 +1,7 @@
+# CL527 · Does a detected delay justify changing what the arm learns?
+
+Under the original CL516 encoder timing the CL525 response heuristic tracked a three-substep delay on matched command tapes. Test two different active CL517 high releases with only this delay added. Use the table snapshot as the sole prior in every case. Keep CL524's earlier read excluded because the detector fails there.
+
+Compare frozen, ordinary online, always taking the fast inverse at the shoulder and elbow, and fast there only when the running CL525 detector indicates delay. Freeze all other coefficients in both fast arms. The shadow inverse is centered on the table coefficients at CL462's diagonal precision and learns from the chosen internal commands and joint history every cycle. Detect from issued quantized commands and encoder responses only. Do not supply the simulation condition. Record first switch, actual command divergence, scores and timing. Check the conditional arm on nominal CL517 frozen traces until first divergent command for possible interference.
+
+Require changed writes before credit stops on both delayed trials, a higher pooled score than each comparison after removing the best gain per comparison, and exact preservation on both nominal traces. Stop on failure. This is a small screen on new dynamics with known releases. A positive result would still need fresh matched directions, continuous switching and independent replication.
