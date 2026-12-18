@@ -1,0 +1,5 @@
+# CL524 · Can we read the joints before the write?
+
+Use the four CL517 releases. Sample the encoder with the wrist image on odd ticks at 30 Hz. Use this sample both to register that image and for the following actuator write. At initialization retain only the prior reference alignment. After initialization, no even-tick encoder information may enter movement or registration. Keep CL516 exposure dating, table prior, online update, write cadence and motion limits. Assume packets complete 60 ms after the outside exposure, before the 66.67 ms write. End computation and hold references if CL495 optical expiry latches. Verify every issued movement again with even encoder values after initialization masked.
+
+Compare to archived CL517 online and stationary on the same starts. Report all four, with qualified flight counts, censored starts, movement and expiry. To retain this as a scheduling candidate require at least three and better than stationary per release, at least 75% of CL517 total and at least 60% within each rig. No hardware or latency guarantee. Assess compute and bus costs separately. Changes to camera registration and motor samples are coupled.
