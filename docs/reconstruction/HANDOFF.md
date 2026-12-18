@@ -1,6 +1,18 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · Which table memory makes the first drop work?
+## Current checkpoint · December 18 · Table transfer after an identical first contact
+
+[Matched passive start](../../artifacts/cl569_passive_start/README.md) · [Exchange prediction](../../artifacts/cl563_exchange_lag/README.md) · [Compensation](../../artifacts/cl564_quick_response/README.md) · [Contact fit](../../artifacts/cl565_edge_teacher/README.md) · [Other failures](../../artifacts/cl566_contact_retest/README.md) · [First position](../../artifacts/cl567_first_position/README.md) · [Bearing](../../artifacts/cl568_ray_seed/README.md) · [Disconnected rehearsal](../../artifacts/cl562_mount_guard/README.md)
+
+Use CL569 aligned stationary for new passive comparisons. Its 0.267-count initial reference adjustment preserves counts but matters for exact first-collision matching. Hide early ball packets until the first visible reversal on four familiar CL560 drops. After the identical passive impact the practiced controller got 53 flights vs 22 with fresh joint inverse vs 10 stationary, or 49 vs 18 vs six excluding the first flight. Both active arms update. Ordinary scored 52 and gained five on one release. No robust advantage from waiting or early action. No evidence that updating was necessary. The experiment is an observation ablation only. Do not adopt a reversal rule for deployment. Supplied start, crossing clock and speed maintenance remain. No physical access or clearance.
+
+The new joint learner predicted the next reading better with table initialization on the first five movements. Starting from zero caught up. Compensation altered the second or third movement and lost five flights across two drops. Reject it. Startup changes failed to preserve performance and achieve 20 ms of visible motion on all cases. Stop CL564, CL567 and CL568. The time to motion does not measure useful control. Keep CL562 for file-only timing.
+
+The table training teacher learned from native contact effects. Nominal-only fitting with three-height selection found stable movements for 14 of 24 familiar terminal losses, vs nine CL513. Nine selected movements passed five heights, including the four that motivated selecting this control. Only five on the remaining twenty. No broad training from these labels. No live score this checkpoint. CL486 unchanged. Keep CL488 and CL523 separate for reporting.
+
+**Next experiments.** Make an active transfer test that learns from the first passive encounter itself. Test across unseen combinations of restitution, blade orientation and release direction, comparing the surveyed prior to an empty inverse, frozen, online, stationary and reversed updates. Distinguish effects that can be learned from visible incoming and outgoing motion with negligible tool velocity from those requiring active motion. First validate predictions before updates. For table progress, pursue a causal way to distinguish the different arrival heights after a table bounce and whether enough command authority remains. Review CL514, CL424, CL486, CL515 and CL538 before deciding. The old teacher is for diagnostics. Avoid tuning its search. Reassess the roadmap against live play and opportunity cost before accumulating further short tests.
+
+## Previous checkpoint · December 18 · Which table memory makes the first drop work?
 
 [Crossed swaps](../../artifacts/cl558_roll_prior/README.md) · [Replication](../../artifacts/cl560_body_retest/README.md) · [Table retention](../../artifacts/cl561_pooled_return/README.md) · [Early travel](../../artifacts/cl559_pan_lead/README.md) · [Disconnected mount rehearsal](../../artifacts/cl562_mount_guard/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
 
