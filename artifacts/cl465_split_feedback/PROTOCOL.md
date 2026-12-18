@@ -1,0 +1,5 @@
+# CL465 · Which part of the inverse should change quickly?
+
+CL464 could reconstruct recent actions more closely but did not tell us where that was useful. Instead separate two roles of the same inverse. One maps tracking residuals and observed joint motion to current corrective rates. The other maps the observed incoming ball response and reference displacement to movement. Test fast adaptation of only the tracking pair of coefficients, or only the remaining pair. Both memories observe the same intended actions and outcomes and update on each tick. Read out their assigned channels directly before summing rates. Compare with CL460 standard and CL462 diagonal on the exact two releases. This is a controlled intervention on learned coefficients, not a new target or an explicit body label.
+
+Require ≥8 consecutive on center and ≥6 on changed, with the same clearance and timing checks and no peak >55°/s. Report both roles without selecting a gain. Test a passing role on independent combinations against both parent motors and a stationary control. If both fail, stop the coefficient split. Do not infer a repeatable gain from these familiar drops alone.
