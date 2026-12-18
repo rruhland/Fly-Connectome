@@ -1,5 +1,13 @@
 # M1B research handoff
 
+## Research resumed · December 18
+
+[Research priorities](2026-12-18-transfer.md) · [First-flight test](../../artifacts/cl432_ball_effect/README.md) · [Sustained transfer](../../artifacts/cl434_direct_drop/README.md) · [Slower feedback](../../artifacts/cl435_drop_bus/README.md) · [Offline two-camera preflight](../../artifacts/cl441_fast_rgb/README.md)
+
+The new readout omits the supplied paddle target and uses table experience to emit five continuous rates from a requested ball effect. Still supplied are initial posture, optical and ballistic assumptions, height and centering logic and geometric projections. On two three-second simulated cases, online and frozen both reached 9 and 10 qualified flights, cold motor 5 and 4. A generic impact rule with the trained motor reached 10 and 10. The large immediate gain came from prior motor experience. No consistent online or learned impact advantage yet. A missed rear release struck the handle. Irregular joint feedback matters. CL437 improved predictions between readings but CL438 degraded closed-loop control. Retain CL435 as a stress test. CL440–441 verified full RGB replay and substantially reduced median time. A 93 ms stall remains. No physical readiness claim or hardware access.
+
+Table median remains unqualified on rapid play. CL433 earlier recovery, CL436 signed departure warnings and CL439 earlier query failed. Test new longitudinal reach and control authority in actual low strokes. Avoid another change of the crossing key within the same limited library. Next compare short physical response histories under different loads and placements, keeping real mount and timing uncertainty explicit. Confirm that request generation itself can transfer without an engineered centering rule. Preserve existing baselines.
+
 ## First-drop benchmark check · 18 December 2026
 
 [Camera results and memory comparisons](../../artifacts/so101_first_drop/README.md) · [Physical readiness checklist](../../artifacts/so101_first_drop/REAL_TRIAL.md)

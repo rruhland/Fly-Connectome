@@ -1,0 +1,74 @@
+{
+  "cases": [
+    {
+      "counts": {
+        "outside": 5,
+        "both": 85
+      },
+      "accepted": 90,
+      "total": 90,
+      "accepted_sha256": "b16e80cab5a76fb5e8de1cf54463508cd84d3c4787a013e9be478d4785dfbfa1",
+      "perception_ms": [
+        29.9323785,
+        37.62644625,
+        47.104828469999966,
+        94.38231999999999
+      ],
+      "age_ms": [
+        16.666667,
+        16.666667,
+        16.666667,
+        16.666667
+      ],
+      "gaps_ms": [
+        33.333332999999996,
+        33.333334,
+        33.333334,
+        33.333334
+      ],
+      "over_60hz": 64,
+      "over_30hz": 28,
+      "verified": 89
+    },
+    {
+      "counts": {
+        "outside": 14,
+        "both": 76
+      },
+      "accepted": 90,
+      "total": 90,
+      "accepted_sha256": "d9840282b41513ffc359bae1e93d962b18b65fe649936ece7318e8c48d360266",
+      "perception_ms": [
+        29.253293499999998,
+        35.6798223,
+        52.00184441,
+        55.29861
+      ],
+      "age_ms": [
+        50.0,
+        50.0,
+        50.0,
+        50.0
+      ],
+      "gaps_ms": [
+        33.333332999999996,
+        33.333334,
+        33.333334,
+        33.333334
+      ],
+      "over_60hz": 85,
+      "over_30hz": 19,
+      "verified": 88
+    }
+  ],
+  "cpu": 9.508745982999999,
+  "pins": {
+    "artifacts/cl440_camera_replay/PROTOCOL.md": "c59fcfc5759e83ae04992a3cda152e8202c34253c3982466421b71649a10bb77",
+    "scripts/continual/camera_replay_score.py": "f3725b2131e4a48b359019c7c098f29d42a1f86c60208589e6a952273e228235",
+    "scripts/continual/camera_replay.py": "5a55aa67b491a3c0baa0ae7af05ab3e3d20da4050ebbdf5544bbf416e944d93c",
+    "scripts/continual/camera_fixture.py": "fbfaa3c27574a9429c2e1aede0e509e6f7f0fead5ccedb820567616e8f1785b2",
+    "scripts/continual/ball_effect_score.py": "30ffdf9bf053fd5335df26a6bc5f30ad0206b54278918d9d5cebee99c0fff2a5",
+    "artifacts/cl434_direct_drop/online-0.json.gz": "64d18fecdcd9661f88e823ac594330a99c5d92f166b0048d12ec31688767ad68",
+    "artifacts/cl434_direct_drop/online-1.json.gz": "b420284ab183202217e00665c805d677d465a9bdab0cb45bcb32a5fd88f1b9fb"
+  }
+}

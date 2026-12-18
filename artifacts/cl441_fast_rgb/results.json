@@ -1,0 +1,74 @@
+{
+  "cases": [
+    {
+      "hash": "b16e80cab5a76fb5e8de1cf54463508cd84d3c4787a013e9be478d4785dfbfa1",
+      "packets": 89,
+      "percentiles": [
+        [
+          20.775602499999998,
+          3.5591524999999997
+        ],
+        [
+          23.9885521,
+          4.53809445
+        ],
+        [
+          26.274831269999996,
+          4.885196
+        ],
+        [
+          32.133573999999996,
+          5.445272999999999
+        ]
+      ],
+      "over_60": [
+        55,
+        0
+      ],
+      "over_30": [
+        0,
+        0
+      ]
+    },
+    {
+      "hash": "d9840282b41513ffc359bae1e93d962b18b65fe649936ece7318e8c48d360266",
+      "packets": 88,
+      "percentiles": [
+        [
+          21.8061335,
+          3.8807085
+        ],
+        [
+          27.483183299999997,
+          6.329594099999998
+        ],
+        [
+          35.06480539,
+          17.56218781999995
+        ],
+        [
+          40.984595,
+          93.46998699999999
+        ]
+      ],
+      "over_60": [
+        84,
+        1
+      ],
+      "over_30": [
+        2,
+        1
+      ]
+    }
+  ],
+  "cpu": 4.940261381,
+  "pins": {
+    "scripts/continual/fast_white_score.py": "6cf6be6ffa869aa5577b77a8278914e654c3e70a0ccad531e8a4053daf7ff21e",
+    "artifacts/cl441_fast_rgb/PROTOCOL.md": "175ff3e97c24fa32aeb03bb1826f453acc7fd21fafacdfcefc9c4a4ef28715c8",
+    "scripts/continual/fast_white.py": "ab0ceddd7c97362d13e8d72075b3188ae6f869c1cd8d8129fa5e7645e3b3cf2e",
+    "scripts/continual/fast_white.cpp": "2edc03cc708d9e20fd76abb72bb2dbea65a167b8d5c5adfc1dd85c2afce07c6d",
+    "scripts/continual/camera_replay_score.py": "f3725b2131e4a48b359019c7c098f29d42a1f86c60208589e6a952273e228235",
+    "scripts/continual/camera_replay.py": "5a55aa67b491a3c0baa0ae7af05ab3e3d20da4050ebbdf5544bbf416e944d93c",
+    "artifacts/cl440_camera_replay/results.json": "eb10d6476ee671b157351582ef6a0eaf96de6538b4000513e6ddf539c1f4b29c"
+  }
+}

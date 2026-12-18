@@ -1,0 +1,3 @@
+# CL440 · Bench rehearsal without a motor interface
+
+Regenerate CL434 online center and changed lateral drops in native simulation. Preserve 180 pairs of rendered white-ball RGB images at full resolution locally. Verify both video hashes against the original and record registered pinholes and exposure timestamps. Check offline tracking against the original public observation sequence without using simulation truth. Profile detector and projection on already decoded arrays, separate from file I/O, rendering, calibration and control. Compare p99 to one 30 Hz frame and 60 Hz control period. Count pairing or data gaps. Use deliberate bad timestamp tests. A fast replay would only establish a component cost.
