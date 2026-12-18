@@ -1,0 +1,3 @@
+# CL534 · Stress the disconnected timing check
+
+Repeat CL533 under four simultaneous replay workers on the four other available CPUs in this environment with a four CPU quota. Keep the timing comparison on one CPU, five paired repetitions per record. Use the same median and p99 rule, report every overrun and the peak. Then use the compact motor in a single-process file-only CL526 wrapper with actual measured cost, injected transmission and computation faults and no output channel for actuation. Require full nominal replay agreement through expiry under fixed costs, zero movement on first-read deadline failure, and correct rejection of all 16 injected faults. Independent physical stopping and actual real-time delivery remain untested.
