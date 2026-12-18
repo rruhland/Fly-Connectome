@@ -1,0 +1,3 @@
+# CL551 · Expire the observation used at the write
+
+A completed vision packet can enter the CL534 watchdog before its scheduled exchange. Reproduce with synthetic exposure and completion times. Require rejection at 100 ms or older at a write when the newer packet is still queued. Reject any nonzero change before the first consumed packet. Preserve the arrival watchdog, allow a fresh packet consumed on that same write and suppress all subsequent evaluations after a stop. Recheck CL526 injected delays and compare every accepted proposal on the four CL524 synthetic histories using the compact motor. Do not connect hardware. A clean recording does not establish physical stopping behavior.
