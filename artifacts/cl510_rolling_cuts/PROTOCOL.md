@@ -1,0 +1,3 @@
+# CL510 · Where is the rolling player when it commits?
+
+Use CL486 rolling development only. Reissue all 24 complete games with the independent witness and save native evaluator state at every decision and eight cycles earlier. Check public joint positions, references and all issued command prefixes through the decision or revision. Reconstruct every decision and confirm the short track changes. Identify terminal arm failures and earlier wins for independent scoring. Preserve the launch as the unit for later splits. CL488 remains excluded. No teacher states, future packets, arm fault labels or simulator outcomes are available to a deployed controller.
