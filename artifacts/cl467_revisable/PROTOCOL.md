@@ -1,0 +1,3 @@
+# CL467 · Capture matched public decision prefixes for continuous joint feedback
+
+Use all 77 online and 84 frozen offers from CL463, including terminal failures, without selecting by outcome. Replay the original histories from serve, save native states before the cue action, verify the opponent, joint readings, joints' reference, time, offer and award counts. Treat shared prefixes as repeated observations, with no independence or fresh validation claim. The snapshots are for the evaluator only. Verify that the 70-example CL405 joint readout and the actually selected public query reproduce the executed commands before recovery. Pin both sources. No controller sees any saved native data. Keep all intervention results separate from live outcomes.
