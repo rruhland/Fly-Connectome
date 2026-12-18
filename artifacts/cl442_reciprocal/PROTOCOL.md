@@ -1,0 +1,5 @@
+# CL442 · Does reciprocal motion transfer without a supplied height or centering rule?
+
+Remove the CL432 ball request. Train only from table tennis. For each observed contact choose the moving frame in which the incoming and outgoing ball speeds are equal and opposite. Learn axial response from the incoming cue alone in that frame, and orientation sensitivity around the measured paddle from the same normalized cue. Deploy the single-vector readout in the base frame. This is a reciprocity prior. Never pass desired ball velocity, height, center error or angle. Keep CL432's level start, visual crossing estimate, rate bound and learned body channels. Evaluate native physics and command replay with CL441 equivalent perception.
+
+First two CL434 development releases with online motor, frozen and cold, matched assisted and hold from CL434. Require at least three consecutive qualified flights, strictly more than hold and passing clearance on both for expansion. Count observed drift and decay. If it fails, close pure reciprocity. If it passes, test further offsets and altered feedback. No tuning with bounce outcomes.
