@@ -1,0 +1,15 @@
+# CL433 · Can a visual forecast release the arm from low preparation in time?
+
+Preregistered before running the pilot. Use the 85 previously inspected earned replies in CL323. A is development (55), B is a separate 30 for the movement library, also inspected historically. No new launches, training run, live play or qualification. Stop after one screen.
+
+CL289 saved seven low shots while displacing eleven prior wins. CL291's elapsed-time switch to an ordinary posture failed on C. CL323 improved forecast height but barely changed lateral error. Test a different decision at the first control after earning public credit. Use the height forecast from CL323's existing cropped images of opponent motion and outgoing ball and body history. If estimated height is at least 1.00 m (historical low boundary), abandon low preparation immediately for the ordinary median and keep it until the normal cue. Otherwise keep the CL290 policy. On missing views use the archived CL323 fallback. Use body and ball alone and CL323's shuffled opponent comparison as controls. CL323 predictions are from previous other launches, carried across A to B, with the shuffled control using full stereo.
+
+Begin each branch on outgoing packet five, run CL290 common preparation to receipt and use A demonstrations throughout, omitting all demonstrations from this launch. For each matched offer issue three programs under native arm dynamics.
+
+* Keep CL290 throughout. At first inward estimate retrieve a low demonstration or ordinary reference, then follow the existing CL290 timing.
+* Switch to the coordinate median of ordinary winning references at receipt. Use CL242 at its normal cue, including when the low stroke would otherwise have been called.
+* Switch to exactly that median at the first inward estimate instead. The switch decision is identical but the arm has fewer controls.
+
+Reproduce the original and CL290 awards, including ±1 mm checks, before scoring combinations. Hold the original camera, opponent response and ball fixed through the usual cue, as in CL290. Verify the original arm prefix and penalize invalid preparation. Search and simulation state are excluded from policy choices. These are assisted movements with historical teacher inputs. A's leave-launch-out comparisons are descriptive. Neither the changed camera stream nor credit preservation after changing the previous movement is verified.
+
+Report legal and stable counts, saves and displacements against original, low rescues, first five, first earned opportunities and per-launch sensitivity. Count hindsight availability for keep or switch, early versus delayed, including how many stable rescues uniquely require early movement. This diagnoses control authority only. Advance the public rule to further testing only if B gains at least two legal returns over original, beats both constant choices, the delayed version, body-only and shuffled controls, and retains a positive advantage over original after removing the best launch. Require no net loss in A or in stable returns in B. No threshold fitting or second attempt.
