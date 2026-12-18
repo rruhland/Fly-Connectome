@@ -1,0 +1,334 @@
+{
+  "rows": [
+    {
+      "index": 0,
+      "early": {
+        "count": 4,
+        "outside_errors": 0,
+        "wrist_errors": 1,
+        "suspect_pairs": [
+          0
+        ]
+      },
+      "later": {
+        "count": 4,
+        "outside_errors": 0,
+        "wrist_errors": 0,
+        "suspect_pairs": []
+      },
+      "signals": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "index": 1,
+      "early": {
+        "count": 4,
+        "outside_errors": 0,
+        "wrist_errors": 0,
+        "suspect_pairs": []
+      },
+      "later": {
+        "count": 4,
+        "outside_errors": 0,
+        "wrist_errors": 0,
+        "suspect_pairs": []
+      },
+      "signals": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "early": {
+        "count": 4,
+        "outside_errors": 0,
+        "wrist_errors": 0,
+        "suspect_pairs": []
+      },
+      "later": {
+        "count": 4,
+        "outside_errors": 0,
+        "wrist_errors": 0,
+        "suspect_pairs": []
+      },
+      "signals": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "index": 3,
+      "early": {
+        "count": 4,
+        "outside_errors": 0,
+        "wrist_errors": 0,
+        "suspect_pairs": []
+      },
+      "later": {
+        "count": 4,
+        "outside_errors": 0,
+        "wrist_errors": 0,
+        "suspect_pairs": []
+      },
+      "signals": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "index": 4,
+      "early": {
+        "count": 4,
+        "outside_errors": 0,
+        "wrist_errors": 4,
+        "suspect_pairs": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "later": {
+        "count": 4,
+        "outside_errors": 0,
+        "wrist_errors": 0,
+        "suspect_pairs": []
+      },
+      "signals": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "index": 5,
+      "early": {
+        "count": 4,
+        "outside_errors": 0,
+        "wrist_errors": 3,
+        "suspect_pairs": [
+          0,
+          1,
+          2
+        ]
+      },
+      "later": {
+        "count": 4,
+        "outside_errors": 0,
+        "wrist_errors": 0,
+        "suspect_pairs": []
+      },
+      "signals": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    }
+  ],
+  "cpu": 11.560762508,
+  "pins": {
+    "scripts/continual/view_check.py": "3e17623b8c29aa79f64eeba88e06e88a0db0956fc9b1ad0ae001bf77828d86c4",
+    "artifacts/cl585_view_check/PROTOCOL.md": "b9869d7a4d5d9cdb0185b1299924b14531736f0a90de33c0406e8b895250b4f6",
+    "artifacts/cl580_fixed_retest/fixed-1.json.gz": "ac74384bb2ef2dd6ef586a55aa8dff222a0d2426d2e849c7d5da0ce575cb39c0",
+    "scripts/continual/drift_bias.py": "aa5e374181474989b932d54add5e7b3a4d045f72df56be0e23c7d1d954de1400",
+    "scripts/continual/six_seconds.py": "fd5a53932e6f5df4f657d598eac71a94f898871dcf2fa20d1aefad3e28995690",
+    "scripts/continual/async_views.py": "3960d4ee34bf5733419a020268e02a781b7106ab98dac10ca6a793ab51ededc1",
+    "artifacts/cl580_fixed_retest/fixed-2.json.gz": "3b0a6a9113405b9bf043ba0e60ff5324146317faf5822b446c90cdacc7e2ae8b",
+    "scripts/continual/drop_views.py": "ae52e4083df40653ce5ded9a7c05940dfb402c9f12286a8eaa92ad980c1230d5",
+    "scripts/continual/partial_rays_score.py": "f443db625d3d4d81c1fa832cc094535303ba8542f5d4b22a9a9a41bcb69bf739",
+    "artifacts/cl460_six_seconds/online-0.json.gz": "1d4f31bb408d24450fe1b60ef1f243d8bf40740b0479341c39231fb112ee5752",
+    "scripts/continual/achieved_drop.py": "31f8dd4f4b871d0da3824f266e1b8271a9379e8f3a35259654b7f6aa16f618bc",
+    "artifacts/cl460_six_seconds/online-1.json.gz": "5f779efba62133205aa3b01f4a4760e497375111a5e481591be17d425ce892b8",
+    "scripts/continual/ball_effect_trials.py": "c247aae785e7562e0b6527f85df6055b1dce4b42bcd7362b6b59843957fd9071",
+    "scripts/continual/view_check_score.py": "99797925d9536a74946c24992ac871604b5e47ee7d6e2a0594ee570d5747088b",
+    "artifacts/cl580_fixed_retest/fixed-0.json.gz": "4cd1d94cf94f508ea493457edf7e6913914f365130b403b7b7674faa652c85d6",
+    "scripts/experimental/tt19_so101.py": "1f1eb0106b7d41ecfacfddf2cb811625be390558984b23a7c7b9e2dc17af3a23",
+    "scripts/continual/release_evidence_score.py": "71e2ef0af19db0562c615c88be59e5faa79ed298a30ba943a49c7c6676e0d7c9",
+    "scripts/experimental/tt1060_bounce_world.py": "ceed38b976f74dad64ed5df00f11eeca1a8cdabc4edc221c8529f7113b5c1271",
+    "scripts/continual/wrist_exchange.py": "cc4de26b2a09b397dc3a0b7203f2198046636f9967379d294f7b893da3dcf96f",
+    "artifacts/cl580_fixed_retest/fixed-3.json.gz": "37d96d8a99fe4f0f8a772cd7ca00195dea9c5455ff8d08b4152f8e91fa216ab8",
+    "scripts/continual/roll_memory.py": "9774f8017350b754550adaca11ced768a1a0bad822a4880b6d1db244ea7d4296",
+    "artifacts/cl584_partial_rays/results.json": "444fcf06ac941ac03920c34a0eb9b04c0f04e8916b6952c73fca74fafb4fd197"
+  }
+}

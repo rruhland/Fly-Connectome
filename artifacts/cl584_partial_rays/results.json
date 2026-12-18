@@ -1,0 +1,1179 @@
+{
+  "rows": [
+    {
+      "index": 0,
+      "passed": true,
+      "common": 1,
+      "floor": 1.0,
+      "calibration": [
+        {
+          "n": 8,
+          "linear": 0.5521563517371822,
+          "gravity": 3.5295734582356832,
+          "worst": 3.941501032806205,
+          "depth": 0.22127823277576741,
+          "drop": 0.6586995019006864
+        },
+        {
+          "n": 8,
+          "linear": 0.5521563517371822,
+          "gravity": 3.5295734582356832,
+          "worst": 3.941501032806205,
+          "depth": 0.22127823277576741,
+          "drop": 0.6586995019006864
+        },
+        {
+          "n": 8,
+          "linear": 0.5521563517371822,
+          "gravity": 3.5295734582356832,
+          "worst": 3.941501032806205,
+          "depth": 0.22127823277576741,
+          "drop": 0.6586995019006864
+        },
+        {
+          "n": 8,
+          "linear": 0.5521563517371822,
+          "gravity": 3.5295734582356832,
+          "worst": 3.941501032806205,
+          "depth": 0.22127823277576741,
+          "drop": 0.6586995019006864
+        }
+      ],
+      "cases": [
+        {
+          "kind": "real",
+          "seed": 58410,
+          "first": 10,
+          "packets": 7,
+          "accepted": true,
+          "fit": {
+            "n": 7,
+            "linear": 3.118376745051061,
+            "gravity": 0.08205988718019458,
+            "worst": 0.09891419483550809,
+            "depth": 0.18686923078816725,
+            "drop": 66.86382565064106
+          },
+          "reason": "falling",
+          "elapsed": 698571,
+          "slack": 6968096
+        },
+        {
+          "kind": "held",
+          "seed": 58411,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "reason": "missing",
+            "n": 4
+          },
+          "reason": "missing",
+          "elapsed": 189666,
+          "slack": 7477001
+        },
+        {
+          "kind": "held",
+          "seed": 58412,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "reason": "missing",
+            "n": 4
+          },
+          "reason": "missing",
+          "elapsed": 283584,
+          "slack": 7383083
+        },
+        {
+          "kind": "held",
+          "seed": 58413,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "reason": "missing",
+            "n": 4
+          },
+          "reason": "missing",
+          "elapsed": 177263,
+          "slack": 7489404
+        },
+        {
+          "kind": "held",
+          "seed": 58414,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "reason": "missing",
+            "n": 4
+          },
+          "reason": "missing",
+          "elapsed": 363406,
+          "slack": 7303261
+        },
+        {
+          "kind": "visible",
+          "seed": 58415,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 0.5521563517371822,
+            "gravity": 3.5295734582356832,
+            "worst": 3.941501032806205,
+            "depth": 0.22127823277576741,
+            "drop": 0.6586995019006864
+          },
+          "reason": "no_descent",
+          "elapsed": 709473,
+          "slack": 6957194
+        },
+        {
+          "kind": "held_outside",
+          "seed": 58416,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 7,
+            "linear": 3.7555142728223263,
+            "gravity": 3.9066968838745337,
+            "worst": 6.710464545750518,
+            "depth": 0.22040194939827995,
+            "drop": 44.34749789224511
+          },
+          "reason": "ambiguous",
+          "elapsed": 940038,
+          "slack": 6726629
+        },
+        {
+          "kind": "held_wrist",
+          "seed": 58417,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "reason": "missing",
+            "n": 4
+          },
+          "reason": "missing",
+          "elapsed": 471478,
+          "slack": 7195189
+        },
+        {
+          "kind": "linear",
+          "seed": 58418,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 0.0008694028383687963,
+            "gravity": 3.7732956915802838,
+            "worst": 4.228433669158396,
+            "depth": 0.17980744543482563,
+            "drop": 62.784929277704265
+          },
+          "reason": "ambiguous",
+          "elapsed": 791117,
+          "slack": 6875550
+        },
+        {
+          "kind": "one",
+          "seed": 58419,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 7,
+            "linear": 3.401977617448237,
+            "gravity": 3.5386446995765546,
+            "worst": 6.971529415313726,
+            "depth": 0.18890084175573982,
+            "drop": 37.97483341542617
+          },
+          "reason": "ambiguous",
+          "elapsed": 766674,
+          "slack": 6899993
+        },
+        {
+          "kind": "replay",
+          "seed": 58420,
+          "first": 10,
+          "packets": 7,
+          "accepted": true,
+          "fit": {
+            "n": 7,
+            "linear": 3.118376745051061,
+            "gravity": 0.08205988718019458,
+            "worst": 0.09891419483550809,
+            "depth": 0.18686923078816725,
+            "drop": 66.86382565064106
+          },
+          "reason": "falling",
+          "elapsed": 540488,
+          "slack": 7126179
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "passed": true,
+      "common": 0,
+      "floor": 1.0,
+      "calibration": [
+        {
+          "n": 8,
+          "linear": 0.39054238208917963,
+          "gravity": 4.556783371572245,
+          "worst": 6.363962684459035,
+          "depth": 0.23674752049382275,
+          "drop": 5.742564642190917
+        },
+        {
+          "n": 8,
+          "linear": 0.39054238208917963,
+          "gravity": 4.556783371572245,
+          "worst": 6.363962684459035,
+          "depth": 0.23674752049382275,
+          "drop": 5.742564642190917
+        },
+        {
+          "n": 8,
+          "linear": 0.39054238208917963,
+          "gravity": 4.556783371572245,
+          "worst": 6.363962684459035,
+          "depth": 0.23674752049382275,
+          "drop": 5.742564642190917
+        },
+        {
+          "n": 8,
+          "linear": 0.39054238208917963,
+          "gravity": 4.556783371572245,
+          "worst": 6.363962684459035,
+          "depth": 0.23674752049382275,
+          "drop": 5.742564642190917
+        }
+      ],
+      "cases": [
+        {
+          "kind": "real",
+          "seed": 58510,
+          "first": 10,
+          "packets": 7,
+          "accepted": true,
+          "fit": {
+            "n": 8,
+            "linear": 4.943086156959851,
+            "gravity": 0.2309384323453664,
+            "worst": 0.38605636715122343,
+            "depth": 0.19980673664403753,
+            "drop": 66.96856314083713
+          },
+          "reason": "falling",
+          "elapsed": 929330,
+          "slack": 6737337
+        },
+        {
+          "kind": "held",
+          "seed": 58511,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 0.39054238208917963,
+            "gravity": 4.556783371572245,
+            "worst": 6.363962684459035,
+            "depth": 0.23674752049382275,
+            "drop": 5.742564642190917
+          },
+          "reason": "no_descent",
+          "elapsed": 921022,
+          "slack": 6745645
+        },
+        {
+          "kind": "held",
+          "seed": 58512,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 0.39054238208917963,
+            "gravity": 4.556783371572245,
+            "worst": 6.363962684459035,
+            "depth": 0.23674752049382275,
+            "drop": 5.742564642190917
+          },
+          "reason": "no_descent",
+          "elapsed": 638077,
+          "slack": 7028590
+        },
+        {
+          "kind": "held",
+          "seed": 58513,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 0.39054238208917963,
+            "gravity": 4.556783371572245,
+            "worst": 6.363962684459035,
+            "depth": 0.23674752049382275,
+            "drop": 5.742564642190917
+          },
+          "reason": "no_descent",
+          "elapsed": 762328,
+          "slack": 6904339
+        },
+        {
+          "kind": "held",
+          "seed": 58514,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 0.39054238208917963,
+            "gravity": 4.556783371572245,
+            "worst": 6.363962684459035,
+            "depth": 0.23674752049382275,
+            "drop": 5.742564642190917
+          },
+          "reason": "no_descent",
+          "elapsed": 896019,
+          "slack": 6770648
+        },
+        {
+          "kind": "visible",
+          "seed": 58515,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 0.39054238208917963,
+            "gravity": 4.556783371572245,
+            "worst": 6.363962684459035,
+            "depth": 0.23674752049382275,
+            "drop": 5.742564642190917
+          },
+          "reason": "no_descent",
+          "elapsed": 515933,
+          "slack": 7150734
+        },
+        {
+          "kind": "held_outside",
+          "seed": 58516,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 9.393730790100511,
+            "gravity": 8.312192081841049,
+            "worst": 16.96843273384756,
+            "depth": 0.2431399882185065,
+            "drop": 28.677005738120396
+          },
+          "reason": "inconsistent",
+          "elapsed": 662605,
+          "slack": 7004062
+        },
+        {
+          "kind": "held_wrist",
+          "seed": 58517,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 6.548966841710949,
+            "gravity": 6.838918373480849,
+            "worst": 11.90912655424192,
+            "depth": 0.192603552334219,
+            "drop": 48.27315537042434
+          },
+          "reason": "inconsistent",
+          "elapsed": 1092351,
+          "slack": 6574316
+        },
+        {
+          "kind": "linear",
+          "seed": 58518,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 0.0006591303077042159,
+            "gravity": 4.876137138304572,
+            "worst": 6.703564935841163,
+            "depth": 0.1900290447713994,
+            "drop": 68.01606818408952
+          },
+          "reason": "ambiguous",
+          "elapsed": 995875,
+          "slack": 6670792
+        },
+        {
+          "kind": "one",
+          "seed": 58519,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 4.479230918012383,
+            "gravity": 4.964685440670035,
+            "worst": 9.710062542068938,
+            "depth": 0.19657938229052202,
+            "drop": 57.54844132623102
+          },
+          "reason": "inconsistent",
+          "elapsed": 681006,
+          "slack": 6985661
+        },
+        {
+          "kind": "replay",
+          "seed": 58520,
+          "first": 10,
+          "packets": 7,
+          "accepted": true,
+          "fit": {
+            "n": 8,
+            "linear": 4.943086156959851,
+            "gravity": 0.2309384323453664,
+            "worst": 0.38605636715122343,
+            "depth": 0.19980673664403753,
+            "drop": 66.96856314083713
+          },
+          "reason": "falling",
+          "elapsed": 592900,
+          "slack": 7073767
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "passed": true,
+      "common": 0,
+      "floor": 1.0,
+      "calibration": [
+        {
+          "n": 8,
+          "linear": 0.9603836023346165,
+          "gravity": 4.050951064734199,
+          "worst": 5.591885783605037,
+          "depth": 0.2482464712122331,
+          "drop": 3.8908696786291164
+        },
+        {
+          "n": 8,
+          "linear": 0.835852673549949,
+          "gravity": 3.980516261899741,
+          "worst": 5.405674975982886,
+          "depth": 0.24812626149807887,
+          "drop": 3.9236844583862425
+        },
+        {
+          "n": 8,
+          "linear": 0.8439798859966521,
+          "gravity": 3.9470084429063985,
+          "worst": 5.325011615705859,
+          "depth": 0.24821242825829576,
+          "drop": 3.7098666107758804
+        },
+        {
+          "n": 8,
+          "linear": 0.7903875317355158,
+          "gravity": 4.035251904568556,
+          "worst": 5.412268852686903,
+          "depth": 0.24801697425268704,
+          "drop": 3.9821509739926957
+        }
+      ],
+      "cases": [
+        {
+          "kind": "real",
+          "seed": 58610,
+          "first": 10,
+          "packets": 7,
+          "accepted": true,
+          "fit": {
+            "n": 8,
+            "linear": 4.143908420017288,
+            "gravity": 0.6200492791033114,
+            "worst": 1.1956573074694585,
+            "depth": 0.20718493801807525,
+            "drop": 66.80378331809828
+          },
+          "reason": "falling",
+          "elapsed": 798360,
+          "slack": 6868307
+        },
+        {
+          "kind": "held",
+          "seed": 58611,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 0.8551168318854855,
+            "gravity": 3.9842144531282107,
+            "worst": 5.447853451822596,
+            "depth": 0.2481848749808005,
+            "drop": 3.8871485856123433
+          },
+          "reason": "no_descent",
+          "elapsed": 591102,
+          "slack": 7075565
+        },
+        {
+          "kind": "held",
+          "seed": 58612,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 0.897811148123695,
+            "gravity": 3.9775332608976206,
+            "worst": 5.4910517698798404,
+            "depth": 0.2482161176633748,
+            "drop": 3.8204416277705517
+          },
+          "reason": "no_descent",
+          "elapsed": 732121,
+          "slack": 6934546
+        },
+        {
+          "kind": "held",
+          "seed": 58613,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 0.8562147503861465,
+            "gravity": 3.9916368015564845,
+            "worst": 5.40637370455656,
+            "depth": 0.2481960882532187,
+            "drop": 3.6985167101992316
+          },
+          "reason": "no_descent",
+          "elapsed": 580138,
+          "slack": 7086529
+        },
+        {
+          "kind": "held",
+          "seed": 58614,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 0.9340601729984764,
+            "gravity": 3.9400860401288686,
+            "worst": 5.2212555858949425,
+            "depth": 0.24803024097984785,
+            "drop": 4.033705568771556
+          },
+          "reason": "no_descent",
+          "elapsed": 338411,
+          "slack": 7328256
+        },
+        {
+          "kind": "visible",
+          "seed": 58615,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 0.8575929247022814,
+            "gravity": 4.0307543079624715,
+            "worst": 5.4379079125483445,
+            "depth": 0.2482346259505821,
+            "drop": 3.7795195421329724
+          },
+          "reason": "no_descent",
+          "elapsed": 503983,
+          "slack": 7162684
+        },
+        {
+          "kind": "held_outside",
+          "seed": 58616,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 7.724159091406428,
+            "gravity": 7.013277234240789,
+            "worst": 13.77549328668449,
+            "depth": 0.24495284225546582,
+            "drop": 32.68836300308305
+          },
+          "reason": "inconsistent",
+          "elapsed": 415774,
+          "slack": 7250893
+        },
+        {
+          "kind": "held_wrist",
+          "seed": 58617,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 5.538305318639568,
+            "gravity": 5.717754772328223,
+            "worst": 9.713035945832281,
+            "depth": 0.2093822378739693,
+            "drop": 42.08677825051097
+          },
+          "reason": "inconsistent",
+          "elapsed": 532268,
+          "slack": 7134399
+        },
+        {
+          "kind": "linear",
+          "seed": 58618,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 0.0010410450677236758,
+            "gravity": 4.231111420602171,
+            "worst": 5.312038400782306,
+            "depth": 0.19868851470649168,
+            "drop": 65.62381458365178
+          },
+          "reason": "ambiguous",
+          "elapsed": 693018,
+          "slack": 6973649
+        },
+        {
+          "kind": "one",
+          "seed": 58619,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 3.828359417832266,
+            "gravity": 4.365702506580563,
+            "worst": 8.134933942055682,
+            "depth": 0.20786922651077722,
+            "drop": 54.29576652443571
+          },
+          "reason": "inconsistent",
+          "elapsed": 338593,
+          "slack": 7328074
+        },
+        {
+          "kind": "replay",
+          "seed": 58620,
+          "first": 10,
+          "packets": 7,
+          "accepted": true,
+          "fit": {
+            "n": 8,
+            "linear": 4.143908420017288,
+            "gravity": 0.6200492791033114,
+            "worst": 1.1956573074694585,
+            "depth": 0.20718493801807525,
+            "drop": 66.80378331809828
+          },
+          "reason": "falling",
+          "elapsed": 347064,
+          "slack": 7319603
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "passed": true,
+      "common": 0,
+      "floor": 1.0,
+      "calibration": [
+        {
+          "n": 8,
+          "linear": 0.28874634481100925,
+          "gravity": 3.873265429545174,
+          "worst": 5.160606129022355,
+          "depth": 0.24565108176776193,
+          "drop": 3.723415757577439
+        },
+        {
+          "n": 8,
+          "linear": 0.28874634481100925,
+          "gravity": 3.873265429545174,
+          "worst": 5.160606129022355,
+          "depth": 0.24565108176776193,
+          "drop": 3.723415757577439
+        },
+        {
+          "n": 8,
+          "linear": 0.28874634481100925,
+          "gravity": 3.873265429545174,
+          "worst": 5.160606129022355,
+          "depth": 0.24565108176776193,
+          "drop": 3.723415757577439
+        },
+        {
+          "n": 8,
+          "linear": 0.28874634481100925,
+          "gravity": 3.873265429545174,
+          "worst": 5.160606129022355,
+          "depth": 0.24565108176776193,
+          "drop": 3.723415757577439
+        }
+      ],
+      "cases": [
+        {
+          "kind": "real",
+          "seed": 58710,
+          "first": 10,
+          "packets": 7,
+          "accepted": true,
+          "fit": {
+            "n": 8,
+            "linear": 4.1311938945489945,
+            "gravity": 0.2509786924972121,
+            "worst": 0.461093098893745,
+            "depth": 0.2041328634647973,
+            "drop": 68.75770327476141
+          },
+          "reason": "falling",
+          "elapsed": 649936,
+          "slack": 7016731
+        },
+        {
+          "kind": "held",
+          "seed": 58711,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 0.28874634481100925,
+            "gravity": 3.873265429545174,
+            "worst": 5.160606129022355,
+            "depth": 0.24565108176776193,
+            "drop": 3.723415757577439
+          },
+          "reason": "no_descent",
+          "elapsed": 660527,
+          "slack": 7006140
+        },
+        {
+          "kind": "held",
+          "seed": 58712,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 0.28874634481100925,
+            "gravity": 3.873265429545174,
+            "worst": 5.160606129022355,
+            "depth": 0.24565108176776193,
+            "drop": 3.723415757577439
+          },
+          "reason": "no_descent",
+          "elapsed": 821301,
+          "slack": 6845366
+        },
+        {
+          "kind": "held",
+          "seed": 58713,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 0.28874634481100925,
+            "gravity": 3.873265429545174,
+            "worst": 5.160606129022355,
+            "depth": 0.24565108176776193,
+            "drop": 3.723415757577439
+          },
+          "reason": "no_descent",
+          "elapsed": 898131,
+          "slack": 6768536
+        },
+        {
+          "kind": "held",
+          "seed": 58714,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 0.28874634481100925,
+            "gravity": 3.873265429545174,
+            "worst": 5.160606129022355,
+            "depth": 0.24565108176776193,
+            "drop": 3.723415757577439
+          },
+          "reason": "no_descent",
+          "elapsed": 629423,
+          "slack": 7037244
+        },
+        {
+          "kind": "visible",
+          "seed": 58715,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 0.28874634481100925,
+            "gravity": 3.873265429545174,
+            "worst": 5.160606129022355,
+            "depth": 0.24565108176776193,
+            "drop": 3.723415757577439
+          },
+          "reason": "no_descent",
+          "elapsed": 658343,
+          "slack": 7008324
+        },
+        {
+          "kind": "held_outside",
+          "seed": 58716,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 6.800514736177193,
+            "gravity": 6.042279837180775,
+            "worst": 12.059244935479695,
+            "depth": 0.24132338615774013,
+            "drop": 35.91719071998708
+          },
+          "reason": "inconsistent",
+          "elapsed": 660117,
+          "slack": 7006550
+        },
+        {
+          "kind": "held_wrist",
+          "seed": 58717,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 4.948915325329984,
+            "gravity": 5.125268321932669,
+            "worst": 8.86379682225243,
+            "depth": 0.2077906797417466,
+            "drop": 40.81456536875496
+          },
+          "reason": "inconsistent",
+          "elapsed": 745461,
+          "slack": 6921206
+        },
+        {
+          "kind": "linear",
+          "seed": 58718,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 0.0011763720718717225,
+            "gravity": 4.123767028324019,
+            "worst": 5.335074578321117,
+            "depth": 0.1956115263884038,
+            "drop": 66.07767090508479
+          },
+          "reason": "ambiguous",
+          "elapsed": 600646,
+          "slack": 7066021
+        },
+        {
+          "kind": "one",
+          "seed": 58719,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 3.755824912554726,
+            "gravity": 4.374831129451177,
+            "worst": 7.99981208949176,
+            "depth": 0.20514787843799687,
+            "drop": 55.04626925207193
+          },
+          "reason": "ambiguous",
+          "elapsed": 527734,
+          "slack": 7138933
+        },
+        {
+          "kind": "replay",
+          "seed": 58720,
+          "first": 10,
+          "packets": 7,
+          "accepted": true,
+          "fit": {
+            "n": 8,
+            "linear": 4.1311938945489945,
+            "gravity": 0.2509786924972121,
+            "worst": 0.461093098893745,
+            "depth": 0.2041328634647973,
+            "drop": 68.75770327476141
+          },
+          "reason": "falling",
+          "elapsed": 568062,
+          "slack": 7098605
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "passed": false,
+      "reason": "no_common_frame"
+    },
+    {
+      "index": 5,
+      "passed": false,
+      "common": 3,
+      "floor": 3.5103529870711925,
+      "calibration": [
+        {
+          "n": 8,
+          "linear": 3.5103529870711925,
+          "gravity": 5.505563334388363,
+          "worst": 7.412791358472775,
+          "depth": 0.20527332143782592,
+          "drop": 1.6237907820454422
+        },
+        {
+          "n": 8,
+          "linear": 3.5103529870711925,
+          "gravity": 5.505563334388363,
+          "worst": 7.412791358472775,
+          "depth": 0.20527332143782592,
+          "drop": 1.6237907820454422
+        },
+        {
+          "n": 8,
+          "linear": 3.5103529870711925,
+          "gravity": 5.505563334388363,
+          "worst": 7.412791358472775,
+          "depth": 0.20527332143782592,
+          "drop": 1.6237907820454422
+        },
+        {
+          "n": 8,
+          "linear": 3.5103529870711925,
+          "gravity": 5.505563334388363,
+          "worst": 7.412791358472775,
+          "depth": 0.20527332143782592,
+          "drop": 1.6237907820454422
+        }
+      ],
+      "cases": [
+        {
+          "kind": "real",
+          "seed": 58910,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "reason": "missing",
+            "n": 5
+          },
+          "reason": "missing",
+          "elapsed": 264020,
+          "slack": 7402647
+        },
+        {
+          "kind": "held",
+          "seed": 58911,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "reason": "missing",
+            "n": 4
+          },
+          "reason": "missing",
+          "elapsed": 233782,
+          "slack": 7432885
+        },
+        {
+          "kind": "held",
+          "seed": 58912,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "reason": "missing",
+            "n": 4
+          },
+          "reason": "missing",
+          "elapsed": 394174,
+          "slack": 7272493
+        },
+        {
+          "kind": "held",
+          "seed": 58913,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "reason": "missing",
+            "n": 4
+          },
+          "reason": "missing",
+          "elapsed": 192366,
+          "slack": 7474301
+        },
+        {
+          "kind": "held",
+          "seed": 58914,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "reason": "missing",
+            "n": 4
+          },
+          "reason": "missing",
+          "elapsed": 188021,
+          "slack": 7478646
+        },
+        {
+          "kind": "visible",
+          "seed": 58915,
+          "first": 14,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 3.5103529893278735,
+            "gravity": 5.505563316886864,
+            "worst": 7.412791396723653,
+            "depth": 0.20527332184013375,
+            "drop": 1.6237907360790726
+          },
+          "reason": "no_descent",
+          "elapsed": 868645,
+          "slack": 6798021
+        },
+        {
+          "kind": "held_outside",
+          "seed": 58916,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "reason": "missing",
+            "n": 5
+          },
+          "reason": "missing",
+          "elapsed": 229764,
+          "slack": 7436903
+        },
+        {
+          "kind": "held_wrist",
+          "seed": 58917,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "reason": "missing",
+            "n": 4
+          },
+          "reason": "missing",
+          "elapsed": 197350,
+          "slack": 7469317
+        },
+        {
+          "kind": "linear",
+          "seed": 58918,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "n": 8,
+            "linear": 0.0030703701397242736,
+            "gravity": 4.2786657764106035,
+            "worst": 5.614402293031424,
+            "depth": 0.19882814957258454,
+            "drop": 65.15902929409975
+          },
+          "reason": "ambiguous",
+          "elapsed": 627570,
+          "slack": 7039097
+        },
+        {
+          "kind": "one",
+          "seed": 58919,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "reason": "missing",
+            "n": 4
+          },
+          "reason": "missing",
+          "elapsed": 183496,
+          "slack": 7483171
+        },
+        {
+          "kind": "replay",
+          "seed": 58920,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "reason": "missing",
+            "n": 5
+          },
+          "reason": "missing",
+          "elapsed": 224802,
+          "slack": 7441865
+        }
+      ]
+    }
+  ],
+  "passed": false,
+  "cpu": 22.096762369,
+  "pins": {
+    "artifacts/cl460_six_seconds/online-0.json.gz": "1d4f31bb408d24450fe1b60ef1f243d8bf40740b0479341c39231fb112ee5752",
+    "artifacts/cl584_partial_rays/PROTOCOL.md": "bcfc2beeea8d76e7b2c91b8a3f96ff4a1ca3666eb790af01ade0f186c9f46e00",
+    "scripts/continual/ball_effect_trials.py": "c247aae785e7562e0b6527f85df6055b1dce4b42bcd7362b6b59843957fd9071",
+    "scripts/continual/fixed_retest.py": "d6ce15bdf459a2967d114cef2e49c641a7e058ab9a84433de9e9b1a5bc0cc20a",
+    "scripts/continual/partial_rays.py": "e933425c27856eda1f75152f8d5e09de3ae7cb4e4b620d91eb174a73c71d3131",
+    "scripts/continual/release_evidence.py": "4f6839e6f06b154230e9404a80c3280cfd8c109b6cc3ea09920140ddbbdf304c",
+    "artifacts/cl580_fixed_retest/fixed-1.json.gz": "ac74384bb2ef2dd6ef586a55aa8dff222a0d2426d2e849c7d5da0ce575cb39c0",
+    "scripts/continual/wrist_exchange.py": "cc4de26b2a09b397dc3a0b7203f2198046636f9967379d294f7b893da3dcf96f",
+    "scripts/continual/release_evidence_score.py": "71e2ef0af19db0562c615c88be59e5faa79ed298a30ba943a49c7c6676e0d7c9",
+    "artifacts/cl580_fixed_retest/fixed-3.json.gz": "37d96d8a99fe4f0f8a772cd7ca00195dea9c5455ff8d08b4152f8e91fa216ab8",
+    "artifacts/cl583_release_evidence/results.json": "7cd297ba46257d0f4ddf2265651ff54ed6b782b989bf86743b3f9aba5f02c7da",
+    "scripts/continual/drift_bias.py": "aa5e374181474989b932d54add5e7b3a4d045f72df56be0e23c7d1d954de1400",
+    "scripts/experimental/tt19_so101.py": "1f1eb0106b7d41ecfacfddf2cb811625be390558984b23a7c7b9e2dc17af3a23",
+    "scripts/continual/six_seconds.py": "fd5a53932e6f5df4f657d598eac71a94f898871dcf2fa20d1aefad3e28995690",
+    "scripts/continual/drop_views.py": "ae52e4083df40653ce5ded9a7c05940dfb402c9f12286a8eaa92ad980c1230d5",
+    "scripts/continual/achieved_drop.py": "31f8dd4f4b871d0da3824f266e1b8271a9379e8f3a35259654b7f6aa16f618bc",
+    "scripts/experimental/tt1060_bounce_world.py": "ceed38b976f74dad64ed5df00f11eeca1a8cdabc4edc221c8529f7113b5c1271",
+    "scripts/continual/partial_rays_score.py": "f443db625d3d4d81c1fa832cc094535303ba8542f5d4b22a9a9a41bcb69bf739",
+    "artifacts/cl580_fixed_retest/fixed-2.json.gz": "3b0a6a9113405b9bf043ba0e60ff5324146317faf5822b446c90cdacc7e2ae8b",
+    "artifacts/cl460_six_seconds/online-1.json.gz": "5f779efba62133205aa3b01f4a4760e497375111a5e481591be17d425ce892b8",
+    "scripts/continual/roll_memory.py": "9774f8017350b754550adaca11ced768a1a0bad822a4880b6d1db244ea7d4296",
+    "artifacts/cl580_fixed_retest/fixed-0.json.gz": "4cd1d94cf94f508ea493457edf7e6913914f365130b403b7b7674faa652c85d6"
+  }
+}

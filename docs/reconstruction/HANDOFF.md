@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · What transfers without a speed target
+## Current checkpoint · December 18 · Which table failures can the motor repair?
+
+[Live pace](../../artifacts/cl582_return_pace/README.md) · [Two rosters](../../artifacts/cl586_paired_rosters/README.md) · [Movement contrast](../../artifacts/cl587_intention_contrast/README.md) · [Release evidence](../../artifacts/cl583_release_evidence/README.md) · [Partial views](../../artifacts/cl584_partial_rays/README.md) · [Placement](../../artifacts/cl585_view_check/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
+
+**Table.** Replayed 96 new complete native games on the reused CL523 roster. Across 24 starts each, online pace scored 46, random 54 and intended slower 58, all median 2. Opening speed moved as intended on only 12/24. Stop pace and credit. CL586 restores 188 native attempts from CL488 and CL523. Every immediate failure made contact. Only one of five has a winning CL587 alternative and only 12/48 baseline failures have any across both rosters. The paired directional readout gained two on CL523 but lost four on CL488. Keep rolling unchanged. The cue and recovery remain assisted.
+
+**First drop.** Use view_check for held and empty files before checked_rehearsal. External saw 24/24 early frames, wrist 16/24. A seven-bearing gravity fit retained four simulated releases but missed both shifted cases. Synchronized replay passed where the real sequence passed. No physical access, no interlock and no hardware clearance. CL580 is still the fixed-effort comparator.
+
+**Next.** Expand actual outcome coverage on independent table practice, checking effects before credit. Separate impact geometry failures from missed contact. Use CL586 for movement pilots, then live games on credible changes. For bounce, replace the designed .1 m/s effort using transferable experience and public feedback. Compare against the same frozen skill, cold, stationary and assisted controls. Preserve the distinction between first-contact assistance and learned continuation. Avoid retuning the pace readout or release thresholds.
+
+## Previous checkpoint · December 18 · What transfers without a speed target
 
 [Steering](../../artifacts/cl575_free_steering/README.md) · [Effort scale](../../artifacts/cl576_effect_resolution/README.md) · [Inverse mixture](../../artifacts/cl578_inverse_mix/README.md) · [Replication](../../artifacts/cl580_fixed_retest/README.md) · [Table margins](../../artifacts/cl577_margin_readout/README.md) · [Intermediate heights](../../artifacts/cl579_imitation_audit/README.md) · [Duplicate image finding](../../artifacts/cl581_static_scene/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
 

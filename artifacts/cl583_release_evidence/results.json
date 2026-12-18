@@ -1,0 +1,223 @@
+{
+  "rows": [
+    {
+      "rig": 0,
+      "calibration": [
+        {
+          "reason": "missing"
+        },
+        {
+          "reason": "missing"
+        },
+        {
+          "reason": "missing"
+        },
+        {
+          "reason": "missing"
+        }
+      ],
+      "passed": false
+    },
+    {
+      "rig": 1,
+      "calibration": [
+        {
+          "linear": 0.39054238208917963,
+          "gravity": 4.556783371572245,
+          "worst": 6.363962684459035,
+          "depth": 0.23674752049382275,
+          "drop": 5.742564642190917
+        },
+        {
+          "linear": 0.39054238208917963,
+          "gravity": 4.556783371572245,
+          "worst": 6.363962684459035,
+          "depth": 0.23674752049382275,
+          "drop": 5.742564642190917
+        },
+        {
+          "linear": 0.39054238208917963,
+          "gravity": 4.556783371572245,
+          "worst": 6.363962684459035,
+          "depth": 0.23674752049382275,
+          "drop": 5.742564642190917
+        },
+        {
+          "linear": 0.39054238208917963,
+          "gravity": 4.556783371572245,
+          "worst": 6.363962684459035,
+          "depth": 0.23674752049382275,
+          "drop": 5.742564642190917
+        }
+      ],
+      "floor": 1.0,
+      "cases": [
+        {
+          "kind": "real",
+          "seed": 58410,
+          "first": 10,
+          "packets": 7,
+          "accepted": true,
+          "fit": {
+            "linear": 4.943086156959851,
+            "gravity": 0.2309384323453664,
+            "worst": 0.38605636715122343,
+            "depth": 0.19980673664403753,
+            "drop": 66.96856314083713
+          },
+          "reason": "falling",
+          "elapsed": 400690,
+          "slack": 7265977
+        },
+        {
+          "kind": "held",
+          "seed": 58411,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "linear": 0.39054238208917963,
+            "gravity": 4.556783371572245,
+            "worst": 6.363962684459035,
+            "depth": 0.23674752049382275,
+            "drop": 5.742564642190917
+          },
+          "reason": "no_descent",
+          "elapsed": 565724,
+          "slack": 7100943
+        },
+        {
+          "kind": "held",
+          "seed": 58412,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "linear": 0.39054238208917963,
+            "gravity": 4.556783371572245,
+            "worst": 6.363962684459035,
+            "depth": 0.23674752049382275,
+            "drop": 5.742564642190917
+          },
+          "reason": "no_descent",
+          "elapsed": 379459,
+          "slack": 7287208
+        },
+        {
+          "kind": "held",
+          "seed": 58413,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "linear": 0.39054238208917963,
+            "gravity": 4.556783371572245,
+            "worst": 6.363962684459035,
+            "depth": 0.23674752049382275,
+            "drop": 5.742564642190917
+          },
+          "reason": "no_descent",
+          "elapsed": 365324,
+          "slack": 7301343
+        },
+        {
+          "kind": "held",
+          "seed": 58414,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "linear": 0.39054238208917963,
+            "gravity": 4.556783371572245,
+            "worst": 6.363962684459035,
+            "depth": 0.23674752049382275,
+            "drop": 5.742564642190917
+          },
+          "reason": "no_descent",
+          "elapsed": 446537,
+          "slack": 7220130
+        },
+        {
+          "kind": "held_wrist",
+          "seed": 58415,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "linear": 6.548966841710949,
+            "gravity": 6.838918373480849,
+            "worst": 11.90912655424192,
+            "depth": 0.192603552334219,
+            "drop": 48.27315537042434
+          },
+          "reason": "inconsistent",
+          "elapsed": 411577,
+          "slack": 7255090
+        },
+        {
+          "kind": "held_outside",
+          "seed": 58416,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "linear": 9.393730790100511,
+            "gravity": 8.312192081841049,
+            "worst": 16.96843273384756,
+            "depth": 0.2431399882185065,
+            "drop": 28.677005738120396
+          },
+          "reason": "inconsistent",
+          "elapsed": 482966,
+          "slack": 7183701
+        },
+        {
+          "kind": "linear",
+          "seed": 58417,
+          "first": 10,
+          "packets": 7,
+          "accepted": false,
+          "fit": {
+            "linear": 0.0006591303077042159,
+            "gravity": 4.876137138304572,
+            "worst": 6.703564935841163,
+            "depth": 0.1900290447713994,
+            "drop": 68.01606818408952
+          },
+          "reason": "ambiguous",
+          "elapsed": 395873,
+          "slack": 7270794
+        },
+        {
+          "kind": "replay",
+          "seed": 58418,
+          "first": 10,
+          "packets": 7,
+          "accepted": true,
+          "fit": {
+            "linear": 4.943086156959851,
+            "gravity": 0.2309384323453664,
+            "worst": 0.38605636715122343,
+            "depth": 0.19980673664403753,
+            "drop": 66.96856314083713
+          },
+          "reason": "falling",
+          "elapsed": 338136,
+          "slack": 7328531
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "cpu": 3.992660597,
+  "passed": false,
+  "pins": {
+    "artifacts/cl460_six_seconds/online-0.json.gz": "1d4f31bb408d24450fe1b60ef1f243d8bf40740b0479341c39231fb112ee5752",
+    "artifacts/cl583_release_evidence/PROTOCOL.md": "024cc4a864f93200b622e44a8ff686ff95d0679b7810673f8864a78bfc4eb80b",
+    "scripts/continual/release_evidence_score.py": "71e2ef0af19db0562c615c88be59e5faa79ed298a30ba943a49c7c6676e0d7c9",
+    "artifacts/cl460_six_seconds/online-1.json.gz": "5f779efba62133205aa3b01f4a4760e497375111a5e481591be17d425ce892b8",
+    "scripts/continual/release_evidence.py": "4f6839e6f06b154230e9404a80c3280cfd8c109b6cc3ea09920140ddbbdf304c",
+    "scripts/continual/static_scene_score.py": "b6bf3794351ae2a31211d1b2165bbf3dcbbaa04b6aee5b1482a581fd61f90e1a",
+    "artifacts/cl581_static_scene/results.json": "160238dd0ffb7b81594aea474888b9256ca84b69e3376bfa2e28accae5141ec8"
+  }
+}

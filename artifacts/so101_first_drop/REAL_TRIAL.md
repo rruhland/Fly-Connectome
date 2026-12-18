@@ -2,6 +2,20 @@
 
 **Simulation preparation only.** This repository has no tested hardware bridge for this policy. No autonomous motion, USB reads, motor connection or power changes are part of the benchmark. Obtain the operator's explicit go-ahead before hardware work. Stop before any powered drop if attachment, controller limits, separation, timing or independent stopping are unverified.
 
+## Check both views before any release
+
+[CL585](../cl585_view_check/README.md) found that the wrist could miss the ball for the entire early window even when the external camera saw every frame. The next four observations were too late for the original decision. Inspect visibility near release as well as over the paddle. The provisional arrangement uses a gripper-mounted camera moving with the wrist and one fixed external camera, each at 30 Hz. Verify actual timing separately.
+
+After explicit authorization for hardware work, use an unpowered, secured assembly and a supported stationary ball with hands clear. Record separate views across intended release heights and offsets, including the edges of the region, plus the same backgrounds with no ball. Do not release the ball for this check. Use a separate private directory per configuration. Keep calibration and images local.
+
+For **existing local files**, place paired frames under `held/` and `empty/` as individual NumPy `.npy` arrays of shape `(2,480,640,3)`, uint8 RGB, external first and wrist second. Run without a hardware bridge or calibration.
+
+```sh
+python -m scripts.continual.view_check /private/check
+```
+
+Inspect suspect indices in sorted filename order starting at zero. Missing candidates on held frames or any candidate on empty frames fail this screen. Check framing, obstruction, exposure and background and repeat the same positions. Visually confirm that detections correspond to the intended ball. A clean result only establishes candidate presence and absence in the supplied samples. The [release diagnostic](../cl584_partial_rays/README.md) missed two of six simulated falls and accepted coherent replays. Neither tool clears an actual drop. Keep the separate recording and independent stopping checks below.
+
 ## Reject repeated images before disconnected rehearsal
 
 [CL581](../cl581_static_scene/README.md) found that the surveyed controller accepted a frozen pair of camera images with advancing timestamps and proposed movement at 167 ms in both scenes. The first second contained 23 and 18 nonzero proposals. Timestamp checks alone cannot establish a release. Any apparent motion request before a real release is grounds to stop. A stationary object with fresh sensor noise can still pass a duplicate check.
