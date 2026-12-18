@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · Camera exposure timing transferred to new drops
+## Current checkpoint · December 18 · Timing and the controller both change what can be learned
+
+[Table](../../artifacts/cl523_rolling_mode/README.md) · [Read phase](../../artifacts/cl524_wrist_exchange/README.md) · [Body response](../../artifacts/cl525_relative_drive/README.md) · [Deadlines](../../artifacts/cl526_write_guard/README.md) · [Active transfer](../../artifacts/cl527_conditional_drive/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
+
+Table CL486 rolling scored 42 legal returns on 24 fresh complete starts, median 1.5 with five immediate failures. Preserve CL488 for reporting, 98 and median 3.5 with zero immediate failures. Combined descriptive median 2 across two independent initializations. CL523 toward scored 67 and median 2 but lost on total to away 69 and fixed gain 68. All four had five immediate failures with contact. Stop this variation. Opponent returned all 67 on toward, with 47 multi-axis changes. This remains an assisted table baseline. Next investigate how to learn outgoing flight from outcomes on prior successful and failed hits. Separate opening geometry and rally recovery. Test earlier coordination of paddle attitude and speed on development histories against prior wins before using a fresh panel. Avoid tuning on CL488 or CL523.
+
+CL524 wrist-timed encoder read 16.67 ms before each 30 Hz write retained 52 of 64 flights on the four CL517 releases. Keep CL516 exposure dating. No explicit lateral or rise target. The reciprocal response and initial plane are still given. CL526 disconnected end-to-end budget flagged 16 injected failures and all four measured runs missed a write. No powered clearance or access. Keep private calibration local. Require measured availability, bus and actuator times, safe load and independent stop.
+
+CL525 isolated a wrist vs shoulder/elbow signal for actuator delay on matched command histories, but advancing the encoder read alone triggered 14 of 14 unchanged cases. At original timing CL527 conditional fast adaptation produced identical motion to frozen on both delayed drops. Each had only one eligible wrist movement. Always-fast changed the evidence itself and lost on total. Stop sparse gating. Next compare body models on prediction error from ordinary movements conditioned on actual sample age. Check both read phases under different controllers. Test whether the learned response transfers to active, unseen conditions early enough to matter. Keep frozen and simple alternatives. No robust continued-learning advantage here.
+
+## Previous checkpoint · December 18 · Camera exposure timing transferred to new drops
 
 [Exposure clock](../../artifacts/cl516_exposure_clock/README.md) · [New releases](../../artifacts/cl517_clock_transfer/README.md) · [Matched assisted controls](../../artifacts/cl521_clock_controls/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md) · [Table variations](../../artifacts/cl515_rebound_authority/README.md) · [Selection](../../artifacts/cl518_rebound_choice/README.md)
 

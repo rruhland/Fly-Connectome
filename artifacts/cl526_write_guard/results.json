@@ -1,0 +1,326 @@
+{
+  "rows": [
+    {
+      "normal": {
+        "stop": null,
+        "reason": null,
+        "moves": 111,
+        "first": 10,
+        "last": 358,
+        "slack_ns": 1666666,
+        "peak_ns": 3000000
+      },
+      "measured": {
+        "stop": 92,
+        "reason": "deadline",
+        "moves": 25,
+        "first": 10,
+        "last": 84,
+        "slack_ns": -12069281,
+        "peak_ns": 16735947
+      },
+      "at_write": {
+        "stop": 2,
+        "reason": "deadline",
+        "moves": 0,
+        "first": null,
+        "last": null,
+        "slack_ns": -5000000,
+        "peak_ns": 3000000
+      },
+      "faults": [
+        {
+          "t": 10,
+          "mode": "bus",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -5333333,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 186,
+          "mode": "bus",
+          "stop": 186,
+          "reason": "deadline",
+          "moves": 55,
+          "first": 10,
+          "last": 184,
+          "slack_ns": -5333333,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 10,
+          "mode": "motor",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -7333333,
+          "peak_ns": 12000000
+        },
+        {
+          "t": 186,
+          "mode": "motor",
+          "stop": 186,
+          "reason": "deadline",
+          "moves": 55,
+          "first": 10,
+          "last": 184,
+          "slack_ns": -7333333,
+          "peak_ns": 12000000
+        }
+      ]
+    },
+    {
+      "normal": {
+        "stop": null,
+        "reason": null,
+        "moves": 117,
+        "first": 10,
+        "last": 354,
+        "slack_ns": 1666666,
+        "peak_ns": 3000000
+      },
+      "measured": {
+        "stop": 38,
+        "reason": "deadline",
+        "moves": 10,
+        "first": 10,
+        "last": 36,
+        "slack_ns": -12196846,
+        "peak_ns": 16863512
+      },
+      "at_write": {
+        "stop": 2,
+        "reason": "deadline",
+        "moves": 0,
+        "first": null,
+        "last": null,
+        "slack_ns": -5000000,
+        "peak_ns": 3000000
+      },
+      "faults": [
+        {
+          "t": 10,
+          "mode": "bus",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -5333333,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 172,
+          "mode": "bus",
+          "stop": 172,
+          "reason": "deadline",
+          "moves": 58,
+          "first": 10,
+          "last": 170,
+          "slack_ns": -5333333,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 10,
+          "mode": "motor",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -7333333,
+          "peak_ns": 12000000
+        },
+        {
+          "t": 172,
+          "mode": "motor",
+          "stop": 172,
+          "reason": "deadline",
+          "moves": 58,
+          "first": 10,
+          "last": 170,
+          "slack_ns": -7333333,
+          "peak_ns": 12000000
+        }
+      ]
+    },
+    {
+      "normal": {
+        "stop": 342,
+        "reason": "expired",
+        "moves": 128,
+        "first": 10,
+        "last": 340,
+        "slack_ns": 1666666,
+        "peak_ns": 3000000
+      },
+      "measured": {
+        "stop": 156,
+        "reason": "deadline",
+        "moves": 44,
+        "first": 10,
+        "last": 154,
+        "slack_ns": -12381795,
+        "peak_ns": 17048462
+      },
+      "at_write": {
+        "stop": 2,
+        "reason": "deadline",
+        "moves": 0,
+        "first": null,
+        "last": null,
+        "slack_ns": -5000000,
+        "peak_ns": 3000000
+      },
+      "faults": [
+        {
+          "t": 10,
+          "mode": "bus",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -5333333,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 212,
+          "mode": "bus",
+          "stop": 212,
+          "reason": "deadline",
+          "moves": 64,
+          "first": 10,
+          "last": 210,
+          "slack_ns": -5333334,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 10,
+          "mode": "motor",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -7333333,
+          "peak_ns": 12000000
+        },
+        {
+          "t": 212,
+          "mode": "motor",
+          "stop": 212,
+          "reason": "deadline",
+          "moves": 64,
+          "first": 10,
+          "last": 210,
+          "slack_ns": -7333334,
+          "peak_ns": 12000000
+        }
+      ]
+    },
+    {
+      "normal": {
+        "stop": null,
+        "reason": null,
+        "moves": 75,
+        "first": 10,
+        "last": 246,
+        "slack_ns": 1666666,
+        "peak_ns": 3000000
+      },
+      "measured": {
+        "stop": 148,
+        "reason": "deadline",
+        "moves": 47,
+        "first": 10,
+        "last": 146,
+        "slack_ns": -20663991,
+        "peak_ns": 25330658
+      },
+      "at_write": {
+        "stop": 2,
+        "reason": "deadline",
+        "moves": 0,
+        "first": null,
+        "last": null,
+        "slack_ns": -5000000,
+        "peak_ns": 3000000
+      },
+      "faults": [
+        {
+          "t": 10,
+          "mode": "bus",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -5333333,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 122,
+          "mode": "bus",
+          "stop": 122,
+          "reason": "deadline",
+          "moves": 37,
+          "first": 10,
+          "last": 120,
+          "slack_ns": -5333334,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 10,
+          "mode": "motor",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -7333333,
+          "peak_ns": 12000000
+        },
+        {
+          "t": 122,
+          "mode": "motor",
+          "stop": 122,
+          "reason": "deadline",
+          "moves": 37,
+          "first": 10,
+          "last": 120,
+          "slack_ns": -7333334,
+          "peak_ns": 12000000
+        }
+      ]
+    }
+  ],
+  "cpu": 1.5122630049999994,
+  "pins": {
+    "artifacts/cl526_write_guard/PROTOCOL.md": "5c18311947c79199f3b7c97ec570696653565f07b90dfdcff58c53d306f8a2e6",
+    "scripts/continual/guarded_exposure.py": "be7b9b90cfeece6ce65d0bbc6a756b15b32206a7a2f6cef056fe58b5114f2e86",
+    "scripts/continual/deferred_read.py": "8eb9117b2f6fb9050eef0c3c70f38c0e85e4b6411eea1eef80dc20f12007e540",
+    "artifacts/cl524_wrist_exchange/results.json": "9a806216f4b907838ffaaa0c79983de53c285ce4fb9bde71644fb878824ec2be",
+    "scripts/continual/snapshot_replay.py": "401706a3daff3723ec8c5d24334bce31e44ac7eebd4a1b8b4b056f46848a8054",
+    "artifacts/cl524_wrist_exchange/online-4.json.gz": "1ce1f86de3ab03f45824f372a07d8bda49c97106d49700e6ed5e53a7ddc099fe",
+    "artifacts/cl524_wrist_exchange/online-0.json.gz": "4cabfc3172d1df72358313b296098affed83dc0c06ac67249e0ed12885859e53",
+    "scripts/continual/wrist_exchange.py": "cc4de26b2a09b397dc3a0b7203f2198046636f9967379d294f7b893da3dcf96f",
+    "artifacts/cl524_wrist_exchange/online-5.json.gz": "56687db137e01c2ee11554469c295e082f6a31f44663762f8b68770f6fb0ed75",
+    "scripts/continual/encoder_start.py": "ec33a22de936f9590a3b32b83fb8db9da0f1ae738bb09c519ffde244971d7768",
+    "scripts/continual/shadow.py": "13fb88af9e02f447ab420d098011dab4db9d48699b9d818afc94362df29a6da4",
+    "scripts/continual/write_guard_score.py": "0f0770e2663f10455ed2be5cc9cfa818a4e3ee003ca2695e93f7d9e34d8b3140",
+    "scripts/continual/write_guard.py": "44ba08eeef3ae3f233a638b174305211620bf22ce4c205391ce1ff297df5d04b",
+    "scripts/continual/image_queue.py": "9dffc6202cd321a546c8178ac3fa17827c23c472b855e72eb309764a9cfef5f6",
+    "scripts/continual/guarded_read.py": "6b7657542b1682036f16784d1a2b6bb3360166b8106e5033df703294ddfaede5",
+    "scripts/continual/transfer_audit.py": "4a1e146a134acff2063fd8cfb72f76c1e80e1ba58d308115034640dfa4e1fc3c",
+    "scripts/continual/rehearsal_stop.py": "445b36e6bf177ba09b29f5cbc515839abe72921c4bc485d2a3612b75bc1367a3",
+    "scripts/continual/issued_action.py": "00d36c9ef9e8573a0d27b7810a5585b617a3d38b24defd82649f2bd721c345df",
+    "artifacts/cl524_wrist_exchange/online-1.json.gz": "7d4f29ac84db8bd737e223a330d1609086f025a51645b4b8149744c44a50a432"
+  }
+}

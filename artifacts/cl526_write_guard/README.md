@@ -1,0 +1,11 @@
+# CL526 · Budget the interval through command transmission
+
+[Plan](PROTOCOL.md) · [File-only deadline check](../../scripts/continual/write_guard.py) · [Fault injection](../../scripts/continual/write_guard_score.py) · [Results](results.json) · [Tests](../../tests/test_wrist_exchange.py)
+
+A [CL519](../cl519_guarded_exposure/README.md) packet can arrive on time while the command is already too late. At each 30 Hz write use the later availability of the encoder and any incoming camera packet. Subtract the motor call and an assumed communication time from the remaining interval. On the first negative margin discard the proposal and stop the run. Keep the independent 100 ms observation expiry. Initialization only aligns the held position on the encoder grid.
+
+The [CL524](../cl524_wrist_exchange/README.md) histories matched every nominal proposal through expiry or end, after zeroing the sub-count initial alignment. At 60 ms optical completion, a 16.67 ms encoder lead with 4 ms readout, 3 ms motor work and 2 ms transmission, minimum slack was 1.67 ms. Making the encoder ready only at the deadline stopped all cases at tick two, before motion. Injecting 12 ms computation or 9 ms transmission at the first or middle moving write stopped all 16 replays on the intended tick. Neither the failing proposal nor any later one reached the in-memory comparison. The shifted lower recording still expired at 342 under nominal costs.
+
+**All four measured motor replays missed a deadline** under concurrent research load, at ticks 92, 38, 156 and 148. Actual camera transport and communication were not measured. The 2 ms bus allowance is a test value. Hardware acceptance requires a separately measured bound and a real independent stop. No physical device, controller bridge or real-time guarantee.
+
+For a local [CL495 recording](../cl495_guarded_read/README.md) with timestamped encoder readings and both camera availability times use `python -m scripts.continual.write_guard /private/recording --bus-ns 2000000`. Supply an appropriate measured communication allowance when known. The program emits aggregate metrics only. Use `python -m scripts.continual.write_guard_score` for the simulation replay. Primary, 1.51 CPU seconds.

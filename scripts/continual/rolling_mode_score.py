@@ -25,7 +25,10 @@ def audit(games,role):
                 for name in ('low','rebound'):
                     if name in req:
                         counts[name+'_tried'] += 1
-                        counts[name+'_selected'] += int(bool(req[name].get('selected')))
+                        if 'selected' in req[name]:
+                            counts[name+'_selected'] += int(bool(req[name]['selected']))
+                        if 'reachable' in req[name]:
+                            counts[name+'_with_reachable'] += int(req[name]['reachable']>0)
         obs = [x[1] for p in g['points'] for x in p['obs']]
         for r in g['requests']:
             event = r['revision'].get('rebound')
