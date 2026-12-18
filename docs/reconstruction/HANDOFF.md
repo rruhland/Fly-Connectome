@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · selective transfer to a changed tool
+## Current checkpoint · December 18 · within-movement feedback improved fresh play
+
+[Fresh 24 starts](../../artifacts/cl488_fresh_revision/README.md) · [Development games](../../artifacts/cl486_live_revision/README.md) · [Full attempt memory](../../artifacts/cl487_episode_servo/README.md) · [Subtle tool changes](../../artifacts/cl485_small_slip/README.md) · [Physical preparation](../../artifacts/so101_first_drop/REAL_TRIAL.md) · [Late stereo](../../artifacts/cl494_deferred_read/README.md)
+
+**Keep CL486 rolling revision as the new table comparator.** CL488 verified 98 returns on 24 new complete streaks, median 3.5, no zeros and best 13. The same launches without revision gave 80, median three and no zeros. Three games gained 7, 9 and 2, none shortened. Removing the best leaves +9. The rolling policy also gained on CL463 development games, 69 vs 60 and median three vs two. Independent replay verified all 168 new streaks including CL487. The reactive opponent replied to 98/98 in the CL488 rolling panel, 79 multi-axis changes and 52 consecutive. Full simulator timing still misses deadlines. The short-history intervention uses another four observations to revise all five axes once on uncertain approaches. The optical fit learns from later observations even on failed strokes. The coefficient lost to unit correction in development and beat it here. Keep learning attribution open. Do not tune against CL488 or call this qualification. Cue, recovery and the original learned player are still separate from the bounce controller.
+
+CL487 learned a feedback law from full rate and encoder histories and appended 79 examples. It lost four total returns and kept median two. Stop this approach. Prioritize what is shared between fast sensory adaptation on both tasks. Test a predictor that estimates how reliable a sighting is from its history, against held fixed correction, on actual early writes and matched late, irregular and ordinary views. Transfer quality should be judged by movement and retention. Target remaining losses when a long track is available, not a sweep over short-history thresholds. Preserve the established and earlier controllers.
+
+Subtle wrist slips confounded the CL479 tool model. CL485 pooled 24 flights vs 24 carried, 19 image alone and 27 frozen. CL489–492 added offline pixel-to-command rehearsal and detected continuing movement after missing observations. CL491 stopped computation in 50/50 synthetic blackouts but one clean log expired early. CL493 dropping late stereo gave five and one flights. CL494 processed it at the following 30 Hz write and exactly matched six earlier tapes, eight and three online, tied frozen. The altered setup still trails cold. Next integrate the optical expiry, actual encoder precision and delayed step in the same file-only check. No powered access, device bridge, verified physical stop or real deadline. Keep calibration local.
+
+## Previous checkpoint · December 18 · selective transfer to a changed tool
 
 [Reuse or replace](../../artifacts/cl479_tool_identity/README.md) · [Low shots](../../artifacts/cl480_release_stops/README.md) · [Motor learning](../../artifacts/cl481_bus_credit/README.md) · [Action memory](../../artifacts/cl482_reachable_recall/README.md) · [Two views](../../artifacts/cl483_face_check/README.md) · [Print survey](../../artifacts/cl484_metric_face/README.md)
 

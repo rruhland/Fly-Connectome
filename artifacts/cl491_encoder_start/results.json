@@ -1,0 +1,521 @@
+{
+  "cases": [
+    {
+      "baseline": {
+        "stop": 234,
+        "reason": "expired",
+        "writes": 64,
+        "last_move": 174,
+        "maximum_tracking_counts": 5.99999999999998
+      },
+      "loads": {
+        "5": {
+          "issues": {
+            "missing": 2,
+            "outside_record": 1
+          },
+          "stop": 234,
+          "reason": "expired",
+          "writes": 64,
+          "last_move": 174,
+          "maximum_tracking_counts": 5.99999999999998
+        },
+        "8": {
+          "issues": {
+            "late": 13,
+            "missing": 2,
+            "outside_record": 1
+          },
+          "stop": 36,
+          "reason": "expired",
+          "writes": 11,
+          "last_move": 34,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        "12": {
+          "issues": {
+            "late": 62,
+            "missing": 2,
+            "outside_record": 1
+          },
+          "stop": 9,
+          "reason": "no_initial_track",
+          "writes": 0,
+          "last_move": null,
+          "maximum_tracking_counts": 1.0000000000000329
+        }
+      },
+      "outages": [
+        {
+          "cut": 12,
+          "stop": 16,
+          "reason": "expired",
+          "writes": 3,
+          "last_move": 14,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 14,
+          "stop": 18,
+          "reason": "expired",
+          "writes": 4,
+          "last_move": 16,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 16,
+          "stop": 20,
+          "reason": "expired",
+          "writes": 5,
+          "last_move": 18,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 18,
+          "stop": 22,
+          "reason": "expired",
+          "writes": 5,
+          "last_move": 18,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 20,
+          "stop": 24,
+          "reason": "expired",
+          "writes": 5,
+          "last_move": 18,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 22,
+          "stop": 26,
+          "reason": "expired",
+          "writes": 6,
+          "last_move": 24,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 24,
+          "stop": 28,
+          "reason": "expired",
+          "writes": 7,
+          "last_move": 26,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 26,
+          "stop": 30,
+          "reason": "expired",
+          "writes": 8,
+          "last_move": 28,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 28,
+          "stop": 32,
+          "reason": "expired",
+          "writes": 9,
+          "last_move": 30,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 30,
+          "stop": 34,
+          "reason": "expired",
+          "writes": 10,
+          "last_move": 32,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 32,
+          "stop": 36,
+          "reason": "expired",
+          "writes": 11,
+          "last_move": 34,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 34,
+          "stop": 38,
+          "reason": "expired",
+          "writes": 12,
+          "last_move": 36,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 36,
+          "stop": 40,
+          "reason": "expired",
+          "writes": 13,
+          "last_move": 38,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 38,
+          "stop": 42,
+          "reason": "expired",
+          "writes": 14,
+          "last_move": 40,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 40,
+          "stop": 44,
+          "reason": "expired",
+          "writes": 14,
+          "last_move": 40,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 42,
+          "stop": 46,
+          "reason": "expired",
+          "writes": 14,
+          "last_move": 40,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 44,
+          "stop": 48,
+          "reason": "expired",
+          "writes": 15,
+          "last_move": 46,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 46,
+          "stop": 50,
+          "reason": "expired",
+          "writes": 16,
+          "last_move": 48,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 48,
+          "stop": 52,
+          "reason": "expired",
+          "writes": 17,
+          "last_move": 50,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 50,
+          "stop": 54,
+          "reason": "expired",
+          "writes": 18,
+          "last_move": 52,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 52,
+          "stop": 56,
+          "reason": "expired",
+          "writes": 19,
+          "last_move": 54,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 54,
+          "stop": 58,
+          "reason": "expired",
+          "writes": 20,
+          "last_move": 56,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 56,
+          "stop": 60,
+          "reason": "expired",
+          "writes": 21,
+          "last_move": 58,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 58,
+          "stop": 62,
+          "reason": "expired",
+          "writes": 22,
+          "last_move": 60,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 60,
+          "stop": 64,
+          "reason": "expired",
+          "writes": 22,
+          "last_move": 60,
+          "maximum_tracking_counts": 2.99999999999999
+        }
+      ],
+      "fractional_start_counts": [
+        -0.010568146215372413,
+        0.08615954629480053,
+        -0.23985239891416227,
+        0.1602118390883761,
+        0.2667711474120777
+      ]
+    },
+    {
+      "baseline": {
+        "stop": null,
+        "reason": null,
+        "writes": 27,
+        "last_move": 78,
+        "maximum_tracking_counts": 3.9999999999999862
+      },
+      "loads": {
+        "5": {
+          "issues": {},
+          "stop": null,
+          "reason": null,
+          "writes": 27,
+          "last_move": 78,
+          "maximum_tracking_counts": 3.9999999999999862
+        },
+        "8": {
+          "issues": {
+            "late": 10
+          },
+          "stop": 36,
+          "reason": "expired",
+          "writes": 10,
+          "last_move": 34,
+          "maximum_tracking_counts": 3.9999999999999862
+        },
+        "12": {
+          "issues": {
+            "late": 52
+          },
+          "stop": 9,
+          "reason": "no_initial_track",
+          "writes": 0,
+          "last_move": null,
+          "maximum_tracking_counts": 1.0000000000000329
+        }
+      },
+      "outages": [
+        {
+          "cut": 12,
+          "stop": 16,
+          "reason": "expired",
+          "writes": 3,
+          "last_move": 14,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 14,
+          "stop": 18,
+          "reason": "expired",
+          "writes": 4,
+          "last_move": 16,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 16,
+          "stop": 20,
+          "reason": "expired",
+          "writes": 5,
+          "last_move": 18,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 18,
+          "stop": 22,
+          "reason": "expired",
+          "writes": 5,
+          "last_move": 18,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 20,
+          "stop": 24,
+          "reason": "expired",
+          "writes": 5,
+          "last_move": 18,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 22,
+          "stop": 26,
+          "reason": "expired",
+          "writes": 6,
+          "last_move": 24,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 24,
+          "stop": 28,
+          "reason": "expired",
+          "writes": 7,
+          "last_move": 26,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 26,
+          "stop": 30,
+          "reason": "expired",
+          "writes": 8,
+          "last_move": 28,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 28,
+          "stop": 32,
+          "reason": "expired",
+          "writes": 8,
+          "last_move": 28,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 30,
+          "stop": 34,
+          "reason": "expired",
+          "writes": 9,
+          "last_move": 32,
+          "maximum_tracking_counts": 2.99999999999999
+        },
+        {
+          "cut": 32,
+          "stop": 36,
+          "reason": "expired",
+          "writes": 10,
+          "last_move": 34,
+          "maximum_tracking_counts": 3.9999999999999862
+        },
+        {
+          "cut": 34,
+          "stop": 38,
+          "reason": "expired",
+          "writes": 11,
+          "last_move": 36,
+          "maximum_tracking_counts": 3.9999999999999862
+        },
+        {
+          "cut": 36,
+          "stop": 40,
+          "reason": "expired",
+          "writes": 12,
+          "last_move": 38,
+          "maximum_tracking_counts": 3.9999999999999862
+        },
+        {
+          "cut": 38,
+          "stop": 42,
+          "reason": "expired",
+          "writes": 12,
+          "last_move": 38,
+          "maximum_tracking_counts": 3.9999999999999862
+        },
+        {
+          "cut": 40,
+          "stop": 44,
+          "reason": "expired",
+          "writes": 12,
+          "last_move": 38,
+          "maximum_tracking_counts": 3.9999999999999862
+        },
+        {
+          "cut": 42,
+          "stop": 46,
+          "reason": "expired",
+          "writes": 13,
+          "last_move": 44,
+          "maximum_tracking_counts": 3.9999999999999862
+        },
+        {
+          "cut": 44,
+          "stop": 48,
+          "reason": "expired",
+          "writes": 14,
+          "last_move": 46,
+          "maximum_tracking_counts": 3.9999999999999862
+        },
+        {
+          "cut": 46,
+          "stop": 50,
+          "reason": "expired",
+          "writes": 15,
+          "last_move": 48,
+          "maximum_tracking_counts": 3.9999999999999862
+        },
+        {
+          "cut": 48,
+          "stop": 52,
+          "reason": "expired",
+          "writes": 16,
+          "last_move": 50,
+          "maximum_tracking_counts": 3.9999999999999862
+        },
+        {
+          "cut": 50,
+          "stop": 54,
+          "reason": "expired",
+          "writes": 17,
+          "last_move": 52,
+          "maximum_tracking_counts": 3.9999999999999862
+        },
+        {
+          "cut": 52,
+          "stop": 56,
+          "reason": "expired",
+          "writes": 18,
+          "last_move": 54,
+          "maximum_tracking_counts": 3.9999999999999862
+        },
+        {
+          "cut": 54,
+          "stop": 58,
+          "reason": "expired",
+          "writes": 19,
+          "last_move": 56,
+          "maximum_tracking_counts": 3.9999999999999862
+        },
+        {
+          "cut": 56,
+          "stop": 60,
+          "reason": "expired",
+          "writes": 19,
+          "last_move": 56,
+          "maximum_tracking_counts": 3.9999999999999862
+        },
+        {
+          "cut": 58,
+          "stop": 62,
+          "reason": "expired",
+          "writes": 19,
+          "last_move": 56,
+          "maximum_tracking_counts": 3.9999999999999862
+        },
+        {
+          "cut": 60,
+          "stop": 64,
+          "reason": "expired",
+          "writes": 20,
+          "last_move": 62,
+          "maximum_tracking_counts": 3.9999999999999862
+        }
+      ],
+      "fractional_start_counts": [
+        -0.010568146215372413,
+        0.08615954629480053,
+        -0.23985239891416227,
+        0.1602118390883761,
+        0.2667711474120777
+      ]
+    }
+  ],
+  "retained": false,
+  "stopped": true,
+  "cpu": 2.6495895910000007,
+  "pins": {
+    "artifacts/cl490_rehearsal_stop/results.json": "9f55240cb4f8f85ef7c0212b462d4e20a3cd0bdf78b16edd6321db63cd54c3ec",
+    "scripts/continual/encoder_start.py": "ec33a22de936f9590a3b32b83fb8db9da0f1ae738bb09c519ffde244971d7768",
+    "artifacts/cl460_six_seconds/online-0.json.gz": "1d4f31bb408d24450fe1b60ef1f243d8bf40740b0479341c39231fb112ee5752",
+    "artifacts/cl460_six_seconds/online-1.json.gz": "5f779efba62133205aa3b01f4a4760e497375111a5e481591be17d425ce892b8",
+    "scripts/continual/rehearsal_stop_score.py": "b3a9ae3fc970e413adbe684aecd1b50e7d6722b9cdf491d5cb4259decfa2b1d2",
+    "scripts/continual/encoder_start_score.py": "64f3760fd0f3bd02ead763858cf434560991ea3bcbce36f6723970ffc337923f",
+    "scripts/continual/shadow.py": "13fb88af9e02f447ab420d098011dab4db9d48699b9d818afc94362df29a6da4",
+    "scripts/continual/rehearsal_stop.py": "445b36e6bf177ba09b29f5cbc515839abe72921c4bc485d2a3612b75bc1367a3",
+    "artifacts/cl491_encoder_start/PROTOCOL.md": "abbefbb0c2c19513aa668b436b2e68d7627c7997be4d52cc3345c32d085a8362"
+  }
+}

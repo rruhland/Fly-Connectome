@@ -1,0 +1,858 @@
+{
+  "cases": [
+    {
+      "cost_ms": [
+        [
+          1.1643854999999999,
+          2.620088,
+          0.190577
+        ],
+        [
+          2.5492028499999986,
+          6.164342499999999,
+          0.4908084999999992
+        ],
+        [
+          3.77158698,
+          10.878887059999997,
+          1.9769064699999994
+        ],
+        [
+          3.9310329999999998,
+          11.268594,
+          6.164669
+        ]
+      ],
+      "0": {
+        "5": {
+          "wait": {
+            "stop": 234,
+            "reason": "expired",
+            "writes": 64,
+            "last_move": 174,
+            "maximum_tracking_counts": 5.99999999999998,
+            "images": {
+              "outside": 18,
+              "both": 97,
+              "missing": 3
+            },
+            "issues": {
+              "missing": 2,
+              "outside_record": 1
+            },
+            "age_ms": [
+              43.268388,
+              48.0203213,
+              48.31232162,
+              48.324366999999995
+            ],
+            "first_change": null,
+            "retained": true
+          },
+          "early": {
+            "stop": 234,
+            "reason": "expired",
+            "writes": 64,
+            "last_move": 174,
+            "maximum_tracking_counts": 5.99999999999998,
+            "images": {
+              "outside": 18,
+              "both": 97,
+              "missing": 3
+            },
+            "issues": {
+              "missing": 2,
+              "outside_record": 1
+            },
+            "age_ms": [
+              38.768388,
+              43.5203213,
+              43.81232162,
+              43.824366999999995
+            ],
+            "first_change": null,
+            "retained": true
+          }
+        },
+        "8": {
+          "wait": {
+            "stop": 36,
+            "reason": "expired",
+            "writes": 11,
+            "last_move": 34,
+            "maximum_tracking_counts": 2.99999999999999,
+            "images": {
+              "outside": 25,
+              "both": 77,
+              "late": 13,
+              "missing": 3
+            },
+            "issues": {
+              "late": 13,
+              "missing": 2,
+              "outside_record": 1
+            },
+            "age_ms": [
+              46.268388,
+              51.0203213,
+              51.31232162,
+              51.324366999999995
+            ],
+            "first_change": null,
+            "retained": false
+          },
+          "early": {
+            "stop": 234,
+            "reason": "expired",
+            "writes": 64,
+            "last_move": 174,
+            "maximum_tracking_counts": 5.99999999999998,
+            "images": {
+              "outside": 18,
+              "both": 97,
+              "missing": 3
+            },
+            "issues": {
+              "missing": 2,
+              "outside_record": 1
+            },
+            "age_ms": [
+              39.068388,
+              43.8203213,
+              44.112321619999996,
+              44.124367
+            ],
+            "first_change": null,
+            "retained": true
+          }
+        },
+        "12": {
+          "wait": {
+            "stop": 9,
+            "reason": "no_initial_track",
+            "writes": 0,
+            "last_move": null,
+            "maximum_tracking_counts": 1.0000000000000329,
+            "images": {
+              "late": 63,
+              "outside": 35,
+              "both": 18,
+              "missing": 2
+            },
+            "issues": {
+              "late": 62,
+              "missing": 2,
+              "outside_record": 1
+            },
+            "age_ms": [
+              50.268388,
+              55.0203213,
+              55.31232162,
+              55.324366999999995
+            ],
+            "first_change": null,
+            "retained": false
+          },
+          "early": {
+            "stop": 234,
+            "reason": "expired",
+            "writes": 64,
+            "last_move": 174,
+            "maximum_tracking_counts": 5.99999999999998,
+            "images": {
+              "outside": 18,
+              "both": 97,
+              "missing": 3
+            },
+            "issues": {
+              "missing": 2,
+              "outside_record": 1
+            },
+            "age_ms": [
+              39.468388,
+              44.2203213,
+              44.512321619999994,
+              44.524367
+            ],
+            "first_change": null,
+            "retained": true
+          }
+        },
+        "measured": {
+          "wait": {
+            "stop": 76,
+            "reason": "expired",
+            "writes": 27,
+            "last_move": 74,
+            "maximum_tracking_counts": 2.99999999999999,
+            "images": {
+              "outside": 18,
+              "both": 92,
+              "late": 5,
+              "missing": 3
+            },
+            "issues": {
+              "late": 5,
+              "missing": 2,
+              "outside_record": 1
+            },
+            "age_ms": [
+              42.396905499999995,
+              48.43401555,
+              53.972872419999995,
+              56.085491
+            ],
+            "first_change": null,
+            "retained": false
+          },
+          "early": {
+            "stop": 234,
+            "reason": "expired",
+            "writes": 64,
+            "last_move": 174,
+            "maximum_tracking_counts": 5.99999999999998,
+            "images": {
+              "outside": 18,
+              "both": 97,
+              "missing": 3
+            },
+            "issues": {
+              "missing": 2,
+              "outside_record": 1
+            },
+            "age_ms": [
+              38.471729999999994,
+              43.2092719,
+              43.50616606,
+              43.533547999999996
+            ],
+            "first_change": null,
+            "retained": true
+          }
+        }
+      },
+      "25": {
+        "5": {
+          "wait": {
+            "stop": 12,
+            "reason": "expired",
+            "writes": 1,
+            "last_move": 10,
+            "maximum_tracking_counts": 2.0000000000000657,
+            "images": {
+              "outside": 34,
+              "both": 35,
+              "late": 47,
+              "missing": 2
+            },
+            "issues": {
+              "late": 46,
+              "missing": 2,
+              "outside_record": 1
+            },
+            "age_ms": [
+              49.3517215,
+              54.10365445,
+              54.395654789999995,
+              54.4077
+            ],
+            "first_change": null,
+            "retained": false
+          },
+          "early": {
+            "stop": 12,
+            "reason": "expired",
+            "writes": 1,
+            "last_move": 10,
+            "maximum_tracking_counts": 2.0000000000000657,
+            "images": {
+              "outside": 34,
+              "both": 35,
+              "late": 47,
+              "missing": 2
+            },
+            "issues": {
+              "late": 46,
+              "missing": 2,
+              "outside_record": 1
+            },
+            "age_ms": [
+              49.3517215,
+              54.10365445,
+              54.395654789999995,
+              54.4077
+            ],
+            "first_change": null,
+            "retained": false
+          }
+        },
+        "8": {
+          "wait": {
+            "stop": 9,
+            "reason": "no_initial_track",
+            "writes": 0,
+            "last_move": null,
+            "maximum_tracking_counts": 1.0000000000000329,
+            "images": {
+              "late": 74,
+              "outside": 32,
+              "both": 10,
+              "missing": 2
+            },
+            "issues": {
+              "late": 73,
+              "missing": 2,
+              "outside_record": 1
+            },
+            "age_ms": [
+              51.0017215,
+              55.75365445,
+              56.04565478999999,
+              56.0577
+            ],
+            "first_change": null,
+            "retained": false
+          },
+          "early": {
+            "stop": 9,
+            "reason": "no_initial_track",
+            "writes": 0,
+            "last_move": null,
+            "maximum_tracking_counts": 1.0000000000000329,
+            "images": {
+              "late": 74,
+              "outside": 32,
+              "both": 10,
+              "missing": 2
+            },
+            "issues": {
+              "late": 73,
+              "missing": 2,
+              "outside_record": 1
+            },
+            "age_ms": [
+              51.0017215,
+              55.75365445,
+              56.04565478999999,
+              56.0577
+            ],
+            "first_change": null,
+            "retained": false
+          }
+        },
+        "12": {
+          "wait": {
+            "stop": 9,
+            "reason": "no_initial_track",
+            "writes": 0,
+            "last_move": null,
+            "maximum_tracking_counts": 1.0000000000000329,
+            "images": {
+              "late": 103,
+              "outside": 14,
+              "both": 1
+            },
+            "issues": {
+              "late": 102,
+              "outside_record": 1
+            },
+            "age_ms": [
+              53.20172149999999,
+              57.953654449999995,
+              58.245654789999996,
+              58.2577
+            ],
+            "first_change": null,
+            "retained": false
+          },
+          "early": {
+            "stop": 9,
+            "reason": "no_initial_track",
+            "writes": 0,
+            "last_move": null,
+            "maximum_tracking_counts": 1.0000000000000329,
+            "images": {
+              "late": 103,
+              "outside": 14,
+              "both": 1
+            },
+            "issues": {
+              "late": 102,
+              "outside_record": 1
+            },
+            "age_ms": [
+              53.20172149999999,
+              57.953654449999995,
+              58.245654789999996,
+              58.2577
+            ],
+            "first_change": null,
+            "retained": false
+          }
+        },
+        "measured": {
+          "wait": {
+            "stop": 12,
+            "reason": "expired",
+            "writes": 1,
+            "last_move": 10,
+            "maximum_tracking_counts": 2.0000000000000657,
+            "images": {
+              "outside": 32,
+              "both": 28,
+              "late": 56,
+              "missing": 2
+            },
+            "issues": {
+              "late": 55,
+              "missing": 2,
+              "outside_record": 1
+            },
+            "age_ms": [
+              49.6640165,
+              55.18492919999999,
+              60.1248465,
+              60.641507
+            ],
+            "first_change": null,
+            "retained": false
+          },
+          "early": {
+            "stop": 12,
+            "reason": "expired",
+            "writes": 1,
+            "last_move": 10,
+            "maximum_tracking_counts": 2.0000000000000657,
+            "images": {
+              "outside": 32,
+              "both": 28,
+              "late": 56,
+              "missing": 2
+            },
+            "issues": {
+              "late": 55,
+              "missing": 2,
+              "outside_record": 1
+            },
+            "age_ms": [
+              49.6640165,
+              55.18492919999999,
+              60.1248465,
+              60.641507
+            ],
+            "first_change": null,
+            "retained": false
+          }
+        }
+      }
+    },
+    {
+      "cost_ms": [
+        [
+          1.271889,
+          2.758229,
+          0.19683799999999999
+        ],
+        [
+          3.910710199999999,
+          5.191330599999999,
+          0.5195408999999999
+        ],
+        [
+          5.686186020000001,
+          8.686991560000006,
+          0.8278118400000014
+        ],
+        [
+          6.142055,
+          11.120441,
+          1.418474
+        ]
+      ],
+      "0": {
+        "5": {
+          "wait": {
+            "stop": null,
+            "reason": null,
+            "writes": 27,
+            "last_move": 78,
+            "maximum_tracking_counts": 3.9999999999999862,
+            "images": {
+              "outside": 7,
+              "both": 88
+            },
+            "issues": {},
+            "age_ms": [
+              43.314657,
+              48.025829599999994,
+              48.319902,
+              48.324366999999995
+            ],
+            "first_change": null,
+            "retained": true
+          },
+          "early": {
+            "stop": null,
+            "reason": null,
+            "writes": 27,
+            "last_move": 78,
+            "maximum_tracking_counts": 3.9999999999999862,
+            "images": {
+              "outside": 7,
+              "both": 88
+            },
+            "issues": {},
+            "age_ms": [
+              38.814657,
+              43.525829599999994,
+              43.819902,
+              43.824366999999995
+            ],
+            "first_change": null,
+            "retained": true
+          }
+        },
+        "8": {
+          "wait": {
+            "stop": 36,
+            "reason": "expired",
+            "writes": 10,
+            "last_move": 34,
+            "maximum_tracking_counts": 3.9999999999999862,
+            "images": {
+              "outside": 14,
+              "both": 71,
+              "late": 10
+            },
+            "issues": {
+              "late": 10
+            },
+            "age_ms": [
+              46.314657,
+              51.025829599999994,
+              51.319902,
+              51.324366999999995
+            ],
+            "first_change": null,
+            "retained": false
+          },
+          "early": {
+            "stop": null,
+            "reason": null,
+            "writes": 27,
+            "last_move": 78,
+            "maximum_tracking_counts": 3.9999999999999862,
+            "images": {
+              "outside": 7,
+              "both": 88
+            },
+            "issues": {},
+            "age_ms": [
+              39.114657,
+              43.8258296,
+              44.119901999999996,
+              44.124367
+            ],
+            "first_change": null,
+            "retained": true
+          }
+        },
+        "12": {
+          "wait": {
+            "stop": 9,
+            "reason": "no_initial_track",
+            "writes": 0,
+            "last_move": null,
+            "maximum_tracking_counts": 1.0000000000000329,
+            "images": {
+              "late": 52,
+              "outside": 29,
+              "both": 14
+            },
+            "issues": {
+              "late": 52
+            },
+            "age_ms": [
+              50.314657,
+              55.025829599999994,
+              55.319902,
+              55.324366999999995
+            ],
+            "first_change": null,
+            "retained": false
+          },
+          "early": {
+            "stop": null,
+            "reason": null,
+            "writes": 27,
+            "last_move": 78,
+            "maximum_tracking_counts": 3.9999999999999862,
+            "images": {
+              "outside": 7,
+              "both": 88
+            },
+            "issues": {},
+            "age_ms": [
+              39.514657,
+              44.2258296,
+              44.519901999999995,
+              44.524367
+            ],
+            "first_change": null,
+            "retained": true
+          }
+        },
+        "measured": {
+          "wait": {
+            "stop": 36,
+            "reason": "expired",
+            "writes": 10,
+            "last_move": 34,
+            "maximum_tracking_counts": 3.9999999999999862,
+            "images": {
+              "outside": 11,
+              "both": 79,
+              "late": 5
+            },
+            "issues": {
+              "late": 5
+            },
+            "age_ms": [
+              42.822134,
+              49.96777449999999,
+              53.89750226,
+              54.542268
+            ],
+            "first_change": null,
+            "retained": false
+          },
+          "early": {
+            "stop": null,
+            "reason": null,
+            "writes": 27,
+            "last_move": 78,
+            "maximum_tracking_counts": 3.9999999999999862,
+            "images": {
+              "outside": 7,
+              "both": 88
+            },
+            "issues": {},
+            "age_ms": [
+              38.476986,
+              43.2682546,
+              43.79950552,
+              44.121635999999995
+            ],
+            "first_change": null,
+            "retained": true
+          }
+        }
+      },
+      "25": {
+        "5": {
+          "wait": {
+            "stop": 12,
+            "reason": "expired",
+            "writes": 1,
+            "last_move": 10,
+            "maximum_tracking_counts": 2.0000000000000657,
+            "images": {
+              "outside": 31,
+              "both": 26,
+              "late": 38
+            },
+            "issues": {
+              "late": 38
+            },
+            "age_ms": [
+              49.39799,
+              54.1091629,
+              54.403234999999995,
+              54.4077
+            ],
+            "first_change": null,
+            "retained": false
+          },
+          "early": {
+            "stop": 12,
+            "reason": "expired",
+            "writes": 1,
+            "last_move": 10,
+            "maximum_tracking_counts": 2.0000000000000657,
+            "images": {
+              "outside": 31,
+              "both": 26,
+              "late": 38
+            },
+            "issues": {
+              "late": 38
+            },
+            "age_ms": [
+              49.39799,
+              54.1091629,
+              54.403234999999995,
+              54.4077
+            ],
+            "first_change": null,
+            "retained": false
+          }
+        },
+        "8": {
+          "wait": {
+            "stop": 9,
+            "reason": "no_initial_track",
+            "writes": 0,
+            "last_move": null,
+            "maximum_tracking_counts": 1.0000000000000329,
+            "images": {
+              "late": 62,
+              "outside": 27,
+              "both": 6
+            },
+            "issues": {
+              "late": 62
+            },
+            "age_ms": [
+              51.04799,
+              55.7591629,
+              56.053234999999994,
+              56.0577
+            ],
+            "first_change": null,
+            "retained": false
+          },
+          "early": {
+            "stop": 9,
+            "reason": "no_initial_track",
+            "writes": 0,
+            "last_move": null,
+            "maximum_tracking_counts": 1.0000000000000329,
+            "images": {
+              "late": 62,
+              "outside": 27,
+              "both": 6
+            },
+            "issues": {
+              "late": 62
+            },
+            "age_ms": [
+              51.04799,
+              55.7591629,
+              56.053234999999994,
+              56.0577
+            ],
+            "first_change": null,
+            "retained": false
+          }
+        },
+        "12": {
+          "wait": {
+            "stop": 9,
+            "reason": "no_initial_track",
+            "writes": 0,
+            "last_move": null,
+            "maximum_tracking_counts": 1.0000000000000329,
+            "images": {
+              "late": 82,
+              "outside": 12,
+              "both": 1
+            },
+            "issues": {
+              "late": 82
+            },
+            "age_ms": [
+              53.247989999999994,
+              57.959162899999995,
+              58.253235,
+              58.2577
+            ],
+            "first_change": null,
+            "retained": false
+          },
+          "early": {
+            "stop": 9,
+            "reason": "no_initial_track",
+            "writes": 0,
+            "last_move": null,
+            "maximum_tracking_counts": 1.0000000000000329,
+            "images": {
+              "late": 82,
+              "outside": 12,
+              "both": 1
+            },
+            "issues": {
+              "late": 82
+            },
+            "age_ms": [
+              53.247989999999994,
+              57.959162899999995,
+              58.253235,
+              58.2577
+            ],
+            "first_change": null,
+            "retained": false
+          }
+        },
+        "measured": {
+          "wait": {
+            "stop": 12,
+            "reason": "expired",
+            "writes": 1,
+            "last_move": 10,
+            "maximum_tracking_counts": 2.0000000000000657,
+            "images": {
+              "outside": 26,
+              "both": 24,
+              "late": 45
+            },
+            "issues": {
+              "late": 45
+            },
+            "age_ms": [
+              49.650935,
+              55.23656019999999,
+              59.27144424,
+              60.643941999999996
+            ],
+            "first_change": null,
+            "retained": false
+          },
+          "early": {
+            "stop": 12,
+            "reason": "expired",
+            "writes": 1,
+            "last_move": 10,
+            "maximum_tracking_counts": 2.0000000000000657,
+            "images": {
+              "outside": 26,
+              "both": 24,
+              "late": 45
+            },
+            "issues": {
+              "late": 45
+            },
+            "age_ms": [
+              49.650935,
+              55.23656019999999,
+              59.27144424,
+              60.643941999999996
+            ],
+            "first_change": null,
+            "retained": false
+          }
+        }
+      }
+    }
+  ],
+  "passed": true,
+  "cpu": 3.9817884290000007,
+  "pins": {
+    "artifacts/cl460_six_seconds/online-0.json.gz": "1d4f31bb408d24450fe1b60ef1f243d8bf40740b0479341c39231fb112ee5752",
+    "artifacts/cl460_six_seconds/online-1.json.gz": "5f779efba62133205aa3b01f4a4760e497375111a5e481591be17d425ce892b8",
+    "artifacts/cl491_encoder_start/results.json": "11ab34d9231b6df5771e6485a57b36be8af88c372d81a2e174c0a001a004e7d1",
+    "scripts/continual/image_queue_score.py": "7a1b80f2e6934487912cca781c8b48216d86d59f4b2ab9d713238fff93daeb95",
+    "scripts/continual/image_queue.py": "9dffc6202cd321a546c8178ac3fa17827c23c472b855e72eb309764a9cfef5f6",
+    "scripts/continual/encoder_start_score.py": "64f3760fd0f3bd02ead763858cf434560991ea3bcbce36f6723970ffc337923f",
+    "artifacts/cl492_image_queue/PROTOCOL.md": "d3eea3fe8e5d027932df3858f352be0b61c033187426a7bc6a00838771d6400e"
+  }
+}

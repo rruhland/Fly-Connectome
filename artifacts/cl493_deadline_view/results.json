@@ -1,0 +1,254 @@
+{
+  "rows": [
+    {
+      "online": {
+        "flights": 5,
+        "peak": 8.1,
+        "censored": false,
+        "ticks": 167,
+        "drift": 90.8,
+        "late": 167,
+        "first": 0,
+        "motor_p99": 8.302252880000001,
+        "loop_p99": 190.57345258000018,
+        "reason": "rim_or_underside",
+        "views": {
+          "pending": 1,
+          "outside": 55,
+          "both": 28
+        },
+        "first_changed": null,
+        "late_wrist": 45,
+        "would_expire": null
+      },
+      "frozen": {
+        "flights": 5,
+        "peak": 8.1,
+        "censored": false,
+        "ticks": 167,
+        "drift": 90.8,
+        "late": 167,
+        "first": 0,
+        "motor_p99": 0.6833214200000001,
+        "loop_p99": 137.32322550000006,
+        "reason": "rim_or_underside",
+        "views": {
+          "pending": 1,
+          "outside": 55,
+          "both": 28
+        },
+        "first_changed": null,
+        "late_wrist": 45,
+        "would_expire": null
+      },
+      "cold": {
+        "flights": 4,
+        "peak": 14.7,
+        "censored": false,
+        "ticks": 185,
+        "drift": 88.5,
+        "late": 185,
+        "first": 0,
+        "motor_p99": 1.0231739599999996,
+        "loop_p99": 109.34703215999998,
+        "reason": "rim_or_underside",
+        "views": {
+          "pending": 1,
+          "outside": 49,
+          "both": 43
+        },
+        "first_changed": 12,
+        "late_wrist": 47,
+        "would_expire": null
+      },
+      "aligned": {
+        "flights": 8,
+        "peak": 14.7,
+        "censored": false,
+        "ticks": 237,
+        "drift": 90.0,
+        "late": 237,
+        "first": 0,
+        "motor_p99": 1.4754652599999964,
+        "loop_p99": 164.80322539999972,
+        "reason": "drop",
+        "views": {
+          "pending": 1,
+          "outside": 18,
+          "both": 97,
+          "missing": 3
+        }
+      },
+      "assisted": {
+        "flights": 3,
+        "peak": 37.3,
+        "censored": false,
+        "ticks": 109,
+        "drift": 46.7,
+        "late": 109,
+        "first": 0,
+        "motor_p99": 1.4698856400000007,
+        "loop_p99": 190.55206912000008,
+        "reason": "drop",
+        "views": {
+          "pending": 1,
+          "outside": 11,
+          "both": 43
+        }
+      },
+      "hold": {
+        "flights": 3,
+        "peak": 0.9,
+        "censored": false,
+        "ticks": 96,
+        "drift": 85.9,
+        "late": 96,
+        "first": null,
+        "motor_p99": 0.06393733000000011,
+        "loop_p99": 160.23590399999998,
+        "reason": "drop",
+        "views": {
+          "pending": 1,
+          "outside": 12,
+          "both": 35
+        }
+      }
+    },
+    {
+      "online": {
+        "flights": 1,
+        "peak": 30.7,
+        "censored": false,
+        "ticks": 45,
+        "drift": 2.7,
+        "late": 45,
+        "first": 0,
+        "motor_p99": 5.3263733,
+        "loop_p99": 2568.2159274000096,
+        "reason": "drop",
+        "views": {
+          "pending": 1,
+          "outside": 17,
+          "both": 5
+        },
+        "first_changed": null,
+        "late_wrist": 11,
+        "would_expire": null
+      },
+      "frozen": {
+        "flights": 1,
+        "peak": 30.7,
+        "censored": false,
+        "ticks": 45,
+        "drift": 2.7,
+        "late": 45,
+        "first": 0,
+        "motor_p99": 5.784643860000001,
+        "loop_p99": 196.13722964000004,
+        "reason": "drop",
+        "views": {
+          "pending": 1,
+          "outside": 17,
+          "both": 5
+        },
+        "first_changed": 28,
+        "late_wrist": 11,
+        "would_expire": null
+      },
+      "cold": {
+        "flights": 1,
+        "peak": 29.2,
+        "censored": false,
+        "ticks": 45,
+        "drift": 2.7,
+        "late": 45,
+        "first": 0,
+        "motor_p99": 5.539422160000001,
+        "loop_p99": 159.08424376000008,
+        "reason": "drop",
+        "views": {
+          "pending": 1,
+          "outside": 16,
+          "both": 6
+        },
+        "first_changed": 12,
+        "late_wrist": 11,
+        "would_expire": null
+      },
+      "aligned": {
+        "flights": 3,
+        "peak": 13.9,
+        "censored": false,
+        "ticks": 192,
+        "drift": 84.0,
+        "late": 192,
+        "first": 0,
+        "motor_p99": 2.2592653999999976,
+        "loop_p99": 171.51932791000002,
+        "reason": "rim_or_underside",
+        "views": {
+          "pending": 1,
+          "outside": 7,
+          "both": 88
+        }
+      },
+      "assisted": {
+        "flights": 5,
+        "peak": 32.7,
+        "censored": false,
+        "ticks": 134,
+        "drift": 42.3,
+        "late": 134,
+        "first": 0,
+        "motor_p99": 1.7957676600000008,
+        "loop_p99": 195.2067159399997,
+        "reason": "drop",
+        "views": {
+          "pending": 1,
+          "outside": 18,
+          "both": 48
+        }
+      },
+      "hold": {
+        "flights": 3,
+        "peak": 1.3,
+        "censored": false,
+        "ticks": 88,
+        "drift": 77.6,
+        "late": 88,
+        "first": null,
+        "motor_p99": 0.4263737900000001,
+        "loop_p99": 124.14553283999989,
+        "reason": "drop",
+        "views": {
+          "pending": 1,
+          "outside": 13,
+          "both": 30
+        }
+      }
+    }
+  ],
+  "passed": false,
+  "transfer": false,
+  "adaptation": false,
+  "cpu": 56.376620988000006,
+  "pins": {
+    "artifacts/cl460_six_seconds/assisted-1.json.gz": "309a4cb644e8502cb0474f1fcc959da972c002d56ee5dc6ef89c4e9eb5787cb7",
+    "scripts/continual/shadow.py": "13fb88af9e02f447ab420d098011dab4db9d48699b9d818afc94362df29a6da4",
+    "artifacts/cl493_deadline_view/frozen-1.json.gz": "cedb96eb82f0a417a330e798feb56287a38db3111c8b65339a610860dc5c11d0",
+    "artifacts/cl460_six_seconds/online-1.json.gz": "5f779efba62133205aa3b01f4a4760e497375111a5e481591be17d425ce892b8",
+    "scripts/continual/transfer_audit.py": "4a1e146a134acff2063fd8cfb72f76c1e80e1ba58d308115034640dfa4e1fc3c",
+    "scripts/continual/deadline_view.py": "9ad45848af6a493fa9744a9fba4940609ac7d5cf531a3c191a4cfcf3c4952b00",
+    "scripts/continual/rehearsal_stop.py": "445b36e6bf177ba09b29f5cbc515839abe72921c4bc485d2a3612b75bc1367a3",
+    "artifacts/cl460_six_seconds/hold-0.json.gz": "b9069cb87fc84dfbcc6d6c153e70de496a0494ab8e8a83cb70c409c51572fbe5",
+    "artifacts/cl493_deadline_view/cold-1.json.gz": "cfc240be08a0a627e033fed2102652cc16f966ef75c7279e61a0d5125a577a42",
+    "artifacts/cl460_six_seconds/assisted-0.json.gz": "f61e9ea84cb5c6944fc935c56cb15b0e116d4651a2626ff5766e3628b9590139",
+    "artifacts/cl493_deadline_view/frozen-0.json.gz": "909c39fed331f2856ed87f1dde8d0647c143c402f557786ff847cf6a65b4c910",
+    "artifacts/cl460_six_seconds/hold-1.json.gz": "698ee04581f7ebe2d39373fed5908fc15d23e7a9688442b86c9225fb388287e9",
+    "scripts/continual/six_seconds_score.py": "3e1322955c84d2289d6d564a30d3af1b9bd8525a7efac0b8c753a086854fc11d",
+    "artifacts/cl460_six_seconds/online-0.json.gz": "1d4f31bb408d24450fe1b60ef1f243d8bf40740b0479341c39231fb112ee5752",
+    "artifacts/cl493_deadline_view/cold-0.json.gz": "5f5e67068fd903b001677d9ea29b2da309478e026403758c80580a2c1de82447",
+    "artifacts/cl493_deadline_view/online-0.json.gz": "3ab16bc1421c3b5bcf95bd0966a8586c2f7b0ecc3e475bf32efc29c91dd8039b",
+    "artifacts/cl493_deadline_view/online-1.json.gz": "225dfea7581e921620a306e1ba94bd77e4d08c89ae45fcff261eaa006d04dcf5"
+  }
+}

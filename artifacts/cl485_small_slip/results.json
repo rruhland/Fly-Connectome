@@ -1,0 +1,386 @@
+{
+  "rows": [
+    {
+      "angle": 5.672282171795151,
+      "survey": {
+        "last": 5.997129669752762,
+        "visual": 5.75,
+        "residual": 0.011084603550204053,
+        "pooled": 5.798052533306255,
+        "probability": 0.8780298251041275,
+        "image_sha256": "99ebe3de0c1ecec835c8833471ec8000d30906a27729b772b07b4b60b4d79ff6"
+      },
+      "errors": {
+        "pooled": 0.12577036151110477,
+        "last": 0.32484749795761125,
+        "visual": 0.0777178282048494
+      },
+      "conditional": {
+        "flights": 7,
+        "peak": 24.0,
+        "censored": false,
+        "ticks": 218,
+        "drift": 51.9,
+        "late": 218,
+        "first": 0,
+        "motor_p99": 1.2454686,
+        "loop_p99": 156.7247032599997,
+        "reason": "drop",
+        "first_changed": null
+      },
+      "carry": {
+        "flights": 7,
+        "peak": 24.2,
+        "censored": false,
+        "ticks": 239,
+        "drift": 82.0,
+        "late": 239,
+        "first": 0,
+        "motor_p99": 1.765338550000002,
+        "loop_p99": 219.06672060000008,
+        "reason": "rim_or_underside",
+        "first_changed": 22
+      },
+      "visual": {
+        "flights": 8,
+        "peak": 24.0,
+        "censored": false,
+        "ticks": 257,
+        "drift": 75.6,
+        "late": 257,
+        "first": 0,
+        "motor_p99": 2.8243518399999985,
+        "loop_p99": 308.90753595999996,
+        "reason": "rim_or_underside",
+        "first_changed": 22
+      },
+      "frozen": {
+        "flights": 6,
+        "peak": 24.0,
+        "censored": false,
+        "ticks": 197,
+        "drift": 90.6,
+        "late": 197,
+        "first": 0,
+        "motor_p99": 8.460778379999965,
+        "loop_p99": 253.05985379999981,
+        "reason": "rim_or_underside",
+        "first_changed": 56
+      },
+      "hold": {
+        "flights": 1,
+        "peak": 1.0,
+        "censored": false,
+        "ticks": 43,
+        "drift": 2.1,
+        "late": 43,
+        "first": null,
+        "motor_p99": 0.009920019999999998,
+        "loop_p99": 70.48538792,
+        "reason": "drop",
+        "first_changed": 0
+      }
+    },
+    {
+      "angle": 4.755549699585833,
+      "survey": {
+        "last": 5.997129669752762,
+        "visual": 4.75,
+        "residual": 0.009823847200818834,
+        "pooled": 4.948591288715187,
+        "probability": 0.7190621872401578,
+        "image_sha256": "43d5c763b6ca94226f2e53c7d6274180ae926b12dfb5ee42faa0d04ac5363621"
+      },
+      "errors": {
+        "pooled": 0.1930415891293542,
+        "last": 1.2415799701669288,
+        "visual": 0.005549699585833068
+      },
+      "conditional": {
+        "flights": 7,
+        "peak": 24.0,
+        "censored": false,
+        "ticks": 220,
+        "drift": 75.9,
+        "late": 220,
+        "first": 0,
+        "motor_p99": 2.63159962,
+        "loop_p99": 173.27781386,
+        "reason": "rim_or_underside",
+        "first_changed": null
+      },
+      "carry": {
+        "flights": 6,
+        "peak": 24.2,
+        "censored": false,
+        "ticks": 122,
+        "drift": 91.3,
+        "late": 122,
+        "first": 0,
+        "motor_p99": 44.12425139999986,
+        "loop_p99": 226.7208651799998,
+        "reason": "rim_or_underside",
+        "first_changed": 16
+      },
+      "visual": {
+        "flights": 3,
+        "peak": 24.0,
+        "censored": false,
+        "ticks": 215,
+        "drift": 78.3,
+        "late": 215,
+        "first": 0,
+        "motor_p99": 3.960080869999992,
+        "loop_p99": 199.89891919999985,
+        "reason": "rim_or_underside",
+        "first_changed": 14
+      },
+      "frozen": {
+        "flights": 9,
+        "peak": 25.1,
+        "censored": false,
+        "ticks": 230,
+        "drift": 104.0,
+        "late": 230,
+        "first": 0,
+        "motor_p99": 3.934833879999999,
+        "loop_p99": 265.79703049000017,
+        "reason": "rim_or_underside",
+        "first_changed": 36
+      },
+      "hold": {
+        "flights": 1,
+        "peak": 1.0,
+        "censored": false,
+        "ticks": 43,
+        "drift": 2.1,
+        "late": 43,
+        "first": null,
+        "motor_p99": 0.14760823999999986,
+        "loop_p99": 238.11176344,
+        "reason": "drop",
+        "first_changed": 0
+      }
+    },
+    {
+      "angle": -5.672282171795151,
+      "survey": {
+        "last": -6.054733374002028,
+        "visual": -6.0,
+        "residual": 0.013417292735663831,
+        "pooled": -6.010693883251498,
+        "probability": 0.8822691353862584,
+        "image_sha256": "a0339cbfe3eee7f650003561db5be4dc085e50e75f729917eae2849310f5f85b"
+      },
+      "errors": {
+        "pooled": 0.33841171145634696,
+        "last": 0.38245120220687756,
+        "visual": 0.3277178282048494
+      },
+      "conditional": {
+        "flights": 5,
+        "peak": 28.5,
+        "censored": false,
+        "ticks": 176,
+        "drift": 78.5,
+        "late": 176,
+        "first": 0,
+        "motor_p99": 2.3434137299999835,
+        "loop_p99": 153.04059,
+        "reason": "rim_or_underside",
+        "first_changed": null
+      },
+      "carry": {
+        "flights": 5,
+        "peak": 28.5,
+        "censored": false,
+        "ticks": 182,
+        "drift": 78.2,
+        "late": 182,
+        "first": 0,
+        "motor_p99": 2.2897911999999554,
+        "loop_p99": 208.2953824799999,
+        "reason": "drop",
+        "first_changed": 22
+      },
+      "visual": {
+        "flights": 4,
+        "peak": 28.5,
+        "censored": false,
+        "ticks": 154,
+        "drift": 78.5,
+        "late": 154,
+        "first": 0,
+        "motor_p99": 1.7339408799999976,
+        "loop_p99": 146.95944611999994,
+        "reason": "drop",
+        "first_changed": 24
+      },
+      "frozen": {
+        "flights": 7,
+        "peak": 28.5,
+        "censored": false,
+        "ticks": 262,
+        "drift": 79.1,
+        "late": 262,
+        "first": 0,
+        "motor_p99": 8.442890299999888,
+        "loop_p99": 305.5316241499997,
+        "reason": "rim_or_underside",
+        "first_changed": 32
+      },
+      "hold": {
+        "flights": 1,
+        "peak": 1.3,
+        "censored": false,
+        "ticks": 44,
+        "drift": 2.4,
+        "late": 44,
+        "first": null,
+        "motor_p99": 0.00827211,
+        "loop_p99": 166.84829388,
+        "reason": "drop",
+        "first_changed": 0
+      }
+    },
+    {
+      "angle": -4.755549699585833,
+      "survey": {
+        "last": -6.054733374002028,
+        "visual": -5.25,
+        "residual": 0.013946434074819884,
+        "pooled": -5.3974693281434405,
+        "probability": 0.8274991524037961,
+        "image_sha256": "760b97000a516de64d3bca60a6ff95a9a4619e196cd57f758a463108876a046d"
+      },
+      "errors": {
+        "pooled": 0.6419196285576074,
+        "last": 1.299183674416195,
+        "visual": 0.49445030041416693
+      },
+      "conditional": {
+        "flights": 5,
+        "peak": 28.5,
+        "censored": false,
+        "ticks": 193,
+        "drift": 87.0,
+        "late": 193,
+        "first": 0,
+        "motor_p99": 2.2271792799999877,
+        "loop_p99": 170.22176275999993,
+        "reason": "rim_or_underside",
+        "first_changed": null
+      },
+      "carry": {
+        "flights": 6,
+        "peak": 28.5,
+        "censored": false,
+        "ticks": 225,
+        "drift": 80.3,
+        "late": 225,
+        "first": 0,
+        "motor_p99": 1.921579959999999,
+        "loop_p99": 230.3536850399997,
+        "reason": "rim_or_underside",
+        "first_changed": 16
+      },
+      "visual": {
+        "flights": 4,
+        "peak": 31.1,
+        "censored": false,
+        "ticks": 249,
+        "drift": 87.5,
+        "late": 249,
+        "first": 0,
+        "motor_p99": 2.4928028800000006,
+        "loop_p99": 311.90046804000025,
+        "reason": "rim_or_underside",
+        "first_changed": 16
+      },
+      "frozen": {
+        "flights": 5,
+        "peak": 28.5,
+        "censored": false,
+        "ticks": 151,
+        "drift": 85.9,
+        "late": 151,
+        "first": 0,
+        "motor_p99": 3.29587,
+        "loop_p99": 162.1560165,
+        "reason": "rim_or_underside",
+        "first_changed": 36
+      },
+      "hold": {
+        "flights": 1,
+        "peak": 1.3,
+        "censored": false,
+        "ticks": 44,
+        "drift": 2.4,
+        "late": 44,
+        "first": null,
+        "motor_p99": 0.04275616999999997,
+        "loop_p99": 289.81172573000003,
+        "reason": "drop",
+        "first_changed": 0
+      }
+    }
+  ],
+  "gain": {
+    "carry": {
+      "gain": 0,
+      "without_best": -1,
+      "guarded": true
+    },
+    "visual": {
+      "gain": 5,
+      "without_best": 1,
+      "guarded": true
+    },
+    "frozen": {
+      "gain": -3,
+      "without_best": -4,
+      "guarded": true
+    },
+    "hold": {
+      "gain": 20,
+      "without_best": 14,
+      "guarded": true
+    }
+  },
+  "absolute_error": {
+    "pooled": 1.2991432906544134,
+    "last": 3.2480623447476127,
+    "visual": 0.9054356564096988
+  },
+  "passed": false,
+  "precise": false,
+  "cpu": 358.598056091,
+  "pins": {
+    "artifacts/cl485_small_slip/visual-3.json.gz": "de08dcb4d77cb5dbfe8ddcea35f9a89106f94f61613b4154e6d1b6b412928aa3",
+    "artifacts/cl485_small_slip/hold-3.json.gz": "6a7081ed050740247e8b63a499869894e35d1dd41c6100174d1a892cd6bc5a94",
+    "artifacts/cl485_small_slip/hold-0.json.gz": "9a03b9187550680c4ba028a8de462fdced62d0afb8565b800cc0c57a557654ad",
+    "artifacts/cl370_single_lesson/live-1.json.gz": "fb39b3b8436fd36d5ec669b2a2f4815e4845cc5733d1fed8faa154ba3c97e6dc",
+    "artifacts/cl485_small_slip/hold-1.json.gz": "7de3f37ea7cb36bfa563c4ef519526d2547ad6af188aeeae766b2cefc6968e9e",
+    "scripts/continual/transfer_audit.py": "4a1e146a134acff2063fd8cfb72f76c1e80e1ba58d308115034640dfa4e1fc3c",
+    "artifacts/cl485_small_slip/carry-3.json.gz": "bf0c1c988330c602d3f5aa07058be40af497c546cfcbad09028bdb78d674c2c3",
+    "artifacts/cl485_small_slip/conditional-2.json.gz": "415370e561a4edbb309661624dc50ccd53ea4c08ccec61b2a2733f399ba39142",
+    "scripts/continual/small_slip_score.py": "3e25196d1443eb14def34574161d6e9b1a6685dfa21a77189f35368f77f435aa",
+    "artifacts/cl485_small_slip/frozen-0.json.gz": "c0ebf18663b970f854610f7950671e9ecb5f5741bf9b927bc6f5c0bc848ec7a3",
+    "artifacts/cl485_small_slip/conditional-1.json.gz": "46cd461ad2d9961c3fcc593945a831e778f2f1a505f527729269147f8ec3efca",
+    "scripts/continual/six_seconds_score.py": "3e1322955c84d2289d6d564a30d3af1b9bd8525a7efac0b8c753a086854fc11d",
+    "artifacts/cl159_signed_gap/observations.npz": "2a24e28816108e27f83a96a9ae45d8942ff3c396ea49fe7c8b8dc8726b234834",
+    "artifacts/cl485_small_slip/frozen-3.json.gz": "34535f1f382579d8d97cf81e2d8cbea2c5c5e4a8eb5d12e958e37a69dc022af8",
+    "artifacts/cl485_small_slip/conditional-0.json.gz": "5e67b83121cd5d58506e43959d2aa0e81b04e26bc2fea3f9fe4f5395b2f286c2",
+    "artifacts/cl485_small_slip/hold-2.json.gz": "91cb5150f2f66b1a71cf4d969590d0ed8c15bdb2d02cc01866eb5e9e27d3bbe2",
+    "artifacts/cl370_single_lesson/live-2.json.gz": "a989b2586d836114257894812733c2d8d74b5fa093133e7243608f0297c8ac77",
+    "artifacts/cl485_small_slip/visual-1.json.gz": "471bd6a913dd56d3dd59d64ff7fac8f7f214c0c2f8e553af7a041324ec696b80",
+    "artifacts/cl485_small_slip/carry-0.json.gz": "24707ad2945ed34c2e14090d319d3e7d05cbe53bab17f9ebbfef46d22a1d1bc9",
+    "artifacts/cl485_small_slip/carry-1.json.gz": "8a17d4f24d7808b87e541bac3f7e0e1c3d7211f4f1a2e8b01764f50a2d725471",
+    "artifacts/cl485_small_slip/frozen-1.json.gz": "6b15c75dff856a580b4fb74e88bff4acafca8e9195fea506db99dddd23685645",
+    "artifacts/cl485_small_slip/carry-2.json.gz": "6256b42657cdcadfb2ed3c9f0c4e37226e5351dcc36f6d9d7c541152bef2eb89",
+    "artifacts/cl485_small_slip/conditional-3.json.gz": "1eeed725c616bd04190402568789d5a706b9faaa5ca873139a936930ec904710",
+    "artifacts/cl485_small_slip/visual-2.json.gz": "4cf67a70898e70f3182b9074b8ba71aeb0026e7809487e470112c87b6b224cdf",
+    "artifacts/cl485_small_slip/frozen-2.json.gz": "39d36782349b2c4c41a8837a6870d6e5ae6519a7408937a4f5be8c8c81de0f29",
+    "artifacts/cl485_small_slip/visual-0.json.gz": "96d6302d33e08f92bf2895362307e2742672860f93d8a27af5d5affee10af21e"
+  }
+}

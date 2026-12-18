@@ -1,0 +1,229 @@
+{
+  "scores": [
+    {
+      "ideal": {
+        "ticks": 237,
+        "images": {
+          "outside": 18,
+          "both": 97,
+          "missing": 3
+        },
+        "rejected": {
+          "missing": 2,
+          "outside_record": 1
+        },
+        "packets": 114,
+        "movement": 65,
+        "unsupported": 0,
+        "motor_ms": [
+          0.316645,
+          0.896091799999999,
+          1.2417486799999986,
+          24.669000999999998
+        ],
+        "late_motor": 1,
+        "changed": 0,
+        "first_change": null
+      },
+      "measured": {
+        "ticks": 237,
+        "images": {
+          "outside": 30,
+          "both": 66,
+          "late": 19,
+          "backlog": 1,
+          "missing": 2
+        },
+        "rejected": {
+          "late": 18,
+          "backlog": 1,
+          "missing": 2,
+          "outside_record": 1
+        },
+        "packets": 79,
+        "movement": 39,
+        "unsupported": 7,
+        "motor_ms": [
+          0.189519,
+          0.6750597999999998,
+          0.9420827199999996,
+          1.9653019999999999
+        ],
+        "late_motor": 0,
+        "changed": 64,
+        "first_change": 10
+      },
+      "stress": {
+        "ticks": 237,
+        "images": {
+          "outside": 35,
+          "both": 35,
+          "late": 20,
+          "backlog": 9,
+          "missing": 3
+        },
+        "rejected": {
+          "late": 20,
+          "backlog": 9,
+          "missing": 2,
+          "outside_record": 1
+        },
+        "packets": 45,
+        "movement": 25,
+        "unsupported": 15,
+        "motor_ms": [
+          0.17241499999999998,
+          0.6168623999999999,
+          0.9949600399999979,
+          20.463091
+        ],
+        "late_motor": 1,
+        "changed": 63,
+        "first_change": 12
+      },
+      "blackout": {
+        "ticks": 237,
+        "images": {
+          "outside": 2,
+          "both": 4
+        },
+        "rejected": {},
+        "packets": 5,
+        "movement": 5,
+        "unsupported": 1,
+        "motor_ms": [
+          0.17604799999999998,
+          0.5327547999999996,
+          1.261133319999995,
+          24.477003
+        ],
+        "late_motor": 1,
+        "changed": 61,
+        "first_change": 16,
+        "after_100ms": 0
+      }
+    },
+    {
+      "ideal": {
+        "ticks": 192,
+        "images": {
+          "outside": 7,
+          "both": 88
+        },
+        "rejected": {},
+        "packets": 94,
+        "movement": 28,
+        "unsupported": 0,
+        "motor_ms": [
+          0.2485925,
+          0.5985199999999999,
+          0.7501506900000001,
+          0.913079
+        ],
+        "late_motor": 0,
+        "changed": 0,
+        "first_change": null
+      },
+      "measured": {
+        "ticks": 192,
+        "images": {
+          "outside": 22,
+          "both": 57,
+          "late": 16
+        },
+        "rejected": {
+          "late": 16
+        },
+        "packets": 63,
+        "movement": 17,
+        "unsupported": 5,
+        "motor_ms": [
+          0.211839,
+          0.7037283499999997,
+          1.0570095099999999,
+          2.178664
+        ],
+        "late_motor": 0,
+        "changed": 28,
+        "first_change": 10
+      },
+      "stress": {
+        "ticks": 192,
+        "images": {
+          "outside": 20,
+          "both": 30,
+          "late": 24,
+          "backlog": 8
+        },
+        "rejected": {
+          "late": 24,
+          "backlog": 8
+        },
+        "packets": 33,
+        "movement": 13,
+        "unsupported": 7,
+        "motor_ms": [
+          0.164397,
+          0.45644614999999983,
+          0.76158819,
+          0.8897959999999999
+        ],
+        "late_motor": 0,
+        "changed": 25,
+        "first_change": 16
+      },
+      "blackout": {
+        "ticks": 192,
+        "images": {
+          "outside": 1,
+          "both": 5
+        },
+        "rejected": {},
+        "packets": 5,
+        "movement": 6,
+        "unsupported": 2,
+        "motor_ms": [
+          0.164646,
+          0.46240634999999985,
+          1.1866028600000005,
+          2.513772
+        ],
+        "late_motor": 0,
+        "changed": 24,
+        "first_change": 16,
+        "after_100ms": 1
+      }
+    }
+  ],
+  "matched": true,
+  "stopped": false,
+  "cpu": 7.4934814229999995,
+  "pins": {
+    "scripts/continual/snapshot_replay.py": "401706a3daff3723ec8c5d24334bce31e44ac7eebd4a1b8b4b056f46848a8054",
+    "artifacts/cl448_table_snapshot/checkpoint.json": "4c42642793c26c2b42848ef0b9e11e265107cc012ecc8c06adf1869414dceb50",
+    "artifacts/cl448_table_snapshot/table.npz": "e1347e6d3b892251f5cd086d9e00e5a34d3a42e52677fea51ee6ca2cd537e91c",
+    "scripts/continual/fast_white.cpp": "2edc03cc708d9e20fd76abb72bb2dbea65a167b8d5c5adfc1dd85c2afce07c6d",
+    "scripts/continual/pulse_feedback.py": "45ca06b4b0abd20732ef241b6f7b592f76fa5dc71d7f551770a3a711537be209",
+    "scripts/continual/achieved_motion.py": "37a9199a5c64c9f4f3cff96fedbc2578623c0a3c9e24e9117fc238755d89c661",
+    "scripts/continual/ball_effect.py": "6f9b1a9423a6aa686ead036a781aa7261f51bf6597ab8118f85882611c4526d9",
+    "scripts/continual/shadow.py": "13fb88af9e02f447ab420d098011dab4db9d48699b9d818afc94362df29a6da4",
+    "scripts/experimental/tt1050_wrist.py": "e7acc7380a9cc885484da3b991d3723624d91bf4f4146777c3ae56e6d78bd131",
+    "scripts/continual/transfer_audit.py": "4a1e146a134acff2063fd8cfb72f76c1e80e1ba58d308115034640dfa4e1fc3c",
+    "scripts/continual/async_views.py": "3960d4ee34bf5733419a020268e02a781b7106ab98dac10ca6a793ab51ededc1",
+    "scripts/continual/drive_observer.py": "b3d044dbe3d115071cc80d10ed33ace8044d62fb909a5fe0cd8a016dc06635de",
+    "scripts/continual/shadow_score.py": "c992a61a3f9fc42eca4971c6e75d1f2b8998f631857d9bfb55ffe6753a2e1ec6",
+    "scripts/continual/drop_bus.py": "98fa5d10cdde6a2b796d356e892cf04c7f68db68560c7cd4ce6054fee0637fb1",
+    "scripts/continual/staggered_capture.py": "01dc6bd0c92a1116087cd79de27263646b9e460f949c51b1812328c12b85e543",
+    "scripts/continual/camera_replay.py": "5a55aa67b491a3c0baa0ae7af05ab3e3d20da4050ebbdf5544bbf416e944d93c",
+    "scripts/experimental/tt1061_wrist_bounce.py": "39a109c5c4df76d7eae13d1b41215f435c2fc752f3ea7eb417f9e177df356448",
+    "scripts/experimental/tt18_view.py": "de62bbfdf4f9b7642242d6a97a0ece982641b1ff282b3050844524e975da26c1",
+    "scripts/continual/issued_action.py": "00d36c9ef9e8573a0d27b7810a5585b617a3d38b24defd82649f2bd721c345df",
+    "scripts/continual/staggered_preflight.py": "144d939ab4e3e8d8dbba824472cb325855946accfac62995f9a214b040eede0b",
+    "artifacts/cl489_shadow/PROTOCOL.md": "be11e6119fb796ecde6421332d5b72bed43fa464bd530b29b1c5e3e9d2a5927e",
+    "artifacts/cl460_six_seconds/online-0.json.gz": "1d4f31bb408d24450fe1b60ef1f243d8bf40740b0479341c39231fb112ee5752",
+    "artifacts/cl460_six_seconds/online-1.json.gz": "5f779efba62133205aa3b01f4a4760e497375111a5e481591be17d425ce892b8",
+    "scripts/continual/reciprocal.py": "0bb444b83dcbba2c146a2656aec10f7b5625d75e4f38c2cad718eaf5779d40fa",
+    "scripts/continual/fast_white.py": "ab0ceddd7c97362d13e8d72075b3188ae6f869c1cd8d8129fa5e7645e3b3cf2e",
+    "scripts/experimental/tt1065_rotary_transfer.py": "38fee8e2ad7b633c39d5f30935a9d67efbf0dbd0b65382d6719730869c6a44b8"
+  }
+}
