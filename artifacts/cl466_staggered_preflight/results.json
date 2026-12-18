@@ -1,0 +1,188 @@
+{
+  "rows": [
+    [
+      {
+        "stress": false,
+        "available": {
+          "outside": 18,
+          "both": 97,
+          "missing": 3
+        },
+        "omitted": 0,
+        "early": {
+          "n": 5,
+          "mm": [
+            [
+              2.1120471381405985,
+              4.5964760984325554
+            ],
+            [
+              10.516010550257597,
+              5.2663560496603825
+            ]
+          ]
+        },
+        "all": {
+          "n": 97,
+          "mm": [
+            [
+              2.1120471381405985,
+              3.8524164189997325
+            ],
+            [
+              5.358697314820744,
+              6.6216391436887125
+            ]
+          ]
+        },
+        "ms": [
+          3.9997,
+          5.8351877499999985,
+          9.323870629999998,
+          11.611487
+        ]
+      },
+      {
+        "stress": true,
+        "available": {
+          "outside": 30,
+          "both": 55,
+          "late": 5,
+          "backlog": 9,
+          "missing": 3
+        },
+        "omitted": 16,
+        "early": {
+          "n": 4,
+          "mm": [
+            [
+              1.6807680169006556,
+              4.170911738973687
+            ],
+            [
+              3.1520018942530186,
+              5.282417837385729
+            ]
+          ]
+        },
+        "all": {
+          "n": 55,
+          "mm": [
+            [
+              2.1582105905079616,
+              3.826237219732248
+            ],
+            [
+              4.256772903952842,
+              6.493800760544039
+            ]
+          ]
+        },
+        "ms": [
+          3.8810949999999997,
+          5.947804799999997,
+          6.618435079999999,
+          6.662020999999999
+        ]
+      }
+    ],
+    [
+      {
+        "stress": false,
+        "available": {
+          "outside": 9,
+          "both": 84,
+          "late": 2
+        },
+        "omitted": 0,
+        "early": {
+          "n": 6,
+          "mm": [
+            [
+              1.7788713632369793,
+              7.047800435248693
+            ],
+            [
+              3.604642100675611,
+              39.53604402572749
+            ]
+          ]
+        },
+        "all": {
+          "n": 84,
+          "mm": [
+            [
+              0.2805307956571957,
+              3.4541628530295228
+            ],
+            [
+              2.4905686560270532,
+              21.52490275703522
+            ]
+          ]
+        },
+        "ms": [
+          4.090638,
+          6.670056399999993,
+          15.33575762,
+          15.917549
+        ]
+      },
+      {
+        "stress": true,
+        "available": {
+          "outside": 20,
+          "both": 50,
+          "late": 4,
+          "backlog": 8
+        },
+        "omitted": 13,
+        "early": {
+          "n": 5,
+          "mm": [
+            [
+              1.4980115652889296,
+              9.700710671318507
+            ],
+            [
+              2.154413259863674,
+              40.38228840031324
+            ]
+          ]
+        },
+        "all": {
+          "n": 50,
+          "mm": [
+            [
+              0.2856830831862026,
+              3.402317997380252
+            ],
+            [
+              2.4529784813106783,
+              29.845932909911998
+            ]
+          ]
+        },
+        "ms": [
+          3.968242,
+          5.389058599999999,
+          6.319412349999995,
+          7.114605
+        ]
+      }
+    ]
+  ],
+  "passed": true,
+  "pins": {
+    "artifacts/cl466_staggered_preflight/PROTOCOL.md": "a67f1f0fa8e8ef79316244b9ab7167a7399b4bc66225565868b2a683a6dde8c8",
+    "scripts/continual/staggered_score.py": "f9b55872802966259fdc4ec11d20239e026eb948c95394d35f9a9f03e50de574",
+    "scripts/continual/staggered_capture.py": "a5625c351b6c0c0cf2d46955ea1154fce5488784d64f753ca6fe97e21e2c46ad",
+    "scripts/continual/staggered_preflight.py": "144d939ab4e3e8d8dbba824472cb325855946accfac62995f9a214b040eede0b",
+    "scripts/continual/async_views.py": "3960d4ee34bf5733419a020268e02a781b7106ab98dac10ca6a793ab51ededc1",
+    "scripts/continual/camera_replay.py": "5a55aa67b491a3c0baa0ae7af05ab3e3d20da4050ebbdf5544bbf416e944d93c",
+    "scripts/continual/fast_white.py": "ab0ceddd7c97362d13e8d72075b3188ae6f869c1cd8d8129fa5e7645e3b3cf2e",
+    "scripts/continual/fast_white.cpp": "2edc03cc708d9e20fd76abb72bb2dbea65a167b8d5c5adfc1dd85c2afce07c6d",
+    "artifacts/cl460_six_seconds/online-0.json.gz": "1d4f31bb408d24450fe1b60ef1f243d8bf40740b0479341c39231fb112ee5752",
+    "artifacts/cl460_six_seconds/online-1.json.gz": "5f779efba62133205aa3b01f4a4760e497375111a5e481591be17d425ce892b8"
+  }
+}
