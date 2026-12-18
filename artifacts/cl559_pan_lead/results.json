@@ -1,0 +1,2290 @@
+{
+  "passed": false,
+  "cycles": 7603,
+  "ratio": -0.9194979236893063,
+  "roles": [
+    "rolling",
+    "coordinated",
+    "pan",
+    "delayed",
+    "reverse"
+  ],
+  "cpu": 277.80028665799995,
+  "triggered": 32,
+  "changes": {
+    "rolling": {
+      "saves": 1,
+      "displaced": 3,
+      "delta": -2,
+      "halves": [
+        -1,
+        -1
+      ],
+      "without_best": -3,
+      "openings": -1,
+      "stable": -5
+    },
+    "pan": {
+      "saves": 5,
+      "displaced": 1,
+      "delta": 4,
+      "halves": [
+        3,
+        1
+      ],
+      "without_best": 3,
+      "openings": 2,
+      "stable": 6
+    },
+    "delayed": {
+      "saves": 8,
+      "displaced": 1,
+      "delta": 7,
+      "halves": [
+        4,
+        3
+      ],
+      "without_best": 5,
+      "openings": -1,
+      "stable": 3
+    },
+    "reverse": {
+      "saves": 10,
+      "displaced": 2,
+      "delta": 8,
+      "halves": [
+        6,
+        2
+      ],
+      "without_best": 5,
+      "openings": 1,
+      "stable": 6
+    }
+  },
+  "totals": {
+    "legal": [
+      69,
+      67,
+      63,
+      60,
+      59
+    ],
+    "stable": [
+      64,
+      59,
+      53,
+      56,
+      53
+    ]
+  },
+  "fast": {
+    "hit": [
+      4,
+      4,
+      4,
+      4,
+      0
+    ],
+    "legal": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "stable": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "travel": 4,
+  "yaw": [
+    0.2930525647835238,
+    0.2328351740169914,
+    0.11221045739902236,
+    0.3497226410243579,
+    0.5145048543030553
+  ],
+  "rows": [
+    {
+      "id": 14892,
+      "leg": 0,
+      "game": 0,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 14892,
+      "leg": 1,
+      "game": 0,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 14892,
+      "leg": 2,
+      "game": 0,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 14892,
+      "leg": 3,
+      "game": 0,
+      "signal": -1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 14892,
+      "leg": 4,
+      "game": 0,
+      "signal": -1,
+      "hit": [
+        false,
+        true,
+        true,
+        true,
+        false
+      ],
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 9978,
+      "leg": 0,
+      "game": 4,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 9978,
+      "leg": 1,
+      "game": 4,
+      "signal": -1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legal": [
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "stable": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 9978,
+      "leg": 2,
+      "game": 4,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 9978,
+      "leg": 3,
+      "game": 4,
+      "signal": -1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "travel": [
+        -0.0,
+        0.1808982201791306,
+        0.18079955528726588,
+        -1.4951953453135047e-07,
+        -0.26403605219301374
+      ],
+      "error": [
+        0.33233090789891495,
+        0.2595159433772447,
+        0.151416379839167,
+        0.362773564635992,
+        0.5395476997198831
+      ],
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 4761,
+      "leg": 0,
+      "game": 8,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 4761,
+      "leg": 1,
+      "game": 8,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 4761,
+      "leg": 2,
+      "game": 8,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 4761,
+      "leg": 3,
+      "game": 8,
+      "signal": 1,
+      "hit": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 12352,
+      "leg": 0,
+      "game": 12,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 12352,
+      "leg": 1,
+      "game": 12,
+      "signal": -1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legal": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 12352,
+      "leg": 2,
+      "game": 12,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 12352,
+      "leg": 3,
+      "game": 12,
+      "signal": 0,
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 5586,
+      "leg": 0,
+      "game": 16,
+      "signal": 0,
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 11479,
+      "leg": 0,
+      "game": 20,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 11479,
+      "leg": 1,
+      "game": 20,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 11479,
+      "leg": 2,
+      "game": 20,
+      "signal": 0,
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 7250,
+      "leg": 0,
+      "game": 1,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 7250,
+      "leg": 1,
+      "game": 1,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 7250,
+      "leg": 2,
+      "game": 1,
+      "signal": -1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 7250,
+      "leg": 3,
+      "game": 1,
+      "signal": 0,
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 14177,
+      "leg": 0,
+      "game": 5,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 14177,
+      "leg": 1,
+      "game": 5,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 14177,
+      "leg": 2,
+      "game": 5,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 14177,
+      "leg": 3,
+      "game": 5,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 14177,
+      "leg": 4,
+      "game": 5,
+      "signal": 1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 10556,
+      "leg": 0,
+      "game": 9,
+      "signal": 0,
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 11008,
+      "leg": 0,
+      "game": 13,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 11008,
+      "leg": 1,
+      "game": 13,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 11008,
+      "leg": 2,
+      "game": 13,
+      "signal": 1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "travel": [
+        0.0,
+        0.1813898631612456,
+        0.18098063738556003,
+        0.0004262552528359054,
+        -0.26341893862910076
+      ],
+      "error": [
+        0.2537742216681327,
+        0.20235339173152056,
+        0.07300453495887771,
+        0.3017397172257965,
+        0.47500332092495157
+      ],
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 4732,
+      "leg": 0,
+      "game": 17,
+      "signal": 0,
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 8413,
+      "leg": 0,
+      "game": 21,
+      "signal": 1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "legal": [
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "stable": [
+        true,
+        true,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 8413,
+      "leg": 1,
+      "game": 21,
+      "signal": 0,
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 7223,
+      "leg": 0,
+      "game": 2,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 7223,
+      "leg": 1,
+      "game": 2,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 7223,
+      "leg": 2,
+      "game": 2,
+      "signal": -1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legal": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 7223,
+      "leg": 3,
+      "game": 2,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 7223,
+      "leg": 4,
+      "game": 2,
+      "signal": -1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legal": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 7223,
+      "leg": 5,
+      "game": 2,
+      "signal": 1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 8395,
+      "leg": 0,
+      "game": 6,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 8395,
+      "leg": 1,
+      "game": 6,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 8395,
+      "leg": 2,
+      "game": 6,
+      "signal": -1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "legal": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 8395,
+      "leg": 3,
+      "game": 6,
+      "signal": 1,
+      "hit": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 3489,
+      "leg": 0,
+      "game": 10,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 3489,
+      "leg": 1,
+      "game": 10,
+      "signal": 1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legal": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "stable": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "id": 3489,
+      "leg": 2,
+      "game": 10,
+      "signal": -1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legal": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 3489,
+      "leg": 3,
+      "game": 10,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 3489,
+      "leg": 4,
+      "game": 10,
+      "signal": -1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 3489,
+      "leg": 5,
+      "game": 10,
+      "signal": 1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legal": [
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "stable": [
+        true,
+        true,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 3489,
+      "leg": 6,
+      "game": 10,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 3489,
+      "leg": 7,
+      "game": 10,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 3489,
+      "leg": 8,
+      "game": 10,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 3489,
+      "leg": 9,
+      "game": 10,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 3489,
+      "leg": 10,
+      "game": 10,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 3489,
+      "leg": 11,
+      "game": 10,
+      "signal": -1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 3452,
+      "leg": 0,
+      "game": 14,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 3452,
+      "leg": 1,
+      "game": 14,
+      "signal": -1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "legal": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 7613,
+      "leg": 0,
+      "game": 18,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 7613,
+      "leg": 1,
+      "game": 18,
+      "signal": 1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legal": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "stable": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "id": 7613,
+      "leg": 2,
+      "game": 18,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 7613,
+      "leg": 3,
+      "game": 18,
+      "signal": -1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legal": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "id": 7613,
+      "leg": 4,
+      "game": 18,
+      "signal": 1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "legal": [
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 3081,
+      "leg": 0,
+      "game": 22,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 3081,
+      "leg": 1,
+      "game": 22,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 3081,
+      "leg": 2,
+      "game": 22,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 3081,
+      "leg": 3,
+      "game": 22,
+      "signal": 1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 3081,
+      "leg": 4,
+      "game": 22,
+      "signal": 1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "travel": [
+        0.0,
+        0.18144854984503922,
+        0.18095194797157976,
+        0.0008105537445175504,
+        -0.26322863386567047
+      ],
+      "error": [
+        0.20753041888338064,
+        0.20615440465673807,
+        0.026579915493617268,
+        0.33667171741272384,
+        0.4894620088862274
+      ],
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 6273,
+      "leg": 0,
+      "game": 3,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 6273,
+      "leg": 1,
+      "game": 3,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 6273,
+      "leg": 2,
+      "game": 3,
+      "signal": 0,
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 15085,
+      "leg": 0,
+      "game": 7,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 15085,
+      "leg": 1,
+      "game": 7,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 15085,
+      "leg": 2,
+      "game": 7,
+      "signal": 0,
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 11280,
+      "leg": 0,
+      "game": 11,
+      "signal": -1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legal": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "stable": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 11280,
+      "leg": 1,
+      "game": 11,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 11280,
+      "leg": 2,
+      "game": 11,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 11280,
+      "leg": 3,
+      "game": 11,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 11280,
+      "leg": 4,
+      "game": 11,
+      "signal": 0,
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 14600,
+      "leg": 0,
+      "game": 15,
+      "signal": 1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 14600,
+      "leg": 1,
+      "game": 15,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 14600,
+      "leg": 2,
+      "game": 15,
+      "signal": 0,
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 9131,
+      "leg": 0,
+      "game": 19,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 9131,
+      "leg": 1,
+      "game": 19,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 9131,
+      "leg": 2,
+      "game": 19,
+      "signal": 0,
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 9131,
+      "leg": 3,
+      "game": 19,
+      "signal": -1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "travel": [
+        -0.0,
+        0.1800449375908737,
+        0.180075533455054,
+        -1.0211943088256348e-05,
+        -0.26400535351879595
+      ],
+      "error": [
+        0.3644802987984872,
+        0.3179093238130899,
+        0.1848230628480314,
+        0.42112162094756034,
+        0.5987108870782998
+      ],
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": 4491,
+      "leg": 0,
+      "game": 23,
+      "signal": 1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legal": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "stable": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": 4491,
+      "leg": 1,
+      "game": 23,
+      "signal": -1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legal": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "stable": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "id": 4491,
+      "leg": 2,
+      "game": 23,
+      "signal": -1,
+      "hit": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legal": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "id": 4491,
+      "leg": 3,
+      "game": 23,
+      "signal": 0,
+      "legal": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "stable": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "pins": {
+    "scripts/continual/return_memory_score.py": "2151ff1b9731f832badaa57422a6aaf9919f2b8f30c2269aacf840dc39f4f9c5",
+    "scripts/continual/motion_attention_fit.py": "a5035d0cff7279e714e35ac77f75914f872a562a378d7ff6105f9766aedcf165",
+    "scripts/continual/local_effects.py": "e4571ddba70313620473076e1c6136be2abb0740a24a7ec7f9e912ca9768daef",
+    "artifacts/cl559_pan_lead/cuts-0.npz": "0eb8ce33adac5a4896e7accb21786a0620d49e6d14c953bcb1c9679b563c29f1",
+    "artifacts/cl559_pan_lead/cuts-2.npz": "38503fdebf1b68491acb93acca8cb7286a90643282e281488c0cc5c273c21547",
+    "artifacts/cl404_motion_attention/train-2.npz": "72b9b6570153cae7d8500340e5dc66a11fdfc36a5f4af129be9450e6802a1889",
+    "artifacts/cl559_pan_lead/case-1.json.gz": "12c92c3effe06e5a2a3115de4f5028717cf51eccb737094fef410573c27ab7f6",
+    "artifacts/cl404_motion_attention/train-2.json": "def0c43c6156958ee8b788c4ec4b5d1552489a457ad85fbc49dfc5b0adade245",
+    "artifacts/cl559_pan_lead/cuts-2.json": "68a3263e27e3d0cbf3a1575fc55bacb27d55a331820729cde690315e6b01aaf4",
+    "artifacts/cl559_pan_lead/cuts-3.npz": "7266d3c6f8ecce2e32f8f2fe07b6c9f2380d4f087fe1338f7d0f92eeb7b72b38",
+    "artifacts/cl486_live_revision/online/replay-0.json": "0dc11e5deee02ff7c7792c04413bd08a136ff33dd9186144411dc7623c440ebf",
+    "artifacts/cl559_pan_lead/case-2.json.gz": "3397dceb3784ded25ba6e648e3cb8980ea35b351604286accbd3c2becbf6560e",
+    "scripts/continual/pan_prefix.py": "a1930079181682245397d4ce5eae2f4e3c66e9035954b5e05208d04cb483b912",
+    "artifacts/cl404_motion_attention/train-0.npz": "152bbf8b3cef2ea019672b61b052e0c50b388eb9e187186a716476a408c82690",
+    "scripts/continual/motion_attention.py": "976d0e371bd9fa3d3a575086c183326b0eac4e974502469f1be530546e231236",
+    "scripts/continual/pan_lead_score.py": "1a4b817a46512f9425722f97b57ac54f5b018ef9d59f88b614007259003f1e39",
+    "artifacts/cl559_pan_lead/cuts-1.json": "721173aafd28ce6a71f6842680be80005764d79105fe760ec82764a2be03b7c3",
+    "artifacts/cl404_motion_attention/train-1.json": "052e3050e43005245b82564a72219d0fce474a14016348a5920f5aca718329ac",
+    "artifacts/cl544_feedback_forks/results.json": "d55b645d5966bf097a815a8d57a7476ad3948e6684ff7ffc405a0623fc58ba5a",
+    "scripts/continual/paired_policy_score.py": "7b414095f57b5383306373010729c83dadf1a819d2df6bee5aee37b9f6629a73",
+    "artifacts/cl404_motion_attention/train-3.npz": "e88b6a17b519f5cb9e426ef248b8404329f8ef07f6269adcbb5307ffb17732da",
+    "scripts/continual/rolling_cuts.py": "efb52ac695a0193de9bd4fd884e70c029b959be0068e228bd73d47bc11e58e1d",
+    "artifacts/cl486_live_revision/online/live-0.json.gz": "44d04cd767306627bdddd584390040b334fae52d6263507823a4cc14d4c29d29",
+    "scripts/continual/packet_revision.py": "833712a824b97526175b849c258336e50c6d383d49e581ff8d88e04d7267ed6d",
+    "scripts/continual/pan_lead.py": "85c1027631c5570cdb425b0def6b7d1a0fcde5ea0698a1f04a81d7e861db3f92",
+    "artifacts/cl559_pan_lead/cuts-0.json": "f6b7f42efd58ed973ea3560f15dbd2ad157d57bf8153a89ed1dabd531fca619b",
+    "scripts/continual/revisable.py": "59ecc7d67e2b8a5925cdcb36dbd767da4153a87c08f5d65db4855dfbf7977905",
+    "artifacts/cl559_pan_lead/case-0.json.gz": "e923045ec3123a0a557f85e40bd4ad1802bf65cc04425360137e81c029e0a755",
+    "artifacts/cl559_pan_lead/case-3.json.gz": "c110b01c314731f48c51d9afdc9be3e23ead51277c27b3e67c80d2ec26ad0134",
+    "artifacts/cl559_pan_lead/cuts-3.json": "f211561eed80b22bc1a3666c40c08028a369e8bd4d58af8ea6ef215b3f40adc8",
+    "scripts/continual/live_revision.py": "2e7d049357a3c5982ed6c29191c9c212b10ce18cdd86eb91268a8961ccdf090e",
+    "artifacts/cl404_motion_attention/train-0.json": "afbc3ea1f8fbeb1fe357dba6c39110428ccde87db08c61aec70ed78df41c6b94",
+    "artifacts/cl404_motion_attention/train-1.npz": "92abccfe6096f65d00f9628ae1d9aa35f8ae33250314da7689ef85b01c4ab3c3",
+    "artifacts/cl404_motion_attention/train-3.json": "e450cc55497c1e5bec658a24702d8f02a29c8eaa6bad8f77ef00c68abbc0ac6c",
+    "artifacts/cl559_pan_lead/cuts-1.npz": "351a75681cd75270cbf2cc74d703bb9e80052bb534769086cbf663887dc2c797"
+  }
+}

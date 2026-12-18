@@ -1,0 +1,1040 @@
+{
+  "rows": [
+    {
+      "normal": {
+        "stop": null,
+        "reason": null,
+        "moves": 67,
+        "first": 10,
+        "last": 192,
+        "slack_ns": 1666666,
+        "peak_ns": 3000000
+      },
+      "measured": {
+        "stop": null,
+        "reason": null,
+        "moves": 67,
+        "first": 10,
+        "last": 192,
+        "slack_ns": 3926141,
+        "peak_ns": 740526
+      },
+      "at_write": {
+        "stop": 2,
+        "reason": "deadline",
+        "moves": 0,
+        "first": null,
+        "last": null,
+        "slack_ns": -5000000,
+        "peak_ns": 3000000
+      },
+      "faults": [
+        {
+          "t": 10,
+          "mode": "bus",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -5333333,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 102,
+          "mode": "bus",
+          "stop": 102,
+          "reason": "deadline",
+          "moves": 33,
+          "first": 10,
+          "last": 100,
+          "slack_ns": -5333333,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 10,
+          "mode": "motor",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -7333333,
+          "peak_ns": 12000000
+        },
+        {
+          "t": 102,
+          "mode": "motor",
+          "stop": 102,
+          "reason": "deadline",
+          "moves": 33,
+          "first": 10,
+          "last": 100,
+          "slack_ns": -7333333,
+          "peak_ns": 12000000
+        }
+      ],
+      "repeats": [
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 67,
+          "first": 10,
+          "last": 192,
+          "slack_ns": 3926141,
+          "peak_ns": 740526
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 67,
+          "first": 10,
+          "last": 192,
+          "slack_ns": 4077002,
+          "peak_ns": 589665
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 67,
+          "first": 10,
+          "last": 192,
+          "slack_ns": 3773817,
+          "peak_ns": 892850
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 67,
+          "first": 10,
+          "last": 192,
+          "slack_ns": 4074467,
+          "peak_ns": 592200
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 67,
+          "first": 10,
+          "last": 192,
+          "slack_ns": 4211456,
+          "peak_ns": 455211
+        }
+      ],
+      "case": 0,
+      "role": "online",
+      "ticks": 194
+    },
+    {
+      "normal": {
+        "stop": null,
+        "reason": null,
+        "moves": 67,
+        "first": 10,
+        "last": 192,
+        "slack_ns": 1666666,
+        "peak_ns": 3000000
+      },
+      "measured": {
+        "stop": null,
+        "reason": null,
+        "moves": 67,
+        "first": 10,
+        "last": 192,
+        "slack_ns": 3849907,
+        "peak_ns": 816760
+      },
+      "at_write": {
+        "stop": 2,
+        "reason": "deadline",
+        "moves": 0,
+        "first": null,
+        "last": null,
+        "slack_ns": -5000000,
+        "peak_ns": 3000000
+      },
+      "faults": [
+        {
+          "t": 10,
+          "mode": "bus",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -5333333,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 102,
+          "mode": "bus",
+          "stop": 102,
+          "reason": "deadline",
+          "moves": 33,
+          "first": 10,
+          "last": 100,
+          "slack_ns": -5333333,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 10,
+          "mode": "motor",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -7333333,
+          "peak_ns": 12000000
+        },
+        {
+          "t": 102,
+          "mode": "motor",
+          "stop": 102,
+          "reason": "deadline",
+          "moves": 33,
+          "first": 10,
+          "last": 100,
+          "slack_ns": -7333333,
+          "peak_ns": 12000000
+        }
+      ],
+      "repeats": [
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 67,
+          "first": 10,
+          "last": 192,
+          "slack_ns": 3849907,
+          "peak_ns": 816760
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 67,
+          "first": 10,
+          "last": 192,
+          "slack_ns": 4161921,
+          "peak_ns": 504745
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 67,
+          "first": 10,
+          "last": 192,
+          "slack_ns": 4167291,
+          "peak_ns": 499376
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 67,
+          "first": 10,
+          "last": 192,
+          "slack_ns": 3984058,
+          "peak_ns": 682609
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 67,
+          "first": 10,
+          "last": 192,
+          "slack_ns": 3305632,
+          "peak_ns": 1361035
+        }
+      ],
+      "case": 0,
+      "role": "frozen",
+      "ticks": 194
+    },
+    {
+      "normal": {
+        "stop": null,
+        "reason": null,
+        "moves": 118,
+        "first": 10,
+        "last": 342,
+        "slack_ns": 1666666,
+        "peak_ns": 3000000
+      },
+      "measured": {
+        "stop": null,
+        "reason": null,
+        "moves": 118,
+        "first": 10,
+        "last": 342,
+        "slack_ns": 3373007,
+        "peak_ns": 1293660
+      },
+      "at_write": {
+        "stop": 2,
+        "reason": "deadline",
+        "moves": 0,
+        "first": null,
+        "last": null,
+        "slack_ns": -5000000,
+        "peak_ns": 3000000
+      },
+      "faults": [
+        {
+          "t": 10,
+          "mode": "bus",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -5333333,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 178,
+          "mode": "bus",
+          "stop": 178,
+          "reason": "deadline",
+          "moves": 59,
+          "first": 10,
+          "last": 176,
+          "slack_ns": -5333333,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 10,
+          "mode": "motor",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -7333333,
+          "peak_ns": 12000000
+        },
+        {
+          "t": 178,
+          "mode": "motor",
+          "stop": 178,
+          "reason": "deadline",
+          "moves": 59,
+          "first": 10,
+          "last": 176,
+          "slack_ns": -7333333,
+          "peak_ns": 12000000
+        }
+      ],
+      "repeats": [
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 118,
+          "first": 10,
+          "last": 342,
+          "slack_ns": 3373007,
+          "peak_ns": 1293660
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 118,
+          "first": 10,
+          "last": 342,
+          "slack_ns": 3960559,
+          "peak_ns": 706108
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 118,
+          "first": 10,
+          "last": 342,
+          "slack_ns": 3916199,
+          "peak_ns": 750468
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 118,
+          "first": 10,
+          "last": 342,
+          "slack_ns": 4018404,
+          "peak_ns": 648263
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 118,
+          "first": 10,
+          "last": 342,
+          "slack_ns": 3037088,
+          "peak_ns": 1629578
+        }
+      ],
+      "case": 1,
+      "role": "online",
+      "ticks": 343
+    },
+    {
+      "normal": {
+        "stop": null,
+        "reason": null,
+        "moves": 112,
+        "first": 10,
+        "last": 338,
+        "slack_ns": 1666666,
+        "peak_ns": 3000000
+      },
+      "measured": {
+        "stop": null,
+        "reason": null,
+        "moves": 112,
+        "first": 10,
+        "last": 338,
+        "slack_ns": 2680241,
+        "peak_ns": 1986425
+      },
+      "at_write": {
+        "stop": 2,
+        "reason": "deadline",
+        "moves": 0,
+        "first": null,
+        "last": null,
+        "slack_ns": -5000000,
+        "peak_ns": 3000000
+      },
+      "faults": [
+        {
+          "t": 10,
+          "mode": "bus",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -5333333,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 176,
+          "mode": "bus",
+          "stop": 176,
+          "reason": "deadline",
+          "moves": 56,
+          "first": 10,
+          "last": 174,
+          "slack_ns": -5333334,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 10,
+          "mode": "motor",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -7333333,
+          "peak_ns": 12000000
+        },
+        {
+          "t": 176,
+          "mode": "motor",
+          "stop": 176,
+          "reason": "deadline",
+          "moves": 56,
+          "first": 10,
+          "last": 174,
+          "slack_ns": -7333334,
+          "peak_ns": 12000000
+        }
+      ],
+      "repeats": [
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 112,
+          "first": 10,
+          "last": 338,
+          "slack_ns": 2680241,
+          "peak_ns": 1986425
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 112,
+          "first": 10,
+          "last": 338,
+          "slack_ns": 2847507,
+          "peak_ns": 1819160
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 112,
+          "first": 10,
+          "last": 338,
+          "slack_ns": 3845528,
+          "peak_ns": 821139
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 112,
+          "first": 10,
+          "last": 338,
+          "slack_ns": 4094364,
+          "peak_ns": 572303
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 112,
+          "first": 10,
+          "last": 338,
+          "slack_ns": 4144803,
+          "peak_ns": 521864
+        }
+      ],
+      "case": 1,
+      "role": "frozen",
+      "ticks": 340
+    },
+    {
+      "normal": {
+        "stop": null,
+        "reason": null,
+        "moves": 113,
+        "first": 10,
+        "last": 356,
+        "slack_ns": 1666666,
+        "peak_ns": 3000000
+      },
+      "measured": {
+        "stop": null,
+        "reason": null,
+        "moves": 113,
+        "first": 10,
+        "last": 356,
+        "slack_ns": 3928018,
+        "peak_ns": 738648
+      },
+      "at_write": {
+        "stop": 2,
+        "reason": "deadline",
+        "moves": 0,
+        "first": null,
+        "last": null,
+        "slack_ns": -5000000,
+        "peak_ns": 3000000
+      },
+      "faults": [
+        {
+          "t": 10,
+          "mode": "bus",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -5333333,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 168,
+          "mode": "bus",
+          "stop": 168,
+          "reason": "deadline",
+          "moves": 56,
+          "first": 10,
+          "last": 158,
+          "slack_ns": -5333333,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 10,
+          "mode": "motor",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -7333333,
+          "peak_ns": 12000000
+        },
+        {
+          "t": 168,
+          "mode": "motor",
+          "stop": 168,
+          "reason": "deadline",
+          "moves": 56,
+          "first": 10,
+          "last": 158,
+          "slack_ns": -7333333,
+          "peak_ns": 12000000
+        }
+      ],
+      "repeats": [
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 113,
+          "first": 10,
+          "last": 356,
+          "slack_ns": 3928018,
+          "peak_ns": 738648
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 113,
+          "first": 10,
+          "last": 356,
+          "slack_ns": 2585384,
+          "peak_ns": 2081282
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 113,
+          "first": 10,
+          "last": 356,
+          "slack_ns": 3652698,
+          "peak_ns": 1013969
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 113,
+          "first": 10,
+          "last": 356,
+          "slack_ns": 4020275,
+          "peak_ns": 646392
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 113,
+          "first": 10,
+          "last": 356,
+          "slack_ns": 4026805,
+          "peak_ns": 639862
+        }
+      ],
+      "case": 2,
+      "role": "online",
+      "ticks": 360
+    },
+    {
+      "normal": {
+        "stop": null,
+        "reason": null,
+        "moves": 112,
+        "first": 10,
+        "last": 358,
+        "slack_ns": 1666666,
+        "peak_ns": 3000000
+      },
+      "measured": {
+        "stop": null,
+        "reason": null,
+        "moves": 112,
+        "first": 10,
+        "last": 358,
+        "slack_ns": 3814530,
+        "peak_ns": 852137
+      },
+      "at_write": {
+        "stop": 2,
+        "reason": "deadline",
+        "moves": 0,
+        "first": null,
+        "last": null,
+        "slack_ns": -5000000,
+        "peak_ns": 3000000
+      },
+      "faults": [
+        {
+          "t": 10,
+          "mode": "bus",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -5333333,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 168,
+          "mode": "bus",
+          "stop": 168,
+          "reason": "deadline",
+          "moves": 56,
+          "first": 10,
+          "last": 158,
+          "slack_ns": -5333333,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 10,
+          "mode": "motor",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -7333333,
+          "peak_ns": 12000000
+        },
+        {
+          "t": 168,
+          "mode": "motor",
+          "stop": 168,
+          "reason": "deadline",
+          "moves": 56,
+          "first": 10,
+          "last": 158,
+          "slack_ns": -7333333,
+          "peak_ns": 12000000
+        }
+      ],
+      "repeats": [
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 112,
+          "first": 10,
+          "last": 358,
+          "slack_ns": 3814530,
+          "peak_ns": 852137
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 112,
+          "first": 10,
+          "last": 358,
+          "slack_ns": 3945095,
+          "peak_ns": 721571
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 112,
+          "first": 10,
+          "last": 358,
+          "slack_ns": 3310956,
+          "peak_ns": 1355710
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 112,
+          "first": 10,
+          "last": 358,
+          "slack_ns": 3961367,
+          "peak_ns": 705300
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 112,
+          "first": 10,
+          "last": 358,
+          "slack_ns": 4071089,
+          "peak_ns": 595577
+        }
+      ],
+      "case": 2,
+      "role": "frozen",
+      "ticks": 360
+    },
+    {
+      "normal": {
+        "stop": null,
+        "reason": null,
+        "moves": 94,
+        "first": 10,
+        "last": 294,
+        "slack_ns": 1666666,
+        "peak_ns": 3000000
+      },
+      "measured": {
+        "stop": null,
+        "reason": null,
+        "moves": 94,
+        "first": 10,
+        "last": 294,
+        "slack_ns": 3797915,
+        "peak_ns": 868752
+      },
+      "at_write": {
+        "stop": 2,
+        "reason": "deadline",
+        "moves": 0,
+        "first": null,
+        "last": null,
+        "slack_ns": -5000000,
+        "peak_ns": 3000000
+      },
+      "faults": [
+        {
+          "t": 10,
+          "mode": "bus",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -5333333,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 148,
+          "mode": "bus",
+          "stop": 148,
+          "reason": "deadline",
+          "moves": 47,
+          "first": 10,
+          "last": 146,
+          "slack_ns": -5333333,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 10,
+          "mode": "motor",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -7333333,
+          "peak_ns": 12000000
+        },
+        {
+          "t": 148,
+          "mode": "motor",
+          "stop": 148,
+          "reason": "deadline",
+          "moves": 47,
+          "first": 10,
+          "last": 146,
+          "slack_ns": -7333333,
+          "peak_ns": 12000000
+        }
+      ],
+      "repeats": [
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 94,
+          "first": 10,
+          "last": 294,
+          "slack_ns": 3797915,
+          "peak_ns": 868752
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 94,
+          "first": 10,
+          "last": 294,
+          "slack_ns": 3920487,
+          "peak_ns": 746180
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 94,
+          "first": 10,
+          "last": 294,
+          "slack_ns": 4061284,
+          "peak_ns": 605383
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 94,
+          "first": 10,
+          "last": 294,
+          "slack_ns": 2879526,
+          "peak_ns": 1787141
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 94,
+          "first": 10,
+          "last": 294,
+          "slack_ns": 3765103,
+          "peak_ns": 901563
+        }
+      ],
+      "case": 3,
+      "role": "online",
+      "ticks": 295
+    },
+    {
+      "normal": {
+        "stop": null,
+        "reason": null,
+        "moves": 116,
+        "first": 10,
+        "last": 350,
+        "slack_ns": 1666666,
+        "peak_ns": 3000000
+      },
+      "measured": {
+        "stop": null,
+        "reason": null,
+        "moves": 116,
+        "first": 10,
+        "last": 350,
+        "slack_ns": 3754224,
+        "peak_ns": 912443
+      },
+      "at_write": {
+        "stop": 2,
+        "reason": "deadline",
+        "moves": 0,
+        "first": null,
+        "last": null,
+        "slack_ns": -5000000,
+        "peak_ns": 3000000
+      },
+      "faults": [
+        {
+          "t": 10,
+          "mode": "bus",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -5333333,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 176,
+          "mode": "bus",
+          "stop": 176,
+          "reason": "deadline",
+          "moves": 58,
+          "first": 10,
+          "last": 174,
+          "slack_ns": -5333334,
+          "peak_ns": 3000000
+        },
+        {
+          "t": 10,
+          "mode": "motor",
+          "stop": 10,
+          "reason": "deadline",
+          "moves": 0,
+          "first": null,
+          "last": null,
+          "slack_ns": -7333333,
+          "peak_ns": 12000000
+        },
+        {
+          "t": 176,
+          "mode": "motor",
+          "stop": 176,
+          "reason": "deadline",
+          "moves": 58,
+          "first": 10,
+          "last": 174,
+          "slack_ns": -7333334,
+          "peak_ns": 12000000
+        }
+      ],
+      "repeats": [
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 116,
+          "first": 10,
+          "last": 350,
+          "slack_ns": 3754224,
+          "peak_ns": 912443
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 116,
+          "first": 10,
+          "last": 350,
+          "slack_ns": 3097377,
+          "peak_ns": 1569289
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 116,
+          "first": 10,
+          "last": 350,
+          "slack_ns": 3749506,
+          "peak_ns": 917161
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 116,
+          "first": 10,
+          "last": 350,
+          "slack_ns": 4008448,
+          "peak_ns": 658219
+        },
+        {
+          "stop": null,
+          "reason": null,
+          "moves": 116,
+          "first": 10,
+          "last": 350,
+          "slack_ns": 3707641,
+          "peak_ns": 959025
+        }
+      ],
+      "case": 3,
+      "role": "frozen",
+      "ticks": 360
+    }
+  ],
+  "cpu": 3.387446965,
+  "pins": {
+    "scripts/continual/compact_updates.py": "b69cf79e57926476b0b14a43bbe7055515ddb731b10581f4ccb67636afc7d9ec",
+    "scripts/continual/guarded_read.py": "6b7657542b1682036f16784d1a2b6bb3360166b8106e5033df703294ddfaede5",
+    "scripts/continual/mount_guard.py": "aa3b4e7c1d4588e27b71e3d3fc5ea519136220171f3494d6394acb098c3ea5aa",
+    "artifacts/cl166_impact_readout/observations.npz": "f2b98778cba6b35fec2a5d8cc7165015a9a7831008c72ad5d237f089ad00dce3",
+    "artifacts/cl560_body_retest/frozen-3.json.gz": "2d1cc6cc1e4db328ff01e04e63c193dc1595f04a8a26132a44fe85994b49369d",
+    "scripts/continual/six_seconds.py": "fd5a53932e6f5df4f657d598eac71a94f898871dcf2fa20d1aefad3e28995690",
+    "scripts/continual/table_reflex.py": "38c00977ab08e231b350992cf76037f45092d8de3f9e6ff0d01a4331ee99df69",
+    "scripts/continual/consumed_guard.py": "85bbba5e80bb973af0e80f6cd7fe68b22075ccde14d08acc3648d647ce71c709",
+    "scripts/continual/mount_guard_score.py": "e3ae54fbf00dd3c6b874c473971ec03f2807b8527286a86c3681774f254fb88f",
+    "artifacts/cl560_body_retest/frozen-2.json.gz": "49011e373a192c3fd11baacb16800d0e48fad5fa053fbfa50d285585061611fb",
+    "artifacts/cl560_body_retest/results.json": "fed48fa1f24aa624ca06b16d62bd99690dda2e610d583b6a0186c3596f8108e1",
+    "scripts/continual/surface_loss.py": "c38e668615851da7fdd7a951b0ffa483504b286bb6ea9217f8a2f886b0d85f52",
+    "scripts/continual/shadow.py": "13fb88af9e02f447ab420d098011dab4db9d48699b9d818afc94362df29a6da4",
+    "scripts/continual/body_retest.py": "52273d2500885634d204b78301a14a3fb21616fff648f9529c13af276489a2f1",
+    "scripts/continual/snapshot_replay.py": "401706a3daff3723ec8c5d24334bce31e44ac7eebd4a1b8b4b056f46848a8054",
+    "artifacts/cl560_body_retest/frozen-1.json.gz": "37efb37c56b7b33897a7666ab898174bb788981ea9d6e5bc39fcc88484d20f46",
+    "scripts/continual/encoder_start.py": "ec33a22de936f9590a3b32b83fb8db9da0f1ae738bb09c519ffde244971d7768",
+    "scripts/continual/deferred_read.py": "8eb9117b2f6fb9050eef0c3c70f38c0e85e4b6411eea1eef80dc20f12007e540",
+    "artifacts/cl562_mount_guard/PROTOCOL.md": "7b285450aa070c2bb7d0847996f3ab0be14f2b8525366453f8ff84ec970bb465",
+    "scripts/continual/transfer_audit.py": "4a1e146a134acff2063fd8cfb72f76c1e80e1ba58d308115034640dfa4e1fc3c",
+    "scripts/continual/write_guard_score.py": "0f0770e2663f10455ed2be5cc9cfa818a4e3ee003ca2695e93f7d9e34d8b3140",
+    "artifacts/cl560_body_retest/online-1.json.gz": "2e015f65459861d931e958fb50b8ebbec9f359066d815512b3daf44747a03362",
+    "scripts/continual/consumed_guard_score.py": "bde740a67195ea6aed2e33be3b67b8f57c22c0c358545edf00e99af1ff9cd7e7",
+    "artifacts/cl560_body_retest/online-0.json.gz": "f1b82719e06246217c0f7494f588aa75353f865a42f23c27604f91d179fa91ff",
+    "artifacts/cl549_impulse_pairs/results.json": "44baa6494f7ba30a76d6f7231fb8b9036a639a1dd459a3a901cdf83d187e56cc",
+    "scripts/continual/compact_guard.py": "5acbe7d880ee21122de9dc4dcbe85ffafffe8e1259616e2edb6e889adf54521f",
+    "scripts/continual/roll_prior.py": "2fc82db9e24ef37a9824889db41088d354bf8d24754f0127846e3037906d18ac",
+    "scripts/continual/guarded_exposure.py": "be7b9b90cfeece6ce65d0bbc6a756b15b32206a7a2f6cef056fe58b5114f2e86",
+    "scripts/continual/roll_memory.py": "9774f8017350b754550adaca11ced768a1a0bad822a4880b6d1db244ea7d4296",
+    "scripts/continual/image_queue.py": "9dffc6202cd321a546c8178ac3fa17827c23c472b855e72eb309764a9cfef5f6",
+    "artifacts/cl560_body_retest/frozen-0.json.gz": "3bfe45d612d7b2e1c06a97a141e8a629ffe0b479a0f50f7d6c5d26f0437c2e63",
+    "artifacts/cl560_body_retest/online-3.json.gz": "042230b6a3073b50ed329d3040c4af3c0d46c08b44f2778c0966703a9ff88f8e",
+    "artifacts/cl560_body_retest/online-2.json.gz": "17c810498ae75d95b42372ac0b815d1f39de4309148cb4b8ca8985c7ddda9dd3"
+  }
+}

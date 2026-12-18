@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · Which cause generalizes to the first drop?
+## Current checkpoint · December 18 · Which table memory makes the first drop work?
+
+[Crossed swaps](../../artifacts/cl558_roll_prior/README.md) · [Replication](../../artifacts/cl560_body_retest/README.md) · [Table retention](../../artifacts/cl561_pooled_return/README.md) · [Early travel](../../artifacts/cl559_pan_lead/README.md) · [Disconnected mount rehearsal](../../artifacts/cl562_mount_guard/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
+
+The practiced joint inverse transferred under both simple and learned object effects. Four new simulated releases in two pairs confirmed it with fixed survey, 52 flights vs 25 cold and 10 stationary. Frozen scored 55. The updating advantage of 58 vs 51 on the original four failed replication. First different commands vs frozen came after 1.67–2.07 seconds or never. One release still had no encoder separation from stationary before contact. Keep practicing joint control. No independent object effect or extra online gain established. No supplied outgoing velocity, landing or height. Still uses the initial posture, optical encounter forecast and a speed maintenance rule.
+
+The inverse retained 53 of 93 assisted table decisions after one drop vs 29 cold. Merging four separate drops retained 52. No live streak claim. CL559 four-tick lead bought .18 rad on all four fast wide failures, touched all, rescued none, net −2 over 93. Stop advancing pan. CL486 unchanged. Keep CL488 and CL523 for reporting. CL562 replays CL560 with an externally estimated roll in a separate, disconnected process. All 40 measured passes met simulated timing and all 32 injected stalls stopped. Loaded simulation motor p99 reached 23 ms. No actual camera or bus timing, clearance, hardware access or permission.
+
+**Next research.** Test whether short recent public motion predicts the next encoder error across novel actuator changes before any new inverse update alters a command. Compare to the prior and last residual. Require this signal to improve later real commands under matched controls before building an online mechanism around it. For table research change the impact response. Consider a training-only teacher with free contact depth and surface velocity at the off-center impact, checked on native short branches against fixed depth and rolling. Require stable rescues on hard returns before training a direct motor. Review related work and previous contact studies before choosing the family. Avoid more tuning of CL559 or binary local perturbations.
+
+## Previous checkpoint · December 18 · Which cause generalizes to the first drop?
 
 [Separate the causes](../../artifacts/cl554_cause_grid/README.md) · [Control the disturbance](../../artifacts/cl555_roll_memory/README.md) · [Shape confound](../../artifacts/cl556_plane_check/README.md) · [Stationary check](../../artifacts/cl557_grid_pose/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
 
