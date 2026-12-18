@@ -1,0 +1,5 @@
+# CL566 · Does the nominal contact fit extend beyond the four fast losses?
+
+CL565 joint three-height fitting failed its criterion. Stop that branch. Its single-height control solved all four cases, with the same finite disk and native perturbations. Test that control unchanged on the remaining 20 CL486 terminal failures, including all original complete misses. This is a coverage audit on other familiar decisions. No further fit to the results or learner training here. CL513 found seven three-height solutions on these twenty cases.
+
+Keep all 126 proposals per case and evaluate all heights. Only the nominal results update the next proposal. Select from movements passing all three heights by smallest worst predicted residual, as in CL565. Verify selection at ±.5 mm. Compare stable coverage, overlap, losses, and previously missed contacts. Require at least three net additional stable cases over CL513, at least nine of the 20 passing all five heights and an all-five solution to at least one complete miss for broad use. If coverage is confined to contacts report that restriction. Distinguish opportunities for a teacher from what a learner does live.
