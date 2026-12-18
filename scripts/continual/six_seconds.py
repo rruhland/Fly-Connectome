@@ -2,6 +2,7 @@
 from contextlib import ExitStack
 from dataclasses import asdict
 import os
+from types import SimpleNamespace
 from pathlib import Path
 import sys
 from time import process_time
@@ -58,7 +59,7 @@ def run(slot):
         for role in ROLES:
             cameras = vision.Cameras(a,'aligned')
             with patch.object(sim,'observe',cameras.observe):
-                d = sim.evaluate(a,b,guard,case,cameras.wrap(build(role,base,factor)),
+                d = sim.evaluate(a,b,guard,case,cameras.wrap(SimpleNamespace(step=build(role,base,factor))),
                                  build(role,base,factor),cap=sim.design.CAP)
             del d['pair_sha256']
             d.update(capture_sha256=cameras.hash.hexdigest(),captures=cameras.samples)
