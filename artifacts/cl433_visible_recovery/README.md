@@ -1,4 +1,4 @@
-# CL433 · Seeing the opponent earlier helped preserve four ordinary wins
+# CL433 · Acting earlier on the same forecast helped preserve four ordinary wins
 
 [Protocol](PROTOCOL.md) · [Native reissues](../../scripts/continual/visible_recovery_trials.py) · [Scorer](../../scripts/continual/visible_recovery_score.py) · [Results](results.json) · [Tests](../../tests/test_visible_recovery.py)
 
