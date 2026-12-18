@@ -90,3 +90,23 @@ def specificity(cells, ablation):
         result[factor] = dict(mean=sum(effects)/len(effects), decreases=sum(v<0 for v in effects),
                               increases=sum(v>0 for v in effects), n=len(effects))
     return result
+
+
+def learning_curve(scores):
+    """Separate first encounters, revisits and later practice in a continuous run."""
+    cases = switches(0)
+    if len(scores)!=len(cases):
+        raise ValueError('Incomplete switch stream')
+    roles = (*ROLES,'reset')
+    def compare(rows):
+        return dict(roles={k:summary([r[k] for r in rows]) for k in roles},
+                    contrasts={k:contrast(rows,'table',k) for k in roles[1:]})
+    stages = {}
+    seen = set()
+    for i in range(0,len(cases),3):
+        code = cases[i].code
+        stage = 'revisit' if code in seen else 'new'
+        seen.add(code)
+        stages.setdefault(stage,[]).append(scores[i:i+3])
+    return {name:[compare([b[i] for b in blocks]) for i in range(3)]
+            for name,blocks in stages.items()}

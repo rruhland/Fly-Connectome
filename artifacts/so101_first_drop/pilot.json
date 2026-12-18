@@ -1,0 +1,972 @@
+{
+  "check": {
+    "0000-0": {
+      "table": {
+        "peak_dps_50ms": [
+          0.2,
+          33.0,
+          68.0,
+          52.0,
+          13.8
+        ],
+        "flights": 18,
+        "at_cap": true,
+        "action_before_contact": true,
+        "first_action": 7,
+        "first_read": 3,
+        "views": {
+          "outside": 9,
+          "both": 171
+        },
+        "invalid": false,
+        "late_calls": 180,
+        "ticks": 360,
+        "policy_p99_ms": 1.12
+      },
+      "frozen": {
+        "peak_dps_50ms": [
+          0.3,
+          33.0,
+          68.0,
+          52.0,
+          13.8
+        ],
+        "flights": 19,
+        "at_cap": true,
+        "action_before_contact": true,
+        "first_action": 7,
+        "first_read": 3,
+        "views": {
+          "outside": 8,
+          "both": 172
+        },
+        "invalid": false,
+        "late_calls": 180,
+        "ticks": 360,
+        "policy_p99_ms": 0.802
+      },
+      "cold_motor": {
+        "peak_dps_50ms": [
+          0.6,
+          33.1,
+          56.7,
+          38.6,
+          17.4
+        ],
+        "flights": 8,
+        "at_cap": true,
+        "action_before_contact": true,
+        "first_action": 7,
+        "first_read": 3,
+        "views": {
+          "outside": 28,
+          "both": 152
+        },
+        "invalid": false,
+        "late_calls": 180,
+        "ticks": 360,
+        "policy_p99_ms": 1.024
+      },
+      "no_impact_prior": {
+        "peak_dps_50ms": [
+          0.2,
+          23.6,
+          40.9,
+          29.6,
+          13.8
+        ],
+        "flights": 17,
+        "at_cap": true,
+        "action_before_contact": true,
+        "first_action": 7,
+        "first_read": 3,
+        "views": {
+          "outside": 7,
+          "both": 173
+        },
+        "invalid": false,
+        "late_calls": 180,
+        "ticks": 360,
+        "policy_p99_ms": 1.099
+      },
+      "fixed": {
+        "peak_dps_50ms": [
+          0.3,
+          30.4,
+          58.0,
+          50.9,
+          23.6
+        ],
+        "flights": 17,
+        "at_cap": true,
+        "action_before_contact": true,
+        "first_action": 7,
+        "first_read": 3,
+        "views": {
+          "outside": 7,
+          "both": 173
+        },
+        "invalid": false,
+        "late_calls": 180,
+        "ticks": 360,
+        "policy_p99_ms": 0.5
+      },
+      "hold": {
+        "peak_dps_50ms": [
+          0.0,
+          0.8,
+          0.9,
+          0.5,
+          0.0
+        ],
+        "flights": 3,
+        "at_cap": false,
+        "action_before_contact": false,
+        "first_action": null,
+        "first_read": 3,
+        "views": {
+          "outside": 6,
+          "both": 42
+        },
+        "invalid": false,
+        "late_calls": 48,
+        "ticks": 96,
+        "policy_p99_ms": 0.009
+      }
+    },
+    "0000-1": {
+      "table": {
+        "peak_dps_50ms": [
+          0.3,
+          30.5,
+          57.0,
+          45.7,
+          22.3
+        ],
+        "flights": 19,
+        "at_cap": true,
+        "action_before_contact": true,
+        "first_action": 7,
+        "first_read": 3,
+        "views": {
+          "outside": 14,
+          "both": 166
+        },
+        "invalid": false,
+        "late_calls": 180,
+        "ticks": 360,
+        "policy_p99_ms": 1.706
+      },
+      "frozen": {
+        "peak_dps_50ms": [
+          0.3,
+          30.0,
+          56.9,
+          45.7,
+          22.3
+        ],
+        "flights": 18,
+        "at_cap": true,
+        "action_before_contact": true,
+        "first_action": 7,
+        "first_read": 3,
+        "views": {
+          "outside": 10,
+          "both": 170
+        },
+        "invalid": false,
+        "late_calls": 180,
+        "ticks": 360,
+        "policy_p99_ms": 0.842
+      },
+      "cold_motor": {
+        "peak_dps_50ms": [
+          0.3,
+          44.9,
+          48.0,
+          38.1,
+          24.0
+        ],
+        "flights": 7,
+        "at_cap": true,
+        "action_before_contact": true,
+        "first_action": 7,
+        "first_read": 3,
+        "views": {
+          "outside": 18,
+          "both": 162
+        },
+        "invalid": false,
+        "late_calls": 180,
+        "ticks": 360,
+        "policy_p99_ms": 1.074
+      },
+      "no_impact_prior": {
+        "peak_dps_50ms": [
+          0.2,
+          26.9,
+          43.1,
+          33.9,
+          22.3
+        ],
+        "flights": 17,
+        "at_cap": true,
+        "action_before_contact": true,
+        "first_action": 7,
+        "first_read": 3,
+        "views": {
+          "outside": 14,
+          "both": 166
+        },
+        "invalid": false,
+        "late_calls": 180,
+        "ticks": 360,
+        "policy_p99_ms": 0.873
+      },
+      "fixed": {
+        "peak_dps_50ms": [
+          0.5,
+          56.1,
+          105.7,
+          79.8,
+          37.6
+        ],
+        "flights": 17,
+        "at_cap": true,
+        "action_before_contact": true,
+        "first_action": 7,
+        "first_read": 3,
+        "views": {
+          "outside": 9,
+          "both": 171
+        },
+        "invalid": false,
+        "late_calls": 180,
+        "ticks": 360,
+        "policy_p99_ms": 0.627
+      },
+      "hold": {
+        "peak_dps_50ms": [
+          0.0,
+          0.8,
+          0.9,
+          0.5,
+          0.1
+        ],
+        "flights": 2,
+        "at_cap": false,
+        "action_before_contact": false,
+        "first_action": null,
+        "first_read": 3,
+        "views": {
+          "outside": 5,
+          "both": 26,
+          "missing": 2
+        },
+        "invalid": false,
+        "late_calls": 33,
+        "ticks": 66,
+        "policy_p99_ms": 0.005
+      }
+    },
+    "1111-0": {
+      "table": {
+        "peak_dps_50ms": [
+          0.3,
+          88.7,
+          90.6,
+          123.4,
+          17.4
+        ],
+        "flights": 7,
+        "at_cap": false,
+        "action_before_contact": true,
+        "first_action": 9,
+        "first_read": 5,
+        "views": {
+          "outside": 5,
+          "both": 81
+        },
+        "invalid": false,
+        "late_calls": 87,
+        "ticks": 172,
+        "policy_p99_ms": 0.899
+      },
+      "frozen": {
+        "peak_dps_50ms": [
+          0.3,
+          34.4,
+          54.7,
+          40.7,
+          17.4
+        ],
+        "flights": 20,
+        "at_cap": true,
+        "action_before_contact": true,
+        "first_action": 9,
+        "first_read": 5,
+        "views": {
+          "outside": 12,
+          "both": 168
+        },
+        "invalid": false,
+        "late_calls": 180,
+        "ticks": 360,
+        "policy_p99_ms": 0.786
+      },
+      "cold_motor": {
+        "peak_dps_50ms": [
+          0.2,
+          75.5,
+          102.8,
+          111.1,
+          14.0
+        ],
+        "flights": 3,
+        "at_cap": false,
+        "action_before_contact": true,
+        "first_action": 9,
+        "first_read": 5,
+        "views": {
+          "outside": 4,
+          "both": 50
+        },
+        "invalid": false,
+        "late_calls": 54,
+        "ticks": 107,
+        "policy_p99_ms": 0.61
+      },
+      "no_impact_prior": {
+        "peak_dps_50ms": [
+          0.4,
+          45.6,
+          52.1,
+          45.9,
+          17.4
+        ],
+        "flights": 18,
+        "at_cap": true,
+        "action_before_contact": true,
+        "first_action": 9,
+        "first_read": 5,
+        "views": {
+          "outside": 14,
+          "both": 166
+        },
+        "invalid": false,
+        "late_calls": 180,
+        "ticks": 360,
+        "policy_p99_ms": 1.084
+      },
+      "fixed": {
+        "peak_dps_50ms": [
+          0.3,
+          55.8,
+          99.2,
+          89.1,
+          28.3
+        ],
+        "flights": 18,
+        "at_cap": true,
+        "action_before_contact": true,
+        "first_action": 9,
+        "first_read": 5,
+        "views": {
+          "outside": 12,
+          "both": 168
+        },
+        "invalid": false,
+        "late_calls": 180,
+        "ticks": 360,
+        "policy_p99_ms": 0.594
+      },
+      "hold": {
+        "peak_dps_50ms": [
+          0.0,
+          1.4,
+          1.4,
+          0.8,
+          0.0
+        ],
+        "flights": 4,
+        "at_cap": false,
+        "action_before_contact": false,
+        "first_action": null,
+        "first_read": 5,
+        "views": {
+          "outside": 7,
+          "both": 39
+        },
+        "invalid": false,
+        "late_calls": 46,
+        "ticks": 91,
+        "policy_p99_ms": 0.004
+      }
+    },
+    "1111-1": {
+      "table": {
+        "peak_dps_50ms": [
+          0.4,
+          38.1,
+          44.1,
+          43.6,
+          26.1
+        ],
+        "flights": 20,
+        "at_cap": true,
+        "action_before_contact": true,
+        "first_action": 9,
+        "first_read": 5,
+        "views": {
+          "outside": 17,
+          "both": 163
+        },
+        "invalid": false,
+        "late_calls": 180,
+        "ticks": 360,
+        "policy_p99_ms": 1.187
+      },
+      "frozen": {
+        "peak_dps_50ms": [
+          0.4,
+          36.5,
+          46.7,
+          43.1,
+          26.1
+        ],
+        "flights": 20,
+        "at_cap": true,
+        "action_before_contact": true,
+        "first_action": 9,
+        "first_read": 5,
+        "views": {
+          "outside": 18,
+          "both": 162
+        },
+        "invalid": false,
+        "late_calls": 180,
+        "ticks": 360,
+        "policy_p99_ms": 0.772
+      },
+      "cold_motor": {
+        "peak_dps_50ms": [
+          0.5,
+          55.4,
+          77.5,
+          78.5,
+          24.0
+        ],
+        "flights": 4,
+        "at_cap": false,
+        "action_before_contact": true,
+        "first_action": 9,
+        "first_read": 5,
+        "views": {
+          "outside": 7,
+          "both": 63
+        },
+        "invalid": false,
+        "late_calls": 70,
+        "ticks": 140,
+        "policy_p99_ms": 0.924
+      },
+      "no_impact_prior": {
+        "peak_dps_50ms": [
+          0.4,
+          37.5,
+          48.6,
+          41.1,
+          26.1
+        ],
+        "flights": 19,
+        "at_cap": true,
+        "action_before_contact": true,
+        "first_action": 9,
+        "first_read": 5,
+        "views": {
+          "outside": 18,
+          "both": 162
+        },
+        "invalid": false,
+        "late_calls": 180,
+        "ticks": 360,
+        "policy_p99_ms": 2.703
+      },
+      "fixed": {
+        "peak_dps_50ms": [
+          0.5,
+          32.3,
+          46.7,
+          32.6,
+          37.3
+        ],
+        "flights": 18,
+        "at_cap": true,
+        "action_before_contact": true,
+        "first_action": 9,
+        "first_read": 5,
+        "views": {
+          "outside": 10,
+          "both": 170
+        },
+        "invalid": false,
+        "late_calls": 180,
+        "ticks": 360,
+        "policy_p99_ms": 2.274
+      },
+      "hold": {
+        "peak_dps_50ms": [
+          0.0,
+          1.4,
+          1.4,
+          0.8,
+          0.0
+        ],
+        "flights": 2,
+        "at_cap": false,
+        "action_before_contact": false,
+        "first_action": null,
+        "first_read": 5,
+        "views": {
+          "outside": 6,
+          "both": 24,
+          "missing": 3
+        },
+        "invalid": false,
+        "late_calls": 33,
+        "ticks": 65,
+        "policy_p99_ms": 0.041
+      }
+    }
+  },
+  "views": {
+    "high": {
+      "0000": {
+        "table": {
+          "peak_dps_50ms": [
+            0.1,
+            26.0,
+            55.2,
+            41.4,
+            3.6
+          ],
+          "flights": 8,
+          "at_cap": true,
+          "action_before_contact": true,
+          "first_action": 7,
+          "first_read": 3,
+          "views": {
+            "outside": 5,
+            "both": 85
+          },
+          "invalid": false,
+          "late_calls": 90,
+          "ticks": 180,
+          "policy_p99_ms": 1.027,
+          "hold": 3,
+          "pass": true
+        }
+      },
+      "1111": {
+        "table": {
+          "peak_dps_50ms": [
+            0.4,
+            24.8,
+            32.4,
+            27.7,
+            34.0
+          ],
+          "flights": 9,
+          "at_cap": true,
+          "action_before_contact": true,
+          "first_action": 9,
+          "first_read": 5,
+          "views": {
+            "outside": 8,
+            "both": 82
+          },
+          "invalid": false,
+          "late_calls": 90,
+          "ticks": 180,
+          "policy_p99_ms": 3.005,
+          "hold": 2,
+          "pass": true
+        }
+      }
+    },
+    "left": {
+      "0000": {
+        "table": {
+          "peak_dps_50ms": [
+            0.2,
+            26.6,
+            53.5,
+            40.2,
+            7.0
+          ],
+          "flights": 9,
+          "at_cap": true,
+          "action_before_contact": true,
+          "first_action": 7,
+          "first_read": 3,
+          "views": {
+            "outside": 6,
+            "both": 84
+          },
+          "invalid": false,
+          "late_calls": 90,
+          "ticks": 180,
+          "policy_p99_ms": 1.246,
+          "hold": 3,
+          "pass": true
+        },
+        "hold": {
+          "peak_dps_50ms": [
+            0.0,
+            0.8,
+            0.9,
+            0.5,
+            0.0
+          ],
+          "flights": 3,
+          "at_cap": false,
+          "action_before_contact": false,
+          "first_action": null,
+          "first_read": 3,
+          "views": {
+            "outside": 6,
+            "both": 42
+          },
+          "invalid": false,
+          "late_calls": 48,
+          "ticks": 96,
+          "policy_p99_ms": 0.007
+        }
+      },
+      "1111": {
+        "table": {
+          "peak_dps_50ms": [
+            1.0,
+            85.8,
+            166.6,
+            126.6,
+            79.0
+          ],
+          "flights": 9,
+          "at_cap": true,
+          "action_before_contact": true,
+          "first_action": 9,
+          "first_read": 5,
+          "views": {
+            "outside": 12,
+            "both": 78
+          },
+          "invalid": false,
+          "late_calls": 90,
+          "ticks": 180,
+          "policy_p99_ms": 1.794,
+          "hold": 2,
+          "pass": true
+        },
+        "hold": {
+          "peak_dps_50ms": [
+            0.0,
+            1.4,
+            1.4,
+            0.8,
+            0.1
+          ],
+          "flights": 2,
+          "at_cap": false,
+          "action_before_contact": false,
+          "first_action": null,
+          "first_read": 5,
+          "views": {
+            "outside": 15,
+            "both": 17,
+            "missing": 1
+          },
+          "invalid": false,
+          "late_calls": 33,
+          "ticks": 65,
+          "policy_p99_ms": 0.004
+        }
+      }
+    },
+    "outside": {
+      "0000": {
+        "table": {
+          "peak_dps_50ms": [
+            0.1,
+            25.3,
+            40.8,
+            33.5,
+            9.5
+          ],
+          "flights": 9,
+          "at_cap": true,
+          "action_before_contact": true,
+          "first_action": 7,
+          "first_read": 3,
+          "views": {
+            "outside": 90
+          },
+          "invalid": false,
+          "late_calls": 90,
+          "ticks": 180,
+          "policy_p99_ms": 5.924,
+          "hold": 3,
+          "pass": true
+        }
+      },
+      "1111": {
+        "table": {
+          "peak_dps_50ms": [
+            1.4,
+            83.1,
+            162.6,
+            127.4,
+            74.3
+          ],
+          "flights": 10,
+          "at_cap": true,
+          "action_before_contact": true,
+          "first_action": 9,
+          "first_read": 5,
+          "views": {
+            "outside": 90
+          },
+          "invalid": false,
+          "late_calls": 90,
+          "ticks": 180,
+          "policy_p99_ms": 1.429,
+          "hold": 2,
+          "pass": true
+        }
+      }
+    },
+    "right": {
+      "0000": {
+        "table": {
+          "peak_dps_50ms": [
+            1.7,
+            154.3,
+            196.1,
+            173.0,
+            140.4
+          ],
+          "flights": 6,
+          "at_cap": false,
+          "action_before_contact": true,
+          "first_action": 7,
+          "first_read": 3,
+          "views": {
+            "outside": 14,
+            "both": 67
+          },
+          "invalid": false,
+          "late_calls": 81,
+          "ticks": 162,
+          "policy_p99_ms": 1.273,
+          "hold": 3,
+          "pass": true
+        }
+      },
+      "1111": {
+        "table": {
+          "peak_dps_50ms": [
+            0.7,
+            50.8,
+            89.8,
+            78.9,
+            44.4
+          ],
+          "flights": 10,
+          "at_cap": true,
+          "action_before_contact": true,
+          "first_action": 9,
+          "first_read": 5,
+          "views": {
+            "outside": 14,
+            "both": 76
+          },
+          "invalid": false,
+          "late_calls": 90,
+          "ticks": 180,
+          "policy_p99_ms": 0.826,
+          "hold": 2,
+          "pass": true
+        }
+      }
+    },
+    "shifted": {
+      "0000": {
+        "table": {
+          "peak_dps_50ms": [
+            0.1,
+            24.6,
+            52.2,
+            39.0,
+            4.9
+          ],
+          "flights": 9,
+          "at_cap": true,
+          "action_before_contact": true,
+          "first_action": 7,
+          "first_read": 3,
+          "views": {
+            "both": 86,
+            "outside": 4
+          },
+          "invalid": false,
+          "late_calls": 90,
+          "ticks": 180,
+          "policy_p99_ms": 1.362,
+          "hold": 3,
+          "pass": true
+        }
+      },
+      "1111": {
+        "table": {
+          "peak_dps_50ms": [
+            0.4,
+            25.0,
+            78.0,
+            34.4,
+            34.0
+          ],
+          "flights": 9,
+          "at_cap": true,
+          "action_before_contact": true,
+          "first_action": 9,
+          "first_read": 5,
+          "views": {
+            "both": 80,
+            "outside": 10
+          },
+          "invalid": false,
+          "late_calls": 90,
+          "ticks": 180,
+          "policy_p99_ms": 2.784,
+          "hold": 2,
+          "pass": true
+        }
+      }
+    },
+    "slip": {
+      "0000": {
+        "table": {
+          "peak_dps_50ms": [
+            0.1,
+            25.3,
+            40.8,
+            33.5,
+            9.5
+          ],
+          "flights": 9,
+          "at_cap": true,
+          "action_before_contact": true,
+          "first_action": 7,
+          "first_read": 3,
+          "views": {
+            "outside": 90
+          },
+          "invalid": false,
+          "late_calls": 90,
+          "ticks": 180,
+          "policy_p99_ms": 1.01,
+          "hold": 3,
+          "pass": true
+        }
+      },
+      "1111": {
+        "table": {
+          "peak_dps_50ms": [
+            1.4,
+            83.1,
+            162.6,
+            127.4,
+            74.3
+          ],
+          "flights": 10,
+          "at_cap": true,
+          "action_before_contact": true,
+          "first_action": 9,
+          "first_read": 5,
+          "views": {
+            "outside": 89,
+            "both": 1
+          },
+          "invalid": false,
+          "late_calls": 91,
+          "ticks": 180,
+          "policy_p99_ms": 1.613,
+          "hold": 2,
+          "pass": true
+        }
+      }
+    },
+    "wrist": {
+      "0000": {
+        "table": {
+          "peak_dps_50ms": [
+            0.1,
+            22.1,
+            65.6,
+            34.7,
+            2.8
+          ],
+          "flights": 9,
+          "at_cap": true,
+          "action_before_contact": true,
+          "first_action": 11,
+          "first_read": 7,
+          "views": {
+            "missing": 4,
+            "wrist": 86
+          },
+          "invalid": false,
+          "late_calls": 90,
+          "ticks": 180,
+          "policy_p99_ms": 2.855,
+          "hold": 3,
+          "pass": true
+        }
+      },
+      "1111": {
+        "table": {
+          "peak_dps_50ms": [
+            1.2,
+            34.3,
+            82.6,
+            56.0,
+            39.0
+          ],
+          "flights": 2,
+          "at_cap": false,
+          "action_before_contact": false,
+          "first_action": 45,
+          "first_read": 15,
+          "views": {
+            "missing": 16,
+            "wrist": 17
+          },
+          "invalid": false,
+          "late_calls": 33,
+          "ticks": 65,
+          "policy_p99_ms": 1.204,
+          "hold": 2,
+          "pass": false
+        }
+      }
+    }
+  },
+  "passed": [
+    "high",
+    "left",
+    "outside",
+    "right",
+    "shifted",
+    "slip"
+  ]
+}

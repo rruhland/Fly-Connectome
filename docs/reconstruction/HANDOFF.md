@@ -1,5 +1,11 @@
 # M1B research handoff
 
+## First-drop benchmark check · 18 December 2026
+
+[Camera results and memory comparisons](../../artifacts/so101_first_drop/README.md) · [Physical readiness checklist](../../artifacts/so101_first_drop/REAL_TRIAL.md)
+
+Benchmark implementation and small simulation checks only. All four calibrated dual views beat a stationary paddle on two matched drops. A raised outside view required the lowest peak elbow speed across these cases. Under a slipped wrist camera almost every observation came from the outside camera alone. Wrist-only tied the passive control on the changed off-center case. Table experience beat cold joint memory on four component checks, while freezing beat continued updates on the changed centered drop. No broad transfer or hardware claim. The factorial and continuous test streams remain unrun. Persistent research remains paused.
+
 ## Research paused by request · 17 December 2026
 
 [Latest review and untested next direction](2026-12-17-open-architectures.md#research-review-after-cl431) · [Conditional anticipation in play](../../artifacts/cl431_phase_preview/README.md) · [Full trajectory anticipation](../../artifacts/cl430_anticipatory_path/README.md)

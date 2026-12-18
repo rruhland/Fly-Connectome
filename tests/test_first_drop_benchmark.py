@@ -52,3 +52,29 @@ def test_visual_crossing():
     assert sight is not None
     np.testing.assert_allclose(sight.center,[114,80],atol=1.)
     assert abs(sight.radius-20.)<1.
+
+
+def test_first_release_is_separate_from_recall_and_practice():
+    rows = [{k:dict(credited=i%3,invalid=False,censored=False,moved=True)
+             for k in (*b.ROLES,'reset')} for i in range(30)]
+    groups = b.learning_curve(rows)
+    assert [v['roles']['table']['total'] for v in groups['new']]==[0,8,16]
+    assert [v['roles']['table']['total'] for v in groups['revisit']]==[0,2,4]
+    with pytest.raises(ValueError):
+        b.learning_curve(rows[:-1])
+
+
+def test_checked_camera_cases():
+    import json
+    from pathlib import Path
+    from scripts.continual import drop_views
+    pilot = json.loads(Path('artifacts/so101_first_drop/pilot.json').read_text())
+    assert set(pilot['views'])==set(drop_views.RIGS)
+    for rig, pair in pilot['views'].items():
+        assert set(pair)=={'0000','1111'}
+        for code,case in pair.items():
+            v=case['table']
+            assert v['hold']==pilot['views']['left'][code]['hold']['flights']
+            assert v['pass']==(v['action_before_contact'] and v['flights']>=3
+                               and v['flights']>v['hold'] and not v['invalid'])
+        assert (rig in pilot['passed'])==all(row['table']['pass'] for row in pair.values())
