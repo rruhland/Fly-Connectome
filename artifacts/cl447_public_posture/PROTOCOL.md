@@ -1,0 +1,7 @@
+# CL447 · Are the three posture choices available from outgoing ball history?
+
+Cross-fit on the CL376 collection of 70 successful continuations and six rescued low failures. Leave the entire launch out across both players. The demonstrations and choice of templates are informed by these development cases. Every labelled trajectory is a success under at least one controller. Unsolved losses are missing from this classification experiment.
+
+At legal receipt use the latest public camera ball state. Predict the three bits of the later successful reference by weighted voting among eight nearby demonstrations. Until the first inward indication, update each tick using the latest available outgoing sample as well as the original one, and discard training examples whose first inward indication would have already arrived. No time-to-arrival, launch, panel or outcome features. Include fixed-at-receipt choices and a no-pixels comparison using the same elapsed window only. Report label agreement across the 76 including all 12 CL443 cases. Report allowance for error using resulting reference trajectories.
+
+Use a stricter physical proxy for the 12. Compare reference differences vs the successful CL443 preparation five ticks before intended contact. Require agreement within .05 radians on every joint on at least 3 of the 6 rescues and 4 of 6 ordinary wins to advance to native tests. This proxy cannot certify a legal return. After the first inward observation time calculations still use a privileged reference. Do not search thresholds on failure.
