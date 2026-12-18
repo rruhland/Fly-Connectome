@@ -1,0 +1,3 @@
+# CL520 · Optical slack before the write
+
+CL519 marked each CL516 packet ready exactly on its simulated actuator tick. At 30 Hz a gap of one additional period from the previous exposure reaches the 100 ms expiry limit before processing the next packet. Keep this stop. Compare the same eight CL516 traces at assumed readiness 60 ms after exposure, and an overload of 70 ms where the packet is dropped. Include CL517 fresh online traces. No rescheduling or extra observations. Verify the resulting command prefixes with quantized encoders and retain all early stops. Consider the replay suitable for further development if every available prefix agrees, writes occur on every nominal case and overload always stops before any motion. Report whether each full tape survived.
