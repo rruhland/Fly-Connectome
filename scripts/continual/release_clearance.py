@@ -67,7 +67,7 @@ def run():
                     path = scatter.ROOT/f'hold-{4*k+i}.json.gz'
                     paths.add(path)
                     saved = base._read(path)['record']['tape']['events']
-                    assert events==saved[:len(events)],(record,events,saved[:len(events)])
+                    assert json.loads(json.dumps(events))==saved[:len(events)],(record,events,saved[:len(events)])
     summary = []
     for k in range(2):
         for speed in (0,64):

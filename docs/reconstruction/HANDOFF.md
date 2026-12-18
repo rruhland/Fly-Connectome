@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · learned gravity survives the raw stereo check
+## Current checkpoint · December 18 · table body memory helped on new releases
+
+[Outward drift](../../artifacts/cl505_scatter/README.md) · [Handle clearance](../../artifacts/cl506_release_clearance/README.md) · [Posture pairs](../../artifacts/cl507_stance_pairs/README.md) · [Diagonal retest](../../artifacts/cl508_diagonal/README.md) · [Learning from terminal attempts](../../artifacts/cl509_body_lessons/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
+
+Keep CL494 with the CL448 table inverse for comparisons. Online 33 flights across eight outward releases vs 31 frozen, 23 cold, 11 stationary and 29 assisted. Diagonal retest 48 vs 44 frozen, 33 cold and 23 stationary. Every diagonal reached four or more. Prior motor experience helped vs cold in both settings on both screens. One start explains all of the diagonal advantage over frozen. Do not claim reliable continuing improvement. Cold retains the effect model. The controller still has a reciprocal response, level plane, starting configuration and assumed physics. CL509 instead trained body memory on matched CL486 recorded successes and mistakes. Only the win history beat cold in both settings, but it trailed CL448. Replicate on new releases with matched movement coverage. Do not exclude mistakes from the learner.
+
+All motors including stationary and explicitly assisted hit the handle on two outward starts. Map the real face and attachment before considering any powered test. Sampled simulated blade to gripper gap only about 2.54 mm. First camera-driven movement left 44–56 ms before impact. All full online loops missed the rendered simulation deadline. No physical verification or device permission. Keep calibration local.
+
+CL507 absolute trajectories from CL292 paired postures failed both ordinary and rare table cases. Keep CL486 rolling, verified median 3.5 and zero immediate failures on CL488. Prioritize table acquisition next. Test a teacher on the learner's own hard arrivals to establish whether a genuinely different feasible trajectory exists at that posture before trying more readouts. Use a new disjoint launch split, keep online learning and sensorimotor feedback distinct from assistance and verify behavior in live games. Preserve CL488.
+
+## Previous checkpoint · December 18 · learned gravity survives the raw stereo check
 
 [Fall estimation](../../artifacts/cl500_fall_memory/README.md) · [Clipped rates](../../artifacts/cl501_rate_overflow/README.md) · [Braking](../../artifacts/cl502_encoder_brake/README.md) · [Drag separation](../../artifacts/cl503_force_partition/README.md) · [Unfiltered audit](../../artifacts/cl504_unfiltered_field/README.md)
 
