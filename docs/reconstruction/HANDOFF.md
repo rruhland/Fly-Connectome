@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · Short retention and mixed evidence for combining skills
+## Current checkpoint · December 18 · Measured object response and a stale vision fix
+
+[Paired optical response](../../artifacts/cl549_impulse_pairs/README.md) · [Action conditioning](../../artifacts/cl550_effect_credit/README.md) · [Disconnected guard](../../artifacts/cl551_consumed_guard/README.md) · [Lateral bias](../../artifacts/cl552_drift_bias/README.md) · [Common changes](../../artifacts/cl553_shared_direction/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
+
+Keep CL486 and CL524. Use CL551 in place of CL534 for disconnected recordings. A queued future packet could mask a stale write at the 100 ms limit. The new guard rejects that case. Under measured computation two of four tapes missed deadlines. No hardware permission or readiness. Four CL552 simulation releases reached the time limit on the new controller. It learned a drift bias online after each estimated encounter. 60 flights vs 44 unchanged, 53 reversed and 14 stationary. It improved over unchanged on both rigs but lost on one against reversal. No promotion. Both shifted cases lacked two counts of encoder separation before initial contact. The experiments still assume a crossing clock and speed maintenance. No height or placement request.
+
+CL549 predicted changes in observed departure velocity across different launches given the achieved arm motion. .284 m/s vs .444 unchanged and .294 elastic. CL550 direct joint feedback conditioned on requested effects saved two and displaced two relative to feedback, 65 vs 69 rolling. CL553 tested a prerequisite for an update based on [i-Sim2Real](../../artifacts/cl550_effect_credit/NEXT.md). Same eight signed perturbations over 70 practice offers, positive but insufficient cross-panel agreement. Stop these update families. No new live median. Preserve CL488 and CL523.
+
+**Next research decision.** Test whether the CL552 bias is predictable from a public signal associated with a specific cause. Separate mount orientation, actuator lag and object friction in crossed conditions. Compare predictions of the next physical effect before correcting it. For table practice, most compared actions leave the binary outcome unchanged even when the ball response is measurable. A fresh controller should address action coverage on hard replies outside the local demonstrations. Test it early through the CL544 native callback with independent practice and a memory reset. Avoid new variants of CL540 conditioning or perturbations of the same assisted inverse without evidence of new coverage.
+
+## Previous checkpoint · December 18 · Short retention and mixed evidence for combining skills
 
 [Feedback branches](../../artifacts/cl544_feedback_forks/README.md) · [Relearn from play](../../artifacts/cl545_recent_table/README.md) · [Return to table](../../artifacts/cl546_return_memory/README.md) · [Binary reward](../../artifacts/cl547_paired_policy/README.md) · [Exchange memories](../../artifacts/cl548_component_exchange/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
 
