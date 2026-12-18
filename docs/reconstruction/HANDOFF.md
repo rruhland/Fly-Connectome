@@ -1,6 +1,17 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · active research
+## Current checkpoint · December 18 · direct reuse of a measured tool property
+
+[One contact](../../artifacts/cl454_one_contact/README.md) · [Changed drops](../../artifacts/cl455_contact_transfer/README.md) · [New angles](../../artifacts/cl456_amount/README.md) · [Game switch](../../artifacts/cl457_bounce_table/README.md) · [Position limits](../../artifacts/cl458_issued_action/README.md)
+
+The CL442 table motor still uses explicit reciprocity and a supplied starting posture. No desired height, lateral target, scripted stroke or new bounce training was added. CL451's separate centering prior failed its simple control. From a single visible change of arc, CL453 infers a signed apparent tool angle. It helped on four of six tilted drops immediately and all four changed drops against relearning. On four further mounts it beat using the sign alone. On the older assisted CL370 table motor the same scalar improved both rotated conditions but the sign alone did at least as well on legal counts. This is an explicitly designed one-dimensional lesson. The evaluator knew the mount persisted. Test whether the learner can decide when to trust it, especially with changing friction, spin, calibration or a replaced tool.
+
+[CL449](../../artifacts/cl449_async_views/README.md) supports aligning staggered sightings. [CL458](../../artifacts/cl458_issued_action/README.md) reduced simulated tracking peaks while preserving both aligned scores with an eight-count write limit. Keep the [physical checklist](../../artifacts/so101_first_drop/REAL_TRIAL.md) and prefer a static survey before a drop. No tested device bridge, hardware permission, real-time guarantee or safe physical limit. To recount CL449 and CL451 and CL454–458 use `python -m scripts.continual.transfer_audit`. The recorded private calibration hash is sufficient for recounts.
+
+[CL450](../../artifacts/cl450_deep_trigger/README.md) stopped delayed recovery selection. [CL452](../../artifacts/cl452_rally_distribution/README.md) found the rival has much less spin after the opening compared with public rally records. No qualifying table panel. The next trial tests whether changing an earlier stroke can prevent a later loss.
+
+
+## Earlier checkpoint · December 18 · active research
 
 [Reciprocal transfer](../../artifacts/cl442_reciprocal/README.md) · [Survey under slower feedback](../../artifacts/cl446_view_transfer/README.md) · [Table-only motor checkpoint](../../artifacts/cl448_table_snapshot/README.md) · [Bench preparation](../../artifacts/so101_first_drop/REAL_TRIAL.md)
 
