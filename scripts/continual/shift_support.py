@@ -60,7 +60,7 @@ def run(slot):
                 hit = np.vstack(hits)
                 assert (hit|~award).all()
                 print(uid,coverage(award),flush=True)
-                rows.append(dict(id=uid,award=award,hit=hit))
+                rows.append(dict(id=uid,award=award.tolist(),hit=hit.tolist()))
         assert not records
     finally:
         a.close()

@@ -1,0 +1,5 @@
+# CL514 · Does 1 mm stay small?
+
+Use all 93 CL510 ordinary decision states, including all 69 wins. Isolate the incoming flight with the prior TT2217 no-arm native model and the same fixed y = −1.53 m crossing. Predict on nominal and ±1 mm vertical shifts at the actual integration rate and one eighth the timestep, with the same contact parameters. No adjusted games or alternate physics scores. Check the nominal no-arm forecast against the true table separation when available.
+
+Report the maximum absolute change from nominal across both signs in mm, by prior win, CL513 common solution, and no full coverage. Report missing crossings. Call the 1 mm stability test sensitive to numerical integration if the median deviation for the uncovered group exceeds 10 mm and falls at least 75% at the finer rate. If so, separate nominal and robust outcomes, investigate joint feedback or earlier preparation on large measured post-bounce errors, and keep all native scoring. Do not change physics to improve the benchmark.
