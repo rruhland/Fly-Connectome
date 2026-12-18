@@ -1,0 +1,7 @@
+# CL498 · Extend optical revision to longer tracks
+
+Keep the validated short-history mechanism separate. Test only cues with at least five consecutive inward packets before or at the cue. On both CL467 historical streams in launch order, use the same CL496 common learning rule on five camera packets, every second tick from four before to four after the decision. Keep memory across all attempts and independent by policy and history. Only the last packet is corrected for action. Preserve all first four commands and the original CL463 directional decision. Use CL424 re-query with the ordinary velocity discrepancy weight.
+
+Compare original, unfiltered, constant half, CL405-warm online, frozen and cold and an independent simple consistency rule. The last applies the unfiltered revision only when the two successive depth velocity innovations after the cue agree in direction. Include positions and velocities exactly as in CL497. This is a native single-offer counterfactual screen. No effect on subsequent observations from the revised trajectories enters training.
+
+Require more legal and more stable (±1 mm) returns than original in both histories for any method to advance. Require remaining total improvement on both metrics over unfiltered, cold, frozen and half before attributing an online benefit to persistence. Require two distinct stable rescues since the two histories overlap. End the long-history re-query on failure. Reserve CL488 from tuning.
