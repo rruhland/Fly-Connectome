@@ -1,0 +1,5 @@
+# CL497 · Does the small cross-game prediction gain buy actual flights?
+
+CL496 improved one-exposure accuracy slightly and changed hypothetical writes. Keep the learned readout and input correction unchanged. Reissue its transformed observations in active play with CL494 deferral, 30 Hz images, an updating CL460 motor and no provided bounce target. Two previously seen simulated first drops, six seconds, independent physical verification. Separate memory for the optical prediction from inverse motor memory. Only the visual memory varies. Compare warm optical online vs frozen after table play, cold online, fixed half and archived raw CL494 on the same initial releases. No bounce data in the prior. Verify first different actions against matched prefixes.
+
+Keep warm transfer only with more total flights than raw, half and cold and no losses vs raw. Attribute a benefit of continued updates only for higher total and no loss on either release vs frozen. Do not select a role for each setup after the fact. No claims of qualification, novel dynamics, clearance or physical safety.
