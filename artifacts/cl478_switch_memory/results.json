@@ -1,0 +1,459 @@
+{
+  "panels": [
+    {
+      "all": {
+        "flights": 5,
+        "peak": 27.0,
+        "censored": true,
+        "ticks": 360,
+        "drift": 74.8,
+        "late": 360,
+        "first": 0,
+        "motor_p99": 0.9594786000000006,
+        "loop_p99": 114.82928341,
+        "reason": null,
+        "prefix": 360
+      },
+      "wins": {
+        "flights": 1,
+        "peak": 27.2,
+        "censored": false,
+        "ticks": 45,
+        "drift": 2.8,
+        "late": 45,
+        "first": 0,
+        "motor_p99": 2.491071900000001,
+        "loop_p99": 90.85100504,
+        "reason": "drop",
+        "prefix": 0
+      },
+      "last": {
+        "flights": 5,
+        "peak": 30.4,
+        "censored": false,
+        "ticks": 136,
+        "drift": 82.2,
+        "late": 136,
+        "first": 0,
+        "motor_p99": 3.2625129,
+        "loop_p99": 134.71068735000006,
+        "reason": "drop",
+        "prefix": 20
+      },
+      "median": {
+        "flights": 1,
+        "peak": 27.3,
+        "censored": false,
+        "ticks": 45,
+        "drift": 2.8,
+        "late": 45,
+        "first": 0,
+        "motor_p99": 3.3152019400000032,
+        "loop_p99": 86.51367008000003,
+        "reason": "drop",
+        "prefix": 0
+      },
+      "posture": {
+        "flights": 2,
+        "peak": 27.0,
+        "censored": false,
+        "ticks": 56,
+        "drift": 82.1,
+        "late": 56,
+        "first": 0,
+        "motor_p99": 1.3665042400000003,
+        "loop_p99": 138.43292705000033,
+        "reason": "rim_or_underside",
+        "prefix": 10
+      },
+      "none": {
+        "flights": 1,
+        "peak": 27.2,
+        "censored": false,
+        "ticks": 45,
+        "drift": 2.8,
+        "late": 45,
+        "first": 0,
+        "motor_p99": 3.915806220000003,
+        "loop_p99": 85.77044424000002,
+        "reason": "drop",
+        "prefix": 0
+      },
+      "success": {
+        "flights": 6,
+        "peak": 27.0,
+        "censored": false,
+        "ticks": 149,
+        "drift": 82.1,
+        "late": 149,
+        "first": 0,
+        "motor_p99": 4.185439000000011,
+        "loop_p99": 147.23996556000012,
+        "reason": "rim_or_underside",
+        "prefix": 24
+      }
+    },
+    {
+      "all": {
+        "flights": 5,
+        "peak": 27.1,
+        "censored": false,
+        "ticks": 209,
+        "drift": 50.6,
+        "late": 209,
+        "first": 0,
+        "motor_p99": 2.7006418399999954,
+        "loop_p99": 117.38456359999981,
+        "reason": "drop",
+        "prefix": 209
+      },
+      "wins": {
+        "flights": 1,
+        "peak": 27.3,
+        "censored": false,
+        "ticks": 46,
+        "drift": 3.2,
+        "late": 46,
+        "first": 0,
+        "motor_p99": 2.279740780000002,
+        "loop_p99": 151.12505959999976,
+        "reason": "drop",
+        "prefix": 0
+      },
+      "last": {
+        "flights": 6,
+        "peak": 27.1,
+        "censored": false,
+        "ticks": 203,
+        "drift": 86.6,
+        "late": 203,
+        "first": 0,
+        "motor_p99": 1.0850244299999996,
+        "loop_p99": 133.30841893999994,
+        "reason": "rim_or_underside",
+        "prefix": 28
+      },
+      "median": {
+        "flights": 1,
+        "peak": 27.2,
+        "censored": false,
+        "ticks": 46,
+        "drift": 3.2,
+        "late": 46,
+        "first": 0,
+        "motor_p99": 0.8805936200000001,
+        "loop_p99": 86.80734044999998,
+        "reason": "drop",
+        "prefix": 0
+      },
+      "posture": {
+        "flights": 2,
+        "peak": 26.8,
+        "censored": false,
+        "ticks": 57,
+        "drift": 99.3,
+        "late": 57,
+        "first": 0,
+        "motor_p99": 0.9005327999999996,
+        "loop_p99": 121.31832515999994,
+        "reason": "rim_or_underside",
+        "prefix": 10
+      },
+      "none": {
+        "flights": 1,
+        "peak": 27.2,
+        "censored": false,
+        "ticks": 46,
+        "drift": 3.0,
+        "late": 46,
+        "first": 0,
+        "motor_p99": 3.0649664600000017,
+        "loop_p99": 106.23342939999999,
+        "reason": "drop",
+        "prefix": 0
+      },
+      "success": {
+        "flights": 12,
+        "peak": 26.8,
+        "censored": false,
+        "ticks": 238,
+        "drift": 87.4,
+        "late": 238,
+        "first": 0,
+        "motor_p99": 5.726693759999991,
+        "loop_p99": 152.82639998999997,
+        "reason": "drop",
+        "prefix": 28
+      }
+    }
+  ],
+  "stream": [
+    {
+      "launch": 11405,
+      "paid": true,
+      "value": -0.020847193643938913,
+      "all": -0.020665562721581265,
+      "wins": -0.020665562721581265,
+      "last": -0.020847193643938913,
+      "median": -0.020847193643938913
+    },
+    {
+      "launch": 12247,
+      "paid": true,
+      "value": 0.14314188218174392,
+      "all": 0.06206205635515209,
+      "wins": 0.06206205635515209,
+      "last": 0.14314188218174392,
+      "median": 0.061147344268902504
+    },
+    {
+      "launch": 14212,
+      "paid": true,
+      "value": 0.055978421304818476,
+      "all": 0.05970123236750728,
+      "wins": 0.05970123236750728,
+      "last": 0.055978421304818476,
+      "median": 0.055978421304818476
+    },
+    {
+      "launch": 8606,
+      "paid": true,
+      "value": -0.1947045819453401,
+      "all": -0.0070433805505598504,
+      "wins": -0.0070433805505598504,
+      "last": -0.1947045819453401,
+      "median": 0.01756561383043978
+    },
+    {
+      "launch": 3217,
+      "paid": true,
+      "value": 0.4212743567503496,
+      "all": 0.08592538979756831,
+      "wins": 0.08592538979756831,
+      "last": 0.4212743567503496,
+      "median": 0.055978421304818476
+    },
+    {
+      "launch": 13000,
+      "paid": true,
+      "value": -0.6157583940793071,
+      "all": -0.04615550193549479,
+      "wins": -0.04615550193549479,
+      "last": -0.6157583940793071,
+      "median": 0.055978421304818476
+    },
+    {
+      "launch": 11831,
+      "paid": false,
+      "value": 6.649251795085552,
+      "all": 6.591320268935568,
+      "wins": -0.04615550193549479,
+      "last": 6.649251795085552,
+      "median": 0.055978421304818476
+    },
+    {
+      "launch": 6132,
+      "paid": false,
+      "value": 5.654681094690574,
+      "all": 6.116413062748851,
+      "wins": -0.04615550193549479,
+      "last": 5.654681094690574,
+      "median": 0.4212743567503496
+    },
+    {
+      "launch": 6352,
+      "paid": true,
+      "value": 6.736113487670721,
+      "all": 6.330400487473104,
+      "wins": 6.677425180221345,
+      "last": 6.736113487670721,
+      "median": 5.654681094690574
+    },
+    {
+      "launch": 12339,
+      "paid": false,
+      "value": 6.543084426172375,
+      "all": 6.383990587719117,
+      "wins": 6.677425180221345,
+      "last": 6.543084426172375,
+      "median": 6.543084426172375
+    },
+    {
+      "launch": 4901,
+      "paid": true,
+      "value": 6.280484831570445,
+      "all": 6.36100711230391,
+      "wins": 6.476917938382168,
+      "last": 6.280484831570445,
+      "median": 6.543084426172375
+    },
+    {
+      "launch": 5777,
+      "paid": false,
+      "value": 5.565087793767722,
+      "all": 6.214787398570161,
+      "wins": 6.476917938382168,
+      "last": 5.565087793767722,
+      "median": 6.280484831570445
+    },
+    {
+      "launch": 15374,
+      "paid": true,
+      "value": 6.056559151157552,
+      "all": 6.195449538715365,
+      "wins": 6.333488885703726,
+      "last": 6.056559151157552,
+      "median": 6.280484831570445
+    },
+    {
+      "launch": 5692,
+      "paid": false,
+      "value": null,
+      "all": 6.195449538715365,
+      "wins": 6.333488885703726,
+      "last": 6.056559151157552,
+      "median": 6.280484831570445
+    },
+    {
+      "launch": 10328,
+      "paid": false,
+      "value": -6.207653851447239,
+      "all": -6.153569742383323,
+      "wins": 6.333488885703726,
+      "last": -6.207653851447239,
+      "median": 6.056559151157552
+    },
+    {
+      "launch": 8648,
+      "paid": false,
+      "value": -6.1334039150186825,
+      "all": -6.14284318377609,
+      "wins": 6.333488885703726,
+      "last": -6.1334039150186825,
+      "median": 5.565087793767722
+    },
+    {
+      "launch": 3092,
+      "paid": false,
+      "value": -5.816221557977112,
+      "all": -6.031143556334183,
+      "wins": 6.333488885703726,
+      "last": -5.816221557977112,
+      "median": -5.816221557977112
+    },
+    {
+      "launch": 5714,
+      "paid": true,
+      "value": -6.315229343906562,
+      "all": -6.105339608412338,
+      "wins": -6.260207984666331,
+      "last": -6.315229343906562,
+      "median": -6.1334039150186825
+    },
+    {
+      "launch": 12473,
+      "paid": true,
+      "value": 6.55897486721504,
+      "all": 6.50182987805247,
+      "wins": 6.50182987805247,
+      "last": 6.55897486721504,
+      "median": -6.1334039150186825
+    },
+    {
+      "launch": 15710,
+      "paid": true,
+      "value": 6.492025522028277,
+      "all": 6.496306653379652,
+      "wins": 6.496306653379651,
+      "last": 6.492025522028277,
+      "median": -5.816221557977112
+    },
+    {
+      "launch": 2924,
+      "paid": false,
+      "value": 6.741790544353605,
+      "all": 6.579371840960925,
+      "wins": 6.496306653379651,
+      "last": 6.741790544353605,
+      "median": 6.492025522028277
+    },
+    {
+      "launch": 7391,
+      "paid": false,
+      "value": 5.348945560315773,
+      "all": 6.243680765074358,
+      "wins": 6.496306653379651,
+      "last": 5.348945560315773,
+      "median": 6.492025522028277
+    },
+    {
+      "launch": 6368,
+      "paid": true,
+      "value": 0.21849287831577618,
+      "all": 0.21663291732550424,
+      "wins": 0.21658935611084382,
+      "last": 0.21849287831577618,
+      "median": 6.492025522028277
+    },
+    {
+      "launch": 7795,
+      "paid": true,
+      "value": 0.7345832992542528,
+      "all": 0.4785571997137244,
+      "wins": 0.4785541230459473,
+      "last": 0.7345832992542528,
+      "median": 5.348945560315773
+    }
+  ],
+  "mae": {
+    "all": 0.14280688198916305,
+    "wins": 2.231897380843757,
+    "last": 0.3302802324867966,
+    "median": 3.1353012893076553
+  },
+  "recall": {
+    "all": [
+      0.19929413161341447,
+      0.21663291732550424
+    ],
+    "wins": [
+      0.19929413161341447,
+      0.21658935611084382
+    ],
+    "last": [
+      0.2564391207759851,
+      0.21849287831577618
+    ],
+    "median": [
+      12.435939661457738,
+      6.492025522028277
+    ]
+  },
+  "fault": true,
+  "mixture": false,
+  "active": true,
+  "cpu": 105.98203182,
+  "pins": {
+    "artifacts/cl478_switch_memory/median-1.json.gz": "579061ec0d78fd5c81a733e52efde1b86af44a2aedee9bedf75b27f9d7b8d55d",
+    "scripts/continual/switch_memory_score.py": "15527abc58968dd98dc4171d95da0ebe906fe5341411ac9a1362211d5608594d",
+    "artifacts/cl478_switch_memory/all-1.json.gz": "b5cd2590c10afbeb93ff624685bd9227e862acd6917b49e176bcbbd29a9acda8",
+    "artifacts/cl478_switch_memory/last-1.json.gz": "5cd767e3ce206ab14ee5fe8062b2922066ce23c93fc7fd40dbc31766326dbc41",
+    "scripts/continual/six_seconds_score.py": "3e1322955c84d2289d6d564a30d3af1b9bd8525a7efac0b8c753a086854fc11d",
+    "artifacts/cl370_single_lesson/live-1.json.gz": "fb39b3b8436fd36d5ec669b2a2f4815e4845cc5733d1fed8faa154ba3c97e6dc",
+    "artifacts/cl477_failed_transfer/none-2.json.gz": "54a3f04a280ddb6dbe32483167b038fc2918b5834b6016c5b4ec3486c4496e99",
+    "artifacts/cl370_single_lesson/live-2.json.gz": "a989b2586d836114257894812733c2d8d74b5fa093133e7243608f0297c8ac77",
+    "artifacts/cl477_failed_transfer/success-1.json.gz": "0a07e38ff68d87f8d87b456ea5cd704fc0fc739f37bc0348332bdfaf8eada3e3",
+    "artifacts/cl478_switch_memory/all-2.json.gz": "ac8e177716a4f8ee52f8ca87736a13d57c711544b0501d1678130867dff46216",
+    "scripts/continual/transfer_audit.py": "4a1e146a134acff2063fd8cfb72f76c1e80e1ba58d308115034640dfa4e1fc3c",
+    "artifacts/cl478_switch_memory/last-2.json.gz": "046b3afd3bdb69a2f3c376d02ed8c032ae2d025812a6ddc0b4d6b3f9950eebaa",
+    "artifacts/cl477_failed_transfer/none-1.json.gz": "cef9990f5632744362ed52f4876648fd28b05e7cfeb26e640dc50eb5e80d38b3",
+    "artifacts/cl478_switch_memory/wins-1.json.gz": "a9948ec76b7df11ea19c610d52900c940cb94f9504e7f5a07bd24a23658ff3f6",
+    "artifacts/cl370_single_lesson/live-0.json.gz": "54600691675e5a70a84a789c33c9fdbc0ff72cee748b564986d8534e414a0dd8",
+    "artifacts/cl478_switch_memory/median-2.json.gz": "a4ada4707b684a4a4e4b8f7ee9ccaac0579566cb5d846be8f6eda836886e5ba6",
+    "artifacts/cl159_signed_gap/observations.npz": "2a24e28816108e27f83a96a9ae45d8942ff3c396ea49fe7c8b8dc8726b234834",
+    "artifacts/cl478_switch_memory/posture-2.json.gz": "65b66b40a0446b2e789390f2805d2ed3f787c1d34df87275dab99760bff1f3b2",
+    "artifacts/cl477_failed_transfer/success-2.json.gz": "8d3b01f82c93b3992ffc1b6c584fe710ce7a61c349cbcec1e3478cd8ed2fac93",
+    "artifacts/cl478_switch_memory/posture-1.json.gz": "0ac70231decc7d4065cedfcda8a72c884731514289580bbdb5a6ccdf7bc7fd88",
+    "artifacts/cl478_switch_memory/wins-2.json.gz": "d96e79dbbdfe29e4552ce96265e0aa63b4b132cc577b533d03eb582ed772cc8f"
+  }
+}

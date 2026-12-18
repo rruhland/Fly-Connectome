@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · mid-swing credit and transfer between cameras
+## Current checkpoint · December 18 · learning from faults across a skill switch
+
+[Watch the native drops](../../artifacts/cl478_switch_memory/first-drops.mp4) · [Posture ablation](../../artifacts/cl473_free_posture/README.md) · [First table contact](../../artifacts/cl474_table_mount/README.md) · [Early low shots](../../artifacts/cl475_early_flex/README.md) · [Acting immediately](../../artifacts/cl476_tool_coordinates/README.md) · [Matched fault](../../artifacts/cl477_failed_transfer/README.md) · [Tool changes](../../artifacts/cl478_switch_memory/README.md)
+
+Public measurements from one successful table contact transferred to four flights on each rotated tool, then six and twelve on a different release with different physics and view. Use the estimate to translate references and encoders from the first tick. CL474 sensory interpretation alone got one. CL476 motor updates lost to frozen on all three mounts. The effect of a persistent tool is distinct from adapting the arm motor. CL478 targeted switches with two early failures each exposed a measurable cost of rejecting failed strokes. Five and five vs wins-only one and one. Latest readable contact got five and six. Stop the more complex estimator. A matched unreadable failure gave no benefit. No new bounce targets. Supplied starting posture, calibrated observations, roll axis and reciprocal response remain. No proof of general skill discovery or physical readiness. Review [real protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md) before anything involving hardware. The physical racket is a new attachment. No physical authorization.
+
+Next, distinguish a new tool from a persistent one with independent measurements, test randomly timed switches and simultaneous changes including camera and body, and isolate the price of updating the inverse motor on command-limited movements. Avoid more precision-only work. The shared motor must still show a benefit in both tasks on held-out physical actions. The live table median remains two. CL475 obtained nominal improvements on low descending shots but zero stable rescues. Do not tune that joint. Target actual live rallies and seek a different source of movement support. Treat assistance and qualification separately.
+
+## Previous checkpoint · December 18 · mid-swing credit and transfer between cameras
 
 [Matched starts](../../artifacts/cl467_revisable/README.md) · [Local reach](../../artifacts/cl468_late_axis/README.md) · [Joint teacher](../../artifacts/cl469_effect_cloud/README.md) · [Public feedback](../../artifacts/cl470_body_revision/README.md) · [Camera memory](../../artifacts/cl471_wrist_drift/README.md) · [Bearing agreement](../../artifacts/cl472_ray_plane/README.md)
 

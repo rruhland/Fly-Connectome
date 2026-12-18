@@ -1,0 +1,308 @@
+{
+  "rows": [
+    {
+      "home_online": {
+        "flights": 8,
+        "peak": 14.7,
+        "censored": false,
+        "ticks": 237,
+        "drift": 90.0,
+        "late": 237,
+        "first": 0,
+        "motor_p99": 1.4754652599999964,
+        "loop_p99": 164.80322539999972,
+        "reason": "drop",
+        "prefix_original": 237
+      },
+      "home_frozen": {
+        "flights": 8,
+        "peak": 23.0,
+        "censored": false,
+        "ticks": 206,
+        "drift": 101.9,
+        "late": 206,
+        "first": 0,
+        "motor_p99": 1.521533860000001,
+        "loop_p99": 269.7701976999996,
+        "reason": "rim_or_underside",
+        "prefix_original": 152
+      },
+      "home_cold": {
+        "flights": 4,
+        "peak": 7.9,
+        "censored": false,
+        "ticks": 186,
+        "drift": 67.9,
+        "late": 186,
+        "first": 0,
+        "motor_p99": 4.858432799999995,
+        "loop_p99": 106.82936445000001,
+        "reason": "drop",
+        "prefix_original": 10
+      },
+      "home_hold": {
+        "flights": 3,
+        "peak": 0.9,
+        "censored": false,
+        "ticks": 96,
+        "drift": 85.9,
+        "late": 96,
+        "first": null,
+        "motor_p99": 0.06393733000000011,
+        "loop_p99": 160.23590399999998,
+        "reason": "drop",
+        "prefix_original": 0
+      },
+      "home_assisted": {
+        "flights": 3,
+        "peak": 37.3,
+        "censored": false,
+        "ticks": 109,
+        "drift": 46.7,
+        "late": 109,
+        "first": 0,
+        "motor_p99": 1.4698856400000007,
+        "loop_p99": 190.55206912000008,
+        "reason": "drop",
+        "prefix_original": 10
+      },
+      "free": {
+        "flights": 10,
+        "peak": 27.1,
+        "censored": false,
+        "ticks": 209,
+        "drift": 75.5,
+        "late": 209,
+        "first": 0,
+        "motor_p99": 4.052893479999996,
+        "loop_p99": 162.93755603999972,
+        "reason": "drop",
+        "pairs": [
+          413495,
+          444295
+        ],
+        "prefix_free": 209,
+        "prefix_original": 10
+      },
+      "static": {
+        "flights": 2,
+        "peak": 23.8,
+        "censored": false,
+        "ticks": 69,
+        "drift": 28.6,
+        "late": 69,
+        "first": 0,
+        "motor_p99": 3.8069976799999945,
+        "loop_p99": 161.99692187999997,
+        "reason": "drop",
+        "pairs": [
+          413495,
+          421895
+        ],
+        "prefix_free": 12,
+        "prefix_original": 10
+      },
+      "cold": {
+        "flights": 3,
+        "peak": 15.5,
+        "censored": false,
+        "ticks": 130,
+        "drift": 82.8,
+        "late": 130,
+        "first": 0,
+        "motor_p99": 14.233891919999992,
+        "loop_p99": 144.80570544999995,
+        "reason": "drop",
+        "pairs": [
+          0,
+          18160
+        ],
+        "prefix_free": 10,
+        "prefix_original": 10
+      },
+      "frozen": {
+        "flights": 5,
+        "peak": 24.1,
+        "censored": false,
+        "ticks": 166,
+        "drift": 88.5,
+        "late": 166,
+        "first": 0,
+        "motor_p99": 4.238301979999968,
+        "loop_p99": 89.27365014999992,
+        "reason": "rim_or_underside",
+        "pairs": [
+          413495,
+          413495
+        ],
+        "prefix_free": 60,
+        "prefix_original": 10
+      }
+    },
+    {
+      "home_online": {
+        "flights": 3,
+        "peak": 13.9,
+        "censored": false,
+        "ticks": 192,
+        "drift": 84.0,
+        "late": 192,
+        "first": 0,
+        "motor_p99": 2.2592653999999976,
+        "loop_p99": 171.51932791000002,
+        "reason": "rim_or_underside",
+        "prefix_original": 192
+      },
+      "home_frozen": {
+        "flights": 3,
+        "peak": 13.9,
+        "censored": false,
+        "ticks": 192,
+        "drift": 84.0,
+        "late": 192,
+        "first": 0,
+        "motor_p99": 1.3221868999999964,
+        "loop_p99": 258.1390458500001,
+        "reason": "rim_or_underside",
+        "prefix_original": 192
+      },
+      "home_cold": {
+        "flights": 4,
+        "peak": 27.1,
+        "censored": false,
+        "ticks": 165,
+        "drift": 92.3,
+        "late": 165,
+        "first": 0,
+        "motor_p99": 1.7568357799999892,
+        "loop_p99": 142.28518755999963,
+        "reason": "rim_or_underside",
+        "prefix_original": 10
+      },
+      "home_hold": {
+        "flights": 3,
+        "peak": 1.3,
+        "censored": false,
+        "ticks": 88,
+        "drift": 77.6,
+        "late": 88,
+        "first": null,
+        "motor_p99": 0.4263737900000001,
+        "loop_p99": 124.14553283999989,
+        "reason": "drop",
+        "prefix_original": 0
+      },
+      "home_assisted": {
+        "flights": 5,
+        "peak": 32.7,
+        "censored": false,
+        "ticks": 134,
+        "drift": 42.3,
+        "late": 134,
+        "first": 0,
+        "motor_p99": 1.7957676600000008,
+        "loop_p99": 195.2067159399997,
+        "reason": "drop",
+        "prefix_original": 10
+      },
+      "free": {
+        "flights": 4,
+        "peak": 13.4,
+        "censored": false,
+        "ticks": 152,
+        "drift": 50.2,
+        "late": 152,
+        "first": 0,
+        "motor_p99": 4.45240725,
+        "loop_p99": 175.74520481000013,
+        "reason": "drop",
+        "pairs": [
+          413495,
+          435175
+        ],
+        "prefix_free": 152,
+        "prefix_original": 12
+      },
+      "static": {
+        "flights": 2,
+        "peak": 26.7,
+        "censored": false,
+        "ticks": 60,
+        "drift": 22.2,
+        "late": 60,
+        "first": 0,
+        "motor_p99": 4.205592670000004,
+        "loop_p99": 172.62956862999997,
+        "reason": "drop",
+        "pairs": [
+          413495,
+          420455
+        ],
+        "prefix_free": 12,
+        "prefix_original": 12
+      },
+      "cold": {
+        "flights": 5,
+        "peak": 27.0,
+        "censored": false,
+        "ticks": 170,
+        "drift": 85.5,
+        "late": 170,
+        "first": 0,
+        "motor_p99": 4.353131639999993,
+        "loop_p99": 177.76828034000005,
+        "reason": "drop",
+        "pairs": [
+          0,
+          24560
+        ],
+        "prefix_free": 10,
+        "prefix_original": 10
+      },
+      "frozen": {
+        "flights": 4,
+        "peak": 31.5,
+        "censored": false,
+        "ticks": 122,
+        "drift": 62.3,
+        "late": 122,
+        "first": 0,
+        "motor_p99": 6.1417249999999965,
+        "loop_p99": 164.63856926999983,
+        "reason": "rim_or_underside",
+        "pairs": [
+          413495,
+          413495
+        ],
+        "prefix_free": 50,
+        "prefix_original": 12
+      }
+    }
+  ],
+  "screen": false,
+  "adapt": false,
+  "cpu": 109.742384195,
+  "pins": {
+    "scripts/continual/free_posture_score.py": "51efca8d588207a6254803da2e1d682e7fd36e1f826984faa3b39cbece3b5d08",
+    "scripts/continual/six_seconds_score.py": "3e1322955c84d2289d6d564a30d3af1b9bd8525a7efac0b8c753a086854fc11d",
+    "scripts/continual/transfer_audit.py": "4a1e146a134acff2063fd8cfb72f76c1e80e1ba58d308115034640dfa4e1fc3c",
+    "artifacts/cl460_six_seconds/online-0.json.gz": "1d4f31bb408d24450fe1b60ef1f243d8bf40740b0479341c39231fb112ee5752",
+    "artifacts/cl460_six_seconds/frozen-0.json.gz": "240b8e45f8a8ad23572bf99dcf3db6dfb8005f8f4f27ba12ff0f38e4c4326165",
+    "artifacts/cl460_six_seconds/cold-0.json.gz": "dbc993f1533596b371a20aea65cf2db4b311365c0210ccf68a8b1ac4e1348d74",
+    "artifacts/cl460_six_seconds/hold-0.json.gz": "b9069cb87fc84dfbcc6d6c153e70de496a0494ab8e8a83cb70c409c51572fbe5",
+    "artifacts/cl460_six_seconds/assisted-0.json.gz": "f61e9ea84cb5c6944fc935c56cb15b0e116d4651a2626ff5766e3628b9590139",
+    "artifacts/cl473_free_posture/free-0.json.gz": "acd9db725b10f7ce27a82357fc310953fe53fcb885307255d41b30895d117d0e",
+    "artifacts/cl473_free_posture/static-0.json.gz": "82b1992d5b5647f0b06c504a7ceebd74c572d70e19a0e59ad8ead9648ced5beb",
+    "artifacts/cl473_free_posture/cold-0.json.gz": "668c7e16c872b5a84aca2d83a8bf0cfbaf4b0cb738342501e1a8ea08c75676d6",
+    "artifacts/cl473_free_posture/frozen-0.json.gz": "535379b3fedd8a00774d322c9331982268c1de173c55dd2013c9baf3343e646d",
+    "artifacts/cl460_six_seconds/online-1.json.gz": "5f779efba62133205aa3b01f4a4760e497375111a5e481591be17d425ce892b8",
+    "artifacts/cl460_six_seconds/frozen-1.json.gz": "7242b105e33577dffb90b61300f9e4729cd89b6c1a60659f4862acb34fc8a5f5",
+    "artifacts/cl460_six_seconds/cold-1.json.gz": "1a72c743b04499f0b185748e16da6783c1a44bc8dd0ccd73568bf9dc008d3ba5",
+    "artifacts/cl460_six_seconds/hold-1.json.gz": "698ee04581f7ebe2d39373fed5908fc15d23e7a9688442b86c9225fb388287e9",
+    "artifacts/cl460_six_seconds/assisted-1.json.gz": "309a4cb644e8502cb0474f1fcc959da972c002d56ee5dc6ef89c4e9eb5787cb7",
+    "artifacts/cl473_free_posture/free-1.json.gz": "fbb300f4cc1974115ed535cf87e6675664994df10759dc8ff4e2e5f5c4229b6f",
+    "artifacts/cl473_free_posture/static-1.json.gz": "aa42fda277f6cbdd2298466b9be9b2344bb5842bfb35fffaba558e57722a6c88",
+    "artifacts/cl473_free_posture/cold-1.json.gz": "1318cd3171a5076ff238b130408e72377b6dcd536e2e93b1dc2210810bc84a3b",
+    "artifacts/cl473_free_posture/frozen-1.json.gz": "55e1a6862dab887894c3a0bcec7582adf138d81af678b779497a388c19d97162"
+  }
+}
