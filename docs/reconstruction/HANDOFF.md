@@ -1,5 +1,13 @@
 # M1B research handoff
 
+## Current checkpoint · December 18 · active research
+
+[Reciprocal transfer](../../artifacts/cl442_reciprocal/README.md) · [Survey under slower feedback](../../artifacts/cl446_view_transfer/README.md) · [Table-only motor checkpoint](../../artifacts/cl448_table_snapshot/README.md) · [Bench preparation](../../artifacts/so101_first_drop/REAL_TRIAL.md)
+
+Use CL442 as the baseline without supplied ball height, velocity or centering. It relies on explicit reciprocity, a calibrated plane, optical arrival timing and a supplied starting posture. It earned 8 / 4 vs hold 3 / 2, with a substantial loss on the changed off-center drop vs CL434. CL444's recurrence update lost to simple doubling. CL445–446 found robust benefit from a static public outside image to survey a rigid tilted blade, including different side views, new angles and 30 Hz exchanges. Nominal red circular geometry only. Test measured camera and mounting errors before attempting real use. Private calibration stays local. No hardware authorization. The stored table-only motor replays exactly on 18 histories. Real-time sensory integration and safety remain open.
+
+[CL443](../../artifacts/cl443_branch_posture/README.md) gave a three-choice teacher a large advantage on low shots. It still needs a future-derived posture label at public credit and a privileged trajectory at the inward packet. CL447 recovered none of the critical choices with simple outgoing history. New ideas should address the amount of information the arm needs before the opponent commits. Consider early reversible movement that leaves several postures accessible, and richer observations of the actual opponent. Do not treat replays as an improvement in live median. Keep measuring online adaptation vs fixed before attributing transfer to learning.
+
 ## Research resumed · December 18
 
 [Research priorities](2026-12-18-transfer.md) · [First-flight test](../../artifacts/cl432_ball_effect/README.md) · [Sustained transfer](../../artifacts/cl434_direct_drop/README.md) · [Slower feedback](../../artifacts/cl435_drop_bus/README.md) · [Offline two-camera preflight](../../artifacts/cl441_fast_rgb/README.md)

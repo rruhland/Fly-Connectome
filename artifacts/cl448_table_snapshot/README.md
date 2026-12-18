@@ -1,0 +1,9 @@
+# CL448 · Restore the table-trained motor in an offline replay
+
+[Scope](PROTOCOL.md) · [Checkpoint](table.npz) · [Hashes](checkpoint.json) · [Export](../../scripts/continual/table_snapshot.py) · [Check](../../scripts/continual/snapshot_replay.py) · [Recorded matches](replay.json)
+
+The 6,537-byte archive contains the table-derived arm fit, CL413 inverse motor moments after 70 practice motions and 16 online starts, two CL442 coefficients from 256 table contacts, and model and simulation interface units. No bounce history or personal camera calibration enters the checkpoint. The model was designed and selected with knowledge of simulated bouncing. Its 413,495 axis and horizon pairs overlap. No equivalent number of independent examples is implied.
+
+With the repository environment and `PYTHONPATH=.:src`, run `python -m scripts.continual.snapshot_replay` for a file-only check. It reads the archived public ball vectors, joint readings and optical mount estimates. It verifies every five-axis command and held gripper, then writes summary replay.json. It uses no device, actuator connection or simulation import. All 2,455 control cycles matched across 18 CL442, CL445 and CL446 recordings covering original, surveyed, online and frozen responses, including early losses. This checks the motor after perception. The [pixel replay](../cl441_fast_rgb/README.md) is separate. These scripts are not a hardware bridge.
+
+To rebuild, run `python -m scripts.continual.table_snapshot` in the original simulator environment, then repeat the replay. The first export reused table limits at deployment. The wrist simulator rounds the same nominal per-tick stride differently by 1.39e−17 radians, enough to miss bitwise equality. Store the public interface limits separately from the training stride. No tolerance relaxed. Primary, 5.80 CPU seconds to export and .63 to replay.

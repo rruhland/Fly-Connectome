@@ -1,0 +1,111 @@
+{
+  "rows": [
+    {
+      "path": "artifacts/cl442_reciprocal/online-0.json.gz",
+      "matched": 180
+    },
+    {
+      "path": "artifacts/cl442_reciprocal/frozen-0.json.gz",
+      "matched": 180
+    },
+    {
+      "path": "artifacts/cl442_reciprocal/online-1.json.gz",
+      "matched": 171
+    },
+    {
+      "path": "artifacts/cl442_reciprocal/frozen-1.json.gz",
+      "matched": 180
+    },
+    {
+      "path": "artifacts/cl445_mount_view/survey-0.json.gz",
+      "matched": 180
+    },
+    {
+      "path": "artifacts/cl445_mount_view/original-0.json.gz",
+      "matched": 180
+    },
+    {
+      "path": "artifacts/cl445_mount_view/survey-1.json.gz",
+      "matched": 176
+    },
+    {
+      "path": "artifacts/cl445_mount_view/original-1.json.gz",
+      "matched": 65
+    },
+    {
+      "path": "artifacts/cl445_mount_view/survey-2.json.gz",
+      "matched": 170
+    },
+    {
+      "path": "artifacts/cl445_mount_view/original-2.json.gz",
+      "matched": 64
+    },
+    {
+      "path": "artifacts/cl446_view_transfer/survey-0.json.gz",
+      "matched": 180
+    },
+    {
+      "path": "artifacts/cl446_view_transfer/original-0.json.gz",
+      "matched": 86
+    },
+    {
+      "path": "artifacts/cl446_view_transfer/survey-1.json.gz",
+      "matched": 180
+    },
+    {
+      "path": "artifacts/cl446_view_transfer/original-1.json.gz",
+      "matched": 95
+    },
+    {
+      "path": "artifacts/cl446_view_transfer/survey-2.json.gz",
+      "matched": 115
+    },
+    {
+      "path": "artifacts/cl446_view_transfer/original-2.json.gz",
+      "matched": 36
+    },
+    {
+      "path": "artifacts/cl446_view_transfer/survey-3.json.gz",
+      "matched": 180
+    },
+    {
+      "path": "artifacts/cl446_view_transfer/original-3.json.gz",
+      "matched": 37
+    }
+  ],
+  "total": 2455,
+  "cpu": 0.625499136,
+  "pins": {
+    "scripts/continual/drop_bus.py": "98fa5d10cdde6a2b796d356e892cf04c7f68db68560c7cd4ce6054fee0637fb1",
+    "artifacts/cl445_mount_view/original-1.json.gz": "351fb1deda470a3a3963c1babfc3df714754e5fe6b0f6ba5a803d1153afa7f93",
+    "artifacts/cl442_reciprocal/frozen-1.json.gz": "d4bf58746a487e0a0fd7df5ff89464b554a75ae7e00ee2b2d31ee9f2887ddf42",
+    "artifacts/cl442_reciprocal/online-0.json.gz": "c190994801b52dc33a2510af937ee2ec267dd9ca0920cf403ca3975a35db639e",
+    "scripts/continual/reciprocal.py": "0bb444b83dcbba2c146a2656aec10f7b5625d75e4f38c2cad718eaf5779d40fa",
+    "artifacts/cl442_reciprocal/frozen-0.json.gz": "ad3572281b9f120b9728c8307f4d2ff44ccda7ad4ce969f56ff0beecbb7036d1",
+    "artifacts/cl446_view_transfer/original-3.json.gz": "1a62fd662a545516b8b63437d9d00df18f81478a9f79a1b22810333584834b31",
+    "artifacts/cl445_mount_view/original-2.json.gz": "577b6342013f76a2194692ccca30ad8f551488017b3f9165a0f3e0658eff9062",
+    "artifacts/cl446_view_transfer/original-1.json.gz": "94c4754fe227541a61017b4869d0f4f2957ac6db4ade4a3cbee756ffb85cb93d",
+    "scripts/continual/snapshot_replay.py": "401706a3daff3723ec8c5d24334bce31e44ac7eebd4a1b8b4b056f46848a8054",
+    "scripts/continual/mount_view.py": "b047ecadca170d57fb5ab9d28a7062f4524e9a8c1c702978f29be36bb89e100d",
+    "artifacts/cl442_reciprocal/online-1.json.gz": "8fae5b5ccd6bf1d8f2ae6273d020b8af8b53146e8cf3455bcca5eab2a7dd6c6e",
+    "artifacts/cl445_mount_view/survey-2.json.gz": "fd7b2756629a9b15573d6fd981fe0e151f6454b193d373cea4919e00b58ecec8",
+    "scripts/continual/achieved_motion.py": "37a9199a5c64c9f4f3cff96fedbc2578623c0a3c9e24e9117fc238755d89c661",
+    "scripts/continual/ball_effect.py": "6f9b1a9423a6aa686ead036a781aa7261f51bf6597ab8118f85882611c4526d9",
+    "scripts/experimental/tt1065_rotary_transfer.py": "38fee8e2ad7b633c39d5f30935a9d67efbf0dbd0b65382d6719730869c6a44b8",
+    "artifacts/cl445_mount_view/survey-1.json.gz": "fd8309b95a92dc53c0211c52793b8fe826a25a146bd4a01ee2a9e6cbb83068b6",
+    "artifacts/cl446_view_transfer/survey-0.json.gz": "403d790d1840ab5739f5d045e9b7e20e42eced006cfc05e0164e48d72ba148c2",
+    "artifacts/cl446_view_transfer/survey-3.json.gz": "60e903988961f65ca2d161a436781f3d381e757b75e452221c370f57d3620f86",
+    "artifacts/cl446_view_transfer/original-2.json.gz": "886477dfa561310113501b9f809f43c5bd8330f1bdd1474bed89af9ed95fd961",
+    "artifacts/cl448_table_snapshot/table.npz": "e1347e6d3b892251f5cd086d9e00e5a34d3a42e52677fea51ee6ca2cd537e91c",
+    "artifacts/cl448_table_snapshot/checkpoint.json": "4c42642793c26c2b42848ef0b9e11e265107cc012ecc8c06adf1869414dceb50",
+    "artifacts/cl446_view_transfer/survey-1.json.gz": "1538f2e776b4129d089e3685eca3de0e8259deeedf14dec7fe0a0e2545b5eff3",
+    "artifacts/cl446_view_transfer/survey-2.json.gz": "c5898a0a81fb2156a5c52b88e36bf19505896a24a8fcc2b379ab4ff5d5d9ba3c",
+    "artifacts/cl445_mount_view/original-0.json.gz": "87c9edf338046c046bf2b168915017c5cb26cc73f7296678f175867e91c14963",
+    "artifacts/cl446_view_transfer/original-0.json.gz": "952fad0286a8a2b6ad71c7b874d470b817216298bfc6667c99cbb8a5c3591667",
+    "artifacts/cl448_table_snapshot/PROTOCOL.md": "54dac3be8136651e776bc5d0234e04f0a430b766ac93376593f4ad48e2186f37",
+    "artifacts/cl445_mount_view/survey-0.json.gz": "d98e6434b70dbd1ac2dbf5f099d1b3e05bc6b1b3cc3de0e5e1e97e208ad2ee3d",
+    "artifacts/cl445_mount_view/survey.json": "396825b0f1da1d8def54ed1326fc35eb249a46dff2c79d6d666cb555ae0d116a",
+    "scripts/continual/pulse_feedback.py": "45ca06b4b0abd20732ef241b6f7b592f76fa5dc71d7f551770a3a711537be209",
+    "scripts/continual/drive_observer.py": "b3d044dbe3d115071cc80d10ed33ace8044d62fb909a5fe0cd8a016dc06635de"
+  }
+}
