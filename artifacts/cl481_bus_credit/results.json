@@ -1,0 +1,386 @@
+{
+  "rows": [
+    {
+      "conditional": {
+        "flights": 8,
+        "peak": 24.1,
+        "censored": false,
+        "ticks": 181,
+        "drift": 82.9,
+        "late": 181,
+        "first": 0,
+        "motor_p99": 1.1608853999999988,
+        "loop_p99": 149.86722419999973,
+        "reason": "drop"
+      },
+      "frozen": {
+        "flights": 7,
+        "peak": 24.1,
+        "censored": false,
+        "ticks": 163,
+        "drift": 82.6,
+        "late": 163,
+        "first": 0,
+        "motor_p99": 1.433225239999998,
+        "loop_p99": 184.64929329999995,
+        "reason": "drop"
+      },
+      "spread": {
+        "flights": 7,
+        "peak": 24.1,
+        "censored": false,
+        "ticks": 163,
+        "drift": 82.6,
+        "late": 163,
+        "first": 0,
+        "motor_p99": 5.51941781999997,
+        "loop_p99": 175.4343361799998,
+        "reason": "drop",
+        "first_changed": {
+          "conditional": 18,
+          "frozen": 138
+        },
+        "held": 81,
+        "missed_images": 0,
+        "pairs": 436935
+      },
+      "literal": {
+        "flights": 7,
+        "peak": 24.1,
+        "censored": false,
+        "ticks": 165,
+        "drift": 85.5,
+        "late": 165,
+        "first": 0,
+        "motor_p99": 7.7517690599998765,
+        "loop_p99": 162.42333495999915,
+        "reason": "rim_or_underside",
+        "first_changed": {
+          "conditional": 18,
+          "frozen": 70
+        },
+        "held": 82,
+        "missed_images": 0,
+        "pairs": 437255
+      },
+      "midpoint": {
+        "flights": 7,
+        "peak": 24.1,
+        "censored": false,
+        "ticks": 163,
+        "drift": 82.6,
+        "late": 163,
+        "first": 0,
+        "motor_p99": 7.30862548999999,
+        "loop_p99": 204.9162753999998,
+        "reason": "drop",
+        "first_changed": {
+          "conditional": 18,
+          "frozen": 138
+        },
+        "held": 81,
+        "missed_images": 0,
+        "pairs": 436935
+      }
+    },
+    {
+      "conditional": {
+        "flights": 5,
+        "peak": 24.2,
+        "censored": false,
+        "ticks": 243,
+        "drift": 82.1,
+        "late": 243,
+        "first": 0,
+        "motor_p99": 4.396188699999975,
+        "loop_p99": 181.1851947199996,
+        "reason": "rim_or_underside"
+      },
+      "frozen": {
+        "flights": 6,
+        "peak": 24.2,
+        "censored": false,
+        "ticks": 214,
+        "drift": 93.3,
+        "late": 214,
+        "first": 0,
+        "motor_p99": 2.983436259999996,
+        "loop_p99": 167.580473,
+        "reason": "rim_or_underside"
+      },
+      "spread": {
+        "flights": 6,
+        "peak": 24.2,
+        "censored": false,
+        "ticks": 214,
+        "drift": 93.3,
+        "late": 214,
+        "first": 0,
+        "motor_p99": 2.8062591399999977,
+        "loop_p99": 150.34939364000013,
+        "reason": "rim_or_underside",
+        "first_changed": {
+          "conditional": 80,
+          "frozen": null
+        },
+        "held": 107,
+        "missed_images": 0,
+        "pairs": 444935
+      },
+      "literal": {
+        "flights": 7,
+        "peak": 24.2,
+        "censored": false,
+        "ticks": 201,
+        "drift": 93.5,
+        "late": 201,
+        "first": 0,
+        "motor_p99": 5.453204,
+        "loop_p99": 191.860224,
+        "reason": "rim_or_underside",
+        "first_changed": {
+          "conditional": 52,
+          "frozen": 52
+        },
+        "held": 100,
+        "missed_images": 0,
+        "pairs": 443015
+      },
+      "midpoint": {
+        "flights": 6,
+        "peak": 24.2,
+        "censored": false,
+        "ticks": 214,
+        "drift": 93.3,
+        "late": 214,
+        "first": 0,
+        "motor_p99": 5.87011538,
+        "loop_p99": 227.69348387000002,
+        "reason": "rim_or_underside",
+        "first_changed": {
+          "conditional": 80,
+          "frozen": null
+        },
+        "held": 107,
+        "missed_images": 0,
+        "pairs": 444935
+      }
+    },
+    {
+      "conditional": {
+        "flights": 5,
+        "peak": 28.7,
+        "censored": false,
+        "ticks": 214,
+        "drift": 66.5,
+        "late": 214,
+        "first": 0,
+        "motor_p99": 1.893136819999998,
+        "loop_p99": 163.81217053000006,
+        "reason": "drop"
+      },
+      "frozen": {
+        "flights": 6,
+        "peak": 28.8,
+        "censored": false,
+        "ticks": 162,
+        "drift": 83.7,
+        "late": 162,
+        "first": 0,
+        "motor_p99": 3.6758986000000027,
+        "loop_p99": 489.72820791999976,
+        "reason": "rim_or_underside"
+      },
+      "spread": {
+        "flights": 6,
+        "peak": 28.8,
+        "censored": false,
+        "ticks": 179,
+        "drift": 71.6,
+        "late": 179,
+        "first": 0,
+        "motor_p99": 2.773932739999998,
+        "loop_p99": 222.4495438799999,
+        "reason": "drop",
+        "first_changed": {
+          "conditional": 38,
+          "frozen": 134
+        },
+        "held": 89,
+        "missed_images": 1,
+        "pairs": 439495
+      },
+      "literal": {
+        "flights": 5,
+        "peak": 28.7,
+        "censored": false,
+        "ticks": 173,
+        "drift": 78.8,
+        "late": 173,
+        "first": 0,
+        "motor_p99": 6.4564468,
+        "loop_p99": 206.41248956000004,
+        "reason": "drop",
+        "first_changed": {
+          "conditional": 36,
+          "frozen": 36
+        },
+        "held": 86,
+        "missed_images": 0,
+        "pairs": 438535
+      },
+      "midpoint": {
+        "flights": 6,
+        "peak": 28.8,
+        "censored": false,
+        "ticks": 179,
+        "drift": 71.6,
+        "late": 179,
+        "first": 0,
+        "motor_p99": 4.960234429999998,
+        "loop_p99": 184.38315335999997,
+        "reason": "drop",
+        "first_changed": {
+          "conditional": 38,
+          "frozen": 134
+        },
+        "held": 89,
+        "missed_images": 1,
+        "pairs": 439495
+      }
+    },
+    {
+      "conditional": {
+        "flights": 3,
+        "peak": 26.8,
+        "censored": false,
+        "ticks": 175,
+        "drift": 83.4,
+        "late": 175,
+        "first": 0,
+        "motor_p99": 2.8405379899999845,
+        "loop_p99": 176.6228038199999,
+        "reason": "rim_or_underside"
+      },
+      "frozen": {
+        "flights": 3,
+        "peak": 26.8,
+        "censored": false,
+        "ticks": 139,
+        "drift": 89.8,
+        "late": 139,
+        "first": 0,
+        "motor_p99": 2.501814260000002,
+        "loop_p99": 296.85667192000005,
+        "reason": "rim_or_underside"
+      },
+      "spread": {
+        "flights": 3,
+        "peak": 26.8,
+        "censored": false,
+        "ticks": 139,
+        "drift": 89.8,
+        "late": 139,
+        "first": 0,
+        "motor_p99": 4.257714240000008,
+        "loop_p99": 324.7264785000009,
+        "reason": "rim_or_underside",
+        "first_changed": {
+          "conditional": 68,
+          "frozen": null
+        },
+        "held": 69,
+        "missed_images": 0,
+        "pairs": 433095
+      },
+      "literal": {
+        "flights": 3,
+        "peak": 26.8,
+        "censored": false,
+        "ticks": 140,
+        "drift": 89.8,
+        "late": 140,
+        "first": 0,
+        "motor_p99": 2.078273560000002,
+        "loop_p99": 165.70581301999994,
+        "reason": "rim_or_underside",
+        "first_changed": {
+          "conditional": 68,
+          "frozen": 92
+        },
+        "held": 70,
+        "missed_images": 0,
+        "pairs": 433095
+      },
+      "midpoint": {
+        "flights": 3,
+        "peak": 26.8,
+        "censored": false,
+        "ticks": 139,
+        "drift": 89.8,
+        "late": 139,
+        "first": 0,
+        "motor_p99": 2.7209025200000037,
+        "loop_p99": 186.50989196,
+        "reason": "rim_or_underside",
+        "first_changed": {
+          "conditional": 68,
+          "frozen": null
+        },
+        "held": 69,
+        "missed_images": 0,
+        "pairs": 433095
+      }
+    }
+  ],
+  "gains": {
+    "conditional": {
+      "total": 1,
+      "without_best": 0,
+      "guarded": true
+    },
+    "frozen": {
+      "total": 0,
+      "without_best": 0,
+      "guarded": true
+    },
+    "midpoint": {
+      "total": 0,
+      "without_best": 0,
+      "guarded": true
+    },
+    "literal": {
+      "total": 0,
+      "without_best": -1,
+      "guarded": true
+    }
+  },
+  "passed": false,
+  "ablation": false,
+  "cpu": 232.26801883800002,
+  "pins": {
+    "artifacts/cl481_bus_credit/literal-1.json.gz": "eccb9baece6e105842584c64ac89b6c7149afe115db9274d3ca0765f904360d5",
+    "artifacts/cl479_tool_identity/conditional-3.json.gz": "f439dc7de5c5c3a8dbeb80a63736b5f3696f0237bfb39794a18f936dd8cd7037",
+    "artifacts/cl481_bus_credit/literal-3.json.gz": "06f6da36db361ff216c8e699f5724ddb72a7c0a21876ba57d806fd68d9fb0b24",
+    "artifacts/cl481_bus_credit/midpoint-0.json.gz": "44479c15f9a64189f7c6b857bc7577fbe1868497ee093642e7cf41f52c3daa8f",
+    "scripts/continual/transfer_audit.py": "4a1e146a134acff2063fd8cfb72f76c1e80e1ba58d308115034640dfa4e1fc3c",
+    "artifacts/cl479_tool_identity/frozen-3.json.gz": "4cbb6603b7ae2bf53186ddc28a1f482d6cbd41df3cd015b23dc7e7e704c2da3f",
+    "artifacts/cl481_bus_credit/spread-1.json.gz": "1c04f413fa1eb241b1d1f149b7dd5f1de25587b4e2fa35a94341a21f3d31bcea",
+    "artifacts/cl481_bus_credit/spread-0.json.gz": "5e57c417c12ca6a4e9f9a0f6f92ce1b4ea4a21a058f091cf8eb70be44bc78035",
+    "artifacts/cl479_tool_identity/conditional-2.json.gz": "6c69fc5e68850914048f0ccb24bb4c04468ab23b4c1dd2baed160a470cf26487",
+    "artifacts/cl479_tool_identity/conditional-0.json.gz": "98671e81c6b4d37b925f16c47bfb3c1baef95f63a9834e4135c2e87d09f60193",
+    "artifacts/cl479_tool_identity/frozen-1.json.gz": "2304fe86a5c2cfc104798aa58e2e5077d598e4bc5e30ffa663e5ef7542668d17",
+    "artifacts/cl479_tool_identity/frozen-2.json.gz": "ebda72af90623be9f2ed2ad68dcfbf655e43ec6284459118f9e2aab790d32761",
+    "scripts/continual/six_seconds_score.py": "3e1322955c84d2289d6d564a30d3af1b9bd8525a7efac0b8c753a086854fc11d",
+    "artifacts/cl481_bus_credit/spread-2.json.gz": "4cad800f944d450a67e4bbf6eb3abe6c87306aca989678fe639828a4573dc980",
+    "artifacts/cl481_bus_credit/literal-2.json.gz": "a4ffcee84f937bae39799c99204f846948fd527bd57a18b1c3989a5de6d8af3e",
+    "artifacts/cl479_tool_identity/frozen-0.json.gz": "57d796c086a736dd6da54afcea96a57d722eef967d179fd8fc061197d0be163d",
+    "artifacts/cl481_bus_credit/midpoint-1.json.gz": "75a6ea364c468b40976e3fad2e2b9ee6e943b47140c1f623a2d970fd0b887ca1",
+    "artifacts/cl481_bus_credit/spread-3.json.gz": "dc56df57af91db4efa4743242be1ac78bd600c09604e841c2c0021e9373f32c6",
+    "artifacts/cl481_bus_credit/literal-0.json.gz": "bff8a228bdfcdd709f23098ec18341f4925cfc73bcb73f7f40092d9e1c7bafdf",
+    "scripts/continual/bus_credit_score.py": "f3b87b36bd2977a73cf359f039f2c18e669c99e5ccd9bc26c1e16d8fc808a408",
+    "artifacts/cl481_bus_credit/midpoint-2.json.gz": "4b990fe5f64b030c055f136a833b3f8f8e41b5f076f9c29c3216875d264b0db6",
+    "artifacts/cl479_tool_identity/conditional-1.json.gz": "f9667892dc7bdfcea6290003c8022307c0a38950d717531206451b4d33259fba",
+    "artifacts/cl481_bus_credit/midpoint-3.json.gz": "136d53b8d02744610f41c27ab49e660894394bc015f307d24d70dc0063f54539"
+  }
+}

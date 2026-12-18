@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · learning from faults across a skill switch
+## Current checkpoint · December 18 · selective transfer to a changed tool
+
+[Reuse or replace](../../artifacts/cl479_tool_identity/README.md) · [Low shots](../../artifacts/cl480_release_stops/README.md) · [Motor learning](../../artifacts/cl481_bus_credit/README.md) · [Action memory](../../artifacts/cl482_reachable_recall/README.md) · [Two views](../../artifacts/cl483_face_check/README.md) · [Print survey](../../artifacts/cl484_metric_face/README.md)
+
+A single table contact helped when combined with a new image of the same tool. Eight and five first-drop flights vs five and four from the image alone. An unannounced replacement made carrying the table estimate harmful. Conditional reuse got five and three vs one and one. Only two pairs with large changes, supplied stance, good calibration and an assumed blade silhouette. No assisted bounce targeting. Inverse adaptation still lost 21 to 22 frozen. Three alternative ways to learn from real issued commands tied frozen. Keep the simple conditional estimate for experiments, stop those updates. Test whether new evidence also helps on returning to table play. Separate attachment knowledge from other effects and compare with latest, reset and frozen memory.
+
+Two more CL467 table diagnostics failed. Moving out of joint stops only stably rescued launch 3081. Projecting memory into attainable joint displacements before attention reduced stability. End the CL467 corrections. Prioritize new live play and different movement support. The latest CL463 median remains two. Independently verify physical frames and blade tilt. The printable pattern misses some camera shifts and cannot establish gravity. No hardware access or clearance. See [real protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md).
+
+## Previous checkpoint · December 18 · learning from faults across a skill switch
 
 [Watch the native drops](../../artifacts/cl478_switch_memory/first-drops.mp4) · [Posture ablation](../../artifacts/cl473_free_posture/README.md) · [First table contact](../../artifacts/cl474_table_mount/README.md) · [Early low shots](../../artifacts/cl475_early_flex/README.md) · [Acting immediately](../../artifacts/cl476_tool_coordinates/README.md) · [Matched fault](../../artifacts/cl477_failed_transfer/README.md) · [Tool changes](../../artifacts/cl478_switch_memory/README.md)
 

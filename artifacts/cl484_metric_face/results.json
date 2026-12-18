@@ -1,0 +1,176 @@
+{
+  "cases": [
+    {
+      "half": {
+        "n": 90,
+        "available": 89,
+        "issues": {
+          "metric": 1
+        },
+        "degrees": [
+          0.13819698763327987,
+          0.31214744609728456,
+          0.382794646677264
+        ],
+        "over_two": 0
+      },
+      "noisy": {
+        "n": 90,
+        "available": 0,
+        "issues": {
+          "metric": 90
+        },
+        "degrees": null,
+        "over_two": 0
+      },
+      "x": {
+        "n": 90,
+        "available": 0,
+        "issues": {
+          "metric": 90
+        },
+        "degrees": null,
+        "over_two": 0
+      },
+      "y": {
+        "n": 90,
+        "available": 0,
+        "issues": {
+          "metric": 90
+        },
+        "degrees": null,
+        "over_two": 0
+      },
+      "z": {
+        "n": 90,
+        "available": 38,
+        "issues": {
+          "metric": 52
+        },
+        "degrees": [
+          1.9356744922001945,
+          2.0949860924734227,
+          2.14423812211445
+        ],
+        "over_two": 15
+      },
+      "undersize": {
+        "n": 90,
+        "available": 0,
+        "issues": {
+          "metric": 90
+        },
+        "degrees": null,
+        "over_two": 0
+      },
+      "common": {
+        "n": 90,
+        "available": 89,
+        "issues": {
+          "metric": 1
+        },
+        "degrees": [
+          1.998959120710149,
+          2.1821674627501175,
+          2.2555025406102467
+        ],
+        "over_two": 44
+      }
+    },
+    {
+      "half": {
+        "n": 90,
+        "available": 90,
+        "issues": {},
+        "degrees": [
+          0.15374885375344632,
+          0.2982053201972746,
+          0.3185176282802304
+        ],
+        "over_two": 0
+      },
+      "noisy": {
+        "n": 90,
+        "available": 0,
+        "issues": {
+          "metric": 87,
+          "ray_gap": 3
+        },
+        "degrees": null,
+        "over_two": 0
+      },
+      "x": {
+        "n": 90,
+        "available": 0,
+        "issues": {
+          "metric": 88,
+          "ray_gap": 2
+        },
+        "degrees": null,
+        "over_two": 0
+      },
+      "y": {
+        "n": 90,
+        "available": 0,
+        "issues": {
+          "metric": 90
+        },
+        "degrees": null,
+        "over_two": 0
+      },
+      "z": {
+        "n": 90,
+        "available": 9,
+        "issues": {
+          "metric": 81
+        },
+        "degrees": [
+          1.8675916229432368,
+          2.008952270440336,
+          2.0284507184873686
+        ],
+        "over_two": 1
+      },
+      "undersize": {
+        "n": 90,
+        "available": 0,
+        "issues": {
+          "metric": 90
+        },
+        "degrees": null,
+        "over_two": 0
+      },
+      "common": {
+        "n": 90,
+        "available": 90,
+        "issues": {},
+        "degrees": [
+          2.0089251307712637,
+          2.2161043021020186,
+          2.2674027942648194
+        ],
+        "over_two": 51
+      }
+    }
+  ],
+  "clean": true,
+  "drift": false,
+  "cpu": 9.005302433,
+  "pins": {
+    "scripts/continual/snapshot_replay.py": "401706a3daff3723ec8c5d24334bce31e44ac7eebd4a1b8b4b056f46848a8054",
+    "scripts/continual/metric_face.py": "3e7b7f7e459bc8319ba7c8cff1e4dce91d108e66372891f5a7aac8f55e35a730",
+    "artifacts/cl460_six_seconds/online-1.json.gz": "5f779efba62133205aa3b01f4a4760e497375111a5e481591be17d425ce892b8",
+    "scripts/continual/camera_replay.py": "5a55aa67b491a3c0baa0ae7af05ab3e3d20da4050ebbdf5544bbf416e944d93c",
+    "artifacts/cl484_metric_face/PROTOCOL.md": "bba1cb4cce0edd300f3add2e374ac556cb444ee4a0017aa7bdcce993ccea57a0",
+    "scripts/continual/metric_face_score.py": "757fbd91b4eb3bc467e4ebe09021d83c759acdb18dd2d692fb8fb7800bf82059",
+    "scripts/experimental/tt18_view.py": "de62bbfdf4f9b7642242d6a97a0ece982641b1ff282b3050844524e975da26c1",
+    "scripts/continual/transfer_audit.py": "4a1e146a134acff2063fd8cfb72f76c1e80e1ba58d308115034640dfa4e1fc3c",
+    "scripts/continual/six_seconds.py": "fd5a53932e6f5df4f657d598eac71a94f898871dcf2fa20d1aefad3e28995690",
+    "artifacts/cl460_six_seconds/online-0.json.gz": "1d4f31bb408d24450fe1b60ef1f243d8bf40740b0479341c39231fb112ee5752",
+    "artifacts/cl448_table_snapshot/table.npz": "e1347e6d3b892251f5cd086d9e00e5a34d3a42e52677fea51ee6ca2cd537e91c",
+    "artifacts/cl448_table_snapshot/checkpoint.json": "4c42642793c26c2b42848ef0b9e11e265107cc012ecc8c06adf1869414dceb50",
+    "scripts/continual/face_check_score.py": "e3fcd645d90a34e128a5866ec0e11db00caef1d54ae5a6c61e5b82fb0b8431aa",
+    "scripts/experimental/tt1065_rotary_transfer.py": "38fee8e2ad7b633c39d5f30935a9d67efbf0dbd0b65382d6719730869c6a44b8",
+    "scripts/continual/face_check.py": "6d34a6abc4f4de2d27f570350f43bc30477b44913b73ca6a1dd64f2a448c54d6"
+  }
+}
