@@ -1,0 +1,5 @@
+# CL543 · Matched direct and assisted comparisons and actual motion
+
+CL542 split has 17 and 14 flights on the first two drops. Run frozen inverse and cold inverse with the same surface and steering knowledge. Run the earlier CL414 explicit bounce targets with the same CL524 staggered views, early encoder schedule, quantization, expiry and timestamps. Reuse stationary and CL524. Include all four releases. Require a positive margin excluding the best pair, positive on both rigs, and timely actual motion before first contact. Apply separately against each control. Report arm speed and command clipping. No qualification.
+
+For actual timing examine the first available encoder samples after the first driven write. Compare against the stationary trace from the same release and confirm at least two counts of separation on a joint, exceeding the largest pre-action quantization mismatch. Report when measured and the margin to first contact. Use simulator contact only in grading. This checks that an effect of the command can be seen before first impact. It does not show that the change helped, or establish hardware limits.
