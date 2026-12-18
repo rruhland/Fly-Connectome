@@ -1,0 +1,7 @@
+# CL570 · What can one visible rebound predict?
+
+Cross two new settings of normal damping with four releases on two CL552 camera rigs. Change release direction and mount sign together within each rig. Body, friction and drag vary between rigs. Run matched stationary controllers with initial CL569 encoder alignment. No previous drop data for any start.
+
+Identify the first reversal using CL569 public packets. Exclude the packet immediately before the upward signal because it can straddle impact. Fit vertical motion on each side with fixed gravity and solve for the time the heights coincide. At the third ascending packet estimate effective restitution as the ratio of outgoing to incoming vertical speed at that time. This is an observed effective response, including actuator and measurement effects. It does not identify a material constant.
+
+Before using the estimate, predict launch speed at the *next* passive contact. For grading only, multiply each estimate by the same measured second incoming speed and compare against native second vertical launch velocity. Compare table prior, simple .90, reversed change and the first observation. Report all missing second flights and score a paired worst case with both members available for each contrast. Require at least six second labels, a lower mean absolute error than table and reversal on each rig and on each damping and a positive advantage over table after removing the largest gain. If passed test movement without passing any native label to policy. Otherwise stop this readout.
