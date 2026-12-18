@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · actual credit and a camera rehearsal
+## Current checkpoint · December 18 · mid-swing credit and transfer between cameras
+
+[Matched starts](../../artifacts/cl467_revisable/README.md) · [Local reach](../../artifacts/cl468_late_axis/README.md) · [Joint teacher](../../artifacts/cl469_effect_cloud/README.md) · [Public feedback](../../artifacts/cl470_body_revision/README.md) · [Camera memory](../../artifacts/cl471_wrist_drift/README.md) · [Bearing agreement](../../artifacts/cl472_ray_plane/README.md)
+
+The live table median remains two. CL467–470 cover 161 existing opportunities on overlapping histories. The teacher used privileged multi-branch responses to gain six legal in each history. A public once-per-shot revision trained on other launch IDs gained one and four but lost two stable legal outcomes in the first history. Stop this readout and single-axis selection. The 14-tick correction window never stably recovered a complete miss with a single probe. Look earlier in the trajectory. Test whether choosing a movement for the next reachable body state as well as the legal return can improve actual play. Separate teacher support from online acquisition. No new qualifying panel.
+
+CL471–472 found that camera memory carried over through changes to the body and ball on two recorded simulations. It also degraded correct registration. Stop automatic ball-based correction. Recheck with independent marks in the [physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md). No device access. The CL460 scores and limitations still apply. Prioritize direct behavioral experiments on unassisted transfers and stronger live table play. Test how a learned effect can discriminate changes to the implement from changes in the ball or incoming motion. No per-trial hindsight switches.
+
+## Previous checkpoint · December 18 · actual credit and a camera rehearsal
 
 [Four table policies](../../artifacts/cl463_reply_value/README.md) · [Evidence for adapting](../../artifacts/cl464_inverse_evidence/README.md) · [Fast tracking or movement](../../artifacts/cl465_split_feedback/README.md) · [Camera check](../../artifacts/cl466_staggered_preflight/README.md)
 
