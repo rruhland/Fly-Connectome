@@ -73,3 +73,18 @@ Use the disconnected [CL526 check](../cl526_write_guard/README.md) on private re
 Use [CL534](../cl534_compact_guard/README.md) for a file-only rehearsal with the [same learned updates](../cl533_compact_updates/README.md) on a dedicated process. Provide the [CL495 recording](../cl495_guarded_read/README.md) and an independently measured, conservative bus budget in nanoseconds. Keep registration and recordings local. The compact calculation reproduced every tested proposal. Its median cost was .225 ms, but under load seven of 3,350 calls missed the assumed write deadline. A [lighter test](../cl535_compute_reserve/README.md) still recorded a 65 ms stall, and one of two synthetic RGB sequences expired. Reserve compute for the control path and verify tracking-loss rejection. Expiry and late results must suppress further writes. An independent stop is still required even if every recording passes.
 
 Use CL524 as the early-read simulation comparator. Do not shorten the movement time using the inferred response delay. [CL530](../cl530_learned_lead/README.md) reduced flight counts in both camera setups. No real device, fixture clearance or timing has been validated.
+
+## Did the arm actually move in time?
+
+A write before first contact leaves another question. Was there any detectable motion before the earliest plausible contact? For paired, synchronized encoder recordings, the [file-only timing check](../../scripts/continual/motion_margin.py) computes the first measurable separation from stationary. Run `python -m scripts.continual.motion_margin /private/paired.json`. No command or device access is involved. Keep recordings and timing calibration local.
+
+Use a JSON object with four fields. Supply integer nanoseconds on the same release-relative timeline for both runs.
+
+| Field | Measurement |
+|---|---|
+| write | Time the first ball-driven write was actually issued |
+| earliest | Earliest plausible contact time from independent video, allowing for exposure, clock uncertainty and scoring ambiguity |
+| active | Array of samples, each with ns and counts, the five raw 12-bit joint counts in the same order |
+| stationary | Matched stationary samples at precisely the same times and initial posture |
+
+Require an independent timing reference. Do not manufacture synchronization or interpolate across impact. If times cannot be aligned, assess a separately measured latency budget and retain the motion test as inconclusive. The script uses the shortest count difference modulo 4096 and requires two counts or one above the largest observed pre-write discrepancy, whichever is larger. It reports the first qualifying sample and its lead before the lower bound on impact. Sparse samples or baseline noise can obscure motion. Separation from stationary at a single sample is a timing diagnostic only. A noisy joint or unrelated drift can also trigger it. Physical assessment still requires a validated noise floor, command direction, visible paddle motion, clearance, deadline behavior and independent stop. This check cannot authorize any trial.

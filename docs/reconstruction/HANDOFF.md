@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · Measuring every miss exposed an action limitation
+## Current checkpoint · December 18 · Transfer racket response separately from effort
+
+[Table feedback](../../artifacts/cl540_servo_flow/README.md) · [Effort imitation](../../artifacts/cl541_table_reflex/README.md) · [Object and tool](../../artifacts/cl542_surface_loss/README.md) · [Controlled drops](../../artifacts/cl543_split_transfer/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
+
+**Keep CL486 and CL524.** No new qualification panel. CL540 used a new five-axis velocity regression with live camera and joint feedback. Four policies completed 24 starts each with independent reissue. Median 2 for all. Adding self-actions and success labels across starts scored 50 vs 77 frozen and 79 reset. Stop this update. CL486 had 69 and median 3 here, descriptive median 2 across the two reserved panels. No claim of stronger play.
+
+**Transfer.** CL541 copied table actions without an outbound observation, reversal, height or centering request. Its table effort saturated commands and scored one flight on each drop. CL542 kept lateral steering from successful actions but independently measured surface loss. It scored 49 flights vs 35 shuffled and five using table bounces, 23 with a cold inverse, 12 stationary or assisted. Frozen scored 51. CL524 remains at 52. The speed maintenance assumption is close to CL442 and still designed. CL543 found a motion signal on the only available encoder sample before contact in two of four split drops, vs four of four CL524. Use the file-only paired motion check and CL534. No hardware clearance or access.
+
+**Next experiment.** Require a source of information about what action would be better on a particular state. The CL540 report links DAgger's expert labeling distinction. Compare varied, independently learned continuous policies on the same earlier public prefixes with their own subsequent observations. Use paired outcomes in training only. Before spending another roster, check how often the alternatives solve distinct faults while preserving earlier wins. A complementary transfer test should compare learned CL542 gains to a simple analytic approximation (roughly .05 drive and −.5 steering) on unfamiliar camera and body conditions. Test whether new table experience can learn the same relations and distinguish materials, with a frozen control. Avoid a sweep of gains on these four known drops.
+
+## Previous checkpoint · December 18 · Measuring every miss exposed an action limitation
 
 [Movement coverage](../../artifacts/cl536_mirror_memory/README.md) · [Shared timing](../../artifacts/cl537_encounter_clock/README.md) · [Active drops](../../artifacts/cl538_moving_encounter/README.md) · [Signed miss learning](../../artifacts/cl539_miss_field/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
 
