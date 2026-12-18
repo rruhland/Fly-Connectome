@@ -1,0 +1,5 @@
+# CL485 · Subtle changes to an inherited racket
+
+Repeat CL479 on the same two simulated setups after changing the attachment from ±.110 rad toward neutral by .011 and .027 rad (about .63° and 1.55°). Same one public table contact per pair and one external image per recipient. Keep the original assumed error model, fallback, dynamics and calibrated views. No drop training. Repeat all five roles. Hold launch, release, dynamics and camera within each pair. Evaluate terminal credit, issued actions, peak actual speed and angular errors of the three estimators.
+
+Retain the conditional rule for small slips only if across both rigs its aggregate flight count beats both previous and visual alone with no loss below three where visual reached three. Check this also after removing its largest gain against each. Require lower total absolute angle error than the current image to claim more precise knowledge. Compare adaptive inverse with frozen and stationary. Stop on failure and report any acquisition vs retention tradeoff. These are deliberately challenging development examples after earlier large contrasts. The actual attachment remains evaluator-only.
