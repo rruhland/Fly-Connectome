@@ -1,0 +1,5 @@
+# CL575 · Is the axial channel necessary?
+
+Disable all commanded axial effort, including the learned table restitution term and designed speed maintenance. Retain the learned lateral response, joint inverse, initial alignment and survey, public optical clock and CL569 observation mask to match the first contact. The blade can still move normally through coupled joints. Compare with an empty joint inverse under the same conditions. Reuse CL569 matched stationary and assisted delayed controls. No prior bounce training, use the four CL569 development releases. Report qualifying flights, survival, stops, changes of command, and whether the joint inverse helped. Test continuation before adding a new source of effort.
+
+Require positive net flights over stationary on both rigs, positive pooled net excluding best gain and no lost stationary counts. To consider replacing the speed channel require at least 80% of the assisted score and a gain over empty on each rig. Otherwise keep only as a baseline for a different mechanism.
