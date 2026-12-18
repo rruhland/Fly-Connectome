@@ -1,0 +1,3 @@
+# CL535 · Is a free logical CPU enough?
+
+The host offers five CPUs with four CPUs of quota. Alternate four vs two competing replay workers on distinct CPUs from the timed motor, then reverse order. Measure changes in cgroup throttling counters and every compact write across two repeats per recording in each block. Keep CL534 budget. Support CPU contention as a contributor if both paired lower-load blocks see fewer throttle events and fewer overruns. Report residual stalls. Never change resource limits or claim readiness. Use two further disconnected RGB cases to check the file-only implementation if original synthetic frames are available.
