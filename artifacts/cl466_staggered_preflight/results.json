@@ -36,10 +36,10 @@
           ]
         },
         "ms": [
-          3.9997,
-          5.8351877499999985,
-          9.323870629999998,
-          11.611487
+          3.9885884999999996,
+          6.377469949999999,
+          7.65469011,
+          9.195876
         ]
       },
       {
@@ -79,10 +79,10 @@
           ]
         },
         "ms": [
-          3.8810949999999997,
-          5.947804799999997,
-          6.618435079999999,
-          6.662020999999999
+          4.004093,
+          5.0462656,
+          5.531824199999997,
+          6.661
         ]
       }
     ],
@@ -90,9 +90,8 @@
       {
         "stress": false,
         "available": {
-          "outside": 9,
-          "both": 84,
-          "late": 2
+          "outside": 7,
+          "both": 88
         },
         "omitted": 0,
         "early": {
@@ -109,23 +108,23 @@
           ]
         },
         "all": {
-          "n": 84,
+          "n": 88,
           "mm": [
             [
               0.2805307956571957,
               3.4541628530295228
             ],
             [
-              2.4905686560270532,
-              21.52490275703522
+              2.4655085395494694,
+              20.731876485487145
             ]
           ]
         },
         "ms": [
-          4.090638,
-          6.670056399999993,
-          15.33575762,
-          15.917549
+          3.9866279999999996,
+          5.403070399999998,
+          6.454875640000001,
+          7.052569
         ]
       },
       {
@@ -164,10 +163,10 @@
           ]
         },
         "ms": [
-          3.968242,
-          5.389058599999999,
-          6.319412349999995,
-          7.114605
+          4.044266,
+          7.880198649999995,
+          9.123772589999994,
+          10.20455
         ]
       }
     ]
@@ -175,8 +174,8 @@
   "passed": true,
   "pins": {
     "artifacts/cl466_staggered_preflight/PROTOCOL.md": "a67f1f0fa8e8ef79316244b9ab7167a7399b4bc66225565868b2a683a6dde8c8",
-    "scripts/continual/staggered_score.py": "f9b55872802966259fdc4ec11d20239e026eb948c95394d35f9a9f03e50de574",
-    "scripts/continual/staggered_capture.py": "a5625c351b6c0c0cf2d46955ea1154fce5488784d64f753ca6fe97e21e2c46ad",
+    "scripts/continual/staggered_score.py": "80115cea8289f9fcaf1a8b026a05f2400484a7a8179626fb11b431895cd52482",
+    "scripts/continual/staggered_capture.py": "01dc6bd0c92a1116087cd79de27263646b9e460f949c51b1812328c12b85e543",
     "scripts/continual/staggered_preflight.py": "144d939ab4e3e8d8dbba824472cb325855946accfac62995f9a214b040eede0b",
     "scripts/continual/async_views.py": "3960d4ee34bf5733419a020268e02a781b7106ab98dac10ca6a793ab51ededc1",
     "scripts/continual/camera_replay.py": "5a55aa67b491a3c0baa0ae7af05ab3e3d20da4050ebbdf5544bbf416e944d93c",

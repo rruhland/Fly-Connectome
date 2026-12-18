@@ -1,0 +1,133 @@
+{
+  "results": [
+    {
+      "slot": 0,
+      "shift": 0.0,
+      "t16": [
+        0.009000118299376011,
+        0.00898634879784517
+      ],
+      "t30": [
+        0.014072925886374866,
+        0.014039341697452483
+      ],
+      "total": [
+        0.17467066523340508,
+        0.16787724522729264
+      ],
+      "persistent": [],
+      "match": false
+    },
+    {
+      "slot": 0,
+      "shift": -0.25,
+      "t16": [
+        0.006122522516646445,
+        0.006116718413498486
+      ],
+      "t30": [
+        0.0082225058860302,
+        0.008209137944509145
+      ],
+      "total": [
+        0.14045761663187484,
+        0.13569462856146633
+      ],
+      "persistent": [],
+      "match": false
+    },
+    {
+      "slot": 0,
+      "shift": 0.25,
+      "t16": [
+        0.006056779164914991,
+        0.006050298183784336
+      ],
+      "t30": [
+        0.00981364807266957,
+        0.009796054193266231
+      ],
+      "total": [
+        0.17735042962852982,
+        0.17065460751337405
+      ],
+      "persistent": [
+        1,
+        2,
+        3
+      ],
+      "match": false
+    },
+    {
+      "slot": 1,
+      "shift": 0.0,
+      "t16": [
+        0.010512338746136544,
+        0.010495783704225934
+      ],
+      "t30": [
+        0.01657574580099372,
+        0.016533408570275354
+      ],
+      "total": [
+        0.07576369051407712,
+        0.0746236877456765
+      ],
+      "persistent": [
+        2
+      ],
+      "match": true
+    },
+    {
+      "slot": 1,
+      "shift": -0.25,
+      "t16": [
+        0.0070856619663869315,
+        0.007078076362953668
+      ],
+      "t30": [
+        0.009239336549153309,
+        0.009222960210473566
+      ],
+      "total": [
+        0.05584855243663716,
+        0.055107192198954096
+      ],
+      "persistent": [],
+      "match": true
+    },
+    {
+      "slot": 1,
+      "shift": 0.25,
+      "t16": [
+        0.004615830308693534,
+        0.004612831662556118
+      ],
+      "t30": [
+        0.007558516744707039,
+        0.0075464122445178345
+      ],
+      "total": [
+        0.06066649534853442,
+        0.05987649253773069
+      ],
+      "persistent": [
+        1,
+        2,
+        3
+      ],
+      "match": true
+    }
+  ],
+  "pins": {
+    "scripts/continual/inverse_evidence.py": "2ed4ae2e7f3b76c1d4e4fb3b4f96a99b840e8482ab835f7ebefaf7de5b8fc442",
+    "artifacts/cl464_inverse_evidence/PROTOCOL.md": "e7cd268be69eed1f28f0f65da4db8d984a9449e0b7aebf5d6bc9f730c9c0b73c",
+    "scripts/continual/local_inverse.py": "24906865e6d1d392bc278c0c6d455588ae69c5c9a30cfbb3513b638f81bdd6d4",
+    "scripts/continual/six_seconds.py": "fd5a53932e6f5df4f657d598eac71a94f898871dcf2fa20d1aefad3e28995690",
+    "scripts/continual/achieved_motion.py": "37a9199a5c64c9f4f3cff96fedbc2578623c0a3c9e24e9117fc238755d89c661",
+    "scripts/continual/transfer_audit.py": "4a1e146a134acff2063fd8cfb72f76c1e80e1ba58d308115034640dfa4e1fc3c",
+    "artifacts/cl460_six_seconds/online-0.json.gz": "1d4f31bb408d24450fe1b60ef1f243d8bf40740b0479341c39231fb112ee5752",
+    "artifacts/cl460_six_seconds/online-1.json.gz": "5f779efba62133205aa3b01f4a4760e497375111a5e481591be17d425ce892b8"
+  },
+  "passed": false
+}

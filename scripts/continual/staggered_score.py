@@ -55,13 +55,17 @@ def report(roots):
         # A final exposure without a subsequent encoder sample cannot be paired.
         if original['stats']['ticks']%2==0:
             digest.update(np.load(root/f'{len(meta)*2}.npy',allow_pickle=False).tobytes())
-            assert digest.hexdigest()==original['capture_sha256']
+        else:
+            digest.update(np.load(root/'tail.npy',allow_pickle=False).tobytes())
+        assert digest.hexdigest()==original['capture_sha256']
         pair = [scores(root,v) for v in (False,True)]
         print(i,pair)
         rows.append(pair)
     passed = all(pair[0]['all']['mm'] and all(a<b for a,b in pair[0]['all']['mm']) for pair in rows)
     pins = {str(p.resolve().relative_to(Path.cwd())):capture.study.snapshot.digest(p) for p in files}
-    (ROOT/'results.json').write_text(json.dumps(dict(rows=rows,passed=passed,pins=pins),indent=2)+'\n')
+    result = dict(rows=rows,passed=passed,pins=pins)
+    print('passed',passed)
+    (ROOT/'results.json').write_text(json.dumps(result,indent=2)+'\n')
 
 
 if __name__=='__main__':

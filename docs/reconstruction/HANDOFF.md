@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · opening credit and a six-second rehearsal
+## Current checkpoint · December 18 · actual credit and a camera rehearsal
+
+[Four table policies](../../artifacts/cl463_reply_value/README.md) · [Evidence for adapting](../../artifacts/cl464_inverse_evidence/README.md) · [Fast tracking or movement](../../artifacts/cl465_split_feedback/README.md) · [Camera check](../../artifacts/cl466_staggered_preflight/README.md)
+
+CL463 played and replayed 96 complete native games. Two-outcome memory changed issued commands on 14/24 starts vs frozen and lost seven total returns, dominated by one 11 turning into two. All four medians stayed at two. Stop optimizing this retrieval key. Critically, the CL405 family still cannot change its intended movement after the cue. Investigate feedback **during** the learned motion and the range of trajectories actually reachable from a single body state. Start with direct public cues on the 24 held CL463 histories. Check older CL400 and CL418 failures before attempting another correction. No new qualifying panel.
+
+The CL460 adaptive drop still ties frozen on both settings. CL464's immediate prediction errors failed to identify where fast adaptation helps. CL465 local tracking reached 10 and 3, while local movement reached 7 and 6. Reject choosing them per case from hindsight. CL466 now provides file-only timestamped camera preflight. Two simulated recordings benefited overall from alignment, with a worse early center tail. Keep controls disconnected. Private calibration and frames stay local. See [physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md). No hardware permission or safe physical controller.
+
+## Previous checkpoint · December 18 · opening credit and a six-second rehearsal
 
 [Opening test](../../artifacts/cl459_future_credit/README.md) · [Six-second rehearsal](../../artifacts/cl460_six_seconds/README.md) · [Command audit](../../artifacts/cl461_bus_memory/README.md) · [Confidence transfer](../../artifacts/cl462_local_inverse/README.md)
 

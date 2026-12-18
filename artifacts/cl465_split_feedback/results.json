@@ -1,0 +1,79 @@
+{
+  "rows": [
+    {
+      "feedback": {
+        "flights": 10,
+        "peak": 16.0,
+        "censored": false,
+        "ticks": 287,
+        "drift": 81.5,
+        "late": 287,
+        "first": 0,
+        "motor_p99": 3.92377898999998,
+        "loop_p99": 134.88223899999954,
+        "reason": "rim_or_underside",
+        "vs_online": 130,
+        "vs_diagonal": 78
+      },
+      "movement": {
+        "flights": 7,
+        "peak": 24.7,
+        "censored": false,
+        "ticks": 214,
+        "drift": 92.9,
+        "late": 214,
+        "first": 0,
+        "motor_p99": 2.4685652599999974,
+        "loop_p99": 123.15291736000003,
+        "reason": "rim_or_underside",
+        "vs_online": 78,
+        "vs_diagonal": 122
+      }
+    },
+    {
+      "feedback": {
+        "flights": 3,
+        "peak": 13.9,
+        "censored": false,
+        "ticks": 186,
+        "drift": 90.2,
+        "late": 186,
+        "first": 0,
+        "motor_p99": 1.4605479199999996,
+        "loop_p99": 130.12366440000008,
+        "reason": "rim_or_underside",
+        "vs_online": 64,
+        "vs_diagonal": 16
+      },
+      "movement": {
+        "flights": 6,
+        "peak": 27.6,
+        "censored": false,
+        "ticks": 192,
+        "drift": 85.0,
+        "late": 192,
+        "first": 0,
+        "motor_p99": 1.8542718999999979,
+        "loop_p99": 121.65088156,
+        "reason": "rim_or_underside",
+        "vs_online": 16,
+        "vs_diagonal": 120
+      }
+    }
+  ],
+  "cpu": 79.981769544,
+  "passed": [],
+  "pins": {
+    "scripts/continual/split_feedback_score.py": "0fd1d33951dccc7ac8944e05a47e1ebeb60f6ed8ab6b112f4bda57b6736aa3aa",
+    "scripts/continual/six_seconds_score.py": "3e1322955c84d2289d6d564a30d3af1b9bd8525a7efac0b8c753a086854fc11d",
+    "scripts/continual/transfer_audit.py": "4a1e146a134acff2063fd8cfb72f76c1e80e1ba58d308115034640dfa4e1fc3c",
+    "artifacts/cl460_six_seconds/online-0.json.gz": "1d4f31bb408d24450fe1b60ef1f243d8bf40740b0479341c39231fb112ee5752",
+    "artifacts/cl462_local_inverse/diagonal-0.json.gz": "0e72a70254f28f27f1238c5a9c6fc59b6e4851ec39e9a93e81c1a7fc2ad1396f",
+    "artifacts/cl465_split_feedback/feedback-0.json.gz": "a42a8ff10ef0989c7b72bf1f1645ee3d93f92a98a6e8e25afda2303244db1445",
+    "artifacts/cl465_split_feedback/movement-0.json.gz": "863308d374d0b36d03bb5db93768293a713672a660903d33beaae830ff8e0876",
+    "artifacts/cl460_six_seconds/online-1.json.gz": "5f779efba62133205aa3b01f4a4760e497375111a5e481591be17d425ce892b8",
+    "artifacts/cl462_local_inverse/diagonal-1.json.gz": "2745868d31cbc0979a9335177d3cd2c6c601d45c7e09bb1f2ce80edd899a9181",
+    "artifacts/cl465_split_feedback/feedback-1.json.gz": "017203ebdd5532be78acec122886781e0df9dc28b21b8ba3e0305680bd8bf7ad",
+    "artifacts/cl465_split_feedback/movement-1.json.gz": "434dfdc14bb93b78f0050fb99422aa37fb986c822f52c77c0ff2ceeacf2f3b82"
+  }
+}

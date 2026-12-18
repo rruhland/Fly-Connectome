@@ -54,6 +54,8 @@ def capture(slot,root):
                              study.build('online',base,None),cap=360)
         assert digest.hexdigest()==data['record']['capture_sha256']
         assert d['tape']==data['record']['tape'] and len(reference)==d['stats']['ticks']
+        if len(reference)%2:
+            np.save(root/'tail.npy',buffer['outside'])
         (root/'frames.json').write_text(json.dumps(records))
         (root/'truth.json').write_text(json.dumps(reference[::2][:len(records)]))
         print(slot,len(records),digest.hexdigest())
