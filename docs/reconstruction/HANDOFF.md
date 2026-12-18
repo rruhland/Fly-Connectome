@@ -1,6 +1,18 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · Hard faults disappear from the visible learning signal
+## Current checkpoint · December 18 · Measuring every miss exposed an action limitation
+
+[Movement coverage](../../artifacts/cl536_mirror_memory/README.md) · [Shared timing](../../artifacts/cl537_encounter_clock/README.md) · [Active drops](../../artifacts/cl538_moving_encounter/README.md) · [Signed miss learning](../../artifacts/cl539_miss_field/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
+
+Keep the CL486 rolling table comparator, CL488 and CL523 reserved for reporting, descriptive median 2 across those two 24-start panels. No new complete games. CL536 mirrored left and right demonstrations and accounted for position limits. Even in hindsight, 15 alternatives solved just five of 24 terminal faults stably and one of five complete misses. Stop this action set.
+
+CL537 supplies a public closest-approach measurement on all 93 CL486 decisions, including the 13 without visible departing velocity in CL532. The near-face geometric estimate has median lead 2.5 ticks before actual table contact. This is a useful label but very late for moving. On four CL524 recordings it reduced timing error among paired drop windows. CL538 using current measured pose instead of fixed initial height yielded 46 flights, extrapolating motion 41, fixed height 52. Stop those changes and preserve CL524. CL539 used prior signed transverse errors on failures with no visible turn. It changed 92 of 93 actions vs frozen, but tied frozen and reset on 70 legal, vs 69 unchanged. No variant saved any of those 13 no-turn cases. These are matched single attempts after earlier lessons from the original rolling player.
+
+**Change controller family next.** Further editing the same retrieval key, clock or joint sequence has low expected value. A useful test is to discover a new continuous feedback law across starts from native interaction reward, using comparisons between policies on whole trajectories. Include unsuccessful and interrupted episodes. Look at CL413, CL487 and CL511 first. Compare a trainable feedback law and direct controls to the same law without updates, distinguish prior demonstrations from continual acquisition, and get to live action early. Count lost wins and require benefit on different inputs. Use CL537 as a sensor signal when useful. Keep timing, coverage and stability distinct from the primary behavioral objective.
+
+Retain CL533 compact learning and CL534 file-only check. The last heavy-load comparison still had seven late writes. CL535 had one 65 ms stall even under lighter load. No physical access or hardware clearance. Registration remains private. Avoid running CPU-heavy pilots during timing work.
+
+## Previous checkpoint · December 18 · Hard faults disappear from the visible learning signal
 
 [Public outcome](../../artifacts/cl532_optic_departure/README.md) · [Face contact](../../artifacts/cl531_face_center/README.md) · [Timing in motion](../../artifacts/cl530_learned_lead/README.md) · [Compact inverse](../../artifacts/cl533_compact_updates/README.md) · [Load and RGB](../../artifacts/cl535_compute_reserve/README.md) · [Real trial](../../artifacts/so101_first_drop/REAL_TRIAL.md)
 
