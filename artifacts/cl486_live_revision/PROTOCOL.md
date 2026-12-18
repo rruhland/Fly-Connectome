@@ -1,0 +1,7 @@
+# CL486 · Revise early with weak camera history during full games
+
+The independent motor_library review found CL424's gain over archived 4096-step reference trials concentrated on shots with at most four consecutive inward packets at the cue. Six of seven such shots in CL463 frozen were losses. These are known development data. Use all 24 games of that prior CL463 role, in order, same warm direction selector, continuous joint readout and physics. Regenerate the opponent and camera from native play. Reissue independently.
+
+Keep the first four writes after the public cue. On short histories, recompute all five rates via CL424 at tick four after seeing the latest packet. Use the later camera estimate from every readable attempt to learn how much to trust early evidence. Compare the rolling estimate from empty with a fresh estimate per complete start, unit gain and the archived unmodified player. No privileged outcomes or search. Preserve inherited assisted cue, direction selection, recovery and optical forecast. Log all changes, failures, first writes, timing, savings and displacements.
+
+Retain within-movement revision for independent testing if a prespecified simple unit gain beats the original median and total, keeps positive margin after omitting the best paired gain, and does not increase immediate failures. Require these same gains for online vs original plus strictly higher total vs unit and reset, surviving deletion of the best gain each time and no median regression, to advance continued learning. Report both halves. No tuning on this roster.
