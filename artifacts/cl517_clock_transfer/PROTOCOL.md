@@ -1,0 +1,5 @@
+# CL517 · Does the exposure clock help on new releases?
+
+If CL516 passes, try two new releases per rig, independent first drops. On both rigs try 12 mm left and 8 mm toward the handle with 50 mm/s sideways velocity and 10 mm/s away from the handle, then 12 mm right and 8 mm away from the handle with opposite velocity. Use heights 225 and 265 mm and vertical release speeds +45 and −65 mm/s respectively. No prior drop data. Six seconds. Keep table memory, issued rate restrictions, two camera timings and CL505 physics. No rig or release identifier provided to the controller.
+
+Compare exposure time online vs original clock online, exposure frozen, exposure cold inverse and stationary. Test the clock first. Require pre-contact motion across all four, at least three flights per case and a gain on each rig vs both original clock and stationary that remains positive in aggregate after dropping the biggest gain per contrast. For acquisition or continual claims also require such an advantage vs cold or frozen respectively. Count displaced wins. Qualification needs larger independent trials, physical registration and real deadlines. Stop a failed claim.
