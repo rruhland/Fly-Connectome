@@ -1,0 +1,229 @@
+{
+  "cpu": 80.23731316899999,
+  "groups": {
+    "all": {
+      "table": 0.10494637737260934,
+      "simple": 0.10502367909263394,
+      "first": 0.07669404378732858,
+      "reverse": 0.20762495461838645
+    },
+    "high": {
+      "table": 0.11862031253014849,
+      "simple": 0.11858814508428311,
+      "first": 0.0968017895060912,
+      "reverse": 0.2211532112586963
+    },
+    "shifted": {
+      "table": 0.0912724422150702,
+      "simple": 0.09145921310098476,
+      "first": 0.056586298068565966,
+      "reverse": 0.1940966979780766
+    },
+    "0": {
+      "table": 0.05490862753033715,
+      "simple": 0.05469502717264746,
+      "first": 0.09174954798248053,
+      "reverse": 0.061292965183178116
+    },
+    "1": {
+      "table": 0.15498412721488153,
+      "simple": 0.15535233101262041,
+      "first": 0.06163853959217663,
+      "reverse": 0.3539569440535948
+    }
+  },
+  "table": 0.8997675580404231,
+  "passed": false,
+  "paired_worst_excess": [
+    0.03887753373697023,
+    0.01912943115776189,
+    0.03668047828787713,
+    0.06956892880269927
+  ],
+  "without_best": 0.05749444617737853,
+  "rows": [
+    {
+      "case": 0,
+      "rig": "high",
+      "damping": 0,
+      "first": 20,
+      "written": 24,
+      "estimate": 0.8877484724738418,
+      "contacts": 3,
+      "flights": 2,
+      "reason": "rim_or_underside",
+      "approach": 1.8291610820513131,
+      "departure": 1.7512139050435078,
+      "second": 0.9573863790495742,
+      "errors": {
+        "table": 0.10539410498361979,
+        "simple": 0.10496893119732609,
+        "first": 0.127378948543855,
+        "reverse": 0.08340926142338478
+      }
+    },
+    {
+      "case": 1,
+      "rig": "high",
+      "damping": 0,
+      "first": 20,
+      "written": 24,
+      "estimate": 0.8894142789927744,
+      "contacts": 2,
+      "flights": 2,
+      "reason": "drop",
+      "approach": 1.8476688467221631,
+      "departure": 1.7417425131963327,
+      "second": 0.94267028222414,
+      "errors": {
+        "table": 0.07927002691376717,
+        "simple": 0.07884055114638588,
+        "first": 0.09839945807152906,
+        "reverse": 0.06014059575600528
+      }
+    },
+    {
+      "case": 2,
+      "rig": "shifted",
+      "damping": 0,
+      "first": 20,
+      "written": 24,
+      "estimate": 0.8703642754853245,
+      "contacts": 2,
+      "flights": 2,
+      "reason": "drop",
+      "approach": 1.763475405647849,
+      "departure": 1.5791322157324328,
+      "second": 0.895465970591354,
+      "errors": {
+        "table": 0.007585743671676859,
+        "simple": 0.00799564935063124,
+        "first": 0.044266221959553986,
+        "reverse": 0.059437709302907704
+      }
+    },
+    {
+      "case": 3,
+      "rig": "shifted",
+      "damping": 0,
+      "first": 20,
+      "written": 24,
+      "estimate": 0.8602937636523563,
+      "contacts": 2,
+      "flights": 2,
+      "reason": "drop",
+      "approach": 1.7624079438314812,
+      "departure": 1.6131421264445798,
+      "second": 0.9153057509134933,
+      "errors": {
+        "table": 0.027384634552284792,
+        "simple": 0.026974976996246625,
+        "first": 0.09695356335498406,
+        "reverse": 0.0421842942504147
+      }
+    },
+    {
+      "case": 4,
+      "rig": "high",
+      "damping": 1,
+      "first": 20,
+      "written": 24,
+      "estimate": 0.7569802364448206,
+      "contacts": 3,
+      "flights": 3,
+      "reason": "drop",
+      "approach": 1.5689775289255812,
+      "departure": 1.3191387971906672,
+      "second": 0.8407633461098701,
+      "errors": {
+        "table": 0.09257628263100015,
+        "simple": 0.09294097884235586,
+        "first": 0.13145381636797038,
+        "reverse": 0.3166063816299709
+      }
+    },
+    {
+      "case": 5,
+      "rig": "high",
+      "damping": 1,
+      "first": 20,
+      "written": 24,
+      "estimate": 0.7535818884247146,
+      "contacts": 3,
+      "flights": 3,
+      "reason": "drop",
+      "approach": 1.5542957885716155,
+      "departure": 1.2012640905633893,
+      "second": 0.7728671076612391,
+      "errors": {
+        "table": 0.19724083559220684,
+        "simple": 0.19760211915106463,
+        "first": 0.029974935041010342,
+        "reverse": 0.42445660622542425
+      }
+    },
+    {
+      "case": 6,
+      "rig": "shifted",
+      "damping": 1,
+      "first": 20,
+      "written": 24,
+      "estimate": 0.7947160980272276,
+      "contacts": 3,
+      "flights": 2,
+      "reason": "drop",
+      "approach": 1.6042063811745164,
+      "departure": 1.239588935740701,
+      "second": 0.772711635041084,
+      "errors": {
+        "table": 0.20382392244155767,
+        "simple": 0.2041968073163638,
+        "first": 0.03529969993669013,
+        "reverse": 0.37234814494642543
+      }
+    },
+    {
+      "case": 7,
+      "rig": "shifted",
+      "damping": 1,
+      "first": 20,
+      "written": 24,
+      "estimate": 0.7902933199746335,
+      "contacts": 3,
+      "flights": 2,
+      "reason": "rim_or_underside",
+      "approach": 1.608791057417137,
+      "departure": 1.321242532934726,
+      "second": 0.8212642200137158,
+      "errors": {
+        "table": 0.12629546819476145,
+        "simple": 0.12666941874069737,
+        "first": 0.04982570702303568,
+        "reverse": 0.3024166434125586
+      }
+    }
+  ],
+  "pins": {
+    "artifacts/cl570_passive_loss/aligned-7.json.gz": "fe12133ba12a608e2df600117934ccf4ed3ac89b3a8972fd5808912a51b9c5d5",
+    "scripts/continual/six_seconds_score.py": "3e1322955c84d2289d6d564a30d3af1b9bd8525a7efac0b8c753a086854fc11d",
+    "scripts/continual/six_seconds.py": "fd5a53932e6f5df4f657d598eac71a94f898871dcf2fa20d1aefad3e28995690",
+    "scripts/continual/surface_loss.py": "c38e668615851da7fdd7a951b0ffa483504b286bb6ea9217f8a2f886b0d85f52",
+    "artifacts/cl570_passive_loss/aligned-3.json.gz": "b6597b31af39a4ede61a180b6ed6109d1882104d57020da93d675bf29e73b11a",
+    "scripts/continual/passive_loss.py": "fbd2899052fbc5f9abc5d0de1a63abbe3e93495d0fd4b3b68aad46e4d1f8ad06",
+    "artifacts/cl570_passive_loss/PROTOCOL.md": "c6650113fdd1074f2d53ca27ee92979414ad81c03ebe19babd1a4252fa0a4414",
+    "scripts/continual/table_reflex_score.py": "c03c5fb26dd4159d1175c62eb77bdce5112cfab55cfb1ead9c298bbf5be5eccc",
+    "artifacts/cl166_impact_readout/observations.npz": "f2b98778cba6b35fec2a5d8cc7165015a9a7831008c72ad5d237f089ad00dce3",
+    "scripts/continual/wrist_exchange_score.py": "6fb3826123bc5871219b6e8f9eab62b65b3746ad6863888ded15531489a6d2a9",
+    "artifacts/cl570_passive_loss/aligned-4.json.gz": "032f7bf09e8a3f4d015f1bcc3a3fe6c59f39f2b1632bcd0de8df67ca0ab7eebe",
+    "artifacts/cl570_passive_loss/aligned-5.json.gz": "0648909baf757bbcf26ecb78b93764598e02de6d7228c2f19aa8d004a18dbb81",
+    "artifacts/cl570_passive_loss/aligned-2.json.gz": "90a66756aa87773ecaf59593d78e43070836530119dd6f659344dce414ff81dd",
+    "artifacts/cl570_passive_loss/aligned-6.json.gz": "56cdb3b048598574e651e2ebd9a1ff03aa8e9c34f41a801a266c48b7fad7bc3e",
+    "scripts/continual/roll_memory.py": "9774f8017350b754550adaca11ced768a1a0bad822a4880b6d1db244ea7d4296",
+    "artifacts/cl570_passive_loss/aligned-0.json.gz": "f2af9477d3e9df54ee592669f182aa443b9821db9d26cce700d20c787de82ba2",
+    "scripts/continual/aligned_hold.py": "699e58dc9feea1d1a36736d052e58ed54adc941ae27a9507d1b0589b1d647b9a",
+    "scripts/continual/snapshot_replay.py": "401706a3daff3723ec8c5d24334bce31e44ac7eebd4a1b8b4b056f46848a8054",
+    "scripts/continual/passive_loss_score.py": "90fa14fbfcc3889653394171a6e4a1dfaa7e66a33610b0bcfffdda3e212a68cc",
+    "artifacts/cl570_passive_loss/aligned-1.json.gz": "fc62c6952163689d628695a144e097c04c3185ec9413bea026a26a73f011c064",
+    "scripts/continual/transfer_audit.py": "4a1e146a134acff2063fd8cfb72f76c1e80e1ba58d308115034640dfa4e1fc3c"
+  }
+}

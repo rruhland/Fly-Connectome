@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · Table transfer after an identical first contact
+## Current checkpoint · December 18 · A visible difference can still make a bad correction
+
+[Passive prediction](../../artifacts/cl570_passive_loss/README.md) · [Surprise weighting](../../artifacts/cl572_loss_context/README.md) · [Averaging retest](../../artifacts/cl573_loss_retest/README.md) · [Table correction](../../artifacts/cl571_height_slope/README.md) · [Changed images](../../artifacts/cl574_shifted_vision/README.md) · [First drop protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
+
+The first optical rebound distinguished damping extremes and helped predict higher damping passive impacts. At lower damping the table estimate predicted better. The surprise model scored 25 vs 23 unchanged and 29 averaging. Averaging then scored 36 vs 38 unchanged, 33 frozen and nine aligned stationary under new conditions. Same first collision within each release. At higher damping it gained five on one setup and lost six on the other. Retire both updates. Keep the table joint inverse and CL569 aligned control. No supplied outgoing target. The initial posture, surveyed roll, crossing forecast and designed speed maintenance remain. Simulation only. CL562 is still the disconnected rehearsal. No hardware access or clearance.
+
+On 93 historical table decisions, a later estimate improved median height error to 3.05 mm on 92 labels. The joint derivative saved two returns and displaced five. Rendering 20 changed shots on five selected teacher movements showed all 15 large differences in the correct direction with at least 11 ticks before contact but only 14/20 under 10 mm error. Stop this correction before live games. No new live median. Preserve CL486 and report [CL488](../../artifacts/cl488_fresh_revision/README.md) and [CL523](../../artifacts/cl523_rolling_mode/README.md) separately.
+
+**Next direction.** Move away from single scalar updates. Prioritize replacing designed energy maintenance with learning from active table consequences and unrewarded observations. Compare to simple and frozen controls under matched first impacts. Measure both survival and flights, which diverged in CL572. Check CL541–549 and earlier work before proposing the experiment. On table, change what movements the motor can acquire. Explore a new teacher or direct motor trained for margin across arrival variation, with early live comparison and a hard stop on displaced returns. Avoid further tuning CL571 or using the CL574 paired sign as a live input. Keep simulation and recorded timing work separate from hardware.
+
+## Previous checkpoint · December 18 · Table transfer after an identical first contact
 
 [Matched passive start](../../artifacts/cl569_passive_start/README.md) · [Exchange prediction](../../artifacts/cl563_exchange_lag/README.md) · [Compensation](../../artifacts/cl564_quick_response/README.md) · [Contact fit](../../artifacts/cl565_edge_teacher/README.md) · [Other failures](../../artifacts/cl566_contact_retest/README.md) · [First position](../../artifacts/cl567_first_position/README.md) · [Bearing](../../artifacts/cl568_ray_seed/README.md) · [Disconnected rehearsal](../../artifacts/cl562_mount_guard/README.md)
 
