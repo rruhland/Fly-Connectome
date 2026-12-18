@@ -1,0 +1,5 @@
+# CL557 · Geometry independent of the blade outline
+
+One alternative after CL556. Use 81 dark disk centers in a known 88 mm square on white. Supply only the approximate four corner dot locations. Refine center coordinates by local optical contrast. Use a rigid metric fit initialized from a horizontal plane to avoid the flipped orientation in CL556. Reject severe residual or orientation failures. This is an independent file-only calibration diagnostic for a supported horizontal surface. No controller connection.
+
+Test rendered grayscale targets with perspective, blur, 8-bit rounding, random subpixel translations, ±1 px corner uncertainty per coordinate, two in-plane orientations and independent sensor noise over the same two rigs and four rolls as CL556. Use four replicates. Report rejected scenes. Require 90% acceptance, median error ≤.3° and maximum ≤.6° among accepted scenes per rig. Report separately with a .5° vertical-reference registration error. If the ideal registration trial fails, stop this single-view calibration family. Even a pass does not establish real registration, rigidity, target flatness or safe operation.
