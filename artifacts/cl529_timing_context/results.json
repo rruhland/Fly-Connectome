@@ -1,0 +1,266 @@
+{
+  "rows": [
+    {
+      "path": "artifacts/cl516_exposure_clock/online-0.json.gz",
+      "target": 0.0,
+      "tick": 14,
+      "second": [
+        0.0768206617869181,
+        0.6085146192725879
+      ],
+      "end": [
+        0.09587202470306565,
+        0.7433735881209413
+      ]
+    },
+    {
+      "path": "artifacts/cl521_clock_controls/online-0.json.gz",
+      "target": 0.0,
+      "tick": 14,
+      "second": [
+        0.05512411116737198,
+        0.2681369114807011
+      ],
+      "end": [
+        0.0868821910000696,
+        0.7182015651405246
+      ]
+    },
+    {
+      "path": "artifacts/cl521_clock_controls/frozen-0.json.gz",
+      "target": 0.0,
+      "tick": 14,
+      "second": [
+        0.05512411116737198,
+        0.2681369114807011
+      ],
+      "end": [
+        0.06076924793157134,
+        0.7111552618378629
+      ]
+    },
+    {
+      "path": "artifacts/cl521_clock_controls/cold-0.json.gz",
+      "target": 0.0,
+      "tick": 14,
+      "second": [
+        0.08143924303556489,
+        0.24803775706871806
+      ],
+      "end": [
+        0.08243539329263139,
+        0.715672513049651
+      ]
+    },
+    {
+      "path": "artifacts/cl521_clock_controls/assisted-0.json.gz",
+      "target": 0.0,
+      "tick": 14,
+      "second": [
+        0.0,
+        0.2991073818659185
+      ],
+      "end": [
+        0.12364886269063995,
+        0.8373963486863064
+      ]
+    },
+    {
+      "path": "artifacts/cl516_exposure_clock/online-1.json.gz",
+      "target": 0.0,
+      "tick": 14,
+      "second": [
+        0.05642318114601283,
+        0.5941757554588615
+      ],
+      "end": [
+        0.09199243000261098,
+        0.7295654069367672
+      ]
+    },
+    {
+      "path": "artifacts/cl516_exposure_clock/online-2.json.gz",
+      "target": 0.0,
+      "tick": 14,
+      "second": [
+        0.0533454710797398,
+        0.2175918546216209
+      ],
+      "end": [
+        0.08071415931285456,
+        0.6903707869230608
+      ]
+    },
+    {
+      "path": "artifacts/cl516_exposure_clock/online-3.json.gz",
+      "target": 0.0,
+      "tick": 14,
+      "second": [
+        0.054172257591810914,
+        0.3842320326042689
+      ],
+      "end": [
+        0.07226698144213309,
+        0.7291029555813819
+      ]
+    },
+    {
+      "path": "artifacts/cl516_exposure_clock/online-4.json.gz",
+      "target": 0.375,
+      "tick": 14,
+      "second": [
+        0.4516790339162545,
+        1.0
+      ],
+      "end": [
+        0.49021390620633576,
+        1.0
+      ]
+    },
+    {
+      "path": "artifacts/cl521_clock_controls/online-4.json.gz",
+      "target": 0.375,
+      "tick": 14,
+      "second": [
+        0.31113717491105,
+        0.6805730437148994
+      ],
+      "end": [
+        0.686758529210553,
+        1.0
+      ]
+    },
+    {
+      "path": "artifacts/cl521_clock_controls/frozen-4.json.gz",
+      "target": 0.375,
+      "tick": 14,
+      "second": [
+        0.31113717491105,
+        0.6805730437148994
+      ],
+      "end": [
+        0.6694635938343413,
+        1.0
+      ]
+    },
+    {
+      "path": "artifacts/cl521_clock_controls/cold-4.json.gz",
+      "target": 0.375,
+      "tick": 14,
+      "second": [
+        0.2354786922581164,
+        0.439677944119222
+      ],
+      "end": [
+        0.4827940636901864,
+        1.0
+      ]
+    },
+    {
+      "path": "artifacts/cl521_clock_controls/assisted-4.json.gz",
+      "target": 0.375,
+      "tick": 14,
+      "second": [
+        0.44871596545084325,
+        1.0
+      ],
+      "end": [
+        0.7155427352092676,
+        1.0
+      ]
+    },
+    {
+      "path": "artifacts/cl516_exposure_clock/online-5.json.gz",
+      "target": 0.375,
+      "tick": 14,
+      "second": [
+        0.4423439796651299,
+        1.0
+      ],
+      "end": [
+        0.48289510369808947,
+        1.0
+      ]
+    },
+    {
+      "path": "artifacts/cl516_exposure_clock/online-6.json.gz",
+      "target": 0.375,
+      "tick": 14,
+      "second": [
+        0.2252559589995273,
+        0.3496256829699907
+      ],
+      "end": [
+        0.4926636504923793,
+        1.0
+      ]
+    },
+    {
+      "path": "artifacts/cl516_exposure_clock/online-7.json.gz",
+      "target": 0.375,
+      "tick": 14,
+      "second": [
+        0.29865074246453344,
+        0.49771340577363854
+      ],
+      "end": [
+        0.46751362220275744,
+        1.0
+      ]
+    }
+  ],
+  "passed": true,
+  "summary": {
+    "second": {
+      "mae": [
+        0.07147051702892132,
+        0.34917781113787794,
+        0.1875,
+        0.1875
+      ],
+      "correct": [
+        8,
+        8
+      ]
+    },
+    "end": {
+      "mae": [
+        0.13640165593246795,
+        0.679677401642281,
+        0.1875,
+        0.1875
+      ],
+      "correct": [
+        8,
+        8
+      ]
+    }
+  },
+  "cpu": 0.3405021470000005,
+  "pins": {
+    "artifacts/cl516_exposure_clock/online-0.json.gz": "d2cc92fc14ac3f61a57425740cb971f95cd71ba5360560eedec5f635a564d255",
+    "scripts/continual/timing_context.py": "6b680df6f22871df899438bd4a6f19cfa9ac7ee1c085f6eedb64b8a9eb257506",
+    "artifacts/cl521_clock_controls/assisted-4.json.gz": "c7d26edaee7cc8efe4625a44c8824d15757d7f6857edd776a985112b49736f13",
+    "artifacts/cl521_clock_controls/frozen-4.json.gz": "1f16016fbc156c4687bf3cd7ee62b04c874b3749c41343c4e9d510b6c1a7f7b9",
+    "artifacts/cl521_clock_controls/cold-4.json.gz": "2067650ffcd397db3672b3ef75974fc96cf217f5d51f867cfc105b9dc94354e1",
+    "artifacts/cl516_exposure_clock/online-7.json.gz": "81156317564450be40ea037a6bac24aac186293ce53896fd3b63090f9b3505c5",
+    "artifacts/cl516_exposure_clock/online-5.json.gz": "fad41fb8453f942bee1541cfe9d57a319c168c979493fda795ab5ee65b9ab65c",
+    "artifacts/cl516_exposure_clock/online-2.json.gz": "50d6663a75214a12bf6b601ff0d9f786b7a44cff69dcf18a4d02b0849705483d",
+    "artifacts/cl413_achieved_motion/online/live-0.json.gz": "45fdac5325f63a1417c26d74308997e070edc4298b9967ac448e77a9cc983ed6",
+    "artifacts/cl521_clock_controls/online-0.json.gz": "5e203f37e87dcfd1b1511248cdf2a3badc0f1f3f8a286907a935e7670f0f3747",
+    "scripts/continual/portable_response_score.py": "a25b25b2be3ec1f905e9a8b96c95b4c9f4cd1b5ac262ee70eb242f9e31f15267",
+    "artifacts/cl516_exposure_clock/online-3.json.gz": "8fa41328f12214f228cce4faedd5224c91c0a2893b9b227249d3ed1bc6bb31d1",
+    "scripts/continual/phase_memory.py": "775f351cdcddf164399aca4362fdc743162cfc36647ae6e4edfea7f085f08477",
+    "artifacts/cl521_clock_controls/online-4.json.gz": "6a19ef46f6dadde7f7234b1a74e9e00116746189d7323d001d6ab2f7bde4c5d6",
+    "scripts/continual/phase_memory_score.py": "c9c8b955256bc3cf5ed2d40ff28d6a5dbdd334dcb89e53987a67b49d25d79e47",
+    "artifacts/cl529_timing_context/PROTOCOL.md": "c46a1120c28c02cbb316dc4ed37d8229d7cccd5ac950adf24294279feb8bc75c",
+    "artifacts/cl516_exposure_clock/online-6.json.gz": "ba4724a10e94377ba130f2b3735006f2910af095e4d6655a1880ed82cc1114db",
+    "artifacts/cl516_exposure_clock/online-4.json.gz": "ed27e910786adea596623e61aff8331dbeab201e988bc527cebe6daed7712d16",
+    "artifacts/cl521_clock_controls/assisted-0.json.gz": "5bce01feca512564bb8bd629c38cd6753ba71829e06176728b985223d922d8a3",
+    "artifacts/cl521_clock_controls/frozen-0.json.gz": "86e30c7e69264bec9e2289d82ea61182d3b9ea488358d7865601993d86327fba",
+    "scripts/continual/clock_controls.py": "efb3c24887510583e4b484fab4b02f4e90e50354ad58bc725a43a0bd573c998d",
+    "artifacts/cl521_clock_controls/cold-0.json.gz": "ae24686b631d253f4b27b38f380efe583b343155d34cc4a9ab40efc52cc6dc7d",
+    "artifacts/cl516_exposure_clock/online-1.json.gz": "bc8da43fb9caca8d31c6b587e3d478f87d6a2d4dcfd65226fe2ac3337d63fabc",
+    "scripts/continual/snapshot_replay.py": "401706a3daff3723ec8c5d24334bce31e44ac7eebd4a1b8b4b056f46848a8054"
+  }
+}

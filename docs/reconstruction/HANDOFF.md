@@ -1,6 +1,18 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · Timing and the controller both change what can be learned
+## Current checkpoint · December 18 · Hard faults disappear from the visible learning signal
+
+[Public outcome](../../artifacts/cl532_optic_departure/README.md) · [Face contact](../../artifacts/cl531_face_center/README.md) · [Timing in motion](../../artifacts/cl530_learned_lead/README.md) · [Compact inverse](../../artifacts/cl533_compact_updates/README.md) · [Load and RGB](../../artifacts/cl535_compute_reserve/README.md) · [Real trial](../../artifacts/so101_first_drop/REAL_TRIAL.md)
+
+Preserve CL486 rolling, CL488 and CL523 for reporting. No fresh complete games in this block. The descriptive median across the latter two 24-start rosters is 2. No shared architecture qualification. CL531 on the 93 CL486 development decisions learned to predict where a queued movement meets the incoming ball using earlier angle histories. Ten high-risk cases were all later faults, including every complete miss. A transverse correction gained one legal return, no stable saves and tied both controls. Stop editing queued movements this way.
+
+CL532 camera-derived departure velocity existed on all 69 wins but only 11 of 24 faults. Carrying the outcome fit improved readable predictions on both halves vs frozen, .771 vs .791 m/s overall and .907 cold. It slightly worsened recall and did little for faults. Next use every attempt, including missing observations. Learn from public no-return outcomes, incoming tracks, signed face offset and whatever trajectory prefix exists. Check separate opening and later-shot effects. Make the new model change continuous movements and measure wins displaced early. Avoid more isolated timing offsets and tiny trajectory edits. Consider an alternative demonstration distribution with genuinely different early movement and recovery. Compare to the prior fault and movement studies before committing.
+
+The CL528 table response memory transferred a rough estimate of actuation delay from the first two movements on early reads. CL529 separated all 16 familiar shifted vs normal histories but the combined change confounds load with delay. CL530 active compensation lost flights, 35 vs fixed 42 and unchanged 52. Stop it. Preserve CL524 early read with CL516 exposure dating, no explicit lateral or rise input. Reciprocal movement response, level starting plane and gravity remain assumptions. Keep testing table to immediate bounce transfer with matched frozen and cold controls.
+
+CL533 compact updates reproduced all checked commands and final learned states exactly. CL534 disconnected compact_guard is available for private file-only work. Seven of 3,350 motor calculations ran late under load vs 19 originally. Reducing concurrent work helped, but CL535 still saw a 65 ms stall and a stale observation stop in one of two synthetic RGB replays. Keep independent physical stopping and explicit permission. Hardware, registration, attachment and physical timing remain unverified. Private registration and synthetic recordings are local only.
+
+## Previous checkpoint · December 18 · Timing and the controller both change what can be learned
 
 [Table](../../artifacts/cl523_rolling_mode/README.md) · [Read phase](../../artifacts/cl524_wrist_exchange/README.md) · [Body response](../../artifacts/cl525_relative_drive/README.md) · [Deadlines](../../artifacts/cl526_write_guard/README.md) · [Active transfer](../../artifacts/cl527_conditional_drive/README.md) · [Physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md)
 

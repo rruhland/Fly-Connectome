@@ -1,0 +1,60 @@
+{
+  "cases": [
+    {
+      "images": {
+        "outside": 18,
+        "both": 97,
+        "missing": 2,
+        "outside_record": 1
+      },
+      "minimum_slack_ms": 10.401429,
+      "stop": 234,
+      "reason": "expired",
+      "moves": 44,
+      "first": 10,
+      "last": 170,
+      "slack_ns": 8315256,
+      "peak_ns": 1057120
+    },
+    {
+      "images": {
+        "outside": 7,
+        "both": 87,
+        "outside_record": 1
+      },
+      "minimum_slack_ms": 11.850582,
+      "stop": null,
+      "reason": null,
+      "moves": 19,
+      "first": 10,
+      "last": 74,
+      "slack_ns": 9715570,
+      "peak_ns": 424893
+    }
+  ],
+  "cpu": 2.9364967089999996,
+  "pins": {
+    "artifacts/cl460_six_seconds/online-0.json.gz": "1d4f31bb408d24450fe1b60ef1f243d8bf40740b0479341c39231fb112ee5752",
+    "scripts/continual/image_queue.py": "9dffc6202cd321a546c8178ac3fa17827c23c472b855e72eb309764a9cfef5f6",
+    "scripts/continual/write_guard_score.py": "0f0770e2663f10455ed2be5cc9cfa818a4e3ee003ca2695e93f7d9e34d8b3140",
+    "scripts/continual/compute_reserve.py": "2dadc181b03b3add18c8761f68be0f6808d38404f99efa4d0f13ba40adbfde73",
+    "scripts/continual/guarded_read.py": "6b7657542b1682036f16784d1a2b6bb3360166b8106e5033df703294ddfaede5",
+    "scripts/continual/guarded_exposure.py": "be7b9b90cfeece6ce65d0bbc6a756b15b32206a7a2f6cef056fe58b5114f2e86",
+    "scripts/continual/guarded_exposure_score.py": "37d5c9cf88d79f8ade6a7ae94b4cb7a97466ba14914b4d1fbe1cc7bb4eecf9e0",
+    "scripts/continual/compact_guard.py": "5acbe7d880ee21122de9dc4dcbe85ffafffe8e1259616e2edb6e889adf54521f",
+    "scripts/continual/rehearsal_stop.py": "445b36e6bf177ba09b29f5cbc515839abe72921c4bc485d2a3612b75bc1367a3",
+    "artifacts/cl535_compute_reserve/PROTOCOL.md": "f1f499c92473f73dda4de4e6bf05bc7c4e79ed867205e43f7f5a9f03345fda62",
+    "artifacts/cl448_table_snapshot/table.npz": "e1347e6d3b892251f5cd086d9e00e5a34d3a42e52677fea51ee6ca2cd537e91c",
+    "artifacts/cl460_six_seconds/online-1.json.gz": "5f779efba62133205aa3b01f4a4760e497375111a5e481591be17d425ce892b8",
+    "scripts/continual/async_views.py": "3960d4ee34bf5733419a020268e02a781b7106ab98dac10ca6a793ab51ededc1",
+    "scripts/continual/transfer_audit.py": "4a1e146a134acff2063fd8cfb72f76c1e80e1ba58d308115034640dfa4e1fc3c",
+    "scripts/continual/compact_updates.py": "b69cf79e57926476b0b14a43bbe7055515ddb731b10581f4ccb67636afc7d9ec",
+    "scripts/continual/compact_updates_score.py": "32b9eb1535f8f1007b4c00fc2c6618911aefb16846152fc3b4c279b32d274e0b",
+    "scripts/continual/fast_white.cpp": "2edc03cc708d9e20fd76abb72bb2dbea65a167b8d5c5adfc1dd85c2afce07c6d",
+    "scripts/continual/compact_rgb.py": "0d41fc43f2b7c4b7db7d2a8304edaa2bf20c7aeb765bd5aa495f7db591905eeb",
+    "scripts/continual/deferred_read.py": "8eb9117b2f6fb9050eef0c3c70f38c0e85e4b6411eea1eef80dc20f12007e540",
+    "scripts/continual/write_guard.py": "44ba08eeef3ae3f233a638b174305211620bf22ce4c205391ce1ff297df5d04b",
+    "scripts/continual/shadow.py": "13fb88af9e02f447ab420d098011dab4db9d48699b9d818afc94362df29a6da4",
+    "scripts/continual/staggered_preflight.py": "144d939ab4e3e8d8dbba824472cb325855946accfac62995f9a214b040eede0b"
+  }
+}
