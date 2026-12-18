@@ -1,4 +1,6 @@
 """CL509. Separate sensorimotor experience from task success."""
+from copy import deepcopy
+from functools import lru_cache
 from pathlib import Path
 import sys
 from . import scatter as job, achieved_motion as inverse, live_revision as live
@@ -10,6 +12,7 @@ SOURCE = live.ROOT/'online/live-0.json.gz'
 SLOTS = (0,1,2,4,5,6)
 
 
+@lru_cache(maxsize=1)
 def learn():
     data = live.prior._read(SOURCE)
     assert all(live.digest(p)==h for p,h in data['pins'].items())
@@ -43,7 +46,7 @@ def learn():
 
 def build(role,*_):
     bus = study.snapshot.restore(slow=True)
-    bus.player.model = learn()[0][role]
+    bus.player.model = deepcopy(learn()[0][role])
     return study.interface.Limited(bus,False).step
 
 
