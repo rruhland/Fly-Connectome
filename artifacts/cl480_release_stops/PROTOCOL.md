@@ -1,0 +1,7 @@
+# CL480 · Recover drive from blocked actuators after a fresh sighting
+
+A read-only review by table_mechanics found a distinct failure on slow descending CL467 shots (public height forecast below 1 m, vertical velocity negative, forward approach speed under 3.2 m/s). All selected are known losses. In both histories 8395, 3081 and 11280 contacted within 49 mm of the center. They departed steeply upward with limited forward speed. The original commands often push into a reference limit. Test the mechanical hypothesis before any new live games. The trigger and parameters were informed by these development data.
+
+Preserve the first 18 commands. Use one new incoming public reading to estimate the remaining time to y = −1.68 m. Compare original, coordinated pan and wrist adjustment, drive by replacing shoulder and elbow rates through contact, both, half-strength both, both on the old clock, and both starting drive one tick earlier. This is a diagnostic action set. No new player. Include every selected opportunity and verify originals and unaltered prefixes on all 161. A missing or invalid update leaves commands unchanged.
+
+Require at least two stable rescues per history from one common combined treatment, more than either component, and higher summed legal counts than using the old clock. Require at least two distinct recovered launches. Record direction of exit and contact changes. Stop this combination on failure. Do not infer generalization from these selected historical losses. A pass needs very different inputs before adoption.
