@@ -1,0 +1,371 @@
+{
+  "rows": [
+    {
+      "supplied": {
+        "flights": 8,
+        "peak": 14.7,
+        "censored": false,
+        "ticks": 237,
+        "drift": 90.0,
+        "late": 237,
+        "first": 0,
+        "motor_p99": 2.6328019999999968,
+        "loop_p99": 138.30698439999983,
+        "reason": "drop",
+        "first_change": null
+      },
+      "online": {
+        "flights": 6,
+        "peak": 24.2,
+        "censored": false,
+        "ticks": 188,
+        "drift": 103.9,
+        "late": 188,
+        "first": 0,
+        "motor_p99": 5.656428399999987,
+        "loop_p99": 256.4641914499999,
+        "reason": "rim_or_underside",
+        "first_change": 14,
+        "final": 0.07365675062136479,
+        "n": 56,
+        "first_update": [
+          13,
+          -9.181276134233674
+        ]
+      },
+      "frozen": {
+        "flights": 5,
+        "peak": 7.5,
+        "censored": false,
+        "ticks": 258,
+        "drift": 84.5,
+        "late": 258,
+        "first": 0,
+        "motor_p99": 4.800442639999998,
+        "loop_p99": 184.5085819300001,
+        "reason": "rim_or_underside",
+        "first_change": 14,
+        "final": -9.06232013400457,
+        "n": 0,
+        "first_update": null
+      },
+      "cold": {
+        "flights": 9,
+        "peak": 28.2,
+        "censored": false,
+        "ticks": 182,
+        "drift": 82.9,
+        "late": 182,
+        "first": 0,
+        "motor_p99": 16.979022,
+        "loop_p99": 144.84692922999997,
+        "reason": "drop",
+        "first_change": 10,
+        "final": -10.255283134105447,
+        "n": 40,
+        "first_update": [
+          13,
+          -10.480779095687275
+        ]
+      }
+    },
+    {
+      "supplied": {
+        "flights": 3,
+        "peak": 13.9,
+        "censored": false,
+        "ticks": 192,
+        "drift": 84.0,
+        "late": 192,
+        "first": 0,
+        "motor_p99": 1.4936055499999998,
+        "loop_p99": 147.85534179,
+        "reason": "rim_or_underside",
+        "first_change": null
+      },
+      "online": {
+        "flights": 5,
+        "peak": 16.1,
+        "censored": false,
+        "ticks": 174,
+        "drift": 89.4,
+        "late": 174,
+        "first": 0,
+        "motor_p99": 7.960115820000004,
+        "loop_p99": 281.6716635600001,
+        "reason": "rim_or_underside",
+        "first_change": 10,
+        "final": 0.03011802944011821,
+        "n": 54,
+        "first_update": [
+          13,
+          -9.181276134233674
+        ]
+      },
+      "frozen": {
+        "flights": 4,
+        "peak": 27.2,
+        "censored": false,
+        "ticks": 220,
+        "drift": 81.0,
+        "late": 220,
+        "first": 0,
+        "motor_p99": 7.348482849999996,
+        "loop_p99": 180.28709787000003,
+        "reason": "rim_or_underside",
+        "first_change": 10,
+        "final": -9.06232013400457,
+        "n": 0,
+        "first_update": null
+      },
+      "cold": {
+        "flights": 3,
+        "peak": 28.7,
+        "censored": false,
+        "ticks": 130,
+        "drift": 79.3,
+        "late": 130,
+        "first": 0,
+        "motor_p99": 6.369721519999999,
+        "loop_p99": 141.87934519999996,
+        "reason": "drop",
+        "first_change": 10,
+        "final": -4.321292419195288,
+        "n": 29,
+        "first_update": [
+          13,
+          -10.020219089417253
+        ]
+      }
+    },
+    {
+      "supplied": {
+        "flights": 5,
+        "peak": 9.7,
+        "censored": false,
+        "ticks": 242,
+        "drift": 91.8,
+        "late": 242,
+        "first": 0,
+        "motor_p99": 4.550629799999999,
+        "loop_p99": 139.1757915,
+        "reason": "rim_or_underside",
+        "first_change": null
+      },
+      "online": {
+        "flights": 5,
+        "peak": 28.1,
+        "censored": false,
+        "ticks": 178,
+        "drift": 74.1,
+        "late": 178,
+        "first": 0,
+        "motor_p99": 7.55921396000001,
+        "loop_p99": 281.63429182999863,
+        "reason": "drop",
+        "first_change": 10,
+        "final": -0.07596586592118482,
+        "n": 59,
+        "first_update": [
+          13,
+          -9.181276134233674
+        ]
+      },
+      "frozen": {
+        "flights": 5,
+        "peak": 28.0,
+        "censored": false,
+        "ticks": 187,
+        "drift": 101.8,
+        "late": 187,
+        "first": 0,
+        "motor_p99": 6.143245879999978,
+        "loop_p99": 169.45016621999997,
+        "reason": "rim_or_underside",
+        "first_change": 10,
+        "final": -9.06232013400457,
+        "n": 0,
+        "first_update": null
+      },
+      "cold": {
+        "flights": 4,
+        "peak": 28.2,
+        "censored": false,
+        "ticks": 170,
+        "drift": 104.4,
+        "late": 170,
+        "first": 0,
+        "motor_p99": 5.252829759999999,
+        "loop_p99": 149.41385001000006,
+        "reason": "drop",
+        "first_change": 10,
+        "final": -0.07623881510019359,
+        "n": 60,
+        "first_update": [
+          13,
+          -10.62800752181995
+        ]
+      }
+    },
+    {
+      "supplied": {
+        "flights": 9,
+        "peak": 28.6,
+        "censored": false,
+        "ticks": 244,
+        "drift": 78.1,
+        "late": 244,
+        "first": 0,
+        "motor_p99": 2.2451805899999977,
+        "loop_p99": 102.15468573999998,
+        "reason": "drop",
+        "first_change": null
+      },
+      "online": {
+        "flights": 7,
+        "peak": 26.5,
+        "censored": false,
+        "ticks": 157,
+        "drift": 67.7,
+        "late": 157,
+        "first": 0,
+        "motor_p99": 1.7868598199999992,
+        "loop_p99": 147.64200891999997,
+        "reason": "drop",
+        "first_change": 12,
+        "final": -9.799508023475234,
+        "n": 33,
+        "first_update": [
+          13,
+          -9.181276134233674
+        ]
+      },
+      "frozen": {
+        "flights": 5,
+        "peak": 20.7,
+        "censored": false,
+        "ticks": 246,
+        "drift": 88.9,
+        "late": 246,
+        "first": 0,
+        "motor_p99": 8.813247700000002,
+        "loop_p99": 207.23762160000035,
+        "reason": "rim_or_underside",
+        "first_change": 12,
+        "final": -9.06232013400457,
+        "n": 0,
+        "first_update": null
+      },
+      "cold": {
+        "flights": 8,
+        "peak": 22.7,
+        "censored": false,
+        "ticks": 198,
+        "drift": 73.7,
+        "late": 198,
+        "first": 0,
+        "motor_p99": 7.472350679999785,
+        "loop_p99": 171.15358940000002,
+        "reason": "drop",
+        "first_change": 12,
+        "final": -8.619056637822291,
+        "n": 38,
+        "first_update": [
+          13,
+          -10.43807237042439
+        ]
+      }
+    }
+  ],
+  "outcomes": {
+    "online": {
+      "supplied": {
+        "deltas": [
+          -2,
+          2,
+          0,
+          -2
+        ],
+        "total": -2,
+        "without_best": -4,
+        "transfers": false
+      },
+      "frozen": {
+        "deltas": [
+          1,
+          1,
+          0,
+          2
+        ],
+        "total": 4,
+        "without_best": 2,
+        "transfers": true
+      },
+      "cold": {
+        "deltas": [
+          -3,
+          2,
+          1,
+          -1
+        ],
+        "total": -1,
+        "without_best": -3,
+        "transfers": false
+      },
+      "replace": false
+    },
+    "frozen": {
+      "supplied": {
+        "deltas": [
+          -3,
+          1,
+          0,
+          -4
+        ],
+        "total": -6,
+        "without_best": -7,
+        "transfers": false
+      },
+      "cold": {
+        "deltas": [
+          -4,
+          1,
+          1,
+          -3
+        ],
+        "total": -5,
+        "without_best": -6,
+        "transfers": false
+      },
+      "replace": false
+    }
+  },
+  "prior": -9.06232013400457,
+  "samples": 2158,
+  "cpu": 236.95481148200003,
+  "pins": {
+    "artifacts/cl500_fall_memory/online-3.json.gz": "104fe2c1a078d84aca09b13b5fdd37b30763284c7574abd5ea90f688f2b1bdb8",
+    "scripts/continual/optical_retest.py": "99eed5a01e9c3f1b60594d30189594ecda88161e4f351b220d890fbac83f3a31",
+    "artifacts/cl500_fall_memory/online-0.json.gz": "e65c08b2ecbe0da3cabd8e28c3cfa4a8854bb0c363184b28063fe1fc81ae4761",
+    "artifacts/cl500_fall_memory/cold-3.json.gz": "d800ab3528abd1b8933e3d17d22fbe4f2e244aa2d8a0e4b77d362f7f9842a658",
+    "scripts/continual/fall_memory.py": "f7966dfe7effc2c691899a0fbcab5b56842d25c525f41346da1eda692a61c783",
+    "artifacts/cl500_fall_memory/cold-2.json.gz": "181ba63d35cd91f569d7a2401bd1b5455bf4739f0bf71b4c8832f59c4297fe36",
+    "artifacts/cl500_fall_memory/frozen-0.json.gz": "d08c94dd2e20ab6ca5c2cf402aecd3eb8c77a3c920276e6267c3a386387d5acf",
+    "scripts/continual/deferred_read.py": "8eb9117b2f6fb9050eef0c3c70f38c0e85e4b6411eea1eef80dc20f12007e540",
+    "artifacts/cl494_deferred_read/online-0.json.gz": "2b9da2541ba199691c9f680a10726aa9637ef5c9a7e8bcab37b7bd870f5612db",
+    "artifacts/cl499_optical_retest/raw-0.json.gz": "407cce217b6926f91ecfbc69733cd521e02206c5b4b9b94af30ae667417e5774",
+    "artifacts/cl500_fall_memory/frozen-3.json.gz": "c89448c6799949fb209fbeb3bb667ad768482a072da43b05523d6e1e2687c9b6",
+    "artifacts/cl500_fall_memory/online-2.json.gz": "b2a759b785385c7661df25e83d317921d988a5fee87cfe860abb399bf3e62ad9",
+    "artifacts/cl500_fall_memory/cold-0.json.gz": "f216ee80c0a954aab68bd251fe89c3790cc718d4a7d44297a94fedadf2dd1d42",
+    "scripts/continual/optical_persistence_score.py": "c3c263cf241ab7e0dbae4dcc18db6655d502f7805e75f0a6b6910d163da44e14",
+    "artifacts/cl500_fall_memory/frozen-1.json.gz": "4dcf2d09f84b08a947a8f7fe7908c8bc18375214524dc0dbe7cb4a5e39f61137",
+    "scripts/continual/transfer_audit.py": "4a1e146a134acff2063fd8cfb72f76c1e80e1ba58d308115034640dfa4e1fc3c",
+    "artifacts/cl494_deferred_read/online-1.json.gz": "02ed8927e4bb7d942b53937568ad34375b2cd01891387972d98c6b0f5c2c78c1",
+    "artifacts/cl500_fall_memory/cold-1.json.gz": "f3318af31d22c16a829ab884a1ed6d6f258097cb0bc7f645e7f3d90f286a8107",
+    "artifacts/cl499_optical_retest/raw-1.json.gz": "1b40d2eb12285692cc0b7f29395bcc2fc4f889b83b808cbdfa172b40ac4e792a",
+    "artifacts/cl500_fall_memory/frozen-2.json.gz": "9109d62a6426d9d1f2d6a8277586a44a87a40f6d44fc6da60757412ac6a4d162",
+    "artifacts/cl500_fall_memory/online-1.json.gz": "71e838f55e206f65d2369f3849ed7bb5c9c040257b117d34d05ab847c85f2fa5",
+    "scripts/continual/fall_memory_trials.py": "0cff417a2c52c716263553829dc78f1394b288b1837d0461af48d276eba3cbea",
+    "scripts/continual/six_seconds_score.py": "3e1322955c84d2289d6d564a30d3af1b9bd8525a7efac0b8c753a086854fc11d"
+  }
+}

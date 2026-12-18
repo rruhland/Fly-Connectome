@@ -1,0 +1,564 @@
+{
+  "rows": [
+    {
+      "supplied": {
+        "flights": 8,
+        "peak": 14.7,
+        "censored": false,
+        "ticks": 237,
+        "drift": 90.0,
+        "late": 237,
+        "first": 0,
+        "motor_p99": 2.6328019999999968,
+        "loop_p99": 138.30698439999983,
+        "reason": "drop",
+        "first_change": null
+      },
+      "online": {
+        "flights": 6,
+        "peak": 9.5,
+        "censored": false,
+        "ticks": 272,
+        "drift": 83.6,
+        "late": 272,
+        "first": 0,
+        "motor_p99": 13.779523800000009,
+        "loop_p99": 144.35103881,
+        "reason": "rim_or_underside",
+        "first_change": 30,
+        "final": -9.66301112365188,
+        "n": 95,
+        "first_update": [
+          13,
+          -9.885330796742371
+        ]
+      },
+      "frozen": {
+        "flights": 6,
+        "peak": 8.4,
+        "censored": false,
+        "ticks": 203,
+        "drift": 81.0,
+        "late": 203,
+        "first": 0,
+        "motor_p99": 3.4382933199999965,
+        "loop_p99": 167.31997627999993,
+        "reason": "rim_or_underside",
+        "first_change": 78,
+        "final": -9.801382785825417,
+        "n": 0,
+        "first_update": null
+      },
+      "cold": {
+        "flights": 6,
+        "peak": 26.5,
+        "censored": false,
+        "ticks": 194,
+        "drift": 86.9,
+        "late": 194,
+        "first": 0,
+        "motor_p99": 30.152772479999676,
+        "loop_p99": 283.6979653999998,
+        "reason": "drop",
+        "first_change": 10,
+        "final": -9.381912547113544,
+        "n": 57,
+        "first_update": [
+          13,
+          -53.40318906153781
+        ]
+      },
+      "pooled": {
+        "flights": 7,
+        "peak": 8.0,
+        "censored": false,
+        "ticks": 221,
+        "drift": 87.5,
+        "late": 221,
+        "first": 0,
+        "motor_p99": 9.2096062,
+        "loop_p99": 184.97341820000005,
+        "reason": "rim_or_underside",
+        "first_change": 14,
+        "final": -9.575315993640512,
+        "n": 67,
+        "first_update": [
+          13,
+          -9.555493078485744
+        ]
+      }
+    },
+    {
+      "supplied": {
+        "flights": 3,
+        "peak": 13.9,
+        "censored": false,
+        "ticks": 192,
+        "drift": 84.0,
+        "late": 192,
+        "first": 0,
+        "motor_p99": 1.4936055499999998,
+        "loop_p99": 147.85534179,
+        "reason": "rim_or_underside",
+        "first_change": null
+      },
+      "online": {
+        "flights": 6,
+        "peak": 23.0,
+        "censored": false,
+        "ticks": 196,
+        "drift": 76.8,
+        "late": 196,
+        "first": 0,
+        "motor_p99": 3.09178389,
+        "loop_p99": 172.9883089500004,
+        "reason": "rim_or_underside",
+        "first_change": 16,
+        "final": -9.496436571900352,
+        "n": 63,
+        "first_update": [
+          13,
+          -9.83825557854675
+        ]
+      },
+      "frozen": {
+        "flights": 5,
+        "peak": 28.7,
+        "censored": false,
+        "ticks": 226,
+        "drift": 88.3,
+        "late": 226,
+        "first": 0,
+        "motor_p99": 5.147571639999997,
+        "loop_p99": 225.759291,
+        "reason": "rim_or_underside",
+        "first_change": 16,
+        "final": -9.801382785825417,
+        "n": 0,
+        "first_update": null
+      },
+      "cold": {
+        "flights": 6,
+        "peak": 18.5,
+        "censored": false,
+        "ticks": 180,
+        "drift": 74.1,
+        "late": 180,
+        "first": 0,
+        "motor_p99": 8.88866822999999,
+        "loop_p99": 259.3615707400001,
+        "reason": "drop",
+        "first_change": 10,
+        "final": -9.637757476028481,
+        "n": 36,
+        "first_update": [
+          13,
+          -15.232351947908572
+        ]
+      },
+      "pooled": {
+        "flights": 3,
+        "peak": 30.5,
+        "censored": false,
+        "ticks": 227,
+        "drift": 48.5,
+        "late": 227,
+        "first": 0,
+        "motor_p99": 4.480762910000012,
+        "loop_p99": 162.34706278,
+        "reason": "drop",
+        "first_change": 10,
+        "final": -9.33433782691924,
+        "n": 77,
+        "first_update": [
+          13,
+          -9.514154489640198
+        ]
+      }
+    },
+    {
+      "supplied": {
+        "flights": 5,
+        "peak": 9.7,
+        "censored": false,
+        "ticks": 242,
+        "drift": 91.8,
+        "late": 242,
+        "first": 0,
+        "motor_p99": 4.550629799999999,
+        "loop_p99": 139.1757915,
+        "reason": "rim_or_underside",
+        "first_change": null
+      },
+      "online": {
+        "flights": 8,
+        "peak": 11.0,
+        "censored": false,
+        "ticks": 221,
+        "drift": 91.7,
+        "late": 221,
+        "first": 0,
+        "motor_p99": 10.258463200000005,
+        "loop_p99": 232.6192854,
+        "reason": "rim_or_underside",
+        "first_change": 52,
+        "final": -9.55629178063698,
+        "n": 64,
+        "first_update": [
+          13,
+          -9.890604337126575
+        ]
+      },
+      "frozen": {
+        "flights": 5,
+        "peak": 9.7,
+        "censored": false,
+        "ticks": 242,
+        "drift": 91.8,
+        "late": 242,
+        "first": 0,
+        "motor_p99": 6.697588799999985,
+        "loop_p99": 189.3721912000002,
+        "reason": "rim_or_underside",
+        "first_change": null,
+        "final": -9.801382785825417,
+        "n": 0,
+        "first_update": null
+      },
+      "cold": {
+        "flights": 6,
+        "peak": 18.9,
+        "censored": false,
+        "ticks": 197,
+        "drift": 79.3,
+        "late": 197,
+        "first": 0,
+        "motor_p99": 4.7875354599999635,
+        "loop_p99": 212.18076372,
+        "reason": "rim_or_underside",
+        "first_change": 10,
+        "final": -9.397743933494382,
+        "n": 63,
+        "first_update": [
+          13,
+          -31.0147279835024
+        ]
+      },
+      "pooled": {
+        "flights": 7,
+        "peak": 26.9,
+        "censored": false,
+        "ticks": 180,
+        "drift": 105.6,
+        "late": 180,
+        "first": 0,
+        "motor_p99": 7.924937699999999,
+        "loop_p99": 165.62372195000006,
+        "reason": "rim_or_underside",
+        "first_change": 10,
+        "final": -9.536501435793088,
+        "n": 47,
+        "first_update": [
+          13,
+          -9.559812422720634
+        ]
+      }
+    },
+    {
+      "supplied": {
+        "flights": 9,
+        "peak": 28.6,
+        "censored": false,
+        "ticks": 244,
+        "drift": 78.1,
+        "late": 244,
+        "first": 0,
+        "motor_p99": 2.2451805899999977,
+        "loop_p99": 102.15468573999998,
+        "reason": "drop",
+        "first_change": null
+      },
+      "online": {
+        "flights": 7,
+        "peak": 13.3,
+        "censored": false,
+        "ticks": 260,
+        "drift": 77.3,
+        "late": 260,
+        "first": 0,
+        "motor_p99": 4.230600689999992,
+        "loop_p99": 164.70201961,
+        "reason": "rim_or_underside",
+        "first_change": 24,
+        "final": -9.549111822803157,
+        "n": 92,
+        "first_update": [
+          13,
+          -9.87918204693534
+        ]
+      },
+      "frozen": {
+        "flights": 6,
+        "peak": 18.0,
+        "censored": false,
+        "ticks": 207,
+        "drift": 86.5,
+        "late": 207,
+        "first": 0,
+        "motor_p99": 2.579803459999999,
+        "loop_p99": 122.29947457999997,
+        "reason": "rim_or_underside",
+        "first_change": 102,
+        "final": -9.801382785825417,
+        "n": 0,
+        "first_update": null
+      },
+      "cold": {
+        "flights": 8,
+        "peak": 20.1,
+        "censored": false,
+        "ticks": 152,
+        "drift": 74.1,
+        "late": 152,
+        "first": 0,
+        "motor_p99": 30.52803075,
+        "loop_p99": 341.4582144900004,
+        "reason": "rim_or_underside",
+        "first_change": 12,
+        "final": -9.859945025824718,
+        "n": 23,
+        "first_update": [
+          13,
+          -28.362480042941584
+        ]
+      },
+      "pooled": {
+        "flights": 6,
+        "peak": 15.7,
+        "censored": false,
+        "ticks": 198,
+        "drift": 93.7,
+        "late": 198,
+        "first": 0,
+        "motor_p99": 8.241453359999992,
+        "loop_p99": 210.98384214000004,
+        "reason": "rim_or_underside",
+        "first_change": 12,
+        "final": -9.508632769618641,
+        "n": 53,
+        "first_update": [
+          13,
+          -9.550361505601183
+        ]
+      }
+    }
+  ],
+  "outcomes": {
+    "online": {
+      "supplied": {
+        "deltas": [
+          -2,
+          3,
+          3,
+          -2
+        ],
+        "total": 2,
+        "without_best": -1,
+        "transfers": false
+      },
+      "frozen": {
+        "deltas": [
+          0,
+          1,
+          3,
+          1
+        ],
+        "total": 5,
+        "without_best": 2,
+        "transfers": true
+      },
+      "cold": {
+        "deltas": [
+          0,
+          0,
+          2,
+          -1
+        ],
+        "total": 1,
+        "without_best": -1,
+        "transfers": false
+      },
+      "pooled": {
+        "deltas": [
+          -1,
+          3,
+          1,
+          1
+        ],
+        "total": 4,
+        "without_best": 1,
+        "transfers": true
+      },
+      "replace": false,
+      "passes": false
+    },
+    "frozen": {
+      "supplied": {
+        "deltas": [
+          -2,
+          2,
+          0,
+          -3
+        ],
+        "total": -3,
+        "without_best": -5,
+        "transfers": false
+      },
+      "cold": {
+        "deltas": [
+          0,
+          -1,
+          -1,
+          -2
+        ],
+        "total": -4,
+        "without_best": -4,
+        "transfers": false
+      },
+      "pooled": {
+        "deltas": [
+          -1,
+          2,
+          -2,
+          0
+        ],
+        "total": -1,
+        "without_best": -3,
+        "transfers": false
+      },
+      "replace": false,
+      "passes": false
+    }
+  },
+  "prior": -9.801382785825416,
+  "samples": 2158,
+  "cpu": 355.7905962330001,
+  "parameters": [
+    [
+      -9.801382785825416,
+      0.14151508310975572
+    ],
+    [
+      -9.456506179631571,
+      0.0
+    ]
+  ],
+  "recorded": [
+    {
+      "online": [
+        -9.551786373935409,
+        0.14050071173323075
+      ],
+      "frozen": [
+        -9.801382785825417,
+        0.14151508310975575
+      ],
+      "cold": [
+        -9.614657388777154,
+        1.2015343491141548
+      ],
+      "pooled": [
+        -9.423438891014992,
+        0.0
+      ]
+    },
+    {
+      "online": [
+        -9.429779242405857,
+        0.1378702824676001
+      ],
+      "frozen": [
+        -9.801382785825417,
+        0.14151508310975575
+      ],
+      "cold": [
+        -9.170148479104833,
+        -0.0017795866010015533
+      ],
+      "pooled": [
+        -9.285562414633548,
+        0.0
+      ]
+    },
+    {
+      "online": [
+        -9.469550637307101,
+        0.1379800628603892
+      ],
+      "frozen": [
+        -9.801382785825417,
+        0.14151508310975575
+      ],
+      "cold": [
+        -9.193792931098056,
+        -0.19059000450595076
+      ],
+      "pooled": [
+        -9.330080499664609,
+        0.0
+      ]
+    },
+    {
+      "online": [
+        -9.801591299475797,
+        0.14124725362145268
+      ],
+      "frozen": [
+        -9.801382785825417,
+        0.14151508310975575
+      ],
+      "cold": [
+        -9.77986495224519,
+        0.3233777745542069
+      ],
+      "pooled": [
+        -9.685396929500271,
+        0.0
+      ]
+    }
+  ],
+  "pins": {
+    "artifacts/cl503_force_partition/frozen-3.json.gz": "0178ee8c1f93b809b5b95d26b075efe778268ce117f183f376623e61f888c8f0",
+    "artifacts/cl503_force_partition/pooled-3.json.gz": "26fdbf438d6d4054d0ae1a23a9ed76401f0f6fe82580260a85db359150674237",
+    "scripts/continual/fall_memory.py": "f7966dfe7effc2c691899a0fbcab5b56842d25c525f41346da1eda692a61c783",
+    "artifacts/cl503_force_partition/pooled-0.json.gz": "371a4b8c5b2d84dd82cdbf59b08d439154981971b13988229a1f3b96057b70ad",
+    "artifacts/cl503_force_partition/cold-1.json.gz": "273fdb9873705248275c1ca7be52de43baa48ec9f74858cc6389990b66079925",
+    "artifacts/cl500_fall_memory/online-0.json.gz": "e65c08b2ecbe0da3cabd8e28c3cfa4a8854bb0c363184b28063fe1fc81ae4761",
+    "artifacts/cl503_force_partition/pooled-2.json.gz": "0ae3e016b42a4988025686322a311d7ecef07f03ebe8c6afe8eec2bc9a179532",
+    "scripts/continual/transfer_audit.py": "4a1e146a134acff2063fd8cfb72f76c1e80e1ba58d308115034640dfa4e1fc3c",
+    "artifacts/cl503_force_partition/online-2.json.gz": "50e188b8c5826a9b36339398514cbe39f072a2d5a93c932e13dca076352a039c",
+    "artifacts/cl503_force_partition/online-1.json.gz": "a9b2ade77ecd8cf55c47333b9f48a7629a77c896bfe24d01d7f2579bb84c156f",
+    "artifacts/cl500_fall_memory/online-3.json.gz": "104fe2c1a078d84aca09b13b5fdd37b30763284c7574abd5ea90f688f2b1bdb8",
+    "artifacts/cl503_force_partition/frozen-0.json.gz": "e976f8604e9b5a2e9ab9fe92e3091d390eccddc0f0dddeb8c5dcb82bd75714af",
+    "artifacts/cl503_force_partition/frozen-1.json.gz": "b8c8866672622d2cdf9e48e6b660e4724c5b0e145584b2caac4d3a18fe70c116",
+    "artifacts/cl499_optical_retest/raw-1.json.gz": "1b40d2eb12285692cc0b7f29395bcc2fc4f889b83b808cbdfa172b40ac4e792a",
+    "artifacts/cl500_fall_memory/online-1.json.gz": "71e838f55e206f65d2369f3849ed7bb5c9c040257b117d34d05ab847c85f2fa5",
+    "artifacts/cl503_force_partition/online-3.json.gz": "251bc112ed2b30d2e51a5880c81d3ccca6122fa8f4c919fec01406004e6ed566",
+    "artifacts/cl503_force_partition/frozen-2.json.gz": "968e6b02692a68f2ac26d79404f4b54209e8fcc81f810d9cbe3ccf3131c5fcde",
+    "scripts/continual/deferred_read.py": "8eb9117b2f6fb9050eef0c3c70f38c0e85e4b6411eea1eef80dc20f12007e540",
+    "scripts/continual/six_seconds_score.py": "3e1322955c84d2289d6d564a30d3af1b9bd8525a7efac0b8c753a086854fc11d",
+    "artifacts/cl503_force_partition/cold-2.json.gz": "3fad9be3f103b59a1f50819eb11449f4a766a601d127bfd68fbca34989b5cd3c",
+    "artifacts/cl503_force_partition/cold-3.json.gz": "2683548b96a2664120e66ac76c6d8ab22856eae7c9e2ac2e51086459230a53ec",
+    "artifacts/cl499_optical_retest/raw-0.json.gz": "407cce217b6926f91ecfbc69733cd521e02206c5b4b9b94af30ae667417e5774",
+    "scripts/continual/optical_retest.py": "99eed5a01e9c3f1b60594d30189594ecda88161e4f351b220d890fbac83f3a31",
+    "artifacts/cl494_deferred_read/online-1.json.gz": "02ed8927e4bb7d942b53937568ad34375b2cd01891387972d98c6b0f5c2c78c1",
+    "artifacts/cl503_force_partition/pooled-1.json.gz": "9ce4065e2b7f1ca07b7bab0175c7021a68298bfc4bf37987616dadf17e5190ad",
+    "scripts/continual/force_partition.py": "1215583e3d407546dc7bcca7531290dfc5ae94c9f73e053a16497defc41aba5f",
+    "artifacts/cl494_deferred_read/online-0.json.gz": "2b9da2541ba199691c9f680a10726aa9637ef5c9a7e8bcab37b7bd870f5612db",
+    "scripts/continual/fall_memory_trials.py": "0cff417a2c52c716263553829dc78f1394b288b1837d0461af48d276eba3cbea",
+    "artifacts/cl503_force_partition/cold-0.json.gz": "7e7b4ef79a0785355b1d5fb44ca801a5b0bfe3691e6e25b913516d78cf5d1463",
+    "artifacts/cl503_force_partition/online-0.json.gz": "d024264ac3b5e6438ecdeea1f63f079fba9ca94aa3e75e63cee71f0d26f8722c",
+    "scripts/continual/optical_persistence_score.py": "c3c263cf241ab7e0dbae4dcc18db6655d502f7805e75f0a6b6910d163da44e14",
+    "artifacts/cl500_fall_memory/online-2.json.gz": "b2a759b785385c7661df25e83d317921d988a5fee87cfe860abb399bf3e62ad9"
+  }
+}

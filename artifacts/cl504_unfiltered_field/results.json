@@ -1,0 +1,322 @@
+{
+  "tests": {
+    "raw": {
+      "samples": 2547,
+      "parameters": [
+        -9.73344650958305,
+        0.13131084492565606
+      ],
+      "pooled": -9.522334392873308,
+      "forecast": {
+        "n": 1404,
+        "mm": 24.72247573267236,
+        "median_mm": 2.636225445143192
+      }
+    },
+    "filtered": {
+      "samples": 2734,
+      "parameters": [
+        -9.792442167265117,
+        0.15832052571290392
+      ],
+      "pooled": -9.389043827923814,
+      "forecast": {
+        "n": 1404,
+        "mm": 24.767869050274957,
+        "median_mm": 2.704297337539796
+      }
+    }
+  },
+  "rows": [
+    {
+      "supplied": {
+        "flights": 8,
+        "peak": 14.7,
+        "censored": false,
+        "ticks": 237,
+        "drift": 90.0,
+        "late": 237,
+        "first": 0,
+        "motor_p99": 2.6328019999999968,
+        "loop_p99": 138.30698439999983,
+        "reason": "drop",
+        "first_change": null
+      },
+      "cold": {
+        "flights": 6,
+        "peak": 26.5,
+        "censored": false,
+        "ticks": 194,
+        "drift": 86.9,
+        "late": 194,
+        "first": 0,
+        "motor_p99": 30.152772479999676,
+        "loop_p99": 283.6979653999998,
+        "reason": "drop",
+        "first_change": 10,
+        "final": -9.381912547113544
+      },
+      "online": {
+        "flights": 6,
+        "peak": 12.8,
+        "censored": false,
+        "ticks": 235,
+        "drift": 83.1,
+        "late": 235,
+        "first": 0,
+        "motor_p99": 4.950725929999996,
+        "loop_p99": 174.62722023999999,
+        "reason": "rim_or_underside",
+        "first_change": 14,
+        "final": -9.298207877853121
+      },
+      "frozen": {
+        "flights": 10,
+        "peak": 28.8,
+        "censored": false,
+        "ticks": 198,
+        "drift": 81.5,
+        "late": 198,
+        "first": 0,
+        "motor_p99": 2.4870331799999406,
+        "loop_p99": 107.29650861,
+        "reason": "drop",
+        "first_change": 14,
+        "final": -9.733446509583056
+      }
+    },
+    {
+      "supplied": {
+        "flights": 3,
+        "peak": 13.9,
+        "censored": false,
+        "ticks": 192,
+        "drift": 84.0,
+        "late": 192,
+        "first": 0,
+        "motor_p99": 1.4936055499999998,
+        "loop_p99": 147.85534179,
+        "reason": "rim_or_underside",
+        "first_change": null
+      },
+      "cold": {
+        "flights": 6,
+        "peak": 18.5,
+        "censored": false,
+        "ticks": 180,
+        "drift": 74.1,
+        "late": 180,
+        "first": 0,
+        "motor_p99": 8.88866822999999,
+        "loop_p99": 259.3615707400001,
+        "reason": "drop",
+        "first_change": 10,
+        "final": -9.637757476028481
+      },
+      "online": {
+        "flights": 4,
+        "peak": 28.5,
+        "censored": false,
+        "ticks": 187,
+        "drift": 75.1,
+        "late": 187,
+        "first": 0,
+        "motor_p99": 8.88908202999997,
+        "loop_p99": 251.31772155999988,
+        "reason": "drop",
+        "first_change": 16,
+        "final": -9.335114336711465
+      },
+      "frozen": {
+        "flights": 4,
+        "peak": 13.6,
+        "censored": false,
+        "ticks": 172,
+        "drift": 93.0,
+        "late": 172,
+        "first": 0,
+        "motor_p99": 6.150822750000102,
+        "loop_p99": 147.27751450999995,
+        "reason": "rim_or_underside",
+        "first_change": 14,
+        "final": -9.733446509583056
+      }
+    },
+    {
+      "supplied": {
+        "flights": 5,
+        "peak": 9.7,
+        "censored": false,
+        "ticks": 242,
+        "drift": 91.8,
+        "late": 242,
+        "first": 0,
+        "motor_p99": 4.550629799999999,
+        "loop_p99": 139.1757915,
+        "reason": "rim_or_underside",
+        "first_change": null
+      },
+      "cold": {
+        "flights": 6,
+        "peak": 18.9,
+        "censored": false,
+        "ticks": 197,
+        "drift": 79.3,
+        "late": 197,
+        "first": 0,
+        "motor_p99": 4.7875354599999635,
+        "loop_p99": 212.18076372,
+        "reason": "rim_or_underside",
+        "first_change": 10,
+        "final": -9.397743933494382
+      },
+      "online": {
+        "flights": 7,
+        "peak": 13.7,
+        "censored": false,
+        "ticks": 233,
+        "drift": 59.0,
+        "late": 233,
+        "first": 0,
+        "motor_p99": 5.385225640000002,
+        "loop_p99": 199.83622740000004,
+        "reason": "drop",
+        "first_change": 18,
+        "final": -9.53089287405656
+      },
+      "frozen": {
+        "flights": 7,
+        "peak": 13.7,
+        "censored": false,
+        "ticks": 296,
+        "drift": 90.8,
+        "late": 296,
+        "first": 0,
+        "motor_p99": 16.754442520000012,
+        "loop_p99": 246.14009150000004,
+        "reason": "rim_or_underside",
+        "first_change": 18,
+        "final": -9.733446509583056
+      }
+    },
+    {
+      "supplied": {
+        "flights": 9,
+        "peak": 28.6,
+        "censored": false,
+        "ticks": 244,
+        "drift": 78.1,
+        "late": 244,
+        "first": 0,
+        "motor_p99": 2.2451805899999977,
+        "loop_p99": 102.15468573999998,
+        "reason": "drop",
+        "first_change": null
+      },
+      "cold": {
+        "flights": 8,
+        "peak": 20.1,
+        "censored": false,
+        "ticks": 152,
+        "drift": 74.1,
+        "late": 152,
+        "first": 0,
+        "motor_p99": 30.52803075,
+        "loop_p99": 341.4582144900004,
+        "reason": "rim_or_underside",
+        "first_change": 12,
+        "final": -9.859945025824718
+      },
+      "online": {
+        "flights": 12,
+        "peak": 28.3,
+        "censored": false,
+        "ticks": 209,
+        "drift": 82.5,
+        "late": 209,
+        "first": 0,
+        "motor_p99": 4.663420239999999,
+        "loop_p99": 177.73321416,
+        "reason": "rim_or_underside",
+        "first_change": 12,
+        "final": -9.780909231470247
+      },
+      "frozen": {
+        "flights": 7,
+        "peak": 17.4,
+        "censored": false,
+        "ticks": 212,
+        "drift": 82.2,
+        "late": 212,
+        "first": 0,
+        "motor_p99": 16.81131600000004,
+        "loop_p99": 150.8315911399999,
+        "reason": "rim_or_underside",
+        "first_change": 12,
+        "final": -9.733446509583056
+      }
+    }
+  ],
+  "contrasts": {
+    "supplied": {
+      "deltas": [
+        -2,
+        1,
+        2,
+        3
+      ],
+      "total": 4,
+      "without_best": 1,
+      "transfers": true
+    },
+    "cold": {
+      "deltas": [
+        0,
+        -2,
+        1,
+        4
+      ],
+      "total": 3,
+      "without_best": -1,
+      "transfers": false
+    },
+    "frozen": {
+      "deltas": [
+        -4,
+        0,
+        0,
+        5
+      ],
+      "total": 1,
+      "without_best": -4,
+      "transfers": false
+    }
+  },
+  "cpu": 184.191257838,
+  "pins": {
+    "scripts/continual/unfiltered_field.py": "ffd4026fdf03ca890a3c72a72dd7484af519c02b50707f8f3bdd3e32ee17e2e4",
+    "artifacts/cl504_unfiltered_field/frozen-2.json.gz": "3e117cdcaceba3c5e07b0444dd201f31c193cbabb4f5470f43757189898b7b86",
+    "artifacts/cl503_force_partition/cold-0.json.gz": "7e7b4ef79a0785355b1d5fb44ca801a5b0bfe3691e6e25b913516d78cf5d1463",
+    "artifacts/cl503_force_partition/cold-1.json.gz": "273fdb9873705248275c1ca7be52de43baa48ec9f74858cc6389990b66079925",
+    "scripts/continual/fall_memory_score.py": "01b977713a78d5d07af8d15bcccb4d190e8ca2b706dbe5ba575804beace03188",
+    "artifacts/cl504_unfiltered_field/frozen-3.json.gz": "0fb06c68fd8b76c96112ecd63288ce71a6dc8122e0a94726ded42047d4d07807",
+    "artifacts/cl499_optical_retest/raw-0.json.gz": "407cce217b6926f91ecfbc69733cd521e02206c5b4b9b94af30ae667417e5774",
+    "artifacts/cl504_unfiltered_field/frozen-0.json.gz": "d47c9c59697fa915f42656c7a3da899c49c5204d7fc2ff85bb111c6e43de1dcd",
+    "artifacts/cl494_deferred_read/online-0.json.gz": "2b9da2541ba199691c9f680a10726aa9637ef5c9a7e8bcab37b7bd870f5612db",
+    "artifacts/cl504_unfiltered_field/online-0.json.gz": "73406714c928826bc28a7b1a31ae26a3a410eb5cb858097abe8a3e02947d464a",
+    "scripts/continual/six_seconds_score.py": "3e1322955c84d2289d6d564a30d3af1b9bd8525a7efac0b8c753a086854fc11d",
+    "artifacts/cl504_unfiltered_field/frozen-1.json.gz": "a52fc2d25675a21f40485007a0a946112ccc0e1286b853ab7e113d5976f2daa5",
+    "artifacts/cl503_force_partition/cold-3.json.gz": "2683548b96a2664120e66ac76c6d8ab22856eae7c9e2ac2e51086459230a53ec",
+    "artifacts/tt37/visual-observations-development.npz": "925846cdc34298b716aff5eea142d5cc13a2120ebe4183d4f6c7025c662d09f5",
+    "artifacts/cl504_unfiltered_field/online-2.json.gz": "d7c7e96e3944bb7d36cd17ba4858c801b72ab719be456787ab9b8919361917d8",
+    "artifacts/cl503_force_partition/cold-2.json.gz": "3fad9be3f103b59a1f50819eb11449f4a766a601d127bfd68fbca34989b5cd3c",
+    "scripts/continual/force_partition.py": "1215583e3d407546dc7bcca7531290dfc5ae94c9f73e053a16497defc41aba5f",
+    "artifacts/cl494_deferred_read/online-1.json.gz": "02ed8927e4bb7d942b53937568ad34375b2cd01891387972d98c6b0f5c2c78c1",
+    "artifacts/tt37/visual-observations-held.npz": "d00c6f267c522defc65330001b9a0c765692a8c2d010fbe0ced868c00193a0af",
+    "artifacts/cl499_optical_retest/raw-1.json.gz": "1b40d2eb12285692cc0b7f29395bcc2fc4f889b83b808cbdfa172b40ac4e792a",
+    "artifacts/cl504_unfiltered_field/online-1.json.gz": "ab1745dacef1c182cc712d653a197febc38a92ea9140d57e65f8b20caef497d2",
+    "scripts/continual/transfer_audit.py": "4a1e146a134acff2063fd8cfb72f76c1e80e1ba58d308115034640dfa4e1fc3c",
+    "artifacts/cl504_unfiltered_field/online-3.json.gz": "3613dd80a78a329fdb9ffc24525b2b9ad7d1b1dde5043a811d368fb4f9b875ff",
+    "scripts/continual/fall_memory_trials.py": "0cff417a2c52c716263553829dc78f1394b288b1837d0461af48d276eba3cbea"
+  }
+}

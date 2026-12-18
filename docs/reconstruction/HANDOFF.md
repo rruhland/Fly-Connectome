@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 18 · prediction transfer failed the movement test
+## Current checkpoint · December 18 · learned gravity survives the raw stereo check
+
+[Fall estimation](../../artifacts/cl500_fall_memory/README.md) · [Clipped rates](../../artifacts/cl501_rate_overflow/README.md) · [Braking](../../artifacts/cl502_encoder_brake/README.md) · [Drag separation](../../artifacts/cl503_force_partition/README.md) · [Unfiltered audit](../../artifacts/cl504_unfiltered_field/README.md)
+
+CL504 estimates −9.733 m/s² from unfiltered stereo table positions using measured time, known vertical direction and a model separating gravity and drag. CL405 positions in CL500 and CL503 came through physics-informed vision. CL504 used the separate TT37 raw position columns. On four familiar releases, unfiltered warm learning gave 6, 4, 7 and 12 flights vs frozen 10, 4, 7 and 7 and cold 6, 6, 6 and 8. One win dominates. Keep CL494 supplied acceleration as reference. Stop fitting gravity. No supplied lateral bounce target on these arms, but a level plane, posture, kinematics, reciprocal response and timing assumptions remain. Physical timing and stopping unverified. Hardware access requires explicit permission.
+
+Keep CL486 rolling, CL488 fresh median 3.5 with zero immediate failures. The CL501 diagnostic flagged eight losses at zero observed cost on CL486 development. This threshold was chosen retrospectively. Restoring command displacement and CL502 measured braking failed. Avoid further small corrections on these histories. Next seek different feasible joint motions for unsupported inputs. Test a new repertoire or acquisition process against a simple alternative, with independent launches and continuous encoder feedback. In parallel assess real first-drop sensitivity to physical release scatter, direction and timing with a single controller chosen in advance. Keep camera calibration local. A physical claim needs verified registration and independent stopping.
+
+## Previous checkpoint · December 18 · prediction transfer failed the movement test
 
 [Offline stop](../../artifacts/cl495_guarded_read/README.md) · [Prediction](../../artifacts/cl496_persistence/README.md) · [Active drops](../../artifacts/cl497_visual_transfer/README.md) · [Table revision](../../artifacts/cl498_sustained_sight/README.md) · [New drops](../../artifacts/cl499_optical_retest/README.md)
 
