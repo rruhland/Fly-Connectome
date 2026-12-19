@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 19 · CL619
+## Current checkpoint · December 19 · CL623
+
+**A useful distinction between remembering and generalizing.** [CL620](../../artifacts/cl620_drive_rally/README.md) carried the latest strength estimate into active games. Across eight starts with unannounced changes through recovery, it made 12 returns vs four uncompensated but 21 when reset. Carrying yesterday's final estimate into a different opening hurt. Divergent optical histories and reactive rallies complicate attribution.
+
+**Identify what recurs.** [CL621](../../artifacts/cl621_joint_recall/README.md) inferred relationships between joint responses from three earlier practice attempts while some feedback was delayed. [CL622](../../artifacts/cl622_visible_recall/README.md) used all encoders on 140 later shots. Recall made 95 vs 82 legal returns under familiar mappings but 76 vs 86 on recombinations. In [CL623](../../artifacts/cl623_factor_recall/README.md) a fourth practice attempt changed the inferred grouping in all four streams. This allowed previously unseen combinations in each stream to score 97 vs 78 with the same history treated as one unit, and 87 with separate memories for each joint. Familiar total stayed at 95 though one win changed hands.
+
+**Boundaries and next step.** These are synthetic changes in command strength on assisted, matched attempts. Test histories are fixed. Four lessons suffice for exact enumeration, which scales poorly. No qualification, camera, bounce or hardware change. Preserve the standard player. Run [CL624](../../artifacts/cl624_fresh_groups/PROTOCOL.md) on a newly sealed cohort, changing the groups and strengths. Require behavior beyond estimation, including displaced wins and retention. Keep [CL603](../../artifacts/cl603_range_cross/README.md) and the [disconnected protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md) separate.
+
+## Previous checkpoint · December 19 · CL619
 
 **Rapid adaptation replicated on table movements.** [CL617](../../artifacts/cl617_drive_filter/README.md) introduced unannounced synthetic scaling of the incremental joint command after four common writes. Matching encoders to commanded positions confused lag with weakness and scored 41 vs 61 uncompensated. [CL618](../../artifacts/cl618_drive_motion/README.md) used the same belief update with one-cycle predictions instead. It recovered 69 of 93, saving 11 and losing three. [CL619](../../artifacts/cl619_drive_retest/README.md) tested faster changes, .69 and 1.31 gains, on 188 other native attempts. Carry recovered 142 vs 111 uncompensated, 140 reset, 142 simple, 138 informed and 140 under original conditions. Both rosters gained and the effect remained +27 excluding the best launch.
 
