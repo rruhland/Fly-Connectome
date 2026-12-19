@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 19 · CL623
+## Current checkpoint · December 19 · CL624
+
+[New assisted baseline and response transfer](../../artifacts/cl624_fresh_groups/README.md). Independent native replay of all 24 fresh complete starts verified 81 returns, median 2.5, best 11, two immediate failures. Two replacement serves stayed at zero. The opponent replied to all 81 returns. The player made contact on 15 of 24 final faults and both immediate faults. Ten hit the arm's own half. This is a new sample with the existing player. Earlier panels scored 3.5 and 1.5. No demonstrated ordinary improvement.
+
+**Group inference replicated against whole memory only.** On 105 matched shots with different synthetic strengths and four new joint groupings, recombination scored 79 vs 68 whole, 72 before lesson four, 75 separate, 76 rotated and 80 independent online without memory. Two of four exact groups recovered. Preregistered promotion failed. Familiar 78 vs 80 previously. In the two streams where lesson four was a fault, its encoder evidence still raised later recombination returns from 32 to 36 at a cost of one familiar win. This subgroup is exploratory. Preserve a simple online estimator in future comparisons. No more tuning on these test states.
+
+**Next.** Return to improving ordinary table control. Require a change that can convert own-half failures without displacing earlier wins. Use CL510 for early practice, CL586 for comparison and a new roster for any promotion. Avoid repeating timing sweeps, component shifts or forecast-only gains. For ongoing body learning, a possible alternative to exponential grouping is a set of independent response memories with selective updates on prediction error. [Recurrent Independent Mechanisms code](https://github.com/anirudh9119/RIMs/blob/aa61773a949c1e3f499d4c05dd77fcd2adbffa19/blocks_atari/a2c_ppo_acktr/blocks_core.py) retains old state for inactive modules and permits communication after local updates. Explore an encoder-likelihood implementation without gradient training or preassigned joint groups. Require immediate adaptation, repeated context changes, retention and direct comparison to the independent observer. The common motion learner, [first drop](../../artifacts/so101_first_drop/REAL_TRIAL.md) and hardware validation remain open. No hardware accessed.
+
+## Previous checkpoint · December 19 · CL623
 
 **A useful distinction between remembering and generalizing.** [CL620](../../artifacts/cl620_drive_rally/README.md) carried the latest strength estimate into active games. Across eight starts with unannounced changes through recovery, it made 12 returns vs four uncompensated but 21 when reset. Carrying yesterday's final estimate into a different opening hurt. Divergent optical histories and reactive rallies complicate attribution.
 

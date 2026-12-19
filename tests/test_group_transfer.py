@@ -44,3 +44,40 @@ def test_scoring_fails_single_launch_and_second_half_reversal():
     assert score([0,13],[])
     assert not score([0],[])
     assert not score([1,2,3],[16])
+
+
+def test_centerline_mismatch_keeps_contact_and_legal_tests():
+    import pytest
+    from scripts.continual import group_centerline
+    e = dict(kind='legal_return',side=1,location=[.00003],ball=[-.00074])
+    p = dict(card={'id':4526},events=[e,e],
+             placements={'delivered':[dict(near_contact={},near_landed=True)]})
+    group_centerline.check(p,0,dict(hit=True,side=-1))
+    group_centerline.check(p,0,dict(hit=True,side=1))
+    with pytest.raises(AssertionError):
+        group_centerline.check(p,0,dict(hit=True,side=0))
+    with pytest.raises(AssertionError):
+        group_centerline.check(p,0,dict(hit=False,side=-1))
+    e['ball'] = [-.002]
+    with pytest.raises(AssertionError):
+        group_centerline.check(p,0,dict(hit=True,side=-1))
+
+
+def test_recorded_centerline_shard_matches_every_full_game_landing():
+    read = trial.worker._read
+    data = read(trial.ROOT/'case-1.json.gz')
+    games = read(trial.ROOT/'online/live-0.json.gz')['games']
+    observed = []
+    for g in games[1::4]:
+        for p in g['points']:
+            if p['offers']:
+                wins = [e for e in p['events'] if e['kind']=='legal_return' and e['side']==1][1:]
+                observed.extend((p['card']['id'],e['ball'][:2]) for e in wins)
+                assert p['reason']=='arm_fault'
+                observed.append((p['card']['id'],None))
+    assert len(observed)==25
+    for (uid,xy),r,recorded in zip(observed,data['rows'][4:],data['nominal_xy'][4:],strict=True):
+        assert uid==r['id']
+        assert (xy is None)==(recorded is None)
+        if xy is not None:
+            np.testing.assert_allclose(xy,recorded,atol=1.e-10,rtol=0.)
