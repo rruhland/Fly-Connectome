@@ -1,0 +1,5 @@
+# CL608 · Which joint must move before the first inward observation?
+
+On all twelve CL443 assisted cases keep the shared starting movement, the oracle elbow family from legal credit and the successful reference trajectory from the first inward observation. CL443 measured six low saves with early pan and roll signs and none without them. Test pan alone, roll alone and both starting eight ticks before first inward sight but no earlier than credit. Replay all three bits from credit for a positive control and compare to the archived elbow-only runs. The delay of eight ticks is a diagnostic estimate of the possible preview from opponent motion. It requires future knowledge.
+
+Check identical delivery, clearance, nominal and ±1 mm legality and record actual joint angles before expected impact. Compare to the successful replay to distinguish residual position and speed errors. Treat a reduced-information condition as promising only if stable on at least four low rescues over at least three launches and five ordinary wins, with no changed deliveries or clearance failures. Otherwise stop that condition. No live control or learned policy claim.
