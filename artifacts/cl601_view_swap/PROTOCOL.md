@@ -1,0 +1,5 @@
+# CL601 · Do one-flight drops follow the camera mount?
+
+In the first CL599 simulations, all four releases associated with the second rig scored one flight each while two of those with the first rig scored 14 and 16. Their initial depth offsets and velocities also differed. Exchange only the two camera combinations including their registrations and the static survey taken with them. Keep the physics, initial condition, case seed, controller and release unchanged. Reissue proposed commands from the masked data. Verify that the image hashes differ and compare first action divergence and time before impact. The stored rig name follows the original case, so the actual optical setup is the opposite.
+
+Check all eight pairs. Consider the one-flight failures primarily associated with the camera combination only if three of the four failures reach at least three flights and at least three reverse swaps reduce their respective scores to one. If every previously weak release still scores one, inspect the initial movement and flight geometry before proposing camera changes. This is a diagnostic conditional on CL599. Stop after this contrast. No parameter selection.
