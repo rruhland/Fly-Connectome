@@ -16,6 +16,14 @@ python -m scripts.continual.view_check /private/check
 
 Inspect suspect indices in sorted filename order starting at zero. Missing candidates on held frames or any candidate on empty frames fail this screen. Check framing, obstruction, exposure and background and repeat the same positions. Visually confirm that detections correspond to the intended ball. A clean result only establishes candidate presence and absence in the supplied samples. The [release diagnostic](../cl584_partial_rays/README.md) missed two of six simulated falls and accepted coherent replays. Neither tool clears an actual drop. Keep the separate recording and independent stopping checks below.
 
+For a view-by-view report on those same files, run the following diagnostic.
+
+```sh
+python -m scripts.continual.view_margin /private/check
+```
+
+For each camera, `suspect` lists missing candidates on held frames or unexpected ones on empty frames. Indices start at zero in sorted filename order in each folder. `closest` gives the smallest estimated clearance in pixels between a candidate silhouette and an image edge. It covers detected candidates only. Inspect that frame and every suspect frame locally. A missed ball has no measured clearance. Retain empty-scene failures even when the wrist framing improves. In [CL635](../cl635_static_selection/README.md), changing the simulated wrist angle restored early stereo on a higher drop. It cost one flight and did nothing to remove a false detection in a separate external view. Choose framing from actual recordings and check the lowest, highest and sideways positions. No simulation angle is a mounting recommendation.
+
 ## Check whether two views actually contribute
 
 [CL601](../cl601_view_swap/README.md) changed the simulated camera pair while preserving the release and arm. With the weaker pair the first motion was based entirely on the external camera. Both cameras were enabled. For disconnected checks, inspect which observations contributed to the first proposed command. A camera producing images does not establish that triangulation succeeded. Record the fall from the intended starting height and examine paired detections from release through first contact before interpreting a rehearsal. Do this with motors disconnected. Treat an initial run of single-view estimates as a failed two-view check.
