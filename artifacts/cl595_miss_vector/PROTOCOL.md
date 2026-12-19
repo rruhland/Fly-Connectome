@@ -1,0 +1,5 @@
+# CL595 · Can a practice teacher learn anything from zero-contact trials?
+
+Independent analysis by table_leverage found CL565 discards all probes without contact during local fitting. CL566 recorded no contacts in any of 126 nominal branches on 8395, 6273 and 11280. For all five original complete misses in CL566, compare the stored nominal teacher to the same number of rounds, branch budget, height checks, perturbations and selection. When fewer than four nominal probes hit, use post-bounce closest ball minus blade center from every readable nominal branch as a three-component response instead. Scale by the existing .055 m tolerance. Keep the collision-aware solve with four or more hits. Native information, stored movement revisions and search are for offline practice only. No inference or training on CL586.
+
+Check initial equality of contacts and awards, effect of the new response on closest separation, total touches, legal and common wins, then replay solver steps and confirm selected tapes at five heights. Expand only on at least one additional five-height rescue without losing the original one. Otherwise stop the family, including if it gains hits alone.
