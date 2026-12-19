@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 19 · CL624
+## Current checkpoint · December 19 · CL627
+
+**Information can transfer while behavior gets worse.** [CL627](../../artifacts/cl627_drive_drop/README.md) carried one table attempt's motor response into an immediate two-view drop on the same synthetically altered body. The first two table attempts were faults. The other two won. Mean early increment error fell in all four vs estimating from scratch, .300 to .175 counts pooled. Consecutive flights were 41 vs 51 cold, 35 frozen and 29 uncompensated. All moving players retained the CL603 table skill. Changing the additional motor estimator is insufficient evidence of general transfer. Lead before impact fell to 2.08 ms in one simulation. Preserve the [disconnected physical protocol](../../artifacts/so101_first_drop/REAL_TRIAL.md). No hardware use.
+
+**Ordinary table.** Independent own_half review found four CL510 net strikes, including every opening failure, and five own-half faults with larger radial offsets. [CL625](../../artifacts/cl625_shared_load/README.md) proposed common rate corrections on 14 slow central arrivals including eight prior wins. Omitting each launch gave 10 vs eight legal with no displaced wins, tied reversed and shuffled. [CL626](../../artifacts/cl626_visual_reuse/README.md) used actual shifted camera histories and the learned arm geometry to translate a remembered successful movement. All 25 contacted but 11 vs 18 returned legally. Close both. The active reference remains CL624, median 2.5 with two zeros across 24. No new qualifying games.
+
+**Next.** First follow the unexpected cold result with an independent small test. Compare the unchanged within-drop estimator with no compensation and shuffled joint feedback on previously unused releases, two changed camera rigs, mixed command strengths and a nominal interface. Separate improvement on synthetic actuators from harm on ordinary ones. No extra table gain prior. Treat the CL627 gains of 0, 1, 12, 9 as exploratory. Keep the base table skill and realistic quantization, release and camera checks. Local simulation profile was verified by matching its digest to CL603. Do not commit the profile or any calibration. In parallel rethink the table movement source. Prefer acquiring a new skill from experienced transitions with local rewards to tuning the assisted library again. Test changes in an active game as soon as they can produce wins beyond a reversed or simple controller.
+
+## Previous checkpoint · December 19 · CL624
 
 [New assisted baseline and response transfer](../../artifacts/cl624_fresh_groups/README.md). Independent native replay of all 24 fresh complete starts verified 81 returns, median 2.5, best 11, two immediate failures. Two replacement serves stayed at zero. The opponent replied to all 81 returns. The player made contact on 15 of 24 final faults and both immediate faults. Ten hit the arm's own half. This is a new sample with the existing player. Earlier panels scored 3.5 and 1.5. No demonstrated ordinary improvement.
 
