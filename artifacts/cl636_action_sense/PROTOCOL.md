@@ -1,0 +1,5 @@
+# CL636 · Pair practice commands with their own sensory consequences
+
+The 70 original CL404 keys and values use the sixth CL382 controller on the CL346 camera cues. CL413 fitted its inverse on the CL346 historical movements. These commands differ. Recover each of the seven CL382 demonstrations and the original commands for all 70 opportunities in the native feedback engine. Retain every legal and failed branch. Check the first public encoders, historically executed actions and original outcome, each demonstration against its own award and CL404 against its corresponding teacher. Retain public joint histories up to termination. No new test launches or performance comparison.
+
+Use these records for two separate kinds of knowledge. Learn a reusable sensorimotor relationship from every movement. Teach a forecast to describe a desired effect on the arm from the same 70 demonstrations used by the current rolling player. Test a new controller without stored command sequences at inference. Keep assisted training and public incoming forecasts visible in reporting.
