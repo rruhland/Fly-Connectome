@@ -1,0 +1,288 @@
+{
+  "rows": [
+    {
+      "normal": {
+        "early": {
+          "first": 10,
+          "packets": 3,
+          "modes": {
+            "missing_wrist": 1,
+            "both": 2
+          },
+          "early_stereo": false
+        },
+        "timing": {
+          "stop": null,
+          "reason": null,
+          "moves": 16,
+          "first": 10,
+          "last": 56,
+          "slack_ns": 7666666,
+          "peak_ns": 3000000
+        },
+        "delivery": {
+          "images": {
+            "outside": 2,
+            "both": 26,
+            "outside_record": 2
+          },
+          "minimum_slack_ms": 22.0
+        },
+        "blocked": "insufficient_early_stereo"
+      },
+      "delayed": {
+        "early": {
+          "first": 10,
+          "packets": 3,
+          "modes": {
+            "missing_wrist": 3
+          },
+          "early_stereo": false
+        },
+        "timing": {
+          "stop": null,
+          "reason": null,
+          "moves": 16,
+          "first": 10,
+          "last": 56,
+          "slack_ns": 7666666,
+          "peak_ns": 3000000
+        },
+        "delivery": {
+          "images": {
+            "outside": 7,
+            "both": 21,
+            "outside_record": 2
+          },
+          "minimum_slack_ms": 22.0
+        },
+        "blocked": "insufficient_early_stereo"
+      }
+    },
+    {
+      "normal": {
+        "early": {
+          "first": 10,
+          "packets": 3,
+          "modes": {
+            "both": 3
+          },
+          "early_stereo": true
+        },
+        "timing": {
+          "stop": null,
+          "reason": null,
+          "moves": 15,
+          "first": 10,
+          "last": 52,
+          "slack_ns": 7666666,
+          "peak_ns": 3000000
+        },
+        "delivery": {
+          "images": {
+            "outside": 5,
+            "both": 23,
+            "outside_record": 2
+          },
+          "minimum_slack_ms": 22.0
+        },
+        "blocked": null
+      },
+      "delayed": {
+        "early": {
+          "first": 10,
+          "packets": 3,
+          "modes": {
+            "missing_wrist": 3
+          },
+          "early_stereo": false
+        },
+        "timing": {
+          "stop": null,
+          "reason": null,
+          "moves": 15,
+          "first": 10,
+          "last": 52,
+          "slack_ns": 7666666,
+          "peak_ns": 3000000
+        },
+        "delivery": {
+          "images": {
+            "outside": 11,
+            "both": 17,
+            "outside_record": 2
+          },
+          "minimum_slack_ms": 22.0
+        },
+        "blocked": "insufficient_early_stereo"
+      }
+    }
+  ],
+  "cross": [
+    {
+      "first": 10,
+      "packets": 3,
+      "modes": {
+        "both": 3
+      },
+      "early_stereo": true,
+      "flights": 14
+    },
+    {
+      "first": 10,
+      "packets": 3,
+      "modes": {
+        "outside": 3
+      },
+      "early_stereo": false,
+      "flights": 1
+    },
+    {
+      "first": 10,
+      "packets": 3,
+      "modes": {
+        "both": 3
+      },
+      "early_stereo": true,
+      "flights": 16
+    },
+    {
+      "first": 10,
+      "packets": 3,
+      "modes": {
+        "outside": 3
+      },
+      "early_stereo": false,
+      "flights": 1
+    },
+    {
+      "first": 10,
+      "packets": 3,
+      "modes": {
+        "outside": 3
+      },
+      "early_stereo": false,
+      "flights": 1
+    },
+    {
+      "first": 10,
+      "packets": 3,
+      "modes": {
+        "both": 3
+      },
+      "early_stereo": true,
+      "flights": 15
+    },
+    {
+      "first": 10,
+      "packets": 3,
+      "modes": {
+        "outside": 3
+      },
+      "early_stereo": false,
+      "flights": 1
+    },
+    {
+      "first": 10,
+      "packets": 3,
+      "modes": {
+        "both": 3
+      },
+      "early_stereo": true,
+      "flights": 16
+    },
+    {
+      "first": 10,
+      "packets": 3,
+      "modes": {
+        "both": 3
+      },
+      "early_stereo": true,
+      "flights": 12
+    },
+    {
+      "first": 10,
+      "packets": 3,
+      "modes": {
+        "outside": 3
+      },
+      "early_stereo": false,
+      "flights": 1
+    },
+    {
+      "first": 10,
+      "packets": 3,
+      "modes": {
+        "both": 3
+      },
+      "early_stereo": true,
+      "flights": 14
+    },
+    {
+      "first": 10,
+      "packets": 3,
+      "modes": {
+        "outside": 3
+      },
+      "early_stereo": false,
+      "flights": 1
+    },
+    {
+      "first": 10,
+      "packets": 3,
+      "modes": {
+        "outside": 3
+      },
+      "early_stereo": false,
+      "flights": 1
+    },
+    {
+      "first": 10,
+      "packets": 3,
+      "modes": {
+        "both": 3
+      },
+      "early_stereo": true,
+      "flights": 14
+    },
+    {
+      "first": 10,
+      "packets": 3,
+      "modes": {
+        "outside": 3
+      },
+      "early_stereo": false,
+      "flights": 1
+    },
+    {
+      "first": 10,
+      "packets": 3,
+      "modes": {
+        "both": 3
+      },
+      "early_stereo": true,
+      "flights": 14
+    }
+  ],
+  "cpu": 3.7150730440000004,
+  "pins": {
+    "scripts/continual/first_stereo_score.py": "64ec41790d00bc379ed9972e59fd54fd6709ee2cac986cbfcde00a7942c157a9",
+    "artifacts/cl581_static_scene/results.json": "160238dd0ffb7b81594aea474888b9256ca84b69e3376bfa2e28accae5141ec8",
+    "artifacts/cl601_view_swap/results.json": "ee7215b6f06d92c0379b41fdebf70abcf463965cff1eb3221f9f6994eda9c612",
+    "scripts/continual/image_queue.py": "9dffc6202cd321a546c8178ac3fa17827c23c472b855e72eb309764a9cfef5f6",
+    "scripts/continual/mount_guard.py": "aa3b4e7c1d4588e27b71e3d3fc5ea519136220171f3494d6394acb098c3ea5aa",
+    "scripts/continual/first_stereo.py": "834b70e3942bc634a9f18472fa7cd94cdccb70573348923f608a37759da594d3",
+    "scripts/continual/side_rehearsal.py": "a9dea8b4b9358a1aca16c3761166d4749b149f838f8a4b647948cef4bd952947",
+    "scripts/continual/consumed_guard.py": "85bbba5e80bb973af0e80f6cd7fe68b22075ccde14d08acc3648d647ce71c709",
+    "scripts/continual/guarded_read.py": "6b7657542b1682036f16784d1a2b6bb3360166b8106e5033df703294ddfaede5",
+    "scripts/continual/static_scene_score.py": "b6bf3794351ae2a31211d1b2165bbf3dcbbaa04b6aee5b1482a581fd61f90e1a",
+    "scripts/continual/staggered_capture.py": "01dc6bd0c92a1116087cd79de27263646b9e460f949c51b1812328c12b85e543",
+    "scripts/continual/write_guard_score.py": "0f0770e2663f10455ed2be5cc9cfa818a4e3ee003ca2695e93f7d9e34d8b3140",
+    "scripts/continual/shadow.py": "13fb88af9e02f447ab420d098011dab4db9d48699b9d818afc94362df29a6da4",
+    "artifacts/cl460_six_seconds/online-0.json.gz": "1d4f31bb408d24450fe1b60ef1f243d8bf40740b0479341c39231fb112ee5752",
+    "scripts/continual/static_scene.py": "5066d82822b1db048e61901f5998aae29ca4b04c5db4bb50e5b043bd0b22f081",
+    "artifacts/cl600_side_rehearsal/results.json": "bcf23e5b98f369af6aee151f848aa1326d16c6746a1d0d21b4ea444a110fd896",
+    "artifacts/cl607_first_stereo/PROTOCOL.md": "f180af796bf261ef5ea6045ab2dccbba145890df840722094cab3c79c12af554",
+    "artifacts/cl460_six_seconds/online-1.json.gz": "5f779efba62133205aa3b01f4a4760e497375111a5e481591be17d425ce892b8"
+  }
+}

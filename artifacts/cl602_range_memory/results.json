@@ -1,0 +1,850 @@
+{
+  "rows": [
+    {
+      "strong": {
+        "flights": 14,
+        "peak": 28.8,
+        "censored": false,
+        "ticks": 311,
+        "drift": 90.7,
+        "late": 311,
+        "first": 0,
+        "motor_p99": 8.101178199999994,
+        "loop_p99": 211.51537169999975,
+        "reason": "drop",
+        "motion": 10,
+        "first_contact_s": 0.21249999999999947,
+        "collider": "table",
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.0025462532129249763,
+        "nearest": 0.018599998393394233,
+        "stop": null,
+        "second_mm": 26.711663344422984,
+        "first_rise": 0.15928768382945346,
+        "count_cap": 12,
+        "first_writes": [
+          0,
+          0
+        ],
+        "seconds": 5.183333333333334,
+        "initial_rates": [
+          0.0,
+          -0.03539955664351468,
+          -0.05309933496527202,
+          -0.03539955664351468,
+          0.12389844825230074
+        ],
+        "y_speed": 0.025696735152406225,
+        "normal": [
+          0.004702301509063421,
+          -0.011033693903057643,
+          0.9999280703927516
+        ]
+      },
+      "weak": {
+        "flights": 1,
+        "peak": 28.5,
+        "censored": false,
+        "ticks": 50,
+        "drift": 8.6,
+        "late": 50,
+        "first": 0,
+        "motor_p99": 28.435977119999976,
+        "loop_p99": 1640.0406435999948,
+        "reason": "drop",
+        "motion": 10,
+        "first_contact_s": 0.21041666666666614,
+        "collider": "table",
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.002553263580932876,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 250.0,
+        "first_rise": 0.3018049141211574,
+        "count_cap": 9,
+        "first_writes": [
+          0,
+          3
+        ],
+        "seconds": 0.8333333333333334,
+        "initial_rates": [
+          0.0,
+          -0.12389844825230138,
+          -0.12389844825230138,
+          -0.10619866993054404,
+          -0.10619866993054532
+        ],
+        "y_speed": 0.8576974845517538,
+        "normal": [
+          0.02758892050893965,
+          -0.03192144775868759,
+          0.9991095398594395
+        ]
+      },
+      "estimate": {
+        "flights": 4,
+        "peak": 28.7,
+        "censored": false,
+        "ticks": 154,
+        "drift": 68.4,
+        "late": 154,
+        "first": 0,
+        "motor_p99": 25.567036039999934,
+        "loop_p99": 330.8733179199999,
+        "reason": "drop",
+        "motion": 10,
+        "first_contact_s": 0.21249999999999947,
+        "collider": "table",
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.002541532329982113,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 25.52644015364153,
+        "first_rise": 0.16935613023480967,
+        "count_cap": 31,
+        "first_writes": [
+          1,
+          0
+        ],
+        "seconds": 2.566666666666667,
+        "initial_rates": [
+          0.0,
+          -0.03539955664351468,
+          -0.05309933496527202,
+          -0.03539955664351468,
+          0.1415982265740587
+        ],
+        "y_speed": 0.22672211775022433,
+        "normal": [
+          0.003086835485019295,
+          -0.010709745819024091,
+          0.9999378844664205
+        ],
+        "missing": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "rejected": [],
+        "optical": 6,
+        "action": 10
+      },
+      "project": {
+        "flights": 17,
+        "peak": 27.9,
+        "censored": true,
+        "ticks": 360,
+        "drift": 60.8,
+        "late": 360,
+        "first": 0,
+        "motor_p99": 6.449353660000008,
+        "loop_p99": 174.4673996,
+        "reason": null,
+        "motion": 10,
+        "first_contact_s": 0.21249999999999947,
+        "collider": null,
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.002544797640630238,
+        "nearest": 0.018599998393394677,
+        "stop": null,
+        "second_mm": 24.618776410492945,
+        "first_rise": 0.15887751549641438,
+        "count_cap": 4,
+        "first_writes": [
+          1,
+          1
+        ],
+        "seconds": 6.0,
+        "initial_rates": [
+          0.0,
+          -0.03539955664351468,
+          -0.05309933496527202,
+          -0.03539955664351468,
+          0.1415982265740587
+        ],
+        "y_speed": 0.02556971469584668,
+        "normal": [
+          0.0030569861159880406,
+          -0.010953957382413174,
+          0.9999353307357187
+        ],
+        "missing": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "rejected": [],
+        "optical": 6,
+        "action": 10
+      }
+    },
+    {
+      "strong": {
+        "flights": 16,
+        "peak": 21.8,
+        "censored": true,
+        "ticks": 360,
+        "drift": 84.1,
+        "late": 360,
+        "first": 0,
+        "motor_p99": 7.3173159300000155,
+        "loop_p99": 252.88743750000037,
+        "reason": null,
+        "motion": 10,
+        "first_contact_s": 0.2229166666666661,
+        "collider": null,
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.002543326924113137,
+        "nearest": 0.018599998393395455,
+        "stop": null,
+        "second_mm": 23.167992808517013,
+        "first_rise": 0.22334188444332148,
+        "count_cap": 0,
+        "first_writes": [
+          0,
+          0
+        ],
+        "seconds": 6.0,
+        "initial_rates": [
+          0.0,
+          -0.01769977832175734,
+          -0.03539955664351468,
+          -0.0176997783217567,
+          -0.12389844825230202
+        ],
+        "y_speed": 0.023055879288004233,
+        "normal": [
+          -0.0034236040261770846,
+          0.0028363843953249437,
+          0.999990116880679
+        ]
+      },
+      "weak": {
+        "flights": 1,
+        "peak": 28.6,
+        "censored": false,
+        "ticks": 41,
+        "drift": 8.9,
+        "late": 41,
+        "first": 0,
+        "motor_p99": 8.855578000000001,
+        "loop_p99": 5423.072263800012,
+        "reason": "drop",
+        "motion": 10,
+        "first_contact_s": 0.21874999999999944,
+        "collider": "learner_handle",
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.0025558008231554344,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 250.0,
+        "first_rise": 0.22674913711939193,
+        "count_cap": 5,
+        "first_writes": [
+          1,
+          1
+        ],
+        "seconds": 0.6833333333333333,
+        "initial_rates": [
+          0.0,
+          -0.0884988916087867,
+          -0.10619866993054404,
+          -0.08849889160878606,
+          -0.14159822657406002
+        ],
+        "y_speed": 0.3389758445016544,
+        "normal": [
+          -0.0067483467826904685,
+          -0.044363380295960965,
+          0.9989926677931207
+        ]
+      },
+      "estimate": {
+        "flights": 2,
+        "peak": 27.1,
+        "censored": false,
+        "ticks": 69,
+        "drift": 62.9,
+        "late": 69,
+        "first": 0,
+        "motor_p99": 18.675170619999935,
+        "loop_p99": 819.9945023599867,
+        "reason": "drop",
+        "motion": 10,
+        "first_contact_s": 0.2229166666666661,
+        "collider": "learner_handle",
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.0025557395221080946,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 21.695264209268583,
+        "first_rise": 0.24727485339364885,
+        "count_cap": 4,
+        "first_writes": [
+          1,
+          1
+        ],
+        "seconds": 1.15,
+        "initial_rates": [
+          0.0,
+          -0.03539955664351468,
+          -0.05309933496527202,
+          -0.03539955664351468,
+          -0.14159822657406002
+        ],
+        "y_speed": 0.09947997051981794,
+        "normal": [
+          -0.0038027747965348174,
+          -0.00721364146451422,
+          0.9999667505875725
+        ],
+        "missing": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "rejected": [],
+        "optical": 6,
+        "action": 10
+      },
+      "project": {
+        "flights": 5,
+        "peak": 21.6,
+        "censored": false,
+        "ticks": 154,
+        "drift": 99.8,
+        "late": 154,
+        "first": 0,
+        "motor_p99": 14.511634719999826,
+        "loop_p99": 237.30582949999996,
+        "reason": "rim_or_underside",
+        "motion": 10,
+        "first_contact_s": 0.22499999999999942,
+        "collider": null,
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.0025562796379565975,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 41.77479866305152,
+        "first_rise": 0.25875184829087505,
+        "count_cap": 3,
+        "first_writes": [
+          0,
+          0
+        ],
+        "seconds": 2.566666666666667,
+        "initial_rates": [
+          0.0,
+          -0.01769977832175734,
+          -0.01769977832175734,
+          -0.0176997783217567,
+          -0.05309933496527266
+        ],
+        "y_speed": 0.0008757442381002178,
+        "normal": [
+          -0.009544176496494135,
+          0.004796559057259541,
+          0.9999429492307119
+        ],
+        "missing": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "rejected": [],
+        "optical": 6,
+        "action": 10
+      }
+    },
+    {
+      "strong": {
+        "flights": 15,
+        "peak": 21.8,
+        "censored": true,
+        "ticks": 360,
+        "drift": 58.0,
+        "late": 360,
+        "first": 0,
+        "motor_p99": 23.025685880000037,
+        "loop_p99": 318.11130338,
+        "reason": null,
+        "motion": 10,
+        "first_contact_s": 0.22083333333333277,
+        "collider": null,
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.0025514053250168794,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 19.83172890253714,
+        "first_rise": 0.2114331202212998,
+        "count_cap": 0,
+        "first_writes": [
+          0,
+          0
+        ],
+        "seconds": 6.0,
+        "initial_rates": [
+          0.0,
+          -0.01769977832175734,
+          -0.01769977832175734,
+          0.0,
+          0.12389844825230074
+        ],
+        "y_speed": -0.020777451691635918,
+        "normal": [
+          0.0021505462878266485,
+          0.007815645456510647,
+          0.9999671448786516
+        ]
+      },
+      "weak": {
+        "flights": 1,
+        "peak": 28.5,
+        "censored": false,
+        "ticks": 45,
+        "drift": 9.3,
+        "late": 45,
+        "first": 0,
+        "motor_p99": 8.396301840000003,
+        "loop_p99": 1388.588673200005,
+        "reason": "drop",
+        "motion": 10,
+        "first_contact_s": 0.21666666666666612,
+        "collider": "table",
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.002546059895122394,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 250.0,
+        "first_rise": 0.16892153199349047,
+        "count_cap": 3,
+        "first_writes": [
+          0,
+          1
+        ],
+        "seconds": 0.75,
+        "initial_rates": [
+          0.0,
+          -0.10619866993054468,
+          -0.10619866993054404,
+          -0.08849889160878606,
+          -0.12389844825230202
+        ],
+        "y_speed": 0.36434563251136143,
+        "normal": [
+          0.024642592150369885,
+          -0.04663891471361599,
+          0.9986078080440022
+        ]
+      },
+      "estimate": {
+        "flights": 5,
+        "peak": 28.8,
+        "censored": false,
+        "ticks": 143,
+        "drift": 72.9,
+        "late": 143,
+        "first": 0,
+        "motor_p99": 11.165072810000122,
+        "loop_p99": 196.26865538,
+        "reason": "drop",
+        "motion": 10,
+        "first_contact_s": 0.22083333333333277,
+        "collider": "geom_73",
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.002546711273298634,
+        "nearest": 0.018599998393401363,
+        "stop": null,
+        "second_mm": 48.675137300452676,
+        "first_rise": 0.2220836136357649,
+        "count_cap": 26,
+        "first_writes": [
+          0,
+          0
+        ],
+        "seconds": 2.3833333333333333,
+        "initial_rates": [
+          0.0,
+          -0.03539955664351468,
+          -0.05309933496527202,
+          -0.03539955664351468,
+          0.07079911328702936
+        ],
+        "y_speed": 0.08757446687820081,
+        "normal": [
+          0.00848183332662047,
+          -0.012604855454302264,
+          0.9998845814004713
+        ],
+        "missing": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "rejected": [],
+        "optical": 6,
+        "action": 10
+      },
+      "project": {
+        "flights": 6,
+        "peak": 28.8,
+        "censored": false,
+        "ticks": 166,
+        "drift": 73.9,
+        "late": 166,
+        "first": 0,
+        "motor_p99": 10.338665659999968,
+        "loop_p99": 194.33625949999998,
+        "reason": "drop",
+        "motion": 10,
+        "first_contact_s": 0.22083333333333277,
+        "collider": "table",
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.0025387996055153974,
+        "nearest": 0.018599998393401432,
+        "stop": 162,
+        "second_mm": 23.081217671540262,
+        "first_rise": 0.18048779225225742,
+        "count_cap": 28,
+        "first_writes": [
+          1,
+          0
+        ],
+        "seconds": 2.7666666666666666,
+        "initial_rates": [
+          0.0,
+          -0.01769977832175734,
+          -0.03539955664351468,
+          -0.0176997783217567,
+          0.1415982265740587
+        ],
+        "y_speed": -0.008176556361193521,
+        "normal": [
+          0.002666343004381969,
+          0.002948937609922162,
+          0.9999920971597505
+        ],
+        "missing": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "rejected": [],
+        "optical": 6,
+        "action": 10
+      }
+    },
+    {
+      "strong": {
+        "flights": 16,
+        "peak": 28.2,
+        "censored": true,
+        "ticks": 360,
+        "drift": 63.3,
+        "late": 360,
+        "first": 0,
+        "motor_p99": 31.817807190000018,
+        "loop_p99": 396.3661374800012,
+        "reason": null,
+        "motion": 10,
+        "first_contact_s": 0.21666666666666612,
+        "collider": null,
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.002552066592521143,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 23.697721950949628,
+        "first_rise": 0.1706333323546687,
+        "count_cap": 2,
+        "first_writes": [
+          0,
+          0
+        ],
+        "seconds": 6.0,
+        "initial_rates": [
+          0.0,
+          -0.01769977832175734,
+          -0.01769977832175734,
+          0.0,
+          -0.12389844825230202
+        ],
+        "y_speed": -0.02054624239911429,
+        "normal": [
+          -0.004778716959863807,
+          0.008150976074579977,
+          0.9999553617303372
+        ]
+      },
+      "weak": {
+        "flights": 1,
+        "peak": 28.6,
+        "censored": false,
+        "ticks": 40,
+        "drift": 9.1,
+        "late": 40,
+        "first": 0,
+        "motor_p99": 4.312189949999997,
+        "loop_p99": 2036.665586529998,
+        "reason": "drop",
+        "motion": 10,
+        "first_contact_s": 0.21249999999999947,
+        "collider": "geom_73",
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.002554269388996037,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 250.0,
+        "first_rise": 0.22336565933190156,
+        "count_cap": 4,
+        "first_writes": [
+          1,
+          1
+        ],
+        "seconds": 0.6666666666666666,
+        "initial_rates": [
+          0.0,
+          -0.10619866993054468,
+          -0.10619866993054404,
+          -0.08849889160878606,
+          -0.14159822657406002
+        ],
+        "y_speed": 0.16063470022658177,
+        "normal": [
+          -0.004256932973911809,
+          -0.035091877211499894,
+          0.9993750240402391
+        ]
+      },
+      "estimate": {
+        "flights": 1,
+        "peak": 28.2,
+        "censored": false,
+        "ticks": 36,
+        "drift": 47.4,
+        "late": 36,
+        "first": 0,
+        "motor_p99": 5.567270039999999,
+        "loop_p99": 2178.5782500999953,
+        "reason": "drop",
+        "motion": 10,
+        "first_contact_s": 0.2145833333333328,
+        "collider": "learner_handle",
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.002554563399854764,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 47.427855552903424,
+        "first_rise": 0.16321154522340175,
+        "count_cap": 5,
+        "first_writes": [
+          1,
+          1
+        ],
+        "seconds": 0.6,
+        "initial_rates": [
+          0.0,
+          -0.05309933496527202,
+          -0.05309933496527202,
+          -0.03539955664351468,
+          -0.14159822657406002
+        ],
+        "y_speed": 0.057415631237783815,
+        "normal": [
+          -0.0032137337794463107,
+          -0.01751145918538682,
+          0.9998414977947222
+        ],
+        "missing": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "rejected": [],
+        "optical": 6,
+        "action": 10
+      },
+      "project": {
+        "flights": 4,
+        "peak": 28.8,
+        "censored": false,
+        "ticks": 138,
+        "drift": 65.1,
+        "late": 138,
+        "first": 0,
+        "motor_p99": 8.409515319999995,
+        "loop_p99": 257.36345643999994,
+        "reason": "drop",
+        "motion": 10,
+        "first_contact_s": 0.21666666666666612,
+        "collider": "table",
+        "divergence": null,
+        "read": 6,
+        "before_contact": true,
+        "blade_gap": 0.002550703338251438,
+        "nearest": 0.018599998393401432,
+        "stop": null,
+        "second_mm": 29.973127286666926,
+        "first_rise": 0.18166743852034606,
+        "count_cap": 29,
+        "first_writes": [
+          0,
+          0
+        ],
+        "seconds": 2.3,
+        "initial_rates": [
+          0.0,
+          0.0,
+          -0.01769977832175734,
+          0.0,
+          -0.08849889160878734
+        ],
+        "y_speed": -0.04376936591665381,
+        "normal": [
+          -0.008273833875186258,
+          0.011251078676678631,
+          0.9999024736951185
+        ],
+        "missing": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "rejected": [],
+        "optical": 6,
+        "action": 10
+      }
+    }
+  ],
+  "scores": {
+    "strong": [
+      14,
+      16,
+      15,
+      16
+    ],
+    "weak": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "estimate": [
+      4,
+      2,
+      5,
+      1
+    ],
+    "project": [
+      17,
+      5,
+      6,
+      4
+    ]
+  },
+  "summary": {
+    "estimate": {
+      "delta": [
+        3,
+        1,
+        4,
+        0
+      ],
+      "net": 8,
+      "robust": 4,
+      "passed": false
+    },
+    "project": {
+      "delta": [
+        16,
+        4,
+        5,
+        3
+      ],
+      "net": 28,
+      "robust": 12,
+      "passed": true
+    }
+  },
+  "vs_simple": {
+    "delta": [
+      -13,
+      -3,
+      -1,
+      -3
+    ],
+    "net": -20,
+    "robust": -19,
+    "passed": false
+  },
+  "cpu": 189.521033681,
+  "pins": {
+    "scripts/continual/range_memory_score.py": "a24fca5d110137ed72b6fb40cb149eaa939bcd07c796b2cdeedd33843fdab4af",
+    "artifacts/cl599_update_transfer/0/half-2.json.gz": "f9539e1158724e1e1dda071247bd8fba6d24121f725deb28c87a3e38239f5d0c",
+    "scripts/continual/achieved_drop.py": "31f8dd4f4b871d0da3824f266e1b8271a9379e8f3a35259654b7f6aa16f618bc",
+    "scripts/continual/wrist_exchange.py": "cc4de26b2a09b397dc3a0b7203f2198046636f9967379d294f7b893da3dcf96f",
+    "artifacts/cl601_view_swap/0/half-3.json.gz": "3f59e0089f6f4c3b208fba1c6edde8150816d426c4cdc7ccdfc92abbdea67a65",
+    "artifacts/cl602_range_memory/1/project-3.json.gz": "9e48378b7995bab633c3e62a2f7a370b0fa5c172754133373cf90a4a476d620b",
+    "scripts/continual/async_views.py": "3960d4ee34bf5733419a020268e02a781b7106ab98dac10ca6a793ab51ededc1",
+    "artifacts/cl599_update_transfer/0/half-3.json.gz": "73c482d918a718f0b81f38f0b71244262ddd154ebd7707501b7148772d1b4fdc",
+    "artifacts/cl602_range_memory/0/project-0.json.gz": "b9979426a4eb0d315a5ed0ceb4d2d6be9129730bd8830ed3c1e10e867a4e6906",
+    "artifacts/cl601_view_swap/0/half-2.json.gz": "6a96c64d14b0725dd282099eeb688bbefe3c13e72645f7476d41e1c22ca96572",
+    "artifacts/cl601_view_swap/0/half-1.json.gz": "f22626646e03afac0242ab13ea320c5f55f800d2de52f97aded55d8d422872f8",
+    "artifacts/cl599_update_transfer/0/half-0.json.gz": "2348ba006484560444d6cd3246e12217b4c2fa3385da6a0a3f95f94bf481870d",
+    "artifacts/cl602_range_memory/1/estimate-3.json.gz": "d7b21229a56dd91223adbe41c61537e65c67df4416ccbf77a5101f0e93fd69cd",
+    "artifacts/cl601_view_swap/results.json": "ee7215b6f06d92c0379b41fdebf70abcf463965cff1eb3221f9f6994eda9c612",
+    "artifacts/cl599_update_transfer/0/half-1.json.gz": "a5316a40bb6b77ba73ba253df27131aa617acdc58901663177b41a4212965e06",
+    "scripts/continual/side_transfer.py": "98770611b2c8482dd04463dd2a4046352b42ee0d7c9278cb9ec290f3602ca3f9",
+    "scripts/continual/transfer_audit.py": "4a1e146a134acff2063fd8cfb72f76c1e80e1ba58d308115034640dfa4e1fc3c",
+    "scripts/continual/table_reflex_score.py": "c03c5fb26dd4159d1175c62eb77bdce5112cfab55cfb1ead9c298bbf5be5eccc",
+    "scripts/continual/range_memory.py": "5d7c6b7eda7606a9f013c540871eb46692c3dab6da673e0db227818df695b2bb",
+    "artifacts/cl602_range_memory/0/estimate-0.json.gz": "47b73d7bdbd88be58a6e8c9b658a2e8dca0e07b5852050fabcfe8ae094871b02",
+    "scripts/continual/update_transfer.py": "48a71c62cb76d155fa4401f1da70a16ababd98f441d53d5a5458fce2a4a7e0da",
+    "artifacts/cl602_range_memory/1/project-2.json.gz": "95325a8a3bf5b9ef96fb80fee6481d12632aac0f282427af42dcb70d89b82cdf",
+    "artifacts/cl601_view_swap/0/half-0.json.gz": "cd7b164f0966904117d0723483b0ed93685cb551d3797b989f5ab0f025a47740",
+    "artifacts/cl602_range_memory/1/estimate-2.json.gz": "0f8f0f9ac3fda22273eb39d1a7fd6a55c19609bbc4fd1fca9e31d9a21ae224fc",
+    "scripts/continual/view_swap.py": "a438b77c10e25ca375af5cc0a42084a40132dc91d662c58c2b5855c8afe239a5",
+    "artifacts/cl602_range_memory/PROTOCOL.md": "d4bca6271572c97894f757aef859cf66c05a74da86a829efa025caaa69732c59",
+    "artifacts/cl602_range_memory/0/estimate-1.json.gz": "34911695f24adce2171ca1d152b780172d6712a2643d37730d58cedb69ce3898",
+    "scripts/continual/six_seconds_score.py": "3e1322955c84d2289d6d564a30d3af1b9bd8525a7efac0b8c753a086854fc11d",
+    "scripts/continual/wrist_exchange_score.py": "6fb3826123bc5871219b6e8f9eab62b65b3746ad6863888ded15531489a6d2a9",
+    "artifacts/cl602_range_memory/0/project-1.json.gz": "b5b6d08592a90e01eefc76c9c7ae7a40bc4a55602e2cfad4cacefd7c7c3db16e"
+  }
+}

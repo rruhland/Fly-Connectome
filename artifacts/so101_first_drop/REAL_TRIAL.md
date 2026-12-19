@@ -20,6 +20,16 @@ Inspect suspect indices in sorted filename order starting at zero. Missing candi
 
 [CL601](../cl601_view_swap/README.md) changed the simulated camera pair while preserving the release and arm. With the weaker pair the first motion was based entirely on the external camera. Both cameras were enabled. For disconnected checks, inspect which observations contributed to the first proposed command. A camera producing images does not establish that triangulation succeeded. Record the fall from the intended starting height and examine paired detections from release through first contact before interpreting a rehearsal. Do this with motors disconnected. Treat an initial run of single-view estimates as a failed two-view check.
 
+Use the [CL607 early stereo diagnostic](../cl607_first_stereo/README.md) on the same private, immutable recording format as CL600. This runs the duplicate check first and writes no commands. Supply a measured bus allowance in nanoseconds and a surveyed blade angle in degrees.
+
+```sh
+python -m scripts.continual.first_stereo /private/recording --role online --bus-ns "$BUS_NS" --roll-deg "$ROLL_DEG"
+```
+
+Read `early.modes` and `timing` together. A packet counts as paired when the current position used both views. The screen looks for three such packets through the first timely movement proposal. A missing wrist detection or an unpaired geometry result warrants inspecting the relevant images and timestamps. Later visibility cannot change an earlier proposal. A clear report covers only this recording and does not establish safe operation.
+
+[CL603](../cl603_range_cross/README.md) improved simulated scores using a near-rest assumption when initial stereo was missing. This assumption is unverified on hardware. [CL606](../cl606_late_range/README.md) produced good flight counts with no detectable arm movement before first impact in half the projected trials. Keep the original stereo check. Do not use the simulated fallback to clear a physical release.
+
 [CL600](../cl600_side_rehearsal/README.md) adds the stronger steering comparison to the private file workflow below. It still had timing failures even without image processing or physical transport. Keep this check disconnected.
 
 ```sh
