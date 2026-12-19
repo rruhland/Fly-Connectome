@@ -1,0 +1,5 @@
+# CL642 · Matched public consequences for the same arrival
+
+Start from the 70 CL636 training opportunities. Keep original historical RGB tracker outputs. Collect public camera observations during native replays of the sixth demonstration and one distinct alternative among the first five. Choose the alternative with largest total squared reference excursion relative to the sixth from the beginning through rounded forecast time, using command histories alone. No outcome-dependent selection. The two replays use a fresh tracker at the intervention, so audit them as a matched pair separately from the historical camera.
+
+Require native agreement on legality, compare observed joint angles and reference prefixes, reconstruct departures from the public samples and report missing observations by win and failure. Never replace missing observation labels with simulator velocity. The replay evaluator alone may inspect the original world. Store simulator scoring separately from the camera observations. This is training data from assisted movements. It measures neither online improvement nor transfer.
