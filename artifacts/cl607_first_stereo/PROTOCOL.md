@@ -1,0 +1,5 @@
+# CL607 · Does stereo contribute before the first proposed command?
+
+Add an offline diagnostic to the compact CL600 timing check, with the original motor and range estimator. Count which position estimates in velocity packets through the first accepted proposal used both views. Require at least three packets and triangulated current position in each of the last three. Identify missing bracketing detections separately from failed stereo geometry. Keep timing and duplicate failures. Report both an early screen and any timing stop. Do not grant motion based on a file check.
+
+Test on the first second of both CL466 local simulated recordings using the CL581 replay timings. Compare ordinary observations to omitting early wrist detections until after tick 10 with identical later frames. Check that no delayed success or post-command packet can retroactively satisfy the screen. Check against the CL599 and CL601 crossover view modes, counting all 16. These are development recordings and the screen is informed by those failures. No new estimate of physical reliability.
