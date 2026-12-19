@@ -16,6 +16,17 @@ python -m scripts.continual.view_check /private/check
 
 Inspect suspect indices in sorted filename order starting at zero. Missing candidates on held frames or any candidate on empty frames fail this screen. Check framing, obstruction, exposure and background and repeat the same positions. Visually confirm that detections correspond to the intended ball. A clean result only establishes candidate presence and absence in the supplied samples. The [release diagnostic](../cl584_partial_rays/README.md) missed two of six simulated falls and accepted coherent replays. Neither tool clears an actual drop. Keep the separate recording and independent stopping checks below.
 
+## Check whether two views actually contribute
+
+[CL601](../cl601_view_swap/README.md) changed the simulated camera pair while preserving the release and arm. With the weaker pair the first motion was based entirely on the external camera. Both cameras were enabled. For disconnected checks, inspect which observations contributed to the first proposed command. A camera producing images does not establish that triangulation succeeded. Record the fall from the intended starting height and examine paired detections from release through first contact before interpreting a rehearsal. Do this with motors disconnected. Treat an initial run of single-view estimates as a failed two-view check.
+
+[CL600](../cl600_side_rehearsal/README.md) adds the stronger steering comparison to the private file workflow below. It still had timing failures even without image processing or physical transport. Keep this check disconnected.
+
+```sh
+python -m scripts.continual.side_rehearsal /private/recording --role online --bus-ns "$BUS_NS" --roll-deg "$ROLL_DEG"
+python -m scripts.continual.side_rehearsal /private/recording --role frozen --bus-ns "$BUS_NS" --roll-deg "$ROLL_DEG"
+```
+
 ## Rehearse the transferred vertical response on files
 
 [CL591](../cl591_first_response/README.md) removes the fixed bounce effort, the explicit outgoing target and the passive first-contact mask. This controller still requires a known starting pose and a static mount survey. The [offline timing check](../cl592_axis_rehearsal/README.md) uses the same recording format and duplicate preflight described below. In a separate process on a private, immutable recording, supply the measured bus budget and independently surveyed roll. The script returns aggregate timing and proposal counts only.

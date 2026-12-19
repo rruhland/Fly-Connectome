@@ -1,5 +1,15 @@
 # M1B research handoff
 
+## Current checkpoint · December 19 · CL601
+
+**Camera transfer.** [CL601](../../artifacts/cl601_view_swap/README.md) swapped two registered pairs of fixed and wrist cameras on eight identical physical releases. All eight scored 12–16 with the first pair and one with the second. The first action changed on every swap. On the second pair the controller used only external apparent size up to the first motion, even though both cameras were active. The y velocity estimate was off by up to about 1.09 m/s. Inspect wrist detection and ray rejection separately. Test causal range estimation from bearings and sensory history, using the existing direct motor unchanged. Preserve first-pair performance. Do not condition on case identity, release parameters or physical truth. See CL493 before using monocular fallback. Recheck independent camera and physics combinations before claiming transfer.
+
+**Continual learning.** [CL594](../../artifacts/cl594_drift_echo/README.md) gained over the original approach by learning lateral persistence, but lost to adding a fixed half of the transverse cue after the first approach. Retired that regression. The simple change held up in [CL596](../../artifacts/cl596_side_retest/README.md) and [CL598](../../artifacts/cl598_side_transfer/README.md). On four fresh drops it scored 42 vs original 37, stationary 8, empty joint memory 22 and matched frozen 34. Preserve this comparator with its survey, known initial posture, designed phase distinction and table-derived vertical effort. Do not generalize the online gain. [CL599](../../artifacts/cl599_update_transfer/README.md) scored 60 vs 55 frozen, with no net gain on a whole physics block or second rig. All drops restored table experience separately.
+
+**Hardware.** [CL600](../../artifacts/cl600_side_rehearsal/README.md) reissued exact proposals offline. Six measured deadline failures in 40 replays. See [private disconnected procedure](../../artifacts/so101_first_drop/REAL_TRIAL.md). No hardware access or physical validation.
+
+**Table tennis.** [CL595](../../artifacts/cl595_miss_vector/README.md) gained no new five-height saves from zero-contact teacher feedback. [CL597](../../artifacts/cl597_conditioned_reach/README.md) used practice consequences to condition future rates. Two added touches and neither legal across 188 native decisions. No new live median, last benchmark 2. Reassess the initial body state on follow-ups and distinguish late reach from poor stroke selection. Check CL375–376, CL420, CL443, CL447 and CL515 before another change. Prioritize moving promising mechanisms to live play and measuring gains over a matched frozen learner.
+
 ## Paused checkpoint · December 18 · CL593
 
 [Matched damping comparison](../../artifacts/cl593_damping_cross/README.md) · [Immediate transfer](../../artifacts/cl591_first_response/README.md) · [Offline timing](../../artifacts/cl592_axis_rehearsal/README.md)
