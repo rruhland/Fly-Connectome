@@ -1,0 +1,5 @@
+# CL599 · Does the updating joint inverse help beyond CL598?
+
+Keep CL598's stronger response identical. On eight new first drops compare updating the pretrained inverse vs freezing it. Restore table experience separately before each drop. Cross the same two new camera rigs, two combinations of racket and ball properties, and both roll signs. The direction of initial drift varies separately from roll across blocks. The camera pair stays registered and the static survey is available. Preregistered per-slot conditions are in the experiment file.
+
+Verify proposals from masked records and compare first differences, flights and time to stop within six seconds. Require a positive total on each camera rig, on each block of physical settings and without the best gain, no loss over two flights and more wins than losses. Keep tied cases even when no command changed. Report time to stop separately. If this fails, keep the steering comparator but drop any general claim for online joint gains and stop testing this update rule in isolation. No new tuning on these conditions.
