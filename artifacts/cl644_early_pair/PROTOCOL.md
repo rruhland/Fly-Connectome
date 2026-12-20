@@ -1,0 +1,5 @@
+# CL644 · Replicate steering with a different camera and an absent initial pair
+
+Cross roll ±1.08° and lateral drift ±.043 m/s on four 267 mm first drops with new physics and a small longitudinal drift. Use the CL628 left simulated camera pair with the CL635 relative wrist pitch adjustment. Before any motion check both rolls with the original empty and 15-position screen. Withhold on any blank detection or missing paired position. No per-motion camera selection.
+
+Keep the CL638 actors unchanged, including the static alignment survey, first vertical speed and frozen joint inverse. Run all five on all four conditions. In a separate block withhold the first external and wrist detections from estimation as in CL606. Retain original RGB capture times and all later detections. Verify identical initial camera and arm conditions. Reapply CL638's rule under each observation schedule separately. Require positive intact gains over survey alone and reversed under both roll signs and after removal of the best gain with paired early views. Compare steering to simple independently. Record consecutive flights, lead, duration and vision loss. No hardware experiment.
