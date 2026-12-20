@@ -1,0 +1,5 @@
+# CL653 · Trace the first score divergence to a specific memory write
+
+Exploratory causal audit, selected after seeing CL651 scores. The first ten twice and carry games have equal counts. In game 11 twice lost two returns. Test whether earlier memory alone is sufficient to explain the first score change.
+
+Reissue both controllers from public recordings through the first changed start. Locate the first different action, identify the movement and the first later different start. On each start from the first changed action through game 11, replay each recipient from its own previous history but replace just the arm sufficient statistics and corresponding count with those of the other player. Keep the recipient's visual policy. Follow the donor observations only for as long as every command matches. Report exact joint command and feed identity, first divergence and first lost score. Attribute the difference to prior memory only on a full, exact two-way command match on the previously witnessed games. Do not infer other unplayed outcomes. No new gains claim.
