@@ -1,0 +1,5 @@
+# CL647 · Active table → first drop → active table
+
+Extend CL646 to complete games. Build the same writable arm memory from the first two complete CL641 carry starts using only recorded public history. Transfer it immediately to one CL644 normal first drop. Use four independent copies, one per exposure. Replay all commands to verify the memory transition. For each copy start again in native table play, verify the first two games agree exactly, inject the corresponding first-drop experience after start two and continue updating through the next six complete starts. Compare CL641 carry with no bounce updates on the same history and roster. No movement from the control enters the test during the six starts.
+
+Require at least 80% of control total in each of the four continuations, no extra immediate failures and no lower median across their pooled suffixes for a provisional retention result. Show results per exposure. These are the same six development starts repeated under four interventions, not 24 new starts. Compare drop performance with CL646 without two extra table starts. This is an interference test, not a transfer qualification or a new policy search.
