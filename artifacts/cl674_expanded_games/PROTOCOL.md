@@ -1,0 +1,5 @@
+# CL674 · Can extra successful practice survive closed-loop opponent changes?
+
+Advance the primary CL673 expanded model without tuning. Use CL641's first eight development games of CL624. Assert all practice launch identifiers are outside that allocation including reserve. Reuse exact CL641 comparisons for the original bank. Reproduce public commands and native events. Test carry, reset between games, frozen and cold inverse retaining the same new effect associations. Keep the practiced inverse unchanged before starting. No optical revision or changes to the opponent.
+
+For the acquisition comparison require expanded frozen over original frozen and expanded carry over original carry, both by at least two total, positive without biggest gain, nonnegative each half and no increase in zeros. Separately evaluate continual gain by the same gate against expanded frozen and reset. Report cold and rolling too. Replicate on a separate roster only for a passing effect. Otherwise stop this expansion as a route to a stronger player and distinguish matched effects from live gains.
