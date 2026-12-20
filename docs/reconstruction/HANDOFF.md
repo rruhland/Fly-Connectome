@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 20 · CL677
+## Current checkpoint · December 20 · CL684
+
+**How much should a table movement count?** [CL678](../../artifacts/cl678_practice_weight/README.md) showed that weighting all 560 practice movements individually recovered 13 flights of transfer after eight games. This fixed the loss on aggregate. It failed to give reliable gains over practice. All-success vs all-fault evidence scored 69 vs 38. On a disjoint table history [CL680](../../artifacts/cl680_outcome_reuse/README.md) found 74 vs 65, but balancing games and counts reversed the result 60 vs 67. The apparent advantage of successes over pooled survived on these older releases.
+
+**New first drops after two histories.** [CL683](../../artifacts/cl683_held_transfer/README.md) tested four new releases between the two registered camera rigs under changed loads and physics. With success memory 36 and 33 observed flights vs 25 after initial practice, 18 frozen after practice, 19 with cold joint model and 10 stationary. Equal-count random subsets scored 33 and 32. Three trials were still active at six seconds. Stop promotion of the selection rule. Keep the finding that transfer depends on which motion examples the arm brings across. No deployment timing or physical safety claim. No hardware access.
+
+**Table.** [CL682](../../artifacts/cl682_outcome_motor/README.md) carried the mean of prior successes while learning continually from every current observation. Eight reused CL624 starts scored 25 vs reset 13, pooled 19 and prior frozen 21. The gain over frozen vanished removing the strongest start. Median 2.5 on development only. [CL679](../../artifacts/cl679_paired_dynamics/README.md) and [CL681](../../artifacts/cl681_servo_relabel/README.md) tested body_reuse's paired native servo responses. Little loss from the intermediate change, no extra stable wins from informed adjustment. Stop that estimator. [CL684](../../artifacts/cl684_body_attention/README.md) found no net gain adding measured state to the direct local command regression. CL651 remains the latest fresh panel, median two, one immediate failure.
+
+**Next direction.** Stop varying how much of the same self-issued command regression to use. Identify what is missing from table practice before another decoder. Compare early and late attainable legal alternatives on the same approaches, including older moving-start demonstrations or counterfactual practice from different postures. Test a controller that can start moving from earlier public evidence and redirect on subsequent observations. Review CL398, CL511, CL605, CL613 and CL650 first. For transfer examine collisions between remembered actions and what the body actually did. Learn goal-independent sensory effects from all transitions separately from which effects the current goal prefers. Preserve cold, random equal-count and pooled comparisons. Prioritize early native tests over surrogate metrics.
+
+## Previous checkpoint · December 20 · CL677
 
 **What generalized.** [CL672](../../artifacts/cl672_track_memory/README.md) isolated the effect of visual learning after first contact. Across twelve changed-gravity drops, continuing to update added 11 flights in nine gains and zero losses over holding the first track's correction. Carrying old corrections across track breaks lost six vs clearing. At normal gravity neither that clearing rule nor ordinary online optics consistently helped.
 
