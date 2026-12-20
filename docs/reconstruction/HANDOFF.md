@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 20 · CL684
+## Current checkpoint · December 20 · CL689
+
+**Timing and information.** [CL688](../../artifacts/cl688_reply_history/README.md) replicated early_vision's useful first inward projection. It identified the later side on 72/79 and 50/53 archived follow-ups before the cue. At previous legal credit the new history model missed all 13 steep replies. [CL687](../../artifacts/cl687_vision_deadline/README.md) measured a deadline for one particular extended movement. Even perfect side and roll labels at rival contact allowed only two of six stable low returns, versus four with four cycles of preview. All had elbow and later motion assistance. Steep cues account for only 11 of 46 follow-up faults on CL624 and CL651 combined. Avoid optimizing the six selected lows at the expense of ordinary play.
+
+**Native tests.** [CL685](../../artifacts/cl685_start_authority/README.md) found a single stable rescue available from ten small shifts, available just as well from the normal start. [CL686](../../artifacts/cl686_evidence_games/README.md) matched new observations to equally late practice evidence. On eight reused games per condition this scored 14 vs hold 20, query only 25 and rotated 23. [CL689](../../artifacts/cl689_physical_time/README.md) transferred the final part of a movement at physical speed. No additional stable slow wins. Stop all three. The last fresh panel remains CL651 with median two and one zero. No qualification, hardware access or new transfer claim.
+
+**Next direction.** Stop adjusting timing or making more estimates of side in isolation. Find out what fraction of actual losses can be corrected by teaching qualitatively different movements. Prioritize direct tests of the historical_actions proposal from CL673. Use CL232/239 robust movements at displaced starts as practice only. Reconstruct absolute targets from their public references near arrival. Separate the effects of moving the reference origin, matching measured state and transferring task-relevant terminal behavior. Check launch separation, never expose teacher future observations and bound damage to old wins. Test native support on later ordinary as well as extreme shots before learning to choose. For first drops retain the CL683 controls and test whether the *executed* part of movement or the requested target accounts for transfer. Preserve separate scores for acquisition, online learning and retention.
+
+## Previous checkpoint · December 20 · CL684
 
 **How much should a table movement count?** [CL678](../../artifacts/cl678_practice_weight/README.md) showed that weighting all 560 practice movements individually recovered 13 flights of transfer after eight games. This fixed the loss on aggregate. It failed to give reliable gains over practice. All-success vs all-fault evidence scored 69 vs 38. On a disjoint table history [CL680](../../artifacts/cl680_outcome_reuse/README.md) found 74 vs 65, but balancing games and counts reversed the result 60 vs 67. The apparent advantage of successes over pooled survived on these older releases.
 
