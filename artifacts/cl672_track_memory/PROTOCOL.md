@@ -1,0 +1,7 @@
+# CL672 · Is the benefit in first acquisition, continued adaptation or persistence across tracks?
+
+Replay three optical learning interventions in the CL667 and CL669 stress conditions. Reuse all twelve public starts with their original table memory and motor updates. Only the estimator of the vertical residual changes. Compare to archived static optics and archived online (called reset in CL669). No transfer between drops. These are matched simulations, not new starts.
+
+A track is a contiguous stereo segment with no detected reversal, defined by the CL665 camera and CL666 observation logic. No contact event is supplied. Compare learning only on the first track, only after the first track, or updating on every track and deleting the accumulated correction at each new track. The first retains its estimate. The second starts at zero when enabled. Check command and observation identity up to the first eligible change. Report how often the visual boundary occurs before actual first contact. Include command differences, flight counts, and timing of divergence.
+
+Credit continuing to update beyond the first track or remembering across tracks only if ordinary online beats the corresponding ablation by at least three flights, gains survive removal of the best case, and there is a positive difference under each gravity. Separately check whether late updates alone beat static by the same rule. If the visual boundary precedes first contact, qualify the interpretation. Do not search for a better switching time on this panel.
