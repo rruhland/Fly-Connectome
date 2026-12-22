@@ -38,3 +38,12 @@ hold. Screen the benefit of recalibration against stale views separately
 on both moved panels. Screen within-drop learning versus frozen and cold
 and avoid a positive claim based on one seed or one displaced win.
 All results are simulated and cannot establish a physical bounce.
+
+## Selection after development
+
+Select joint for the entire held panel. On separate movement frames,
+median/p90 changed from 14.779/17.004 to 14.359/15.603 mm at unchanged
+coverage. Development Goal counts were 4,8,5,9 sequential and 16,9,6,5
+joint. Without seed 456 the joint fit loses two. This motivates testing
+on new movements. Grade against registered reference only on independent
+frames. Record the per-seed goal comparison and the first action change.
