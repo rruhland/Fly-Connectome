@@ -23,6 +23,10 @@ from .wrist_score import encoder
 ROOT = Path("artifacts/real_bouncing/control07")
 PANELS = dict(dev=(467, {}), nominal=(11401, {}), load=(11501, BASE["load"][1]))
 ROLES = ("hold","reset","frozen","issued","broken","cold","slow","fast","direct")
+FACTORIAL = dict(nominal=11601, load=11701)
+CELLS = dict(demo=("frozen",35,5), speed=("frozen",180,5),
+             both=("frozen",180,100),
+             **{role:(role,35,100) for role in ROLES[:6]})
 
 
 class Profile:
@@ -66,12 +70,12 @@ class Observer:
         self.last = reference.copy()
 
 
-def play(world, model, arm, rig, seed, role):
+def play(world, model, arm, rig, seed, role, *, profile=None):
     world.reset(seed)
     f, cart, settings = fake()
     home = world.arena.joints.copy()
     cart.align(f.holding_targets,home.tolist(),[1]*6,verified=True)
-    speed, accel = {"slow":(10,5),"fast":(180,100)}.get(role,(35,5))
+    speed, accel = profile or {"slow":(10,5),"fast":(180,100)}.get(role,(35,5))
     settings = replace(settings,speed_degrees=speed,acceleration=accel)
     now = [0.]
     session = Session(f,cart,settings,clock=lambda:now[0])
@@ -132,10 +136,16 @@ def play(world, model, arm, rig, seed, role):
                 height_updates=len(goal.updates) if goal else 0)
 
 
-def run(panel, model):
+def run(panel, model, *, factorial=False):
     from scripts.experimental import tt1060_bounce_world as physics
     from scripts.experimental.tt1061_wrist_bounce import WristWorld
     seed, cfg = PANELS[panel]
+    root = ROOT
+    cells = {role:(role,None) for role in ROLES}
+    if factorial:
+        seed = FACTORIAL[panel]
+        root = ROOT.parent/"control08"
+        cells = {name:(role,(speed,accel)) for name,(role,speed,accel) in CELLS.items()}
     rows = []
     with closing(WristWorld(physics=cfg)) as world:
         move_cameras(physics,world)
@@ -145,19 +155,24 @@ def run(panel, model):
         rig = data.refine(arm,data.fit(arm))
         for i in range(seed,seed+(1 if panel=="dev" else 4)):
             entries = {}
-            for role in ROLES:
-                scores = play(world,model,arm,rig,i,role)
-                print(i,role,scores["score"],scores["gap_deg_p50_p95"],scores["expired"],flush=True)
-                entries[role] = scores
+            for name,(role,settings) in cells.items():
+                scores = play(world,model,arm,rig,i,role,profile=settings)
+                print(i,name,scores["score"],scores["gap_deg_p50_p95"],scores["expired"],flush=True)
+                entries[name] = scores
             rows.append(dict(seed=i,roles=entries))
     data = dict(panel=panel,scores=panel_scores(rows),rows=rows)
-    (ROOT/f"{panel}.json").write_bytes((json.dumps(data,indent=2,allow_nan=False)+"\n").encode())
+    if factorial:
+        data["cells"] = CELLS
+    (root/f"{panel}.json").write_bytes((json.dumps(data,indent=2,allow_nan=False)+"\n").encode())
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("panels",nargs="+",choices=PANELS)
+    parser.add_argument("--factorial",action="store_true")
     args = parser.parse_args()
+    if args.factorial and "dev" in args.panels:
+        parser.error("The factorial uses nominal and load panels only")
     model = CL694()
     for panel in args.panels:
-        run(panel,model)
+        run(panel,model,factorial=args.factorial)
