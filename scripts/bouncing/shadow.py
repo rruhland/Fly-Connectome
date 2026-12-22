@@ -165,8 +165,8 @@ class Shadow:
                 self.line.recent.clear()
                 self.key = key
             if views is not None:
-                mark = table_blade(self.cameras[0],t,key)
-                views.add(t,key,mark,pair)
+                mark, shape = table_blade(self.cameras[0],t,key)
+                views.add(t,key,mark,pair,shape)
                 if views.moved:
                     self.fail("Camera or settings changed · restart survey")
                     return
@@ -220,7 +220,7 @@ class Shadow:
             if views is not None:
                 meta.update(registered_point=point.tolist(),interpolated_q=measured.tolist())
             self.stream.push(t, point if views is not None else offset, measured, limits, meta,
-                             absolute=views is not None)
+                             absolute=views is not None, roll=views.roll if views is not None else 0.)
             self.updated = now
             self.live = dict(age=age, height=round(float(offset[2])*1000),
                              lateral_mm=np.rint(offset[:2]*1000).astype(int).tolist()

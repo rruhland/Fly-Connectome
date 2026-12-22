@@ -11,6 +11,7 @@ import numpy as np
 
 from scripts.continual.bounce_view import Rebound
 from scripts.continual.bounce_survey import blade
+from scripts.continual.bounce_mount import outline
 from .appearance import Appearance
 
 
@@ -193,10 +194,13 @@ class Camera:
                     previous = track.appearance.locate(source)
                 else:
                     previous = detect(source, mode, previous, dim=dim) if mode != "preview" else None
-                center = blade(source[:,:,::-1]) if mode != "preview" else None
+                face = outline(source[:,:,::-1]) if mode != "preview" else None
+                center = (face[0] if face is not None else
+                          blade(source[:,:,::-1]) if mode != "preview" else None)
                 vision = track.sample(now, previous, center)
                 vision["detector"] = "vision07" if mode == "auto" else mode
                 vision["blade"] = None if center is None else center.round(2).tolist()
+                vision["shape"] = None if face is None else face[1].round(3).tolist()
                 last_mode = mode
                 fps = (len(times)-1)/(now-times[0]) if len(times)>1 else 0
                 ok, jpeg = cv2.imencode(".jpg", image, [cv2.IMWRITE_JPEG_QUALITY, 83])

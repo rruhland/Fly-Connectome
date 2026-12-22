@@ -74,9 +74,22 @@ previously saved height reference stays on disk.
 
 [Control 05](artifacts/real_bouncing/control05/README.md) tested the
 estimator on simulated probes. Live fitting uses host timestamps and the
-simulated arm and attachment prior. In particular, a blade held level on
-a different mount can disagree with that prior. This is an experimental
-shadow input and cannot authorize a physical strike.
+table arm prior. The survey also collects unclipped red blade outlines
+to estimate the grip angle using [Body 06](artifacts/real_bouncing/body06/README.md).
+Vary the face orientation as well as the center to make the angle observable.
+After fitting, check the grip message. An identifiable estimate above 10°
+with median relative fit residual at most 0.10 changes the Goal shadow's
+assumed normal and derivative. The CL694 comparison retains the table
+mount. An inconclusive fit leaves both on the original geometry.
+This is a model adjustment only. Never add the angle to a joint target.
+
+[Control 06](artifacts/real_bouncing/control06/README.md) includes a
+separate frozen motor control, which won in aggregate over online updates.
+Live Goal keeps its within-drop updates. Version 3 shadow logs record the
+assumed roll for reproducibility and still contain no physical actions.
+This remains an experimental shadow input and cannot authorize a strike.
+The grip estimate requires a server launched with the outline code. Check
+for a grip message after a fit. Earlier servers have the camera survey only.
 
 ### First attended motion measurement
 

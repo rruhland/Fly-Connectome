@@ -5,6 +5,7 @@ from scripts.continual.bounce_rig import Rig, Survey
 from scripts.continual.bounce_survey import Lens
 from scripts.continual.bounce_wrist import attach
 from scripts.bouncing.live_rig import LiveRig
+from scripts.continual.bounce_mount import projection
 
 
 class Body:
@@ -81,9 +82,13 @@ def test_survey_from_bracketed_hardware_clock():
         assert live.position(t-.08) is None
         mark = true.fixed.project(q[:3]+[0,0,.006])
         pair = np.array([image(true.fixed,ball), image(attach(true.wrist,Body(),q),ball)])
-        live.add(t,key,mark,pair)
+        j = projection(true.fixed,Body(),q)
+        n = np.array([-.5,0.,np.sqrt(.75)])
+        face = j @ ((np.eye(3)-np.outer(n,n))*.076**2) @ j.T
+        live.add(t,key,mark,pair,face)
     live.solve()
     assert live.status()["ready"] and live.status()["blade_px"] < 1
+    assert live.roll == pytest.approx(30.,abs=.5)
     p, measured, delta = live.locate(t, mark, pair)
     assert measured == pytest.approx(q)
     assert np.linalg.norm(p-ball) < .001

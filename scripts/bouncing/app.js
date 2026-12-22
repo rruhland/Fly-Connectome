@@ -250,6 +250,9 @@ function drawShadow(s) {
     (v.ready ? "Fitted · " : "Collecting · ")+v.blades+" blade poses · "+v.pairs+" ball pairs"+
     (v.blade_px == null ? " · Need at least 16 each" :
       " · Blade error "+v.blade_px+" px · Views disagree by "+v.disagreement_mm+" mm");
+  if (v.ready && v.grip_status)
+    $("surveyGuide").textContent += (v.estimated_roll==null ? "" : " · Grip "+v.estimated_roll+"°")+
+      " · "+v.grip_status;
   $("capture").disabled = !on || busy || s.stage===3 || !data || !s.ready || sim || surveying;
   $("restore").disabled = surveying;
   $("record").disabled = sim || !s.ready || !data || !s.samples;

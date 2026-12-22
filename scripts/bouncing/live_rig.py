@@ -4,6 +4,7 @@ from collections import deque
 import numpy as np
 
 from scripts.continual.bounce_body import vector
+from scripts.continual.bounce_mount import infer
 from scripts.continual.bounce_rig import Survey
 from scripts.continual.bounce_wrist import attach, mono
 
@@ -13,8 +14,10 @@ def table_blade(camera, stamp, key):
     with camera.lock:
         choices = [r for r in camera.track_log if abs(r["stamp"]-stamp) <= .035
                    and (r["mode"],r["fast"]) == key and r.get("blade") is not None]
-    if choices:
-        return min(choices,key=lambda r: abs(r["stamp"]-stamp))["blade"]
+    if not choices:
+        return None, None
+    row = min(choices,key=lambda r: abs(r["stamp"]-stamp))
+    return row["blade"], row.get("shape")
 
 
 class LiveRig:
@@ -26,6 +29,8 @@ class LiveRig:
         self.survey = Survey((480,640,3))
         self.fit = None
         self.quality = {}
+        self.outlines = deque(maxlen=400)
+        self.roll = 0.
         self.bad_marks = 0
         self.moved = False
 
@@ -42,7 +47,7 @@ class LiveRig:
                 return q + (r-q)*((t-s)/(u-s))
         return None
 
-    def add(self, t, key, blade, pair):
+    def add(self, t, key, blade, pair, shape=None):
         if self.moved or t < self.start:
             return
         if self.key is not None and key != self.key:
@@ -62,6 +67,8 @@ class LiveRig:
             if np.max(np.abs(pair-np.stack(old[1:]))) < 3:
                 pair = None
         self.survey.observe(q, blade, *(pair if pair is not None else (None,None)))
+        if blade is not None and shape is not None:
+            self.outlines.append((q,shape))
         for records in (self.survey.blade,self.survey.pairs):
             del records[:-400]
 
@@ -92,6 +99,20 @@ class LiveRig:
         self.quality = dict(blade_px=round(blade_px,1), disagreement_mm=round(ball_mm,1))
         if blade_px > 12 or ball_mm > 60:
             raise ValueError("Views disagree. Check markers and add more varied poses.")
+        try:
+            grip = infer(rig.fixed,self.arm,list(self.outlines))
+        except (ValueError,np.linalg.LinAlgError):
+            self.quality["grip_status"] = "Insufficient outline variation"
+        else:
+            self.quality["estimated_roll"] = round(grip.degrees,2)
+            self.quality["outline_residual"] = round(grip.relative_error,4)
+            if grip.relative_error > .1:
+                self.quality["grip_status"] = "Inconsistent outlines"
+            elif abs(grip.degrees) <= 10:
+                self.quality["grip_status"] = "Within coarse uncertainty"
+            else:
+                self.roll = grip.degrees
+                self.quality["grip_status"] = "Applied to Goal shadow only"
         self.fit = rig
 
     def locate(self, t, blade, pair):
@@ -114,4 +135,5 @@ class LiveRig:
 
     def status(self):
         return dict(blades=len(self.survey.blade), pairs=len(self.survey.pairs),
-                    ready=self.fit is not None and not self.moved, moved=self.moved, **self.quality)
+                    ready=self.fit is not None and not self.moved, moved=self.moved,
+                    outlines=len(self.outlines), **self.quality)

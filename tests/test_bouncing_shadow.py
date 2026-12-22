@@ -83,6 +83,14 @@ def test_session_scoped_survey_and_absolute_replay(tmp_path, monkeypatch):
     # CL694 rounds the initial encoder sample to its native grid.
     assert stream.history[0]["offset"] == pytest.approx([.01,.015,.20], abs=.0005)
     assert stream.history[-1]["offset"] == pytest.approx(stream.history[0]["offset"])
+    stream.push(base+12/30,point,q,limits,absolute=True,roll=35.)
+    assert stream.history[-1]["restart"]
+    assert stream.history[-1]["roll"] == 35.
+    base_pose = stream.flight.player.arm.pose(q)
+    shifted_pose = stream.candidate.player.arm.pose(q)
+    np.testing.assert_allclose(base_pose[:,:3],shifted_pose[:,:3])
+    assert not np.allclose(base_pose[:,3:],shifted_pose[:,3:])
+    stream.push(base+13/30,point,q,limits,absolute=True,roll=35.)
     assert replay(stream.save(base+.4,tmp_path),stream.model)["verified_steps"] >= 11
     assert not app.status(True,"unlink")["views"]
     assert not stream.history

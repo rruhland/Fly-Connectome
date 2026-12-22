@@ -8,6 +8,7 @@ import time
 import numpy as np
 
 from scripts.continual.bounce_goal import Goal
+from scripts.continual.bounce_mount import Mounted
 
 
 class CL694:
@@ -49,10 +50,14 @@ class CL694:
 
 class Flight:
     """Disposable counterfactual. Never commit inferred responses back to table memory."""
-    def __init__(self, model, q, limits, *, goal=False):
+    def __init__(self, model, q, limits, *, goal=False, roll=0.):
         step = model.build({"q": q.copy(), "visible": None})
         bus = step.__self__
         self.player = p = bus.player
+        if roll:
+            if not goal:
+                raise ValueError("The original CL694 comparator keeps its table mount")
+            p.arm = Mounted(p.arm,roll)
         self.goal = Goal(p) if goal else None
         self.outside = bool(((q < p.lo) | (q > p.hi)).any())
         # Never clip a measured physical pose to a simulated hard stop.
@@ -86,6 +91,7 @@ class Stream:
 
     def reset(self):
         self.last = self.flight = None
+        self.roll = None
         self.candidate = self.goal_delta = None
         self.active = False
         self.quiet = 0
@@ -97,10 +103,11 @@ class Stream:
         self.trace.clear()
         self.goal_trace.clear()
 
-    def push(self, t, offset, q, limits, metadata=None, *, absolute=False):
-        if self.last and (t <= self.last[0] or t-self.last[0] > .075):
+    def push(self, t, offset, q, limits, metadata=None, *, absolute=False, roll=0.):
+        if self.last and (t <= self.last[0] or t-self.last[0] > .075 or roll != self.roll):
             self.reset()
         if self.last is None:
+            self.roll = roll
             self.next = t
             self.last = t, offset, q
         last, start, pose = self.last
@@ -120,7 +127,7 @@ class Stream:
             restart = self.flight is None or (falling and not self.active) or self.flight.policy.tick >= 360
             if restart:
                 self.flight = Flight(self.model, measured, limits)
-                self.candidate = Flight(self.model, measured, limits, goal=True)
+                self.candidate = Flight(self.model, measured, limits, goal=True, roll=roll)
             self.active |= falling
             # A fitted stereo rig measures the ball in the body frame even
             # during motion. Keep the player's original encounter origin.
@@ -132,7 +139,7 @@ class Stream:
             self.goal_trace.append(self.goal_delta)
             self.history.append(dict(t=self.next, source=t, restart=restart, offset=relative.tolist(),
                                      q=measured.tolist(), limits=limits.tolist(), delta=self.delta,
-                                     goal_delta=self.goal_delta,
+                                     goal_delta=self.goal_delta, roll=roll,
                                      result=time.perf_counter(), observation=metadata))
             self.next += 1/30
         self.last = t, offset, q
@@ -147,23 +154,26 @@ class Stream:
         root.mkdir(parents=True, exist_ok=True)
         path = root / f"{time.time_ns()}.json"
         with path.open("x", encoding="utf8") as f:
-            json.dump(dict(version=2, motor_output=False, samples=rows[first:]), f, allow_nan=False)
+            json.dump(dict(version=3, motor_output=False, samples=rows[first:]), f, allow_nan=False)
         return path.as_posix()
 
 
 def replay(path, model):
     data = json.loads(Path(path).read_text(encoding="utf8"))
-    if data["version"] not in (1,2) or data["motor_output"] is not False or not data["samples"][0]["restart"]:
+    if data["version"] not in (1,2,3) or data["motor_output"] is not False or not data["samples"][0]["restart"]:
         raise ValueError("Expected a shadow recording with an initial reset")
     for i, row in enumerate(data["samples"]):
         q = np.array(row["q"])
         if row["restart"]:
             flight = Flight(model, q, np.array(row["limits"]))
-            if data["version"] == 2:
-                goal = Flight(model, q, np.array(row["limits"]), goal=True)
+            if data["version"] >= 2:
+                roll = row["roll"] if data["version"] == 3 else 0.
+                goal = Flight(model, q, np.array(row["limits"]), goal=True, roll=roll)
+        if data["version"] == 3 and row["roll"] != roll:
+            raise ValueError("Unexpected mount change without reset")
         if flight.sample(np.array(row["offset"]), q) != row["delta"]:
             raise ValueError(f"Proposal mismatch on step {i}")
-        if data["version"] == 2 and goal.sample(np.array(row["offset"]),q) != row["goal_delta"]:
+        if data["version"] >= 2 and goal.sample(np.array(row["offset"]),q) != row["goal_delta"]:
             raise ValueError(f"Goal proposal mismatch on step {i}")
     delays = [1000*(r["result"]-r["source"]) for r in data["samples"]]
     return dict(verified_steps=len(delays), peak_degrees=np.max(np.abs([r["delta"] for r in data["samples"]]), axis=0).tolist(),
