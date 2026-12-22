@@ -54,7 +54,7 @@ const feeds = ["Tabletop view","Arm view"].map((name, i) => {
     clear("Opening camera…");
     while (running && token === epoch) {
       try {
-        const frame = await post("/frame/"+i,{mode:mode(),after:stamp});
+        const frame = await post("/frame/"+i,{mode:mode(),after:stamp,fast:$("fast").checked});
         if (token !== epoch) return;
         if (!frame) { clear("Waiting for video…"); update(); continue; }
         const img = new Image();
@@ -96,14 +96,15 @@ for (const kind of ["empty","held"]) $(kind).onclick = async () => {
     $("note").textContent = "Saved " + saved.file + " · " + saved.skew_ms + " ms read skew";
   } catch(e) { $("note").textContent = e.message; }
 };
-let session = 0;
+let session = 0, ownLink = false;
 function unlink() {
+  ownLink = false;
   session++;
   $("linked").hidden = true; $("link").hidden = false;
   $("joints").replaceChildren(); $("connection").textContent = "Not linked";
   $("error").textContent = ""; $("owner").value = "";
 }
-$("unlink").onclick = unlink;
+$("unlink").onclick = () => {unlink(); post("/shadow",{action:"unlink"}).catch(()=>{});};
 $("link").onsubmit = async event => {
   event.preventDefault();
   const owner = $("owner").value.trim(), key = ++session;
@@ -113,11 +114,27 @@ $("link").onsubmit = async event => {
     try {
       const s = await post("/status",{owner});
       if (key !== session) return;
+      ownLink = true;
+      $("error").textContent = "";
+      displayTelemetry(s);
+    } catch(e) {
+      if (key !== session) return;
+      $("error").textContent = e.message;
+    }
+    await wait(650);
+  }
+};
+function displayTelemetry(s) {
+      $("unlink").hidden = !ownLink;
       $("link").hidden = true; $("linked").hidden = false;
       $("connection").textContent = (s.demo ? "Demo" : "SO-101") + " · " +
         (!s.connected ? "Disconnected" : s.fault ? "Fault" : s.moving ? "Moving" :
-         s.owned.length ? s.owned.length + " joints held" : "Joints free");
-      $("health").textContent = (s.aligned ? "Alignment verified" : "Alignment unverified") +
+         s.owned.length === 1 ? "1 joint held" : s.owned.length ? s.owned.length + " joints held" : "Joints free");
+      $("hardware").textContent = s.owned.length ? "LeLab torque on · " +
+        (s.owned.length===1 ? s.owned[0].replaceAll("_"," ") : s.owned.length+" joints") :
+        (s.connected ? "LeLab · Joints free" : "LeLab disconnected");
+      $("health").textContent = (ownLink ? "" : "Linked via another monitor tab · ") +
+        (s.aligned ? "Alignment verified" : "Alignment unverified") +
         " · Agent lease " + (s.lease ? "active" : "off") + " · " +
         (s.observed ? "Last observation " + new Date(s.observed).toLocaleTimeString() : "No observation timestamp");
       $("joints").replaceChildren(...["Pan","Shoulder","Elbow","Wrist flex","Wrist roll","Gripper"].map((label,i)=>{
@@ -126,11 +143,106 @@ $("link").onsubmit = async event => {
         value.textContent = s.angles ? s.angles[i] + "°" : s.raw ? s.raw[i] + " raw" : "—";
         div.append(name,value); return div;
       }));
-    } catch(e) {
-      if (key !== session) return;
-      unlink(); $("error").textContent = e.message; return;
-    }
-    await wait(400);
-  }
-};
+}
 window.addEventListener("pagehide",()=>{unlink(); if(running) power(false);});
+
+const axes = ["Pan","Shoulder","Elbow","Wrist flex","Wrist roll"].map((name,i)=>{
+  const cell = document.createElement("div");
+  const label = document.createElement("span"), value = document.createElement("strong");
+  const canvas = document.createElement("canvas"), ctx = canvas.getContext("2d");
+  canvas.width=400; canvas.height=76;
+  label.textContent=name;
+  cell.append(label,value,canvas);
+  $("predictions").append(cell);
+  return (rows,delta,sim) => {
+    const values = rows.map(row=>row[i]);
+    const n = sim ? Math.max(1,values.length) : 90;
+    const peak = values.reduce((a,b)=>Math.abs(a)>Math.abs(b)?a:b,0);
+    const v = sim ? peak : delta?.[i];
+    value.textContent = v==null ? "—" : (v>0?"+":"") + v.toFixed(3)+"°";
+    ctx.clearRect(0,0,400,76);
+    ctx.fillStyle="#b6cac6"; ctx.fillRect(0,37,400,2);
+    ctx.lineWidth=4; ctx.strokeStyle=sim?"#a9631e":"#087668";
+    ctx.beginPath();
+    values.forEach((y,j)=>ctx.lineTo(399*(j+n-values.length)/(n-1||1),38-48*y));
+    ctx.stroke();
+  };
+});
+const enabled = () => running && $("shadow").checked && $("track").checked;
+const stages = ["1 · Paddle contact","2 · Lift 10 cm","3 · Check 5 cm","Height checked"];
+const steps = ["Hold the ball on the center of the level paddle. Keep both markers visible.",
+  "Lift straight up until the bottom of the ball is 10 cm above the paddle.",
+  "Lower the ball to 5 cm above the paddle for an independent check."];
+let latest, busy = false;
+function drawShadow(s) {
+  latest = s;
+  const sim = $("source").value==="example";
+  const on = enabled(), data = s.telemetry;
+  if (data) displayTelemetry(data);
+  else if (!$("linked").hidden) {
+    $("linked").hidden = true; $("link").hidden = false;
+    $("joints").replaceChildren();
+    $("connection").textContent="Not linked";
+  }
+  if (!data) $("hardware").textContent = "Telemetry not linked";
+  const rows = sim ? s.example : on ? s.trace : [];
+  axes.forEach(draw=>draw(rows,on?s.delta:null,sim));
+  $("activity").textContent = sim ? "Archived simulation · signed peaks" : on ? s.message : "Shadow off";
+  $("activity").classList.toggle("active", Boolean(!sim && on && s.delta));
+  $("metrics").textContent = sim ? "Table prior · online replay" : !on || s.height==null ? "" :
+    (s.stage===3?"":"≈ ") + s.height+" mm from contact  ·  "+(s.velocity??"—")+" m/s vertical";
+  $("details").textContent = sim ? "Simulated first drop. Live cameras and encoders are separate." :
+    (s.ready ? "CL694 verified · 22 table strokes · "+s.samples.toLocaleString()+" shadow steps" : s.message) +
+    (s.outside && on ? " · Pose outside sim limits" : "");
+  $("timing").textContent = !sim && on && s.age!=null ?
+    "Encoder age "+s.age+" ms · Frame to result "+s.latency+" ms" : "";
+  $("warning").textContent = data?.fault ? "LeLab fault · "+(data.reason || "Check follower control.") :
+    !data && on ? "Link telemetry below to use real joint positions." : "";
+  $("restore").hidden = !s.reference || s.stage===3;
+  $("alignment").textContent = "";
+  let aligned = false;
+  if (s.reference && data?.angles) {
+    const angles = s.reference.angles;
+    const names = ["Pan","Shoulder","Elbow","Wrist flex","Wrist roll","Gripper"];
+    const corrections = angles.map((a,i)=>[names[i],a,data.angles[i]])
+      .filter(([,a,b])=>Math.abs(a-b)>.95).sort((a,b)=>Math.abs(b[1]-b[2])-Math.abs(a[1]-a[2]));
+    aligned = !corrections.length;
+    $("alignment").textContent = aligned ? "Pose matches the saved reference." : "Saved pose · "+
+      corrections.map(([n,a,b])=>n+" "+b+"° → "+a+"°").join("   /   ");
+  }
+  $("guide").textContent = steps[s.stage] ?? ("Midpoint error "+s.error_mm+" mm. "+
+    (aligned?"Try a short centered drop with the paddle stationary.":"Match the saved pose to resume height tracking."));
+  $("capture").textContent=stages[s.stage];
+  $("capture").disabled = !on || busy || s.stage===3 || !data || !s.ready || sim;
+  $("record").disabled = sim || !s.ready || !data || !s.samples;
+}
+$("record").onclick = async () => {
+  try {
+    const result = await post("/shadow",{enabled:enabled(), action:"save"});
+    $("recordNote").textContent = "Saved local inputs and proposals to "+result.file;
+  } catch(e) { $("recordNote").textContent = e.message; }
+};
+$("source").onchange = () => {if(latest) drawShadow(latest);};
+for (const action of ["reset","capture","restore"]) $(action).onclick = async () => {
+  busy=true; $("capture").disabled=true;
+  try {
+    if(action==="restore" && latest.reference) {
+      const [color,fast] = latest.reference.key;
+      $("color").value=color; $("fast").checked=fast; $("track").checked=true;
+    }
+    drawShadow(await post("/shadow",{enabled:enabled(),action}));
+    $("calNote").textContent="";
+  } catch(e) { $("calNote").textContent=e.message; }
+  finally {busy=false;}
+};
+async function refresh() {
+  try {
+    if (!busy) drawShadow(await post("/shadow",{enabled:enabled()}));
+  } catch(e) {
+    drawShadow({message:"Monitor unavailable",stage:0,example:[],trace:[]});
+    $("warning").textContent=e.message;
+  }
+  await wait(running?100:550);
+  refresh();
+}
+refresh();

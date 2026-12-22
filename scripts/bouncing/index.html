@@ -13,15 +13,29 @@
       <rect width="40" height="40" rx="11" fill="#123e41"/>
       <path d="M6 27Q14 0 21 26Q28 9 34 26" stroke="#acedd3" stroke-width="2.8" fill="none" stroke-linecap="round"/>
       <circle cx="25.5" cy="11" r="4.5" fill="#ff9944"/></svg>
-      <div><small>SO-101 &nbsp; / &nbsp; REAL BOUNCING</small><h1>Ball monitor</h1></div>
+      <div><small>SO-101 &nbsp; / &nbsp; REAL BOUNCING</small><h1>CL694 shadow monitor</h1></div>
     </div>
-    <div class="row"><span class="lock">Motor output off</span><a href="http://localhost:8000/manual?robot=SO-101-Arm" target="_blank" rel="noopener noreferrer">LeLab ↗</a></div>
+    <div class="row"><span id="hardware">Telemetry not linked</span><span class="lock">CL694 output off</span><a href="http://localhost:8000/manual?robot=SO-101-Arm" target="_blank" rel="noopener noreferrer">LeLab ↗</a></div>
   </header>
   <section class="toolbar row">
     <button id="power">Start cameras</button>
     <label class="row"><input id="track" type="checkbox" role="switch" checked>Ball tracking</label>
     <label>Ball <select id="color"><option value="orange">Orange</option><option value="white">White</option></select></label>
+    <label class="row"><input id="fast" type="checkbox" role="switch" checked>Fast exposure</label>
+    <label class="row"><input id="shadow" type="checkbox" role="switch" checked>Shadow</label>
     <span class="grow"></span><span id="sync">Cameras off</span>
+  </section>
+  <section class="prediction">
+    <div class="row">
+      <h2>Proposed joint steps</h2><span id="activity" class="tag">Shadow off</span>
+      <span class="grow" id="metrics"></span>
+      <label>Trace <select id="source"><option value="live">Live · 90 steps</option><option value="example">Sim · drop 1</option></select></label>
+      <button id="record" class="secondary" disabled>Save last 10 s</button>
+    </div>
+    <div id="predictions"></div>
+    <div class="row"><span id="details" class="grow"></span><span id="timing"></span></div>
+    <p id="warning" role="status"></p>
+    <p id="recordNote" role="status"></p>
   </section>
   <div class="grid" id="views"></div>
   <template id="view">
@@ -31,6 +45,22 @@
       <div class="row footer"><b>Idle</b><span class="position">640 × 480</span></div>
     </article>
   </template>
+  <section class="captures">
+    <div class="row">
+      <div class="grow"><h2>Vertical drop calibration</h2><p id="guide">Start cameras and link LeLab.</p></div>
+      <button id="restore" class="secondary" hidden>Use saved pose</button>
+      <button id="capture" disabled>1 · Paddle contact</button>
+      <button class="secondary" id="reset">Reset</button>
+    </div>
+    <p id="calNote" role="status"></p>
+    <p id="alignment"></p>
+    <details><summary>How to measure</summary>
+      Keep the arm supported and stationary with the paddle level. Make sure each marker follows the same 40 mm ball.
+      Hold it still for half a second per reading. Start touching the blade at its center, lift straight up 10 cm
+      using a ruler, then check at 5 cm above contact. Measure from the bottom of the ball.
+      Repeat after any camera, grip or pose change. This checks vertical height only.
+    </details>
+  </section>
   <section class="row captures">
     <div class="grow"><h2>Visibility test</h2><span id="note" role="status">Save both views together with the ball held still or out of frame.</span></div>
     <button class="secondary" id="held" disabled>Save held ball</button>

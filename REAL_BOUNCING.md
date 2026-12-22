@@ -1,6 +1,6 @@
 # SO-101 paddle bouncing on this machine
 
-## Live cameras and read-only joint monitor
+## Live CL694 shadow
 
 Run `./Start-Bouncing.ps1` in PowerShell or open [Ball monitor](http://127.0.0.1:8788/).
 The launcher reuses the running local server. To rebuild the Windows environment,
@@ -16,9 +16,15 @@ install `python -m pip install -e ".[real-bouncing,table-tennis,test,data]"`.
    after the last request expires. One monitor tab is intended at a time.
 3. To see live joint angles, use **Agent control → Agent connection details**
    in the active LeLab tab. Enter the session owner in **Link telemetry**.
-   The key stays in memory for the current page. Unlinking or reloading clears it.
-   Leave agent control disabled. The monitor only polls LeLab's status endpoint.
-   It never sends heartbeats, requests a lease, changes torque or stages a route.
+   The owner stays in page and server memory. While linked, other local monitor
+   tabs can see the same readings. Leave the linking tab open. The server forgets
+   the link after four seconds without an update. Use **Unlink telemetry** on
+   the linking tab to disconnect. Leave agent control disabled. The monitor uses
+   LeLab status. If a wrist or joint temperature sampling inconsistency has
+   latched a fault and stopped polling, the monitor can also request a read-only
+   observation while the arm is free and idle with agent mode disabled.
+   It never clears a fault, sends heartbeats, requests a lease, changes torque
+   or stages a route.
 4. With a stationary ball in view, use **Save held ball**. Repeat without the
    ball using **Save empty scene**. The monitor saves private RGB pairs under
    `runs/visibility/{held,empty}/` as external-first NumPy arrays. For these
@@ -27,10 +33,77 @@ install `python -m pip install -e ".[real-bouncing,table-tennis,test,data]"`.
 
 The [live tracker](scripts/bouncing/cameras.py) uses color and circularity.
 Each candidate is a pixel center and radius. The path resets on loss. Read skew
-measures host arrival times, not exposure timestamps. The two cameras delivered
-about 20 fps at 640 × 480 even when the driver reported 30. This check does not
-provide 3D registration, a measured impact deadline or continuous ball tracking
-through occlusion.
+measures host arrival times. Both cameras advertise 30 fps at 640 × 480. **Fast
+exposure** requests MJPEG and a short manual exposure with a brighter preview.
+This reached about 27–30 fps on this desk, versus about 20 on auto. Disable it
+for auto exposure. The stream releases back to auto on normal shutdown. Scene
+captures retain the original camera values. Bright, even light helps limit blur.
+
+With **Shadow** on, five traces show proposed increments in degrees per command.
+**Sim · drop 1** shows signed peaks and traces from a verified recorded CL694
+drop. Switch back to **Live** for the latest step and 90-step history. A dash
+means no current proposal. A zero means no proposed change. Previous trace
+samples can remain visible through a gap. The gripper is never a policy output.
+
+### First test with a ball
+
+1. Keep motor output off. Check any LeLab fault and inspect the setup. Clear
+   the keyboard, cables and other obstacles. Support the assembly with the
+   paddle level, fixed and visible, and the arm free of load from the support
+   shifting. Check that both markers track the same 40 mm ball. Keep the
+   cameras fixed. Use **Reset** after any setup change.
+2. Under **Vertical drop calibration**, place the ball at the center of the
+   paddle. Hold each position still for half a second before clicking.
+   Capture contact, lift the ball straight up until its bottom is 10 cm above
+   the blade, then check at 5 cm. Use a ruler and avoid hiding the ball.
+   The independent midpoint must be within 10 mm in both views. A pose change
+   over 1° or a camera mode change pauses this measurement and restores the
+   approximate wrist estimate when available. **Use saved pose** loads
+   `runs/shadow/drop-line.json` and restores the matching color and exposure.
+   Link telemetry before loading it. The UI shows each current angle and
+   target that differs from the saved pose. Use this only with the original
+   camera positions and grip. Changing a camera angle without changing its
+   device index cannot be detected automatically.
+3. With the paddle still supported and stationary, release from 10 cm over
+   the same spot. Look for a falling height, negative vertical speed and
+   proposed joint steps. A short fall can be missed if either camera loses
+   sight of the ball. Check for blur, occlusion or an off-center release.
+4. Click **Save last 10 s** promptly. The local JSON contains measured markers,
+   joint feedback, estimated offsets, timing and proposals. It includes the
+   preceding learner reset if needed. No images or owner credentials are in
+   the recording. Replay it offline with the filename shown in the UI.
+
+```powershell
+.\.venv\Scripts\python -m scripts.bouncing.learner runs/shadow/<filename>.json
+```
+
+The replay checks displayed step values to 0.001° from the resampled inputs.
+Frame-to-result timing starts at the host wrist read. Camera exposure, USB
+buffering, display delay and motor execution are outside this interval.
+
+### What is running
+
+The [shadow adapter](scripts/bouncing/learner.py) reconstructs the 22-stroke
+table prior and verifies every command of the archived first online drop
+before accepting live inputs. It uses the CL694 reset policy and its internal
+60 Hz clock with one optical packet per two ticks. It maps LeLab's calibrated
+travel into the proposal limiter and flags poses beyond simulated travel.
+Each provisional flight starts from the same prior. Joint updates are
+counterfactual because the arm never executes these proposals. They are
+discarded at release, signal loss or after about two seconds. They cannot
+alter the table memory or establish how the real servos would respond.
+
+The [optics adapter](scripts/bouncing/optics.py) brackets wrist arrivals
+between tabletop detections and interpolates to the study clock. Before
+calibration, both views must see a candidate, but depth comes only from the
+apparent wrist radius, the Sandbox wrist profile and a nominal mount.
+After calibration each image supplies a height along its measured drop line,
+corrected by apparent radius. Horizontal displacement is assumed zero. Both
+modes use the estimated ball position relative to the contact plane and
+assume zero additional survey twist. These are approximate inputs to the
+study's paired-camera channel. Neither establishes full stereo geometry.
+Missing detections and long gaps reset the current flight. Encoder samples
+older than 200 ms are rejected. These thresholds apply only to shadow analysis.
 
 ### Motor interface
 
@@ -43,8 +116,8 @@ LeLab's existing asynchronous route certification and Apply protocol, preserving
 the gripper, applied caps and Cancel/hold. It rejects expired proposals and
 unrelated plans. LeLab remains the only serial owner. The adapter has been
 tested with a simulated transport only. It is not a continuous 60 Hz servo loop.
-The camera markers never trigger motion. Connecting the learner to physical
-feedback still requires the registration and timing work below.
+The camera markers never trigger motion. A powered drop still requires the
+registration and timing work below.
 
 ## Offline checks
 

@@ -26,7 +26,7 @@ def request(path, body=None):
 
 
 class Monitor:
-    """Only snapshot reads. Never renew the lease or control heartbeat."""
+    """Read-only LeLab feedback. No control commands or heartbeats."""
 
     def __init__(self, owner):
         if not isinstance(owner, str) or not 16 <= len(owner) <= 100:
@@ -39,13 +39,28 @@ class Monitor:
             raise RuntimeError("Expected an active SO-101-Arm preview.")
         return state
 
-    def telemetry(self):
+    def sample(self):
         s = self.status()
+        # A latched feedback fault stops normal polling on a free arm. The
+        # observation endpoint reads the same bus without resetting the fault.
+        # LeLab renews live agent leases on observation, so exclude agent mode.
+        if (s["fault_latched"] and not s["thermal_stop"] and not s["heartbeat_lost"]
+                and s["connected"] and not s["demo"] and not s["owned"] and not s["moving"]
+                and not s["agent_lease"]["enabled"] and not s["agent_lease"]["live"]
+                and not s["follow_mode"] and not s["policy_follow"]["active"]
+                and "inconsistent temperature samples" in str((s.get("last_fault") or {}).get("error"))):
+            return request("/manual/agent/observation?" + urlencode({"owner": self.owner}))["state"]
+        return s
+
+    def telemetry(self, s=None):
+        if s is None:
+            s = self.status()
         connected = s["connected"]
         cart = s["cartesian"]
         return dict(connected=connected, demo=s["demo"], moving=s["moving"],
                     owned=s["owned"], aligned=cart["alignment_verified"],
                     fault=bool(s["thermal_stop"] or s["fault_latched"] or s["heartbeat_lost"]),
+                    reason=(s.get("last_fault") or {}).get("error") if s["fault_latched"] else None,
                     observed=s.get("observed_at"), lease=s["agent_lease"]["live"],
                     angles=[round(math.degrees(x), 1) for x in cart["actual_q"]]
                     if connected and cart.get("actual_q") else None,

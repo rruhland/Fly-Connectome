@@ -5,7 +5,8 @@ from pathlib import Path
 import webbrowser
 import sys
 
-from .bridge import Monitor, request
+from .bridge import request
+from .shadow import Shadow
 from .cameras import Camera, save_pair
 
 ADDRESS = ("127.0.0.1", 8788)
@@ -71,11 +72,14 @@ class Handler(BaseHTTPRequestHandler):
             data = json.loads(self.rfile.read(size))
             cameras = self.server.cameras
             if self.path == "/status":
-                result = Monitor(data["owner"]).telemetry()
+                result = self.server.shadow.link(data["owner"])
+            elif self.path == "/shadow":
+                result = self.server.shadow.status(data.get("enabled") is True, data.get("action"))
             elif self.path in ("/frame/0", "/frame/1"):
                 camera = cameras[int(self.path[-1])]
-                result = camera.frame(data["mode"], float(data["after"]))
+                result = camera.frame(data["mode"], float(data["after"]), data.get("fast") is True)
             elif self.path == "/stop":
+                self.server.shadow.status(False)
                 for camera in cameras:
                     camera.stop()
                 result = {}
@@ -93,6 +97,7 @@ class Handler(BaseHTTPRequestHandler):
 def main():
     with ThreadingHTTPServer(ADDRESS, Handler) as server:
         server.cameras = configured_cameras()
+        server.shadow = Shadow(server.cameras)
         print(f"Ball monitor at http://{HOST} (motor output disabled)", flush=True)
         if "--open" in sys.argv:
             webbrowser.open("http://" + HOST)

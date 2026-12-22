@@ -11,6 +11,7 @@ a{color:#11645f;text-decoration:none;font-weight:600}
 .lock,.tag,.footer b{border-radius:6px;font-size:13px;background:#e7edeb;padding:5px 10px;font-weight:600}
 .lock:before,.footer b:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#758b90;margin-right:8px}
 .lock{background:#e1e8e6}
+#hardware{font-weight:600;color:#844316}
 section,article{background:white;border:1px solid #d7e0de;border-radius:14px;overflow:hidden}
 section{padding:14px 18px}
 button,select,input{font:inherit;border-radius:8px;border:1px solid #c9d6d4;background:white;color:inherit;padding:9px 14px}
@@ -51,3 +52,23 @@ form span{flex:1;min-width:220px}
 #error{color:#ae4119}
 #error:not(:empty){margin-top:10px}
 @media(max-width:800px){main{padding:16px}.grid{grid-template-columns:1fr}.grow{flex-basis:100%}.toolbar{gap:12px}.toolbar .grow{display:none}#joints{grid-template-columns:repeat(3,1fr)}form span{flex-basis:100%}}
+
+main{padding-top:16px;max-width:1170px}
+header{margin-bottom:14px}
+.toolbar{gap:18px}
+.prediction{margin-top:12px}
+#predictions{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:10px 0}
+#predictions div{background:#f2f7f5;border-radius:8px;padding:8px 11px;font-size:13px}
+#predictions strong{float:right;font:600 15px Consolas,monospace}
+#predictions canvas{aspect-ratio:400/76;margin-top:3px}
+#metrics,#timing,#details,#guide,details{font-size:13px;color:#506d71}
+#metrics,#timing{font-variant-numeric:tabular-nums}
+#activity.active{background:#daf4e8;color:#075f50}
+#warning:not(:empty),#calNote:not(:empty){background:#fff2de;color:#844316;margin-top:9px;border-radius:6px;padding:6px 10px;font-size:13px}
+details{margin-top:6px}
+summary{cursor:pointer;color:#17665d;font-weight:600}
+#alignment:not(:empty),#recordNote:not(:empty){margin-top:8px;font-size:13px;font-weight:600;color:#12655e}
+.grid{margin:12px 0}
+.cap,.footer{padding:8px 14px}
+@media(max-width:950px){#predictions strong{float:none;display:block}}
+@media(max-width:600px){#predictions{grid-template-columns:repeat(2,minmax(0,1fr))}}
