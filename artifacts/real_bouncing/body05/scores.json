@@ -1,0 +1,193 @@
+{
+  "actions": {
+    "train": 422,
+    "shared_measurements": 75,
+    "test": 164
+  },
+  "training": {
+    "62.5": 1454,
+    "125": 1201
+  },
+  "mae_deg": {
+    "125/all": {
+      "n": 430,
+      "online": 0.438928,
+      "frozen": 0.437267,
+      "cold": 0.489931,
+      "wrong": 0.721635,
+      "isolated": 1.039082,
+      "velocity": 1.79645,
+      "zero": 1.393918
+    },
+    "125/elbow_flex": {
+      "n": 87,
+      "online": 0.423868,
+      "frozen": 0.418027,
+      "cold": 0.505692,
+      "wrong": 0.996701,
+      "isolated": 1.204821,
+      "velocity": 2.477567,
+      "zero": 1.705697
+    },
+    "125/first5": {
+      "n": 5,
+      "online": 0.111054,
+      "frozen": 0.111512,
+      "cold": 0.202702,
+      "wrong": 0.242253,
+      "isolated": 0.224431,
+      "velocity": 0.622752,
+      "zero": 0.545055
+    },
+    "125/opposed": {
+      "n": 140,
+      "online": 0.544115,
+      "frozen": 0.531561,
+      "cold": 0.609085,
+      "wrong": 0.852596,
+      "isolated": 1.413807,
+      "velocity": 1.95062,
+      "zero": 1.037363
+    },
+    "125/other": {
+      "n": 290,
+      "online": 0.388147,
+      "frozen": 0.391747,
+      "cold": 0.432408,
+      "wrong": 0.658412,
+      "isolated": 0.85818,
+      "velocity": 1.722024,
+      "zero": 1.566048
+    },
+    "125/shoulder_lift": {
+      "n": 53,
+      "online": 0.484509,
+      "frozen": 0.464629,
+      "cold": 0.583306,
+      "wrong": 0.791367,
+      "isolated": 0.935296,
+      "velocity": 1.39822,
+      "zero": 1.403276
+    },
+    "125/shoulder_pan": {
+      "n": 84,
+      "online": 0.494615,
+      "frozen": 0.500245,
+      "cold": 0.494653,
+      "wrong": 0.577831,
+      "isolated": 0.836117,
+      "velocity": 1.792922,
+      "zero": 1.29147
+    },
+    "125/wrist_flex": {
+      "n": 108,
+      "online": 0.498255,
+      "frozen": 0.501018,
+      "cold": 0.539623,
+      "wrong": 0.796274,
+      "isolated": 1.21541,
+      "velocity": 1.824535,
+      "zero": 1.574278
+    },
+    "125/wrist_roll": {
+      "n": 98,
+      "online": 0.314533,
+      "frozen": 0.315314,
+      "cold": 0.36663,
+      "wrong": 0.480737,
+      "isolated": 0.927724,
+      "velocity": 1.379229,
+      "zero": 1.001121
+    },
+    "62.5/all": {
+      "n": 553,
+      "online": 0.194582,
+      "frozen": 0.193043,
+      "cold": 0.213885,
+      "wrong": 0.242991,
+      "isolated": 0.410669,
+      "velocity": 0.81413,
+      "zero": 0.459432
+    },
+    "62.5/elbow_flex": {
+      "n": 112,
+      "online": 0.238651,
+      "frozen": 0.239854,
+      "cold": 0.263643,
+      "wrong": 0.279221,
+      "isolated": 0.524549,
+      "velocity": 1.083294,
+      "zero": 0.576923
+    },
+    "62.5/first5": {
+      "n": 5,
+      "online": 0.180807,
+      "frozen": 0.180807,
+      "cold": 0.483691,
+      "wrong": 0.251807,
+      "isolated": 0.393761,
+      "velocity": 0.622118,
+      "zero": 0.492308
+    },
+    "62.5/opposed": {
+      "n": 175,
+      "online": 0.21861,
+      "frozen": 0.216974,
+      "cold": 0.223753,
+      "wrong": 0.233182,
+      "isolated": 0.595955,
+      "velocity": 0.77309,
+      "zero": 0.423987
+    },
+    "62.5/other": {
+      "n": 378,
+      "online": 0.183457,
+      "frozen": 0.181964,
+      "cold": 0.209317,
+      "wrong": 0.247533,
+      "isolated": 0.324889,
+      "velocity": 0.83313,
+      "zero": 0.475842
+    },
+    "62.5/shoulder_lift": {
+      "n": 71,
+      "online": 0.174809,
+      "frozen": 0.16313,
+      "cold": 0.208075,
+      "wrong": 0.243193,
+      "isolated": 0.325331,
+      "velocity": 0.71113,
+      "zero": 0.418511
+    },
+    "62.5/shoulder_pan": {
+      "n": 105,
+      "online": 0.190194,
+      "frozen": 0.192267,
+      "cold": 0.194562,
+      "wrong": 0.257007,
+      "isolated": 0.311676,
+      "velocity": 0.732232,
+      "zero": 0.410256
+    },
+    "62.5/wrist_flex": {
+      "n": 138,
+      "online": 0.219213,
+      "frozen": 0.218868,
+      "cold": 0.245333,
+      "wrong": 0.277662,
+      "isolated": 0.511274,
+      "velocity": 0.916932,
+      "zero": 0.549769
+    },
+    "62.5/wrist_roll": {
+      "n": 127,
+      "online": 0.143635,
+      "frozen": 0.141062,
+      "cold": 0.155056,
+      "wrong": 0.161666,
+      "isolated": 0.330474,
+      "velocity": 0.590344,
+      "zero": 0.321191
+    }
+  }
+}

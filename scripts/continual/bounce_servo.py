@@ -56,6 +56,33 @@ class Write:
         return np.r_[profiles, np.outer(factors, local).ravel()] / 50.
 
 
+@dataclass(frozen=True)
+class Retarget(Write):
+    """Recent measured motion and earlier target, expressed in the same raw units."""
+    velocity: float
+    previous: float
+
+    def __post_init__(self):
+        super().__post_init__()
+        if not isfinite(self.velocity) or not isfinite(self.previous):
+            raise ValueError("Invalid action history")
+
+    def features(self, elapsed):
+        base = super().features(elapsed)
+        braking = abs(self.velocity) / (100 * self.acceleration)
+        dt = min(elapsed, braking)
+        momentum = self.velocity * elapsed
+        coast = self.velocity * dt - copysign(50 * self.acceleration * dt**2, self.velocity)
+        gap = self.previous - self.start
+        history = np.array([momentum, coast, np.clip(gap, -40, 40), np.tanh(gap/8)*10,
+                            np.sign(gap)*min(abs(gap), elapsed*self.speed)])
+        opposing = self.delta * gap < 0
+        return np.r_[base, history / 50., opposing * history / 50.]
+
+    def isolated(self):
+        return Write(self.joint, self.start, self.target, self.speed, self.acceleration, self.cap)
+
+
 class Response:
     """Ridge regression on measured changes relative to a nominal profile."""
     def __init__(self):
