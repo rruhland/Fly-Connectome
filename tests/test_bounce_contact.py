@@ -2,11 +2,15 @@ import numpy as np
 import pytest
 
 from scripts.bouncing.contact_score import match
+from scripts.bouncing.practice import optical_report
 from scripts.continual.bounce_contact import candidates, minima
 
 
 class Arm:
+    sign = np.ones(5)
+
     def pose(self,q):
+        q = np.atleast_2d(q)[0]
         return np.array([[q[0],0.,q[1],0.,0.,1.]])
 
 
@@ -71,3 +75,15 @@ def test_truth_pairing_uses_contact_once_and_excludes_unqualified():
               dict(kind="contact",time=.55,index=2)]
     assert match([(.71,.09),(.72,.105),(1.05,.11)],events)==dict(
         count=3,matched=1,time_error_ms=[10.],rise_error_mm=[10.])
+
+
+def test_report_excludes_unpaired_final_captures():
+    rows = arcs()
+    e = encoders()
+    for r in rows:
+        r["sampled"] = e[round(30*r["stamp"])]["sampled"]
+    record = dict(start=0.,samples=rows,exchanges=e[:12],roll=0.)
+    assert optical_report(record,Arm())["candidates"]==0
+    record["terminal_feedback"] = e[12]
+    assert optical_report(record,Arm())==dict(candidates=1,contact_ms=[200],
+        rise_mm=[115],off_center_mm=[0],plane_error_mm=[0])

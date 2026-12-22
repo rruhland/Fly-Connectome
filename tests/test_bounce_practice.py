@@ -107,7 +107,9 @@ def test_replay_reconstructs_aligned_marks(monkeypatch,tmp_path):
     path = tmp_path/"trial.json"
     path.write_text(json.dumps(record))
     model = SimpleNamespace(bank=SimpleNamespace(stride=np.ones(5)))
-    assert practice.replay(model,path)["verified_marks"]==1
+    check = practice.replay(model,path)
+    assert check["verified_marks"]==1
+    assert check["optical"]["candidates"]==0
     record["marks"][0][1][0] += 2
     path.write_text(json.dumps(record))
     with pytest.raises(ValueError,match="reconstruction"):

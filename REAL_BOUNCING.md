@@ -65,6 +65,14 @@ An attended session starts with `& $python -m scripts.bouncing.practice --attend
    that reading separately from acknowledged commands.
    No saved log can trigger physical playback.
 
+After hold, practice prints [optical estimates](artifacts/real_bouncing/vision09/README.md).
+Version 2 replay also computes them. Each candidate lists the time from
+window start, observed rise above the moving paddle, radial distance from
+center and signed error relative to the expected contact plane. Positive
+plane error means above the face. Missing the apex can hide a bounce.
+A hand or another object at the face can look like contact. Compare
+these estimates with what you saw and against **PASSIVE**.
+
 ### Monitor port
 
 The default is [8790](http://127.0.0.1:8790/). If an older server is still

@@ -1,0 +1,936 @@
+[
+  {
+    "seed": 13001,
+    "role": "hold",
+    "skew": 1,
+    "end": "drop",
+    "truth": 3,
+    "minima": {
+      "count": 3,
+      "matched": 3,
+      "time_error_ms": [
+        4.17,
+        18.75,
+        8.33
+      ],
+      "rise_error_mm": [
+        34.76,
+        28.67,
+        21.55
+      ]
+    },
+    "optical": {
+      "count": 3,
+      "matched": 3,
+      "time_error_ms": [
+        0.17,
+        0.29,
+        2.51
+      ],
+      "rise_error_mm": [
+        2.91,
+        4.35,
+        2.51
+      ]
+    },
+    "shifted": 0
+  },
+  {
+    "seed": 13001,
+    "role": "reset",
+    "skew": 1,
+    "end": "Optical stream expired",
+    "truth": 5,
+    "minima": {
+      "count": 5,
+      "matched": 5,
+      "time_error_ms": [
+        4.17,
+        18.75,
+        2.08,
+        12.5,
+        12.5
+      ],
+      "rise_error_mm": [
+        34.76,
+        28.62,
+        24.06,
+        18.06,
+        0.02
+      ]
+    },
+    "optical": {
+      "count": 3,
+      "matched": 3,
+      "time_error_ms": [
+        0.17,
+        0.14,
+        1.73
+      ],
+      "rise_error_mm": [
+        2.91,
+        4.3,
+        4.68
+      ]
+    },
+    "shifted": 0
+  },
+  {
+    "seed": 13001,
+    "role": "frozen",
+    "skew": 1,
+    "end": "Optical stream expired",
+    "truth": 7,
+    "minima": {
+      "count": 7,
+      "matched": 7,
+      "time_error_ms": [
+        4.17,
+        18.75,
+        6.25,
+        8.33,
+        10.42,
+        14.58,
+        14.58
+      ],
+      "rise_error_mm": [
+        34.76,
+        28.67,
+        31.24,
+        25.64,
+        28.93,
+        14.85,
+        29.29
+      ]
+    },
+    "optical": {
+      "count": 7,
+      "matched": 7,
+      "time_error_ms": [
+        0.17,
+        0.29,
+        0.49,
+        0.32,
+        0.46,
+        1.7,
+        1.89
+      ],
+      "rise_error_mm": [
+        2.91,
+        4.35,
+        3.66,
+        7.19,
+        4.67,
+        2.77,
+        3.11
+      ]
+    },
+    "shifted": 0
+  },
+  {
+    "seed": 13001,
+    "role": "compete",
+    "skew": 1,
+    "end": "Optical stream expired",
+    "truth": 8,
+    "minima": {
+      "count": 7,
+      "matched": 7,
+      "time_error_ms": [
+        4.17,
+        18.75,
+        6.25,
+        8.33,
+        10.42,
+        22.92,
+        4.17
+      ],
+      "rise_error_mm": [
+        34.76,
+        28.67,
+        31.24,
+        25.64,
+        28.43,
+        25.12,
+        25.24
+      ]
+    },
+    "optical": {
+      "count": 8,
+      "matched": 8,
+      "time_error_ms": [
+        0.17,
+        0.29,
+        0.49,
+        0.32,
+        0.55,
+        0.62,
+        0.99,
+        3.03
+      ],
+      "rise_error_mm": [
+        2.91,
+        4.35,
+        3.66,
+        7.19,
+        3.09,
+        2.49,
+        4.05,
+        3.13
+      ]
+    },
+    "shifted": 0
+  },
+  {
+    "seed": 13001,
+    "role": "cold",
+    "skew": 1,
+    "end": "Optical stream expired",
+    "truth": 4,
+    "minima": {
+      "count": 4,
+      "matched": 4,
+      "time_error_ms": [
+        4.17,
+        18.75,
+        6.25,
+        6.25
+      ],
+      "rise_error_mm": [
+        34.76,
+        29.61,
+        25.58,
+        16.51
+      ]
+    },
+    "optical": {
+      "count": 4,
+      "matched": 4,
+      "time_error_ms": [
+        0.17,
+        0.02,
+        1.96,
+        2.77
+      ],
+      "rise_error_mm": [
+        2.91,
+        5.29,
+        3.24,
+        2.19
+      ]
+    },
+    "shifted": 0
+  },
+  {
+    "seed": 13002,
+    "role": "hold",
+    "skew": -1,
+    "end": "drop",
+    "truth": 3,
+    "minima": {
+      "count": 3,
+      "matched": 3,
+      "time_error_ms": [
+        0.0,
+        33.33,
+        25.0
+      ],
+      "rise_error_mm": [
+        36.08,
+        39.96,
+        28.39
+      ]
+    },
+    "optical": {
+      "count": 2,
+      "matched": 2,
+      "time_error_ms": [
+        0.77,
+        6.24
+      ],
+      "rise_error_mm": [
+        3.83,
+        1.12
+      ]
+    },
+    "shifted": 0
+  },
+  {
+    "seed": 13002,
+    "role": "reset",
+    "skew": -1,
+    "end": "censored",
+    "truth": 13,
+    "minima": {
+      "count": 12,
+      "matched": 12,
+      "time_error_ms": [
+        0.0,
+        12.5,
+        27.08,
+        20.83,
+        22.92,
+        2.08,
+        10.42,
+        29.17,
+        25.0,
+        6.25,
+        2.08,
+        14.58
+      ],
+      "rise_error_mm": [
+        36.01,
+        41.7,
+        33.61,
+        33.42,
+        31.24,
+        32.44,
+        27.0,
+        33.69,
+        33.13,
+        36.83,
+        31.02,
+        18.3
+      ]
+    },
+    "optical": {
+      "count": 13,
+      "matched": 13,
+      "time_error_ms": [
+        0.77,
+        1.56,
+        3.53,
+        1.15,
+        2.42,
+        0.21,
+        1.17,
+        0.73,
+        2.87,
+        0.35,
+        0.74,
+        1.05,
+        5.27
+      ],
+      "rise_error_mm": [
+        3.76,
+        4.56,
+        3.33,
+        6.23,
+        3.77,
+        5.62,
+        2.19,
+        8.8,
+        3.93,
+        7.66,
+        6.42,
+        5.31,
+        3.82
+      ]
+    },
+    "shifted": 0
+  },
+  {
+    "seed": 13002,
+    "role": "frozen",
+    "skew": -1,
+    "end": "Optical stream expired",
+    "truth": 8,
+    "minima": {
+      "count": 8,
+      "matched": 8,
+      "time_error_ms": [
+        0.0,
+        10.42,
+        12.5,
+        6.25,
+        22.92,
+        4.17,
+        2.08,
+        22.92
+      ],
+      "rise_error_mm": [
+        36.13,
+        38.19,
+        24.36,
+        34.55,
+        24.08,
+        32.0,
+        30.54,
+        25.71
+      ]
+    },
+    "optical": {
+      "count": 8,
+      "matched": 8,
+      "time_error_ms": [
+        0.77,
+        1.23,
+        0.89,
+        0.56,
+        2.27,
+        0.02,
+        0.29,
+        5.04
+      ],
+      "rise_error_mm": [
+        3.88,
+        3.68,
+        2.03,
+        3.13,
+        0.89,
+        6.03,
+        4.36,
+        3.48
+      ]
+    },
+    "shifted": 0
+  },
+  {
+    "seed": 13002,
+    "role": "compete",
+    "skew": -1,
+    "end": "drop",
+    "truth": 8,
+    "minima": {
+      "count": 8,
+      "matched": 8,
+      "time_error_ms": [
+        0.0,
+        10.42,
+        12.5,
+        6.25,
+        22.92,
+        4.17,
+        2.08,
+        27.08
+      ],
+      "rise_error_mm": [
+        36.13,
+        38.19,
+        24.36,
+        34.55,
+        24.08,
+        32.07,
+        30.41,
+        24.5
+      ]
+    },
+    "optical": {
+      "count": 8,
+      "matched": 8,
+      "time_error_ms": [
+        0.77,
+        1.23,
+        0.89,
+        0.56,
+        2.27,
+        0.06,
+        0.21,
+        0.28
+      ],
+      "rise_error_mm": [
+        3.88,
+        3.68,
+        2.03,
+        3.13,
+        0.89,
+        6.1,
+        3.67,
+        4.74
+      ]
+    },
+    "shifted": 0
+  },
+  {
+    "seed": 13002,
+    "role": "cold",
+    "skew": -1,
+    "end": "drop",
+    "truth": 5,
+    "minima": {
+      "count": 4,
+      "matched": 4,
+      "time_error_ms": [
+        0.0,
+        12.5,
+        12.5,
+        14.58
+      ],
+      "rise_error_mm": [
+        35.91,
+        38.93,
+        20.25,
+        32.96
+      ]
+    },
+    "optical": {
+      "count": 5,
+      "matched": 5,
+      "time_error_ms": [
+        0.77,
+        1.83,
+        1.16,
+        0.27,
+        1.32
+      ],
+      "rise_error_mm": [
+        3.66,
+        2.02,
+        1.46,
+        3.25,
+        2.15
+      ]
+    },
+    "shifted": 0
+  },
+  {
+    "seed": 13003,
+    "role": "hold",
+    "skew": 1,
+    "end": "drop",
+    "truth": 3,
+    "minima": {
+      "count": 3,
+      "matched": 3,
+      "time_error_ms": [
+        4.17,
+        14.58,
+        2.08
+      ],
+      "rise_error_mm": [
+        29.74,
+        33.01,
+        27.34
+      ]
+    },
+    "optical": {
+      "count": 3,
+      "matched": 3,
+      "time_error_ms": [
+        0.12,
+        1.22,
+        0.29
+      ],
+      "rise_error_mm": [
+        0.31,
+        2.78,
+        5.44
+      ]
+    },
+    "shifted": 0
+  },
+  {
+    "seed": 13003,
+    "role": "reset",
+    "skew": 1,
+    "end": "Optical stream expired",
+    "truth": 4,
+    "minima": {
+      "count": 4,
+      "matched": 4,
+      "time_error_ms": [
+        4.17,
+        14.58,
+        10.42,
+        6.25
+      ],
+      "rise_error_mm": [
+        29.74,
+        33.04,
+        27.0,
+        6.65
+      ]
+    },
+    "optical": {
+      "count": 3,
+      "matched": 3,
+      "time_error_ms": [
+        0.12,
+        0.99,
+        2.22
+      ],
+      "rise_error_mm": [
+        0.31,
+        3.1,
+        5.97
+      ]
+    },
+    "shifted": 0
+  },
+  {
+    "seed": 13003,
+    "role": "frozen",
+    "skew": 1,
+    "end": "rim_or_underside",
+    "truth": 11,
+    "minima": {
+      "count": 11,
+      "matched": 11,
+      "time_error_ms": [
+        4.17,
+        14.58,
+        33.33,
+        16.67,
+        25.0,
+        25.0,
+        16.67,
+        4.17,
+        8.33,
+        16.67,
+        8.33
+      ],
+      "rise_error_mm": [
+        29.74,
+        32.42,
+        37.74,
+        23.96,
+        43.45,
+        43.07,
+        29.13,
+        26.62,
+        28.61,
+        16.72,
+        27.04
+      ]
+    },
+    "optical": {
+      "count": 11,
+      "matched": 11,
+      "time_error_ms": [
+        0.12,
+        1.18,
+        4.58,
+        0.45,
+        2.52,
+        2.43,
+        0.55,
+        0.46,
+        0.66,
+        1.2,
+        0.85
+      ],
+      "rise_error_mm": [
+        0.31,
+        2.44,
+        4.25,
+        5.89,
+        3.79,
+        5.48,
+        4.32,
+        3.46,
+        5.58,
+        3.4,
+        4.06
+      ]
+    },
+    "shifted": 0
+  },
+  {
+    "seed": 13003,
+    "role": "compete",
+    "skew": 1,
+    "end": "drop",
+    "truth": 10,
+    "minima": {
+      "count": 9,
+      "matched": 9,
+      "time_error_ms": [
+        4.17,
+        14.58,
+        33.33,
+        16.67,
+        25.0,
+        25.0,
+        16.67,
+        8.33,
+        22.92
+      ],
+      "rise_error_mm": [
+        29.74,
+        32.42,
+        37.74,
+        23.96,
+        43.47,
+        43.51,
+        27.37,
+        24.88,
+        34.59
+      ]
+    },
+    "optical": {
+      "count": 10,
+      "matched": 10,
+      "time_error_ms": [
+        0.12,
+        1.18,
+        4.58,
+        0.45,
+        2.52,
+        2.42,
+        0.51,
+        0.49,
+        0.95,
+        3.31
+      ],
+      "rise_error_mm": [
+        0.31,
+        2.44,
+        4.25,
+        5.89,
+        3.81,
+        5.67,
+        3.44,
+        4.99,
+        4.22,
+        3.4
+      ]
+    },
+    "shifted": 0
+  },
+  {
+    "seed": 13003,
+    "role": "cold",
+    "skew": 1,
+    "end": "Optical stream expired",
+    "truth": 7,
+    "minima": {
+      "count": 5,
+      "matched": 5,
+      "time_error_ms": [
+        4.17,
+        14.58,
+        14.58,
+        4.17,
+        8.33
+      ],
+      "rise_error_mm": [
+        29.74,
+        32.74,
+        31.42,
+        20.31,
+        14.92
+      ]
+    },
+    "optical": {
+      "count": 6,
+      "matched": 6,
+      "time_error_ms": [
+        0.12,
+        0.78,
+        0.72,
+        1.1,
+        1.79,
+        1.61
+      ],
+      "rise_error_mm": [
+        0.31,
+        3.44,
+        5.92,
+        1.02,
+        5.58,
+        7.6
+      ]
+    },
+    "shifted": 0
+  },
+  {
+    "seed": 13004,
+    "role": "hold",
+    "skew": -1,
+    "end": "rim_or_underside",
+    "truth": 4,
+    "minima": {
+      "count": 3,
+      "matched": 3,
+      "time_error_ms": [
+        0.0,
+        27.08,
+        8.33
+      ],
+      "rise_error_mm": [
+        32.55,
+        28.85,
+        23.23
+      ]
+    },
+    "optical": {
+      "count": 4,
+      "matched": 4,
+      "time_error_ms": [
+        0.36,
+        4.42,
+        0.86,
+        0.84
+      ],
+      "rise_error_mm": [
+        0.85,
+        1.75,
+        5.33,
+        4.9
+      ]
+    },
+    "shifted": 0
+  },
+  {
+    "seed": 13004,
+    "role": "reset",
+    "skew": -1,
+    "end": "drop",
+    "truth": 4,
+    "minima": {
+      "count": 4,
+      "matched": 4,
+      "time_error_ms": [
+        0.0,
+        27.08,
+        14.58,
+        25.0
+      ],
+      "rise_error_mm": [
+        32.55,
+        28.87,
+        18.25,
+        20.78
+      ]
+    },
+    "optical": {
+      "count": 4,
+      "matched": 4,
+      "time_error_ms": [
+        0.36,
+        4.29,
+        1.42,
+        1.96
+      ],
+      "rise_error_mm": [
+        0.85,
+        1.7,
+        3.03,
+        3.18
+      ]
+    },
+    "shifted": 0
+  },
+  {
+    "seed": 13004,
+    "role": "frozen",
+    "skew": -1,
+    "end": "drop",
+    "truth": 6,
+    "minima": {
+      "count": 4,
+      "matched": 4,
+      "time_error_ms": [
+        0.0,
+        27.08,
+        16.67,
+        4.17
+      ],
+      "rise_error_mm": [
+        32.55,
+        28.87,
+        19.58,
+        23.96
+      ]
+    },
+    "optical": {
+      "count": 5,
+      "matched": 5,
+      "time_error_ms": [
+        0.36,
+        4.29,
+        0.93,
+        0.45,
+        0.45
+      ],
+      "rise_error_mm": [
+        0.85,
+        1.7,
+        3.72,
+        6.02,
+        6.43
+      ]
+    },
+    "shifted": 0
+  },
+  {
+    "seed": 13004,
+    "role": "compete",
+    "skew": -1,
+    "end": "drop",
+    "truth": 6,
+    "minima": {
+      "count": 4,
+      "matched": 4,
+      "time_error_ms": [
+        0.0,
+        27.08,
+        16.67,
+        4.17
+      ],
+      "rise_error_mm": [
+        32.55,
+        28.87,
+        19.58,
+        23.96
+      ]
+    },
+    "optical": {
+      "count": 5,
+      "matched": 5,
+      "time_error_ms": [
+        0.36,
+        4.29,
+        0.93,
+        0.45,
+        0.45
+      ],
+      "rise_error_mm": [
+        0.85,
+        1.7,
+        3.72,
+        6.02,
+        6.43
+      ]
+    },
+    "shifted": 0
+  },
+  {
+    "seed": 13004,
+    "role": "cold",
+    "skew": -1,
+    "end": "drop",
+    "truth": 4,
+    "minima": {
+      "count": 3,
+      "matched": 3,
+      "time_error_ms": [
+        0.0,
+        27.08,
+        14.58
+      ],
+      "rise_error_mm": [
+        32.55,
+        29.27,
+        20.22
+      ]
+    },
+    "optical": {
+      "count": 4,
+      "matched": 4,
+      "time_error_ms": [
+        0.36,
+        4.31,
+        0.42,
+        0.98
+      ],
+      "rise_error_mm": [
+        0.85,
+        2.04,
+        4.5,
+        2.5
+      ]
+    },
+    "shifted": 0
+  }
+]

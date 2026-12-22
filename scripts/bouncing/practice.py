@@ -8,6 +8,8 @@ from types import SimpleNamespace
 
 import numpy as np
 
+from scripts.continual.bounce_contact import candidates
+from scripts.continual.bounce_mount import Mounted
 from scripts.continual.bounce_release import Descent
 from scripts.continual.bounce_rig import Rig
 from scripts.continual.bounce_survey import Lens
@@ -69,6 +71,21 @@ def survey(model,follower,cart,feed):
             raise ValueError("Camera mode changed. Repeat the survey.")
 
 
+def optical_report(data,arm):
+    """Use only captures paired with logged feedback, after the trial ends."""
+    history = list(data["exchanges"])
+    if data.get("terminal_feedback"):
+        history.append(data["terminal_feedback"])
+    times = {r["sampled"] for r in history}
+    seen = [r for r in data["samples"] if r["sampled"] in times]
+    found = candidates(seen,history,Mounted(arm,data["roll"]))
+    return dict(candidates=len(found),
+                contact_ms=[round(1000*(e.stamp-data["start"])) for e in found],
+                rise_mm=[round(1000*e.height) for e in found],
+                off_center_mm=[round(1000*e.radial) for e in found],
+                plane_error_mm=[round(1000*e.gap) for e in found])
+
+
 def save(trial, reason, *, demo, root=Path("runs/practice")):
     """Keep numeric evidence local. Never load these records as motor programs."""
     session = trial.session
@@ -101,6 +118,10 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
         json.dump(record,out,allow_nan=False)
     print("Saved",path,flush=True)
     print(json.dumps(stats,indent=2))
+    try:
+        print("Optical estimates",optical_report(record,trial.views.arm))
+    except (ValueError,np.linalg.LinAlgError) as exc:
+        print("No optical estimate",exc)
     return path
 
 
@@ -199,7 +220,8 @@ def replay(model,path):
         raise ValueError("Motor update count mismatch")
     lead = (None if trial.active is None or trial.fixed_onset is None else
             round(1000*(trial.active-trial.fixed_onset),2))
-    return dict(demo=data["summary"]["demo"],verified=len(data["exchanges"]),
+    optical = optical_report(data,trial.views.arm) if data.get("version")==2 else None
+    return dict(demo=data["summary"]["demo"],verified=len(data["exchanges"]),optical=optical,
                 verified_marks=trial.verified_marks,fixed_lead_ms=lead,
                 terminal_feedback=bool(terminal),
                 uncommitted_captures=len(data["samples"])-last_command_samples,
