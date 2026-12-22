@@ -64,6 +64,8 @@ bounced the physical ball here. Control of a different arm is unverified.
 | [Control 17](control17/README.md) | Confidence alone scored 168 vs 150 fresh, 134 full transfer and 160 fit only on new simulations. | Repeat with displaced evidence, frozen and cold controls. |
 | [Control 18](control18/README.md) | Confidence tied fresh at 168 and lost to 169 displaced and frozen. Full carry scored 136. | The confidence gain did not replicate. |
 | [Control 19](control19/README.md) | Measured-state corrections lost 39 to 52 full carry and 59 send only. | Keep the history comparison in offline replay. |
+| [Body 11](body11/README.md) | At 62.5 ms median lead the online full model predicted rises within 21.56 mm mean absolute error vs 20.89 mm from incoming ball motion alone. | Repeat at a later decision time. |
+| [Body 12](body12/README.md) | At 35.42 ms median lead, adaptive feedback gave 18.45 mm vs 20.51 frozen across 402 matched rises. The full command test failed. | Learn and report optical outcomes after hold. Keep this estimator independent of motor output. |
 
 Each study has a protocol, results, limitations and reproduction command.
 The panels overlap. Do not sum their wins or treat repeated simulations as

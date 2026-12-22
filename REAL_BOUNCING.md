@@ -66,6 +66,23 @@ the checkbox to resume the main learner. [Control 16](artifacts/real_bouncing/co
 found both gains and regressions from carrying state. A growing update
 count measures experience. Score performance separately.
 
+**Last-drop readout.** After hold, the window estimates how many times
+the cameras saw the ball rise from the paddle, the median height and
+how many estimates fell in the 12–20 cm target band. Missed views or a
+hand over the blade can distort the count. The next line compares the
+average prediction error for the updating [rise estimator](artifacts/real_bouncing/body12/README.md)
+and its original simulation fit. Smaller errors mean closer agreement
+with the cameras. Both estimates use only the part of the log available
+before expected contact. The estimator learns after the entire drop.
+
+The independent rise history is saved beside the motor checkpoint as
+`impact.json`. It includes the latest pre-contact forecasts and observed
+heights. Fresh comparisons write independent estimates under
+`comparison/impact`. These observations never change joint commands.
+Numeric practice logs now include the optical estimates used in the
+readout. Use `python -m scripts.bouncing.practice --replay PATH` for a
+separate reconstruction from the recorded measurements.
+
 ### Single-drop practice
 
 Use the project root. The four demo commands use simulated cameras and

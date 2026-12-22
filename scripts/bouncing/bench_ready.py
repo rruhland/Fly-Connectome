@@ -111,10 +111,12 @@ def run(path):
             assert len(files)==2
             assert all(f.bus.values["Torque_Enable"].values())
             for path in files:
-                stats = json.loads(path.read_bytes())["summary"]
+                record = json.loads(path.read_bytes())
+                stats = record["summary"]
                 initial = 0 if comparison else count
                 assert stats.get("starting_updates",0)==initial
                 verified = replay(model,path)
+                assert verified["optical"]==record["optical"]
                 assert verified["updates"]==stats["updates"]>initial
                 assert max(stats["target_span_deg"])>0
                 if not comparison:

@@ -14,10 +14,23 @@ import numpy as np
 from .bridge import JOINTS
 from .control_score import build
 from .identify import profile
+from .impact_memory import remember
 from .learner import CL694
-from .practice import check
+from .practice import check, save
 from .ready import Ready
 from .ready_views import Views, load_fit, save_fit, survey
+
+
+def outcome_text(estimate):
+    if estimate is None:
+        return "Last drop    ·    Optical estimate unavailable"
+    heights = np.asarray(estimate["rise_mm"])
+    if not len(heights):
+        return "Last drop    ·    No complete paddle rise detected"
+    count = int(((heights>=120)&(heights<=200)).sum())
+    noun = "rise" if len(heights)==1 else "rises"
+    return (f"Camera estimate    ·    {len(heights)} {noun}    ·    "
+            f"{np.median(heights)/10:.1f} cm median    ·    {count} in 12–20 cm")
 
 
 class Operator:
@@ -30,6 +43,24 @@ class Operator:
 
     def notify(self,title,detail):
         self.events.put(("notice",title,detail))
+
+    def record(self,trial,reason,*,demo,root):
+        path = save(trial,reason,demo=demo,root=root)
+        self.events.put(("result",outcome_text(trial.outcome),None))
+        if not demo:
+            try:
+                report = remember(path,trial.views.arm,self.impact,comparison=self.comparison)
+                count = report["learned"]
+                if count:
+                    text = (f"Rise prediction error    ·    {report['adaptive_mae_mm']:.0f} mm learned"
+                            f"    /    {report['frozen_mae_mm']:.0f} mm original    ·    {count} matched")
+                else:
+                    text = "Rise prediction    ·    No pre-contact estimate matched a visible rise"
+            except Exception:
+                traceback.print_exc()
+                text = "Rise prediction unavailable    ·    Motor history saved separately"
+            self.events.put(("prediction",text,None))
+        return path
 
     def idle(self):
         self.events.put(("idle",self.fit.exists(),bool(self.follower and self.follower.owned)))
@@ -80,8 +111,10 @@ class Operator:
             raise ValueError("Unknown operator command")
         rig = load_fit(self.fit,arm,self.feed.devices,profile_id)
         controller = Ready(self.model,self.follower,self.cart,self.settings,rig,self.feed,
-                           self.stop,self.reset,self.notify,root=self.root)
+                           self.stop,self.reset,self.notify,root=self.root,recorder=self.record)
         with controller.checkpoints(q) as store:
+            self.impact = store.path.with_name("impact.json")
+            self.comparison = job=="compare"
             data = self.feed.read()
             check(data,time.perf_counter())
             if not any(r["blade"] is not None for r in data["table"][-5:]):
@@ -94,7 +127,7 @@ class Operator:
             if not self.follower.owned:
                 self.follower.arm(JOINTS)
                 self.home = np.array(self.cart.q_from_raw(self.follower.holding_targets)[:5])
-            controller.run(self.home,store,comparison=job=="compare")
+            controller.run(self.home,store,comparison=self.comparison)
         self.notify("Holding","Ready returns to the original drop pose. Support before releasing.")
 
     def worker(self):
@@ -167,7 +200,9 @@ class Window:
             self.images.append(img)
             self.captions.append(caption)
         bar = tk.Frame(root,bg=BG)
-        line(bar,5)
+        self.result = line(label("Camera estimate    ·    Waiting for a completed drop",11,MINT,pady=6),5)
+        self.prediction = line(label("Rise prediction    ·    Evaluated after each drop",10,MUTED),6)
+        line(bar,7)
         def button(name,command,color="#33434e",fg=INK):
             b = tk.Button(bar,text=name,command=command,bg=color,fg=fg,relief="flat",
                           font=("Segoe UI",11,"bold"),padx=14,pady=9,state="disabled")
@@ -178,12 +213,12 @@ class Window:
         self.reset = button("Return",owner.reset.set)
         self.hold = button("Hold  ·  Esc",self.cancel,"#ffac83",BG)
         self.release = button("Release",self.supported)
-        line(label("Ready enables torque and repeated drops. Keep the path clear and the base clamped.",10,MUTED),6)
-        line(label("Use one bus owner. Disconnect LeLab preview first. Closing requests hold.",10,MUTED),7)
+        line(label("Ready enables torque and repeated drops. Keep the path clear and the base clamped.",10,MUTED),8)
+        line(label("Use one bus owner. Disconnect LeLab preview first. Closing requests hold.",10,MUTED),9)
         self.compare = tk.BooleanVar(value=False)
         self.option = line(tk.Checkbutton(root,text="Compare fresh starts each drop   ·   Save separately",
                            variable=self.compare,anchor="w",bg=BG,fg=MUTED,selectcolor=BG,
-                           activebackground=BG,activeforeground=MINT,font=("Segoe UI",10)),8)
+                           activebackground=BG,activeforeground=MINT,font=("Segoe UI",10)),10)
         root.bind("<Escape>",lambda event:self.cancel())
         root.protocol("WM_DELETE_WINDOW",self.close)
         self.thread = Thread(target=owner.worker)
@@ -235,7 +270,11 @@ class Window:
                 event,a,b = self.owner.events.get_nowait()
             except Empty:
                 break
-            if event=="notice":
+            if event=="result":
+                self.result.configure(text=a)
+            elif event=="prediction":
+                self.prediction.configure(text=a)
+            elif event=="notice":
                 self.title.configure(text=a)
                 self.detail.configure(text=b)
             else:

@@ -147,16 +147,20 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
         changes = [x for x in trial.substitutions if x["sampled"] in times]
         record["substitutions"] = changes
         stats["estimated_axes"] = sum(len(x["axes"]) for x in changes)
+    trial.outcome = None
+    try:
+        trial.outcome = optical_report(record,trial.views.arm)
+    except (ValueError,np.linalg.LinAlgError) as exc:
+        print("No optical estimate",exc)
+    record["optical"] = trial.outcome
     root.mkdir(parents=True,exist_ok=True)
     path = root/f"{time.time_ns()}.json"
     with path.open("x",encoding="utf8") as out:
         json.dump(record,out,allow_nan=False)
     print("Saved",path,flush=True)
     print(json.dumps(stats,indent=2))
-    try:
-        print("Optical estimates",optical_report(record,trial.views.arm))
-    except (ValueError,np.linalg.LinAlgError) as exc:
-        print("No optical estimate",exc)
+    if trial.outcome is not None:
+        print("Optical estimates",trial.outcome)
     return path
 
 
