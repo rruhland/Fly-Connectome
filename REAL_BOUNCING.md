@@ -28,6 +28,12 @@ reversals within 60 ms, and compares estimated heights within 30 ms after
 correcting for acquisition skew. A missing estimate produces null. Matched
 reversals do not establish contact with the paddle.
 
+Auto now includes [oblique and shaded ball detection](artifacts/real_bouncing/vision07/README.md).
+Newly launched monitors tag Auto tracks with `vision07`. To compare both
+detectors on 120 JPEG previews per camera while the monitor is running,
+use `python -m scripts.bouncing.compare_live`. Leave Auto and normal exposure
+selected during the check. It saves no images and requests no motor access.
+
 ### First attended motion measurement
 
 Run from the checkout root. The sibling Sandbox Python environment has the

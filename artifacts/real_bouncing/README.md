@@ -38,6 +38,7 @@ bounced the physical ball here. Control of a different arm is unverified.
 | [Body 04](body04/README.md) | Real step forecasts at 200 ms improved from .349° frozen to .340° online. The loaded subset got worse. | Test continuous retargets separately. |
 | [Body 05](body05/README.md) | LeLab target changes at 125 ms gave .439° with motion history vs 1.039° isolated and .437° frozen. | Retain motion history and the frozen control. |
 | [Control 04](control04/README.md) | Detected 0, 33 and 67 ms of extra simulated delay. Timing correction lost 40 to 45 at 33 ms. | Keep the estimator diagnostic. |
+| [Vision 07](vision07/README.md) | White wrist agreement rose from 4 to 98 of 98 usable simulated sightings. Empty table errors fell from 10 to 0 of 128. | Use the new Auto candidate and check a physical fall. |
 
 Each study has a protocol, results, limitations and reproduction command.
 The panels overlap. Do not sum their wins or treat repeated simulations as
