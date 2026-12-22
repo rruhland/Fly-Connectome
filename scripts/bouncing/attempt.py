@@ -32,6 +32,7 @@ class Attempt:
         self.depth = None
         self.pan = None
         self.feedback = Feedback(previous_only=role in LAST_ROLES.values()) if role in FEEDBACK_ROLES else None
+        self.substitutions = []
         self.wrist_only = False
         self.stride = self.drop.learner.stride
         self.home = q
@@ -102,6 +103,9 @@ class Attempt:
         measured = q
         if self.feedback is not None:
             q = self.feedback.observe(measured,reference)
+            if self.feedback.mask.any():
+                self.substitutions.append(dict(sampled=sampled,axes=np.flatnonzero(self.feedback.mask).tolist(),
+                                               estimates=q[self.feedback.mask].tolist()))
         self.readout = sampled-.05
         for t,stereo,point in self.measure(sampled,q):
             stereo = stereo and not self.wrist_only

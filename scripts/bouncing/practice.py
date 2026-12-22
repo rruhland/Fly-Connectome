@@ -16,7 +16,7 @@ from scripts.continual.bounce_survey import Lens
 from .attempt import Attempt, EndTrial
 from .bridge import JOINTS
 from .control_score import build
-from .encounter import RANGE_ROLES
+from .encounter import RANGE_ROLES, FEEDBACK_ROLES
 from .feed import Feed, Frames, collect
 from .identify import attended, profile, tracks
 from .learner import CL694
@@ -135,6 +135,13 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
                   survey=trial.views.status(),home=trial.home.tolist(),
                   limits=trial.limits.tolist(),
                   center=trial.center.tolist(),samples=trial.samples,exchanges=log)
+    if trial.feedback is not None:
+        times = {r["sampled"] for r in log}
+        if terminal:
+            times.add(terminal["sampled"])
+        changes = [x for x in trial.substitutions if x["sampled"] in times]
+        record["substitutions"] = changes
+        stats["estimated_axes"] = sum(len(x["axes"]) for x in changes)
     root.mkdir(parents=True,exist_ok=True)
     path = root/f"{time.time_ns()}.json"
     with path.open("x",encoding="utf8") as out:
@@ -241,15 +248,26 @@ def replay(model,path):
         times.add(t)
     if any(t <= trial.session.last for t in trial.frames_by_read.keys()-times):
         raise ValueError("Capture lacks an associated exchange")
-    if ("terminal_feedback" in data and trial.drop.role in ("compete","issued","range","pan")
+    if ("terminal_feedback" in data and trial.drop.role in ("compete","issued","range","pan",*FEEDBACK_ROLES)
             and trial.drop.player.model.n!=data["summary"]["updates"]):
         raise ValueError("Motor update count mismatch")
+    estimates = 0
+    if trial.drop.role in FEEDBACK_ROLES:
+        for x,y in zip(trial.substitutions,data["substitutions"],strict=True):
+            if (x["sampled"]!=y["sampled"] or x["axes"]!=y["axes"] or
+                    len(x["estimates"])!=len(y["estimates"]) or
+                    not np.allclose(x["estimates"],y["estimates"],rtol=0,atol=1.e-8)):
+                raise ValueError("Encoder estimate mismatch")
+            estimates += len(x["axes"])
+        if estimates!=data["summary"]["estimated_axes"]:
+            raise ValueError("Encoder estimate count mismatch")
     lead = (None if trial.active is None or trial.fixed_onset is None else
             round(1000*(trial.active-trial.fixed_onset),2))
     optical = optical_report(data,trial.views.arm) if data.get("version")==2 else None
     depth = getattr(trial,"depth",None)
     pan = getattr(trial,"pan",None)
     return dict(demo=data["summary"]["demo"],verified=len(data["exchanges"]),optical=optical,
+                estimated_axes=estimates,
                 range_changes=depth.changes if depth else None,
                 camera_turns=len(pan.updates) if pan else None,
                 verified_marks=trial.verified_marks,fixed_lead_ms=lead,
@@ -271,8 +289,13 @@ def demo(model,role="compete"):
         policy,_ = build(model,encoder(world),"reset")
         rig = register(world,policy.motor.__self__.player.arm)
         trials = []
-        with change_view(world,physics,(3,7)) if role=="pan" else nullcontext():
-            result = play(world,model,rig,473 if role=="pan" else 474,role,1,audit=trials.append)
+        disturbance = None
+        if role=="sense_last":
+            from .fault_repeat import Challenge
+            disturbance = Challenge("mixed",474)
+        with change_view(world,physics,(3,7)) if role in ("pan","sense_last") else nullcontext():
+            result = play(world,model,rig,473 if role=="pan" else 474,role,1,
+                          audit=trials.append,disturbance=disturbance)
         path = save(trials[0],result["end"],demo=True)
         print("Simulated rises",result["score"])
     print("Replay",replay(model,path))
@@ -353,6 +376,7 @@ def main():
     mode.add_argument("--demo",action="store_true",help="Simulated cameras and test bus only")
     mode.add_argument("--demo-range",action="store_true",help="Simulate fixed range correction and table steering")
     mode.add_argument("--demo-pan",action="store_true",help="Turn the simulated table camera mid-flight")
+    mode.add_argument("--demo-feedback",action="store_true",help="Simulate encoder spikes, a weak drive and a camera turn")
     args = parser.parse_args()
     model = CL694()
     if args.demo:
@@ -361,6 +385,8 @@ def main():
         return demo(model,"range")
     if args.demo_pan:
         return demo(model,"pan")
+    if args.demo_feedback:
+        return demo(model,"sense_last")
     if args.replay:
         print(replay(model,args.replay))
         return

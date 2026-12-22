@@ -36,3 +36,19 @@ def test_stalled_and_persistent_changes_are_not_hidden():
     assert not f.mask.any()
     with pytest.raises(ValueError):
         f.observe(np.full(5,np.nan),alt)
+
+
+def test_real_replay_does_not_use_the_perturbed_reading_for_grouping():
+    from scripts.bouncing.feedback_score import score
+    from scripts.continual.bounce_servo import AXES
+    raw = {key:2048 for key in AXES}
+    sample = dict(action="apply_cartesian",route_checkpoints=2,payload={"live":True},
+                  transitions=["moving"],targets=raw,started_monotonic=0.,elapsed_seconds=.24,
+                  profile={key:dict(goal_raw=2048) for key in AXES},
+                  samples=[dict(health={"time_monotonic":t},positions=raw) for t in (.06,.12,.18)])
+    result = score([sample])
+    assert result["close/original"]["adjusted"]==0
+    assert result["close/spike"]["adjusted"]==10
+    assert result["close/spike"]["mae_deg"]["last"]==0.
+    sample["profile"][AXES[2]]["goal_raw"] += 1
+    assert score([sample])=={}

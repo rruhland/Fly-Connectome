@@ -10,8 +10,8 @@ operator chooses each measurement. It never resumes on reconnect.
 
 ### Single-drop practice
 
-Use the project root. The first command below uses simulated cameras and
-the Sandbox test bus. The second checks both real camera feeds, with no
+Use the project root. The four demo commands use simulated cameras and
+the Sandbox test bus. The last checks both real camera feeds, with no
 serial access. The [Control 11 results](artifacts/real_bouncing/control11/README.md)
 show where this setup missed or reacted late. Physical play is unverified.
 
@@ -23,8 +23,15 @@ $python = "..\SO-101-Sandbox\.venv\Scripts\python.exe"
 .\.venv\Scripts\python -m scripts.bouncing.practice --demo
 .\.venv\Scripts\python -m scripts.bouncing.practice --demo-range
 .\.venv\Scripts\python -m scripts.bouncing.practice --demo-pan
+.\.venv\Scripts\python -m scripts.bouncing.practice --demo-feedback
 & $python -m scripts.bouncing.practice
 ```
+
+The feedback demo adds simulated encoder spikes and a weak drive.
+It records raw measurements and flags any estimates used to steer.
+[Held tests](artifacts/real_bouncing/body10/README.md) showed a gain
+in bounce count and a loss in height consistency on one panel.
+This option stays in simulation.
 
 For the first physical test, check a camera-only fall and measure a wrist
 reversal as described below. In the monitor use **Auto** with normal

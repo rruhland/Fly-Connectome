@@ -58,6 +58,7 @@ bounced the physical ball here. Control of a different arm is unverified.
 | [Vision 12](vision12/README.md) | After 12 simulated table camera turns PAN kept bouncing on all 12, with 134 rises vs 125 frozen and 56 cold. | Test slower changes, sensor faults and actual camera movement. |
 | [Body 08](body08/README.md) | Simulated encoder and drive disturbances gave 102 PAN, 109 learned estimate and 114 previous-position rises. | Replicate the previous-position fallback with matched motor controls. |
 | [Body 09](body09/README.md) | On small recorded LeLab moves, both estimates corrected 970 injected spikes with no changes to 485 original readings. Larger movements gave 46 unwanted corrections. | Keep the comparison limited to small motions. |
+| [Body 10](body10/README.md) | The fallback improved 109 to 128 simulated rises, but lost to 137 frozen and failed the height replication test. | Keep in simulation. Separate motion and hold evidence. |
 
 Each study has a protocol, results, limitations and reproduction command.
 The panels overlap. Do not sum their wins or treat repeated simulations as
