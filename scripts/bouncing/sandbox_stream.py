@@ -1,0 +1,88 @@
+"""One attended control session inside an existing Sandbox motor owner.
+
+No serial discovery, connection, arming, retry, heartbeat or release here.
+The owner calls cycle on its control thread and hold when leaving that mode.
+"""
+from dataclasses import replace
+import time
+
+import numpy as np
+
+from .bridge import JOINTS, joint_target
+from scripts.continual.bounce_body import vector
+
+
+class Session:
+    """An already-held PreviewFollower with the LeLab CartesianPath profile."""
+
+    def __init__(self, follower, cartesian, settings, *, clock=time.perf_counter):
+        if not cartesian.profile or not cartesian.profile.get("verified"):
+            raise ValueError("Use the owner's verified encoder alignment")
+        self.follower = follower
+        self.cart = cartesian
+        self.profile = cartesian.profile["id"]
+        self.settings = settings
+        self.clock = clock
+        self.stopped = False
+        self.last = None
+        self.log = []
+
+    def hold(self):
+        if not self.stopped:
+            self.stopped = True
+            self.follower.pause()
+
+    def cycle(self, learner, choose, *, deadline):
+        """Observe once, obtain an increment, confirm the rounded reference.
+
+        choose(q, ref) receives calibrated radians and returns five normalized
+        command increments. Deadline is the owner's absolute monotonic time.
+        No optical tracker can start this session or trigger a command.
+        """
+        if self.stopped:
+            raise RuntimeError("Session ended")
+        f = self.follower
+        start = self.clock()
+        try:
+            if not np.isfinite(deadline) or start >= deadline:
+                raise TimeoutError("Missed command window")
+            if (set(f.owned) != set(JOINTS) or f.moving or f.following or
+                    not self.cart.profile or self.cart.profile["id"] != self.profile):
+                raise RuntimeError("Check ownership, mode or alignment")
+            actual = f.holding_status()
+            sampled = self.clock()
+            ref = f.holding_targets.copy()
+            q = np.asarray(self.cart.q_from_raw(actual))
+            anchor = np.asarray(self.cart.q_from_raw(ref))
+            if self.last is not None and not .016 <= sampled-self.last <= .055:
+                learner.reset()
+            self.last = sampled
+            learner.observe(2*len(self.log),q[:5],anchor[:5])
+            requested = vector(choose(q[:5].copy(),anchor[:5].copy()))
+            if np.max(abs(requested)) > .8:
+                raise ValueError("Outside the joint action range")
+            target = joint_target(anchor,requested,learner.stride,self.cart.context()["joint_limits"])
+            raw = self.cart.raw_from_q(target)
+            raw["gripper"] = ref["gripper"]
+            caps = f.applied_output_caps
+            settings = replace(self.settings,
+                output_limit=min(self.settings.output_limit,*(caps[j] for j in JOINTS[:5])),
+                gripper_output_limit=min(self.settings.output_for("gripper"),caps["gripper"]))
+            before_write = self.clock()
+            if before_write >= deadline:
+                raise TimeoutError("Expired before output")
+            f.stream_policy_pose(raw,settings,verify=True)
+            end = self.clock()
+            issued = np.asarray(self.cart.q_from_raw(raw))
+            learner.acknowledge(issued[:5])
+            row = dict(start=start,sampled=sampled,before_write=before_write,ack=end,
+                       q=q.tolist(),ref=anchor.tolist(),request=requested.tolist(),
+                       issued=issued.tolist(),late=end>deadline)
+            self.log.append(row)
+            if row["late"]:
+                raise TimeoutError("Command acknowledged late")
+            return row
+        except BaseException:
+            learner.reset()
+            self.hold()
+            raise
