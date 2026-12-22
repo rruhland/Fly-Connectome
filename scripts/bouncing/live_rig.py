@@ -21,12 +21,12 @@ def table_blade(camera, stamp, key):
 
 
 class LiveRig:
-    def __init__(self, arm, start):
+    def __init__(self, arm, start, *, shape=(480,640,3)):
         self.arm = arm
         self.start = start
         self.key = None
         self.encoders = deque(maxlen=16)
-        self.survey = Survey((480,640,3))
+        self.survey = Survey(shape)
         self.fit = None
         self.quality = {}
         self.outlines = deque(maxlen=400)

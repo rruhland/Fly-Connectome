@@ -1,0 +1,126 @@
+"""An operator-started, single-release trial on an already held follower."""
+import numpy as np
+
+from .encounter import Encounter
+from .feed import Frames
+
+
+class EndTrial(Exception):
+    """Return the operator to hold, with no restart on the next sighting."""
+
+
+class Attempt:
+    """The owner supplies the session and calls one cycle per actual exchange."""
+    def __init__(self, session, views, model, role, start):
+        if role not in ("hold","reset","frozen","compete","issued","cold"):
+            raise ValueError("Unknown trial role")
+        if views.moved or views.fit is None or views.key != ("auto",False):
+            raise ValueError("Use a fitted Auto survey at normal exposure")
+        self.session, self.views = session, views
+        cart = session.cart
+        q = np.array(cart.q_from_raw(session.follower.holding_targets)[:5])
+        limits = np.asarray(cart.context()["joint_limits"][:5])
+        self.drop = Encounter(model,q,role,roll=views.roll,limits=limits)
+        self.center = views.arm.pose(q)[0,:3]+[0.,0.,.026]
+        self.stride = self.drop.learner.stride
+        self.home = q
+        self.frames = Frames(start)
+        self.samples = []
+        self.active = None
+        self.start = start
+        self.prior = None
+        self.ended = False
+        self.clips = 0
+
+    def reset(self):
+        # Session calls reset for a timing gap as well as on exceptions.
+        self.ended = True
+        self.drop.learner.reset()
+
+    def acknowledge(self, issued):
+        if self.active is not None:
+            self.drop.learner.acknowledge(issued)
+
+    def observe(self, tick, q, reference):
+        if self.ended:
+            raise EndTrial("Timing discontinuity")
+        sampled = self.session.last
+        views = self.views
+        views.observe(sampled,q)
+        self.readout = sampled-.05
+        for t,key,blade,_,pair in self.frames.take(self.data,self.readout):
+            if key != views.key:
+                views.moved = True
+                raise EndTrial("Camera settings changed")
+            if views.position(t) is None:
+                continue
+            point = None
+            if any(x is not None for x in pair):
+                try:
+                    point,_,_ = views.locate(t,blade,pair)
+                except ValueError:
+                    if views.moved:
+                        raise EndTrial("Camera survey changed")
+                if point is not None:
+                    offset = point-self.center
+                    if not (-.09 < offset[2] < .55 and np.linalg.norm(offset[:2]) < .18):
+                        point = None
+            stereo = all(x is not None for x in pair)
+            self.samples.append(dict(stamp=t,sampled=sampled,stereo=stereo,
+                                     point=None if point is None else point.tolist()))
+            if self.active is None and self.drop.reads >= 2:
+                self.release(t,point if stereo else None)
+            self.drop.capture(t,point)
+        if self.active is not None:
+            if self.drop.policy.tick>=359 or sampled-self.active >= 6:
+                raise EndTrial("Time limit")
+            if not self.samples or sampled-self.samples[-1]["stamp"] > .2:
+                raise EndTrial("Camera feed ended")
+            self.drop.learner.observe(tick,q,reference)
+        elif sampled-self.start > 10:
+            raise EndTrial("No release observed")
+
+    def release(self,t,point):
+        old = self.prior
+        self.prior = None
+        if point is None:
+            return
+        relative = point-self.center
+        if not (.045 < relative[2] < .45 and np.linalg.norm(relative[:2]) < .085):
+            return
+        self.prior = (t,point)
+        if old is None:
+            return
+        dt = t-old[0]
+        if not .02 <= dt <= .075:
+            return
+        velocity = (point-old[1])/dt
+        if -3.5 < velocity[2] < -.22 and np.linalg.norm(velocity[:2]) < .65:
+            self.active = self.session.last
+
+    def choose(self,q,reference):
+        if self.active is None:
+            if self.drop.reads < 2:
+                # Advance the two empty startup slots on real, held exchanges.
+                self.drop.reads += 1
+                # CL458 rounds its simulated start to an absolute encoder
+                # grid. Discard that rounding step and keep the actual anchor.
+                self.drop.choose(q,reference)
+                self.drop.policy.motor.__self__.sent = reference.copy()
+            self.drop.previous = self.drop.clock.read(self.readout,True)
+            return np.zeros(5)
+        self.drop.read(self.readout)
+        action = self.drop.choose(q,reference)
+        if self.drop.policy.stop is not None:
+            raise EndTrial("Optical stream expired")
+        # Bound the local trial relative to its initial target, preserving
+        # continuous direct increments and the unchanged gripper.
+        offset = reference-self.home
+        radius = np.deg2rad(8.)
+        bounded = np.clip(action,(-radius-offset)/self.stride,(radius-offset)/self.stride)
+        self.clips += int(np.any(bounded!=action))
+        return bounded
+
+    def cycle(self, data, deadline):
+        self.data = data
+        return self.session.cycle(self,self.choose,deadline=deadline)
