@@ -2,7 +2,8 @@
 import numpy as np
 
 from scripts.continual.bounce_range import Range
-from .encounter import Encounter, RANGE_ROLES
+from scripts.continual.bounce_pan import Pan
+from .encounter import Encounter, RANGE_ROLES, PAN_ROLES
 from .feed import Frames
 
 
@@ -28,6 +29,8 @@ class Attempt:
         self.drop = Encounter(model,q,role,roll=roll,limits=limits)
         self.center = center
         self.depth = None
+        self.pan = None
+        self.wrist_only = False
         self.stride = self.drop.learner.stride
         self.home = q
         self.frames = Frames(start)
@@ -50,10 +53,24 @@ class Attempt:
             self.drop.learner.acknowledge(issued)
 
     def reconstruct(self,t,blade,pair):
+        fixed = None
+        self.wrist_only = False
+        if self.drop.role in PAN_ROLES:
+            if self.pan is None:
+                self.pan = Pan(self.views.fit.fixed)
+            q = self.views.position(t)
+            if q is None:
+                return None
+            fixed = self.pan.observe(t,self.views.arm.pose(q)[0],blade)
+            if fixed is None:
+                # Keep a valid wrist observation while the table bearing
+                # changes. A single view cannot trigger a release.
+                self.wrist_only = True
+                blade,pair = None,(None,pair[1])
         if all(x is None for x in pair):
             return None
         try:
-            point,_,_ = self.views.locate(t,blade,pair)
+            point,_,_ = self.views.locate(t,blade,pair,fixed=fixed)
         except ValueError:
             if self.views.moved:
                 raise EndTrial("Camera survey changed")
@@ -82,13 +99,17 @@ class Attempt:
         sampled = self.session.last
         self.readout = sampled-.05
         for t,stereo,point in self.measure(sampled,q):
+            stereo = stereo and not self.wrist_only
             self.samples.append(dict(stamp=t,sampled=sampled,stereo=stereo,
                                      point=None if point is None else point.tolist()))
             # Preserve raw triangulation for independent post-trial review.
             if self.drop.role in RANGE_ROLES:
                 if self.depth is None:
                     self.depth = Range(self.views.fit.fixed,self.center,adaptive=False)
-                point = self.depth.observe(t,point,self.marks[-1][1:])
+                if self.pan is not None:
+                    self.depth.lens = self.pan.current
+                marks = self.marks[-1][1:]
+                point = self.depth.observe(t,point,(None,marks[1]) if self.wrist_only else marks)
             if self.active is None and self.drop.reads >= 2:
                 self.release(t,point if stereo else None)
             self.drop.capture(t,point)

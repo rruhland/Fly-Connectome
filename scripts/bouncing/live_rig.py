@@ -115,20 +115,24 @@ class LiveRig:
                 self.quality["grip_status"] = "Applied to Goal shadow only"
         self.fit = rig
 
-    def locate(self, t, blade, pair):
+    def locate(self, t, blade, pair, *, fixed=None):
         if self.fit is None or self.moved:
             raise ValueError("Start a fresh camera survey")
         q = self.position(t)
         if q is None:
             raise ValueError("Waiting for synchronized encoders")
         pose = self.arm.pose(q)[0]
+        rig = self.fit
+        if fixed is not None:
+            from scripts.continual.bounce_rig import Rig
+            rig = Rig(fixed,self.fit.wrist)
         if blade is not None:
-            expected = self.fit.fixed.project(pose[:3]+.006*pose[3:])
+            expected = rig.fixed.project(pose[:3]+.006*pose[3:])
             self.bad_marks = self.bad_marks+1 if np.linalg.norm(expected-blade) > 24 else 0
             if self.bad_marks >= 3:
                 self.moved = True
                 raise ValueError("Blade changed position relative to the fitted view")
-        point = self.fit.locate(self.arm,q,*pair)
+        point = rig.locate(self.arm,q,*pair)
         if point is None or not np.isfinite(point).all():
             raise ValueError("No stereo intersection")
         return point, q, point - pose[:3] - [0.,0.,.026]

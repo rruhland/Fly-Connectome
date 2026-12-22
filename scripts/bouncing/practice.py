@@ -167,7 +167,7 @@ class Replay(Attempt):
                 self.marks.append(r["marks"])
                 blade,a,b = r["marks"]
                 actual = self.reconstruct(r["stamp"],blade,(a,b))
-                if ((a is not None and b is not None)!=r["stereo"]
+                if ((a is not None and b is not None and not self.wrist_only)!=r["stereo"]
                         or (actual is None)!=(saved is None)
                         or (saved is not None and not np.allclose(actual,saved,atol=1.e-8,rtol=0.))):
                     raise ValueError("Optical reconstruction mismatch")

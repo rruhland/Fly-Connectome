@@ -9,6 +9,8 @@ from scripts.continual.bounce_time import Clock
 from .control_score import build
 
 RANGE_ROLES = {"range":"compete","range_frozen":"frozen","range_cold":"cold"}
+PAN_ROLES = {"pan":"compete","pan_frozen":"frozen","pan_cold":"cold"}
+RANGE_ROLES.update(PAN_ROLES)
 
 
 class Observer:
