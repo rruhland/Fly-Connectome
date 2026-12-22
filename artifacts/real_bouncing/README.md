@@ -40,6 +40,7 @@ bounced the physical ball here. Control of a different arm is unverified.
 | [Control 04](control04/README.md) | Detected 0, 33 and 67 ms of extra simulated delay. Timing correction lost 40 to 45 at 33 ms. | Keep the estimator diagnostic. |
 | [Vision 07](vision07/README.md) | White wrist agreement rose from 4 to 98 of 98 usable simulated sightings. Empty table errors fell from 10 to 0 of 128. | Use the new Auto candidate and check a physical fall. |
 | [Control 05](control05/README.md) | Learning the moved cameras won 8/8 in simulation. Goal's motor updates lost to freezing overall. | Try the camera fit in shadow and separate motor updates. |
+| [Body 06](body06/README.md) | Multi-pose shape fitting recovered four simulated grip directions within 4.86°. | Test the inferred rotation in closed loop. |
 
 Each study has a protocol, results, limitations and reproduction command.
 The panels overlap. Do not sum their wins or treat repeated simulations as
