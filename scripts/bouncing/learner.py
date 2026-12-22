@@ -97,7 +97,7 @@ class Stream:
         self.trace.clear()
         self.goal_trace.clear()
 
-    def push(self, t, offset, q, limits, metadata=None):
+    def push(self, t, offset, q, limits, metadata=None, *, absolute=False):
         if self.last and (t <= self.last[0] or t-self.last[0] > .075):
             self.reset()
         if self.last is None:
@@ -122,12 +122,15 @@ class Stream:
                 self.flight = Flight(self.model, measured, limits)
                 self.candidate = Flight(self.model, measured, limits, goal=True)
             self.active |= falling
-            self.delta = self.flight.sample(x, measured)
-            self.goal_delta = self.candidate.sample(x, measured)
+            # A fitted stereo rig measures the ball in the body frame even
+            # during motion. Keep the player's original encounter origin.
+            relative = x-self.flight.player.center-[0.,0.,.026] if absolute else x
+            self.delta = self.flight.sample(relative, measured)
+            self.goal_delta = self.candidate.sample(relative, measured)
             self.count += 1
             self.trace.append(self.delta)
             self.goal_trace.append(self.goal_delta)
-            self.history.append(dict(t=self.next, source=t, restart=restart, offset=x.tolist(),
+            self.history.append(dict(t=self.next, source=t, restart=restart, offset=relative.tolist(),
                                      q=measured.tolist(), limits=limits.tolist(), delta=self.delta,
                                      goal_delta=self.goal_delta,
                                      result=time.perf_counter(), observation=metadata))

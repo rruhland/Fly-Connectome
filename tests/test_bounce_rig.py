@@ -4,6 +4,7 @@ import pytest
 from scripts.continual.bounce_rig import Rig, Survey
 from scripts.continual.bounce_survey import Lens
 from scripts.continual.bounce_wrist import attach
+from scripts.bouncing.live_rig import LiveRig
 
 
 class Body:
@@ -60,3 +61,46 @@ def test_missing_unpaired_and_degenerate_data():
         data.observe(q,[320,240],[320,240,9],[315,240,11])
     with pytest.raises(ValueError,match="independent"):
         data.fit(Body())
+
+
+def test_survey_from_bracketed_hardware_clock():
+    rng = np.random.default_rng(9)
+    true = Rig(lens([.15,-.06,-.65]),lens([-.05,-.09,-.35]))
+    live = LiveRig(Body(),1.)
+    key = ("auto",False)
+    with pytest.raises(ValueError,match="16"):
+        live.solve()
+    for i in range(64):
+        t = 2 + i*.2
+        q = rng.uniform(-.1,.1,5)
+        ball = q[:3]+rng.uniform([-.05,-.05,.05],[.05,.05,.25])
+        live.observe(t-.02, q-.001)
+        live.observe(t+.02, q+.001)
+        live.observe(t+.02, q+.1)  # repeated feedback is ignored
+        assert live.position(t) == pytest.approx(q)
+        assert live.position(t-.08) is None
+        mark = true.fixed.project(q[:3]+[0,0,.006])
+        pair = np.array([image(true.fixed,ball), image(attach(true.wrist,Body(),q),ball)])
+        live.add(t,key,mark,pair)
+    live.solve()
+    assert live.status()["ready"] and live.status()["blade_px"] < 1
+    p, measured, delta = live.locate(t, mark, pair)
+    assert measured == pytest.approx(q)
+    assert np.linalg.norm(p-ball) < .001
+    assert delta == pytest.approx(p-q[:3]-[0.,0.,.026])
+    with pytest.raises(ValueError,match="synchronized"):
+        live.locate(t+10,mark,pair)
+    with pytest.raises(ValueError,match="Blade changed"):
+        for _ in range(3):
+            live.locate(t,mark+55,pair)
+    assert live.moved and not live.status()["ready"]
+
+
+def test_stationary_duplicates_and_camera_changes():
+    live = LiveRig(Body(),0.)
+    for i in range(40):
+        live.observe(i/30, np.zeros(5))
+        live.add(i/30-.01, ("auto",False), [10,20], np.array([[13,14,5],[15,16,5]]))
+    assert live.status()["blades"] == live.status()["pairs"] == 1
+    live.add(1.4, ("auto",True), None, None)
+    assert live.status()["moved"]

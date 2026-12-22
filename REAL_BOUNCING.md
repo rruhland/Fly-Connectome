@@ -8,9 +8,23 @@ browser is a shadow display. There is a separate attended identification
 tool in this checkout. It uses the Sandbox controller as a library. The
 operator chooses each measurement. It never resumes on reconnect.
 
+### Monitor port
+
+The default is 8788. If an older server is still running, stop its camera
+streams in the browser. To use the [updated monitor on 8789](http://127.0.0.1:8789/)
+without interrupting that process, run these commands from the project root.
+Use the same PowerShell session or set the same variable for the identification
+and comparison commands below. Only one monitor should be capturing at a time.
+
+```powershell
+$env:BOUNCE_MONITOR_PORT = "8789"
+.\Start-Bouncing.ps1
+```
+
 ### Camera-only drop
 
-Open [the monitor](http://127.0.0.1:8788/) and leave the motors disconnected.
+Open the running monitor ([default](http://127.0.0.1:8788/) or
+[alternate](http://127.0.0.1:8789/)) and leave the motors disconnected.
 Keep the cameras still. With **Auto** and normal exposure, check that green
 markers follow the same ball. Drop it vertically onto a level, supported
 paddle visible to both cameras. Use **Save 10 s of tracks** promptly after
@@ -33,6 +47,36 @@ Newly launched monitors tag Auto tracks with `vision07`. To compare both
 detectors on 120 JPEG previews per camera while the monitor is running,
 use `python -m scripts.bouncing.compare_live`. Leave Auto and normal exposure
 selected during the check. It saves no images and requests no motor access.
+
+### Learn the views from joint feedback
+
+Use this separate shadow experiment once LeLab has fresh calibrated joint
+readings. The browser never requests motor movement. Select a live trace,
+enable Shadow, link LeLab telemetry, and choose **Start survey**. This
+clears any active height reference and proposal history in memory. The
+previously saved height reference stays on disk.
+
+1. With the arm supported and free to move, show the red blade at several
+   different horizontal, vertical and depth positions. The tabletop view
+   provides the blade marks. Rotation at a single point is insufficient.
+2. Show the 40 mm ball at varied positions in both views. Move slowly so
+   the asynchronous cameras can be paired. The two stages can overlap.
+3. **Fit views** becomes available at 16 distinct blade poses and 16
+   ball pairs. An underconstrained fit needs more independent movement.
+   The monitor withholds every fifth observation to check projected blade
+   error and disagreement between monocular ball estimates. The reported
+   medians measure consistency. They do not establish absolute accuracy.
+4. Check the proposed X, Y and height near the blade. A fitted rig feeds
+   full 3D observations to both shadows. It retains the starting encounter
+   origin through the flight. Camera mode changes or repeated large blade
+   errors invalidate the survey. Restart after moving a camera or the grip.
+   **Clear survey** or unlink to discard the fit.
+
+[Control 05](artifacts/real_bouncing/control05/README.md) tested the
+estimator on simulated probes. Live fitting uses host timestamps and the
+simulated arm and attachment prior. In particular, a blade held level on
+a different mount can disagree with that prior. This is an experimental
+shadow input and cannot authorize a physical strike.
 
 ### First attended motion measurement
 

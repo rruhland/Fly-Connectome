@@ -8,9 +8,8 @@ import sys
 from .bridge import request
 from .shadow import Shadow
 from .cameras import Camera, save_pair, save_tracks, recent_tracks
+from .location import ADDRESS, HOST
 
-ADDRESS = ("127.0.0.1", 8788)
-HOST = "%s:%s" % ADDRESS
 STATIC = Path(__file__).parent
 FILES = {"/": ("index.html", "text/html"), "/app.js": ("app.js", "text/javascript"),
          "/style.css": ("style.css", "text/css")}

@@ -57,6 +57,37 @@ def test_feedback_rejects_invalid_or_stale_encoders():
         feedback(bad)
 
 
+def test_session_scoped_survey_and_absolute_replay(tmp_path, monkeypatch):
+    from scripts.bouncing import shadow
+    monkeypatch.setattr(shadow.Thread, "start", lambda self: None)
+    cameras = [Camera(1), Camera(0)]
+    app = shadow.Shadow(cameras)
+    app.stream = stream = Stream(CL694())
+    with pytest.raises(ValueError, match="link"):
+        app.status(True,"survey")
+    data = state()
+    q = np.array([.017,-.49,-.48,.97,-.74])
+    data["cartesian"]["actual_q"] = [*q,0.]
+    app.linked = time.perf_counter()+10
+    app.state = data
+    status = app.status(True,"survey")
+    assert not status["views"]["ready"]
+    with pytest.raises(ValueError,match="16"):
+        app.status(True,"fit")
+    center = app.views.arm.pose(q)[0,:3]
+    limits = np.tile([-2.,2.],(5,1))
+    base = time.perf_counter()
+    for i in range(12):
+        point = center+[.01, .015, .226]
+        stream.push(base+i/30, point, q+i*.0003, limits, absolute=True)
+    # CL694 rounds the initial encoder sample to its native grid.
+    assert stream.history[0]["offset"] == pytest.approx([.01,.015,.20], abs=.0005)
+    assert stream.history[-1]["offset"] == pytest.approx(stream.history[0]["offset"])
+    assert replay(stream.save(base+.4,tmp_path),stream.model)["verified_steps"] >= 11
+    assert not app.status(True,"unlink")["views"]
+    assert not stream.history
+
+
 def test_passive_settling_preserves_measured_pose_and_unchanged_limits():
     s = state()
     s["follower_position_tolerance"] = 12

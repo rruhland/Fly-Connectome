@@ -9,6 +9,7 @@ import cv2
 import numpy as np
 
 from .appearance import Appearance
+from .location import ADDRESS, ORIGIN
 from .identify import tracks
 
 
@@ -26,7 +27,7 @@ def summarize(rows):
 
 
 def compare(index, stamp, count=120):
-    connection = HTTPConnection("127.0.0.1", 8788, timeout=2)
+    connection = HTTPConnection(*ADDRESS, timeout=2)
     models = Appearance(), Appearance(ellipses=True)
     rows = []
     try:
@@ -34,7 +35,7 @@ def compare(index, stamp, count=120):
             connection.request("POST", f"/frame/{index}",
                                body=json.dumps(dict(mode="auto", fast=False, after=stamp)),
                                headers={"Content-Type": "application/json",
-                                        "Origin": "http://127.0.0.1:8788"})
+                                        "Origin": ORIGIN})
             response = connection.getresponse()
             frame = json.loads(response.read())
             if response.status != 200 or not frame or frame["stamp"] <= stamp:

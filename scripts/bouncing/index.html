@@ -55,6 +55,25 @@
     </div>
     <button class="secondary" id="tracks" disabled>Save 10 s of tracks</button>
   </section>
+  <section class="captures" id="surveyPanel" hidden>
+    <div class="row">
+      <div class="grow"><h2>Learn camera views · experimental</h2>
+        <p id="surveyGuide" role="status"></p>
+      </div>
+      <button id="survey" class="secondary" disabled>Start survey</button>
+      <button id="fit" disabled>Fit views</button>
+      <button id="endSurvey" class="secondary" hidden>Clear survey</button>
+    </div>
+    <p id="surveyError" role="status"></p>
+    <details><summary>Collect observations without motor commands</summary>
+      Link LeLab feedback and select a live trace. With the arm supported and free to move,
+      gently move the red paddle through different heights, depths and sideways positions.
+      Then hold the paddle steady and show the 40 mm ball at different distances in both cameras.
+      Keep the cameras fixed to their mounts. The survey replaces the active height reference
+      for this session. The saved reference stays on disk. Fit views to see 3D shadow proposals.
+      Start again after moving a camera or changing the grip.
+    </details>
+  </section>
   <section class="captures">
     <div class="row">
       <div class="grow"><h2>Vertical drop calibration</h2><p id="guide">Start cameras and link LeLab.</p></div>

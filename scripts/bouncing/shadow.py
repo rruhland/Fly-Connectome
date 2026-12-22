@@ -7,6 +7,7 @@ import numpy as np
 
 from .bridge import Monitor
 from .learner import CL694, Stream
+from .live_rig import LiveRig, table_blade
 from .optics import DropLine, Wrist, pairs, learned_height
 
 clock = time.perf_counter
@@ -51,6 +52,8 @@ class Shadow:
         except (OSError, ValueError, KeyError, TypeError):
             self.saved = None
         self.key = None
+        self.views = None
+        self.clock_offset = clock()-time.time()
         self.source = None
         self.live = {}
         Thread(target=self.run, daemon=True).start()
@@ -68,6 +71,8 @@ class Shadow:
 
     def clear(self):
         self.line.clear()
+        self.views = None
+        self.source = None
         self.state = None
         if self.stream:
             self.stream.reset()
@@ -86,6 +91,22 @@ class Shadow:
                 self.clear()
             elif action == "reset":
                 self.clear()
+            elif action == "survey":
+                if not enabled or now >= self.linked or self.state is None or not self.stream:
+                    raise ValueError("Start shadow and link live joint feedback first")
+                q, _, _ = feedback(self.state)
+                step = self.stream.model.build(dict(q=q[:5].copy(),visible=None))
+                self.clear()
+                self.views = LiveRig(step.__self__.player.arm,now)
+                self.after = now
+            elif action == "fit":
+                if self.views is None or not enabled or now >= self.linked:
+                    raise ValueError("Start a live survey first")
+                self.views.solve()
+                self.stream.reset()
+                self.stream.clear_traces()
+                self.live = {}
+                self.after = clock()
             elif action == "restore":
                 line = DropLine.load(self.devices)
                 self.clear()
@@ -93,6 +114,8 @@ class Shadow:
             elif action == "save" and self.stream and now < self.linked:
                 return dict(file=self.stream.save(now))
             elif action == "capture":
+                if self.views is not None:
+                    raise ValueError("Reset learned views before using manual heights")
                 if not enabled or now >= self.linked or now-self.updated > .2:
                     raise ValueError("Start shadow and link fresh joint feedback")
                 self.line.capture(now)
@@ -111,6 +134,7 @@ class Shadow:
                 reference = dict(angles=np.rad2deg(self.saved.q).round(1).tolist(),
                                  key=self.saved.key, error=self.saved.error_mm)
             return dict(ready=bool(model), telemetry=self.telemetry if now < self.linked else None,
+                        views=self.views.status() if self.views is not None else {},
                         reference=reference,
                         message=self.message if enabled else "Shadow off",
                         stage=len(self.line.points), error_mm=self.line.error_mm,
@@ -126,13 +150,29 @@ class Shadow:
 
     def process(self, state):
         now = clock()
+        views = self.views
+        if views is not None:
+            q, _, _ = feedback(state)
+            stamp = datetime.fromisoformat(state["observed_at"]).timestamp()+self.clock_offset
+            views.observe(stamp,q[:5])
         for t, key, pair in pairs(self.cameras, self.after):
+            if views is not None and t > views.encoders[-1][0]:
+                break
             self.after = t
             q, limits, age = feedback(state)
             if self.key != key:
                 self.stream.reset()
                 self.line.recent.clear()
                 self.key = key
+            if views is not None:
+                mark = table_blade(self.cameras[0],t,key)
+                views.add(t,key,mark,pair)
+                if views.moved:
+                    self.fail("Camera or settings changed · restart survey")
+                    return
+                if views.fit is None:
+                    self.message = "Learning camera views · no motor output"
+                    continue
             registered = self.line.error_mm is not None
             try:
                 self.line.check(q, key)
@@ -147,8 +187,13 @@ class Shadow:
                 self.message, self.live = "Waiting for the ball in both views", {}
                 continue
             self.line.recent.append((t, pair, q, key))
-            inferred = None if registered else learned_height(self.cameras,t,key,pair)
-            if registered:
+            inferred = None if registered or views is not None else learned_height(self.cameras,t,key,pair)
+            measured = q[:5]
+            if views is not None:
+                source = "survey"
+                point, measured, offset = views.locate(t,mark,pair)
+                self.message = "Learned stereo · experimental"
+            elif registered:
                 source = "manual"
                 z = float(self.line.heights(pair).mean())
                 offset = np.array([0., 0., z])
@@ -172,9 +217,14 @@ class Shadow:
             meta = dict(pixels=pair.tolist(), mode=key, calibrated=registered, source=source,
                         encoder_time=state["observed_at"], encoder_age_ms=age, measured=q.tolist(),
                         fault_latched=state["fault_latched"])
-            self.stream.push(t, offset, q[:5], limits, meta)
+            if views is not None:
+                meta.update(registered_point=point.tolist(),interpolated_q=measured.tolist())
+            self.stream.push(t, point if views is not None else offset, measured, limits, meta,
+                             absolute=views is not None)
             self.updated = now
             self.live = dict(age=age, height=round(float(offset[2])*1000),
+                             lateral_mm=np.rint(offset[:2]*1000).astype(int).tolist()
+                             if views is not None else None,
                              goal_delta=self.stream.goal_delta,
                              gain=round(self.stream.candidate.goal.gain,3),
                              corrections=len(self.stream.candidate.goal.updates),

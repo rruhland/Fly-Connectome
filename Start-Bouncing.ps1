@@ -2,7 +2,10 @@ param([switch]$NoBrowser)
 $ErrorActionPreference = "Stop"
 $python = Join-Path $PSScriptRoot ".venv\Scripts\python.exe"
 $logs = Join-Path $PSScriptRoot "runs\bridge"
-$address = "http://127.0.0.1:8788/"
+$port = if ($env:BOUNCE_MONITOR_PORT) { $env:BOUNCE_MONITOR_PORT } else { "8788" }
+if ($port -notin @("8788", "8789")) { throw "Choose local monitor port 8788 or 8789" }
+$address = "http://127.0.0.1:$port/"
+$logs = Join-Path $logs $port
 function Test-BouncingMonitor {
     try {
         $page = Invoke-WebRequest $address -UseBasicParsing -TimeoutSec 2

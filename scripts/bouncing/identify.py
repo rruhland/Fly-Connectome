@@ -13,12 +13,13 @@ from scripts.continual.bounce_issued import Issued
 from .bridge import JOINTS
 from .control_score import build
 from .learner import CL694
+from .location import ORIGIN
 from .sandbox_demo import SANDBOX, fake
 from .sandbox_stream import Session
 
 
 def tracks():
-    root = "http://127.0.0.1:8788"
+    root = ORIGIN
     request = Request(root+"/recent", data=b"{}", headers={
         "Content-Type":"application/json","Origin":root})
     with urlopen(request,timeout=2) as response:

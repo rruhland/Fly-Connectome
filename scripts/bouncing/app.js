@@ -211,6 +211,8 @@ function drawShadow(s) {
   $("activity").classList.toggle("active", Boolean(!sim && on && s.delta));
   $("metrics").textContent = sim ? "Table prior · online replay" : !on || s.height==null ? "" :
     (s.stage===3?"":"≈ ") + s.height+" mm from contact  ·  "+(s.velocity??"—")+" m/s vertical";
+  if (s.lateral_mm && on && !sim)
+    $("metrics").textContent += " · X "+s.lateral_mm[0]+" / Y "+s.lateral_mm[1]+" mm";
   $("details").textContent = sim ? (goal ? "Goal proposals on CL694’s recorded first drop. These actions were never issued." :
     "CL694 first drop · verified action replay") :
     (s.ready ? "CL694 verified · 22 table strokes · "+s.samples.toLocaleString()+" shadow steps" : s.message) +
@@ -236,7 +238,20 @@ function drawShadow(s) {
   $("guide").textContent = steps[s.stage] ?? ("Midpoint error "+s.error_mm+" mm. "+
     (aligned?"Try a short centered drop with the paddle stationary.":"Match the saved pose to resume height tracking."));
   $("capture").textContent=stages[s.stage];
-  $("capture").disabled = !on || busy || s.stage===3 || !data || !s.ready || sim;
+  const v = s.views || {}, surveying = v.blades != null;
+  $("surveyPanel").hidden = !s.views;
+  $("survey").textContent = surveying ? "Restart survey" : "Start survey";
+  $("survey").disabled = !on || busy || !data || !s.ready || sim;
+  $("fit").disabled = $("survey").disabled || !surveying || v.ready || v.moved ||
+    v.blades < 16 || v.pairs < 16;
+  $("endSurvey").hidden = !surveying;
+  $("surveyGuide").textContent = !surveying ? "Use live joint feedback and both cameras to learn 3D ball position." :
+    v.moved ? "View changed. Restart the survey." :
+    (v.ready ? "Fitted · " : "Collecting · ")+v.blades+" blade poses · "+v.pairs+" ball pairs"+
+    (v.blade_px == null ? " · Need at least 16 each" :
+      " · Blade error "+v.blade_px+" px · Views disagree by "+v.disagreement_mm+" mm");
+  $("capture").disabled = !on || busy || s.stage===3 || !data || !s.ready || sim || surveying;
+  $("restore").disabled = surveying;
   $("record").disabled = sim || !s.ready || !data || !s.samples;
 }
 $("record").onclick = async () => {
@@ -246,7 +261,10 @@ $("record").onclick = async () => {
   } catch(e) { $("recordNote").textContent = e.message; }
 };
 $("source").onchange = () => {if(latest) drawShadow(latest);};
-for (const action of ["reset","capture","restore"]) $(action).onclick = async () => {
+for (const id of ["reset","capture","restore","survey","fit","endSurvey"]) $(id).onclick = async () => {
+  const action = id==="endSurvey" ? "reset" : id;
+  const note = ["survey","fit","endSurvey"].includes(id) ? "surveyError" : "calNote";
+  if (busy) return;
   busy=true; $("capture").disabled=true;
   try {
     if(action==="restore" && latest.reference) {
@@ -255,7 +273,8 @@ for (const action of ["reset","capture","restore"]) $(action).onclick = async ()
     }
     drawShadow(await post("/shadow",{enabled:enabled(),action}));
     $("calNote").textContent="";
-  } catch(e) { $("calNote").textContent=e.message; }
+    $("surveyError").textContent="";
+  } catch(e) { $(note).textContent=e.message; }
   finally {busy=false;}
 };
 async function refresh() {
