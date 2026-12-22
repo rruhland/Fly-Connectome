@@ -1,0 +1,282 @@
+{
+  "panel": "dev",
+  "scores": {
+    "hold": {
+      "total": 4,
+      "early": 4,
+      "delta": [
+        0
+      ],
+      "height_mae_mm": 62.14154038214828,
+      "censored": 0
+    },
+    "reset": {
+      "total": 4,
+      "early": 4,
+      "delta": [
+        0
+      ],
+      "height_mae_mm": 57.082798546326735,
+      "censored": 0
+    },
+    "frozen": {
+      "total": 5,
+      "early": 4,
+      "delta": [
+        1
+      ],
+      "height_mae_mm": 57.43683138040075,
+      "censored": 0
+    },
+    "issued": {
+      "total": 6,
+      "early": 4,
+      "delta": [
+        2
+      ],
+      "height_mae_mm": 70.16737097051083,
+      "censored": 0
+    },
+    "broken": {
+      "total": 5,
+      "early": 4,
+      "delta": [
+        1
+      ],
+      "height_mae_mm": 58.50834221544843,
+      "censored": 0
+    },
+    "cold": {
+      "total": 5,
+      "early": 4,
+      "delta": [
+        1
+      ],
+      "height_mae_mm": 58.29499365871293,
+      "censored": 0
+    },
+    "slow": {
+      "total": 5,
+      "early": 4,
+      "delta": [
+        1
+      ],
+      "height_mae_mm": 57.43683138040075,
+      "censored": 0
+    },
+    "fast": {
+      "total": 1,
+      "early": 1,
+      "delta": [
+        -3
+      ],
+      "height_mae_mm": 21.849124740214304,
+      "censored": 0
+    },
+    "direct": {
+      "total": 1,
+      "early": 1,
+      "delta": [
+        -3
+      ],
+      "height_mae_mm": 11.35471458337492,
+      "censored": 0
+    }
+  },
+  "rows": [
+    {
+      "seed": 467,
+      "roles": {
+        "hold": {
+          "score": 4,
+          "early": 4,
+          "ticks": 105,
+          "end": "drop",
+          "expired": null,
+          "rises": [
+            0.15535531351496612,
+            0.1084020379088928,
+            0.07626357021099817,
+            0.051412916836549805
+          ],
+          "missing": 2,
+          "gap_deg_p50_p95": [
+            0.0,
+            0.088
+          ],
+          "cycles": 53,
+          "updates": 0,
+          "height_updates": 0
+        },
+        "reset": {
+          "score": 4,
+          "early": 4,
+          "ticks": 166,
+          "end": "drop",
+          "expired": null,
+          "rises": [
+            0.18611940084683298,
+            0.11214999444479057,
+            0.10204220938881936,
+            0.06359600282791611
+          ],
+          "missing": 0,
+          "gap_deg_p50_p95": [
+            0.264,
+            1.125
+          ],
+          "cycles": 83,
+          "updates": 31950,
+          "height_updates": 0
+        },
+        "frozen": {
+          "score": 5,
+          "early": 4,
+          "ticks": 131,
+          "end": "drop",
+          "expired": null,
+          "rises": [
+            0.18611809816530522,
+            0.12967368794816503,
+            0.1152395433335347,
+            0.08315082953258557,
+            0.05086988044901619
+          ],
+          "missing": 0,
+          "gap_deg_p50_p95": [
+            0.791,
+            1.495
+          ],
+          "cycles": 66,
+          "updates": 0,
+          "height_updates": 7
+        },
+        "issued": {
+          "score": 6,
+          "early": 4,
+          "ticks": 133,
+          "end": "drop",
+          "expired": null,
+          "rises": [
+            0.18611809816530522,
+            0.1296631461368949,
+            0.10827777321028376,
+            0.07296396895150514,
+            0.04876948812482795,
+            0.045439495918728534
+          ],
+          "missing": 0,
+          "gap_deg_p50_p95": [
+            0.791,
+            1.407
+          ],
+          "cycles": 67,
+          "updates": 6105,
+          "height_updates": 7
+        },
+        "broken": {
+          "score": 5,
+          "early": 4,
+          "ticks": 132,
+          "end": "drop",
+          "expired": null,
+          "rises": [
+            0.18611809816530522,
+            0.12967368794816503,
+            0.1152395433335347,
+            0.06888626300726997,
+            0.05977689279909337
+          ],
+          "missing": 0,
+          "gap_deg_p50_p95": [
+            0.791,
+            1.495
+          ],
+          "cycles": 66,
+          "updates": 5995,
+          "height_updates": 7
+        },
+        "cold": {
+          "score": 5,
+          "early": 4,
+          "ticks": 135,
+          "end": "drop",
+          "expired": 130,
+          "rises": [
+            0.18611809816530522,
+            0.15035757844620723,
+            0.10372528682175108,
+            0.07099640132467111,
+            0.04956386327911111
+          ],
+          "missing": 2,
+          "gap_deg_p50_p95": [
+            0.615,
+            1.934
+          ],
+          "cycles": 68,
+          "updates": 23850,
+          "height_updates": 6
+        },
+        "slow": {
+          "score": 5,
+          "early": 4,
+          "ticks": 132,
+          "end": "drop",
+          "expired": null,
+          "rises": [
+            0.18611809816530522,
+            0.12967368794816503,
+            0.1152395433335347,
+            0.08315082953258557,
+            0.05086988044901619
+          ],
+          "missing": 0,
+          "gap_deg_p50_p95": [
+            0.791,
+            1.495
+          ],
+          "cycles": 66,
+          "updates": 0,
+          "height_updates": 7
+        },
+        "fast": {
+          "score": 1,
+          "early": 1,
+          "ticks": 37,
+          "end": "drop",
+          "expired": null,
+          "rises": [
+            0.1818491247402143
+          ],
+          "missing": 0,
+          "gap_deg_p50_p95": [
+            0.176,
+            0.378
+          ],
+          "cycles": 19,
+          "updates": 0,
+          "height_updates": 1
+        },
+        "direct": {
+          "score": 1,
+          "early": 1,
+          "ticks": 37,
+          "end": "drop",
+          "expired": null,
+          "rises": [
+            0.17135471458337492
+          ],
+          "missing": 0,
+          "gap_deg_p50_p95": [
+            0.088,
+            0.44
+          ],
+          "cycles": 19,
+          "updates": 0,
+          "height_updates": 1
+        }
+      }
+    }
+  ]
+}
