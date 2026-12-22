@@ -22,3 +22,14 @@ most 1% empty false detections in each view. Report all per-color losses.
 Run a separate check on the real stationary held and current camera
 inputs where available. Keep the images and all camera coordinates private.
 No physical ball drop is inferred from these checks.
+
+## Candidate frozen after development
+
+Fit radial ellipses with shape, fill and border tests when the enclosing
+circle has low fill. Use area-equivalent radius. Include low saturation
+bands for dark white shadows. Development exposed a red paddle as a false
+ball in 4/15 empty table frames. Exclude large saturated red disks. Two
+extra small candidates in the personal held-frame archive motivated a
+2.1% short-side radius floor for neutral or corrected shapes. This may
+exclude small distant white balls and large close red balls. Treat the
+private frames as development data. Compare the whole change as a bundle.
