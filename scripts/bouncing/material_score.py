@@ -42,12 +42,15 @@ def summary(rows, absent=False):
                 if matched else None)
 
 
-def evaluate(dev, *, rescue=False):
+def evaluate(dev, *, rescue=False, lighting=False):
     from scripts.experimental.tt1061_wrist_bounce import WristWorld
     from scripts.experimental.tt29_vision import ball_pixels
     scores = defaultdict(list)
     variants = ("ellipse", "rescue") if rescue else ("circle", "ellipse")
     first = 11201 if rescue else 8901
+    if lighting:
+        variants,first = ("rescue","dim"),13741
+    levels = (1.,.3) if lighting else (1.,)
     with closing(WristWorld()) as world:
         for seed in ([472] if dev else range(first, first+8)):
             world.reset(seed)
@@ -62,14 +65,19 @@ def evaluate(dev, *, rescue=False):
                     frames["switch"] = frames[("orange","green","white","violet")[t//8]]
                     for name, pair in frames.items():
                         for k, frame in pair.items():
-                            bgr = frame[:,:,::-1].copy()
-                            for variant in variants:
-                                tag = (k, variant, name)
-                                if tag not in models:
-                                    models[tag] = Appearance(ellipses=variant!="circle",
-                                                             rescue=variant=="rescue")
-                                pred = models[tag].locate(bgr)
-                                scores[tag].append((ref[k], pred))
+                            for level in levels:
+                                bgr = frame[:,:,::-1].copy()
+                                if level!=1.:
+                                    bgr = np.rint(bgr*level).astype(np.uint8)
+                                for variant in variants:
+                                    tag = (k, variant, name)
+                                    if lighting:
+                                        tag = (str(level),*tag)
+                                    if tag not in models:
+                                        models[tag] = Appearance(ellipses=variant!="circle",
+                                            rescue=variant in ("rescue","dim"),dim=variant=="dim")
+                                    pred = models[tag].locate(bgr)
+                                    scores[tag].append((ref[k], pred))
                 if world.step(np.r_[rng.uniform(-.12,.12,5),0.]):
                     break
     return {"/".join(key): summary(rows, key[-1]=="absent") for key, rows in sorted(scores.items())}
@@ -78,11 +86,15 @@ def evaluate(dev, *, rescue=False):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dev", action="store_true")
-    parser.add_argument("--rescue", action="store_true")
+    variant = parser.add_mutually_exclusive_group()
+    variant.add_argument("--rescue", action="store_true")
+    variant.add_argument("--lighting", action="store_true")
     args = parser.parse_args()
-    data = evaluate(args.dev, rescue=args.rescue)
+    data = evaluate(args.dev, rescue=args.rescue,lighting=args.lighting)
     for key, row in data.items():
         print(key, row.get("match", row.get("false")), "/", row["n"])
     root = ROOT.parent/"vision08" if args.rescue else ROOT
+    if args.lighting:
+        root = ROOT.parent/"vision11"
     target = root/("dev.json" if args.dev else "test.json")
     target.write_bytes((json.dumps(data, indent=2, allow_nan=False)+"\n").encode())

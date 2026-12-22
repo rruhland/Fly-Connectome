@@ -63,6 +63,8 @@ def test_operator_selects_each_drop(monkeypatch):
         "arm","hold","compete","release"]
     assert commands(monkeypatch,["HOLD","DROP"],cancel=True) == [
         "arm","compete","hold","hold"]
+    assert commands(monkeypatch,["HOLD","RANGE-FROZEN","RANGE","RANGE-COLD"]) == [
+        "arm","range_frozen","range","range_cold","hold"]
 
 
 def test_check_requires_current_monitor():

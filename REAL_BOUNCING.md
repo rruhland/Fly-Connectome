@@ -21,6 +21,7 @@ $env:OPENBLAS_NUM_THREADS = "1"
 $env:PYTHONPATH = (Resolve-Path src).Path
 $python = "..\SO-101-Sandbox\.venv\Scripts\python.exe"
 .\.venv\Scripts\python -m scripts.bouncing.practice --demo
+.\.venv\Scripts\python -m scripts.bouncing.practice --demo-range
 & $python -m scripts.bouncing.practice
 ```
 
@@ -45,6 +46,14 @@ An attended session starts with `& $python -m scripts.bouncing.practice --attend
    starts one window. Wait for the ready message and drop from about
    20–25 cm above the center. Keep hands out of the stroke path. A
    lowering hand or bad detection can also look like a release.
+   **RANGE** uses [corrected stereo](artifacts/real_bouncing/vision10/README.md),
+   table steering and online updates from issued commands. Compare it
+   with **RANGE-FROZEN** and **RANGE-COLD**. The former led the
+   [latest simulation](artifacts/real_bouncing/control14/README.md).
+   **RANGE-COLD** discards the acquired joint inverse for that trial.
+   Range corrections affect policy input. Post-hold review still uses
+   the original triangulated points. Replay checks the corrections by
+   rebuilding the controller inputs from the recorded marks.
 4. The controller waits up to 10 seconds for two descending paired
    observations. It can then drive five joints for up to six seconds
    at 35°/s, acceleration 100 raw, with targets within 8° of each

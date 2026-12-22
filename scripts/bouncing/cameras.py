@@ -19,7 +19,7 @@ class Track:
     """Local view only. Never insert forecast samples into camera measurements."""
     def __init__(self):
         self.view = Rebound()
-        self.appearance = Appearance(ellipses=True, rescue=True)
+        self.appearance = Appearance(ellipses=True, rescue=True, dim=True)
         self.last = None
         self.seen = None
         self.fixed = None
@@ -198,7 +198,7 @@ class Camera:
                 center = (face[0] if face is not None else
                           blade(source[:,:,::-1]) if mode != "preview" else None)
                 vision = track.sample(now, previous, center)
-                vision["detector"] = "vision08" if mode == "auto" else mode
+                vision["detector"] = "vision11" if mode == "auto" else mode
                 vision["blade"] = None if center is None else center.round(2).tolist()
                 vision["shape"] = None if face is None else face[1].round(3).tolist()
                 last_mode = mode

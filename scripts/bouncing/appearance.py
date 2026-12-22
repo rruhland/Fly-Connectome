@@ -67,11 +67,20 @@ def bright_masks(hsv):
         yield cv2.inRange(hsv, (lo,175,115), (hi,255,255))
 
 
-def candidates(frame, previous=None, color=None, *, ellipses=False, bright=False):
+def dim_masks(hsv):
+    level = round(float(np.percentile(hsv[::8,::8,2],90)))
+    if level < 105:
+        floor = max(18,round(.28*level))
+        for value in dict.fromkeys((max(40,level),max(40,round(.78*level)),floor)):
+            yield cv2.inRange(hsv,(0,135,value),(179,255,255))
+        yield cv2.inRange(hsv,(0,0,floor),(179,6,255))
+
+
+def candidates(frame, previous=None, color=None, *, ellipses=False, bright=False, dim=False):
     hsv = cv2.cvtColor(frame, cv2.COLOR_BGR2HSV)
     height, width = hsv.shape[:2]
     kernel = cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(3,3))
-    layers = bright_masks(hsv) if bright else masks(hsv,color,neutral=ellipses)
+    layers = dim_masks(hsv) if dim else bright_masks(hsv) if bright else masks(hsv,color,neutral=ellipses)
     for mask in layers:
         mask = cv2.morphologyEx(mask, cv2.MORPH_OPEN, kernel)
         for contour in cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)[0]:
@@ -89,6 +98,8 @@ def candidates(frame, previous=None, color=None, *, ellipses=False, bright=False
                     x,y,r,shape = fit
                     fill = .83
             if shape is None and min(x,y,width-x,height-y) < r:
+                continue
+            if dim and r < .021*min(width,height):
                 continue
             # A touching paddle can erase the lower rim of a moving ball.
             # Relax shape only for a nearby, similarly sized prior detection.
@@ -119,16 +130,17 @@ def candidates(frame, previous=None, color=None, *, ellipses=False, bright=False
 
 
 class Appearance:
-    def __init__(self, *, ellipses=False, rescue=False):
+    def __init__(self, *, ellipses=False, rescue=False, dim=False):
         self.ellipses = ellipses
         self.rescue = rescue
+        self.dim = dim
         self.color = self.last = None
         self.misses = 0
 
-    def best(self, frame, bright):
+    def best(self, frame, bright, *, dim=False):
         best = None
         for score, circle, color in candidates(frame,self.last,self.color,
-                                                ellipses=self.ellipses,bright=bright):
+                                                ellipses=self.ellipses,bright=bright,dim=dim):
             if self.last is not None:
                 d = np.linalg.norm(circle[:2]-self.last[:2])
                 ratio = abs(np.log(circle[2]/self.last[2]))
@@ -146,6 +158,10 @@ class Appearance:
         best = self.best(frame,False)
         if self.rescue and (best is None or best[1][2] < .021*min(frame.shape[:2])):
             alternate = self.best(frame,True)
+            if alternate is not None and (best is None or alternate[0] > best[0]):
+                best = alternate
+        if self.dim and (best is None or best[1][2] < .021*min(frame.shape[:2])):
+            alternate = self.best(frame,False,dim=True)
             if alternate is not None and (best is None or alternate[0] > best[0]):
                 best = alternate
         if best is None:

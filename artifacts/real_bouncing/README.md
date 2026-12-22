@@ -53,6 +53,8 @@ bounced the physical ball here. Control of a different arm is unverified.
 | [Vision 09](vision09/README.md) | Optical estimates matched 333/351 simulated rises with no extras. CL694 scored 91 vs 80 selective and 81 frozen. | Report candidates after hold. Compare with attended observations. |
 | [Control 13](control13/README.md) | On the same drops, table steering without extra cues scored 116 selective and 117 frozen. Added centering cost 32 frozen rises. | Replicate under fresh timing and check optical distortion near contact. |
 | [Vision 10](vision10/README.md) | Near-face depth correction gave 127 vs 89 plain selective rises. A fixed tolerance gave 138. Adaptive frozen scored 132. | Test fixed tolerance with matched motor controls. |
+| [Control 14](control14/README.md) | Fixed range correction scored 119 online, 141 frozen and 51 cold. CL694 scored 70. | Compare selectable modes in practice. Investigate displacement of prior wins. |
+| [Vision 11](vision11/README.md) | Dim indoor preview recovery produced 119 paired sightings vs zero. No false positives in 512 simulated empty images. | Use in Auto and test motion and new environments. |
 
 Each study has a protocol, results, limitations and reproduction command.
 The panels overlap. Do not sum their wins or treat repeated simulations as

@@ -30,9 +30,10 @@ def summarize(rows):
                 .round(2).tolist())
 
 
-def compare(index, stamp, count=120, *, rescue=False):
+def compare(index, stamp, count=120, *, rescue=False, dim=False):
     connection = HTTPConnection(*ADDRESS, timeout=2)
-    models = Appearance(ellipses=rescue), Appearance(ellipses=True, rescue=rescue)
+    models = (Appearance(ellipses=rescue or dim,rescue=dim),
+              Appearance(ellipses=True,rescue=rescue or dim,dim=dim))
     rows = []
     try:
         for _ in range(count):
@@ -54,10 +55,10 @@ def compare(index, stamp, count=120, *, rescue=False):
             rows.append((stamp, a, b, (mid-t)*1000, (end-mid)*1000, (end-stamp)*1000))
     finally:
         connection.close()
-    return summarize(rows)
+    return rows if dim else summarize(rows)
 
 
-def run(*, rescue=False):
+def run(*, rescue=False, dim=False):
     cv2.setNumThreads(1)
     recent = tracks()
     starts = []
@@ -69,10 +70,28 @@ def run(*, rescue=False):
             raise ValueError("Use Auto with normal exposure on the running monitor")
         starts.append(r["stamp"])
     with ThreadPoolExecutor(max_workers=2) as workers:
-        return dict(zip(("table","arm"), workers.map(partial(compare, rescue=rescue), (0,1), starts)))
+        data = dict(zip(("table","arm"), workers.map(partial(compare, rescue=rescue,dim=dim), (0,1), starts)))
+    if not dim:
+        return data
+    return paired(data)
+
+
+def paired(data):
+    """Compare both detectors on identical decoded images and exposure times."""
+    from .feed import Frames
+    report = {k:summarize(v) for k,v in data.items()}
+    for i,name in enumerate(("baseline","revised"),1):
+        frames = {k:[dict(stamp=r[0],mode="auto",fast=False,ball=r[i],blade=None)
+                     for r in rows] for k,rows in data.items()}
+        ok = [all(p is not None for p in pair)
+              for *_,pair in Frames(0.).take(frames,np.inf)]
+        report[name] = dict(pairs=sum(ok),consecutive=sum(a and b for a,b in zip(ok,ok[1:])))
+    return report
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--rescue", action="store_true")
-    print(json.dumps(run(rescue=parser.parse_args().rescue), indent=2))
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--rescue", action="store_true")
+    mode.add_argument("--dim", action="store_true")
+    print(json.dumps(run(**vars(parser.parse_args())), indent=2))

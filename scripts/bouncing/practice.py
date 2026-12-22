@@ -24,7 +24,8 @@ from .live_rig import LiveRig
 from .sandbox_stream import Session
 
 clock = time.perf_counter
-ROLES = {"PASSIVE":"hold","DROP":"compete","FROZEN":"frozen","CL694":"reset"}
+ROLES = {"PASSIVE":"hold","DROP":"compete","FROZEN":"frozen","CL694":"reset",
+         "RANGE":"range","RANGE-FROZEN":"range_frozen","RANGE-COLD":"range_cold"}
 
 
 def check(data, now):
@@ -297,6 +298,7 @@ def operator(model,follower,cart,settings):
         try:
             print("35 deg/s, acceleration",settings.acceleration,"raw. Each trial allows up to 8 degrees per joint.")
             print("PASSIVE holds. DROP uses adaptive Goal. FROZEN uses the acquired inverse. CL694 uses the original.")
+            print("RANGE uses corrected stereo and online table steering. Compare RANGE-FROZEN or RANGE-COLD.")
             while True:
                 try:
                     choice = input("One trial, or RELEASE SUPPORTED to release torque > ").strip()
