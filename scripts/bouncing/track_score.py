@@ -29,7 +29,7 @@ def analyze(rows):
         before = track.view
         predicted = before.predict(t)
         count = before.contacts
-        value = track.sample(t,ball)
+        value = track.sample(t,ball,r.get("blade"))
         if ball is None:
             continue
         observed += 1

@@ -21,19 +21,47 @@ class Track:
         self.appearance = Appearance()
         self.last = None
         self.seen = None
+        self.fixed = None
+        self.still = 0
+        self.hit_radius = None
 
-    def sample(self, stamp, ball):
+    def sample(self, stamp, ball, center=None):
+        if center is not None and self.fixed is not None and np.linalg.norm(
+                np.subtract(center,self.fixed)) > 10:
+            self.view = Rebound()
+            self.fixed = None
+            self.still = 0
         if ball is not None:
             if self.last is not None and (abs(np.log(ball[2]/self.last[2])) > .55 or
                     (stamp-self.seen > .11 and
                      np.linalg.norm(np.subtract(ball[:2],self.last[:2])) > 12*self.last[2])):
                 self.view = Rebound()
+                self.fixed = None
+                self.still = 0
+            # Gravity applies only in free flight. Forcing a ballistic fit
+            # through a resting ball can create a train of false impacts.
+            quiet = (self.last is not None and stamp-self.seen <= .11 and
+                     np.linalg.norm(np.subtract(ball[:2],self.last[:2])) < .25*ball[2])
+            self.still = self.still+1 if quiet else 0
+            if self.still >= 2 or (quiet and self.view.impulse is not None):
+                self.view.break_track()
             self.last, self.seen = ball, stamp
         view = self.view
+        old = view.contacts
         state = view.observe(stamp, ball)
-        ahead = view.predict(stamp+.05) if ball and view.gravity is not None else None
+        if view.contacts > old:
+            self.hit_radius = ball[2]
+        line = None
+        if view.last_hit is not None and center is not None:
+            if self.fixed is None:
+                self.fixed = np.array(center)
+            if ball and np.linalg.norm(view.contact-center) < 3*ball[2]:
+                scale = -9.81*view.gravity/(view.gravity@view.gravity)
+                line = dict(hit=view.last_hit,origin=view.contact.tolist(),
+                            scale=scale.tolist(),radius=self.hit_radius)
+        ahead = view.predict(stamp+.05) if ball and view.gravity is not None and not self.still else None
         return dict(arc=view.gravity is not None, reversals=view.contacts,
-                    state=state, ahead=None if ahead is None else ahead.round(1).tolist())
+                    state=state, line=line, ahead=None if ahead is None else ahead.round(1).tolist())
 
 
 def detect(frame, color, previous=None, *, dim=False):
@@ -165,8 +193,8 @@ class Camera:
                     previous = track.appearance.locate(source)
                 else:
                     previous = detect(source, mode, previous, dim=dim) if mode != "preview" else None
-                vision = track.sample(now, previous)
                 center = blade(source[:,:,::-1]) if mode != "preview" else None
+                vision = track.sample(now, previous, center)
                 vision["blade"] = None if center is None else center.round(2).tolist()
                 last_mode = mode
                 fps = (len(times)-1)/(now-times[0]) if len(times)>1 else 0

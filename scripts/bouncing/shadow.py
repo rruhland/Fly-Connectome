@@ -7,7 +7,7 @@ import numpy as np
 
 from .bridge import Monitor
 from .learner import CL694, Stream
-from .optics import DropLine, Wrist, pairs
+from .optics import DropLine, Wrist, pairs, learned_height
 
 clock = time.perf_counter
 
@@ -51,7 +51,7 @@ class Shadow:
         except (OSError, ValueError, KeyError, TypeError):
             self.saved = None
         self.key = None
-        self.using_line = False
+        self.source = None
         self.live = {}
         Thread(target=self.run, daemon=True).start()
 
@@ -140,10 +140,6 @@ class Shadow:
                 if not registered:
                     raise
                 registered = False
-            if self.using_line != registered:
-                self.stream.reset()
-                self.stream.clear_traces()
-                self.using_line = registered
             if pair is None or now-t > .14:
                 # A gap breaks the flight. The calibration window can still
                 # use recent, consistent pairs on either side of a brief miss.
@@ -151,18 +147,29 @@ class Shadow:
                 self.message, self.live = "Waiting for the ball in both views", {}
                 continue
             self.line.recent.append((t, pair, q, key))
+            inferred = None if registered else learned_height(self.cameras,t,key,pair)
             if registered:
+                source = "manual"
                 z = float(self.line.heights(pair).mean())
                 offset = np.array([0., 0., z])
                 self.message = "Two-view vertical drop"
+            elif inferred is not None:
+                source = "reversals"
+                offset = np.array([0., 0., inferred])
+                self.message = "Learned contact · vertical only"
             elif self.wrist:
+                source = "wrist"
                 offset = self.wrist.estimate(pair[1], q, self.cameras[1].rotation)
                 self.message = "Wrist estimate · uncalibrated"
             else:
                 self.updated = now
-                self.message = "No wrist profile. Calibrate the drop line."
+                self.fail("Waiting for a visible rebound in both cameras")
                 continue
-            meta = dict(pixels=pair.tolist(), mode=key, calibrated=registered,
+            if source != self.source:
+                self.stream.reset()
+                self.stream.clear_traces()
+                self.source = source
+            meta = dict(pixels=pair.tolist(), mode=key, calibrated=registered, source=source,
                         encoder_time=state["observed_at"], encoder_age_ms=age, measured=q.tolist(),
                         fault_latched=state["fault_latched"])
             self.stream.push(t, offset, q[:5], limits, meta)

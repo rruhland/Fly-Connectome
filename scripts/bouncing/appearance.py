@@ -6,8 +6,22 @@ ANGLES = np.arange(32)*np.pi/16
 RAYS = np.stack([np.cos(ANGLES), np.sin(ANGLES)], axis=-1)
 
 
-def masks(hsv):
+def masks(hsv, color=None):
     """Overlapping hue bands, plus a bright neutral channel."""
+    if color is not None:
+        h,s,v = map(int,cv2.cvtColor(np.uint8([[color]]),cv2.COLOR_BGR2HSV)[0,0])
+        if s>90:
+            # Re-segment using the tracked core, including a hue wrap at red.
+            floor = round(s*.72)
+            def band(lo,hi):
+                return cv2.inRange(hsv,(lo,floor,v//3),(hi,255,255))
+            lo,hi = h-9,h+9
+            mask = band(max(0,lo),min(179,hi))
+            if lo<0:
+                mask |= band(lo+180,179)
+            if hi>179:
+                mask |= band(0,hi-180)
+            yield cv2.morphologyEx(mask,cv2.MORPH_CLOSE,np.ones((3,3),np.uint8))
     yield cv2.inRange(hsv, (0,0,158), (180,78,255))
     for low in (3, 6):
         yield cv2.inRange(hsv, (low,120,96 if low == 3 else 88), (24,255,255))
@@ -18,11 +32,11 @@ def masks(hsv):
         yield cv2.inRange(hsv, (low,105,73), (high,255,255))
 
 
-def candidates(frame):
+def candidates(frame, previous=None, color=None):
     hsv = cv2.cvtColor(frame, cv2.COLOR_BGR2HSV)
     height, width = hsv.shape[:2]
     kernel = cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(3,3))
-    for mask in masks(hsv):
+    for mask in masks(hsv,color):
         mask = cv2.morphologyEx(mask, cv2.MORPH_OPEN, kernel)
         for contour in cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)[0]:
             area = cv2.contourArea(contour)
@@ -32,7 +46,11 @@ def candidates(frame):
             if not 7 < r < 95 or min(x,y,width-x,height-y) < r:
                 continue
             fill = area/(np.pi*r*r)
-            if fill < .65:
+            # A touching paddle can erase the lower rim of a moving ball.
+            # Relax shape only for a nearby, similarly sized prior detection.
+            near = (previous is not None and .78 < r/previous[2] < 1.28
+                    and np.hypot(x-previous[0],y-previous[1]) < 2*r)
+            if fill < (.55 if near else .65):
                 continue
             perimeter = cv2.arcLength(contour,True)
             circle = 4*np.pi*area/(perimeter*perimeter)
@@ -46,7 +64,7 @@ def candidates(frame):
             inner = np.median(vals[0],axis=0)
             variation = np.mean(np.abs(vals[0]-inner))
             score = fill+circle+.65*coverage-.003*variation
-            if score >= 1.75:
+            if score >= (1.63 if near else 1.75):
                 yield score, np.array([x,y,r]), inner
 
 
@@ -57,11 +75,13 @@ class Appearance:
 
     def locate(self, frame):
         best = None
-        for score, circle, color in candidates(frame):
+        for score, circle, color in candidates(frame,self.last,self.color):
             if self.last is not None:
                 d = np.linalg.norm(circle[:2]-self.last[:2])
                 ratio = abs(np.log(circle[2]/self.last[2]))
                 match = np.max(abs(self.color-color))
+                if score < 1.75 and match > 50:
+                    continue
                 if self.misses < 2 and (d > 8*self.last[2]+30 or ratio > .6):
                     continue
                 score += .45*np.exp(-match/60) + .24*np.exp(-d/(3*self.last[2])) - .3*ratio

@@ -35,3 +35,17 @@ and 191/200 wrist frames at 20 fps each, with zero reversals. The prior
 threshold returned only 2/165 wrist positions on that scene. Frames are
 correlated, and cameras don't establish ground truth. No physical moving
 ball or paddle is scored here. Private images and tracks stay local.
+
+## Later live checks
+
+Detection on the same stationary wrist scene later dropped to 110/200.
+Allowing partial silhouettes only in the vicinity of an existing detection
+gave 150/200. Segmenting an additional band from the tracked core hue and
+saturation yielded 200/200 on each camera in two subsequent windows,
+with zero reversals. Capture conditions were not controlled between
+windows. These are development observations, not a motion benchmark.
+The controlled color totals were unchanged. A synthetic drop followed by
+rest exposed a false-positive loop (23 reversals for one bounce). Breaking
+the ballistic track at rest retains the contact estimate and counts one.
+Tests exercise rest, shifted blade, hue wrap, independent clocks, static
+scenes and wrong-time pair rejection.

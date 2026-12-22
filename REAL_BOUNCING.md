@@ -91,7 +91,13 @@ install `python -m pip install -e ".[real-bouncing,table-tennis,test,data]"`.
    and near-vertical motion. A hand or desk can cause a reversal too.
    **Save 10 s of tracks** stores numbers only under
    `runs/visibility/tracks`. Stop and restart cameras after moving them.
-   CL694 still uses its own registered measurements and joint feedback.
+   With fresh joint feedback and no active manual reference, both shadow
+   policies can use the learned vertical line. Look for **Learned contact ·
+   vertical only**. This assumes a centered drop, sets lateral offsets to
+   zero and requires two reversals near the detected blade within 60 ms
+   and height agreement within 30 mm. A shifted blade invalidates the
+   estimate. The wrist profile remains a provisional fallback. Switching
+   observation sources resets both policies. No track controls hardware.
    [Vision comparisons](artifacts/real_bouncing/vision02/README.md)
    explain what was measured.
 3. To see live joint angles, use **Agent control → Agent connection details**

@@ -125,6 +125,35 @@ class DropLine:
         return z
 
 
+def learned_height(cameras, stamp, key, pixels):
+    """Use two independent observed reversals at the visible blade.
+
+    Optical training uses the original unsynchronized detections only.
+    Read the most recent estimate available at the paired timestamp.
+    The output assumes vertical motion over a stationary paddle.
+    """
+    heights, hits = [], []
+    for cam,p in zip(cameras,pixels,strict=True):
+        with cam.lock:
+            row = next((r for r in reversed(cam.track_log) if r["stamp"] <= stamp),None)
+        if (not row or stamp-row["stamp"] > .075 or
+                (row["mode"],row["fast"]) != key or not row.get("line")):
+            return None
+        line = row["line"]
+        hits.append(line["hit"])
+        up = np.array(line["scale"])
+        displacement = p[:2]-line["origin"]
+        h = float(displacement@up)
+        transverse = displacement-up*h/(up@up)
+        if (not -.035 <= h <= .32 or np.linalg.norm(transverse)>1.5*p[2] or
+                not .7 <= p[2]/line["radius"] <= 1.4):
+            return None
+        heights.append(h)
+    if len(hits)!=2 or np.ptp(hits)>.06 or np.ptp(heights)>.03:
+        return None
+    return float(np.mean(heights))
+
+
 def pairs(cameras, after):
     """Bracket real wrist samples with tabletop arrivals. Never reuse a lost detection."""
     samples = []
