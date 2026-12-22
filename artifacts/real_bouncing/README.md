@@ -43,6 +43,7 @@ bounced the physical ball here. Control of a different arm is unverified.
 | [Body 06](body06/README.md) | Multi-pose shape fitting recovered four simulated grip directions within 4.86°. | Test the inferred rotation in closed loop. |
 | [Control 06](control06/README.md) | Inferred grip gave 121 vs 21 uncorrected simulated rises, 100 assuming level, 89 with motor updates. | Retain separate geometry and motor comparisons. |
 | [Vision 08](vision08/README.md) | Wrist recovery near a stationary ball went from 0 to 117/120 JPEG previews. Empty simulator scenes stayed at 0/254 detections. | Enable bright-region recovery. Check real moving tracks. |
+| [Control 07](control07/README.md) | Sandbox demo transport with a simulated drive scored 29 frozen, 31 acknowledged, 36 cold, 27 passive. Faster frozen scored 103. | Separate speed from acceleration in simulation. |
 
 Each study has a protocol, results, limitations and reproduction command.
 The panels overlap. Do not sum their wins or treat repeated simulations as
