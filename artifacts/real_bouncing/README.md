@@ -56,6 +56,8 @@ bounced the physical ball here. Control of a different arm is unverified.
 | [Control 14](control14/README.md) | Fixed range correction scored 119 online, 141 frozen and 51 cold. CL694 scored 70. | Compare selectable modes in practice. Investigate displacement of prior wins. |
 | [Vision 11](vision11/README.md) | Dim indoor preview recovery produced 119 paired sightings vs zero. No false positives in 512 simulated empty images. | Use in Auto and test motion and new environments. |
 | [Vision 12](vision12/README.md) | After 12 simulated table camera turns PAN kept bouncing on all 12, with 134 rises vs 125 frozen and 56 cold. | Test slower changes, sensor faults and actual camera movement. |
+| [Body 08](body08/README.md) | Simulated encoder and drive disturbances gave 102 PAN, 109 learned estimate and 114 previous-position rises. | Replicate the previous-position fallback with matched motor controls. |
+| [Body 09](body09/README.md) | On small recorded LeLab moves, both estimates corrected 970 injected spikes with no changes to 485 original readings. Larger movements gave 46 unwanted corrections. | Keep the comparison limited to small motions. |
 
 Each study has a protocol, results, limitations and reproduction command.
 The panels overlap. Do not sum their wins or treat repeated simulations as
