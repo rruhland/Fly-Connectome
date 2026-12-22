@@ -67,6 +67,7 @@ bounced the physical ball here. Control of a different arm is unverified.
 | [Body 11](body11/README.md) | At 62.5 ms median lead the online full model predicted rises within 21.56 mm mean absolute error vs 20.89 mm from incoming ball motion alone. | Repeat at a later decision time. |
 | [Body 12](body12/README.md) | At 35.42 ms median lead, adaptive feedback gave 18.45 mm vs 20.51 frozen across 402 matched rises. The full command test failed. | Learn and report optical outcomes after hold. Keep this estimator independent of motor output. |
 | [Vision 13](vision13/README.md) | Gradual camera turns yielded 259 SWEEP rises vs 218 PAN on 24 drops. On 12 paired next drops, disk restore scored 136 vs 163 fresh. | Offer SWEEP as an experiment. It lost under mixed physics in both series. |
+| [Control 20](control20/README.md) | Saved memory reduced inverse error on all 11 resumed frozen trajectories. Recall scored 154 vs 149 fresh, falling to 57 vs 77 on switches. | Audit real practice logs. Keep recall experimental. |
 
 Each study has a protocol, results, limitations and reproduction command.
 The panels overlap. Do not sum their wins or treat repeated simulations as

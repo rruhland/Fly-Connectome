@@ -13,6 +13,7 @@ from .learner import CL694
 from .practice import Replay, replay, save
 from .ready import Ready
 from .ready_views import load_fit, save_fit
+from .recall_report import Audit
 from .sandbox_demo import fake
 
 
@@ -118,7 +119,14 @@ def run(path):
                 stats = record["summary"]
                 initial = 0 if comparison else count
                 assert stats.get("starting_updates",0)==initial
-                verified = replay(model,path)
+                shadow = Audit(model)
+                verified = replay(model,path,audit=shadow)
+                metrics = shadow.result()
+                assert metrics["starting_updates"]==initial
+                assert metrics["total_updates"]==stats["updates"]
+                if not initial:
+                    errors = metrics["rms_ticks"]
+                    assert errors["fresh"]==errors["saved"]==errors["blend"]
                 assert verified["role"]==role and verified["updates"] in commits
                 if role=="sweep":
                     assert verified["followed"]==stats["followed"]

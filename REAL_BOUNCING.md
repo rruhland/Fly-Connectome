@@ -187,6 +187,14 @@ An attended session starts with `& $python -m scripts.bouncing.practice --attend
    and compare the updated inverse's command prediction with table memory
    [after movement and after holding](artifacts/real_bouncing/control15/README.md).
    Better prediction alone does not establish more bounces.
+   For a PAN or SWEEP practice log, run
+   `& $python -m scripts.bouncing.recall_report <file>` to check
+   [how much saved motor experience helps](artifacts/real_bouncing/control20/README.md)
+   explain the measured joint movements. The report verifies replay,
+   checks every saved statistic against an independent reconstruction,
+   and prints errors in encoder counts for fresh, saved and blended fits.
+   Each uses the same actual commands. Smaller errors mean a closer fit.
+   The first drop starts with no saved experience, so all three agree.
 
 After hold, practice prints [optical estimates](artifacts/real_bouncing/vision09/README.md).
 Version 2 replay also computes them. Each candidate lists the time from
