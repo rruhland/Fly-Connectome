@@ -4,7 +4,7 @@ import numpy as np
 from scripts.continual.bounce_range import Range
 from scripts.continual.bounce_pan import Pan
 from scripts.continual.bounce_feedback import Feedback
-from .encounter import Encounter, RANGE_ROLES, PAN_ROLES, FEEDBACK_ROLES
+from .encounter import Encounter, RANGE_ROLES, PAN_ROLES, FEEDBACK_ROLES, LAST_ROLES
 from .feed import Frames
 
 
@@ -31,7 +31,7 @@ class Attempt:
         self.center = center
         self.depth = None
         self.pan = None
-        self.feedback = Feedback(previous_only=role=="sense_last") if role in FEEDBACK_ROLES else None
+        self.feedback = Feedback(previous_only=role in LAST_ROLES.values()) if role in FEEDBACK_ROLES else None
         self.wrist_only = False
         self.stride = self.drop.learner.stride
         self.home = q
@@ -123,7 +123,7 @@ class Attempt:
                 raise EndTrial("Time limit")
             if not self.samples or sampled-self.samples[-1]["stamp"] > .2:
                 raise EndTrial("Camera feed ended")
-            if self.feedback is not None and self.drop.role!="sense_frozen":
+            if self.feedback is not None and FEEDBACK_ROLES[self.drop.role]!="frozen":
                 self.drop.learner.observe(tick,measured,reference,valid=~self.feedback.mask)
             else:
                 self.drop.learner.observe(tick,measured,reference)

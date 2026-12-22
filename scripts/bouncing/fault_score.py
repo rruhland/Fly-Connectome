@@ -63,11 +63,11 @@ class Evaluate(bench.Attempt):
                 self.changed.append((tick//2,j,q[j],self.feedback.last[j]))
 
 
-def run(panel,model):
+def run(panel,model,*,panels=PANELS,roles=ROLES,disturbance=Disturbance,root=ROOT):
     from scripts.experimental import tt1060_bounce_world as physics
     from scripts.experimental.tt1061_wrist_bounce import WristWorld
     rows = []
-    first,params = PANELS[panel]
+    first,params = panels[panel]
     with closing(WristWorld(physics=params)) as world:
         bench.move_cameras(physics,world)
         policy,_ = bench.build(model,bench.encoder(world),"reset")
@@ -76,14 +76,19 @@ def run(panel,model):
             seed = first+j
             skew = (1,-1)[j%2]
             results = {}
-            for name,role in ROLES.items():
+            for name,role in roles.items():
                 trials = []
-                plant = Disturbance("clean" if name=="clean" else panel,seed)
+                plant = disturbance("clean" if name=="clean" else panel,seed)
                 view = "follow" if panel in ("dev","mixed") else "stable"
                 with change_view(world,physics,(2,(-1)**j*6),role=view):
                     out = bench.play(world,model,rig,seed,role,skew,audit=trials.append,
                                      factory=Evaluate,disturbance=plant)
                 trial = trials[0]
+                if panel=="standard" and name in ("clean","pan","last"):
+                    commands = [r["issued"] for r in trial.session.log]
+                    if name=="clean":
+                        initial = commands
+                    out["same_commands"] = commands==initial
                 errors = []
                 for i,axis,before,after in trial.changed:
                     target = plant.truth[i][axis]
@@ -92,14 +97,14 @@ def run(panel,model):
                            band=sum(.12<=z<=.20 for z in out["rises"]))
                 results[name] = out
             print(seed,{r:v["score"] for r,v in results.items()},
-                  len(results["sense"]["errors_deg"]),flush=True)
+                  len(results["last"]["errors_deg"]),flush=True)
             rows.append(dict(seed=seed,skew=skew,roles=results))
-    (ROOT/f"{panel}.json").write_bytes((json.dumps(rows,indent=2,allow_nan=False)+"\n").encode())
+    (root/f"{panel}.json").write_bytes((json.dumps(rows,indent=2,allow_nan=False)+"\n").encode())
     return rows
 
 
-def report(rows):
-    for role in ROLES:
+def report(rows,roles=ROLES):
+    for role in roles:
         trials = [r["roles"][role] for r in rows]
         errors = np.asarray([e for r in trials for e in r["errors_deg"]])
         print(role,*[sum(r[k] for r in trials) for k in ("score","early","band")],

@@ -10,8 +10,9 @@ from .control_score import build
 
 RANGE_ROLES = {"range":"compete","range_frozen":"frozen","range_cold":"cold"}
 PAN_ROLES = {"pan":"compete","pan_frozen":"frozen","pan_cold":"cold"}
-FEEDBACK_ROLES = {"sense":"compete","sense_last":"compete",
-                  "sense_frozen":"frozen","sense_cold":"cold"}
+LAST_ROLES = {"pan":"sense_last","pan_cold":"sense_last_cold","pan_frozen":"sense_last_frozen"}
+FEEDBACK_ROLES = {"sense":"compete","sense_frozen":"frozen","sense_cold":"cold",
+                  **{alias:PAN_ROLES[role] for role,alias in LAST_ROLES.items()}}
 PAN_ROLES.update(FEEDBACK_ROLES)
 RANGE_ROLES.update(PAN_ROLES)
 
@@ -59,7 +60,7 @@ class Encounter:
             self.goal.height = self.goal.direction = False
         if roll and self.goal:
             p.arm = Mounted(p.arm,roll)
-        if role in ("compete","carry","rotated") or self.role=="sense_cold":
+        if role in ("compete","carry","rotated") or (role=="cold" and self.role in FEEDBACK_ROLES):
             self.learner = Competitive(p,memory,broken=role=="rotated")
         elif role in ("issued","broken"):
             self.learner = Issued(p,broken=role=="broken")
