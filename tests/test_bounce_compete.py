@@ -58,3 +58,38 @@ def test_discontinuity_cannot_supply_credit():
     prior.gram[0,0,0] = np.nan
     with pytest.raises(ValueError):
         make(prior)
+
+
+def test_exclude_corrupt_axis_from_fit_and_competition_but_keep_clean_pairs():
+    def replay(spike):
+        m = make()
+        ref = np.zeros(5)
+        for i in range(4):
+            q = ref.copy()
+            flags = np.ones(5,dtype=bool)
+            if i==1:
+                q[2] += spike
+                flags[2] = False
+            m.observe(i*2,q,ref,valid=flags)
+            ref += .001
+            m.acknowledge(ref)
+        # The current endpoint can use the first exchange, but neither
+        # the spike nor the velocity computed from that spike.
+        assert m.pairs[:,2].tolist()==[False,False,True]
+        assert m.model.n==25
+        return m.export()
+    a,b = replay(.09),replay(-.12)
+    for x in ("gram","rhs","evidence","count"):
+        np.testing.assert_array_equal(getattr(a,x),getattr(b,x))
+
+
+def test_no_motor_evidence_from_a_wholly_unmeasured_interval():
+    m = make()
+    q = np.zeros(5)
+    m.observe(0,q,q)
+    m.acknowledge(q)
+    m.observe(2,q,q,valid=np.zeros(5,dtype=bool))
+    assert m.model.n==0 and not m.count.any()
+    m.acknowledge(q)
+    with pytest.raises(ValueError,match="Discontinuous"):
+        m.observe(4,q,q+.01)

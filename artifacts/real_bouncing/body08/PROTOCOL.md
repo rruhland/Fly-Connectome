@@ -29,3 +29,15 @@ Require improved corrected-sample position error and additional flights
 versus PAN across the sensor fault panels after removing the best gain
 to offer a separate attended mode. Distinguish learning effects from
 simple rejection of one-frame spikes. No automatic controller change.
+
+## Development amendment before held runs
+
+Clearing the whole inverse history on any bad axis lost valid evidence
+on four other axes. The first version scored 22 vs 15 PAN on two
+development releases. The revision excludes only contaminated endpoints
+from regression and the competitive comparison. Exclude the following
+velocity on that axis too. Retain long intervals with clean endpoints
+even if an intermediate reading was bad. The revision scored 20 vs 15
+and keeps the original command chronology. Use it on held runs.
+The cold comparison uses the same acknowledged competitive updates as
+the table start, replacing only its initial inverse.

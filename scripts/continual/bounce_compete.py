@@ -55,7 +55,7 @@ class Competitive(Issued):
             return self.prior[i].copy()
         return (1-w)*self.prior[i]+w*self.original(h)
 
-    def observe(self,tick,q,reference):
+    def observe(self,tick,q,reference,*,valid=None):
         n = len(self.history)
         if n:
             # Snapshot small projected systems before Issued fits this row.
@@ -64,7 +64,7 @@ class Competitive(Issued):
             gram = p @ self.model.gram[h] @ p.transpose(0,2,1)
             rhs = p @ self.model.rhs[h,:,None]
             coef = np.linalg.solve(gram,rhs)[:,:,0]
-        super().observe(tick,q,reference)
+        super().observe(tick,q,reference,valid=valid)
         if not n:
             return
         rows = np.stack(list(reversed(self.history)))
@@ -75,7 +75,8 @@ class Competitive(Issued):
                             rows[:,1:5]),axis=1)
         labels = np.roll(rows[:,5],1,axis=1) if self.broken else rows[:,5]
         def error(c):
-            return abs(np.einsum("hi,hij->hj",c,x)-labels).sum(axis=1)
+            residual = np.einsum("hi,hij->hj",c,x)-labels
+            return np.where(self.pairs,abs(residual),0.).sum(axis=1)
         old, new = error(self.prior[:n]), error(coef)
         self.evidence[:n] += (old-new)/(.01+old+new)
-        self.count[:n] += 1
+        self.count[:n] += self.pairs.any(axis=1)

@@ -3,7 +3,8 @@ import numpy as np
 
 from scripts.continual.bounce_range import Range
 from scripts.continual.bounce_pan import Pan
-from .encounter import Encounter, RANGE_ROLES, PAN_ROLES
+from scripts.continual.bounce_feedback import Feedback
+from .encounter import Encounter, RANGE_ROLES, PAN_ROLES, FEEDBACK_ROLES
 from .feed import Frames
 
 
@@ -30,6 +31,7 @@ class Attempt:
         self.center = center
         self.depth = None
         self.pan = None
+        self.feedback = Feedback(previous_only=role=="sense_last") if role in FEEDBACK_ROLES else None
         self.wrist_only = False
         self.stride = self.drop.learner.stride
         self.home = q
@@ -97,6 +99,9 @@ class Attempt:
         if self.ended:
             raise EndTrial("Timing discontinuity")
         sampled = self.session.last
+        measured = q
+        if self.feedback is not None:
+            q = self.feedback.observe(measured,reference)
         self.readout = sampled-.05
         for t,stereo,point in self.measure(sampled,q):
             stereo = stereo and not self.wrist_only
@@ -118,10 +123,13 @@ class Attempt:
                 raise EndTrial("Time limit")
             if not self.samples or sampled-self.samples[-1]["stamp"] > .2:
                 raise EndTrial("Camera feed ended")
-            self.drop.learner.observe(tick,q,reference)
+            if self.feedback is not None and self.drop.role!="sense_frozen":
+                self.drop.learner.observe(tick,measured,reference,valid=~self.feedback.mask)
+            else:
+                self.drop.learner.observe(tick,measured,reference)
             # This can finish the last acknowledged movement even if expiry
             # or a missed deadline prevents any following write.
-            self.last_feedback = dict(sampled=sampled,q=q.tolist(),ref=reference.tolist())
+            self.last_feedback = dict(sampled=sampled,q=measured.tolist(),ref=reference.tolist())
         elif sampled-self.start > 10:
             raise EndTrial("No release observed")
 
@@ -144,6 +152,8 @@ class Attempt:
             self.active = self.session.last
 
     def choose(self,q,reference):
+        if self.feedback is not None:
+            q = self.feedback.last.copy()
         if self.active is None:
             if self.drop.reads < 2:
                 # Advance the two empty startup slots on real, held exchanges.

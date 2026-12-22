@@ -64,7 +64,7 @@ def register(world,arm):
     return rig
 
 
-def play(world,model,rig,seed,role,skew, *, audit=None, factory=Attempt):
+def play(world,model,rig,seed,role,skew, *, audit=None, factory=Attempt, disturbance=None):
     world.reset(seed)
     views = deepcopy(rig)
     f,cart,settings = fake()
@@ -92,14 +92,18 @@ def play(world,model,rig,seed,role,skew, *, audit=None, factory=Attempt):
                 def available(camera):
                     return [r for r in camera.rows if r["stamp"] <= now[0]-1/60+1.e-9]
                 data = dict(table=available(left),arm=available(right))
-                f.bus.values["Present_Position"] = cart.raw_from_q(world.arena.joints.tolist())
+                reading = world.arena.joints.copy()
+                if disturbance is not None:
+                    reading = disturbance.sensor(t,reading)
+                f.bus.values["Present_Position"] = cart.raw_from_q(reading.tolist())
                 row = trial.cycle(data,now[0]+1/30)
                 target = np.array(row["issued"][:5])
                 if t < 0 and not np.allclose(home[:5],target):
                     raise RuntimeError("False release during stationary prefix")
             if t < 0:
                 continue
-            action = drive.advance(target,settings.speed_raw,settings.acceleration)
+            applied = target if disturbance is None else disturbance.drive(t,target,home[:5],drive.q)
+            action = drive.advance(applied,settings.speed_raw,settings.acceleration)
             if world.step(np.r_[action,0.]):
                 reason = world.reason
                 break
