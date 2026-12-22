@@ -84,9 +84,9 @@ def grade(world, study, arm, rigs, seed):
                     for k,v in errors.items()})
 
 
-def play(world, model, seed, arm, rig, role):
+def play(world, model, seed, arm, rig, role, make=build):
     world.reset(seed)
-    policy, goal = build(model, encoder(world), role if role != "hold" else "frozen")
+    policy, goal = make(model, encoder(world), role if role != "hold" else "frozen")
     eyes = Eyes()
     queue, clock, previous = {}, Clock(), None
     counts = dict(both=0, table=0, wrist=0, missing=0)

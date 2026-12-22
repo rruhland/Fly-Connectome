@@ -41,6 +41,7 @@ bounced the physical ball here. Control of a different arm is unverified.
 | [Vision 07](vision07/README.md) | White wrist agreement rose from 4 to 98 of 98 usable simulated sightings. Empty table errors fell from 10 to 0 of 128. | Use the new Auto candidate and check a physical fall. |
 | [Control 05](control05/README.md) | Learning the moved cameras won 8/8 in simulation. Goal's motor updates lost to freezing overall. | Try the camera fit in shadow and separate motor updates. |
 | [Body 06](body06/README.md) | Multi-pose shape fitting recovered four simulated grip directions within 4.86°. | Test the inferred rotation in closed loop. |
+| [Control 06](control06/README.md) | Inferred grip gave 121 vs 21 uncorrected simulated rises, 100 assuming level, 89 with motor updates. | Retain separate geometry and motor comparisons. |
 
 Each study has a protocol, results, limitations and reproduction command.
 The panels overlap. Do not sum their wins or treat repeated simulations as
