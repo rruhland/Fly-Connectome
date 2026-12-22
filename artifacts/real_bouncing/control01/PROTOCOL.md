@@ -32,3 +32,10 @@ This tests the motor and goal update under known stereo geometry. It cannot
 establish that the cameras are registered in real life, or that a real
 actuator can deliver a simulated action. Counts use TT1060's native scoring.
 They do not include the historical independent collision audit.
+
+## Decision after development, before verification
+
+Keep the combined goal as primary (60 vs 44, mean height error 21 vs 36 mm).
+Also carry direction alone as a further control (65 and 31 mm) to quantify
+the cost of regulating height. Height alone scored 43. Keep coefficients
+and seeds fixed. Do not select a replacement from the verification scores.
