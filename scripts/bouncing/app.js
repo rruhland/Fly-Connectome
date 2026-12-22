@@ -34,6 +34,7 @@ const feeds = ["Tabletop view","Arm view"].map((name, i) => {
     stamp = frame.stamp;
     ctx.drawImage(image,0,0);
     el(".rate").textContent = frame.fps.toFixed(1) + " fps";
+    el(".rate").title = frame.vision?.detector || frame.mode;
     const ball = frame.ball;
     const v = frame.vision;
     let info = v?.arc ? "Learning contact level" : "Waiting for flight";

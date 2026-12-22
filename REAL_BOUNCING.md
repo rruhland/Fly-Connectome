@@ -10,21 +10,20 @@ operator chooses each measurement. It never resumes on reconnect.
 
 ### Monitor port
 
-The default is 8788. If an older server is still running, stop its camera
-streams in the browser. To use the [updated monitor on 8789](http://127.0.0.1:8789/)
-without interrupting that process, run these commands from the project root.
+The default is [8790](http://127.0.0.1:8790/). If an older server is still
+running on 8788 or 8789, stop its camera streams in the browser. To use
+the updated monitor run these commands from the project root.
 Use the same PowerShell session or set the same variable for the identification
 and comparison commands below. Only one monitor should be capturing at a time.
 
 ```powershell
-$env:BOUNCE_MONITOR_PORT = "8789"
+$env:BOUNCE_MONITOR_PORT = "8790"
 .\Start-Bouncing.ps1
 ```
 
 ### Camera-only drop
 
-Open the running monitor ([default](http://127.0.0.1:8788/) or
-[alternate](http://127.0.0.1:8789/)) and leave the motors disconnected.
+Open the [running monitor](http://127.0.0.1:8790/) and leave the motors disconnected.
 Keep the cameras still. With **Auto** and normal exposure, check that green
 markers follow the same ball. Drop it vertically onto a level, supported
 paddle visible to both cameras. Use **Save 10 s of tracks** promptly after
@@ -42,10 +41,11 @@ reversals within 60 ms, and compares estimated heights within 30 ms after
 correcting for acquisition skew. A missing estimate produces null. Matched
 reversals do not establish contact with the paddle.
 
-Auto now includes [oblique and shaded ball detection](artifacts/real_bouncing/vision07/README.md).
-Newly launched monitors tag Auto tracks with `vision07`. To compare both
+Auto includes [oblique and shaded ball detection](artifacts/real_bouncing/vision07/README.md)
+and [bright region recovery](artifacts/real_bouncing/vision08/README.md).
+Newly launched monitors tag Auto tracks with `vision08`. To compare both
 detectors on 120 JPEG previews per camera while the monitor is running,
-use `python -m scripts.bouncing.compare_live`. Leave Auto and normal exposure
+use `python -m scripts.bouncing.compare_live --rescue`. Leave Auto and normal exposure
 selected during the check. It saves no images and requests no motor access.
 
 ### Learn the views from joint feedback
@@ -168,7 +168,7 @@ not as measured servo latency or a correction to strike timing.
 
 ## Live CL694 shadow
 
-Run `./Start-Bouncing.ps1` in PowerShell or open [Ball monitor](http://127.0.0.1:8788/).
+Run `./Start-Bouncing.ps1` in PowerShell or open [Ball monitor](http://127.0.0.1:8790/).
 The launcher reuses the running local server. To rebuild the Windows environment,
 install `python -m pip install -e ".[real-bouncing,table-tennis,test,data]"`.
 
