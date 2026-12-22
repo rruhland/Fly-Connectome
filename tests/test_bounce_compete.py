@@ -125,3 +125,24 @@ def test_evidence_tracks_real_acknowledgements_on_the_original_exchange():
         learner.acknowledge(q)
     # Initial states had predecessor context hold, hold, move.
     np.testing.assert_array_equal(learner.selector.count,[[2,2,1,0],[1,0,0,0]])
+
+
+def test_replay_report_splits_evidence_without_changing_commands():
+    from scripts.bouncing.motor_report import Report
+    learner = make()
+    report = Report()
+    trial = SimpleNamespace(drop=SimpleNamespace(learner=learner))
+    q = np.zeros(5)
+    for i in range(6):
+        learner.observe(i*2,q,q)
+        scores = learner.weights().copy()
+        report(trial)
+        np.testing.assert_array_equal(scores,learner.weights())
+        if i%2:
+            q = q+.003
+        learner.acknowledge(q)
+    np.testing.assert_allclose(report.groups.evidence.sum(axis=0),learner.evidence)
+    np.testing.assert_array_equal(report.groups.count.sum(axis=0),learner.count)
+    data = report.summary()
+    assert data["33-233ms"]["after_motion"]["n"]>0
+    assert data["267-400ms"]["after_hold"]["advantage"] is None

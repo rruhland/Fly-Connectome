@@ -204,7 +204,7 @@ class Replay(Attempt):
             yield r["stamp"],r["stereo"],saved
 
 
-def replay(model,path):
+def replay(model,path,*,audit=None):
     data = json.loads(Path(path).read_text(encoding="utf8"))
     trial = Replay(model,data)
     previous = None
@@ -221,6 +221,8 @@ def replay(model,path):
         trial.session.last = t
         q,ref = np.array(r["q"][:5]),np.array(r["ref"][:5])
         trial.observe(2*i,q,ref)
+        if audit is not None:
+            audit(trial)
         requested = trial.choose(q,ref)
         if not np.allclose(requested,r["request"],atol=1.e-8,rtol=0.):
             raise ValueError(f"Proposal mismatch at exchange {i}")
@@ -243,6 +245,8 @@ def replay(model,path):
             raise ValueError("Discontinuous final feedback")
         trial.session.last = t
         trial.observe(2*len(data["exchanges"]),q,ref)
+        if audit is not None:
+            audit(trial)
         if trial.last_feedback is None or trial.last_feedback["sampled"]!=t:
             raise ValueError("Final feedback without an active encounter")
         times.add(t)

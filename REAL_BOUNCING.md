@@ -91,6 +91,11 @@ An attended session starts with `& $python -m scripts.bouncing.practice --attend
    A final encoder reading may complete an earlier movement. Replay checks
    that reading separately from acknowledged commands.
    No saved log can trigger physical playback.
+   For an online DROP, RANGE or PAN log, use
+   `& $python -m scripts.bouncing.motor_report <file>` to verify the log
+   and compare the updated inverse's command prediction with table memory
+   [after movement and after holding](artifacts/real_bouncing/control15/README.md).
+   Better prediction alone does not establish more bounces.
 
 After hold, practice prints [optical estimates](artifacts/real_bouncing/vision09/README.md).
 Version 2 replay also computes them. Each candidate lists the time from
