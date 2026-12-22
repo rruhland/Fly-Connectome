@@ -45,6 +45,7 @@ bounced the physical ball here. Control of a different arm is unverified.
 | [Vision 08](vision08/README.md) | Wrist recovery near a stationary ball went from 0 to 117/120 JPEG previews. Empty simulator scenes stayed at 0/254 detections. | Enable bright-region recovery. Check real moving tracks. |
 | [Control 07](control07/README.md) | Sandbox demo transport with a simulated drive scored 29 frozen, 31 acknowledged, 36 cold, 27 passive. Faster frozen scored 103. | Separate speed from acceleration in simulation. |
 | [Control 08](control08/README.md) | Higher simulated speed alone gave 30 vs 30. Changing acceleration gave 101, losing two loaded drops. Acknowledged motor updates gave 73. | Measure the response to short reversals. |
+| [Body 07](body07/README.md) | Reversal response matched on 12/16 simulated probes and abstained on four intermediate cases. | Show the fit and ambiguity in the attended report. |
 
 Each study has a protocol, results, limitations and reproduction command.
 The panels overlap. Do not sum their wins or treat repeated simulations as

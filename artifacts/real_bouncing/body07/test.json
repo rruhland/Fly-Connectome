@@ -1,0 +1,386 @@
+[
+  {
+    "panel": "load",
+    "axis": "wrist_flex",
+    "speed": 10,
+    "acceleration": 5,
+    "expected": "gradual",
+    "result": {
+      "status": "gradual",
+      "train_pairs": 49,
+      "test_pairs": 22,
+      "span_deg": 3.868,
+      "early_mae_deg": {
+        "gradual": 0.0436,
+        "responsive": 0.8347
+      },
+      "test_mae_deg": {
+        "gradual": 0.0361,
+        "responsive": 1.3134,
+        "frozen": 0.0361,
+        "online": 0.0361,
+        "stationary": 1.023
+      }
+    }
+  },
+  {
+    "panel": "load",
+    "axis": "wrist_flex",
+    "speed": 10,
+    "acceleration": 100,
+    "expected": "responsive",
+    "result": {
+      "status": "responsive",
+      "train_pairs": 49,
+      "test_pairs": 22,
+      "span_deg": 4.132,
+      "early_mae_deg": {
+        "gradual": 1.2784,
+        "responsive": 0.0861
+      },
+      "test_mae_deg": {
+        "gradual": 1.7558,
+        "responsive": 0.0721,
+        "frozen": 0.0721,
+        "online": 0.0721,
+        "stationary": 1.0629
+      }
+    }
+  },
+  {
+    "panel": "load",
+    "axis": "wrist_flex",
+    "speed": 35,
+    "acceleration": 8,
+    "expected": "gradual",
+    "result": {
+      "status": "unresolved",
+      "train_pairs": 49,
+      "test_pairs": 22,
+      "span_deg": 4.22,
+      "early_mae_deg": {
+        "gradual": 0.7834,
+        "responsive": 0.3004
+      },
+      "test_mae_deg": {
+        "gradual": 1.2713,
+        "responsive": 0.2439,
+        "frozen": 0.2439,
+        "online": 0.2439,
+        "stationary": 1.1229
+      }
+    }
+  },
+  {
+    "panel": "load",
+    "axis": "wrist_flex",
+    "speed": 35,
+    "acceleration": 75,
+    "expected": "responsive",
+    "result": {
+      "status": "responsive",
+      "train_pairs": 49,
+      "test_pairs": 22,
+      "span_deg": 4.308,
+      "early_mae_deg": {
+        "gradual": 1.3456,
+        "responsive": 0.0446
+      },
+      "test_mae_deg": {
+        "gradual": 1.8158,
+        "responsive": 0.0433,
+        "frozen": 0.0433,
+        "online": 0.0433,
+        "stationary": 1.0989
+      }
+    }
+  },
+  {
+    "panel": "load",
+    "axis": "elbow_flex",
+    "speed": 10,
+    "acceleration": 5,
+    "expected": "gradual",
+    "result": {
+      "status": "gradual",
+      "train_pairs": 49,
+      "test_pairs": 22,
+      "span_deg": 3.956,
+      "early_mae_deg": {
+        "gradual": 0.0401,
+        "responsive": 0.8469
+      },
+      "test_mae_deg": {
+        "gradual": 0.0491,
+        "responsive": 1.3214,
+        "frozen": 0.0491,
+        "online": 0.0491,
+        "stationary": 1.023
+      }
+    }
+  },
+  {
+    "panel": "load",
+    "axis": "elbow_flex",
+    "speed": 10,
+    "acceleration": 100,
+    "expected": "responsive",
+    "result": {
+      "status": "responsive",
+      "train_pairs": 49,
+      "test_pairs": 22,
+      "span_deg": 4.132,
+      "early_mae_deg": {
+        "gradual": 1.2802,
+        "responsive": 0.0867
+      },
+      "test_mae_deg": {
+        "gradual": 1.7558,
+        "responsive": 0.0721,
+        "frozen": 0.0721,
+        "online": 0.0721,
+        "stationary": 1.0629
+      }
+    }
+  },
+  {
+    "panel": "load",
+    "axis": "elbow_flex",
+    "speed": 35,
+    "acceleration": 8,
+    "expected": "gradual",
+    "result": {
+      "status": "unresolved",
+      "train_pairs": 49,
+      "test_pairs": 22,
+      "span_deg": 4.22,
+      "early_mae_deg": {
+        "gradual": 0.7852,
+        "responsive": 0.3111
+      },
+      "test_mae_deg": {
+        "gradual": 1.2594,
+        "responsive": 0.2363,
+        "frozen": 0.2363,
+        "online": 0.2363,
+        "stationary": 1.1109
+      }
+    }
+  },
+  {
+    "panel": "load",
+    "axis": "elbow_flex",
+    "speed": 35,
+    "acceleration": 75,
+    "expected": "responsive",
+    "result": {
+      "status": "responsive",
+      "train_pairs": 49,
+      "test_pairs": 22,
+      "span_deg": 4.308,
+      "early_mae_deg": {
+        "gradual": 1.3456,
+        "responsive": 0.0446
+      },
+      "test_mae_deg": {
+        "gradual": 1.8158,
+        "responsive": 0.0433,
+        "frozen": 0.0433,
+        "online": 0.0433,
+        "stationary": 1.0989
+      }
+    }
+  },
+  {
+    "panel": "lag",
+    "axis": "wrist_flex",
+    "speed": 10,
+    "acceleration": 5,
+    "expected": "gradual",
+    "result": {
+      "status": "gradual",
+      "train_pairs": 49,
+      "test_pairs": 22,
+      "span_deg": 3.868,
+      "early_mae_deg": {
+        "gradual": 0.048,
+        "responsive": 0.8382
+      },
+      "test_mae_deg": {
+        "gradual": 0.0428,
+        "responsive": 1.3253,
+        "frozen": 0.0428,
+        "online": 0.0428,
+        "stationary": 1.035
+      }
+    }
+  },
+  {
+    "panel": "lag",
+    "axis": "wrist_flex",
+    "speed": 10,
+    "acceleration": 100,
+    "expected": "responsive",
+    "result": {
+      "status": "responsive",
+      "train_pairs": 49,
+      "test_pairs": 22,
+      "span_deg": 4.132,
+      "early_mae_deg": {
+        "gradual": 1.2784,
+        "responsive": 0.0861
+      },
+      "test_mae_deg": {
+        "gradual": 1.7558,
+        "responsive": 0.0721,
+        "frozen": 0.0721,
+        "online": 0.0721,
+        "stationary": 1.0629
+      }
+    }
+  },
+  {
+    "panel": "lag",
+    "axis": "wrist_flex",
+    "speed": 35,
+    "acceleration": 8,
+    "expected": "gradual",
+    "result": {
+      "status": "unresolved",
+      "train_pairs": 49,
+      "test_pairs": 22,
+      "span_deg": 4.22,
+      "early_mae_deg": {
+        "gradual": 0.7672,
+        "responsive": 0.304
+      },
+      "test_mae_deg": {
+        "gradual": 1.2554,
+        "responsive": 0.2483,
+        "frozen": 0.2483,
+        "online": 0.2483,
+        "stationary": 1.1229
+      }
+    }
+  },
+  {
+    "panel": "lag",
+    "axis": "wrist_flex",
+    "speed": 35,
+    "acceleration": 75,
+    "expected": "responsive",
+    "result": {
+      "status": "responsive",
+      "train_pairs": 49,
+      "test_pairs": 22,
+      "span_deg": 4.22,
+      "early_mae_deg": {
+        "gradual": 1.3115,
+        "responsive": 0.0449
+      },
+      "test_mae_deg": {
+        "gradual": 1.7838,
+        "responsive": 0.0441,
+        "frozen": 0.0441,
+        "online": 0.0441,
+        "stationary": 1.0909
+      }
+    }
+  },
+  {
+    "panel": "lag",
+    "axis": "elbow_flex",
+    "speed": 10,
+    "acceleration": 5,
+    "expected": "gradual",
+    "result": {
+      "status": "gradual",
+      "train_pairs": 49,
+      "test_pairs": 22,
+      "span_deg": 3.868,
+      "early_mae_deg": {
+        "gradual": 0.0485,
+        "responsive": 0.849
+      },
+      "test_mae_deg": {
+        "gradual": 0.0531,
+        "responsive": 1.3253,
+        "frozen": 0.0531,
+        "online": 0.0531,
+        "stationary": 1.019
+      }
+    }
+  },
+  {
+    "panel": "lag",
+    "axis": "elbow_flex",
+    "speed": 10,
+    "acceleration": 100,
+    "expected": "responsive",
+    "result": {
+      "status": "responsive",
+      "train_pairs": 49,
+      "test_pairs": 22,
+      "span_deg": 4.132,
+      "early_mae_deg": {
+        "gradual": 1.2784,
+        "responsive": 0.0861
+      },
+      "test_mae_deg": {
+        "gradual": 1.7558,
+        "responsive": 0.0721,
+        "frozen": 0.0721,
+        "online": 0.0721,
+        "stationary": 1.0629
+      }
+    }
+  },
+  {
+    "panel": "lag",
+    "axis": "elbow_flex",
+    "speed": 35,
+    "acceleration": 8,
+    "expected": "gradual",
+    "result": {
+      "status": "unresolved",
+      "train_pairs": 49,
+      "test_pairs": 22,
+      "span_deg": 4.22,
+      "early_mae_deg": {
+        "gradual": 0.7672,
+        "responsive": 0.304
+      },
+      "test_mae_deg": {
+        "gradual": 1.2554,
+        "responsive": 0.2483,
+        "frozen": 0.2483,
+        "online": 0.2483,
+        "stationary": 1.1229
+      }
+    }
+  },
+  {
+    "panel": "lag",
+    "axis": "elbow_flex",
+    "speed": 35,
+    "acceleration": 75,
+    "expected": "responsive",
+    "result": {
+      "status": "responsive",
+      "train_pairs": 49,
+      "test_pairs": 22,
+      "span_deg": 4.22,
+      "early_mae_deg": {
+        "gradual": 1.3061,
+        "responsive": 0.0526
+      },
+      "test_mae_deg": {
+        "gradual": 1.7798,
+        "responsive": 0.0454,
+        "frozen": 0.0454,
+        "online": 0.0454,
+        "stationary": 1.0869
+      }
+    }
+  }
+]

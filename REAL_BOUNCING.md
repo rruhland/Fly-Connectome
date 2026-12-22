@@ -135,6 +135,17 @@ live motor checkpoint.
 
 ### Reading the wrist response
 
+Real logs include a `reversal` diagnostic. It compares measured motion
+with [two simulated response families](artifacts/real_bouncing/body07/README.md)
+using the confirmed targets. The first part of a probe selects a candidate.
+Check `test_mae_deg` on the remaining exchanges. A `gradual` or `responsive`
+label describes which short movement resembles the measurements.
+`unresolved` indicates insufficient motion or a poor or ambiguous fit.
+`incomplete` and `discontinuity` indicate missing evidence. The estimate
+cannot determine a servo register value or establish readiness for a strike.
+The [profile experiment](artifacts/real_bouncing/control08/README.md)
+changed simulated settings only. This tool keeps the physical settings unchanged.
+
 The `response` section scores next-sample movement of the selected axis.
 It uses verified target increments and measured angles. A late exchange,
 timing gap or discontinuous reference discards the previous sequence.
