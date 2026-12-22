@@ -112,3 +112,38 @@ def test_replay_reconstructs_aligned_marks(monkeypatch,tmp_path):
     path.write_text(json.dumps(record))
     with pytest.raises(ValueError,match="reconstruction"):
         practice.replay(model,path)
+
+
+def test_final_feedback_can_finish_a_command_but_never_issue_one(monkeypatch,tmp_path):
+    events = []
+    class History:
+        def __init__(self,model,data):
+            self.session = SimpleNamespace(last=None)
+            self.drop = SimpleNamespace(role="compete",player=SimpleNamespace(model=model))
+            self.stride = np.ones(5)
+            self.active = self.fixed_onset = None
+            self.verified_marks = 0
+            self.frames_by_read,self.samples = {},[]
+        def observe(self,tick,q,reference):
+            self.last_feedback = dict(sampled=self.session.last)
+            self.drop.player.model.n += 1
+            events.append("observe")
+        def choose(self,q,ref):
+            events.append("choose")
+            return np.zeros(5)
+        def acknowledge(self,issued):
+            events.append("ack")
+    monkeypatch.setattr(practice,"Replay",History)
+    row = dict(start=0.,sampled=.001,before_write=.002,ack=.003,late=False,q=[0]*6,
+               ref=[0]*6,issued=[0]*6,request=[0]*5)
+    data = dict(summary=dict(demo=True,updates=2),exchanges=[row],samples=[],
+                terminal_feedback=dict(sampled=.034,q=[0]*5,ref=[0]*5))
+    path = tmp_path/"final.json"
+    path.write_text(json.dumps(data))
+    stats = practice.replay(SimpleNamespace(n=0),path)
+    assert stats["verified"] == 1 and stats["updates"] == 2 and stats["terminal_feedback"]
+    assert events==["observe","choose","ack","observe"]
+    data["terminal_feedback"]["ref"][1]=.01
+    path.write_text(json.dumps(data))
+    with pytest.raises(ValueError,match="final feedback"):
+        practice.replay(SimpleNamespace(n=0),path)

@@ -61,6 +61,8 @@ An attended session starts with `& $python -m scripts.bouncing.practice --attend
    as `fixed_lead_ms`. Positive values indicate earlier recognition. Null
    means no comparison. It does not change the active trigger. Uncommitted
    captures belong to a final exchange without a recorded command.
+   A final encoder reading may complete an earlier movement. Replay checks
+   that reading separately from acknowledged commands.
    No saved log can trigger physical playback.
 
 ### Monitor port

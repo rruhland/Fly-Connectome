@@ -84,7 +84,11 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
             np.ptp([r["issued"][:5] for r in log],axis=0)).round(2).tolist()
     lenses = [{k:np.asarray(v).tolist() for k,v in asdict(lens).items()}
               for lens in (trial.views.fit.fixed,trial.views.fit.wrist)]
+    terminal = trial.last_feedback
+    if terminal and log and terminal["sampled"] == log[-1]["sampled"]:
+        terminal = None
     record = dict(version=2,summary=stats,start=trial.start,active=trial.active,
+                  terminal_feedback=terminal,
                   lenses=lenses,marks=trial.marks,
                   acceleration_raw=session.settings.acceleration,
                   speed_deg_s=session.settings.speed_degrees,roll=trial.views.roll,
@@ -172,14 +176,33 @@ def replay(model,path):
             raise ValueError(f"Unexpected target rounding at exchange {i}")
         trial.acknowledge(issued)
         previous = r
-    if any(t <= previous["sampled"] for t in trial.frames_by_read.keys()
-           - {r["sampled"] for r in data["exchanges"]}):
+    terminal = data.get("terminal_feedback")
+    times = {r["sampled"] for r in data["exchanges"]}
+    last_command_samples = len(trial.samples)
+    if terminal:
+        t = terminal["sampled"]
+        ref = np.asarray(terminal["ref"])
+        q = np.asarray(terminal["q"])
+        if (previous["late"] or not .016<=t-previous["sampled"]<=.055
+                or q.shape!=(5,) or ref.shape!=(5,) or not np.isfinite([q,ref]).all()
+                or not np.allclose(previous["issued"][:5],ref,atol=1.e-8,rtol=0)):
+            raise ValueError("Discontinuous final feedback")
+        trial.session.last = t
+        trial.observe(2*len(data["exchanges"]),q,ref)
+        if trial.last_feedback is None or trial.last_feedback["sampled"]!=t:
+            raise ValueError("Final feedback without an active encounter")
+        times.add(t)
+    if any(t <= trial.session.last for t in trial.frames_by_read.keys()-times):
         raise ValueError("Capture lacks an associated exchange")
+    if ("terminal_feedback" in data and trial.drop.role in ("compete","issued")
+            and trial.drop.player.model.n!=data["summary"]["updates"]):
+        raise ValueError("Motor update count mismatch")
     lead = (None if trial.active is None or trial.fixed_onset is None else
             round(1000*(trial.active-trial.fixed_onset),2))
     return dict(demo=data["summary"]["demo"],verified=len(data["exchanges"]),
                 verified_marks=trial.verified_marks,fixed_lead_ms=lead,
-                uncommitted_captures=len(data["samples"])-len(trial.samples),
+                terminal_feedback=bool(terminal),
+                uncommitted_captures=len(data["samples"])-last_command_samples,
                 role=trial.drop.role,updates=trial.drop.player.model.n,active=trial.active)
 
 
@@ -201,7 +224,7 @@ def demo(model):
     print("Replay",replay(model,path))
 
 
-def one(model,follower,cart,settings,rig,feed,role):
+def one(model,follower,cart,settings,rig,feed,role,*,recorder=save):
     check(feed.read(),clock())
     session = Session(follower,cart,settings)
     trial = Attempt(session,rig,model,role,clock())
@@ -222,7 +245,7 @@ def one(model,follower,cart,settings,rig,feed,role):
         try:
             session.hold()
         finally:
-            save(trial,reason,demo=False)
+            recorder(trial,reason,demo=False)
 
 
 def operator(model,follower,cart,settings):

@@ -31,6 +31,7 @@ class Attempt:
         self.frames = Frames(start)
         self.samples = []
         self.marks = []
+        self.last_feedback = None
         self.active = None
         self.start = start
         self.prior = None
@@ -90,6 +91,9 @@ class Attempt:
             if not self.samples or sampled-self.samples[-1]["stamp"] > .2:
                 raise EndTrial("Camera feed ended")
             self.drop.learner.observe(tick,q,reference)
+            # This can finish the last acknowledged movement even if expiry
+            # or a missed deadline prevents any following write.
+            self.last_feedback = dict(sampled=sampled,q=q.tolist(),ref=reference.tolist())
         elif sampled-self.start > 10:
             raise EndTrial("No release observed")
 

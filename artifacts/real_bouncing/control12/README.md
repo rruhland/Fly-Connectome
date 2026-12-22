@@ -41,3 +41,22 @@ now include aligned numeric marks and both lenses. The demo on 474
 reconstructed 43 marks and verified 66 command exchanges. It measured
 the alternative trigger 100 ms earlier. Replay starts downstream of
 image segmentation and timing alignment. It has no motor access.
+
+## Wall-clock software check
+
+Run `python -m scripts.bouncing.bench_practice <demo-log>` with the path
+printed by `practice --demo`. This uses the Sandbox in-memory bus and a
+temporary log. It releases already aligned marks on a wall clock with
+18 ms delivery. The bus immediately follows its targets, so these images
+are independent of the new actions. Do not use this as a bounce score.
+
+One run on this machine measured 1.14 / 1.70 / 1.82 ms for median, p95
+and maximum time inside a cycle, excluding the camera worker, scheduling
+wait, serial I/O and real servo response. All 68 exchanges and 43 optical
+observations replayed. The output ended in a simulated hold after optical
+expiry. Timing can change the sample and exchange counts.
+
+This test revealed that the final read completed a previously issued
+movement despite no subsequent write. Saving only commands missed 110
+inverse updates on replay. New logs save terminal feedback separately.
+The corrected run reproduced all 3,905 updates without adding a command.
