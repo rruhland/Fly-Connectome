@@ -64,7 +64,7 @@ def register(world,arm):
     return rig
 
 
-def play(world,model,rig,seed,role,skew, *, audit=None):
+def play(world,model,rig,seed,role,skew, *, audit=None, factory=Attempt):
     world.reset(seed)
     views = deepcopy(rig)
     f,cart,settings = fake()
@@ -73,7 +73,7 @@ def play(world,model,rig,seed,role,skew, *, audit=None):
     now = [0.]
     session = Session(f,cart,settings,clock=lambda:now[0])
     drive = Profile(home[:5],model.bank.stride)
-    trial = Attempt(session,views,model,role,0.)
+    trial = factory(session,views,model,role,0.)
     left,right = Camera(),Camera()
     target = home[:5].copy()
     reason = "censored"
