@@ -52,6 +52,7 @@ bounced the physical ball here. Control of a different arm is unverified.
 | [Control 12](control12/README.md) | The fixed view reduced median recognition from 200 to 133 ms but lost 17 simulated rises. | Keep stereo onset and compare the alternative during replay only. |
 | [Vision 09](vision09/README.md) | Optical estimates matched 333/351 simulated rises with no extras. CL694 scored 91 vs 80 selective and 81 frozen. | Report candidates after hold. Compare with attended observations. |
 | [Control 13](control13/README.md) | On the same drops, table steering without extra cues scored 116 selective and 117 frozen. Added centering cost 32 frozen rises. | Replicate under fresh timing and check optical distortion near contact. |
+| [Vision 10](vision10/README.md) | Near-face depth correction gave 127 vs 89 plain selective rises. A fixed tolerance gave 138. Adaptive frozen scored 132. | Test fixed tolerance with matched motor controls. |
 
 Each study has a protocol, results, limitations and reproduction command.
 The panels overlap. Do not sum their wins or treat repeated simulations as
