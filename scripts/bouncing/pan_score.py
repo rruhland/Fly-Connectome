@@ -1,6 +1,6 @@
 """Vision 12. Render actual changes to the fixed lens during closed-loop play."""
 import argparse
-from contextlib import closing
+from contextlib import closing, contextmanager
 import json
 from pathlib import Path
 from unittest.mock import patch
@@ -19,6 +19,25 @@ ROLES = dict(stable="range",unaware="range",follow="pan",next="pan",
 TURN = 24
 
 
+@contextmanager
+def change_view(world,physics,degrees,*,role="follow"):
+    camera = world.arena.model.camera(physics.CAMERAS["left"][0])
+    original = camera.quat.copy()
+    start = Rotation.from_quat(np.roll(original,-1))
+    end = start*Rotation.from_euler("xy",degrees,degrees=True)
+    final = np.roll(end.as_quat(),1)
+    capture = bench.capture
+    def moved(scene,phase):
+        if role=="next" or (role!="stable" and scene.ticks>=TURN):
+            camera.quat[:] = final
+        return capture(scene,phase)
+    try:
+        with patch.object(bench,"capture",moved):
+            yield
+    finally:
+        camera.quat[:] = original
+
+
 def run(panel,model):
     from scripts.experimental import tt1060_bounce_world as physics
     from scripts.experimental.tt1061_wrist_bounce import WristWorld
@@ -28,25 +47,14 @@ def run(panel,model):
         bench.move_cameras(physics,world)
         policy,_ = bench.build(model,bench.encoder(world),"reset")
         rig = bench.register(world,policy.motor.__self__.player.arm)
-        camera = world.arena.model.camera(physics.CAMERAS["left"][0])
-        original = camera.quat.copy()
-        start = Rotation.from_quat(np.roll(original,-1))
-        capture = bench.capture
         for j in range(2 if panel=="dev" else 4):
             seed = first+j
             skew = (1,-1)[j%2]
             degrees = ((3,7),(-2,-6),(1,-9),(-3,8))[j]
-            end = start*Rotation.from_euler("xy",degrees,degrees=True)
-            final = np.roll(end.as_quat(),1)
             results = {}
             for role,controller in ROLES.items():
-                camera.quat[:] = original
-                def moved(scene,phase):
-                    if role=="next" or (role!="stable" and scene.ticks>=TURN):
-                        camera.quat[:] = final
-                    return capture(scene,phase)
                 trials = []
-                with patch.object(bench,"capture",moved):
+                with change_view(world,physics,degrees,role=role):
                     out = bench.play(world,model,rig,seed,controller,skew,audit=trials.append)
                 pan = trials[0].pan
                 events = world.record()["events"]

@@ -55,6 +55,7 @@ bounced the physical ball here. Control of a different arm is unverified.
 | [Vision 10](vision10/README.md) | Near-face depth correction gave 127 vs 89 plain selective rises. A fixed tolerance gave 138. Adaptive frozen scored 132. | Test fixed tolerance with matched motor controls. |
 | [Control 14](control14/README.md) | Fixed range correction scored 119 online, 141 frozen and 51 cold. CL694 scored 70. | Compare selectable modes in practice. Investigate displacement of prior wins. |
 | [Vision 11](vision11/README.md) | Dim indoor preview recovery produced 119 paired sightings vs zero. No false positives in 512 simulated empty images. | Use in Auto and test motion and new environments. |
+| [Vision 12](vision12/README.md) | After 12 simulated table camera turns PAN kept bouncing on all 12, with 134 rises vs 125 frozen and 56 cold. | Test slower changes, sensor faults and actual camera movement. |
 
 Each study has a protocol, results, limitations and reproduction command.
 The panels overlap. Do not sum their wins or treat repeated simulations as

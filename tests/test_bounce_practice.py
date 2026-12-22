@@ -77,6 +77,17 @@ def test_check_requires_current_monitor():
         practice.check(data,1.15)
 
 
+def test_visibility_distinguishes_frames_from_aligned_measurements():
+    def row(t,ball=True):
+        return dict(stamp=t,mode="auto",fast=False,ball=[1,2,3] if ball else None,blade=None)
+    report = practice.visibility(dict(table=[row(.01),row(.06),row(.11),row(.16)],
+                                      arm=[row(0),row(.05),row(.1),row(.15,False),row(.2)]))
+    assert report["views"]["arm"]["fps"]==20
+    assert report["views"]["arm"]["ball"]==4
+    assert report["views"]["table"]["blade"]==0
+    assert report["paired"]==2 and report["consecutive"]==1
+
+
 def test_replay_rejects_future_marks():
     trial = practice.Replay.__new__(practice.Replay)
     trial.start,trial.readout = 0.,1.

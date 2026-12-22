@@ -22,12 +22,17 @@ $env:PYTHONPATH = (Resolve-Path src).Path
 $python = "..\SO-101-Sandbox\.venv\Scripts\python.exe"
 .\.venv\Scripts\python -m scripts.bouncing.practice --demo
 .\.venv\Scripts\python -m scripts.bouncing.practice --demo-range
+.\.venv\Scripts\python -m scripts.bouncing.practice --demo-pan
 & $python -m scripts.bouncing.practice
 ```
 
 For the first physical test, check a camera-only fall and measure a wrist
 reversal as described below. In the monitor use **Auto** with normal
-exposure. Keep both cameras running. Disconnect LeLab's manual preview
+exposure. The camera check prints recent ball and blade detections,
+aligned pairs and consecutive pairs. High FPS alone cannot establish
+usable tracking. An old monitor reporting `vision08` lacks the
+[dim-scene recovery](artifacts/real_bouncing/vision11/README.md).
+Keep both cameras running. Disconnect LeLab's manual preview
 and unlink telemetry so the local Sandbox controller can own the bus.
 An attended session starts with `& $python -m scripts.bouncing.practice --attended`.
 
@@ -54,6 +59,12 @@ An attended session starts with `& $python -m scripts.bouncing.practice --attend
    Range corrections affect policy input. Post-hold review still uses
    the original triangulated points. Replay checks the corrections by
    rebuilding the controller inputs from the recorded marks.
+   **PAN** adds [table camera turn recovery](artifacts/real_bouncing/vision12/README.md)
+   using the blade center and measured joints. **PAN-FROZEN** and
+   **PAN-COLD** repeat the same visual adaptation with different
+   joint learning. The wrist camera must stay in its original mount.
+   PAN can reacquire a rotated table view on a later attempt from the
+   original survey. Translation, roll and zoom can require another survey.
 4. The controller waits up to 10 seconds for two descending paired
    observations. It can then drive five joints for up to six seconds
    at 35°/s, acceleration 100 raw, with targets within 8° of each
@@ -62,7 +73,7 @@ An attended session starts with `& $python -m scripts.bouncing.practice --attend
    expiry or failed exchange ends the attempt. No automatic restart.
 5. Keep supporting the arm before typing **RELEASE SUPPORTED** to release
    and leave. A dropped connection cannot guarantee a hold. For a new
-   camera position or mount, start a new survey. Numeric logs remain in
+   mount or a camera move outside PAN's scope, start a new survey. Numeric logs remain in
    `runs/practice`. Use `& $python -m scripts.bouncing.practice --replay <file>`
    for an offline check of requests and encoder rounding. Version 2 also
    saves the paired marks and fitted lenses locally. Replay reconstructs

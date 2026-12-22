@@ -25,7 +25,8 @@ from .sandbox_stream import Session
 
 clock = time.perf_counter
 ROLES = {"PASSIVE":"hold","DROP":"compete","FROZEN":"frozen","CL694":"reset",
-         "RANGE":"range","RANGE-FROZEN":"range_frozen","RANGE-COLD":"range_cold"}
+         "RANGE":"range","RANGE-FROZEN":"range_frozen","RANGE-COLD":"range_cold",
+         "PAN":"pan","PAN-FROZEN":"pan_frozen","PAN-COLD":"pan_cold"}
 
 
 def check(data, now):
@@ -35,6 +36,22 @@ def check(data, now):
             raise ValueError("Start both cameras in the monitor")
         if rows[-1]["mode"] != "auto" or rows[-1]["fast"]:
             raise ValueError("Select Auto with normal exposure")
+
+
+def visibility(data):
+    """Count actual support for the release and pan estimators, without arming."""
+    views = {}
+    for key in ("table","arm"):
+        rows = data[key]
+        seconds = rows[-1]["stamp"]-rows[0]["stamp"]
+        views[key] = dict(detector=rows[-1].get("detector"),frames=len(rows),
+                          fps=round((len(rows)-1)/seconds,1) if seconds>0 else None,
+                          ball=sum(r["ball"] is not None for r in rows),
+                          blade=sum(r["blade"] is not None for r in rows))
+    aligned = [all(p is not None for p in pair) for _,key,_,_,pair in
+               Frames(-np.inf).take(data,np.inf) if key==("auto",False)]
+    return dict(views=views,paired=sum(aligned),
+                consecutive=sum(a and b for a,b in zip(aligned,aligned[1:])))
 
 
 def survey(model,follower,cart,feed):
@@ -97,6 +114,8 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
                  updates=trial.drop.player.model.n, captures=len(trial.samples))
     if trial.depth is not None:
         stats["range_changes"] = trial.depth.changes
+    if trial.pan is not None:
+        stats["camera_turns"] = len(trial.pan.updates)
     if log and not demo:
         stats["cycle_ms_p50_p95"] = np.percentile(
             [1000*(r["ack"]-r["start"]) for r in log],[50,95]).round(2).tolist()
@@ -222,15 +241,17 @@ def replay(model,path):
         times.add(t)
     if any(t <= trial.session.last for t in trial.frames_by_read.keys()-times):
         raise ValueError("Capture lacks an associated exchange")
-    if ("terminal_feedback" in data and trial.drop.role in ("compete","issued","range")
+    if ("terminal_feedback" in data and trial.drop.role in ("compete","issued","range","pan")
             and trial.drop.player.model.n!=data["summary"]["updates"]):
         raise ValueError("Motor update count mismatch")
     lead = (None if trial.active is None or trial.fixed_onset is None else
             round(1000*(trial.active-trial.fixed_onset),2))
     optical = optical_report(data,trial.views.arm) if data.get("version")==2 else None
     depth = getattr(trial,"depth",None)
+    pan = getattr(trial,"pan",None)
     return dict(demo=data["summary"]["demo"],verified=len(data["exchanges"]),optical=optical,
                 range_changes=depth.changes if depth else None,
+                camera_turns=len(pan.updates) if pan else None,
                 verified_marks=trial.verified_marks,fixed_lead_ms=lead,
                 terminal_feedback=bool(terminal),
                 uncommitted_captures=len(data["samples"])-last_command_samples,
@@ -238,7 +259,8 @@ def replay(model,path):
 
 
 def demo(model,role="compete"):
-    from contextlib import closing
+    from contextlib import closing, nullcontext
+    from .pan_score import change_view
     from scripts.experimental import tt1060_bounce_world as physics
     from scripts.experimental.tt1061_wrist_bounce import WristWorld
     from .attempt_score import play, register
@@ -249,7 +271,8 @@ def demo(model,role="compete"):
         policy,_ = build(model,encoder(world),"reset")
         rig = register(world,policy.motor.__self__.player.arm)
         trials = []
-        result = play(world,model,rig,474,role,1,audit=trials.append)
+        with change_view(world,physics,(3,7)) if role=="pan" else nullcontext():
+            result = play(world,model,rig,473 if role=="pan" else 474,role,1,audit=trials.append)
         path = save(trials[0],result["end"],demo=True)
         print("Simulated rises",result["score"])
     print("Replay",replay(model,path))
@@ -299,6 +322,7 @@ def operator(model,follower,cart,settings):
             print("35 deg/s, acceleration",settings.acceleration,"raw. Each trial allows up to 8 degrees per joint.")
             print("PASSIVE holds. DROP uses adaptive Goal. FROZEN uses the acquired inverse. CL694 uses the original.")
             print("RANGE uses corrected stereo and online table steering. Compare RANGE-FROZEN or RANGE-COLD.")
+            print("PAN also tracks table camera turns. Compare PAN-FROZEN or PAN-COLD.")
             while True:
                 try:
                     choice = input("One trial, or RELEASE SUPPORTED to release torque > ").strip()
@@ -328,18 +352,21 @@ def main():
     mode.add_argument("--replay",type=Path,help="Check a local practice record without devices")
     mode.add_argument("--demo",action="store_true",help="Simulated cameras and test bus only")
     mode.add_argument("--demo-range",action="store_true",help="Simulate fixed range correction and table steering")
+    mode.add_argument("--demo-pan",action="store_true",help="Turn the simulated table camera mid-flight")
     args = parser.parse_args()
     model = CL694()
     if args.demo:
         return demo(model)
     if args.demo_range:
         return demo(model,"range")
+    if args.demo_pan:
+        return demo(model,"pan")
     if args.replay:
         print(replay(model,args.replay))
         return
     data = tracks()
     check(data,clock())
-    print("CL694 replay verified. Monitor frames",len(data["table"]),len(data["arm"]))
+    print("CL694 replay verified. Recent visibility",json.dumps(visibility(data),indent=2))
     if args.attended:
         attended(model,*profile(),operator=operator)
     else:
