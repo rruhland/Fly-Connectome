@@ -17,6 +17,13 @@ paddle visible to both cameras. Use **Save 10 s of tracks** promptly after
 the rebounds. This needs no ruler or telemetry. It saves host timestamps,
 ball and red-blade candidates and optical estimates locally, without images.
 The 0/5/10 cm procedure below is still available for the reference model.
+Run `python -m scripts.bouncing.track_score` in the project environment to
+replay the newest saved window. Pass a JSON path to select a different one.
+Each pair of error numbers gives the median and 90th percentile.
+The analysis measures next-position error before updating, pairs inferred
+reversals within 60 ms, and compares estimated heights within 30 ms after
+correcting for acquisition skew. A missing estimate produces null. Matched
+reversals do not establish contact with the paddle.
 
 ### First attended motion measurement
 

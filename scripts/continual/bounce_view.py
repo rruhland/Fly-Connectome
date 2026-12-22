@@ -40,6 +40,7 @@ class View:
     """
     def __init__(self):
         self.gravity = self.contact = None
+        self.last_hit = None
         self.contacts = 0
         self.mass = 0.
         self.trajectory = deque(maxlen=6)
@@ -107,6 +108,7 @@ class View:
         else:
             self.contact += .35*(observed-self.contact)
         self.contacts += 1
+        self.last_hit = hit
         self.on_contact(incoming, jump)
         return True
 
