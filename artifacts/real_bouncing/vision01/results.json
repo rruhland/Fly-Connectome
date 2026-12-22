@@ -1,0 +1,770 @@
+{
+  "cl692_second_encounter_full": {
+    "samples": 640,
+    "forecasts": 550,
+    "between": {
+      "n": 500,
+      "learned": 2.5731680019836167,
+      "velocity": 8.004289758805838
+    },
+    "crossing": {
+      "n": 50,
+      "learned": 81.75186208677438,
+      "velocity": 58.00117464242087
+    },
+    "contacts": 68,
+    "covered": 56,
+    "detected": 50,
+    "countdown_coverage": 0.8235294117647058,
+    "countdown_samples": 126,
+    "countdown_mae_ms": 3.5919098964289113,
+    "within_33ms": 1.0,
+    "passed": true,
+    "views": [
+      {
+        "samples": 72,
+        "forecasts": 60,
+        "between": {
+          "n": 56,
+          "learned": 1.842354999988993,
+          "velocity": 6.246708324092343
+        },
+        "crossing": {
+          "n": 4,
+          "learned": 78.98499296017194,
+          "velocity": 61.15877110746801
+        },
+        "contacts": 8,
+        "covered": 6,
+        "detected": 4,
+        "countdown_coverage": 0.75,
+        "countdown_samples": 12,
+        "countdown_mae_ms": 2.049694398032385,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 72,
+        "forecasts": 60,
+        "between": {
+          "n": 56,
+          "learned": 1.7850872485742804,
+          "velocity": 7.653352607346918
+        },
+        "crossing": {
+          "n": 4,
+          "learned": 98.76442509483316,
+          "velocity": 74.31412182035366
+        },
+        "contacts": 8,
+        "covered": 6,
+        "detected": 4,
+        "countdown_coverage": 0.75,
+        "countdown_samples": 12,
+        "countdown_mae_ms": 4.951189767679433,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 39,
+        "forecasts": 33,
+        "between": {
+          "n": 31,
+          "learned": 2.1986089550039356,
+          "velocity": 6.22781067752694
+        },
+        "crossing": {
+          "n": 2,
+          "learned": 105.69359346374469,
+          "velocity": 79.03172016728684
+        },
+        "contacts": 3,
+        "covered": 2,
+        "detected": 2,
+        "countdown_coverage": 0.6666666666666666,
+        "countdown_samples": 5,
+        "countdown_mae_ms": 1.5171038695808603,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 39,
+        "forecasts": 33,
+        "between": {
+          "n": 31,
+          "learned": 2.204033229358603,
+          "velocity": 7.544012809113133
+        },
+        "crossing": {
+          "n": 2,
+          "learned": 130.45468613922125,
+          "velocity": 100.15238761942449
+        },
+        "contacts": 3,
+        "covered": 2,
+        "detected": 2,
+        "countdown_coverage": 0.6666666666666666,
+        "countdown_samples": 5,
+        "countdown_mae_ms": 3.822596678368395,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 82,
+        "forecasts": 70,
+        "between": {
+          "n": 64,
+          "learned": 4.061574900877247,
+          "velocity": 8.845282287795012
+        },
+        "crossing": {
+          "n": 6,
+          "learned": 79.27864525201988,
+          "velocity": 55.62470697808684
+        },
+        "contacts": 9,
+        "covered": 7,
+        "detected": 6,
+        "countdown_coverage": 0.7777777777777778,
+        "countdown_samples": 15,
+        "countdown_mae_ms": 1.2970154723288774,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 82,
+        "forecasts": 70,
+        "between": {
+          "n": 64,
+          "learned": 5.719097039264598,
+          "velocity": 12.431957512033481
+        },
+        "crossing": {
+          "n": 6,
+          "learned": 100.77284275279243,
+          "velocity": 70.55493336275369
+        },
+        "contacts": 9,
+        "covered": 7,
+        "detected": 6,
+        "countdown_coverage": 0.7777777777777778,
+        "countdown_samples": 15,
+        "countdown_mae_ms": 5.27704559320689,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 127,
+        "forecasts": 112,
+        "between": {
+          "n": 99,
+          "learned": 1.635153677355016,
+          "velocity": 6.500713759857741
+        },
+        "crossing": {
+          "n": 13,
+          "learned": 61.744146959151664,
+          "velocity": 41.795508771864746
+        },
+        "contacts": 14,
+        "covered": 13,
+        "detected": 13,
+        "countdown_coverage": 0.9285714285714286,
+        "countdown_samples": 31,
+        "countdown_mae_ms": 2.3566834051271766,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 127,
+        "forecasts": 112,
+        "between": {
+          "n": 99,
+          "learned": 1.607294031614158,
+          "velocity": 7.994958886278163
+        },
+        "crossing": {
+          "n": 13,
+          "learned": 78.56277187807089,
+          "velocity": 53.7984222120807
+        },
+        "contacts": 14,
+        "covered": 13,
+        "detected": 13,
+        "countdown_coverage": 0.9285714285714286,
+        "countdown_samples": 31,
+        "countdown_mae_ms": 5.490433312250832,
+        "within_33ms": 1.0
+      }
+    ]
+  },
+  "cl692_second_encounter_missed": {
+    "samples": 552,
+    "forecasts": 458,
+    "between": {
+      "n": 410,
+      "learned": 2.4677245604219533,
+      "velocity": 10.512481819523039
+    },
+    "crossing": {
+      "n": 48,
+      "learned": 94.72411211781498,
+      "velocity": 66.19146613317314
+    },
+    "contacts": 68,
+    "covered": 56,
+    "detected": 50,
+    "countdown_coverage": 0.8235294117647058,
+    "countdown_samples": 116,
+    "countdown_mae_ms": 3.602839029920481,
+    "within_33ms": 1.0,
+    "passed": true,
+    "views": [
+      {
+        "samples": 62,
+        "forecasts": 50,
+        "between": {
+          "n": 46,
+          "learned": 1.9503621520956071,
+          "velocity": 8.952130442723291
+        },
+        "crossing": {
+          "n": 4,
+          "learned": 96.63878150564202,
+          "velocity": 74.36570818498987
+        },
+        "contacts": 8,
+        "covered": 6,
+        "detected": 4,
+        "countdown_coverage": 0.75,
+        "countdown_samples": 11,
+        "countdown_mae_ms": 2.3480343271969297,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 62,
+        "forecasts": 50,
+        "between": {
+          "n": 46,
+          "learned": 1.897749078336649,
+          "velocity": 10.992766203002416
+        },
+        "crossing": {
+          "n": 4,
+          "learned": 121.16597162352667,
+          "velocity": 91.00518264514473
+        },
+        "contacts": 8,
+        "covered": 6,
+        "detected": 4,
+        "countdown_coverage": 0.75,
+        "countdown_samples": 11,
+        "countdown_mae_ms": 5.3782371497968136,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 34,
+        "forecasts": 27,
+        "between": {
+          "n": 26,
+          "learned": 2.297980013281713,
+          "velocity": 8.050772163626968
+        },
+        "crossing": {
+          "n": 1,
+          "learned": 139.7649409445766,
+          "velocity": 102.00337675635014
+        },
+        "contacts": 3,
+        "covered": 2,
+        "detected": 1,
+        "countdown_coverage": 0.6666666666666666,
+        "countdown_samples": 5,
+        "countdown_mae_ms": 1.1901213675986178,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 34,
+        "forecasts": 27,
+        "between": {
+          "n": 26,
+          "learned": 2.3854371168982924,
+          "velocity": 9.718879144634917
+        },
+        "crossing": {
+          "n": 1,
+          "learned": 161.2192319237121,
+          "velocity": 122.07779035751773
+        },
+        "contacts": 3,
+        "covered": 2,
+        "detected": 1,
+        "countdown_coverage": 0.6666666666666666,
+        "countdown_samples": 5,
+        "countdown_mae_ms": 3.3477748945419217,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 71,
+        "forecasts": 58,
+        "between": {
+          "n": 52,
+          "learned": 3.506836681381194,
+          "velocity": 10.317576433474327
+        },
+        "crossing": {
+          "n": 6,
+          "learned": 103.85267996621785,
+          "velocity": 74.96591128812831
+        },
+        "contacts": 9,
+        "covered": 7,
+        "detected": 7,
+        "countdown_coverage": 0.7777777777777778,
+        "countdown_samples": 15,
+        "countdown_mae_ms": 1.3836905165466096,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 71,
+        "forecasts": 58,
+        "between": {
+          "n": 52,
+          "learned": 4.607636071103032,
+          "velocity": 13.934624432286492
+        },
+        "crossing": {
+          "n": 6,
+          "learned": 131.51071340303568,
+          "velocity": 94.28144363911828
+        },
+        "contacts": 9,
+        "covered": 7,
+        "detected": 7,
+        "countdown_coverage": 0.7777777777777778,
+        "countdown_samples": 15,
+        "countdown_mae_ms": 5.262217822703197,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 109,
+        "forecasts": 94,
+        "between": {
+          "n": 81,
+          "learned": 1.8650317193949002,
+          "velocity": 9.233361004595624
+        },
+        "crossing": {
+          "n": 13,
+          "learned": 66.476163224076,
+          "velocity": 42.530602360011784
+        },
+        "contacts": 14,
+        "covered": 13,
+        "detected": 13,
+        "countdown_coverage": 0.9285714285714286,
+        "countdown_samples": 27,
+        "countdown_mae_ms": 2.306032223399111,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 109,
+        "forecasts": 94,
+        "between": {
+          "n": 81,
+          "learned": 1.7279624122008665,
+          "velocity": 11.378082467832666
+        },
+        "crossing": {
+          "n": 13,
+          "learned": 84.47567031858817,
+          "velocity": 55.634129516482396
+        },
+        "contacts": 14,
+        "covered": 13,
+        "detected": 13,
+        "countdown_coverage": 0.9285714285714286,
+        "countdown_samples": 27,
+        "countdown_mae_ms": 5.4925690663932905,
+        "within_33ms": 1.0
+      }
+    ]
+  },
+  "cl694_encounter_repeat_full": {
+    "samples": 770,
+    "forecasts": 672,
+    "between": {
+      "n": 610,
+      "learned": 1.800518996722679,
+      "velocity": 7.07834220328981
+    },
+    "crossing": {
+      "n": 62,
+      "learned": 80.86032366216759,
+      "velocity": 56.36260238036648
+    },
+    "contacts": 80,
+    "covered": 70,
+    "detected": 62,
+    "countdown_coverage": 0.875,
+    "countdown_samples": 140,
+    "countdown_mae_ms": 2.6948881195650376,
+    "within_33ms": 1.0,
+    "passed": true,
+    "views": [
+      {
+        "samples": 68,
+        "forecasts": 57,
+        "between": {
+          "n": 52,
+          "learned": 1.9962384009267842,
+          "velocity": 6.20161529372668
+        },
+        "crossing": {
+          "n": 5,
+          "learned": 91.09164468383703,
+          "velocity": 66.81146339138574
+        },
+        "contacts": 8,
+        "covered": 6,
+        "detected": 5,
+        "countdown_coverage": 0.75,
+        "countdown_samples": 11,
+        "countdown_mae_ms": 1.5485665691078252,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 68,
+        "forecasts": 57,
+        "between": {
+          "n": 52,
+          "learned": 2.0388965275132986,
+          "velocity": 7.747281802902468
+        },
+        "crossing": {
+          "n": 5,
+          "learned": 114.28095730876996,
+          "velocity": 82.91848484689338
+        },
+        "contacts": 8,
+        "covered": 6,
+        "detected": 5,
+        "countdown_coverage": 0.75,
+        "countdown_samples": 11,
+        "countdown_mae_ms": 3.061898500134295,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 100,
+        "forecasts": 88,
+        "between": {
+          "n": 80,
+          "learned": 1.7484940260800463,
+          "velocity": 6.266622843557594
+        },
+        "crossing": {
+          "n": 8,
+          "learned": 73.57763144790825,
+          "velocity": 49.35700019627507
+        },
+        "contacts": 10,
+        "covered": 9,
+        "detected": 8,
+        "countdown_coverage": 0.9,
+        "countdown_samples": 16,
+        "countdown_mae_ms": 1.4126461629409768,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 100,
+        "forecasts": 88,
+        "between": {
+          "n": 80,
+          "learned": 1.8810030448038877,
+          "velocity": 7.713524021314848
+        },
+        "crossing": {
+          "n": 8,
+          "learned": 91.61817882182618,
+          "velocity": 60.780452748676296
+        },
+        "contacts": 10,
+        "covered": 9,
+        "detected": 8,
+        "countdown_coverage": 0.9,
+        "countdown_samples": 16,
+        "countdown_mae_ms": 6.385704555864569,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 74,
+        "forecasts": 63,
+        "between": {
+          "n": 58,
+          "learned": 1.7791181538038785,
+          "velocity": 6.339301202357678
+        },
+        "crossing": {
+          "n": 5,
+          "learned": 84.24536815589677,
+          "velocity": 59.944152298744754
+        },
+        "contacts": 8,
+        "covered": 7,
+        "detected": 5,
+        "countdown_coverage": 0.875,
+        "countdown_samples": 14,
+        "countdown_mae_ms": 1.1386554743056387,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 74,
+        "forecasts": 63,
+        "between": {
+          "n": 58,
+          "learned": 1.889165692238209,
+          "velocity": 7.906097785696117
+        },
+        "crossing": {
+          "n": 5,
+          "learned": 106.80195539491856,
+          "velocity": 75.20304010530285
+        },
+        "contacts": 8,
+        "covered": 7,
+        "detected": 5,
+        "countdown_coverage": 0.875,
+        "countdown_samples": 14,
+        "countdown_mae_ms": 4.124267256138102,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 143,
+        "forecasts": 128,
+        "between": {
+          "n": 115,
+          "learned": 1.6611128513979203,
+          "velocity": 6.389162539745005
+        },
+        "crossing": {
+          "n": 13,
+          "learned": 57.95981576724338,
+          "velocity": 40.01718198728248
+        },
+        "contacts": 14,
+        "covered": 13,
+        "detected": 13,
+        "countdown_coverage": 0.9285714285714286,
+        "countdown_samples": 29,
+        "countdown_mae_ms": 2.043272425786008,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 143,
+        "forecasts": 128,
+        "between": {
+          "n": 115,
+          "learned": 1.689924913652462,
+          "velocity": 7.93954358621285
+        },
+        "crossing": {
+          "n": 13,
+          "learned": 73.55356555424918,
+          "velocity": 51.44405038283113
+        },
+        "contacts": 14,
+        "covered": 13,
+        "detected": 13,
+        "countdown_coverage": 0.9285714285714286,
+        "countdown_samples": 29,
+        "countdown_mae_ms": 2.374475548363675,
+        "within_33ms": 1.0
+      }
+    ]
+  },
+  "cl694_encounter_repeat_missed": {
+    "samples": 664,
+    "forecasts": 558,
+    "between": {
+      "n": 504,
+      "learned": 1.9478827877057387,
+      "velocity": 9.525433919473715
+    },
+    "crossing": {
+      "n": 54,
+      "learned": 99.21797262891776,
+      "velocity": 70.99973714832427
+    },
+    "contacts": 80,
+    "covered": 68,
+    "detected": 54,
+    "countdown_coverage": 0.85,
+    "countdown_samples": 124,
+    "countdown_mae_ms": 2.7666172481185223,
+    "within_33ms": 1.0,
+    "passed": true,
+    "views": [
+      {
+        "samples": 59,
+        "forecasts": 47,
+        "between": {
+          "n": 43,
+          "learned": 1.9540734498148438,
+          "velocity": 7.786332166707956
+        },
+        "crossing": {
+          "n": 4,
+          "learned": 85.17533823274132,
+          "velocity": 64.15778842746717
+        },
+        "contacts": 8,
+        "covered": 6,
+        "detected": 4,
+        "countdown_coverage": 0.75,
+        "countdown_samples": 10,
+        "countdown_mae_ms": 2.0627596990969277,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 59,
+        "forecasts": 47,
+        "between": {
+          "n": 43,
+          "learned": 2.1143698363117567,
+          "velocity": 9.678662515871256
+        },
+        "crossing": {
+          "n": 4,
+          "learned": 105.91462112117695,
+          "velocity": 79.40582610924716
+        },
+        "contacts": 8,
+        "covered": 6,
+        "detected": 4,
+        "countdown_coverage": 0.75,
+        "countdown_samples": 10,
+        "countdown_mae_ms": 2.8032188536158187,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 86,
+        "forecasts": 73,
+        "between": {
+          "n": 66,
+          "learned": 1.8273931097961873,
+          "velocity": 8.42328239024617
+        },
+        "crossing": {
+          "n": 7,
+          "learned": 119.28257748100518,
+          "velocity": 85.32773513202999
+        },
+        "contacts": 10,
+        "covered": 9,
+        "detected": 7,
+        "countdown_coverage": 0.9,
+        "countdown_samples": 15,
+        "countdown_mae_ms": 1.211863291699015,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 86,
+        "forecasts": 73,
+        "between": {
+          "n": 66,
+          "learned": 1.9561965297820176,
+          "velocity": 10.39725467078445
+        },
+        "crossing": {
+          "n": 7,
+          "learned": 148.6754619412382,
+          "velocity": 106.5957905679318
+        },
+        "contacts": 10,
+        "covered": 9,
+        "detected": 7,
+        "countdown_coverage": 0.9,
+        "countdown_samples": 15,
+        "countdown_mae_ms": 5.922240710549595,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 64,
+        "forecasts": 53,
+        "between": {
+          "n": 48,
+          "learned": 1.952817278770269,
+          "velocity": 8.717031736464698
+        },
+        "crossing": {
+          "n": 5,
+          "learned": 100.07444887156069,
+          "velocity": 69.43003361389138
+        },
+        "contacts": 8,
+        "covered": 7,
+        "detected": 5,
+        "countdown_coverage": 0.875,
+        "countdown_samples": 12,
+        "countdown_mae_ms": 0.9439768010645425,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 64,
+        "forecasts": 53,
+        "between": {
+          "n": 48,
+          "learned": 2.1841383651313766,
+          "velocity": 11.167588398706897
+        },
+        "crossing": {
+          "n": 5,
+          "learned": 126.08346491097004,
+          "velocity": 87.54364818644376
+        },
+        "contacts": 8,
+        "covered": 7,
+        "detected": 5,
+        "countdown_coverage": 0.875,
+        "countdown_samples": 12,
+        "countdown_mae_ms": 4.198791701499079,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 123,
+        "forecasts": 106,
+        "between": {
+          "n": 95,
+          "learned": 1.8863665821998081,
+          "velocity": 8.698450731296383
+        },
+        "crossing": {
+          "n": 11,
+          "learned": 63.76535995229822,
+          "velocity": 44.98878177584965
+        },
+        "contacts": 14,
+        "covered": 12,
+        "detected": 11,
+        "countdown_coverage": 0.8571428571428571,
+        "countdown_samples": 25,
+        "countdown_mae_ms": 2.132531940644591,
+        "within_33ms": 1.0
+      },
+      {
+        "samples": 123,
+        "forecasts": 106,
+        "between": {
+          "n": 95,
+          "learned": 1.887307908124486,
+          "velocity": 10.808988337625598
+        },
+        "crossing": {
+          "n": 11,
+          "learned": 80.49962547293151,
+          "velocity": 57.86560540244539
+        },
+        "contacts": 14,
+        "covered": 12,
+        "detected": 11,
+        "countdown_coverage": 0.8571428571428571,
+        "countdown_samples": 25,
+        "countdown_mae_ms": 2.894506906358476,
+        "within_33ms": 1.0
+      }
+    ]
+  }
+}
