@@ -42,12 +42,14 @@ def summary(rows, absent=False):
                 if matched else None)
 
 
-def evaluate(dev):
+def evaluate(dev, *, rescue=False):
     from scripts.experimental.tt1061_wrist_bounce import WristWorld
     from scripts.experimental.tt29_vision import ball_pixels
     scores = defaultdict(list)
+    variants = ("ellipse", "rescue") if rescue else ("circle", "ellipse")
+    first = 11201 if rescue else 8901
     with closing(WristWorld()) as world:
-        for seed in ([472] if dev else range(8901, 8909)):
+        for seed in ([472] if dev else range(first, first+8)):
             world.reset(seed)
             rng = np.random.default_rng(seed)
             models = {}
@@ -61,10 +63,11 @@ def evaluate(dev):
                     for name, pair in frames.items():
                         for k, frame in pair.items():
                             bgr = frame[:,:,::-1].copy()
-                            for variant in ("circle","ellipse"):
+                            for variant in variants:
                                 tag = (k, variant, name)
                                 if tag not in models:
-                                    models[tag] = Appearance(ellipses=variant=="ellipse")
+                                    models[tag] = Appearance(ellipses=variant!="circle",
+                                                             rescue=variant=="rescue")
                                 pred = models[tag].locate(bgr)
                                 scores[tag].append((ref[k], pred))
                 if world.step(np.r_[rng.uniform(-.12,.12,5),0.]):
@@ -75,9 +78,11 @@ def evaluate(dev):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dev", action="store_true")
-    dev = parser.parse_args().dev
-    data = evaluate(dev)
+    parser.add_argument("--rescue", action="store_true")
+    args = parser.parse_args()
+    data = evaluate(args.dev, rescue=args.rescue)
     for key, row in data.items():
         print(key, row.get("match", row.get("false")), "/", row["n"])
-    target = ROOT/("dev.json" if dev else "test.json")
+    root = ROOT.parent/"vision08" if args.rescue else ROOT
+    target = root/("dev.json" if args.dev else "test.json")
     target.write_bytes((json.dumps(data, indent=2, allow_nan=False)+"\n").encode())

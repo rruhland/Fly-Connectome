@@ -1,6 +1,8 @@
 """Short comparison on an already-running Auto monitor. No images saved."""
+import argparse
 from base64 import b64decode
 from concurrent.futures import ThreadPoolExecutor
+from functools import partial
 from http.client import HTTPConnection
 import json
 import time
@@ -21,14 +23,16 @@ def summarize(rows):
     return dict(n=len(rows), delivered_fps=round((len(rows)-1)/(rows[-1][0]-rows[0][0]), 2),
                 baseline=sum(a is not None for _, a, *_ in rows),
                 revised=sum(b is not None for _, _, b, *_ in rows),
-                within_three=sum(float(e) <= 3 for e in errors),
+                within_three=sum(float(e) <= 3 for e in errors), both=len(pairs),
+                added=sum(a is None and b is not None for _,a,b,*_ in rows),
+                lost=sum(b is None and a is not None for _,a,b,*_ in rows),
                 timing_ms_p50_p95=np.percentile([row[3:] for row in rows], [50,95], axis=0)
                 .round(2).tolist())
 
 
-def compare(index, stamp, count=120):
+def compare(index, stamp, count=120, *, rescue=False):
     connection = HTTPConnection(*ADDRESS, timeout=2)
-    models = Appearance(), Appearance(ellipses=True)
+    models = Appearance(ellipses=rescue), Appearance(ellipses=True, rescue=rescue)
     rows = []
     try:
         for _ in range(count):
@@ -53,7 +57,7 @@ def compare(index, stamp, count=120):
     return summarize(rows)
 
 
-def run():
+def run(*, rescue=False):
     cv2.setNumThreads(1)
     recent = tracks()
     starts = []
@@ -65,8 +69,10 @@ def run():
             raise ValueError("Use Auto with normal exposure on the running monitor")
         starts.append(r["stamp"])
     with ThreadPoolExecutor(max_workers=2) as workers:
-        return dict(zip(("table","arm"), workers.map(compare, (0,1), starts)))
+        return dict(zip(("table","arm"), workers.map(partial(compare, rescue=rescue), (0,1), starts)))
 
 
 if __name__ == "__main__":
-    print(json.dumps(run(), indent=2))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--rescue", action="store_true")
+    print(json.dumps(run(rescue=parser.parse_args().rescue), indent=2))

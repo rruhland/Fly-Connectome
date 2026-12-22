@@ -60,11 +60,19 @@ def oblique(contour, area, width, height):
     return x, y, np.sqrt(small*large)/2, axes.T @ np.diag([small/2, large/2]) @ axes
 
 
-def candidates(frame, previous=None, color=None, *, ellipses=False):
+def bright_masks(hsv):
+    # Distinguish a lit core from dim surroundings of similar hue. Include
+    # overlapping bands so a contiguous red blade need not absorb orange.
+    for lo, hi in ((3,26), (0,179)):
+        yield cv2.inRange(hsv, (lo,175,115), (hi,255,255))
+
+
+def candidates(frame, previous=None, color=None, *, ellipses=False, bright=False):
     hsv = cv2.cvtColor(frame, cv2.COLOR_BGR2HSV)
     height, width = hsv.shape[:2]
     kernel = cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(3,3))
-    for mask in masks(hsv,color,neutral=ellipses):
+    layers = bright_masks(hsv) if bright else masks(hsv,color,neutral=ellipses)
+    for mask in layers:
         mask = cv2.morphologyEx(mask, cv2.MORPH_OPEN, kernel)
         for contour in cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)[0]:
             area = cv2.contourArea(contour)
@@ -111,14 +119,16 @@ def candidates(frame, previous=None, color=None, *, ellipses=False):
 
 
 class Appearance:
-    def __init__(self, *, ellipses=False):
+    def __init__(self, *, ellipses=False, rescue=False):
         self.ellipses = ellipses
+        self.rescue = rescue
         self.color = self.last = None
         self.misses = 0
 
-    def locate(self, frame):
+    def best(self, frame, bright):
         best = None
-        for score, circle, color in candidates(frame,self.last,self.color,ellipses=self.ellipses):
+        for score, circle, color in candidates(frame,self.last,self.color,
+                                                ellipses=self.ellipses,bright=bright):
             if self.last is not None:
                 d = np.linalg.norm(circle[:2]-self.last[:2])
                 ratio = abs(np.log(circle[2]/self.last[2]))
@@ -130,6 +140,14 @@ class Appearance:
                 score += .45*np.exp(-match/60) + .24*np.exp(-d/(3*self.last[2])) - .3*ratio
             if best is None or score > best[0]:
                 best = score,circle,color
+        return best
+
+    def locate(self, frame):
+        best = self.best(frame,False)
+        if self.rescue and (best is None or best[1][2] < .021*min(frame.shape[:2])):
+            alternate = self.best(frame,True)
+            if alternate is not None and (best is None or alternate[0] > best[0]):
+                best = alternate
         if best is None:
             self.misses += 1
             if self.misses >= 3:
