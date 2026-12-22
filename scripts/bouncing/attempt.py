@@ -30,6 +30,7 @@ class Attempt:
         self.home = q
         self.frames = Frames(start)
         self.samples = []
+        self.marks = []
         self.active = None
         self.start = start
         self.prior = None
@@ -45,6 +46,20 @@ class Attempt:
         if self.active is not None:
             self.drop.learner.acknowledge(issued)
 
+    def reconstruct(self,t,blade,pair):
+        if all(x is None for x in pair):
+            return None
+        try:
+            point,_,_ = self.views.locate(t,blade,pair)
+        except ValueError:
+            if self.views.moved:
+                raise EndTrial("Camera survey changed")
+            return None
+        offset = point-self.center
+        if -.09 < offset[2] < .55 and np.linalg.norm(offset[:2]) < .18:
+            return point
+        return None
+
     def measure(self, sampled, q):
         views = self.views
         views.observe(sampled,q)
@@ -54,17 +69,8 @@ class Attempt:
                 raise EndTrial("Camera settings changed")
             if views.position(t) is None:
                 continue
-            point = None
-            if any(x is not None for x in pair):
-                try:
-                    point,_,_ = views.locate(t,blade,pair)
-                except ValueError:
-                    if views.moved:
-                        raise EndTrial("Camera survey changed")
-                if point is not None:
-                    offset = point-self.center
-                    if not (-.09 < offset[2] < .55 and np.linalg.norm(offset[:2]) < .18):
-                        point = None
+            point = self.reconstruct(t,blade,pair)
+            self.marks.append([None if x is None else np.asarray(x).tolist() for x in (blade,*pair)])
             yield t, all(x is not None for x in pair), point
 
     def observe(self, tick, q, reference):

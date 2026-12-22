@@ -55,8 +55,13 @@ An attended session starts with `& $python -m scripts.bouncing.practice --attend
    and leave. A dropped connection cannot guarantee a hold. For a new
    camera position or mount, start a new survey. Numeric logs remain in
    `runs/practice`. Use `& $python -m scripts.bouncing.practice --replay <file>`
-   for an offline check of the requests and encoder rounding. No saved
-   log can trigger physical playback.
+   for an offline check of requests and encoder rounding. Version 2 also
+   saves the paired marks and fitted lenses locally. Replay reconstructs
+   3D points, then reports the [fixed-view alternative](artifacts/real_bouncing/control12/README.md)
+   as `fixed_lead_ms`. Positive values indicate earlier recognition. Null
+   means no comparison. It does not change the active trigger. Uncommitted
+   captures belong to a final exchange without a recorded command.
+   No saved log can trigger physical playback.
 
 ### Monitor port
 

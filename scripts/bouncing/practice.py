@@ -1,6 +1,6 @@
 """Attended practice. Default checks only the cameras and the table memory."""
 import argparse
-from dataclasses import replace
+from dataclasses import asdict, replace
 import json
 from pathlib import Path
 import time
@@ -8,6 +8,9 @@ from types import SimpleNamespace
 
 import numpy as np
 
+from scripts.continual.bounce_release import Descent
+from scripts.continual.bounce_rig import Rig
+from scripts.continual.bounce_survey import Lens
 from .attempt import Attempt, EndTrial
 from .bridge import JOINTS
 from .control_score import build
@@ -73,12 +76,16 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
     stats = dict(demo=demo, role=trial.drop.role, end=reason, cycles=len(log),
                  detected_release=trial.active is not None, clips=trial.clips,
                  updates=trial.drop.player.model.n, captures=len(trial.samples))
-    if log:
+    if log and not demo:
         stats["cycle_ms_p50_p95"] = np.percentile(
             [1000*(r["ack"]-r["start"]) for r in log],[50,95]).round(2).tolist()
+    if log:
         stats["target_span_deg"] = np.rad2deg(
             np.ptp([r["issued"][:5] for r in log],axis=0)).round(2).tolist()
-    record = dict(version=1,summary=stats,start=trial.start,active=trial.active,
+    lenses = [{k:np.asarray(v).tolist() for k,v in asdict(lens).items()}
+              for lens in (trial.views.fit.fixed,trial.views.fit.wrist)]
+    record = dict(version=2,summary=stats,start=trial.start,active=trial.active,
+                  lenses=lenses,marks=trial.marks,
                   acceleration_raw=session.settings.acceleration,
                   speed_deg_s=session.settings.speed_degrees,roll=trial.views.roll,
                   survey=trial.views.status(),home=trial.home.tolist(),
@@ -96,20 +103,47 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
 class Replay(Attempt):
     """Check decisions conditioned on recorded optical points. No motor owner."""
     def __init__(self,model,data):
-        if data["version"]!=1 or not data["exchanges"]:
+        if data["version"] not in (1,2) or not data["exchanges"]:
             raise ValueError("Expected recorded joint exchanges")
         self.session = SimpleNamespace(last=None)
         self.setup(model,np.array(data["home"]),data["summary"]["role"],data["start"],
                    np.array(data["limits"]),data["roll"],np.array(data["center"]))
         self.frames_by_read = {}
+        self.verified_marks = 0
+        self.fixed_onset = None
+        if data["version"]==2:
+            # A fitted wrist is relative to the original arm frame. Goal
+            # can independently rotate its face normal for the inverse.
+            policy,_ = build(model,self.home,"reset")
+            self.views = LiveRig(policy.motor.__self__.player.arm,self.start)
+            self.views.fit = Rig(*(Lens(np.array(d["center"]),np.array(d["rotation"]),
+                                         np.array(d["origin"]),float(d["focal"]))
+                                   for d in data["lenses"]))
+            self.onset = Descent(self.views.fit.fixed,self.center)
+            for row,marks in zip(data["samples"],data["marks"],strict=True):
+                row["marks"] = marks
         for row in data["samples"]:
             self.frames_by_read.setdefault(row["sampled"],[]).append(row)
 
     def measure(self,sampled,q):
+        if hasattr(self,"views"):
+            self.views.observe(sampled,q)
         for r in self.frames_by_read.get(sampled,()):
             if not self.start < r["stamp"] <= self.readout:
                 raise ValueError("Invalid capture time")
-            yield r["stamp"],r["stereo"],None if r["point"] is None else np.array(r["point"])
+            saved = None if r["point"] is None else np.array(r["point"])
+            if "marks" in r:
+                blade,a,b = r["marks"]
+                actual = self.reconstruct(r["stamp"],blade,(a,b))
+                if ((a is not None and b is not None)!=r["stereo"]
+                        or (actual is None)!=(saved is None)
+                        or (saved is not None and not np.allclose(actual,saved,atol=1.e-8,rtol=0.))):
+                    raise ValueError("Optical reconstruction mismatch")
+                self.verified_marks += 1
+                if (self.drop.reads>=2 and self.active is None and self.fixed_onset is None
+                        and self.onset.observe(r["stamp"],a)):
+                    self.fixed_onset = sampled
+            yield r["stamp"],r["stereo"],saved
 
 
 def replay(model,path):
@@ -118,6 +152,9 @@ def replay(model,path):
     previous = None
     for i,r in enumerate(data["exchanges"]):
         t = r["sampled"]
+        for key,n in (("q",6),("issued",6),("ref",6),("request",5)):
+            if np.shape(r[key])!=(n,) or not np.isfinite(r[key]).all():
+                raise ValueError(f"Invalid {key} at exchange {i}")
         if not r["start"]<=t<=r["before_write"]<=r["ack"]:
             raise ValueError("Invalid exchange timing")
         if previous and (previous["late"] or not .016<=t-previous["sampled"]<=.055 or
@@ -135,7 +172,14 @@ def replay(model,path):
             raise ValueError(f"Unexpected target rounding at exchange {i}")
         trial.acknowledge(issued)
         previous = r
+    if any(t <= previous["sampled"] for t in trial.frames_by_read.keys()
+           - {r["sampled"] for r in data["exchanges"]}):
+        raise ValueError("Capture lacks an associated exchange")
+    lead = (None if trial.active is None or trial.fixed_onset is None else
+            round(1000*(trial.active-trial.fixed_onset),2))
     return dict(demo=data["summary"]["demo"],verified=len(data["exchanges"]),
+                verified_marks=trial.verified_marks,fixed_lead_ms=lead,
+                uncommitted_captures=len(data["samples"])-len(trial.samples),
                 role=trial.drop.role,updates=trial.drop.player.model.n,active=trial.active)
 
 

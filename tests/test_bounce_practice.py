@@ -1,4 +1,5 @@
 from dataclasses import dataclass
+import json
 from types import SimpleNamespace
 
 import numpy as np
@@ -80,3 +81,34 @@ def test_replay_rejects_future_marks():
     trial.frames_by_read = {1.05:[dict(stamp=1.04,stereo=True,point=[1,2,3])]}
     with pytest.raises(ValueError):
         list(trial.measure(1.05,np.zeros(5)))
+
+
+def test_replay_reconstructs_aligned_marks(monkeypatch,tmp_path):
+    class Body:
+        sign = [1]*5
+
+        def pose(self,q):
+            return np.array([[0.,0.,0.,0.,0.,1.]])
+
+    def build(*args):
+        player = SimpleNamespace(arm=Body(),model=SimpleNamespace(n=0))
+        bus = SimpleNamespace(player=player,limits=np.zeros((3,5)))
+        return SimpleNamespace(motor=SimpleNamespace(__self__=bus),tick=0,stop=None),None
+    monkeypatch.setattr(practice,"build",build)
+    monkeypatch.setattr("scripts.bouncing.encounter.build",build)
+    lens = dict(center=[320,240],rotation=np.eye(3).tolist(),origin=[0.,0.,-.3],focal=400.)
+    radius = 8/np.sqrt(.5**2-.02**2)
+    rows = [dict(start=i/30,sampled=i/30,before_write=i/30,ack=i/30,q=[0]*6,ref=[0]*6,
+                 issued=[0]*6,request=[0]*5,late=False) for i in range(4)]
+    record = dict(version=2,summary=dict(role="hold",demo=True),start=0.,exchanges=rows,
+                  home=[0]*5,limits=[[-1,1]]*5,roll=0.,center=[0]*3,lenses=[lens,lens],
+                  marks=[[None,[320,240,radius],None]],
+                  samples=[dict(sampled=.1,stamp=.04,stereo=False,point=[0.,0.,.2])])
+    path = tmp_path/"trial.json"
+    path.write_text(json.dumps(record))
+    model = SimpleNamespace(bank=SimpleNamespace(stride=np.ones(5)))
+    assert practice.replay(model,path)["verified_marks"]==1
+    record["marks"][0][1][0] += 2
+    path.write_text(json.dumps(record))
+    with pytest.raises(ValueError,match="reconstruction"):
+        practice.replay(model,path)

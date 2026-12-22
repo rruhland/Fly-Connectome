@@ -49,6 +49,7 @@ bounced the physical ball here. Control of a different arm is unverified.
 | [Control 09](control09/README.md) | At 100 raw simulated Goal recorded 57 target-band rises vs 53 at 90 and 37 at 75. Total rises were 93, 92 and 94. | Use the Sandbox ceiling in this project and measure physical response. |
 | [Control 10](control10/README.md) | Competitive inverse updates gave 134 simulated rises, frozen 121, full updates 116 and carry 121. | Test within-drop competition on the live clock. Keep motor carry experimental. |
 | [Control 11](control11/README.md) | Staggered camera rehearsal gave 79 selective, 76 frozen, 70 CL694 and 42 passive. One drop supplied the entire gain over freezing. | Measure release latency, compare controllers and keep motor updates local to a drop. |
+| [Control 12](control12/README.md) | The fixed view reduced median recognition from 200 to 133 ms but lost 17 simulated rises. | Keep stereo onset and compare the alternative during replay only. |
 
 Each study has a protocol, results, limitations and reproduction command.
 The panels overlap. Do not sum their wins or treat repeated simulations as
@@ -65,8 +66,8 @@ independent physical evidence. CL694's historical inputs and code stay pinned.
    the fitted model and actual range of motion.
 3. Measure prediction error on a separate physical movement, compare to
    holding the prior and test timing under load. Replay the physical sensor
-   clock in simulation. The current measurement process has no automatic
-   policy mode.
+   clock in simulation. Use the separate practice command to select a
+   single trial after identification.
 4. Test an attended physical drop under the selected motor and compare
    qualified rebounds, height and off-center misses against a passive hold.
    Separate initial table transfer from learning across exposures.
