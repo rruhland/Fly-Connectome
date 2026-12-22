@@ -9,6 +9,7 @@ from types import SimpleNamespace
 import numpy as np
 
 from scripts.continual.bounce_contact import candidates
+from scripts.continual.bounce_compete import Memory
 from scripts.continual.bounce_mount import Mounted
 from scripts.continual.bounce_release import Descent
 from scripts.continual.bounce_rig import Rig
@@ -135,6 +136,10 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
                   survey=trial.views.status(),home=trial.home.tolist(),
                   limits=trial.limits.tolist(),
                   center=trial.center.tolist(),samples=trial.samples,exchanges=log)
+    if trial.initial_memory is not None:
+        record["initial_memory"] = {k:np.asarray(v).tolist()
+                                    for k,v in asdict(trial.initial_memory).items()}
+        stats["starting_updates"] = trial.initial_memory.updates
     if trial.feedback is not None:
         times = {r["sampled"] for r in log}
         if terminal:
@@ -163,8 +168,12 @@ class Replay(Attempt):
         if data["version"]==1 and data["summary"]["role"] in RANGE_ROLES:
             raise ValueError("Range correction requires paired marks")
         self.session = SimpleNamespace(last=None)
+        memory = data.get("initial_memory")
+        if memory is not None:
+            memory = Memory(*(np.array(memory[k]) for k in ("gram","rhs","evidence","count")),
+                            int(memory["updates"]))
         self.setup(model,np.array(data["home"]),data["summary"]["role"],data["start"],
-                   np.array(data["limits"]),data["roll"],np.array(data["center"]))
+                   np.array(data["limits"]),data["roll"],np.array(data["center"]),memory=memory)
         self.frames_by_read = {}
         self.verified_marks = 0
         self.fixed_onset = None

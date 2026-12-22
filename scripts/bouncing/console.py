@@ -1,0 +1,271 @@
+"""Native attended practice desk. Opening this window cannot open a motor port."""
+from dataclasses import replace
+from pathlib import Path
+from queue import Empty, Queue
+from threading import Event, Thread
+import time
+import tkinter as tk
+from tkinter import messagebox
+import traceback
+
+import cv2
+import numpy as np
+
+from .bridge import JOINTS
+from .control_score import build
+from .identify import profile
+from .learner import CL694
+from .practice import check
+from .ready import Ready
+from .ready_views import Views, load_fit, save_fit, survey
+
+
+class Operator:
+    """Exactly one motor thread, with no queued starts or reconnect attempts."""
+    def __init__(self,root=Path("runs/ready")):
+        self.root = root
+        self.jobs,self.events = Queue(),Queue()
+        self.stop,self.reset,self.closing = Event(),Event(),Event()
+        self.bus = self.follower = self.feed = self.home = None
+
+    def notify(self,title,detail):
+        self.events.put(("notice",title,detail))
+
+    def idle(self):
+        self.events.put(("idle",self.fit.exists(),bool(self.follower and self.follower.owned)))
+
+    def connect(self):
+        if self.follower is None:
+            from follower_preview import PreviewFollower
+            from sts_motion_bus import open_profile_bus
+            self.bus = open_profile_bus(self.port,self.cal)
+            self.follower = PreviewFollower(self.bus,self.cal,clock=time.monotonic)
+            self.follower.check_connection()
+        actual = self.follower.holding_status()
+        return np.array(self.cart.q_from_raw(actual)[:5])
+
+    def disconnect(self):
+        bus,self.bus = self.bus,None
+        self.follower = self.home = None
+        if bus is not None:
+            bus.disconnect(disable_torque=False)
+
+    def handle(self,job):
+        if job=="release":
+            self.follower.release()
+            self.disconnect()
+            self.notify("Released","Torque off. Support and level the paddle before Ready.")
+            return
+        check(self.feed.read(),time.perf_counter())
+        if self.stop.is_set():
+            self.notify("Cancelled","No new session started.")
+            return
+        self.notify("Connecting",f"Reading the Sandbox follower on {self.port}")
+        q = self.connect()
+        policy,_ = build(self.model,q,"reset")
+        arm = policy.motor.__self__.player.arm
+        profile_id = self.cart.profile["id"]
+        if job=="setup":
+            if self.follower.owned:
+                raise ValueError("Support and release before Setup")
+            rig = survey(arm,self.follower,self.cart,self.feed,self.stop,self.notify)
+            if rig is None or self.stop.is_set():
+                self.notify("Setup cancelled","No camera changes saved.")
+            else:
+                save_fit(self.fit,rig,self.feed.devices,profile_id)
+                self.notify("Setup saved","Level the paddle at your drop pose. Clear the path and press Ready.")
+            self.disconnect()
+            return
+        if job not in ("ready","compare"):
+            raise ValueError("Unknown operator command")
+        rig = load_fit(self.fit,arm,self.feed.devices,profile_id)
+        controller = Ready(self.model,self.follower,self.cart,self.settings,rig,self.feed,
+                           self.stop,self.reset,self.notify,root=self.root)
+        with controller.checkpoints(q) as store:
+            data = self.feed.read()
+            check(data,time.perf_counter())
+            if not any(r["blade"] is not None for r in data["table"][-5:]):
+                raise ValueError("No blade in table view. Check lighting and paddle visibility.")
+            if self.stop.is_set():
+                if not self.follower.owned:
+                    self.disconnect()
+                self.notify("Cancelled","Ready cancelled.")
+                return
+            if not self.follower.owned:
+                self.follower.arm(JOINTS)
+                self.home = np.array(self.cart.q_from_raw(self.follower.holding_targets)[:5])
+            controller.run(self.home,store,comparison=job=="compare")
+        self.notify("Holding","Ready returns to the original drop pose. Support before releasing.")
+
+    def worker(self):
+        try:
+            self.port,self.cal,self.cart,settings = profile()
+            self.settings = replace(settings,speed_degrees=35)
+            self.settings.validate()
+            self.fit = self.root/"survey.json"
+            with Views() as feed:
+                self.feed = feed
+                self.model = CL694()
+                if self.fit.exists():
+                    self.notify("Standby",f"{self.port}   ·   Level the paddle where you want to drop the ball, then press Ready.")
+                else:
+                    self.notify("First setup","Connect USB and power. Support the arm with torque off. Press Setup, move the paddle, then show the ball in both views.")
+                self.idle()
+                while not self.closing.is_set():
+                    job = self.jobs.get()
+                    if self.closing.is_set():
+                        break
+                    try:
+                        self.handle(job)
+                    except Exception as exc:
+                        traceback.print_exc()
+                        if self.follower and self.follower.owned:
+                            try:
+                                self.follower.pause()
+                                self.notify("Holding",str(exc))
+                            except Exception as fault:
+                                self.disconnect()
+                                self.notify("Connection lost",f"Hold unconfirmed. {fault}")
+                        else:
+                            self.disconnect()
+                            self.notify("Check setup",str(exc))
+                    self.idle()
+        except Exception as exc:
+            traceback.print_exc()
+            self.notify("Startup failed",str(exc))
+        finally:
+            self.disconnect()
+
+
+BG,INK,MUTED,MINT = "#11181e","#eff5f9","#afbecb","#68e4b6"
+
+
+class Window:
+    def __init__(self,root,owner):
+        self.root,self.owner = root,owner
+        root.title("Bounce practice   /   SO-101")
+        root.configure(bg=BG,padx=22,pady=18)
+        root.resizable(False,False)
+        self.busy = self.owned = self.fitted = False
+        def label(text,size,color,**kw):
+            return tk.Label(root,text=text,bg=BG,fg=color,font=("Segoe UI",size),
+                            anchor="w",justify="left",**kw)
+        def line(widget,n):
+            widget.grid(row=n,column=0,columnspan=2,sticky="ew")
+            return widget
+        line(label("SO-101     /     CL694  +  PAN                                       LOCAL  •  ONLINE LEARNING",10,MUTED),0)
+        self.title = line(label("Loading table memory…",23,MINT),1)
+        self.detail = line(label("Camera preview only",11,INK,height=2,wraplength=640,width=65),2)
+        self.images,self.captions = [],[]
+        for i,name in enumerate(("Table","Wrist")):
+            img = tk.Label(root,bg="#080e13")
+            img.photo = tk.PhotoImage(width=320,height=240)
+            img.configure(image=img.photo)
+            img.grid(row=3,column=i,padx=3,pady=(12,2))
+            caption = label(name,10,MUTED)
+            caption.grid(row=4,column=i,sticky="w",padx=4)
+            self.images.append(img)
+            self.captions.append(caption)
+        bar = tk.Frame(root,bg=BG)
+        line(bar,5)
+        def button(name,command,color="#33434e",fg=INK):
+            b = tk.Button(bar,text=name,command=command,bg=color,fg=fg,relief="flat",
+                          font=("Segoe UI",11,"bold"),padx=14,pady=9,state="disabled")
+            b.pack(side="left",padx=3,pady=14,fill="x",expand=True)
+            return b
+        self.setup = button("Setup • 20 s",lambda:self.start("setup"))
+        self.ready = button("Ready",lambda:self.start("ready"),MINT,BG)
+        self.reset = button("Return",owner.reset.set)
+        self.hold = button("Hold  ·  Esc",self.cancel,"#ffac83",BG)
+        self.release = button("Release",self.supported)
+        line(label("Ready enables torque and repeated drops. Keep the path clear and the base clamped.",10,MUTED),6)
+        line(label("Use one bus owner. Disconnect LeLab preview first. Closing requests hold.",10,MUTED),7)
+        self.compare = tk.BooleanVar(value=False)
+        self.option = line(tk.Checkbutton(root,text="Compare fresh starts each drop   ·   Save separately",
+                           variable=self.compare,anchor="w",bg=BG,fg=MUTED,selectcolor=BG,
+                           activebackground=BG,activeforeground=MINT,font=("Segoe UI",10)),8)
+        root.bind("<Escape>",lambda event:self.cancel())
+        root.protocol("WM_DELETE_WINDOW",self.close)
+        self.thread = Thread(target=owner.worker)
+        self.thread.start()
+        self.tick()
+
+    def start(self,job):
+        if self.busy or self.owner.closing.is_set():
+            return
+        self.busy = True
+        self.owner.stop.clear()
+        self.owner.reset.clear()
+        for button in (self.setup,self.ready,self.release,self.option):
+            button.configure(state="disabled")
+        if job!="release":
+            self.hold.configure(state="normal")
+        if job=="ready":
+            self.reset.configure(state="normal")
+            if self.compare.get():
+                job = "compare"
+        self.owner.jobs.put(job)
+
+    def supported(self):
+        if messagebox.askyesno("Release torque","Is the arm supported and ready for torque off?"):
+            self.start("release")
+
+    def cancel(self):
+        self.owner.stop.set()
+        self.reset.configure(state="disabled")
+
+    def close(self):
+        self.owner.closing.set()
+        self.cancel()
+        self.owner.jobs.put("close")
+        self.title.configure(text="Closing…")
+        self.finish()
+
+    def finish(self):
+        if self.thread.is_alive():
+            self.root.after(50,self.finish)
+        else:
+            self.root.destroy()
+
+    def tick(self):
+        if self.owner.closing.is_set():
+            return
+        while True:
+            try:
+                event,a,b = self.owner.events.get_nowait()
+            except Empty:
+                break
+            if event=="notice":
+                self.title.configure(text=a)
+                self.detail.configure(text=b)
+            else:
+                self.busy,self.fitted,self.owned = False,a,b
+                self.option.configure(state="normal")
+                for button,enabled in ((self.setup,not b),(self.ready,a),(self.release,b),
+                                       (self.hold,False),(self.reset,False)):
+                    button.configure(state="normal" if enabled else "disabled")
+        if self.owner.feed:
+            for i,preview in enumerate(self.owner.feed.previews):
+                if not preview:
+                    continue
+                stamp,ppm,label = preview
+                if ppm and time.perf_counter()-stamp<.25:
+                    image = tk.PhotoImage(data=ppm,format="PPM")
+                    self.images[i].configure(image=image)
+                    self.images[i].photo = image
+                elif ppm:
+                    label = "Feed stale"
+                name = ("Table","Wrist")[i]
+                self.captions[i].configure(text=f"{name}    {label[:36]}")
+        self.root.after(90,self.tick)
+
+
+def main():
+    cv2.setNumThreads(1)
+    root = tk.Tk()
+    Window(root,Operator())
+    root.mainloop()
+
+
+if __name__=="__main__":
+    main()

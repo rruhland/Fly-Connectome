@@ -14,7 +14,7 @@ class EndTrial(Exception):
 
 class Attempt:
     """The owner supplies the session and calls one cycle per actual exchange."""
-    def __init__(self, session, views, model, role, start):
+    def __init__(self, session, views, model, role, start, *, memory=None):
         if role not in ("hold","reset","frozen","compete","issued","cold",*RANGE_ROLES):
             raise ValueError("Unknown trial role")
         if views.moved or views.fit is None or views.key != ("auto",False):
@@ -23,11 +23,13 @@ class Attempt:
         cart = session.cart
         q = np.array(cart.q_from_raw(session.follower.holding_targets)[:5])
         limits = np.asarray(cart.context()["joint_limits"][:5])
-        self.setup(model,q,role,start,limits,views.roll,views.arm.pose(q)[0,:3]+[0.,0.,.026])
+        self.setup(model,q,role,start,limits,views.roll,views.arm.pose(q)[0,:3]+[0.,0.,.026],
+                   memory=memory)
 
-    def setup(self, model, q, role, start, limits, roll, center):
+    def setup(self, model, q, role, start, limits, roll, center, *, memory=None):
         self.limits = limits
-        self.drop = Encounter(model,q,role,roll=roll,limits=limits)
+        self.initial_memory = memory
+        self.drop = Encounter(model,q,role,roll=roll,limits=limits,memory=memory)
         self.center = center
         self.depth = None
         self.pan = None
@@ -176,7 +178,9 @@ class Attempt:
         # continuous direct increments and the unchanged gripper.
         offset = reference-self.home
         radius = np.deg2rad(8.)
-        bounded = np.clip(action,(-radius-offset)/self.stride,(radius-offset)/self.stride)
+        low = np.maximum(self.limits[:,0]-reference,-radius-offset)
+        high = np.minimum(self.limits[:,1]-reference,radius-offset)
+        bounded = np.clip(action,low/self.stride,high/self.stride)
         self.clips += int(np.any(bounded!=action))
         return bounded
 

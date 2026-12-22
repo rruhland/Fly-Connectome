@@ -1,0 +1,144 @@
+"""Repeating, attended PAN practice on one explicitly armed Sandbox follower."""
+from pathlib import Path
+import time
+
+import numpy as np
+
+from .attempt import Attempt, EndTrial
+from .checkpoint import Checkpoints, identity
+from .encounter import Encounter, Observer
+from .practice import check, save
+from .sandbox_stream import Session
+
+
+class Return(Observer):
+    """Retarget only the five policy axes. Keep recovery out of the inverse fit."""
+    def __init__(self,home):
+        super().__init__(np.full(5,np.deg2rad(1.)))
+        self.home = home.copy()
+        self.settled = 0
+
+    def choose(self,q,ref):
+        error = self.home-ref
+        if np.max(abs(error)) > np.deg2rad(12):
+            raise ValueError("Outside local return range. Support and reposition.")
+        return np.clip(error/self.stride,-.8,.8)
+
+    def arrived(self,row):
+        # Require the exact calibrated target plus five measured samples.
+        at_goal = (np.max(abs(self.home-row["ref"][:5])) < 1.e-8 and
+                   np.max(abs(self.home-row["q"][:5])) < np.deg2rad(1.5))
+        self.settled = self.settled+1 if at_goal else 0
+        return self.settled>=5
+
+
+class Ready:
+    """One Ready press. Returning, waiting and playing all share the same owner."""
+    def __init__(self,model,follower,cart,settings,rig,feed,stop,reset,notify,*,
+                 root=Path("runs/ready"),clock=time.perf_counter,recorder=save):
+        self.model,self.follower,self.cart,self.settings = model,follower,cart,settings
+        self.rig,self.feed,self.stop,self.reset,self.notify = rig,feed,stop,reset,notify
+        self.root,self.clock,self.recorder = root,clock,recorder
+        self.number = 0
+
+    def session(self):
+        return Session(self.follower,self.cart,self.settings,clock=self.clock)
+
+    def windows(self):
+        due = self.clock()
+        while not self.stop.wait(max(0.,due-self.clock())):
+            data = self.feed.read()
+            check(data,self.clock())
+            if self.stop.is_set():
+                return
+            due += 1/30
+            yield data,due
+
+    def return_home(self):
+        self.notify("Returning","Wait for the level pose")
+        session = self.session()
+        back = Return(self.home)
+        for _,deadline in self.windows():
+            row = session.cycle(back,back.choose,deadline=deadline)
+            if back.arrived(row):
+                return True
+            if len(session.log)>=60:
+                raise RuntimeError("Drop pose not reached. Check support and load.")
+        return False
+
+    def play(self,store,*,comparison=False):
+        session = self.session()
+        # Don't interpolate a new exposure against feedback from the last drop.
+        self.rig.encoders.clear()
+        trial = Attempt(session,self.rig,self.model,"pan",self.clock(),memory=store.memory)
+        learner = trial.drop.learner
+        reason = "Hold"
+        try:
+            for data,deadline in self.windows():
+                if self.reset.is_set():
+                    self.reset.clear()
+                    reason = "Manual return"
+                    return True
+                before = trial.active
+                row = trial.cycle(data,deadline)
+                if trial.active is None:
+                    if len(session.log)==5:
+                        progress = "Fresh table start" if comparison else f"{learner.model.n:,} saved motor updates"
+                        self.notify("Drop now",f"Attempt {self.number+1}   ·   {progress}")
+                    # Bound idle memory. Use only new frames in the next window.
+                    if len(session.log)>=270:
+                        return False
+                    continue
+                if before is None:
+                    self.number += 1
+                store.update(learner,row["ack"])
+                if before is None or len(session.log)%6==0:
+                    delta = np.rad2deg(np.array(row["issued"][:5])-self.home)
+                    values = "   ".join(f"{v:+.1f}" for v in delta)
+                    self.notify("Playing",f"Attempt {self.number}   ·   {learner.model.n:,} motor updates\n"
+                                f"Joint targets from home (°)    {values}")
+            return False
+        except EndTrial as exc:
+            reason = str(exc)
+            if reason in ("Time limit","Optical stream expired"):
+                return True
+            raise
+        except BaseException as exc:
+            reason = type(exc).__name__
+            raise
+        finally:
+            if trial.active is not None:
+                # On a stop, request hold before doing any blocking I/O.
+                try:
+                    session.hold()
+                finally:
+                    store.update(learner,self.clock(),final=True)
+                    folder = store.path.parent if comparison else self.root
+                    self.recorder(trial,reason,demo=False,root=folder/"drops")
+
+    def run(self,home,store,*,comparison=False):
+        self.home = np.asarray(home,float).copy()
+        if self.home.shape!=(5,) or not np.isfinite(self.home).all():
+            raise ValueError("Invalid drop pose")
+        try:
+            returning = True
+            while not self.stop.is_set():
+                if returning and not self.return_home():
+                    break
+                if comparison:
+                    path = store.path.parent/"comparison"/f"{time.time_ns()}.npz"
+                    with Checkpoints(path,store.key) as separate:
+                        returning = self.play(separate,comparison=True)
+                else:
+                    returning = self.play(store)
+        finally:
+            self.follower.pause()
+
+    def checkpoints(self,q):
+        probe = Encounter(self.model,q,"pan")
+        key = identity(self.cart.profile["id"],probe.learner)
+        store = Checkpoints(self.root/key/"learner.npz",key)
+        if store.memory is not None:
+            # Validate dimensions against the current player before arming.
+            Encounter(self.model,q,"pan",memory=store.memory)
+        return store

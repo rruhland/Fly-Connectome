@@ -4,9 +4,67 @@
 
 The [research index](artifacts/real_bouncing/README.md) separates rendered
 closed-loop tests, hardware observations and remaining transfer work. The
-browser is a shadow display. Separate attended identification and single-drop
-tools in this checkout use the Sandbox controller as a library. The
-operator chooses each measurement. It never resumes on reconnect.
+browser is a shadow display. The native [Bounce window](Bounce.cmd) and
+the optional terminal tools use the Sandbox controller as a library.
+Physical bouncing is still unverified. Reconnecting never starts motion.
+
+### Repeated drops on Windows
+
+1. Disconnect LeLab's manual preview and free its camera previews. Connect
+   the SO-101 USB and power, clamp the base and light the red paddle and
+   ball. Double-click **Bounce.cmd**. Check the two labeled views. The
+   window uses the local monitor if available or opens the configured
+   cameras directly. Leave the monitor on Auto and normal exposure.
+   Opening the window loads the CL694 prior without opening the motor port.
+2. **Setup** is needed the first time. Support the arm with torque off.
+   Move the paddle by hand sideways, up and down, and toward and away
+   from the table camera for ten seconds. Vary its angle. Then show the
+   ball at different positions and distances in both views for ten seconds.
+   Look for the blue blade cross and green ball circles. The fit needs
+   at least 16 distinct blade poses and 16 paired ball observations, with
+   every fifth observation held out for evaluation. Repeat Setup if the
+   fit fails. The old vertical drop line does not identify both lenses.
+3. Support the paddle level at a comfortable drop position with room
+   on both sides of the joint limits. Clear the paddle path. **Ready**
+   energizes the joints at the measured pose and remembers that target
+   for this session. Remove the support from the path. At **Drop now**
+   release a 40 mm ball over the center, about 15–20 cm above the blade.
+   The learner needs consecutive descending sightings in both views.
+   While playing, the window shows changes to the five joint targets in
+   degrees. The gripper holds. The requested profile uses acceleration
+   100 raw, speed 35°/s and a local range up to ±8° within calibrated travel.
+4. After loss of the ball, six seconds of play, or **Return**, wait for
+   **Drop now** again. A separate return controller steps toward the same
+   target by up to 0.8° per exchange and checks five consecutive encoder
+   readings within 1.5° on all five axes. Missed releases leave it waiting.
+   No return motion trains the learner. **Hold** or **Esc** cancels repeated
+   play. A failed exchange or stale camera feed also ends the loop.
+   Ready after Hold uses the same session target. To set another drop
+   position, support the arm, choose **Release**, reposition and press
+   Ready. Closing the window requests hold and disconnects without
+   disabling torque. A disconnected bus cannot confirm a hold.
+
+The local fit in `runs/ready/survey.json` is reused with matching camera
+indices, rotations and arm alignment. PAN can track modest table-camera
+turns from blade bearings. Repeat Setup for a changed wrist mount, grip,
+camera translation, zoom or swapped cameras. A saved index cannot identify
+physical camera swaps. Keep the scene bright enough for the blade cross.
+
+**Learning across attempts.** During play the control loop copies completed
+motor fits about every quarter second when there is new evidence. A worker
+flushes and atomically replaces `runs/ready/<profile-and-prior>/learner.npz`.
+The final save waits for pending writes on each played attempt. Only measured
+intervals following acknowledged targets count. The statistics include
+the regression matrices, competitive evidence and sample counts. Pending
+actions, optical history, arming and the drop pose never reload from disk.
+Numeric logs in `runs/ready/drops` include the starting memory for offline
+replay. Keep this local directory when updating the checkout.
+
+**Compare fresh starts** trains each drop from the original table prior and
+saves separately under `comparison` alongside the main checkpoint. Clear
+the checkbox to resume the main learner. [Control 16](artifacts/real_bouncing/control16/README.md)
+found both gains and regressions from carrying state. A growing update
+count measures experience. Score performance separately.
 
 ### Single-drop practice
 

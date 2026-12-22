@@ -41,7 +41,7 @@ class Encounter:
         role = RANGE_ROLES.get(role,role)
         if role not in ("hold","reset","cold","frozen","issued","broken","compete","carry","rotated"):
             raise ValueError("Unknown controller")
-        if memory is not None and role not in ("carry","rotated"):
+        if memory is not None and role not in ("carry","rotated") and self.role != "pan":
             raise ValueError("Only carry roles accept a motor history")
         base = role if role in ("cold","reset") else "goal_frozen"
         self.policy, self.goal = build(model,q,base)
