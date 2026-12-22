@@ -76,6 +76,39 @@ This first experiment measures the body and the visual response. It does
 not issue the bouncing policy. No recorded trace automatically becomes a
 live motor checkpoint.
 
+### Reading the wrist response
+
+The `response` section scores next-sample movement of the selected axis.
+It uses verified target increments and measured angles. A late exchange,
+timing gap or discontinuous reference discards the previous sequence.
+The final 30% of valid pairs are scored before each online update.
+`mae_deg` is the mean absolute error in degrees, so lower is better.
+
+| Field | Meaning |
+| --- | --- |
+| transferred | CL651 table response updated with two public CL694 simulation records |
+| frozen | Transferred memory after earlier sessions and the first 70% of this session |
+| online | Same initialization with continued updates on the last 30% |
+| cold | Starts from zero on the current session and continues learning |
+| still, last_motion | Predict zero movement or repeat the preceding measured change |
+
+For a transfer check after two attended probes, replay the newer log with
+the earlier one as history. Use original timestamped filenames in time order.
+
+```powershell
+& $python -m scripts.bouncing.identify --analyze <newer-file> --history <earlier-file>
+```
+
+History is opt-in, used in offline analysis only and never mixed between
+demo and hardware. The model fits six command increments per joint. The
+initial public kernel uses the table sensor timing, so the operating clock
+itself can introduce error. `association.extra_intervals` is the best shift
+between issued increments and measured changes over zero to five additional
+sampling intervals. Zero means the next measurement. Repeated motion can
+make several shifts plausible. A missing association indicates insufficient
+variation, weak correlation or a gap. Use these numbers for comparisons,
+not as measured servo latency or a correction to strike timing.
+
 ## Live CL694 shadow
 
 Run `./Start-Bouncing.ps1` in PowerShell or open [Ball monitor](http://127.0.0.1:8788/).

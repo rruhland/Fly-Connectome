@@ -68,7 +68,7 @@ def correspondences(rows,frames):
     return data
 
 
-def analyze(data):
+def analyze(data, history=()):
     rows = data["exchanges"]
     result = dict(exchanges=len(rows),demo=data["demo"])
     if "failure" in data:
@@ -78,6 +78,12 @@ def analyze(data):
     result["motion_deg"] = np.rad2deg(np.ptp([r["q"] for r in rows],axis=0)).round(3).tolist()
     result["cycle_ms_p50_p95"] = np.round(1000*np.percentile(
         [r["ack"]-r["start"] for r in rows],[50,95]),2).tolist()
+    if "axis" in data:
+        from scripts.continual.bounce_body_score import drop, table
+        from scripts.continual.bounce_probe import score, seeded
+        earlier = (drop(Path(f"artifacts/cl694_encounter_repeat/reset-{i}.json.gz"))
+                   for i in (0,1))
+        result["response"] = score(data, seeded(table(),earlier), history)
     for camera,frames in data["frames"].items():
         matched = correspondences(rows,frames)
         summary = dict(pairs=len(matched))
@@ -199,9 +205,19 @@ def main():
     group.add_argument("--demo",action="store_true")
     group.add_argument("--attended",action="store_true")
     group.add_argument("--analyze",type=Path)
+    parser.add_argument("--history",type=Path,nargs="+",
+                        help="Earlier original timestamped logs for offline replay, oldest first")
     args = parser.parse_args()
+    if args.history and not args.analyze:
+        parser.error("--history requires --analyze")
     if args.analyze:
-        print(json.dumps(analyze(json.loads(args.analyze.read_text())),indent=2))
+        paths = [*(args.history or []), args.analyze]
+        if args.history:
+            if not all(p.stem.isdecimal() for p in paths) or any(
+                    int(a.stem) >= int(b.stem) for a,b in zip(paths,paths[1:])):
+                parser.error("Use original timestamped filenames, earliest to latest")
+        *history, data = [json.loads(path.read_text(encoding="utf8")) for path in paths]
+        print(json.dumps(analyze(data, history),indent=2))
         return
     model = CL694()
     if args.demo:
