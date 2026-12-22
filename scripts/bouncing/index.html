@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ball monitor · SO-101</title>
+  <link href="/style.css" rel="stylesheet">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <div class="row"><svg viewBox="0 0 40 40" width="42" height="42" aria-hidden="true">
+      <rect width="40" height="40" rx="11" fill="#123e41"/>
+      <path d="M6 27Q14 0 21 26Q28 9 34 26" stroke="#acedd3" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+      <circle cx="25.5" cy="11" r="4.5" fill="#ff9944"/></svg>
+      <div><small>SO-101 &nbsp; / &nbsp; REAL BOUNCING</small><h1>Ball monitor</h1></div>
+    </div>
+    <div class="row"><span class="lock">Motor output off</span><a href="http://localhost:8000/manual?robot=SO-101-Arm" target="_blank" rel="noopener noreferrer">LeLab ↗</a></div>
+  </header>
+  <section class="toolbar row">
+    <button id="power">Start cameras</button>
+    <label class="row"><input id="track" type="checkbox" role="switch" checked>Ball tracking</label>
+    <label>Ball <select id="color"><option value="orange">Orange</option><option value="white">White</option></select></label>
+    <span class="grow"></span><span id="sync">Cameras off</span>
+  </section>
+  <div class="grid" id="views"></div>
+  <template id="view">
+    <article>
+      <div class="row cap"><h2></h2><span class="rate">— fps</span></div>
+      <div class="screen"><canvas width="640" height="480"></canvas><div class="message">Camera off</div></div>
+      <div class="row footer"><b>Idle</b><span class="position">640 × 480</span></div>
+    </article>
+  </template>
+  <section class="row captures">
+    <div class="grow"><h2>Visibility test</h2><span id="note" role="status">Save both views together with the ball held still or out of frame.</span></div>
+    <button class="secondary" id="held" disabled>Save held ball</button>
+    <button class="secondary" id="empty" disabled>Save empty scene</button>
+  </section>
+  <section class="panel">
+    <div class="row"><h2>LeLab motor bridge</h2><span class="tag">Read only</span><span class="grow"></span><strong id="connection">Not linked</strong></div>
+    <form class="row" id="link">
+      <input type="password" id="owner" placeholder="LeLab session owner" aria-label="LeLab session owner" autocomplete="off" required minlength="16" maxlength="100">
+      <button>Link telemetry</button>
+      <span>In the active LeLab tab, open Agent control → Agent connection details.</span>
+    </form>
+    <div id="linked" hidden><div id="joints"></div><div class="row"><span id="health" class="grow"></span><button class="secondary" id="unlink">Unlink telemetry</button></div></div>
+    <p id="error" role="alert"></p>
+  </section>
+</main>
+</body></html>

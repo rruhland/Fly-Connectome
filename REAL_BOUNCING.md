@@ -1,5 +1,53 @@
 # SO-101 paddle bouncing on this machine
 
+## Live cameras and read-only joint monitor
+
+Run `./Start-Bouncing.ps1` in PowerShell or open [Ball monitor](http://127.0.0.1:8788/).
+The launcher reuses the running local server. To rebuild the Windows environment,
+install `python -m pip install -e ".[real-bouncing,table-tennis,test,data]"`.
+
+1. In the existing LeLab Follower control tab, stop camera previews so the two USB
+   cameras are free. Leave the arm controls alone. The monitor uses the saved
+   Tabletop View and Arm View camera indices and rotations. Check the labels on
+   screen after unplugging or reordering cameras.
+2. Choose **Start cameras**. **Ball tracking** toggles the marker and recent
+   path independently. Choose orange or white. **Stop cameras** releases the USB
+   streams so LeLab can use them again. Closing the monitor also stops capture
+   after the last request expires. One monitor tab is intended at a time.
+3. To see live joint angles, use **Agent control → Agent connection details**
+   in the active LeLab tab. Enter the session owner in **Link telemetry**.
+   The key stays in memory for the current page. Unlinking or reloading clears it.
+   Leave agent control disabled. The monitor only polls LeLab's status endpoint.
+   It never sends heartbeats, requests a lease, changes torque or stages a route.
+4. With a stationary ball in view, use **Save held ball**. Repeat without the
+   ball using **Save empty scene**. The monitor saves private RGB pairs under
+   `runs/visibility/{held,empty}/` as external-first NumPy arrays. For these
+   files run `python -m scripts.continual.view_margin runs/visibility` in WSL.
+   The separate LeLab JPEG importer below is for previously exported packets.
+
+The [live tracker](scripts/bouncing/cameras.py) uses color and circularity.
+Each candidate is a pixel center and radius. The path resets on loss. Read skew
+measures host arrival times, not exposure timestamps. The two cameras delivered
+about 20 fps at 640 × 480 even when the driver reported 30. This check does not
+provide 3D registration, a measured impact deadline or continuous ball tracking
+through occlusion.
+
+### Motor interface
+
+[MotorBridge](scripts/bouncing/bridge.py) accepts a five-axis issued increment
+and the learner's radian stride for a single step from rest. Output defaults off.
+The web service only instantiates `Monitor` and exposes no motor commands.
+The separate command adapter requires a healthy, aligned, already holding LeLab
+session. It takes fresh feedback and submits direct joint waypoints through
+LeLab's existing asynchronous route certification and Apply protocol, preserving
+the gripper, applied caps and Cancel/hold. It rejects expired proposals and
+unrelated plans. LeLab remains the only serial owner. The adapter has been
+tested with a simulated transport only. It is not a continuous 60 Hz servo loop.
+The camera markers never trigger motion. Connecting the learner to physical
+feedback still requires the registration and timing work below.
+
+## Offline checks
+
 Start from the root of the `real-bouncing` worktree. Both commands are offline.
 They leave the LeLab service, cameras, servo bus and archived studies untouched.
 
@@ -78,8 +126,8 @@ cannot be used as the learner's moving stereo stream.
   encoder timestamps, processing delay and bus time. CL694 assumes a 60 Hz
   schedule with a wrist exposure between successive 30 Hz external frames.
   Its reported motor p99 reached 29.17 ms against 16.67 ms per cycle.
-- Rehearse proposed commands against recordings before adding a live output
-  path. Keep LeLab as the single bus owner and retain its calibrated travel,
+- Rehearse proposed commands against recordings before enabling motor output.
+  Keep LeLab as the single bus owner and retain its calibrated travel,
   collision checks, thermal and fault handling, communication-loss stop and
   Cancel/hold. The five motor outputs are normalized simulated actions.
   Never send them as raw servo positions or LeLab angle deltas.
