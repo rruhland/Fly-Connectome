@@ -51,6 +51,7 @@ bounced the physical ball here. Control of a different arm is unverified.
 | [Control 11](control11/README.md) | Staggered camera rehearsal gave 79 selective, 76 frozen, 70 CL694 and 42 passive. One drop supplied the entire gain over freezing. | Measure release latency, compare controllers and keep motor updates local to a drop. |
 | [Control 12](control12/README.md) | The fixed view reduced median recognition from 200 to 133 ms but lost 17 simulated rises. | Keep stereo onset and compare the alternative during replay only. |
 | [Vision 09](vision09/README.md) | Optical estimates matched 333/351 simulated rises with no extras. CL694 scored 91 vs 80 selective and 81 frozen. | Report candidates after hold. Compare with attended observations. |
+| [Control 13](control13/README.md) | On the same drops, table steering without extra cues scored 116 selective and 117 frozen. Added centering cost 32 frozen rises. | Replicate under fresh timing and check optical distortion near contact. |
 
 Each study has a protocol, results, limitations and reproduction command.
 The panels overlap. Do not sum their wins or treat repeated simulations as
