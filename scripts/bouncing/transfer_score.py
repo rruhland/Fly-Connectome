@@ -7,6 +7,7 @@ from pathlib import Path
 import numpy as np
 
 from scripts.continual.bounce_transfer import confidence, transfer
+from scripts.continual.bounce_compete import Competitive
 from . import pan_score as study
 
 ROOT = Path("artifacts/real_bouncing/control17")
@@ -45,14 +46,43 @@ class Trace:
                     short_delta=(after.evidence[:7]-before.evidence[:7]).round(4).tolist())
 
 
-def run(panel,model):
+def factory_for(bench,role,memory,traces):
+    def factory(*args):
+        if role in ("frozen","cl694"):
+            return bench.Attempt(*args)
+        part = "confidence" if role in ("cold","displaced") else role
+        trial = bench.Attempt(*args,memory=transfer(memory,part))
+        if role=="cold":
+            trial.drop.learner = Competitive(trial.drop.player)
+        learner = trial.drop.learner
+        confidence(learner,memory,part)
+        if role=="displaced":
+            for x in (learner.count,learner.evidence):
+                x[:] = np.roll(x,len(x)//2)
+        traces.append(Trace(learner))
+        return trial
+    return factory
+
+
+def finish(trace,role,prior):
+    current = trace.learner.export()
+    if role=="displaced" and prior is not None:
+        # Only the readout is displaced. Write this drop back at true horizons.
+        current.count += prior.count-trace.start.count
+        current.evidence += prior.evidence-trace.start.evidence
+    return current
+
+
+def run(panel,model,*,panels=PANELS,roles=ROLES,root=ROOT,reverse=False,make=factory_for):
     from scripts.experimental import tt1060_bounce_world as physics
     from scripts.experimental.tt1061_wrist_bounce import WristWorld
     bench = study.bench
-    history = {k:None for k in ROLES}
+    history = {k:None for k in roles}
     rows = []
     sequence = (["nominal","nominal","mixed","mixed","load","load"]
                 if panel=="switch" else [panel]*4)
+    if reverse:
+        sequence.reverse()
     for index in range(0,len(sequence),2 if panel=="switch" else 4):
         regime = sequence[index]
         with closing(WristWorld(physics=study.PANELS[regime][1])) as world:
@@ -60,24 +90,23 @@ def run(panel,model):
             policy,_ = bench.build(model,bench.encoder(world),"reset")
             rig = bench.register(world,policy.motor.__self__.player.arm)
             for j in range(index,index+(2 if panel=="switch" else 4)):
-                seed = PANELS[panel]+j
+                seed = panels[panel]+j
                 degrees = ((3,7),(-2,-6),(1,-9),(-3,8))[j%4]
                 skew = (1,-1)[j%2]
                 results = {}
-                for role in ROLES:
+                for role in roles:
                     traces = []
-                    def factory(*args):
-                        trial = bench.Attempt(*args,memory=transfer(history[role],role))
-                        learner = trial.drop.learner
-                        confidence(learner,history[role],role)
-                        traces.append(Trace(learner))
-                        return trial
+                    factory = make(bench,role,history[role],traces)
+                    base = {"frozen":"pan_frozen","cold":"pan_cold","cl694":"reset"}.get(role,"pan")
                     trials = []
                     with study.change_view(world,physics,degrees):
-                        result = bench.play(world,model,rig,seed,"pan",skew,
+                        result = bench.play(world,model,rig,seed,base,skew,
                                             factory=factory,audit=trials.append)
-                    result["trace"] = traces[0].report()
-                    history[role] = traces[0].learner.export()
+                    if traces:
+                        result["trace"] = traces[0].report()
+                        history[role] = finish(traces[0],role,history[role])
+                    if hasattr(trials[0],"alignment"):
+                        result["readouts"] = trials[0].alignment.summary()
                     commands = np.array([x["issued"][:5] for x in trials[0].session.log])
                     if role=="fresh":
                         baseline = commands
@@ -87,12 +116,12 @@ def run(panel,model):
                     results[role] = result
                 print(panel,seed,{k:r["score"] for k,r in results.items()},flush=True)
                 rows.append(dict(seed=seed,regime=regime,skew=skew,degrees=degrees,roles=results))
-    (ROOT/f"{panel}.json").write_bytes((json.dumps(rows,indent=2,allow_nan=False)+"\n").encode())
+    (root/f"{panel}.json").write_bytes((json.dumps(rows,indent=2,allow_nan=False)+"\n").encode())
     return rows
 
 
 def report(rows):
-    for name in ROLES:
+    for name in rows[0]["roles"]:
         ys = [row["roles"][name] for row in rows]
         scores = np.array([y["score"] for y in ys])
         diff = scores-np.array([r["roles"]["fresh"]["score"] for r in rows])

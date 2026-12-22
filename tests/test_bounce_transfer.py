@@ -55,3 +55,34 @@ def test_cannot_change_confidence_with_pending_history():
         confidence(fit,memory,"confidence")
     with pytest.raises(ValueError):
         transfer(memory,"other")
+
+
+def test_displaced_readout_writes_new_evidence_at_the_real_horizon():
+    from scripts.bouncing.transfer_score import Trace, finish
+    original = learner().export()
+    original.evidence[:] = [1.,2.,3.,4.]
+    original.count[:] = [10,20,30,40]
+    restored = learner(original,"confidence")
+    for v in (restored.count,restored.evidence):
+        v[:] = np.roll(v,2)
+    trace = Trace(restored)
+    restored.evidence[0] += .25
+    restored.count[0] += 1
+    actual = finish(trace,"displaced",original)
+    np.testing.assert_array_equal(actual.evidence,[1.25,2.,3.,4.])
+    np.testing.assert_array_equal(actual.count,[11,20,30,40])
+    np.testing.assert_array_equal(original.count,[10,20,30,40])
+
+
+def test_replay_report_excludes_transferred_score_from_new_evidence():
+    from scripts.bouncing.motor_report import Report
+    motor = learner()
+    motor.evidence.fill(5.)
+    trial = SimpleNamespace(drop=SimpleNamespace(learner=motor))
+    report = Report()
+    report(trial)
+    motor.observe(0,np.zeros(5),np.zeros(5))
+    motor.acknowledge(np.ones(5)*.01)
+    motor.observe(2,np.zeros(5),np.ones(5)*.01)
+    report(trial)
+    assert report.summary()["33-233ms"]["after_hold"]=={"n":1,"advantage":0.}

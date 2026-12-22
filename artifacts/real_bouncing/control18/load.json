@@ -1,0 +1,1011 @@
+[
+  {
+    "seed": 15401,
+    "regime": "load",
+    "skew": 1,
+    "degrees": [
+      3,
+      7
+    ],
+    "roles": {
+      "fresh": {
+        "score": 5,
+        "early": 3,
+        "ticks": 141,
+        "end": "drop",
+        "rises": [
+          0.1516052006084141,
+          0.11338741979005662,
+          0.0932929871535988,
+          0.046119631327416144,
+          0.06349852287789592
+        ],
+        "samples": 56,
+        "clips": 0,
+        "updates": 5775,
+        "cycles": 86,
+        "trigger_ms": 233.33,
+        "trace": {
+          "calls": 55,
+          "weighted": 50,
+          "first_tick": 56,
+          "weight": 0.00892,
+          "early_weight": 0.0,
+          "initial_updates": 0,
+          "initial_count": 0,
+          "new_count": 1155,
+          "short_delta": [
+            0.661,
+            1.4608,
+            0.7839,
+            0.3428,
+            0.1542,
+            -0.1856,
+            0.102
+          ]
+        },
+        "first_change": null
+      },
+      "carry": {
+        "score": 5,
+        "early": 3,
+        "ticks": 141,
+        "end": "drop",
+        "rises": [
+          0.1516052006084141,
+          0.11338741979005662,
+          0.0932929871535988,
+          0.046119631327416144,
+          0.06349852287789592
+        ],
+        "samples": 56,
+        "clips": 0,
+        "updates": 5775,
+        "cycles": 86,
+        "trigger_ms": 233.33,
+        "trace": {
+          "calls": 55,
+          "weighted": 50,
+          "first_tick": 56,
+          "weight": 0.00892,
+          "early_weight": 0.0,
+          "initial_updates": 0,
+          "initial_count": 0,
+          "new_count": 1155,
+          "short_delta": [
+            0.661,
+            1.4608,
+            0.7839,
+            0.3428,
+            0.1542,
+            -0.1856,
+            0.102
+          ]
+        },
+        "first_change": null
+      },
+      "confidence": {
+        "score": 5,
+        "early": 3,
+        "ticks": 141,
+        "end": "drop",
+        "rises": [
+          0.1516052006084141,
+          0.11338741979005662,
+          0.0932929871535988,
+          0.046119631327416144,
+          0.06349852287789592
+        ],
+        "samples": 56,
+        "clips": 0,
+        "updates": 5775,
+        "cycles": 86,
+        "trigger_ms": 233.33,
+        "trace": {
+          "calls": 55,
+          "weighted": 50,
+          "first_tick": 56,
+          "weight": 0.00892,
+          "early_weight": 0.0,
+          "initial_updates": 0,
+          "initial_count": 0,
+          "new_count": 1155,
+          "short_delta": [
+            0.661,
+            1.4608,
+            0.7839,
+            0.3428,
+            0.1542,
+            -0.1856,
+            0.102
+          ]
+        },
+        "first_change": null
+      },
+      "displaced": {
+        "score": 5,
+        "early": 3,
+        "ticks": 141,
+        "end": "drop",
+        "rises": [
+          0.1516052006084141,
+          0.11338741979005662,
+          0.0932929871535988,
+          0.046119631327416144,
+          0.06349852287789592
+        ],
+        "samples": 56,
+        "clips": 0,
+        "updates": 5775,
+        "cycles": 86,
+        "trigger_ms": 233.33,
+        "trace": {
+          "calls": 55,
+          "weighted": 50,
+          "first_tick": 56,
+          "weight": 0.00892,
+          "early_weight": 0.0,
+          "initial_updates": 0,
+          "initial_count": 0,
+          "new_count": 1155,
+          "short_delta": [
+            0.661,
+            1.4608,
+            0.7839,
+            0.3428,
+            0.1542,
+            -0.1856,
+            0.102
+          ]
+        },
+        "first_change": null
+      },
+      "frozen": {
+        "score": 3,
+        "early": 3,
+        "ticks": 192,
+        "end": "rim_or_underside",
+        "rises": [
+          0.1516052006084141,
+          0.11338741979005662,
+          0.0932929871535988
+        ],
+        "samples": 73,
+        "clips": 0,
+        "updates": 0,
+        "cycles": 111,
+        "trigger_ms": 233.33,
+        "first_change": 41
+      },
+      "cold": {
+        "score": 4,
+        "early": 4,
+        "ticks": 192,
+        "end": "drop",
+        "rises": [
+          0.1516052006084141,
+          0.1179820008317507,
+          0.0581916760167529,
+          0.047778557975181934
+        ],
+        "samples": 73,
+        "clips": 0,
+        "updates": 8525,
+        "cycles": 111,
+        "trigger_ms": 233.33,
+        "trace": {
+          "calls": 36,
+          "weighted": 13,
+          "first_tick": 56,
+          "weight": 0.00244,
+          "early_weight": 0.00037,
+          "initial_updates": 0,
+          "initial_count": 0,
+          "new_count": 1705,
+          "short_delta": [
+            -3.4015,
+            -1.983,
+            -1.3675,
+            -0.1978,
+            -0.4991,
+            0.6042,
+            0.945
+          ]
+        },
+        "first_change": 27
+      },
+      "cl694": {
+        "score": 1,
+        "early": 1,
+        "ticks": 34,
+        "end": "Camera survey changed",
+        "rises": [
+          0.1516052006084141
+        ],
+        "samples": 20,
+        "clips": 0,
+        "updates": 1265,
+        "cycles": 32,
+        "trigger_ms": 233.33,
+        "first_change": 29
+      }
+    }
+  },
+  {
+    "seed": 15402,
+    "regime": "load",
+    "skew": -1,
+    "degrees": [
+      -2,
+      -6
+    ],
+    "roles": {
+      "fresh": {
+        "score": 16,
+        "early": 4,
+        "ticks": 357,
+        "end": "drop",
+        "rises": [
+          0.15261365315155873,
+          0.1353148602665708,
+          0.11058813114502741,
+          0.1355507644509213,
+          0.2079490654480043,
+          0.14387530060788212,
+          0.17335765403953762,
+          0.13879350316971073,
+          0.12779297550752022,
+          0.13413500288331237,
+          0.11127856347880094,
+          0.12861820476878671,
+          0.13403008304262443,
+          0.11490468663055498,
+          0.08468635385162604,
+          0.054293797821775236
+        ],
+        "samples": 128,
+        "clips": 0,
+        "updates": 17655,
+        "cycles": 194,
+        "trigger_ms": 233.33,
+        "trace": {
+          "calls": 191,
+          "weighted": 189,
+          "first_tick": 56,
+          "weight": 0.08234,
+          "early_weight": 0.0,
+          "initial_updates": 0,
+          "initial_count": 0,
+          "new_count": 3531,
+          "short_delta": [
+            3.2166,
+            5.704,
+            3.6689,
+            1.3171,
+            0.1941,
+            0.2138,
+            2.2842
+          ]
+        },
+        "first_change": null
+      },
+      "carry": {
+        "score": 17,
+        "early": 4,
+        "ticks": 360,
+        "end": "censored",
+        "rises": [
+          0.15261365315155873,
+          0.1353148602665708,
+          0.11077329737389618,
+          0.140026551637203,
+          0.1467749849915645,
+          0.14678937291477645,
+          0.12581407004928424,
+          0.12708460687774448,
+          0.1531579465459687,
+          0.14409508481057332,
+          0.12858988616605194,
+          0.12213158861362361,
+          0.13933988795762176,
+          0.11153602840857291,
+          0.08614639728049567,
+          0.08438971795492023,
+          0.06529041864639251
+        ],
+        "samples": 129,
+        "clips": 0,
+        "updates": 23540,
+        "cycles": 195,
+        "trigger_ms": 233.33,
+        "trace": {
+          "calls": 195,
+          "weighted": 189,
+          "first_tick": 54,
+          "weight": 0.16768,
+          "early_weight": 0.03221,
+          "initial_updates": 5775,
+          "initial_count": 1155,
+          "new_count": 3553,
+          "short_delta": [
+            7.0775,
+            8.6015,
+            5.8106,
+            1.8199,
+            1.4933,
+            1.5982,
+            3.6224
+          ]
+        },
+        "first_change": 32
+      },
+      "confidence": {
+        "score": 17,
+        "early": 4,
+        "ticks": 360,
+        "end": "censored",
+        "rises": [
+          0.15261365315155873,
+          0.1353148602665708,
+          0.11058813114502741,
+          0.1355507644509213,
+          0.16563057446273954,
+          0.1497233628621102,
+          0.18470743452462757,
+          0.1505494418967932,
+          0.11844792534189819,
+          0.1356003000236934,
+          0.12331202273557995,
+          0.14915770156142627,
+          0.11293700357044512,
+          0.12572095526893867,
+          0.13527466132714205,
+          0.17960937880304995,
+          0.1380108530676547
+        ],
+        "samples": 129,
+        "clips": 0,
+        "updates": 17765,
+        "cycles": 195,
+        "trigger_ms": 233.33,
+        "trace": {
+          "calls": 202,
+          "weighted": 202,
+          "first_tick": 54,
+          "weight": 0.11178,
+          "early_weight": 0.03807,
+          "initial_updates": 0,
+          "initial_count": 1155,
+          "new_count": 3553,
+          "short_delta": [
+            4.2488,
+            5.9626,
+            5.386,
+            4.3666,
+            3.0767,
+            2.4422,
+            4.2458
+          ]
+        },
+        "first_change": 57
+      },
+      "displaced": {
+        "score": 15,
+        "early": 4,
+        "ticks": 351,
+        "end": "drop",
+        "rises": [
+          0.15261365315155873,
+          0.1353148602665708,
+          0.11058813114502741,
+          0.1355507644509213,
+          0.2079490654480043,
+          0.14387530060788212,
+          0.1929692101460858,
+          0.1948525891283721,
+          0.17783313713183913,
+          0.1679913066745946,
+          0.13970580223343299,
+          0.09969887858009319,
+          0.08623299884146585,
+          0.06780231680081217,
+          0.0557024977410705
+        ],
+        "samples": 126,
+        "clips": 0,
+        "updates": 17325,
+        "cycles": 191,
+        "trigger_ms": 233.33,
+        "trace": {
+          "calls": 194,
+          "weighted": 136,
+          "first_tick": 58,
+          "weight": 0.06542,
+          "early_weight": 0.00315,
+          "initial_updates": 0,
+          "initial_count": 1155,
+          "new_count": 3465,
+          "short_delta": [
+            3.7064,
+            7.0292,
+            5.5036,
+            4.5603,
+            3.3595,
+            2.8342,
+            3.9658
+          ]
+        },
+        "first_change": 81
+      },
+      "frozen": {
+        "score": 17,
+        "early": 4,
+        "ticks": 360,
+        "end": "censored",
+        "rises": [
+          0.15261365315155873,
+          0.1353148602665708,
+          0.11058813114502741,
+          0.1355507644509213,
+          0.2079490654480043,
+          0.14387530060788212,
+          0.1929692101460858,
+          0.1894506626976824,
+          0.17605242674450872,
+          0.1499058440440788,
+          0.12798594677660424,
+          0.11253277466458722,
+          0.10595139657234998,
+          0.1033089311958888,
+          0.08499382206212558,
+          0.06737142381256489,
+          0.05271397245280118
+        ],
+        "samples": 129,
+        "clips": 0,
+        "updates": 0,
+        "cycles": 195,
+        "trigger_ms": 233.33,
+        "first_change": 81
+      },
+      "cold": {
+        "score": 5,
+        "early": 5,
+        "ticks": 181,
+        "end": "rim_or_underside",
+        "rises": [
+          0.15261365315155873,
+          0.11483143955278918,
+          0.07867055472751616,
+          0.06306536789517869,
+          0.04624726731296169
+        ],
+        "samples": 69,
+        "clips": 0,
+        "updates": 7975,
+        "cycles": 106,
+        "trigger_ms": 233.33,
+        "trace": {
+          "calls": 48,
+          "weighted": 0,
+          "first_tick": null,
+          "weight": 0.0,
+          "early_weight": 0.0,
+          "initial_updates": 0,
+          "initial_count": 1705,
+          "new_count": 1595,
+          "short_delta": [
+            -7.7221,
+            -4.2839,
+            -0.4039,
+            -1.0798,
+            0.4216,
+            -0.2519,
+            -0.0416
+          ]
+        },
+        "first_change": 27
+      },
+      "cl694": {
+        "score": 1,
+        "early": 1,
+        "ticks": 34,
+        "end": "Camera survey changed",
+        "rises": [
+          0.15261365315155873
+        ],
+        "samples": 20,
+        "clips": 0,
+        "updates": 1265,
+        "cycles": 32,
+        "trigger_ms": 233.33,
+        "first_change": 29
+      }
+    }
+  },
+  {
+    "seed": 15403,
+    "regime": "load",
+    "skew": 1,
+    "degrees": [
+      1,
+      -9
+    ],
+    "roles": {
+      "fresh": {
+        "score": 2,
+        "early": 2,
+        "ticks": 92,
+        "end": "Optical stream expired",
+        "rises": [
+          0.14427767151721738,
+          0.09421060454127672
+        ],
+        "samples": 40,
+        "clips": 0,
+        "updates": 3135,
+        "cycles": 61,
+        "trigger_ms": 233.33,
+        "trace": {
+          "calls": 41,
+          "weighted": 21,
+          "first_tick": 48,
+          "weight": 0.00373,
+          "early_weight": 0.0,
+          "initial_updates": 0,
+          "initial_count": 0,
+          "new_count": 627,
+          "short_delta": [
+            0.8706,
+            1.532,
+            0.956,
+            0.4029,
+            -0.1237,
+            -0.3434,
+            -0.4466
+          ]
+        },
+        "first_change": null
+      },
+      "carry": {
+        "score": 3,
+        "early": 3,
+        "ticks": 94,
+        "end": "drop",
+        "rises": [
+          0.14427767151721738,
+          0.10659269900306967,
+          0.04628864714681824
+        ],
+        "samples": 40,
+        "clips": 0,
+        "updates": 26675,
+        "cycles": 62,
+        "trigger_ms": 233.33,
+        "trace": {
+          "calls": 41,
+          "weighted": 41,
+          "first_tick": 48,
+          "weight": 0.32507,
+          "early_weight": 0.20982,
+          "initial_updates": 23540,
+          "initial_count": 4708,
+          "new_count": 627,
+          "short_delta": [
+            1.6607,
+            2.2643,
+            1.9476,
+            0.9046,
+            0.1831,
+            0.2488,
+            0.4383
+          ]
+        },
+        "first_change": 24
+      },
+      "confidence": {
+        "score": 2,
+        "early": 2,
+        "ticks": 92,
+        "end": "Optical stream expired",
+        "rises": [
+          0.14427767151721738,
+          0.09421060454127672
+        ],
+        "samples": 40,
+        "clips": 1,
+        "updates": 3135,
+        "cycles": 61,
+        "trigger_ms": 233.33,
+        "trace": {
+          "calls": 45,
+          "weighted": 45,
+          "first_tick": 48,
+          "weight": 0.22187,
+          "early_weight": 0.21068,
+          "initial_updates": 0,
+          "initial_count": 4708,
+          "new_count": 627,
+          "short_delta": [
+            0.7823,
+            0.7274,
+            0.2241,
+            0.0564,
+            0.1259,
+            0.0687,
+            0.0504
+          ]
+        },
+        "first_change": 40
+      },
+      "displaced": {
+        "score": 2,
+        "early": 2,
+        "ticks": 92,
+        "end": "Optical stream expired",
+        "rises": [
+          0.14427767151721738,
+          0.09421060454127672
+        ],
+        "samples": 40,
+        "clips": 0,
+        "updates": 3135,
+        "cycles": 61,
+        "trigger_ms": 233.33,
+        "trace": {
+          "calls": 41,
+          "weighted": 3,
+          "first_tick": 110,
+          "weight": 0.00062,
+          "early_weight": 0.0,
+          "initial_updates": 0,
+          "initial_count": 4620,
+          "new_count": 627,
+          "short_delta": [
+            0.9154,
+            0.985,
+            0.4913,
+            0.1592,
+            -0.0851,
+            -0.1234,
+            -0.185
+          ]
+        },
+        "first_change": 53
+      },
+      "frozen": {
+        "score": 2,
+        "early": 2,
+        "ticks": 92,
+        "end": "Optical stream expired",
+        "rises": [
+          0.14427767151721738,
+          0.09421060454127672
+        ],
+        "samples": 40,
+        "clips": 1,
+        "updates": 0,
+        "cycles": 61,
+        "trigger_ms": 233.33,
+        "first_change": 53
+      },
+      "cold": {
+        "score": 3,
+        "early": 3,
+        "ticks": 124,
+        "end": "rim_or_underside",
+        "rises": [
+          0.14427767151721738,
+          0.09945311525893197,
+          0.05277570039786905
+        ],
+        "samples": 50,
+        "clips": 0,
+        "updates": 4785,
+        "cycles": 77,
+        "trigger_ms": 233.33,
+        "trace": {
+          "calls": 34,
+          "weighted": 0,
+          "first_tick": null,
+          "weight": 0.0,
+          "early_weight": 0.0,
+          "initial_updates": 0,
+          "initial_count": 3300,
+          "new_count": 957,
+          "short_delta": [
+            -7.7812,
+            -3.8833,
+            -0.7058,
+            -0.0133,
+            -0.7559,
+            0.3808,
+            -0.1146
+          ]
+        },
+        "first_change": 24
+      },
+      "cl694": {
+        "score": 1,
+        "early": 1,
+        "ticks": 34,
+        "end": "Camera survey changed",
+        "rises": [
+          0.14427767151721738
+        ],
+        "samples": 20,
+        "clips": 0,
+        "updates": 1265,
+        "cycles": 32,
+        "trigger_ms": 233.33,
+        "first_change": 24
+      }
+    }
+  },
+  {
+    "seed": 15404,
+    "regime": "load",
+    "skew": -1,
+    "degrees": [
+      -3,
+      8
+    ],
+    "roles": {
+      "fresh": {
+        "score": 12,
+        "early": 4,
+        "ticks": 241,
+        "end": "drop",
+        "rises": [
+          0.14187907386148324,
+          0.13934197457585573,
+          0.10850433099283241,
+          0.11895608827485749,
+          0.10481226162842594,
+          0.10258681279558424,
+          0.1171057729009013,
+          0.10385324991329159,
+          0.08858931667623593,
+          0.08966582391831412,
+          0.08380642534311966,
+          0.06171066750395071
+        ],
+        "samples": 89,
+        "clips": 0,
+        "updates": 11605,
+        "cycles": 136,
+        "trigger_ms": 133.33,
+        "trace": {
+          "calls": 119,
+          "weighted": 115,
+          "first_tick": 42,
+          "weight": 0.02308,
+          "early_weight": 7e-05,
+          "initial_updates": 0,
+          "initial_count": 0,
+          "new_count": 2321,
+          "short_delta": [
+            1.175,
+            1.9916,
+            2.6427,
+            1.9271,
+            1.6201,
+            1.6711,
+            2.2121
+          ]
+        },
+        "first_change": null
+      },
+      "carry": {
+        "score": 4,
+        "early": 4,
+        "ticks": 167,
+        "end": "drop",
+        "rises": [
+          0.14187907386148324,
+          0.11613974908467628,
+          0.1003462403097608,
+          0.07506274174931504
+        ],
+        "samples": 65,
+        "clips": 0,
+        "updates": 34210,
+        "cycles": 99,
+        "trigger_ms": 133.33,
+        "trace": {
+          "calls": 51,
+          "weighted": 51,
+          "first_tick": 42,
+          "weight": 0.35905,
+          "early_weight": 0.30684,
+          "initial_updates": 26675,
+          "initial_count": 5335,
+          "new_count": 1507,
+          "short_delta": [
+            2.9654,
+            1.7489,
+            -0.7687,
+            -1.4803,
+            -1.7422,
+            -1.7946,
+            -1.611
+          ]
+        },
+        "first_change": 21
+      },
+      "confidence": {
+        "score": 17,
+        "early": 4,
+        "ticks": 360,
+        "end": "censored",
+        "rises": [
+          0.14187907386148324,
+          0.13934197457585573,
+          0.10850433099283241,
+          0.11856802637063413,
+          0.10604231121948882,
+          0.11753166000259241,
+          0.1120032803952058,
+          0.15115450033170452,
+          0.13177149329485638,
+          0.13586220889616385,
+          0.1589949204133978,
+          0.16606934830654652,
+          0.18735764911250175,
+          0.16042104235163568,
+          0.16608021368631576,
+          0.13161178472822166,
+          0.10933106722360697
+        ],
+        "samples": 129,
+        "clips": 0,
+        "updates": 18095,
+        "cycles": 195,
+        "trigger_ms": 133.33,
+        "trace": {
+          "calls": 202,
+          "weighted": 202,
+          "first_tick": 42,
+          "weight": 0.26822,
+          "early_weight": 0.23788,
+          "initial_updates": 0,
+          "initial_count": 5335,
+          "new_count": 3619,
+          "short_delta": [
+            3.5954,
+            5.5431,
+            5.2756,
+            4.917,
+            3.5913,
+            2.5146,
+            4.4763
+          ]
+        },
+        "first_change": 48
+      },
+      "displaced": {
+        "score": 13,
+        "early": 4,
+        "ticks": 255,
+        "end": "drop",
+        "rises": [
+          0.14187907386148324,
+          0.13934197457585573,
+          0.10850433099283241,
+          0.11895608827485749,
+          0.10481226162842594,
+          0.10258681279558424,
+          0.1171057729009013,
+          0.11378062047227133,
+          0.15095902206252165,
+          0.10314468897300544,
+          0.07692500440184413,
+          0.048420456911459464,
+          0.04927165832192704
+        ],
+        "samples": 94,
+        "clips": 0,
+        "updates": 12375,
+        "cycles": 143,
+        "trigger_ms": 133.33,
+        "trace": {
+          "calls": 131,
+          "weighted": 35,
+          "first_tick": 192,
+          "weight": 0.00334,
+          "early_weight": 0.0,
+          "initial_updates": 0,
+          "initial_count": 5247,
+          "new_count": 2475,
+          "short_delta": [
+            1.1343,
+            2.5364,
+            2.5063,
+            2.2058,
+            1.8488,
+            0.6299,
+            1.0968
+          ]
+        },
+        "first_change": 84
+      },
+      "frozen": {
+        "score": 13,
+        "early": 4,
+        "ticks": 249,
+        "end": "drop",
+        "rises": [
+          0.14187907386148324,
+          0.13934197457585573,
+          0.10850433099283241,
+          0.11895608827485749,
+          0.10481226162842594,
+          0.10258681279558424,
+          0.1171057729009013,
+          0.11378062047227133,
+          0.15095902206252165,
+          0.10314468897300544,
+          0.07692500440184413,
+          0.048420456911459464,
+          0.04934480915855821
+        ],
+        "samples": 92,
+        "clips": 0,
+        "updates": 0,
+        "cycles": 140,
+        "trigger_ms": 133.33,
+        "first_change": 84
+      },
+      "cold": {
+        "score": 2,
+        "early": 2,
+        "ticks": 159,
+        "end": "rim_or_underside",
+        "rises": [
+          0.14187907386148324,
+          0.07405305059412348
+        ],
+        "samples": 62,
+        "clips": 0,
+        "updates": 7095,
+        "cycles": 95,
+        "trigger_ms": 133.33,
+        "trace": {
+          "calls": 33,
+          "weighted": 0,
+          "first_tick": null,
+          "weight": 0.0,
+          "early_weight": 0.0,
+          "initial_updates": 0,
+          "initial_count": 4257,
+          "new_count": 1419,
+          "short_delta": [
+            -7.8873,
+            -4.95,
+            -1.3023,
+            -1.8106,
+            -1.0548,
+            -0.7605,
+            -0.1838
+          ]
+        },
+        "first_change": 21
+      },
+      "cl694": {
+        "score": 1,
+        "early": 1,
+        "ticks": 34,
+        "end": "Camera survey changed",
+        "rises": [
+          0.14187907386148324
+        ],
+        "samples": 20,
+        "clips": 0,
+        "updates": 2030,
+        "cycles": 32,
+        "trigger_ms": 133.33,
+        "first_change": 22
+      }
+    }
+  }
+]
