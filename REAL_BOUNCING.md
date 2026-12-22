@@ -4,9 +4,59 @@
 
 The [research index](artifacts/real_bouncing/README.md) separates rendered
 closed-loop tests, hardware observations and remaining transfer work. The
-browser is a shadow display. There is a separate attended identification
-tool in this checkout. It uses the Sandbox controller as a library. The
+browser is a shadow display. Separate attended identification and single-drop
+tools in this checkout use the Sandbox controller as a library. The
 operator chooses each measurement. It never resumes on reconnect.
+
+### Single-drop practice
+
+Use the project root. The first command below uses simulated cameras and
+the Sandbox test bus. The second checks both real camera feeds, with no
+serial access. The [Control 11 results](artifacts/real_bouncing/control11/README.md)
+show where this setup missed or reacted late. Physical play is unverified.
+
+```powershell
+$env:MUJOCO_GL = "glfw"
+$env:OPENBLAS_NUM_THREADS = "1"
+$env:PYTHONPATH = (Resolve-Path src).Path
+$python = "..\SO-101-Sandbox\.venv\Scripts\python.exe"
+.\.venv\Scripts\python -m scripts.bouncing.practice --demo
+& $python -m scripts.bouncing.practice
+```
+
+For the first physical test, check a camera-only fall and measure a wrist
+reversal as described below. In the monitor use **Auto** with normal
+exposure. Keep both cameras running. Disconnect LeLab's manual preview
+and unlink telemetry so the local Sandbox controller can own the bus.
+An attended session starts with `& $python -m scripts.bouncing.practice --attended`.
+
+1. **READ** opens the configured port. With the arm supported and torque
+   off, type **SURVEY**. Move the blade by hand for 20 seconds through
+   different positions and orientations. Show the 40 mm ball in varied
+   positions in both cameras. Repeat **SURVEY** to add observations.
+   **FIT** checks withheld poses, fits both views and estimates grip roll.
+   This session uses its own encoders and does not import a dashboard fit.
+2. Secure the base, support the arm with the paddle level, and clear the
+   path around it. Keep the cutoff accessible. Type **HOLD** to request a
+   hold at the current pose. Have the ball ready over the blade.
+3. **PASSIVE** records one held-paddle trial. **DROP** selects online
+   Goal with a fresh competitive inverse. **FROZEN** keeps the table
+   inverse. **CL694** selects the original controller. Each selection
+   starts one window. Wait for the ready message and drop from about
+   20–25 cm above the center. Keep hands out of the stroke path. A
+   lowering hand or bad detection can also look like a release.
+4. The controller waits up to 10 seconds for two descending paired
+   observations. It can then drive five joints for up to six seconds
+   at 35°/s, acceleration 100 raw, with targets within 8° of each
+   starting reference. This bounds requested targets only. It keeps
+   the gripper target. Ctrl+C requests a hold. A feed interruption,
+   expiry or failed exchange ends the attempt. No automatic restart.
+5. Keep supporting the arm before typing **RELEASE SUPPORTED** to release
+   and leave. A dropped connection cannot guarantee a hold. For a new
+   camera position or mount, start a new survey. Numeric logs remain in
+   `runs/practice`. Use `& $python -m scripts.bouncing.practice --replay <file>`
+   for an offline check of the requests and encoder rounding. No saved
+   log can trigger physical playback.
 
 ### Monitor port
 

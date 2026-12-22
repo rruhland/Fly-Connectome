@@ -20,8 +20,12 @@ class Attempt:
         cart = session.cart
         q = np.array(cart.q_from_raw(session.follower.holding_targets)[:5])
         limits = np.asarray(cart.context()["joint_limits"][:5])
-        self.drop = Encounter(model,q,role,roll=views.roll,limits=limits)
-        self.center = views.arm.pose(q)[0,:3]+[0.,0.,.026]
+        self.setup(model,q,role,start,limits,views.roll,views.arm.pose(q)[0,:3]+[0.,0.,.026])
+
+    def setup(self, model, q, role, start, limits, roll, center):
+        self.limits = limits
+        self.drop = Encounter(model,q,role,roll=roll,limits=limits)
+        self.center = center
         self.stride = self.drop.learner.stride
         self.home = q
         self.frames = Frames(start)
@@ -41,13 +45,9 @@ class Attempt:
         if self.active is not None:
             self.drop.learner.acknowledge(issued)
 
-    def observe(self, tick, q, reference):
-        if self.ended:
-            raise EndTrial("Timing discontinuity")
-        sampled = self.session.last
+    def measure(self, sampled, q):
         views = self.views
         views.observe(sampled,q)
-        self.readout = sampled-.05
         for t,key,blade,_,pair in self.frames.take(self.data,self.readout):
             if key != views.key:
                 views.moved = True
@@ -65,7 +65,14 @@ class Attempt:
                     offset = point-self.center
                     if not (-.09 < offset[2] < .55 and np.linalg.norm(offset[:2]) < .18):
                         point = None
-            stereo = all(x is not None for x in pair)
+            yield t, all(x is not None for x in pair), point
+
+    def observe(self, tick, q, reference):
+        if self.ended:
+            raise EndTrial("Timing discontinuity")
+        sampled = self.session.last
+        self.readout = sampled-.05
+        for t,stereo,point in self.measure(sampled,q):
             self.samples.append(dict(stamp=t,sampled=sampled,stereo=stereo,
                                      point=None if point is None else point.tolist()))
             if self.active is None and self.drop.reads >= 2:

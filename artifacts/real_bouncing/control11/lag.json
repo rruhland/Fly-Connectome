@@ -1,0 +1,536 @@
+{
+  "survey": {
+    "blades": 125,
+    "pairs": 69,
+    "ready": true,
+    "moved": false,
+    "outlines": 125,
+    "blade_px": 0.4,
+    "disagreement_mm": 10.9,
+    "estimated_roll": 2.47,
+    "outline_residual": 0.0071,
+    "grip_status": "Within coarse uncertainty"
+  },
+  "rows": [
+    {
+      "seed": 12501,
+      "skew": 1,
+      "roles": {
+        "hold": {
+          "score": 3,
+          "early": 3,
+          "ticks": 96,
+          "end": "drop",
+          "rises": [
+            0.12155432136270128,
+            0.09941498356539413,
+            0.06435097558175529
+          ],
+          "samples": 41,
+          "clips": 0,
+          "updates": 0,
+          "cycles": 63,
+          "trigger_ms": 133.33
+        },
+        "reset": {
+          "score": 4,
+          "early": 4,
+          "ticks": 118,
+          "end": "Optical stream expired",
+          "rises": [
+            0.12155432136270128,
+            0.09863525722039634,
+            0.07496554358599239,
+            0.05426815424068088
+          ],
+          "samples": 49,
+          "clips": 0,
+          "updates": 20250,
+          "cycles": 74,
+          "trigger_ms": 133.33
+        },
+        "frozen": {
+          "score": 5,
+          "early": 5,
+          "ticks": 93,
+          "end": "rim_or_underside",
+          "rises": [
+            0.12155432136270128,
+            0.09683349806482333,
+            0.07514130804993613,
+            0.06211411496170993,
+            0.1086212414475618
+          ],
+          "samples": 40,
+          "clips": 0,
+          "updates": 0,
+          "cycles": 62,
+          "trigger_ms": 133.33
+        },
+        "compete": {
+          "score": 5,
+          "early": 5,
+          "ticks": 93,
+          "end": "drop",
+          "rises": [
+            0.12155432136270128,
+            0.09683349806482333,
+            0.07514130804993613,
+            0.06211411496170993,
+            0.1086212414475618
+          ],
+          "samples": 40,
+          "clips": 0,
+          "updates": 3465,
+          "cycles": 62,
+          "trigger_ms": 133.33
+        },
+        "issued": {
+          "score": 4,
+          "early": 4,
+          "ticks": 79,
+          "end": "drop",
+          "rises": [
+            0.12155432136270128,
+            0.09683349806482333,
+            0.07514130804993613,
+            0.07684488242908505
+          ],
+          "samples": 35,
+          "clips": 0,
+          "updates": 2695,
+          "cycles": 55,
+          "trigger_ms": 133.33
+        },
+        "cold": {
+          "score": 3,
+          "early": 3,
+          "ticks": 101,
+          "end": "drop",
+          "rises": [
+            0.12155432136270128,
+            0.09011759390451846,
+            0.07189749934523659
+          ],
+          "samples": 43,
+          "clips": 0,
+          "updates": 16650,
+          "cycles": 66,
+          "trigger_ms": 133.33
+        }
+      }
+    },
+    {
+      "seed": 12502,
+      "skew": -1,
+      "roles": {
+        "hold": {
+          "score": 3,
+          "early": 3,
+          "ticks": 86,
+          "end": "drop",
+          "rises": [
+            0.19158152263388173,
+            0.14331463816590784,
+            0.0899927209872704
+          ],
+          "samples": 37,
+          "clips": 0,
+          "updates": 0,
+          "cycles": 58,
+          "trigger_ms": 233.33
+        },
+        "reset": {
+          "score": 4,
+          "early": 4,
+          "ticks": 257,
+          "end": "rim_or_underside",
+          "rises": [
+            0.19158152263388173,
+            0.12917873190389928,
+            0.1467969861353502,
+            0.07597714833552027
+          ],
+          "samples": 95,
+          "clips": 0,
+          "updates": 50400,
+          "cycles": 144,
+          "trigger_ms": 233.33
+        },
+        "frozen": {
+          "score": 3,
+          "early": 3,
+          "ticks": 112,
+          "end": "Optical stream expired",
+          "rises": [
+            0.19158152263388173,
+            0.1378686101179376,
+            0.1680943257006291
+          ],
+          "samples": 47,
+          "clips": 1,
+          "updates": 0,
+          "cycles": 71,
+          "trigger_ms": 233.33
+        },
+        "compete": {
+          "score": 3,
+          "early": 3,
+          "ticks": 112,
+          "end": "Optical stream expired",
+          "rises": [
+            0.19158152263388173,
+            0.1378686101179376,
+            0.1680943257006291
+          ],
+          "samples": 47,
+          "clips": 0,
+          "updates": 4235,
+          "cycles": 71,
+          "trigger_ms": 233.33
+        },
+        "issued": {
+          "score": 3,
+          "early": 3,
+          "ticks": 119,
+          "end": "drop",
+          "rises": [
+            0.19158152263388173,
+            0.1378686101179376,
+            0.16900756993499644
+          ],
+          "samples": 49,
+          "clips": 0,
+          "updates": 4565,
+          "cycles": 75,
+          "trigger_ms": 233.33
+        },
+        "cold": {
+          "score": 4,
+          "early": 4,
+          "ticks": 153,
+          "end": "drop",
+          "rises": [
+            0.19158152263388173,
+            0.12545759623345876,
+            0.0941993703760986,
+            0.061871972337478987
+          ],
+          "samples": 60,
+          "clips": 0,
+          "updates": 27000,
+          "cycles": 92,
+          "trigger_ms": 233.33
+        }
+      }
+    },
+    {
+      "seed": 12503,
+      "skew": 1,
+      "roles": {
+        "hold": {
+          "score": 3,
+          "early": 3,
+          "ticks": 87,
+          "end": "drop",
+          "rises": [
+            0.14339085249179662,
+            0.09612701281322988,
+            0.07784705273610992
+          ],
+          "samples": 38,
+          "clips": 0,
+          "updates": 0,
+          "cycles": 59,
+          "trigger_ms": 133.33
+        },
+        "reset": {
+          "score": 2,
+          "early": 2,
+          "ticks": 152,
+          "end": "rim_or_underside",
+          "rises": [
+            0.14487357606613727,
+            0.11503216782623449
+          ],
+          "samples": 59,
+          "clips": 0,
+          "updates": 27900,
+          "cycles": 91,
+          "trigger_ms": 133.33
+        },
+        "frozen": {
+          "score": 5,
+          "early": 4,
+          "ticks": 178,
+          "end": "rim_or_underside",
+          "rises": [
+            0.14458904573320974,
+            0.16861083810934563,
+            0.11372156672440492,
+            0.0882343699209851,
+            0.09210209894672028
+          ],
+          "samples": 68,
+          "clips": 0,
+          "updates": 0,
+          "cycles": 104,
+          "trigger_ms": 133.33
+        },
+        "compete": {
+          "score": 5,
+          "early": 4,
+          "ticks": 189,
+          "end": "rim_or_underside",
+          "rises": [
+            0.14458904573320974,
+            0.16861083810934563,
+            0.11372156672440492,
+            0.0882347371985055,
+            0.1000386526368946
+          ],
+          "samples": 72,
+          "clips": 0,
+          "updates": 8745,
+          "cycles": 110,
+          "trigger_ms": 133.33
+        },
+        "issued": {
+          "score": 5,
+          "early": 4,
+          "ticks": 195,
+          "end": "rim_or_underside",
+          "rises": [
+            0.14458904573320974,
+            0.16861083810934563,
+            0.11372156672440492,
+            0.09914695174685151,
+            0.08172037057445158
+          ],
+          "samples": 74,
+          "clips": 0,
+          "updates": 9075,
+          "cycles": 113,
+          "trigger_ms": 133.33
+        },
+        "cold": {
+          "score": 2,
+          "early": 2,
+          "ticks": 97,
+          "end": "drop",
+          "rises": [
+            0.14434382302176285,
+            0.14843502261003727
+          ],
+          "samples": 41,
+          "clips": 0,
+          "updates": 15750,
+          "cycles": 64,
+          "trigger_ms": 133.33
+        }
+      }
+    },
+    {
+      "seed": 12504,
+      "skew": -1,
+      "roles": {
+        "hold": {
+          "score": 4,
+          "early": 4,
+          "ticks": 91,
+          "end": "drop",
+          "rises": [
+            0.13791790122240966,
+            0.10671203491920878,
+            0.07698524649358096,
+            0.05014911858526028
+          ],
+          "samples": 39,
+          "clips": 0,
+          "updates": 0,
+          "cycles": 61,
+          "trigger_ms": 133.33
+        },
+        "reset": {
+          "score": 4,
+          "early": 4,
+          "ticks": 136,
+          "end": "rim_or_underside",
+          "rises": [
+            0.13940325272418486,
+            0.10232104769848216,
+            0.11168599782613176,
+            0.10282527002458464
+          ],
+          "samples": 54,
+          "clips": 0,
+          "updates": 24300,
+          "cycles": 83,
+          "trigger_ms": 133.33
+        },
+        "frozen": {
+          "score": 10,
+          "early": 4,
+          "ticks": 206,
+          "end": "Optical stream expired",
+          "rises": [
+            0.13941944210374935,
+            0.10470016237632929,
+            0.13363909372001537,
+            0.12107841916439677,
+            0.10423184705804123,
+            0.11414733102798236,
+            0.130091672550803,
+            0.13702562080579495,
+            0.05395624466812343,
+            0.05299431274763444
+          ],
+          "samples": 78,
+          "clips": 0,
+          "updates": 0,
+          "cycles": 118,
+          "trigger_ms": 133.33
+        },
+        "compete": {
+          "score": 13,
+          "early": 4,
+          "ticks": 323,
+          "end": "rim_or_underside",
+          "rises": [
+            0.13941944210374935,
+            0.10470016237632929,
+            0.13363909372001537,
+            0.12107841916439677,
+            0.10423184705804123,
+            0.11414733102798236,
+            0.13637927812057304,
+            0.15117678863737227,
+            0.1976200552635312,
+            0.18167611514239446,
+            0.17365202341803232,
+            0.14318317730447983,
+            0.1459818768271537
+          ],
+          "samples": 117,
+          "clips": 0,
+          "updates": 16115,
+          "cycles": 177,
+          "trigger_ms": 133.33
+        },
+        "issued": {
+          "score": 10,
+          "early": 4,
+          "ticks": 212,
+          "end": "Optical stream expired",
+          "rises": [
+            0.13941944210374935,
+            0.10470016237632929,
+            0.14087712015414944,
+            0.12795017798643182,
+            0.13538262356636022,
+            0.12435986693414391,
+            0.12219904255164438,
+            0.1338298133604594,
+            0.1263218805589852,
+            0.0484311487156861
+          ],
+          "samples": 80,
+          "clips": 0,
+          "updates": 10065,
+          "cycles": 121,
+          "trigger_ms": 133.33
+        },
+        "cold": {
+          "score": 3,
+          "early": 3,
+          "ticks": 121,
+          "end": "drop",
+          "rises": [
+            0.13864258579396238,
+            0.09989922220946768,
+            0.0772036355975474
+          ],
+          "samples": 49,
+          "clips": 0,
+          "updates": 21150,
+          "cycles": 76,
+          "trigger_ms": 133.33
+        }
+      }
+    }
+  ],
+  "scores": {
+    "hold": {
+      "total": 13,
+      "early": 13,
+      "delta": [
+        -1,
+        -1,
+        1,
+        0
+      ],
+      "height_mae_mm": 57.21728182378898,
+      "censored": 0
+    },
+    "reset": {
+      "total": 14,
+      "early": 14,
+      "delta": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "height_mae_mm": 49.57600483454187,
+      "censored": 0
+    },
+    "frozen": {
+      "total": 23,
+      "early": 16,
+      "delta": [
+        1,
+        -1,
+        3,
+        6
+      ],
+      "height_mae_mm": 48.531407169173754,
+      "censored": 0
+    },
+    "compete": {
+      "total": 26,
+      "early": 16,
+      "delta": [
+        1,
+        -1,
+        3,
+        9
+      ],
+      "height_mae_mm": 37.6377064473091,
+      "censored": 0
+    },
+    "issued": {
+      "total": 22,
+      "early": 15,
+      "delta": [
+        0,
+        -1,
+        3,
+        6
+      ],
+      "height_mae_mm": 42.650368071222,
+      "censored": 0
+    },
+    "cold": {
+      "total": 12,
+      "early": 12,
+      "delta": [
+        -1,
+        0,
+        0,
+        -1
+      ],
+      "height_mae_mm": 51.496573320134296,
+      "censored": 0
+    }
+  }
+}

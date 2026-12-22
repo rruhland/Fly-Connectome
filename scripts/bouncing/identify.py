@@ -181,7 +181,7 @@ def record(model, follower, cart, settings, axis, *, demo, root=Path("runs/ident
     print(json.dumps(analyze(data),indent=2))
 
 
-def attended(model, port, cal, cart, settings):
+def attended(model, port, cal, cart, settings, *, operator=None):
     if not sys.stdin.isatty():
         raise RuntimeError("Needs the local operator terminal")
     from follower_preview import PreviewFollower
@@ -195,6 +195,8 @@ def attended(model, port, cal, cart, settings):
         actual = follower.holding_status(follower.check_connection())
         print("Measured degrees",np.rad2deg(cart.q_from_raw(actual)).round(1))
         print("Use a supported arm, clamped base, clear paddle and reachable power cutoff.")
+        if operator is not None:
+            return operator(model,follower,cart,settings)
         if input("Hold all six joints at the measured pose? Type HOLD > ")!="HOLD":
             return
         follower.arm(JOINTS)

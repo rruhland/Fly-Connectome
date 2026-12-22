@@ -1,0 +1,248 @@
+"""Attended practice. Default checks only the cameras and the table memory."""
+import argparse
+from dataclasses import replace
+import json
+from pathlib import Path
+import time
+from types import SimpleNamespace
+
+import numpy as np
+
+from .attempt import Attempt, EndTrial
+from .bridge import JOINTS
+from .control_score import build
+from .feed import Feed, Frames, collect
+from .identify import attended, profile, tracks
+from .learner import CL694
+from .live_rig import LiveRig
+from .sandbox_stream import Session
+
+clock = time.perf_counter
+ROLES = {"PASSIVE":"hold","DROP":"compete","FROZEN":"frozen","CL694":"reset"}
+
+
+def check(data, now):
+    for name in ("table","arm"):
+        rows = data.get(name) if data else None
+        if not rows or not 0 <= now-rows[-1]["stamp"] < .2:
+            raise ValueError("Start both cameras in the monitor")
+        if rows[-1]["mode"] != "auto" or rows[-1]["fast"]:
+            raise ValueError("Select Auto with normal exposure")
+
+
+def survey(model,follower,cart,feed):
+    """Only passive measurements. The operator moves the supported arm."""
+    check(feed.read(),clock())
+    q = np.array(cart.q_from_raw(follower.holding_status())[:5])
+    policy,_ = build(model,q,"reset")
+    rig = LiveRig(policy.motor.__self__.player.arm,clock())
+    print("Torque off. Support the arm. Vary blade position and angle, then show the ball in both views.")
+    while True:
+        choice = input("SURVEY for 20 seconds, FIT to finish, anything else to leave > ").strip()
+        if choice == "FIT":
+            try:
+                rig.solve()
+            except ValueError as exc:
+                print(exc)
+                if rig.moved:
+                    return
+                continue
+            print("Survey",rig.status(),"Goal roll correction",round(rig.roll,1),"degrees")
+            return rig
+        if choice != "SURVEY":
+            return
+        start = clock()
+        frames = Frames(start)
+        for i in range(600):
+            time.sleep(max(0,start+i/30-clock()))
+            actual = follower.holding_status()
+            stamp = clock()
+            q = np.array(cart.q_from_raw(actual)[:5])
+            status = collect(rig,frames,feed.read(),stamp,q)
+            if i%60 == 59:
+                print("Blade poses",status["blades"],"ball pairs",status["pairs"],
+                      "outlines",status["outlines"],flush=True)
+        if rig.moved:
+            raise ValueError("Camera mode changed. Repeat the survey.")
+
+
+def save(trial, reason, *, demo, root=Path("runs/practice")):
+    """Keep numeric evidence local. Never load these records as motor programs."""
+    session = trial.session
+    log = session.log
+    stats = dict(demo=demo, role=trial.drop.role, end=reason, cycles=len(log),
+                 detected_release=trial.active is not None, clips=trial.clips,
+                 updates=trial.drop.player.model.n, captures=len(trial.samples))
+    if log:
+        stats["cycle_ms_p50_p95"] = np.percentile(
+            [1000*(r["ack"]-r["start"]) for r in log],[50,95]).round(2).tolist()
+        stats["target_span_deg"] = np.rad2deg(
+            np.ptp([r["issued"][:5] for r in log],axis=0)).round(2).tolist()
+    record = dict(version=1,summary=stats,start=trial.start,active=trial.active,
+                  acceleration_raw=session.settings.acceleration,
+                  speed_deg_s=session.settings.speed_degrees,roll=trial.views.roll,
+                  survey=trial.views.status(),home=trial.home.tolist(),
+                  limits=trial.limits.tolist(),
+                  center=trial.center.tolist(),samples=trial.samples,exchanges=log)
+    root.mkdir(parents=True,exist_ok=True)
+    path = root/f"{time.time_ns()}.json"
+    with path.open("x",encoding="utf8") as out:
+        json.dump(record,out,allow_nan=False)
+    print("Saved",path,flush=True)
+    print(json.dumps(stats,indent=2))
+    return path
+
+
+class Replay(Attempt):
+    """Check decisions conditioned on recorded optical points. No motor owner."""
+    def __init__(self,model,data):
+        if data["version"]!=1 or not data["exchanges"]:
+            raise ValueError("Expected recorded joint exchanges")
+        self.session = SimpleNamespace(last=None)
+        self.setup(model,np.array(data["home"]),data["summary"]["role"],data["start"],
+                   np.array(data["limits"]),data["roll"],np.array(data["center"]))
+        self.frames_by_read = {}
+        for row in data["samples"]:
+            self.frames_by_read.setdefault(row["sampled"],[]).append(row)
+
+    def measure(self,sampled,q):
+        for r in self.frames_by_read.get(sampled,()):
+            if not self.start < r["stamp"] <= self.readout:
+                raise ValueError("Invalid capture time")
+            yield r["stamp"],r["stereo"],None if r["point"] is None else np.array(r["point"])
+
+
+def replay(model,path):
+    data = json.loads(Path(path).read_text(encoding="utf8"))
+    trial = Replay(model,data)
+    previous = None
+    for i,r in enumerate(data["exchanges"]):
+        t = r["sampled"]
+        if not r["start"]<=t<=r["before_write"]<=r["ack"]:
+            raise ValueError("Invalid exchange timing")
+        if previous and (previous["late"] or not .016<=t-previous["sampled"]<=.055 or
+                         not np.allclose(previous["issued"],r["ref"],atol=1.e-8,rtol=0)):
+            raise ValueError("Discontinuous command history")
+        trial.session.last = t
+        q,ref = np.array(r["q"][:5]),np.array(r["ref"][:5])
+        trial.observe(2*i,q,ref)
+        requested = trial.choose(q,ref)
+        if not np.allclose(requested,r["request"],atol=1.e-8,rtol=0.):
+            raise ValueError(f"Proposal mismatch at exchange {i}")
+        issued = np.array(r["issued"][:5])
+        if (np.max(abs(issued-ref-trial.stride*requested)) > np.pi/4095+1.e-8
+                or r["issued"][5]!=r["ref"][5]):
+            raise ValueError(f"Unexpected target rounding at exchange {i}")
+        trial.acknowledge(issued)
+        previous = r
+    return dict(demo=data["summary"]["demo"],verified=len(data["exchanges"]),
+                role=trial.drop.role,updates=trial.drop.player.model.n,active=trial.active)
+
+
+def demo(model):
+    from contextlib import closing
+    from scripts.experimental import tt1060_bounce_world as physics
+    from scripts.experimental.tt1061_wrist_bounce import WristWorld
+    from .attempt_score import play, register
+    from .survey_score import move_cameras
+    from .wrist_score import encoder
+    with closing(WristWorld()) as world:
+        move_cameras(physics,world)
+        policy,_ = build(model,encoder(world),"reset")
+        rig = register(world,policy.motor.__self__.player.arm)
+        trials = []
+        result = play(world,model,rig,474,"compete",1,audit=trials.append)
+        path = save(trials[0],result["end"],demo=True)
+        print("Simulated rises",result["score"])
+    print("Replay",replay(model,path))
+
+
+def one(model,follower,cart,settings,rig,feed,role):
+    check(feed.read(),clock())
+    session = Session(follower,cart,settings)
+    trial = Attempt(session,rig,model,role,clock())
+    reason = "Window ended"
+    print("Ready for one release. Keep hands clear. Ctrl+C requests hold.",flush=True)
+    try:
+        start = clock()
+        for i in range(481):
+            due = start+i/30
+            time.sleep(max(0.,due-clock()))
+            trial.cycle(feed.read(),due+1/30)
+    except EndTrial as exc:
+        reason = str(exc)
+    except BaseException as exc:
+        reason = type(exc).__name__
+        raise
+    finally:
+        try:
+            session.hold()
+        finally:
+            save(trial,reason,demo=False)
+
+
+def operator(model,follower,cart,settings):
+    settings = replace(settings,speed_degrees=35)
+    settings.validate()
+    with Feed() as feed:
+        # Wait for initial camera buffers before taking any ownership.
+        for _ in range(100):
+            if feed.read() is not None:
+                break
+            time.sleep(.02)
+        rig = survey(model,follower,cart,feed)
+        if rig is None:
+            return
+        print("Support the arm with the paddle level. Clear the paddle path.")
+        if input("Type HOLD to hold all joints at their present position > ") != "HOLD":
+            return
+        follower.arm(JOINTS)
+        try:
+            print("35 deg/s, acceleration",settings.acceleration,"raw. Each trial allows up to 8 degrees per joint.")
+            print("PASSIVE holds. DROP uses adaptive Goal. FROZEN uses the acquired inverse. CL694 uses the original.")
+            while True:
+                try:
+                    choice = input("One trial, or RELEASE SUPPORTED to release torque > ").strip()
+                    if choice=="RELEASE SUPPORTED":
+                        follower.release()
+                        return
+                    if choice in ROLES:
+                        one(model,follower,cart,settings,rig,feed,ROLES[choice])
+                except KeyboardInterrupt:
+                    follower.pause()
+                    print("Hold requested. Trial cancelled.")
+                except EOFError:
+                    print("Operator terminal closed. Leaving torque enabled.")
+                    return
+                except Exception as exc:
+                    follower.pause()
+                    print("Trial ended. Hold requested.",exc)
+        finally:
+            if follower.owned:
+                follower.pause()
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--attended",action="store_true",help="Interactive hardware session in this terminal")
+    mode.add_argument("--replay",type=Path,help="Check a local practice record without devices")
+    mode.add_argument("--demo",action="store_true",help="Simulated cameras and test bus only")
+    args = parser.parse_args()
+    model = CL694()
+    if args.demo:
+        return demo(model)
+    if args.replay:
+        print(replay(model,args.replay))
+        return
+    data = tracks()
+    check(data,clock())
+    print("CL694 replay verified. Monitor frames",len(data["table"]),len(data["arm"]))
+    if args.attended:
+        attended(model,*profile(),operator=operator)
+    else:
+        print("Camera check only. No serial device opened.")
+
+
+if __name__=="__main__":
+    main()
