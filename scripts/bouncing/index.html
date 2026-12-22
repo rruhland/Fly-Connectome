@@ -29,7 +29,10 @@
     <div class="row">
       <h2>Proposed joint steps</h2><span id="activity" class="tag">Shadow off</span>
       <span class="grow" id="metrics"></span>
-      <label>Trace <select id="source"><option value="live">Live · 90 steps</option><option value="example">Sim · drop 1</option></select></label>
+      <label>Trace <select id="source">
+        <option value="goal">Live · Goal 16 cm</option><option value="live">Live · CL694</option>
+        <option value="goal_example">Sim · Goal 16 cm</option><option value="example">Sim · CL694</option>
+      </select></label>
       <button id="record" class="secondary" disabled>Save last 10 s</button>
     </div>
     <div id="predictions"></div>

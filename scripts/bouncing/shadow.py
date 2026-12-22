@@ -71,7 +71,7 @@ class Shadow:
         self.state = None
         if self.stream:
             self.stream.reset()
-            self.stream.trace.clear()
+            self.stream.clear_traces()
             self.stream.history.clear()
         self.live = {}
         self.updated = 0.
@@ -100,7 +100,7 @@ class Shadow:
                     self.line.save(self.devices)
                     self.saved = DropLine.load(self.devices)
                 self.stream.reset()
-                self.stream.trace.clear()
+                self.stream.clear_traces()
                 self.stream.history.clear()
                 self.live = {}
             valid = enabled and now < self.linked and now-self.updated < .2
@@ -115,6 +115,8 @@ class Shadow:
                         message=self.message if enabled else "Shadow off",
                         stage=len(self.line.points), error_mm=self.line.error_mm,
                         samples=self.stream.count if model else 0, example=model.example if model else [],
+                        goal_example=model.goal_example if model else [],
+                        goal_trace=list(self.stream.goal_trace) if model and enabled else [],
                         trace=list(self.stream.trace) if model and enabled else [], **info)
 
     def fail(self, message):
@@ -140,7 +142,7 @@ class Shadow:
                 registered = False
             if self.using_line != registered:
                 self.stream.reset()
-                self.stream.trace.clear()
+                self.stream.clear_traces()
                 self.using_line = registered
             if pair is None or now-t > .14:
                 # A gap breaks the flight. The calibration window can still
@@ -166,6 +168,9 @@ class Shadow:
             self.stream.push(t, offset, q[:5], limits, meta)
             self.updated = now
             self.live = dict(age=age, height=round(float(offset[2])*1000),
+                             goal_delta=self.stream.goal_delta,
+                             gain=round(self.stream.candidate.goal.gain,3),
+                             corrections=len(self.stream.candidate.goal.updates),
                              velocity=round(self.stream.velocity, 2) if self.stream.velocity is not None else None,
                              delta=self.stream.delta, outside=self.stream.flight.outside,
                              latency=round((clock()-t)*1000))

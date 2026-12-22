@@ -53,8 +53,13 @@ for auto exposure. The stream releases back to auto on normal shutdown. Scene
 captures retain the original camera values. Bright, even light helps limit blur.
 
 With **Shadow** on, five traces show proposed increments in degrees per command.
-**Sim · drop 1** shows signed peaks and traces from a verified recorded CL694
-drop. Switch back to **Live** for the latest step and 90-step history. A dash
+Choose **Live · Goal 16 cm** or **Live · CL694** to compare the two policies
+on the same stream. The goal view includes its within-drop drive adjustment.
+The two **Sim** options show signed peaks and traces from the same archived
+CL694 observations. Only CL694 issued the recorded actions. The goal trace
+there is a counterfactual. See [Control 01](artifacts/real_bouncing/control01/README.md)
+for closed-loop comparisons. Switch back to **Live** for the latest step and
+90-step history. A dash
 means no current proposal. A zero means no proposed change. Previous trace
 samples can remain visible through a gap. The gripper is never a policy output.
 
@@ -103,7 +108,8 @@ before accepting live inputs. It uses the CL694 reset policy and its internal
 travel into the proposal limiter and flags poses beyond simulated travel.
 Each provisional flight starts from the same prior. Joint updates are
 counterfactual because the arm never executes these proposals. They are
-discarded at release, signal loss or after about two seconds. They cannot
+discarded at release after a quiet interval, signal loss or after about six
+seconds. A normal apex and renewed descent retain the same memory. They cannot
 alter the table memory or establish how the real servos would respond.
 
 The [optics adapter](scripts/bouncing/optics.py) brackets wrist arrivals

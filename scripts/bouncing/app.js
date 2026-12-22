@@ -195,7 +195,8 @@ const steps = ["Hold the ball on the center of the level paddle. Keep both marke
 let latest, busy = false;
 function drawShadow(s) {
   latest = s;
-  const sim = $("source").value==="example";
+  const source = $("source").value;
+  const sim = source.endsWith("example"), goal = source.startsWith("goal");
   const on = enabled(), data = s.telemetry;
   if (data) displayTelemetry(data);
   else if (!$("linked").hidden) {
@@ -204,15 +205,18 @@ function drawShadow(s) {
     $("connection").textContent="Not linked";
   }
   if (!data) $("hardware").textContent = "Telemetry not linked";
-  const rows = sim ? s.example : on ? s.trace : [];
-  axes.forEach(draw=>draw(rows,on?s.delta:null,sim));
+  const rows = sim ? s[source] : on ? (goal?s.goal_trace:s.trace) : [];
+  axes.forEach(draw=>draw(rows||[],on?(goal?s.goal_delta:s.delta):null,sim));
   $("activity").textContent = sim ? "Archived simulation · signed peaks" : on ? s.message : "Shadow off";
   $("activity").classList.toggle("active", Boolean(!sim && on && s.delta));
   $("metrics").textContent = sim ? "Table prior · online replay" : !on || s.height==null ? "" :
     (s.stage===3?"":"≈ ") + s.height+" mm from contact  ·  "+(s.velocity??"—")+" m/s vertical";
-  $("details").textContent = sim ? "Simulated first drop. Live cameras and encoders are separate." :
+  $("details").textContent = sim ? (goal ? "Goal proposals on CL694’s recorded first drop. These actions were never issued." :
+    "CL694 first drop · verified action replay") :
     (s.ready ? "CL694 verified · 22 table strokes · "+s.samples.toLocaleString()+" shadow steps" : s.message) +
     (s.outside && on ? " · Pose outside sim limits" : "");
+  if (goal && !sim && on && s.gain!=null)
+    $("details").textContent += " · Drive ×"+s.gain+" · "+s.corrections+" flight updates";
   $("timing").textContent = !sim && on && s.age!=null ?
     "Encoder age "+s.age+" ms · Frame to result "+s.latency+" ms" : "";
   $("warning").textContent = data?.fault ? "LeLab fault · "+(data.reason || "Check follower control.") :

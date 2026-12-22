@@ -116,6 +116,7 @@ def test_calibration_perspective_midpoint_and_invalidation(tmp_path):
 def test_online_shadow_and_local_reissue(tmp_path):
     model = CL694()
     assert model.strokes == 22 and len(model.example) == 101
+    assert len(model.goal_example) == 101 and model.goal_example != model.example
     original = [a.copy() for a in model.bank.prior]
     stream = Stream(model)
     q = np.deg2rad([23,-109.4,91.4,38.9,-87.4])
@@ -138,3 +139,17 @@ def test_online_shadow_and_local_reissue(tmp_path):
         replay(path, model)
     stream.push(start+16, np.zeros(3), q, limits)
     assert stream.velocity is None and stream.history[-1]["restart"]
+    for i in range(1,50):
+        elapsed = (i%12)/30
+        z = 4.905*elapsed*(.4-elapsed)
+        stream.push(start+16+i/30, np.array([0.,0.,z]), q, limits)
+    assert sum(r["restart"] for r in stream.history if r["t"] > start+16) == 1
+    assert len(stream.candidate.goal.updates) >= 2
+    assert stream.trace != stream.goal_trace
+    path = stream.save(start+18,tmp_path)
+    data = json.loads(open(path).read())
+    data["samples"][-1]["goal_delta"][0] += 1
+    with open(path,"w") as f:
+        json.dump(data,f)
+    with pytest.raises(ValueError, match="Goal proposal mismatch"):
+        replay(path,model)

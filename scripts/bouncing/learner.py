@@ -7,6 +7,8 @@ import time
 
 import numpy as np
 
+from scripts.continual.bounce_goal import Goal
+
 
 class CL694:
     def __init__(self):
@@ -28,23 +30,30 @@ class CL694:
         archive = Path("artifacts/cl694_encounter_repeat/reset-0.json.gz")
         data = self.trial.worker._read(archive)
         policy = self.wrapper(self.build(data["survey"]))
+        step = self.build(data["survey"])
+        Goal(step.__self__.player)
+        candidate = self.wrapper(step)
+        self.goal_example = []
         rows = []
         record = data["record"]
         for (x, q, *_), action in zip(record["history"], record["tape"]["actions"], strict=True):
             u = policy.step(None if x is None else np.array(x), np.array(q))
+            g = candidate.step(None if x is None else np.array(x), np.array(q))
             if not np.allclose(u, action[:5], atol=1e-8, rtol=0):
                 raise ValueError("CL694 archive check failed")
             if policy.tick % 2:
                 rows.append(np.rad2deg(u*self.bank.stride).round(3).tolist())
+                self.goal_example.append(np.rad2deg(g*self.bank.stride).round(3).tolist())
         return rows
 
 
 class Flight:
     """Disposable counterfactual. Never commit inferred responses back to table memory."""
-    def __init__(self, model, q, limits):
+    def __init__(self, model, q, limits, *, goal=False):
         step = model.build({"q": q.copy(), "visible": None})
         bus = step.__self__
         self.player = p = bus.player
+        self.goal = Goal(p) if goal else None
         self.outside = bool(((q < p.lo) | (q > p.hi)).any())
         # Never clip a measured physical pose to a simulated hard stop.
         bus.limits = bus.limits.copy()
@@ -71,15 +80,22 @@ class Stream:
         self.model = model
         self.count = 0
         self.trace = deque(maxlen=90)
-        self.history = deque(maxlen=370)
+        self.goal_trace = deque(maxlen=90)
+        self.history = deque(maxlen=500)
         self.reset()
 
     def reset(self):
         self.last = self.flight = None
+        self.candidate = self.goal_delta = None
+        self.active = False
+        self.quiet = 0
         self.velocity = None
         self.delta = None
-        self.falling = False
         self.positions = deque(maxlen=3)
+
+    def clear_traces(self):
+        self.trace.clear()
+        self.goal_trace.clear()
 
     def push(self, t, offset, q, limits, metadata=None):
         if self.last and (t <= self.last[0] or t-self.last[0] > .075):
@@ -95,17 +111,25 @@ class Stream:
             self.positions.append(x)
             if len(self.positions) == 3:
                 self.velocity = float((x[2]-self.positions[0][2])*15)
-            # Restart at release, using the same table prior for every attempt.
+            # Start the table memories once per drop. A new downswing after
+            # an apex is part of the same exchange, not another release.
             falling = self.velocity is not None and self.velocity < -.22
-            restart = self.flight is None or (falling and not self.falling) or self.flight.policy.tick >= 120
+            self.quiet = self.quiet+1 if abs(self.velocity or 0.) < .12 else 0
+            if self.quiet >= 8:
+                self.active = False
+            restart = self.flight is None or (falling and not self.active) or self.flight.policy.tick >= 360
             if restart:
                 self.flight = Flight(self.model, measured, limits)
-            self.falling = falling
+                self.candidate = Flight(self.model, measured, limits, goal=True)
+            self.active |= falling
             self.delta = self.flight.sample(x, measured)
+            self.goal_delta = self.candidate.sample(x, measured)
             self.count += 1
             self.trace.append(self.delta)
+            self.goal_trace.append(self.goal_delta)
             self.history.append(dict(t=self.next, source=t, restart=restart, offset=x.tolist(),
                                      q=measured.tolist(), limits=limits.tolist(), delta=self.delta,
+                                     goal_delta=self.goal_delta,
                                      result=time.perf_counter(), observation=metadata))
             self.next += 1/30
         self.last = t, offset, q
@@ -120,20 +144,24 @@ class Stream:
         root.mkdir(parents=True, exist_ok=True)
         path = root / f"{time.time_ns()}.json"
         with path.open("x", encoding="utf8") as f:
-            json.dump(dict(version=1, motor_output=False, samples=rows[first:]), f, allow_nan=False)
+            json.dump(dict(version=2, motor_output=False, samples=rows[first:]), f, allow_nan=False)
         return path.as_posix()
 
 
 def replay(path, model):
     data = json.loads(Path(path).read_text(encoding="utf8"))
-    if data["version"] != 1 or data["motor_output"] is not False or not data["samples"][0]["restart"]:
+    if data["version"] not in (1,2) or data["motor_output"] is not False or not data["samples"][0]["restart"]:
         raise ValueError("Expected a shadow recording with an initial reset")
     for i, row in enumerate(data["samples"]):
         q = np.array(row["q"])
         if row["restart"]:
             flight = Flight(model, q, np.array(row["limits"]))
+            if data["version"] == 2:
+                goal = Flight(model, q, np.array(row["limits"]), goal=True)
         if flight.sample(np.array(row["offset"]), q) != row["delta"]:
             raise ValueError(f"Proposal mismatch on step {i}")
+        if data["version"] == 2 and goal.sample(np.array(row["offset"]),q) != row["goal_delta"]:
+            raise ValueError(f"Goal proposal mismatch on step {i}")
     delays = [1000*(r["result"]-r["source"]) for r in data["samples"]]
     return dict(verified_steps=len(delays), peak_degrees=np.max(np.abs([r["delta"] for r in data["samples"]]), axis=0).tolist(),
                 frame_to_result_ms_p50_p95=np.percentile(delays, [50, 95]).round(1).tolist())
