@@ -35,6 +35,7 @@ bounced the physical ball here. Control of a different arm is unverified.
 | [Body 03](body03/README.md) | Six-command action effects beat zero. Online refitting degraded the prior. | Keep the fitted comparator. |
 | [Vision 05](vision05/README.md) | Smoothing timestamps helped delayed delivery and hurt irregular exposure. | Retain both clocks. |
 | [Vision 06](vision06/README.md) | Prior optical errors selected the better clock in switching synthetic streams. | Compare on real tracks offline. |
+| [Body 04](body04/README.md) | Real step forecasts at 200 ms improved from .349° frozen to .340° online. The loaded subset got worse. | Test continuous retargets separately. |
 
 Each study has a protocol, results, limitations and reproduction command.
 The panels overlap. Do not sum their wins or treat repeated simulations as
