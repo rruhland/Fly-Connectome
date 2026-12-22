@@ -6,6 +6,7 @@ from pathlib import Path
 import numpy as np
 
 from .cameras import Track
+from .adaptive_clock import Adaptive
 
 
 def summary(values):
@@ -14,6 +15,8 @@ def summary(values):
 
 def analyze(rows):
     track = Track()
+    adaptive = Adaptive()
+    comparison = []
     hits, errors, estimates = [], [], []
     last, key = None, None
     observed = 0
@@ -24,8 +27,12 @@ def analyze(rows):
             raise ValueError("Out-of-order frame")
         if key!=current or (last is not None and t-last>.15):
             track = Track()
+            adaptive = Adaptive()
         last,key = t,current
         ball = r["ball"]
+        choice,_,diffs = adaptive.observe(t,ball,r.get("blade"))
+        if len(diffs)==2:
+            comparison.append([*diffs,diffs[choice]])
         before = track.view
         predicted = before.predict(t)
         count = before.contacts
@@ -45,6 +52,9 @@ def analyze(rows):
                  fps=round(1/float(gaps.mean()),2) if len(gaps) else None,
                  frame_gap_ms=summary((1000*gaps).tolist()),
                  forecasts=len(errors),next_error_px=summary(errors),
+                 clock_pairs=len(comparison),
+                 clock_mae_px=dict(zip(("receipt","fit","adaptive"),
+                     np.mean(comparison,axis=0).round(3).tolist())) if comparison else None,
                  level_estimates=len(estimates),reversals=len(hits))
     return stats,hits,estimates
 

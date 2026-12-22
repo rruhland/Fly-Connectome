@@ -1,5 +1,7 @@
 import pytest
 
+from scripts.bouncing.adaptive_clock import Adaptive
+from scripts.bouncing.jitter_score import sequence
 from scripts.bouncing.track_score import report
 
 
@@ -29,3 +31,15 @@ def test_no_agreement_from_stationary_view_or_absence():
         assert score["height_disagreement_mm"] is None
     with pytest.raises(ValueError):
         report(dict(table=rows(0.)[::-1],arm=[]))
+
+
+def test_selector_uses_previous_residuals_only():
+    for variable in (True,False):
+        tracker = Adaptive()
+        choices = []
+        for _,t,ball,_ in sequence(20544,.38,variable,200):
+            prior = tracker.preference
+            selected,_,_ = tracker.observe(t,ball)
+            assert selected == int(prior>0)
+            choices.append(selected)
+        assert (sum(choices[-50:])<25) == variable

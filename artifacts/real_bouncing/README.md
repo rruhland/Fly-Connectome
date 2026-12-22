@@ -33,6 +33,8 @@ bounced the physical ball here. Control of a different arm is unverified.
 | [Control 03](control03/README.md) | Actual exposure time helps more at 83 ms, less at 50 ms. | Keep both timing controls. |
 | [Body 02](body02/README.md) | Actual-issuance inverse scored 178 vs 188 frozen. | Keep updates isolated. |
 | [Body 03](body03/README.md) | Six-command action effects beat zero. Online refitting degraded the prior. | Keep the fitted comparator. |
+| [Vision 05](vision05/README.md) | Smoothing timestamps helped delayed delivery and hurt irregular exposure. | Retain both clocks. |
+| [Vision 06](vision06/README.md) | Prior optical errors selected the better clock in switching synthetic streams. | Compare on real tracks offline. |
 
 Each study has a protocol, results, limitations and reproduction command.
 The panels overlap. Do not sum their wins or treat repeated simulations as

@@ -29,7 +29,7 @@ class Pace:
         return self.last
 
 
-def sequence(seed,period,variable):
+def sequence(seed,period,variable,n=100,switch=False):
     rng = np.random.default_rng(seed)
     angle = rng.uniform(-np.pi,np.pi)
     up = np.array([np.cos(angle),np.sin(angle)])
@@ -37,10 +37,10 @@ def sequence(seed,period,variable):
     radius = .02*scale
     phase = rng.uniform(0,.05)
     sigma = rng.uniform(.4,1.6)
-    for i in range(100):
+    for i in range(n):
         nominal = i*.05+phase
         received = nominal+rng.uniform(0,.016)
-        capture = received if variable else nominal
+        capture = received if variable != (switch and i>=n//2) else nominal
         phase_time = capture%period
         z = 4.905*phase_time*(period-phase_time)
         xy = np.array([320,240])+scale*up*z+rng.normal(0,sigma,2)

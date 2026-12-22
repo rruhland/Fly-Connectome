@@ -20,6 +20,9 @@ The 0/5/10 cm procedure below is still available for the reference model.
 Run `python -m scripts.bouncing.track_score` in the project environment to
 replay the newest saved window. Pass a JSON path to select a different one.
 Each pair of error numbers gives the median and 90th percentile.
+The clock comparison reports mean pixel error for host receipt, a fitted
+frame interval and a selector using prior pixel errors. These figures share
+the same samples. The live clock still uses host receipt time.
 The analysis measures next-position error before updating, pairs inferred
 reversals within 60 ms, and compares estimated heights within 30 ms after
 correcting for acquisition skew. A missing estimate produces null. Matched
