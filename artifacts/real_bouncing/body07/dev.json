@@ -1,0 +1,50 @@
+[
+  {
+    "panel": "nominal",
+    "axis": "wrist_flex",
+    "speed": 10,
+    "acceleration": 5,
+    "expected": "gradual",
+    "result": {
+      "status": "gradual",
+      "train_pairs": 49,
+      "test_pairs": 22,
+      "span_deg": 3.868,
+      "early_mae_deg": {
+        "gradual": 0.0423,
+        "responsive": 0.8218
+      },
+      "test_mae_deg": {
+        "gradual": 0.0193,
+        "responsive": 1.2829,
+        "frozen": 0.0193,
+        "online": 0.0193,
+        "stationary": 1.027
+      }
+    }
+  },
+  {
+    "panel": "nominal",
+    "axis": "wrist_flex",
+    "speed": 10,
+    "acceleration": 100,
+    "expected": "responsive",
+    "result": {
+      "status": "responsive",
+      "train_pairs": 49,
+      "test_pairs": 22,
+      "span_deg": 4.22,
+      "early_mae_deg": {
+        "gradual": 1.3097,
+        "responsive": 0.0433
+      },
+      "test_mae_deg": {
+        "gradual": 1.7838,
+        "responsive": 0.0441,
+        "frozen": 0.0441,
+        "online": 0.0441,
+        "stationary": 1.0909
+      }
+    }
+  }
+]

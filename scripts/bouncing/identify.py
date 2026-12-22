@@ -82,9 +82,12 @@ def analyze(data, history=()):
     if "axis" in data:
         from scripts.continual.bounce_body_score import drop, table
         from scripts.continual.bounce_probe import score, seeded
+        from scripts.continual.bounce_response import match
         earlier = (drop(Path(f"artifacts/cl694_encounter_repeat/reset-{i}.json.gz"))
                    for i in (0,1))
         result["response"] = score(data, seeded(table(),earlier), history)
+        if not data["demo"]:
+            result["reversal"] = match(data)
     for camera,frames in data["frames"].items():
         matched = correspondences(rows,frames)
         summary = dict(pairs=len(matched))
