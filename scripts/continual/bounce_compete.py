@@ -28,6 +28,7 @@ class Competitive(Issued):
         self.prior = np.stack([self.original(h) for h in self.horizons])
         self.evidence = np.zeros(len(self.prior))
         self.count = np.zeros(len(self.prior),dtype=int)
+        self.selector = None
         if memory is not None:
             for dest, source in ((self.evidence,memory.evidence),(self.count,memory.count),
                                  (self.model.gram,memory.gram),(self.model.rhs,memory.rhs)):
@@ -42,6 +43,8 @@ class Competitive(Issued):
                       self.evidence.copy(), self.count.copy(), self.model.n)
 
     def weights(self):
+        if self.selector is not None:
+            return self.selector.weights(self.last)
         # Scale by absolute action error. Shrink short records towards the
         # table. A zero or negative measured advantage keeps the prior.
         return np.clip(self.evidence/(8+np.sqrt(self.count)),0.,1.)
@@ -78,5 +81,9 @@ class Competitive(Issued):
             residual = np.einsum("hi,hij->hj",c,x)-labels
             return np.where(self.pairs,abs(residual),0.).sum(axis=1)
         old, new = error(self.prior[:n]), error(coef)
-        self.evidence[:n] += (old-new)/(.01+old+new)
-        self.count[:n] += self.pairs.any(axis=1)
+        advantage = (old-new)/(.01+old+new)
+        support = self.pairs.any(axis=1)
+        self.evidence[:n] += advantage
+        self.count[:n] += support
+        if self.selector is not None:
+            self.selector.update(rows[:,4],advantage,support)

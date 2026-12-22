@@ -4,6 +4,7 @@ import numpy as np
 import pytest
 
 from scripts.continual.bounce_compete import Competitive
+from scripts.continual.bounce_context import MoveEvidence
 
 
 def make(memory=None):
@@ -93,3 +94,34 @@ def test_no_motor_evidence_from_a_wholly_unmeasured_interval():
     m.acknowledge(q)
     with pytest.raises(ValueError,match="Discontinuous"):
         m.observe(4,q,q+.01)
+
+
+def test_group_by_previous_actual_step_per_horizon_and_invert_only_at_read():
+    old = np.zeros((9,5))
+    old[::2,1] = .05
+    valid = np.ones(9,bool)
+    valid[2] = False
+    decisions = []
+    for mode in ("split","swapped","short"):
+        selector = MoveEvidence(2*np.arange(1,10),mode)
+        selector.update(old,np.ones(9),valid)
+        decisions.append([selector.weights(q)>0 for q in old[:2]])
+    split,swapped,short = np.array(decisions)
+    assert np.array_equal(split,swapped[::-1])
+    assert np.array_equal(split[0],[1,0,0,0,1,0,1,0,0])
+    assert np.array_equal(split[1],[0,1,0,1,0,1,0,0,0])
+    assert np.array_equal(short[0],short[1])
+    assert np.array_equal(short[1],split.any(axis=0))
+
+
+def test_evidence_tracks_real_acknowledgements_on_the_original_exchange():
+    learner = make()
+    learner.selector = MoveEvidence(learner.horizons,"split")
+    q = np.zeros(5)
+    for i in range(4):
+        learner.observe(i*2,q,q)
+        if i==1:
+            q = np.full(5,.003)
+        learner.acknowledge(q)
+    # Initial states had predecessor context hold, hold, move.
+    np.testing.assert_array_equal(learner.selector.count,[[2,2,1,0],[1,0,0,0]])

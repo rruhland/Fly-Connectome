@@ -63,7 +63,8 @@ class Evaluate(bench.Attempt):
                 self.changed.append((tick//2,j,q[j],self.feedback.last[j]))
 
 
-def run(panel,model,*,panels=PANELS,roles=ROLES,disturbance=Disturbance,root=ROOT):
+def run(panel,model,*,panels=PANELS,roles=ROLES,disturbance=Disturbance,root=ROOT,
+        factory=Evaluate):
     from scripts.experimental import tt1060_bounce_world as physics
     from scripts.experimental.tt1061_wrist_bounce import WristWorld
     rows = []
@@ -76,19 +77,23 @@ def run(panel,model,*,panels=PANELS,roles=ROLES,disturbance=Disturbance,root=ROO
             seed = first+j
             skew = (1,-1)[j%2]
             results = {}
+            baseline = None
             for name,role in roles.items():
                 trials = []
                 plant = disturbance("clean" if name=="clean" else panel,seed)
                 view = "follow" if panel in ("dev","mixed") else "stable"
                 with change_view(world,physics,(2,(-1)**j*6),role=view):
                     out = bench.play(world,model,rig,seed,role,skew,audit=trials.append,
-                                     factory=Evaluate,disturbance=plant)
+                                     factory=factory,disturbance=plant)
                 trial = trials[0]
-                if panel=="standard" and name in ("clean","pan","last"):
-                    commands = [r["issued"] for r in trial.session.log]
-                    if name=="clean":
-                        initial = commands
-                    out["same_commands"] = commands==initial
+                commands = [r["issued"] for r in trial.session.log]
+                if baseline is None:
+                    baseline = commands
+                if panel=="standard" and "clean" in roles and name in ("clean","pan","last"):
+                    out["same_commands"] = commands==baseline
+                if "split" in roles:
+                    out["first_change"] = next((i for i,(a,b) in enumerate(zip(
+                        commands,baseline)) if a!=b),None)
                 errors = []
                 for i,axis,before,after in trial.changed:
                     target = plant.truth[i][axis]
