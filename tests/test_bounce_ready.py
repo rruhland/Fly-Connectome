@@ -1,5 +1,7 @@
 from threading import Event
 from types import SimpleNamespace
+import subprocess
+import sys
 
 import numpy as np
 import pytest
@@ -54,6 +56,11 @@ def test_failed_write_preserves_last_complete_file(tmp_path,monkeypatch):
     path = tmp_path/"motor.npz"
     memory = fresh().export()
     checkpoint.write(path,"device",memory)
+    invalid = fresh().export()
+    invalid.gram[0,1,0] = np.nan
+    with pytest.raises(ValueError,match="Damaged"):
+        checkpoint.write(path,"device",invalid)
+    assert np.isfinite(checkpoint.read(path,"device").gram).all()
     def fail(*args):
         raise OSError("Disk full")
     monkeypatch.setattr(checkpoint.os,"replace",fail)
@@ -62,6 +69,58 @@ def test_failed_write_preserves_last_complete_file(tmp_path,monkeypatch):
         checkpoint.write(path,"device",memory)
     assert checkpoint.read(path,"device").updates==0
     assert list(tmp_path.iterdir())==[path]
+
+
+def test_save_notice_excludes_failed_or_inflight_writes(tmp_path,monkeypatch):
+    learner = fresh()
+    path = tmp_path/"motor.npz"
+    notices = []
+    def report(count):
+        assert checkpoint.read(path,"arm").updates==count
+        notices.append(count)
+    with checkpoint.Checkpoints(path,"arm",committed=report) as store:
+        learner.model.n = 5
+        store.update(learner,0.)
+        assert store.memory is None and not notices
+        learner.model.n = 10
+        store.job.result()
+        store.update(learner,.05)
+        assert store.memory.updates==5 and notices==[5]
+        def fail(*args):
+            raise OSError("Disk full")
+        monkeypatch.setattr(checkpoint.os,"replace",fail)
+        with pytest.raises(OSError,match="Disk full"):
+            store.update(learner,.1,final=True)
+        assert store.memory.updates==5 and notices==[5]
+
+
+def test_restart_after_interrupted_replacement(tmp_path):
+    # Exit a disposable writer during the next save, before replacement.
+    path = tmp_path/"motor.npz"
+    learner = fresh()
+    q = np.zeros(5)
+    learner.observe(0,q,q)
+    learner.acknowledge(q+.01)
+    learner.observe(2,q+.005,q+.01)
+    checkpoint.write(path,"arm",learner.export())
+    child = """
+import os,sys
+from scripts.bouncing import checkpoint
+store = checkpoint.Checkpoints(sys.argv[1],"arm")
+store.memory.updates += 5
+checkpoint.os.replace = lambda *_: os._exit(42)
+checkpoint.write(store.path,store.key,store.memory)
+"""
+    assert subprocess.run([sys.executable,"-c",child,str(path)],timeout=30).returncode==42
+    with checkpoint.Checkpoints(path,"arm") as store:
+        resumed = fresh(store.memory)
+        for key,value in vars(learner.export()).items():
+            np.testing.assert_array_equal(value,getattr(resumed.export(),key))
+        resumed.observe(0,q,q)
+        resumed.acknowledge(q+.02)
+        resumed.observe(2,q+.01,q+.02)
+        store.update(resumed,.2,final=True)
+    assert checkpoint.read(path,"arm").updates==10
 
 
 def test_return_needs_actual_encoder_settling():

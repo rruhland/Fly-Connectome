@@ -44,6 +44,10 @@ class Operator:
     def notify(self,title,detail):
         self.events.put(("notice",title,detail))
 
+    def committed(self,count):
+        tag = "Comparison saved separately" if self.comparison else "Saved locally"
+        self.events.put(("memory",f"{tag}    ·    {count:,} motor updates",None))
+
     def record(self,trial,reason,*,demo,root):
         path = save(trial,reason,demo=demo,root=root)
         self.events.put(("result",outcome_text(trial.outcome),None))
@@ -107,14 +111,21 @@ class Operator:
                 self.notify("Setup saved","Level the paddle at your drop pose. Clear the path and press Ready.")
             self.disconnect()
             return
-        if job not in ("ready","compare"):
+        if job not in ("ready","compare","ready_sweep","compare_sweep"):
             raise ValueError("Unknown operator command")
+        role = "sweep" if job.endswith("_sweep") else "pan"
+        self.comparison = job.startswith("compare")
         rig = load_fit(self.fit,arm,self.feed.devices,profile_id)
         controller = Ready(self.model,self.follower,self.cart,self.settings,rig,self.feed,
-                           self.stop,self.reset,self.notify,root=self.root,recorder=self.record)
+                           self.stop,self.reset,self.notify,root=self.root,recorder=self.record,
+                           role=role,committed=self.committed)
         with controller.checkpoints(q) as store:
             self.impact = store.path.with_name("impact.json")
-            self.comparison = job=="compare"
+            count = store.memory.updates if store.memory else 0
+            status = f"Restored {count:,} motor updates" if count else "Starting from CL694"
+            if self.comparison:
+                status = f"Fresh comparison    ·    {count:,} main updates kept separately"
+            self.events.put(("memory",f"{role.upper()}    ·    {status}",None))
             data = self.feed.read()
             check(data,time.perf_counter())
             if not any(r["blade"] is not None for r in data["table"][-5:]):
@@ -186,7 +197,7 @@ class Window:
         def line(widget,n):
             widget.grid(row=n,column=0,columnspan=2,sticky="ew")
             return widget
-        line(label("SO-101     /     CL694  +  PAN                                       LOCAL  •  ONLINE LEARNING",10,MUTED),0)
+        line(label("SO-101     /     CL694                                                 LOCAL  •  ONLINE LEARNING",10,MUTED),0)
         self.title = line(label("Loading table memory…",23,MINT),1)
         self.detail = line(label("Camera preview only",11,INK,height=2,wraplength=640,width=65),2)
         self.images,self.captions = [],[]
@@ -202,7 +213,8 @@ class Window:
         bar = tk.Frame(root,bg=BG)
         self.result = line(label("Camera estimate    ·    Waiting for a completed drop",11,MINT,pady=6),5)
         self.prediction = line(label("Rise prediction    ·    Evaluated after each drop",10,MUTED),6)
-        line(bar,7)
+        self.memory = line(label("Motor memory    ·    Ready restores saved learning and turns on autosave",10,MUTED),7)
+        line(bar,8)
         def button(name,command,color="#33434e",fg=INK):
             b = tk.Button(bar,text=name,command=command,bg=color,fg=fg,relief="flat",
                           font=("Segoe UI",11,"bold"),padx=14,pady=9,state="disabled")
@@ -213,12 +225,16 @@ class Window:
         self.reset = button("Return",owner.reset.set)
         self.hold = button("Hold  ·  Esc",self.cancel,"#ffac83",BG)
         self.release = button("Release",self.supported)
-        line(label("Ready enables torque and repeated drops. Keep the path clear and the base clamped.",10,MUTED),8)
-        line(label("Use one bus owner. Disconnect LeLab preview first. Closing requests hold.",10,MUTED),9)
+        line(label("Ready enables torque and repeated drops. Keep the path clear and the base clamped.",10,MUTED),9)
+        line(label("Use one bus owner. Disconnect LeLab preview first. Closing requests hold.",10,MUTED),10)
         self.compare = tk.BooleanVar(value=False)
         self.option = line(tk.Checkbutton(root,text="Compare fresh starts each drop   ·   Save separately",
                            variable=self.compare,anchor="w",bg=BG,fg=MUTED,selectcolor=BG,
-                           activebackground=BG,activeforeground=MINT,font=("Segoe UI",10)),10)
+                           activebackground=BG,activeforeground=MINT,font=("Segoe UI",10)),11)
+        self.sweep = tk.BooleanVar(value=False)
+        self.tracker = line(tk.Checkbutton(root,text="Follow gradual table camera turns   ·   Experimental",
+                            variable=self.sweep,anchor="w",bg=BG,fg=MUTED,selectcolor=BG,
+                            activebackground=BG,activeforeground=MINT,font=("Segoe UI",10)),12)
         root.bind("<Escape>",lambda event:self.cancel())
         root.protocol("WM_DELETE_WINDOW",self.close)
         self.thread = Thread(target=owner.worker)
@@ -231,7 +247,7 @@ class Window:
         self.busy = True
         self.owner.stop.clear()
         self.owner.reset.clear()
-        for button in (self.setup,self.ready,self.release,self.option):
+        for button in (self.setup,self.ready,self.release,self.option,self.tracker):
             button.configure(state="disabled")
         if job!="release":
             self.hold.configure(state="normal")
@@ -239,6 +255,8 @@ class Window:
             self.reset.configure(state="normal")
             if self.compare.get():
                 job = "compare"
+            if self.sweep.get():
+                job += "_sweep"
         self.owner.jobs.put(job)
 
     def supported(self):
@@ -274,12 +292,15 @@ class Window:
                 self.result.configure(text=a)
             elif event=="prediction":
                 self.prediction.configure(text=a)
+            elif event=="memory":
+                self.memory.configure(text=a)
             elif event=="notice":
                 self.title.configure(text=a)
                 self.detail.configure(text=b)
             else:
                 self.busy,self.fitted,self.owned = False,a,b
                 self.option.configure(state="normal")
+                self.tracker.configure(state="normal")
                 for button,enabled in ((self.setup,not b),(self.ready,a),(self.release,b),
                                        (self.hold,False),(self.reset,False)):
                     button.configure(state="normal" if enabled else "disabled")

@@ -27,7 +27,7 @@ from .sandbox_stream import Session
 clock = time.perf_counter
 ROLES = {"PASSIVE":"hold","DROP":"compete","FROZEN":"frozen","CL694":"reset",
          "RANGE":"range","RANGE-FROZEN":"range_frozen","RANGE-COLD":"range_cold",
-         "PAN":"pan","PAN-FROZEN":"pan_frozen","PAN-COLD":"pan_cold"}
+         "PAN":"pan","PAN-FROZEN":"pan_frozen","PAN-COLD":"pan_cold","SWEEP":"sweep"}
 
 
 def check(data, now):
@@ -117,6 +117,8 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
         stats["range_changes"] = trial.depth.changes
     if trial.pan is not None:
         stats["camera_turns"] = len(trial.pan.updates)
+        if trial.drop.role=="sweep":
+            stats["followed"] = trial.pan.followed
     if log and not demo:
         stats["cycle_ms_p50_p95"] = np.percentile(
             [1000*(r["ack"]-r["start"]) for r in log],[50,95]).round(2).tolist()
@@ -265,7 +267,7 @@ def replay(model,path,*,audit=None):
         times.add(t)
     if any(t <= trial.session.last for t in trial.frames_by_read.keys()-times):
         raise ValueError("Capture lacks an associated exchange")
-    if ("terminal_feedback" in data and trial.drop.role in ("compete","issued","range","pan",*FEEDBACK_ROLES)
+    if ("terminal_feedback" in data and trial.drop.role in ("compete","issued","range","pan","sweep",*FEEDBACK_ROLES)
             and trial.drop.player.model.n!=data["summary"]["updates"]):
         raise ValueError("Motor update count mismatch")
     estimates = 0
@@ -287,6 +289,7 @@ def replay(model,path,*,audit=None):
                 estimated_axes=estimates,
                 range_changes=depth.changes if depth else None,
                 camera_turns=len(pan.updates) if pan else None,
+                followed=getattr(pan,"followed",None),
                 verified_marks=trial.verified_marks,fixed_lead_ms=lead,
                 terminal_feedback=bool(terminal),
                 uncommitted_captures=len(data["samples"])-last_command_samples,
@@ -310,7 +313,13 @@ def demo(model,role="compete"):
         if role=="sense_last":
             from .fault_repeat import Challenge
             disturbance = Challenge("mixed",474)
-        with change_view(world,physics,(3,7)) if role in ("pan","sense_last") else nullcontext():
+        move = nullcontext()
+        if role=="sweep":
+            from .sweep_score import rotate
+            move = rotate(world,physics,(-2,-6),.6,"sweep")
+        elif role in ("pan","sense_last"):
+            move = change_view(world,physics,(3,7))
+        with move:
             result = play(world,model,rig,473 if role=="pan" else 474,role,1,
                           audit=trials.append,disturbance=disturbance)
         path = save(trials[0],result["end"],demo=True)
@@ -363,6 +372,7 @@ def operator(model,follower,cart,settings):
             print("PASSIVE holds. DROP uses adaptive Goal. FROZEN uses the acquired inverse. CL694 uses the original.")
             print("RANGE uses corrected stereo and online table steering. Compare RANGE-FROZEN or RANGE-COLD.")
             print("PAN also tracks table camera turns. Compare PAN-FROZEN or PAN-COLD.")
+            print("SWEEP follows gradual turns of the table camera.")
             while True:
                 try:
                     choice = input("One trial, or RELEASE SUPPORTED to release torque > ").strip()
@@ -393,6 +403,7 @@ def main():
     mode.add_argument("--demo",action="store_true",help="Simulated cameras and test bus only")
     mode.add_argument("--demo-range",action="store_true",help="Simulate fixed range correction and table steering")
     mode.add_argument("--demo-pan",action="store_true",help="Turn the simulated table camera mid-flight")
+    mode.add_argument("--demo-sweep",action="store_true",help="Gradually turn the simulated table camera during play")
     mode.add_argument("--demo-feedback",action="store_true",help="Simulate encoder spikes, a weak drive and a camera turn")
     args = parser.parse_args()
     model = CL694()
@@ -402,6 +413,8 @@ def main():
         return demo(model,"range")
     if args.demo_pan:
         return demo(model,"pan")
+    if args.demo_sweep:
+        return demo(model,"sweep")
     if args.demo_feedback:
         return demo(model,"sense_last")
     if args.replay:

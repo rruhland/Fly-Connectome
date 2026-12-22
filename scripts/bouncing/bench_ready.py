@@ -79,8 +79,9 @@ class Fixture:
 
 def run(path):
     data = json.loads(path.read_bytes())
-    if data["summary"]["demo"] is not True or data["summary"]["role"]!="pan":
-        raise ValueError("Use practice --demo-pan output")
+    role = data["summary"]["role"]
+    if data["summary"]["demo"] is not True or role not in ("pan","sweep"):
+        raise ValueError("Use practice --demo-pan or --demo-sweep output")
     model = CL694()
     trial = Replay(model,data)
     rig = trial.views
@@ -103,8 +104,10 @@ def run(path):
                 with redirect_stdout(io.StringIO()):
                     files.append(save(trial,reason,demo=True,root=root))
             views = load_fit(root/"survey.json",rig.arm,devices,"fake")
+            commits = []
             play = Ready(model,f,cart,settings,views,feed,feed,feed.reset,feed.notify,
-                         root=root,clock=lambda:feed.now,recorder=record)
+                         root=root,clock=lambda:feed.now,recorder=record,
+                         role=role,committed=commits.append)
             with play.checkpoints(home) as store:
                 assert (store.memory.updates if store.memory else 0)==count
                 play.run(home,store,comparison=comparison)
@@ -116,6 +119,9 @@ def run(path):
                 initial = 0 if comparison else count
                 assert stats.get("starting_updates",0)==initial
                 verified = replay(model,path)
+                assert verified["role"]==role and verified["updates"] in commits
+                if role=="sweep":
+                    assert verified["followed"]==stats["followed"]
                 assert verified["optical"]==record["optical"]
                 assert verified["updates"]==stats["updates"]>initial
                 assert max(stats["target_span_deg"])>0
@@ -124,9 +130,12 @@ def run(path):
                 results.append(dict(restart=restart,reason=stats["end"],cycles=verified["verified"],
                                     marks=verified["verified_marks"],updates=verified["updates"]))
             assert count==store.memory.updates
+            assert len(commits)>len(files)
             if comparison:
                 assert play.checkpoints(home).memory.updates==count
                 assert len(list((store.path.parent/"comparison").glob("*.npz")))==2
+            else:
+                assert commits==sorted(set(commits)) and commits[-1]==count
             assert [r["reason"] for r in results[-2:]]==["Optical stream expired","Manual return"]
     return results
 

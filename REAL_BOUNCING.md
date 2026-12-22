@@ -50,6 +50,14 @@ turns from blade bearings. Repeat Setup for a changed wrist mount, grip,
 camera translation, zoom or swapped cameras. A saved index cannot identify
 physical camera swaps. Keep the scene bright enough for the blade cross.
 
+Select **Follow gradual table camera turns** before Ready to try
+[SWEEP](artifacts/real_bouncing/vision13/README.md). It subtracts the
+blade motion predicted from encoders and follows a change in the remaining
+image motion. PAN remains the default. Both modes share the same motor
+learning. Each drop starts from the saved camera survey and estimates
+changes from new observations. Keep the table camera still for the first
+hardware trial to establish a baseline.
+
 **Learning across attempts.** During play the control loop copies completed
 motor fits about every quarter second when there is new evidence. A worker
 flushes and atomically replaces `runs/ready/<profile-and-prior>/learner.npz`.
@@ -59,6 +67,13 @@ the regression matrices, competitive evidence and sample counts. Pending
 actions, optical history, arming and the drop pose never reload from disk.
 Numeric logs in `runs/ready/drops` include the starting memory for offline
 replay. Keep this local directory when updating the checkout.
+
+On Ready the motor memory line reports the number of updates restored
+for this arm and table prior. **Saved locally** counts only completed disk
+writes. The live count can lead it during play. A forced exit can lose
+changes since the last completed write. An interrupted replacement leaves
+the preceding checkpoint usable. Each count represents a measured joint
+and time horizon, so a single motor exchange can add many updates.
 
 **Compare fresh starts** trains each drop from the original table prior and
 saves separately under `comparison` alongside the main checkpoint. Clear
@@ -98,6 +113,7 @@ $python = "..\SO-101-Sandbox\.venv\Scripts\python.exe"
 .\.venv\Scripts\python -m scripts.bouncing.practice --demo
 .\.venv\Scripts\python -m scripts.bouncing.practice --demo-range
 .\.venv\Scripts\python -m scripts.bouncing.practice --demo-pan
+.\.venv\Scripts\python -m scripts.bouncing.practice --demo-sweep
 .\.venv\Scripts\python -m scripts.bouncing.practice --demo-feedback
 & $python -m scripts.bouncing.practice
 ```

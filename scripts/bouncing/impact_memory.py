@@ -61,7 +61,7 @@ def remember(path,arm,checkpoint,*,comparison=False,prior=PRIOR):
     """Record the latest completed drop. Never mix demo and physical evidence."""
     path,checkpoint = Path(path),Path(checkpoint)
     data = json.loads(path.read_bytes())
-    if data["summary"]["demo"] is not False or data["summary"]["role"]!="pan":
+    if data["summary"]["demo"] is not False or data["summary"]["role"] not in ("pan","sweep"):
         raise ValueError("Expected physical PAN practice")
     seed = prior.read_bytes()
     base = decode(json.loads(seed))

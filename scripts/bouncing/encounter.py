@@ -9,7 +9,7 @@ from scripts.continual.bounce_time import Clock
 from .control_score import build
 
 RANGE_ROLES = {"range":"compete","range_frozen":"frozen","range_cold":"cold"}
-PAN_ROLES = {"pan":"compete","pan_frozen":"frozen","pan_cold":"cold"}
+PAN_ROLES = {"pan":"compete","pan_frozen":"frozen","pan_cold":"cold","sweep":"compete"}
 LAST_ROLES = {"pan":"sense_last","pan_cold":"sense_last_cold","pan_frozen":"sense_last_frozen"}
 FEEDBACK_ROLES = {"sense":"compete","sense_frozen":"frozen","sense_cold":"cold",
                   **{alias:PAN_ROLES[role] for role,alias in LAST_ROLES.items()}}
@@ -41,7 +41,7 @@ class Encounter:
         role = RANGE_ROLES.get(role,role)
         if role not in ("hold","reset","cold","frozen","issued","broken","compete","carry","rotated"):
             raise ValueError("Unknown controller")
-        if memory is not None and role not in ("carry","rotated") and self.role != "pan":
+        if memory is not None and role not in ("carry","rotated") and self.role not in ("pan","sweep"):
             raise ValueError("Only carry roles accept a motor history")
         base = role if role in ("cold","reset") else "goal_frozen"
         self.policy, self.goal = build(model,q,base)

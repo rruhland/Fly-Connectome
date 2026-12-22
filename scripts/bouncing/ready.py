@@ -35,7 +35,11 @@ class Return(Observer):
 class Ready:
     """One Ready press. Returning, waiting and playing all share the same owner."""
     def __init__(self,model,follower,cart,settings,rig,feed,stop,reset,notify,*,
-                 root=Path("runs/ready"),clock=time.perf_counter,recorder=save):
+                 root=Path("runs/ready"),clock=time.perf_counter,recorder=save,role="pan",
+                 committed=None):
+        if role not in ("pan","sweep"):
+            raise ValueError("Unknown Ready tracker")
+        self.role,self.committed = role,committed
         self.model,self.follower,self.cart,self.settings = model,follower,cart,settings
         self.rig,self.feed,self.stop,self.reset,self.notify = rig,feed,stop,reset,notify
         self.root,self.clock,self.recorder = root,clock,recorder
@@ -70,7 +74,7 @@ class Ready:
         session = self.session()
         # Don't interpolate a new exposure against feedback from the last drop.
         self.rig.encoders.clear()
-        trial = Attempt(session,self.rig,self.model,"pan",self.clock(),memory=store.memory)
+        trial = Attempt(session,self.rig,self.model,self.role,self.clock(),memory=store.memory)
         learner = trial.drop.learner
         reason = "Hold"
         try:
@@ -127,7 +131,7 @@ class Ready:
                     break
                 if comparison:
                     path = store.path.parent/"comparison"/f"{time.time_ns()}.npz"
-                    with Checkpoints(path,store.key) as separate:
+                    with Checkpoints(path,store.key,committed=self.committed) as separate:
                         returning = self.play(separate,comparison=True)
                 else:
                     returning = self.play(store)
@@ -135,10 +139,10 @@ class Ready:
             self.follower.pause()
 
     def checkpoints(self,q):
-        probe = Encounter(self.model,q,"pan")
+        probe = Encounter(self.model,q,self.role)
         key = identity(self.cart.profile["id"],probe.learner)
-        store = Checkpoints(self.root/key/"learner.npz",key)
+        store = Checkpoints(self.root/key/"learner.npz",key,committed=self.committed)
         if store.memory is not None:
             # Validate dimensions against the current player before arming.
-            Encounter(self.model,q,"pan",memory=store.memory)
+            Encounter(self.model,q,self.role,memory=store.memory)
         return store

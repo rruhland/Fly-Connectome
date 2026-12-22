@@ -104,6 +104,7 @@ def test_shadow_store_scores_before_learning_and_isolates_comparisons(tmp_path,m
     snapshot = store.read_bytes()
     assert memory.remember(record(2),arm,store,comparison=True)==first
     assert store.read_bytes()==snapshot
+    data["summary"]["role"] = "sweep"
     second = memory.remember(record(3),arm,store)
     assert second["previous"]==1 and second["learned"]==1
     assert second["adaptive_mae_mm"] < second["frozen_mae_mm"]

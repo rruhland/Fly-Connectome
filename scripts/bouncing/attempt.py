@@ -3,6 +3,7 @@ import numpy as np
 
 from scripts.continual.bounce_range import Range
 from scripts.continual.bounce_pan import Pan
+from scripts.continual.bounce_sweep import Sweep
 from scripts.continual.bounce_feedback import Feedback
 from .encounter import Encounter, RANGE_ROLES, PAN_ROLES, FEEDBACK_ROLES, LAST_ROLES
 from .feed import Frames
@@ -62,7 +63,8 @@ class Attempt:
         self.wrist_only = False
         if self.drop.role in PAN_ROLES:
             if self.pan is None:
-                self.pan = Pan(self.views.fit.fixed)
+                tracker = Sweep if self.drop.role=="sweep" else Pan
+                self.pan = tracker(self.views.fit.fixed)
             q = self.views.position(t)
             if q is None:
                 return None
