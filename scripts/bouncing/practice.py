@@ -16,6 +16,7 @@ from scripts.continual.bounce_survey import Lens
 from .attempt import Attempt, EndTrial
 from .bridge import JOINTS
 from .control_score import build
+from .encounter import RANGE_ROLES
 from .feed import Feed, Frames, collect
 from .identify import attended, profile, tracks
 from .learner import CL694
@@ -93,6 +94,8 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
     stats = dict(demo=demo, role=trial.drop.role, end=reason, cycles=len(log),
                  detected_release=trial.active is not None, clips=trial.clips,
                  updates=trial.drop.player.model.n, captures=len(trial.samples))
+    if trial.depth is not None:
+        stats["range_changes"] = trial.depth.changes
     if log and not demo:
         stats["cycle_ms_p50_p95"] = np.percentile(
             [1000*(r["ack"]-r["start"]) for r in log],[50,95]).round(2).tolist()
@@ -130,6 +133,8 @@ class Replay(Attempt):
     def __init__(self,model,data):
         if data["version"] not in (1,2) or not data["exchanges"]:
             raise ValueError("Expected recorded joint exchanges")
+        if data["version"]==1 and data["summary"]["role"] in RANGE_ROLES:
+            raise ValueError("Range correction requires paired marks")
         self.session = SimpleNamespace(last=None)
         self.setup(model,np.array(data["home"]),data["summary"]["role"],data["start"],
                    np.array(data["limits"]),data["roll"],np.array(data["center"]))
@@ -158,6 +163,7 @@ class Replay(Attempt):
                 raise ValueError("Invalid capture time")
             saved = None if r["point"] is None else np.array(r["point"])
             if "marks" in r:
+                self.marks.append(r["marks"])
                 blade,a,b = r["marks"]
                 actual = self.reconstruct(r["stamp"],blade,(a,b))
                 if ((a is not None and b is not None)!=r["stereo"]
@@ -215,20 +221,22 @@ def replay(model,path):
         times.add(t)
     if any(t <= trial.session.last for t in trial.frames_by_read.keys()-times):
         raise ValueError("Capture lacks an associated exchange")
-    if ("terminal_feedback" in data and trial.drop.role in ("compete","issued")
+    if ("terminal_feedback" in data and trial.drop.role in ("compete","issued","range")
             and trial.drop.player.model.n!=data["summary"]["updates"]):
         raise ValueError("Motor update count mismatch")
     lead = (None if trial.active is None or trial.fixed_onset is None else
             round(1000*(trial.active-trial.fixed_onset),2))
     optical = optical_report(data,trial.views.arm) if data.get("version")==2 else None
+    depth = getattr(trial,"depth",None)
     return dict(demo=data["summary"]["demo"],verified=len(data["exchanges"]),optical=optical,
+                range_changes=depth.changes if depth else None,
                 verified_marks=trial.verified_marks,fixed_lead_ms=lead,
                 terminal_feedback=bool(terminal),
                 uncommitted_captures=len(data["samples"])-last_command_samples,
                 role=trial.drop.role,updates=trial.drop.player.model.n,active=trial.active)
 
 
-def demo(model):
+def demo(model,role="compete"):
     from contextlib import closing
     from scripts.experimental import tt1060_bounce_world as physics
     from scripts.experimental.tt1061_wrist_bounce import WristWorld
@@ -240,7 +248,7 @@ def demo(model):
         policy,_ = build(model,encoder(world),"reset")
         rig = register(world,policy.motor.__self__.player.arm)
         trials = []
-        result = play(world,model,rig,474,"compete",1,audit=trials.append)
+        result = play(world,model,rig,474,role,1,audit=trials.append)
         path = save(trials[0],result["end"],demo=True)
         print("Simulated rises",result["score"])
     print("Replay",replay(model,path))
@@ -317,10 +325,13 @@ def main():
     mode.add_argument("--attended",action="store_true",help="Interactive hardware session in this terminal")
     mode.add_argument("--replay",type=Path,help="Check a local practice record without devices")
     mode.add_argument("--demo",action="store_true",help="Simulated cameras and test bus only")
+    mode.add_argument("--demo-range",action="store_true",help="Simulate fixed range correction and table steering")
     args = parser.parse_args()
     model = CL694()
     if args.demo:
         return demo(model)
+    if args.demo_range:
+        return demo(model,"range")
     if args.replay:
         print(replay(model,args.replay))
         return

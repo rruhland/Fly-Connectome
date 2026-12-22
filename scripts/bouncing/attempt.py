@@ -1,7 +1,8 @@
 """An operator-started, single-release trial on an already held follower."""
 import numpy as np
 
-from .encounter import Encounter
+from scripts.continual.bounce_range import Range
+from .encounter import Encounter, RANGE_ROLES
 from .feed import Frames
 
 
@@ -12,7 +13,7 @@ class EndTrial(Exception):
 class Attempt:
     """The owner supplies the session and calls one cycle per actual exchange."""
     def __init__(self, session, views, model, role, start):
-        if role not in ("hold","reset","frozen","compete","issued","cold"):
+        if role not in ("hold","reset","frozen","compete","issued","cold",*RANGE_ROLES):
             raise ValueError("Unknown trial role")
         if views.moved or views.fit is None or views.key != ("auto",False):
             raise ValueError("Use a fitted Auto survey at normal exposure")
@@ -26,6 +27,7 @@ class Attempt:
         self.limits = limits
         self.drop = Encounter(model,q,role,roll=roll,limits=limits)
         self.center = center
+        self.depth = None
         self.stride = self.drop.learner.stride
         self.home = q
         self.frames = Frames(start)
@@ -82,6 +84,11 @@ class Attempt:
         for t,stereo,point in self.measure(sampled,q):
             self.samples.append(dict(stamp=t,sampled=sampled,stereo=stereo,
                                      point=None if point is None else point.tolist()))
+            # Preserve raw triangulation for independent post-trial review.
+            if self.drop.role in RANGE_ROLES:
+                if self.depth is None:
+                    self.depth = Range(self.views.fit.fixed,self.center,adaptive=False)
+                point = self.depth.observe(t,point,self.marks[-1][1:])
             if self.active is None and self.drop.reads >= 2:
                 self.release(t,point if stereo else None)
             self.drop.capture(t,point)

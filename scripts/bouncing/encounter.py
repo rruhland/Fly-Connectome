@@ -8,6 +8,8 @@ from scripts.continual.bounce_mount import Mounted
 from scripts.continual.bounce_time import Clock
 from .control_score import build
 
+RANGE_ROLES = {"range":"compete","range_frozen":"frozen","range_cold":"cold"}
+
 
 class Observer:
     """Record-only acknowledgement for comparator policies with their own updates."""
@@ -29,11 +31,12 @@ class Observer:
 class Encounter:
     """Start with clean timing context. Only motor statistics can cross drops."""
     def __init__(self, model, q, role, *, memory=None, roll=0., limits=None):
+        self.role = role
+        role = RANGE_ROLES.get(role,role)
         if role not in ("hold","reset","cold","frozen","issued","broken","compete","carry","rotated"):
             raise ValueError("Unknown controller")
         if memory is not None and role not in ("carry","rotated"):
             raise ValueError("Only carry roles accept a motor history")
-        self.role = role
         base = role if role in ("cold","reset") else "goal_frozen"
         self.policy, self.goal = build(model,q,base)
         bus = self.policy.motor.__self__
@@ -47,6 +50,8 @@ class Encounter:
             bus.limits[1:],p.lo,p.hi = limits.T,limits[:,0],limits[:,1]
         if role == "cold":
             self.goal = Goal(p)
+        if self.role in RANGE_ROLES:
+            self.goal.height = self.goal.direction = False
         if roll and self.goal:
             p.arm = Mounted(p.arm,roll)
         if role in ("compete","carry","rotated"):
