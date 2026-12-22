@@ -2,7 +2,7 @@ from copy import deepcopy
 
 import numpy as np
 
-from scripts.continual.bounce_response import match
+from scripts.continual.bounce_response import kinematics, match
 
 
 def synthetic():
@@ -40,3 +40,12 @@ def test_ambiguous_motion_and_invalid_history():
     assert match(data)["status"] == "discontinuity"
     data["exchanges"][-1]["late"] = True
     assert match(data)["status"] == "incomplete"
+
+
+def test_achieved_acceleration_uses_measured_times_and_skips_gaps():
+    t = np.cumsum([.033,.031,.035,.032,.034,.033,.11,.033,.033,.033,.033])
+    rows = [dict(sampled=s, q=[np.deg2rad(6+10*s-120*s*s)]) for s in t]
+    stats = kinematics(rows,0)
+    assert stats["windows"] == 3
+    assert stats["abs_accel_deg_s2_p95"] == 240
+    assert kinematics(rows[:4],0) is None

@@ -93,6 +93,16 @@ for a grip message after a fit. Earlier servers have the camera survey only.
 
 ### First attended motion measurement
 
+**The project now requests 100 raw acceleration**, the highest accepted
+by both the local Sandbox follower and its motion packet encoder.
+The physical identification probe still requests 10°/s, with the same
+output limits and gripper target. The demo and the [simulated profile
+study](artifacts/real_bouncing/control09/README.md) use 35°/s. The
+separate LeLab step adapter requests 100 at the selected LeLab speed.
+No shared LeLab defaults or persistent motor configuration are edited.
+The number is a command setting. Actual acceleration depends on the
+drive, the motion and the load.
+
 Run from the checkout root. The sibling Sandbox Python environment has the
 native servo dependencies. These first commands use no physical serial port.
 
@@ -144,7 +154,14 @@ label describes which short movement resembles the measurements.
 `incomplete` and `discontinuity` indicate missing evidence. The estimate
 cannot determine a servo register value or establish readiness for a strike.
 The [profile experiment](artifacts/real_bouncing/control08/README.md)
-changed simulated settings only. This tool keeps the physical settings unchanged.
+varies settings in simulation only. In new measurement logs, `profile`
+includes the requested acceleration and, when available, the selected
+joint's configuration and register readings after hold. These readings do
+not verify every write. A fake bus reports synthetic configuration values.
+`measured` estimates 95th percentile absolute speed and acceleration from
+five consecutive encoder readings at a time. The centered quadratic fit
+smooths short peaks over roughly 133 ms at 30 Hz. It cannot measure the
+maximum possible acceleration. These statistics do not control the arm.
 
 The `response` section scores next-sample movement of the selected axis.
 It uses verified target increments and measured angles. A late exchange,

@@ -68,6 +68,8 @@ def test_certified_step_retains_jaw_and_never_increases_outputs(lab):
     assert bodies[1]["payload"]["waypoints"][1] == pytest.approx([.008, 0, 0, -.008, 0, .22])
     payload = bodies[2]["payload"]
     assert payload["plan_id"] == "route" and payload["output_limit"] == 200
+    assert payload["acceleration"] == 100 and payload["velocity"] == 30
+    assert lab.state["follow_settings"]["acceleration"] == 10
     assert payload["gripper_output_limit"] == 150 and "approve_output" not in payload
     motor.hold()
     assert lab.calls[-1][1]["action"] == "cancel"

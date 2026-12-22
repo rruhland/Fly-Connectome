@@ -7,6 +7,7 @@ import time
 import numpy as np
 
 from scripts.continual.bounce_issued import Issued
+from .bridge import BOUNCE_ACCELERATION
 from .control_score import build
 from .learner import CL694
 from .sandbox_stream import Session
@@ -32,7 +33,7 @@ def fake():
     follower.arm(JOINTS)
     cart = CartesianPath(cal,demo=True,clock=time.monotonic)
     cart.align(actual,[.017,-.493,-.484,.977,-.737,-.1],[1]*6,verified=True)
-    settings = MotionSettings(speed_degrees=35,acceleration=5,output_limit=150,
+    settings = MotionSettings(speed_degrees=35,acceleration=BOUNCE_ACCELERATION,output_limit=150,
                               gripper_contact=True,gripper_output_limit=150)
     return follower,cart,settings
 
@@ -61,6 +62,7 @@ def run():
             row = stream.cycle(learner,choose,deadline=now[0]+1/30)
             timings.append(1000*(time.perf_counter()-start))
             assert f.holding_targets["gripper"]==grip
+            assert all(v==BOUNCE_ACCELERATION for v in f.read("Acceleration").values())
             np.testing.assert_allclose(learner.expected,row["issued"][:5])
     finally:
         stream.hold()
@@ -68,6 +70,7 @@ def run():
     assert f.bus.values["Goal_Position"] == f.bus.values["Present_Position"]
     assert stream.stopped
     print(json.dumps(dict(fake_bus=True,cycles=len(stream.log),inverse_updates=learner.model.n,
+                          acceleration_raw=settings.acceleration,
                           software_ms_p50_p95=np.percentile(timings,[50,95]).round(3).tolist())))
     # Each failure must end the session. A fresh fake owner is used per fault.
     for defect in ("deadline","ownership","lost_write"):

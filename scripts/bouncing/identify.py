@@ -10,7 +10,7 @@ from urllib.request import Request, urlopen
 import numpy as np
 
 from scripts.continual.bounce_issued import Issued
-from .bridge import JOINTS
+from .bridge import BOUNCE_ACCELERATION, JOINTS
 from .control_score import build
 from .learner import CL694
 from .location import ORIGIN
@@ -39,7 +39,9 @@ def profile():
     cart = CartesianPath(cal,clock=time.monotonic,profile_path=state/"cartesian"/name)
     if not cart.profile:
         raise ValueError("Expected the verified Sandbox alignment for this follower")
-    return config["follower_port"],cal,cart,MotionSettings(gripper_contact=True)
+    settings = MotionSettings(gripper_contact=True,acceleration=BOUNCE_ACCELERATION)
+    settings.validate()
+    return config["follower_port"],cal,cart,settings
 
 
 def correspondences(rows,frames):
@@ -72,6 +74,8 @@ def correspondences(rows,frames):
 def analyze(data, history=()):
     rows = data["exchanges"]
     result = dict(exchanges=len(rows),demo=data["demo"])
+    if "profile" in data:
+        result["profile"] = data["profile"]
     if "failure" in data:
         result["failure"] = data["failure"]
     if not rows:
@@ -82,12 +86,13 @@ def analyze(data, history=()):
     if "axis" in data:
         from scripts.continual.bounce_body_score import drop, table
         from scripts.continual.bounce_probe import score, seeded
-        from scripts.continual.bounce_response import match
+        from scripts.continual.bounce_response import kinematics, match
         earlier = (drop(Path(f"artifacts/cl694_encounter_repeat/reset-{i}.json.gz"))
                    for i in (0,1))
         result["response"] = score(data, seeded(table(),earlier), history)
         if not data["demo"]:
             result["reversal"] = match(data)
+            result["measured"] = kinematics(rows, JOINTS.index(data["axis"]))
     for camera,frames in data["frames"].items():
         matched = correspondences(rows,frames)
         summary = dict(pairs=len(matched))
@@ -133,6 +138,13 @@ def record(model, follower, cart, settings, axis, *, demo, root=Path("runs/ident
     probe = Excite(axis,q,cart.context()["joint_limits"])
     session = Session(follower,cart,settings)
     data = dict(version=1,demo=demo,axis=JOINTS[axis],exchanges=session.log,frames={})
+    if settings is not None:
+        data["profile"] = dict(speed_deg_s=settings.speed_degrees,
+                               requested_acceleration_raw=settings.acceleration)
+        for field in ("Maximum_Acceleration","Acceleration_Multiplier"):
+            values = follower.motor_configuration.get(field,{})
+            if JOINTS[axis] in values:
+                data["profile"][field] = values[JOINTS[axis]]
     root.mkdir(parents=True,exist_ok=True)
     path = root/f"{time.time_ns()}.json"
     try:
@@ -149,6 +161,13 @@ def record(model, follower, cart, settings, axis, *, demo, root=Path("runs/ident
     finally:
         try:
             session.hold()
+            if session.log and "profile" in data and "failure" not in data:
+                # One observation after hold, outside the control timing window.
+                # A readback mismatch is evidence for the operator, never a release.
+                with suppress(OSError, RuntimeError, ValueError, TypeError):
+                    values = follower.read("Acceleration")
+                    data["profile"]["after_hold_acceleration_raw"] = {
+                        j: int(values[j]) for j in JOINTS if j in values}
         finally:
             # Keep partial evidence on abort. A demo never pairs artificial q
             # with the real camera stream.
@@ -228,6 +247,7 @@ def main():
         record(model,*fake(),3,demo=True)
         return
     port,cal,cart,settings = profile()
+    print(f"Probe profile {settings.speed_degrees:g} deg/s, acceleration {settings.acceleration} raw.")
     if args.attended:
         attended(model,port,cal,cart,settings)
         return

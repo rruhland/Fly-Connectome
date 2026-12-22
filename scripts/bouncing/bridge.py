@@ -8,6 +8,9 @@ from urllib.parse import urlencode
 from uuid import uuid4
 
 JOINTS = ("shoulder_pan", "shoulder_lift", "elbow_flex", "wrist_flex", "wrist_roll", "gripper")
+# Project default. Both Sandbox MotionSettings and its native packet encoder
+# accept 1 through 100. No change to the shared LeLab configuration.
+BOUNCE_ACCELERATION = 100
 
 
 def request(path, body=None):
@@ -140,7 +143,7 @@ class MotorBridge(Monitor):
             settings = s["follow_settings"]
             caps = s["applied_output_caps"]
             speed = settings["velocity"]
-            profile = dict(velocity=speed, acceleration=settings["acceleration"],
+            profile = dict(velocity=speed, acceleration=BOUNCE_ACCELERATION,
                            output_limit=min(settings["output_limit"], *(caps[k] for k in JOINTS[:5])),
                            gripper_output_limit=min(settings["gripper_output_limit"], caps["gripper"]),
                            gripper_contact=settings["gripper_contact"])

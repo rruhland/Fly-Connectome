@@ -27,6 +27,11 @@ FACTORIAL = dict(nominal=11601, load=11701)
 CELLS = dict(demo=("frozen",35,5), speed=("frozen",180,5),
              both=("frozen",180,100),
              **{role:(role,35,100) for role in ROLES[:6]})
+CEILING = dict(nominal=11801,load=11901)
+TOP = dict(a75=("frozen",35,75), a90=("frozen",35,90),
+           **{r:(r,35,100) for r in ("frozen","reset","issued","hold","cold")},
+           gain150=("frozen",35,100), gain200=("frozen",35,100))
+GAINS = {"gain150":1.5,"gain200":2.}
 
 
 class Profile:
@@ -70,7 +75,7 @@ class Observer:
         self.last = reference.copy()
 
 
-def play(world, model, arm, rig, seed, role, *, profile=None):
+def play(world, model, arm, rig, seed, role, *, profile=None, gain=1.):
     world.reset(seed)
     f, cart, settings = fake()
     home = world.arena.joints.copy()
@@ -122,7 +127,7 @@ def play(world, model, arm, rig, seed, role, *, profile=None):
                 velocity = regs["Goal_Speed"]["wrist_flex"]
                 acceleration = regs["Acceleration"]["wrist_flex"]
                 assert velocity == settings.speed_raw and acceleration == accel
-            action = drive.advance(target,velocity,acceleration,role=="direct")
+            action = drive.advance(target,velocity,acceleration*gain,role=="direct")
             if world.step(np.r_[action,0.]):
                 break
     finally:
@@ -136,16 +141,17 @@ def play(world, model, arm, rig, seed, role, *, profile=None):
                 height_updates=len(goal.updates) if goal else 0)
 
 
-def run(panel, model, *, factorial=False):
+def run(panel, model, *, factorial=False, ceiling=False):
     from scripts.experimental import tt1060_bounce_world as physics
     from scripts.experimental.tt1061_wrist_bounce import WristWorld
     seed, cfg = PANELS[panel]
     root = ROOT
     cells = {role:(role,None) for role in ROLES}
-    if factorial:
-        seed = FACTORIAL[panel]
-        root = ROOT.parent/"control08"
-        cells = {name:(role,(speed,accel)) for name,(role,speed,accel) in CELLS.items()}
+    if factorial or ceiling:
+        seed = (FACTORIAL if factorial else CEILING)[panel]
+        root = ROOT.parent/("control08" if factorial else "control09")
+        profiles = CELLS if factorial else TOP
+        cells = {name:(role,(speed,accel)) for name,(role,speed,accel) in profiles.items()}
     rows = []
     with closing(WristWorld(physics=cfg)) as world:
         move_cameras(physics,world)
@@ -156,23 +162,27 @@ def run(panel, model, *, factorial=False):
         for i in range(seed,seed+(1 if panel=="dev" else 4)):
             entries = {}
             for name,(role,settings) in cells.items():
-                scores = play(world,model,arm,rig,i,role,profile=settings)
+                scores = play(world,model,arm,rig,i,role,profile=settings,gain=GAINS.get(name,1.))
                 print(i,name,scores["score"],scores["gap_deg_p50_p95"],scores["expired"],flush=True)
                 entries[name] = scores
             rows.append(dict(seed=i,roles=entries))
     data = dict(panel=panel,scores=panel_scores(rows),rows=rows)
-    if factorial:
-        data["cells"] = CELLS
+    if factorial or ceiling:
+        data["cells"] = profiles
+    if ceiling:
+        data["simulated_acceleration_gains"] = GAINS
     (root/f"{panel}.json").write_bytes((json.dumps(data,indent=2,allow_nan=False)+"\n").encode())
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("panels",nargs="+",choices=PANELS)
-    parser.add_argument("--factorial",action="store_true")
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument("--factorial",action="store_true")
+    group.add_argument("--ceiling",action="store_true")
     args = parser.parse_args()
-    if args.factorial and "dev" in args.panels:
-        parser.error("The factorial uses nominal and load panels only")
+    if (args.factorial or args.ceiling) and "dev" in args.panels:
+        parser.error("The profile comparisons use nominal and load panels only")
     model = CL694()
     for panel in args.panels:
-        run(panel,model,factorial=args.factorial)
+        run(panel,model,factorial=args.factorial,ceiling=args.ceiling)

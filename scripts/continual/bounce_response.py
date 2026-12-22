@@ -5,6 +5,28 @@ from .bounce_probe import examples
 from .bounce_servo import AXES
 
 
+def kinematics(rows, axis):
+    """Descriptive centered fits from encoders only. Never used for control."""
+    fits = []
+    for i in range(2,len(rows)-2):
+        window = rows[i-2:i+3]
+        t = np.array([r["sampled"] for r in window],float)
+        q = np.rad2deg([r["q"][axis] for r in window])
+        if (not np.isfinite([t,q]).all() or np.any(np.diff(t)<.016)
+                or np.any(np.diff(t)>.055)):
+            continue
+        t -= t[2]
+        basis = np.column_stack([np.ones(5), t, .5*t*t])
+        _,speed,acceleration = np.linalg.lstsq(basis,q,rcond=None)[0]
+        fits.append([abs(speed),abs(acceleration),t[-1]-t[0]])
+    if not fits:
+        return None
+    speed,accel,duration = np.asarray(fits).T
+    return dict(windows=len(fits), span_ms_median=round(float(np.median(duration)*1000),2),
+                abs_speed_deg_s_p95=round(float(np.percentile(speed,95)),2),
+                abs_accel_deg_s2_p95=round(float(np.percentile(accel,95)),2))
+
+
 class Reversal:
     """Simultaneously predict relative displacement under alternative responses."""
     def __init__(self):

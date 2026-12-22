@@ -46,6 +46,7 @@ bounced the physical ball here. Control of a different arm is unverified.
 | [Control 07](control07/README.md) | Sandbox demo transport with a simulated drive scored 29 frozen, 31 acknowledged, 36 cold, 27 passive. Faster frozen scored 103. | Separate speed from acceleration in simulation. |
 | [Control 08](control08/README.md) | Higher simulated speed alone gave 30 vs 30. Changing acceleration gave 101, losing two loaded drops. Acknowledged motor updates gave 73. | Measure the response to short reversals. |
 | [Body 07](body07/README.md) | Reversal response matched on 12/16 simulated probes and abstained on four intermediate cases. | Show the fit and ambiguity in the attended report. |
+| [Control 09](control09/README.md) | At 100 raw simulated Goal recorded 57 target-band rises vs 53 at 90 and 37 at 75. Total rises were 93, 92 and 94. | Use the Sandbox ceiling in this project and measure physical response. |
 
 Each study has a protocol, results, limitations and reproduction command.
 The panels overlap. Do not sum their wins or treat repeated simulations as
