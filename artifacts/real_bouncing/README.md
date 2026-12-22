@@ -61,6 +61,7 @@ bounced the physical ball here. Control of a different arm is unverified.
 | [Body 10](body10/README.md) | The fallback improved 109 to 128 simulated rises, but lost to 137 frozen and failed the height replication test. | Keep in simulation. Separate motion and hold evidence. |
 | [Control 15](control15/README.md) | Splitting evidence by the preceding action lost 10 rises against pooled and 16 against frozen. | Keep the replay diagnostic. Reject the split selector. |
 | [Control 16](control16/README.md) | Reopening PAN checkpoints lost 12 rises against fresh PAN on Windows and gained 7 under Linux. Both lost 10 in mixed physics. | Save continuously in Ready. Keep an independent fresh-start comparison. |
+| [Control 17](control17/README.md) | Confidence alone scored 168 vs 150 fresh, 134 full transfer and 160 fit only on new simulations. | Repeat with displaced evidence, frozen and cold controls. |
 
 Each study has a protocol, results, limitations and reproduction command.
 The panels overlap. Do not sum their wins or treat repeated simulations as
