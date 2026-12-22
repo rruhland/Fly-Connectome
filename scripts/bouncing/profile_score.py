@@ -7,12 +7,10 @@ from pathlib import Path
 
 import numpy as np
 
-from scripts.continual.bounce_goal import Goal
-from scripts.continual.bounce_issued import Issued
 from scripts.continual.bounce_servo import DEG
-from scripts.continual.bounce_time import Clock
 from .appearance import Appearance
 from .control_score import build, panel_scores, PANELS as BASE
+from .encounter import Encounter, Observer
 from .learner import CL694
 from .rig_score import capture, survey
 from .sandbox_demo import fake
@@ -58,24 +56,7 @@ class Profile:
         return np.clip(self.step/self.stride, -.8, .8)
 
 
-class Observer:
-    """Record-only acknowledgement for comparator policies with their own updates."""
-    def __init__(self, stride):
-        self.stride = stride
-        self.reset()
-
-    def reset(self):
-        self.last = None
-
-    def observe(self, tick, q, reference):
-        if self.last is not None:
-            np.testing.assert_allclose(reference,self.last,rtol=0.,atol=1.e-8)
-
-    def acknowledge(self, reference):
-        self.last = reference.copy()
-
-
-def play(world, model, arm, rig, seed, role, *, profile=None, gain=1.):
+def play(world, model, arm, rig, seed, role, *, profile=None, gain=1., memory=None, audit=None):
     world.reset(seed)
     f, cart, settings = fake()
     home = world.arena.joints.copy()
@@ -86,20 +67,10 @@ def play(world, model, arm, rig, seed, role, *, profile=None, gain=1.):
     session = Session(f,cart,settings,clock=lambda:now[0])
     drive = Profile(home[:5],model.bank.stride)
     eyes = [Appearance(ellipses=True,rescue=True) for _ in range(2)]
-    base = role if role in ("cold","reset") else "goal_frozen"
-    policy, goal = build(model,home[:5],base)
-    player = policy.motor.__self__.player
-    if role == "cold":
-        goal = Goal(player)
-    learner = (Issued(player,broken=role=="broken") if role in ("issued","broken")
-               else Observer(model.bank.stride))
-    queue, clock, previous = {}, Clock(), None
-    def choose(q, ref):
-        if role == "hold":
-            return np.zeros(5)
-        if policy.tick:
-            assert not policy.step(None,q).any()
-        return policy.step(packet,q)
+    motor = "frozen" if role in ("direct","slow","fast") else role
+    drop = Encounter(model,home[:5],motor,memory=memory)
+    policy,goal,player = drop.policy,drop.goal,drop.player
+    queue = {}
     gaps, missing = [], 0
     try:
         for t in range(360):
@@ -112,15 +83,11 @@ def play(world, model, arm, rig, seed, role, *, profile=None, gain=1.):
             if t in queue:
                 point = queue.pop(t)
                 missing += int(point is None)
-                clock.capture((t-3)/60,point)
+                drop.capture((t-3)/60,point)
             if t%2 == 0:
-                packet = None
-                position = clock.read((t-3)/60,True)
-                if position is not None and previous is not None:
-                    packet = np.r_[position,30*(position-previous),0.]
-                previous = position
+                drop.read((t-3)/60)
                 f.bus.values["Present_Position"] = cart.raw_from_q(world.arena.joints.tolist())
-                row = session.cycle(learner,choose,deadline=now[0]+1/30)
+                row = session.cycle(drop.learner,drop.choose,deadline=now[0]+1/30)
                 target = np.array(row["issued"][:5])
                 gaps.append(np.max(abs(np.rad2deg(target-row["q"][:5]))))
                 regs = f.bus.values
@@ -132,6 +99,8 @@ def play(world, model, arm, rig, seed, role, *, profile=None, gain=1.):
                 break
     finally:
         session.hold()
+    if audit is not None:
+        audit(drop,session.log)
     events = [e for e in world.record()["events"] if e["kind"]=="bounce"]
     return dict(score=world.score, early=sum(e["time"]<=1.5 for e in events),
                 ticks=world.ticks, end=world.reason or "censored", expired=policy.stop,
