@@ -1,0 +1,56 @@
+# From CL694 to a physical paddle
+
+[Live setup and first measurement](../../REAL_BOUNCING.md) ·
+[Original table replay](../../scripts/continual/real_bouncing.py) ·
+[Goal adaptation](../../scripts/continual/bounce_goal.py)
+
+## What runs
+
+The local monitor runs both USB cameras and lets the operator compare two
+shadow policies on a common stream. The CL694 prior comes from 22 strokes
+of the first eight completed games of CL651 carry/live-3 under the CL683
+pooling rule. The goal variant steers toward the original center and
+adjusts its drive toward a 16 cm rise. Optical flight, goal updates and
+joint learning are separate. A predicted ball position, proposed movement
+or simulator counterfactual cannot certify a physical action.
+
+The physical measurement tool is independent of the monitor and uses the
+same Sandbox controller library. It can log achieved movement, verified
+targets and blade tracks in an attended session. No learned policy has
+bounced the physical ball here. Control of a different arm is unverified.
+
+## Evidence and decisions
+
+| Study | Main result | Decision |
+| --- | --- | --- |
+| [Body 01](body01/README.md) | Early absolute encoder forecasts improved. First command effect failed. | Test longer effects. |
+| [Vision 01](vision01/README.md) | Image curvature and a measured reversal give a local scale and level. | Limit to short stationary views. |
+| [Vision 02](vision02/README.md) | CL694 crossing error 80.9 to 14.2 px. Fixed reflection 14.7. | Show forecasts distinctly. |
+| [Control 01](control01/README.md) | 191 vs 158 qualified simulated flights. Frozen motor 188. Steering alone 194. | Retain steering. No strong motor-learning claim. |
+| [Vision 03](vision03/README.md) | Probing registered simulated fixed views. Moved-view median 17.5 mm missed the target. | Test the moving wrist. |
+| [Vision 04](vision04/README.md) | 64 vs 51 flights with wrist fusion. Benefit on one seed only. | Investigate clipped sightings and lens bias. |
+| [Control 02](control02/README.md) | 20 Hz projection recovered 52 of 65 flights at 50 ms. | Measure actual end-to-end delay. |
+| [Control 03](control03/README.md) | Actual exposure time helps more at 83 ms, less at 50 ms. | Keep both timing controls. |
+| [Body 02](body02/README.md) | Actual-issuance inverse scored 178 vs 188 frozen. | Keep updates isolated. |
+| [Body 03](body03/README.md) | Six-command action effects beat zero. Online refitting degraded the prior. | Keep the fitted comparator. |
+
+Each study has a protocol, results, limitations and reproduction command.
+The panels overlap. Do not sum their wins or treat repeated simulations as
+independent physical evidence. CL694's historical inputs and code stay pinned.
+
+## Next measurements
+
+1. Measure moving-ball visibility and timing in a camera-only drop. The
+   stationary tests establish candidate detection only. Paired views can
+   agree and still share a physical bias.
+2. Run one attended wrist identification. Inspect camera/encoder alignment,
+   reference versus achieved response, delivery times and gripper hold.
+   Keep logs outside git. Acquire additional directions only as needed by
+   the fitted model and actual range of motion.
+3. Measure prediction error on a separate physical movement, compare to
+   holding the prior and test timing under load. Replay the physical sensor
+   clock in simulation. The current measurement process has no automatic
+   policy mode.
+4. Test an attended physical drop under the selected motor and compare
+   qualified rebounds, height and off-center misses against a passive hold.
+   Separate initial table transfer from learning across exposures.

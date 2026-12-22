@@ -124,7 +124,7 @@ def report():
                 comparisons=contrasts, passed=all(contrasts[k]["passed"] for k in ("frozen","cold")),
                 effects=dict(pairs=len(paired), ties=sum(not any(d["counts"]) for d in paired),
                              error=np.mean([d["error"] for d in paired]), zero=np.mean([d["zero"] for d in paired])),
-                hashes={path.as_posix():sha256(path.read_bytes()).hexdigest()
+                hashes={path.resolve().relative_to(Path.cwd()).as_posix():sha256(path.read_bytes()).hexdigest()
                         for path in files+[Path(__file__),Path(__file__).with_name("bounce_body.py"),ROOT/"PROTOCOL.md"]})
 
 

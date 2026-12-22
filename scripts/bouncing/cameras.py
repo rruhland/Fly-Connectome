@@ -10,6 +10,7 @@ import cv2
 import numpy as np
 
 from scripts.continual.bounce_view import Rebound
+from scripts.continual.bounce_survey import blade
 from .appearance import Appearance
 
 
@@ -165,6 +166,8 @@ class Camera:
                 else:
                     previous = detect(source, mode, previous, dim=dim) if mode != "preview" else None
                 vision = track.sample(now, previous)
+                center = blade(source[:,:,::-1]) if mode != "preview" else None
+                vision["blade"] = None if center is None else center.round(2).tolist()
                 last_mode = mode
                 fps = (len(times)-1)/(now-times[0]) if len(times)>1 else 0
                 ok, jpeg = cv2.imencode(".jpg", image, [cv2.IMWRITE_JPEG_QUALITY, 83])
@@ -195,7 +198,7 @@ class Camera:
                 self.lock.notify_all()
 
 
-def save_tracks(cameras, root=Path("runs/visibility/tracks")):
+def recent_tracks(cameras):
     now = time.perf_counter()
     rows = []
     for camera in cameras:
@@ -203,11 +206,16 @@ def save_tracks(cameras, root=Path("runs/visibility/tracks")):
             rows.append([r for r in camera.track_log if 0 <= now-r["stamp"] <= 10])
     if not any(rows):
         raise ValueError("Start cameras first")
+    return dict(table=rows[0], arm=rows[1])
+
+
+def save_tracks(cameras, root=Path("runs/visibility/tracks")):
+    tracks = recent_tracks(cameras)
     root.mkdir(parents=True,exist_ok=True)
     path = root / f"{time.time_ns()}.json"
     with path.open("x", encoding="utf8") as out:
-        json.dump(dict(table=rows[0], arm=rows[1]),out,allow_nan=False)
-    return dict(file=path.as_posix(), samples=sum(map(len,rows)))
+        json.dump(tracks,out,allow_nan=False)
+    return dict(file=path.as_posix(), samples=sum(map(len,tracks.values())))
 
 
 def save_pair(cameras, kind, root=Path("runs/visibility")):

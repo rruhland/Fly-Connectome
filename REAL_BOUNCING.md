@@ -1,5 +1,65 @@
 # SO-101 paddle bouncing on this machine
 
+## Current experiment
+
+The [research index](artifacts/real_bouncing/README.md) separates rendered
+closed-loop tests, hardware observations and remaining transfer work. The
+browser is a shadow display. There is a separate attended identification
+tool in this checkout. It uses the Sandbox controller as a library. The
+operator chooses each measurement. It never resumes on reconnect.
+
+### Camera-only drop
+
+Open [the monitor](http://127.0.0.1:8788/) and leave the motors disconnected.
+Keep the cameras still. With **Auto** and normal exposure, check that green
+markers follow the same ball. Drop it vertically onto a level, supported
+paddle visible to both cameras. Use **Save 10 s of tracks** promptly after
+the rebounds. This needs no ruler or telemetry. It saves host timestamps,
+ball and red-blade candidates and optical estimates locally, without images.
+The 0/5/10 cm procedure below is still available for the reference model.
+
+### First attended motion measurement
+
+Run from the checkout root. The sibling Sandbox Python environment has the
+native servo dependencies. These first commands use no physical serial port.
+
+```powershell
+$env:PYTHONPATH = (Resolve-Path src).Path
+$env:MUJOCO_GL = "glfw"
+$python = "..\SO-101-Sandbox\.venv\Scripts\python.exe"
+& $python -m scripts.bouncing.identify
+& $python -m scripts.bouncing.identify --demo
+```
+
+The first command checks the saved joint alignment and camera stream.
+The second exercises one fake wrist experiment. For an attended test,
+leave the browser cameras running, unlink telemetry and disconnect the
+LeLab manual preview from the motor port. Only one process can own the
+Sandbox bus. Use the same terminal and run
+`& $python -m scripts.bouncing.identify --attended`.
+
+1. Confirm the displayed follower port. **READ** opens that device once.
+   Check the displayed joint angles. Enter anything else to leave.
+2. With the base secured, arm supported, workspace clear and cutoff in reach,
+   **HOLD** requests all six joints to hold their current positions.
+3. Enter **wrist_flex** to measure one 2.4 s session. Its direct reference
+   increments are bounded to ±2.3° around the starting reference of the chosen
+   joint. That is a reference envelope. Physical sag or overshoot can exceed
+   it. No other joint receives a changing target during the experiment.
+   Ctrl+C requests a hold. The tool also requests a hold on completion or
+   a failed exchange. A disconnected bus cannot confirm a hold.
+4. The terminal prints the file under `runs/identification`, exchange time,
+   measured ranges and a fit on the first 70% of paired samples evaluated
+   on the rest. Single-axis measurements generally do not identify a full
+   camera or new arm. The fitter uses host time, with remaining USB latency.
+   Type **RELEASE SUPPORTED** only when physically supporting the arm to
+   release torque and leave. To recheck a local log, run
+   `& $python -m scripts.bouncing.identify --analyze <file>`.
+
+This first experiment measures the body and the visual response. It does
+not issue the bouncing policy. No recorded trace automatically becomes a
+live motor checkpoint.
+
 ## Live CL694 shadow
 
 Run `./Start-Bouncing.ps1` in PowerShell or open [Ball monitor](http://127.0.0.1:8788/).

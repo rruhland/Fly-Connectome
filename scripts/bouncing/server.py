@@ -7,7 +7,7 @@ import sys
 
 from .bridge import request
 from .shadow import Shadow
-from .cameras import Camera, save_pair, save_tracks
+from .cameras import Camera, save_pair, save_tracks, recent_tracks
 
 ADDRESS = ("127.0.0.1", 8788)
 HOST = "%s:%s" % ADDRESS
@@ -87,6 +87,8 @@ class Handler(BaseHTTPRequestHandler):
                 result = save_pair(cameras, data["kind"])
             elif self.path == "/tracks":
                 result = save_tracks(cameras)
+            elif self.path == "/recent":
+                result = recent_tracks(cameras)
             else:
                 return self.reply({}, code=404)
             self.reply(result)
