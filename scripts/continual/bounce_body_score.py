@@ -130,5 +130,5 @@ def report():
 
 if __name__ == "__main__":
     result = report()
-    (ROOT/"results.json").write_text(json.dumps(result, indent=2, allow_nan=False)+"\n", encoding="utf8")
+    (ROOT/"results.json").write_bytes((json.dumps(result, indent=2, allow_nan=False)+"\n").encode())
     print(json.dumps({k:result[k] for k in ("training_exchanges","means","comparisons","effects")}, indent=2))
