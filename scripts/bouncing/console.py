@@ -19,6 +19,7 @@ from .learner import CL694
 from .practice import check, save
 from .ready import Ready
 from .ready_views import Views, load_fit, save_fit, survey
+from .return_memory import remember as remember_return
 
 
 def outcome_text(estimate):
@@ -31,6 +32,13 @@ def outcome_text(estimate):
     noun = "rise" if len(heights)==1 else "rises"
     return (f"Camera estimate    ·    {len(heights)} {noun}    ·    "
             f"{np.median(heights)/10:.1f} cm median    ·    {count} in 12–20 cm")
+
+
+def prediction_text(name,report):
+    if not report["learned"]:
+        return f"{name} prediction    ·    No matching camera observation"
+    return (f"{name} error    ·    {report['adaptive_mae_mm']:.1f} mm learned"
+            f"    /    {report['frozen_mae_mm']:.1f} mm original    ·    {report['learned']} matched")
 
 
 class Operator:
@@ -52,18 +60,16 @@ class Operator:
         path = save(trial,reason,demo=demo,root=root)
         self.events.put(("result",outcome_text(trial.outcome),None))
         if not demo:
-            try:
-                report = remember(path,trial.views.arm,self.impact,comparison=self.comparison)
-                count = report["learned"]
-                if count:
-                    text = (f"Rise prediction error    ·    {report['adaptive_mae_mm']:.0f} mm learned"
-                            f"    /    {report['frozen_mae_mm']:.0f} mm original    ·    {count} matched")
-                else:
-                    text = "Rise prediction    ·    No pre-contact estimate matched a visible rise"
-            except Exception:
-                traceback.print_exc()
-                text = "Rise prediction unavailable    ·    Motor history saved separately"
-            self.events.put(("prediction",text,None))
+            lines = []
+            for name,fit,store in (("Rise height",remember,self.impact),
+                                   ("Return position",remember_return,self.impact.with_name("return.json"))):
+                try:
+                    report = fit(path,trial.views.arm,store,comparison=self.comparison)
+                    lines.append(prediction_text(name,report))
+                except Exception:
+                    traceback.print_exc()
+                    lines.append(f"{name} unavailable    ·    Motor history saved separately")
+            self.events.put(("prediction","\n".join(lines),None))
         return path
 
     def idle(self):
@@ -212,7 +218,8 @@ class Window:
             self.captions.append(caption)
         bar = tk.Frame(root,bg=BG)
         self.result = line(label("Camera estimate    ·    Waiting for a completed drop",11,MINT,pady=6),5)
-        self.prediction = line(label("Rise prediction    ·    Evaluated after each drop",10,MUTED),6)
+        self.prediction = line(label("Rise height and return position    ·    Evaluated after each drop",
+                                     10,MUTED,height=2),6)
         self.memory = line(label("Motor memory    ·    Ready restores saved learning and turns on autosave",10,MUTED),7)
         line(bar,8)
         def button(name,command,color="#33434e",fg=INK):

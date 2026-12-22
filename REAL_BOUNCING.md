@@ -88,12 +88,22 @@ hand over the blade can distort the count. The next line compares the
 average prediction error for the updating [rise estimator](artifacts/real_bouncing/body12/README.md)
 and its original simulation fit. Smaller errors mean closer agreement
 with the cameras. Both estimates use only the part of the log available
-before expected contact. The estimator learns after the entire drop.
+before expected contact. The height estimator learns after the entire drop.
+
+**Return position error** compares the [lateral predictor](artifacts/real_bouncing/body13/README.md)
+with its original simulation fit. It estimates where the ball will come
+back relative to the moving paddle, measured horizontally when the ball
+descends to about 5 cm above the face. The error is the average distance
+from those predictions to the camera observations. A low error can
+include a correctly predicted miss. The predictor replays exchanges in
+order during hold and learns as each later descent becomes visible.
 
 The independent rise history is saved beside the motor checkpoint as
 `impact.json`. It includes the latest pre-contact forecasts and observed
 heights. Fresh comparisons write independent estimates under
-`comparison/impact`. These observations never change joint commands.
+`comparison/impact`. Lateral forecasts, observations and learning are
+stored in `return.json` or separately under `comparison/return`.
+These observations never change joint commands.
 Numeric practice logs now include the optical estimates used in the
 readout. Use `python -m scripts.bouncing.practice --replay PATH` for a
 separate reconstruction from the recorded measurements.
