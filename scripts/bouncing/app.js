@@ -26,6 +26,7 @@ const feeds = ["Tabletop view","Arm view"].map((name, i) => {
     el("b").textContent = "Idle";
     el("b").className = "";
     el(".position").textContent = "640 × 480";
+    el(".flight").textContent = "Waiting for flight";
   }
   function draw(frame, image) {
     el(".message").hidden = true;
@@ -34,6 +35,13 @@ const feeds = ["Tabletop view","Arm view"].map((name, i) => {
     ctx.drawImage(image,0,0);
     el(".rate").textContent = frame.fps.toFixed(1) + " fps";
     const ball = frame.ball;
+    const v = frame.vision;
+    let info = v?.arc ? "Learning contact level" : "Waiting for flight";
+    if (v?.state) {
+      const [height, speed, eta] = v.state;
+      info = (height*100).toFixed(1)+" cm · "+speed.toFixed(2)+" m/s · "+Math.round(eta*1000)+" ms to level";
+    }
+    el(".flight").textContent = info+"  /  "+(v?.reversals || 0)+" reversals";
     el("b").className = ball ? "found" : mode() === "preview" ? "" : "searching";
     el("b").textContent = ball ? "Candidate" : mode() === "preview" ? "Preview" : "Searching";
     el(".position").textContent = ball ? "x " + ball[0] + "   y " + ball[1] + "   r " + ball[2] + " px" : "640 × 480";
@@ -48,6 +56,10 @@ const feeds = ["Tabletop view","Arm view"].map((name, i) => {
     ctx.beginPath(); trail.forEach(([tx,ty]) => ctx.lineTo(tx,ty)); ctx.stroke();
     ctx.beginPath(); ctx.arc(x,y,r+5,0,Math.PI*2); ctx.stroke();
     ctx.fillStyle = "white"; ctx.beginPath(); ctx.arc(x,y,2,0,Math.PI*2); ctx.fill();
+    if (v?.ahead) {
+      ctx.strokeStyle = "#ffbe61"; ctx.setLineDash([6,4]);
+      ctx.beginPath(); ctx.arc(...v.ahead,r,0,Math.PI*2); ctx.stroke();
+    }
     ctx.restore();
   }
   async function loop(token) {
@@ -74,6 +86,7 @@ const feeds = ["Tabletop view","Arm view"].map((name, i) => {
 function update() {
   const [a,b] = feeds.map(f=>f.stamp());
   $("held").disabled = $("empty").disabled = !(running && a && b);
+  $("tracks").disabled = !(running && (a || b));
   $("sync").textContent = !running ? "Cameras off" : a && b ?
     Math.round(Math.abs(a-b)*1000) + " ms read skew" : "Waiting for both views";
 }
@@ -90,6 +103,12 @@ async function power(on) {
   update();
 }
 $("power").onclick = () => power(!running);
+$("tracks").onclick = async () => {
+  try {
+    const saved = await post("/tracks");
+    $("trackNote").textContent = "Saved "+saved.samples+" samples without images to "+saved.file;
+  } catch(e) { $("trackNote").textContent = e.message; }
+};
 for (const kind of ["empty","held"]) $(kind).onclick = async () => {
   try {
     const saved = await post("/save",{kind});

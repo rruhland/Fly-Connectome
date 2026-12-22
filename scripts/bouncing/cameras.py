@@ -1,12 +1,38 @@
 """Native 640x480 camera feeds and image-space ball candidates, independent of the arm."""
 from base64 import b64encode
 from collections import deque
+import json
 from pathlib import Path
 import threading
 import time
 
 import cv2
 import numpy as np
+
+from scripts.continual.bounce_view import Rebound
+from .appearance import Appearance
+
+
+class Track:
+    """Local view only. Never insert forecast samples into camera measurements."""
+    def __init__(self):
+        self.view = Rebound()
+        self.appearance = Appearance()
+        self.last = None
+        self.seen = None
+
+    def sample(self, stamp, ball):
+        if ball is not None:
+            if self.last is not None and (abs(np.log(ball[2]/self.last[2])) > .55 or
+                    (stamp-self.seen > .11 and
+                     np.linalg.norm(np.subtract(ball[:2],self.last[:2])) > 12*self.last[2])):
+                self.view = Rebound()
+            self.last, self.seen = ball, stamp
+        view = self.view
+        state = view.observe(stamp, ball)
+        ahead = view.predict(stamp+.05) if ball and view.gravity is not None else None
+        return dict(arc=view.gravity is not None, reversals=view.contacts,
+                    state=state, ahead=None if ahead is None else ahead.round(1).tolist())
 
 
 def detect(frame, color, previous=None, *, dim=False):
@@ -54,16 +80,18 @@ class Camera:
         self.until = 0
         self.fast = True
         self.samples = deque(maxlen=12)
+        self.track_log = deque(maxlen=360)
 
     def stop(self):
         with self.lock:
             self.until = 0
             self.latest = None
             self.samples.clear()
+            self.track_log.clear()
             self.lock.notify_all()
 
     def frame(self, mode, after, fast=True):
-        if mode not in ("preview", "white", "orange"):
+        if mode not in ("preview", "white", "orange", "auto"):
             raise ValueError("Unknown camera mode")
         with self.lock:
             self.mode = mode
@@ -112,6 +140,7 @@ class Camera:
                         manual = False
                     times.clear()
                     previous = None
+                    last_mode = None
                 ok, frame = stream.read()
                 now = time.perf_counter()
                 if not ok or frame.shape != (480, 640, 3):
@@ -121,26 +150,32 @@ class Camera:
                 mode = self.mode
                 if mode != last_mode or (times and now-times[-1] > .15):
                     previous = None
+                    track = Track()
                 times.append(now)
                 dim = fast and frame[::12, ::12].mean() < 24
                 image = frame
                 if dim:
                     smooth = cv2.GaussianBlur(frame, (7, 7), 1.65)
                     image = cv2.LUT(frame, lift)
-                    source = cv2.convertScaleAbs(smooth, alpha=4) if mode == "orange" else image
+                    source = cv2.convertScaleAbs(smooth, alpha=4) if mode in ("orange","auto") else image
                 else:
                     source = frame
-                previous = detect(source, mode, previous, dim=dim) if mode != "preview" else None
+                if mode == "auto":
+                    previous = track.appearance.locate(source)
+                else:
+                    previous = detect(source, mode, previous, dim=dim) if mode != "preview" else None
+                vision = track.sample(now, previous)
                 last_mode = mode
                 fps = (len(times)-1)/(now-times[0]) if len(times)>1 else 0
                 ok, jpeg = cv2.imencode(".jpg", image, [cv2.IMWRITE_JPEG_QUALITY, 83])
                 if not ok:
                     raise RuntimeError("Camera encoding failed")
                 meta = dict(stamp=now, fps=round(fps, 1), mode=mode, ball=previous, fast=fast,
-                            jpeg=b64encode(jpeg).decode("ascii"))
+                            vision=vision, jpeg=b64encode(jpeg).decode("ascii"))
                 with self.lock:
                     if time.monotonic() < self.until:
                         self.latest = meta, frame
+                        self.track_log.append(dict(stamp=now, mode=mode, fast=fast, ball=previous, **vision))
                         self.samples.append((now, mode, fast, previous))
                         self.lock.notify_all()
         except Exception as exc:
@@ -156,7 +191,23 @@ class Camera:
             with self.lock:
                 self.thread = self.latest = None
                 self.samples.clear()
+                self.track_log.clear()
                 self.lock.notify_all()
+
+
+def save_tracks(cameras, root=Path("runs/visibility/tracks")):
+    now = time.perf_counter()
+    rows = []
+    for camera in cameras:
+        with camera.lock:
+            rows.append([r for r in camera.track_log if 0 <= now-r["stamp"] <= 10])
+    if not any(rows):
+        raise ValueError("Start cameras first")
+    root.mkdir(parents=True,exist_ok=True)
+    path = root / f"{time.time_ns()}.json"
+    with path.open("x", encoding="utf8") as out:
+        json.dump(dict(table=rows[0], arm=rows[1]),out,allow_nan=False)
+    return dict(file=path.as_posix(), samples=sum(map(len,rows)))
 
 
 def save_pair(cameras, kind, root=Path("runs/visibility")):

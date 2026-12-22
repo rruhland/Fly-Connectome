@@ -107,7 +107,11 @@ class View:
         else:
             self.contact += .35*(observed-self.contact)
         self.contacts += 1
+        self.on_contact(incoming, jump)
         return True
+
+    def on_contact(self, incoming, jump):
+        """Optional learner update from a confirmed reversal."""
 
     def observe(self, t, detection):
         if not math.isfinite(t):
@@ -143,3 +147,33 @@ class View:
         else:
             self.arc = None
         return self.estimate()
+
+
+class Rebound(View):
+    """Predict one local reversal using previous measured changes of velocity."""
+    def __init__(self, learn=True):
+        super().__init__()
+        self.response = None
+        self.learn = learn
+
+    def on_contact(self, incoming, jump):
+        if self.learn:
+            down = self.gravity / np.linalg.norm(self.gravity)
+            response = jump / (incoming @ down)
+            if 1 < -response @ down < 4:
+                self.response = (response if self.response is None else
+                                 .5 * (self.response + response))
+
+    def predict(self, timestamp):
+        free = super().predict(timestamp)
+        state = self.estimate()
+        if free is None or state is None:
+            return free
+        h, v, dt = state
+        remaining = timestamp-self.arc.time-dt
+        if remaining <= 0 or h < -.015 or v >= 0:
+            return free
+        down = self.gravity / np.linalg.norm(self.gravity)
+        speed = (self.arc.velocity + dt*self.gravity) @ down
+        response = -1.8*down if self.response is None else self.response
+        return free + remaining * speed * response

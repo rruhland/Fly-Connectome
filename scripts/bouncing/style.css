@@ -70,5 +70,6 @@ summary{cursor:pointer;color:#17665d;font-weight:600}
 #alignment:not(:empty),#recordNote:not(:empty){margin-top:8px;font-size:13px;font-weight:600;color:#12655e}
 .grid{margin:12px 0}
 .cap,.footer{padding:8px 14px}
+.flight{padding:5px 14px 10px;font-size:13px;font-variant-numeric:tabular-nums;color:#185e58}
 @media(max-width:950px){#predictions strong{float:none;display:block}}
 @media(max-width:600px){#predictions{grid-template-columns:repeat(2,minmax(0,1fr))}}

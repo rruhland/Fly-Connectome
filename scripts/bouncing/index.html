@@ -20,8 +20,8 @@
   <section class="toolbar row">
     <button id="power">Start cameras</button>
     <label class="row"><input id="track" type="checkbox" role="switch" checked>Ball tracking</label>
-    <label>Ball <select id="color"><option value="orange">Orange</option><option value="white">White</option></select></label>
-    <label class="row"><input id="fast" type="checkbox" role="switch" checked>Fast exposure</label>
+    <label>Ball <select id="color"><option value="auto">Auto</option><option value="orange">Orange</option><option value="white">White</option></select></label>
+    <label class="row"><input id="fast" type="checkbox" role="switch">Fast exposure</label>
     <label class="row"><input id="shadow" type="checkbox" role="switch" checked>Shadow</label>
     <span class="grow"></span><span id="sync">Cameras off</span>
   </section>
@@ -43,8 +43,15 @@
       <div class="row cap"><h2></h2><span class="rate">— fps</span></div>
       <div class="screen"><canvas width="640" height="480"></canvas><div class="message">Camera off</div></div>
       <div class="row footer"><b>Idle</b><span class="position">640 × 480</span></div>
+      <div class="flight">Waiting for flight</div>
     </article>
   </template>
+  <section class="row captures">
+    <div class="grow"><h2>Flight learning · camera only</h2>
+      <span id="trackNote" role="status">Green follows detections. The dashed ring forecasts 50 ms ahead. A reversal can also come from a hand or table.</span>
+    </div>
+    <button class="secondary" id="tracks" disabled>Save 10 s of tracks</button>
+  </section>
   <section class="captures">
     <div class="row">
       <div class="grow"><h2>Vertical drop calibration</h2><p id="guide">Start cameras and link LeLab.</p></div>

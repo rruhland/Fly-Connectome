@@ -11,9 +11,22 @@ install `python -m pip install -e ".[real-bouncing,table-tennis,test,data]"`.
    Tabletop View and Arm View camera indices and rotations. Check the labels on
    screen after unplugging or reordering cameras.
 2. Choose **Start cameras**. **Ball tracking** toggles the marker and recent
-   path independently. Choose orange or white. **Stop cameras** releases the USB
+   path independently. Auto learns the appearance of a round candidate.
+   Orange and White restrict the search. **Stop cameras** releases the USB
    streams so LeLab can use them again. Closing the monitor also stops capture
    after the last request expires. One monitor tab is intended at a time.
+
+   **Flight learning** works with cameras alone. Start with a fixed side
+   view and a vertical drop of a 40 mm ball onto a stationary level surface.
+   Green marks a measurement and the dashed ring predicts 50 ms ahead.
+   After a measured reversal the display estimates local height, velocity
+   and time to the observed level. These estimates assume a fixed camera
+   and near-vertical motion. A hand or desk can cause a reversal too.
+   **Save 10 s of tracks** stores numbers only under
+   `runs/visibility/tracks`. Stop and restart cameras after moving them.
+   CL694 still uses its own registered measurements and joint feedback.
+   [Vision comparisons](artifacts/real_bouncing/vision02/README.md)
+   explain what was measured.
 3. To see live joint angles, use **Agent control → Agent connection details**
    in the active LeLab tab. Enter the session owner in **Link telemetry**.
    The owner stays in page and server memory. While linked, other local monitor
