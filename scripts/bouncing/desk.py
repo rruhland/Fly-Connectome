@@ -81,14 +81,22 @@ class DeskFrames:
         self.carry = self.track = Detach(self.track.blade,timing=self.wrist_times,
                                          replay=replay,checks=checks)
 
-    def use_edge(self, *, enabled=True, replay=None, checks=None, edges=None):
+    def use_edge(self, *, enabled=True, replay=None, checks=None, edges=None,
+                 grip=False, observations=None):
         from scripts.continual.bounce_edge import Edge
         if not self.latest_wrist or self.wrist_times:
             raise ValueError("Expected a fresh desk pause")
-        self.carry = self.track = Edge(self.track.blade,timing=self.wrist_times,enabled=enabled,
-                                      replay=replay,checks=checks,edges=edges)
+        options = dict(timing=self.wrist_times,enabled=enabled,replay=replay,checks=checks,edges=edges)
+        if grip:
+            from scripts.continual.bounce_grip import Grip
+            self.carry = self.track = Grip(self.track.blade,observations=observations,**options)
+        else:
+            self.carry = self.track = Edge(self.track.blade,**options)
 
     def restore_context(self,record):
+        grip = "grip1" in record
+        if grip and ("edge1" not in record or not isinstance(record["grip1"],list)):
+            raise ValueError("Invalid grip history")
         if "edge1" in record:
             if (not all(isinstance(record.get(k),list)
                         for k in ("context","separation","edge1","ignored_jumps"))
@@ -96,7 +104,7 @@ class DeskFrames:
                     or (not record["edge_enabled"] and record["edge1"])):
                 raise ValueError("Invalid edge history")
             self.use_edge(replay=record["context"],checks=record["separation"],edges=record["edge1"],
-                          enabled=record["edge_enabled"])
+                          enabled=record["edge_enabled"],grip=grip,observations=record.get("grip1"))
             self.carry.expected_skips = record["ignored_jumps"]
         elif "separation" in record:
             if not isinstance(record.get("context"),list) or not isinstance(record["separation"],list):
@@ -116,6 +124,8 @@ class DeskFrames:
                 record["edge1"] = self.carry.edges
                 record["edge_enabled"] = self.carry.enabled
                 record["ignored_jumps"] = self.carry.skipped
+                if hasattr(self.carry,"observations"):
+                    record["grip1"] = self.carry.observations
         if self.profile_comparison is not None:
             result = self.profile_comparison.finish(self.track.released)
             if result is not None:

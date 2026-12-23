@@ -2,6 +2,11 @@
 
 ## Current experiment
 
+[Desk 57](artifacts/real_bouncing/desk57/README.md) adds a check for
+fingers moving down with the ball in dim light. If the green ring
+clears, hold still and wait for a new **Drop now**. Let go without
+lowering your hand. A carried ball can still trigger a stroke.
+
 **Let go from stillness, then move your hand away.** If Ready shows
 **Motion above the ball**, the camera saw part of the scene above
 the ball moving down with it. Ready keeps holding the paddle. Show

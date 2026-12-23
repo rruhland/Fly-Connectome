@@ -21,6 +21,11 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 57](desk57/README.md) checks matching motion in dim patches
+before starting a stroke. Simulated false starts fell from 70 to 7
+in 432 held motions. It also missed 24 additional releases in 432
+paired drops. Ready now uses the immediate check.
+
 [Desk 56](desk56/README.md) measures simulated paddle travel when
 the ball moves down in a hand. The experimental contour check cut
 false starts from 58 to 13 in 288 non-drops. It still missed the

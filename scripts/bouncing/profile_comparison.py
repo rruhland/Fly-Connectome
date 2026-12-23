@@ -13,7 +13,8 @@ from scripts.continual.bounce_smear import Smear
 
 class ProfileComparison:
     """Keep a short prefix around the last lock, never an entire waiting period."""
-    def __init__(self,blade,enabled,*,references=()):
+    def __init__(self,blade,enabled,*,references=(),grip=False):
+        self.grip = grip
         self.blade = blade
         self.enabled = enabled
         self.references = references
@@ -41,7 +42,7 @@ class ProfileComparison:
                 return None
             if released and self.locked[-1] is not self.recent[-1]:
                 return None
-            result = compare(self.locked,self.blade,self.enabled,released)
+            result = compare(self.locked,self.blade,self.enabled,released,grip=self.grip)
             if result is not None and self.references:
                 try:
                     direction = aligned(self.locked,self.blade,self.enabled,self.references)
@@ -92,9 +93,10 @@ def aligned(window,blade,enabled,references):
     return result
 
 
-def compare(window,blade,enabled,released):
+def compare(window,blade,enabled,released,*,grip=False):
+    from scripts.continual.bounce_grip import Grip
     timing = []
-    prior = Edge(blade,timing=timing,enabled=enabled)
+    prior = (Grip if grip else Edge)(blade,timing=timing,enabled=enabled)
     candidate = Smear(blade,timing,"check",enabled=enabled)
     guarded = Boundary(blade,timing,"guarded")
     guarded.enabled = enabled

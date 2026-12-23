@@ -81,27 +81,38 @@ class Comparison(Timing):
         self.seeds[k] = begin+index
         return super().fixture(k,begin,index,body,counts)
 
+    release = False
+
     def vary_world(self,cam,k):
         super().vary_world(cam,k)
         setup = self.setups[k]
         seed = self.seeds[k]
         case = CARRIED[seed%len(CARRIED)]
         w = setup.world
-        path = self.paths[k] = Carried(w,case)
-        w.advance = path.advance
+        if not self.release:
+            path = self.paths[k] = Carried(w,case)
+            w.advance = path.advance
         rng = np.random.default_rng(seed+911)
         patch = self.patches[rng.integers(len(self.patches))] if self.patches else fingers(seed)
         turn = rng.uniform(-14.,14.)
         centers = deque(maxlen=cam.history.maxlen)
         capture,render = cam.capture,cam.render
+        held = np.zeros(3)
 
         def record(t,world):
             if world.ball[2]<1.:
-                centers.append(setup.image(world.ball))
+                point = world.ball
+                if self.release and t>RELEASE:
+                    point = held.copy()
+                    dt = t-RELEASE
+                    point[2] += (0.,.28*dt,-min(.019,.20*dt))[seed%3]
+                elif self.release:
+                    held[:] = point
+                centers.append(setup.image(point))
             capture(t,world)
 
         def hand(blade,points,light,i):
-            if not centers or w.ball[2]>=1.:
+            if not centers or w.ball[2]>=1. or (self.release and i*DT-RELEASE>.2):
                 return render(blade,points,light,i)
             bg = cam.background
             cam.background = bg.copy()

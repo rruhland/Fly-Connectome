@@ -15,7 +15,7 @@ TILES = ((6,27,14,26),(53,27,14,26),
          (10,10,17,17),(27,10,17,17),(44,10,17,17))
 
 
-def transport(before,after,down):
+def transport(before,after,down,*,contrast=5.):
     """Estimate shared downward travel in radii. Missing texture gives no vote."""
     if before is None or after is None or not .25<down<3.5:
         return None
@@ -29,7 +29,7 @@ def transport(before,after,down):
         if end-y<8 or end+round(travel)>90:
             continue
         template = a[y:end,x:x+w]
-        if template.std()<5.:
+        if template.std()<contrast:
             continue
         lo = max(clip,y-4)
         search = b[lo:end+round(travel)+6,x-4:x+w+4]
