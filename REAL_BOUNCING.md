@@ -2,6 +2,13 @@
 
 ## Current experiment
 
+While Ready waits, **Ball too low** means both cameras see the ball
+too close to the paddle. Raise it toward the dashed ring. If the ring
+moves down because the wrist camera lost the ball, follow it and hold
+still. This works with orange and now also with green, white, blue and
+violet. Release only at **Drop now**. [Desk 30](artifacts/real_bouncing/desk30/README.md)
+reports the two-camera checks and remaining slow-drive limitations.
+
 After each attempt, compare **Lift at predicted arrival** with **Peak**
 in the practice window. A small first value and a larger peak suggest
 that most of the movement came late. **Timing sensitive** means the
@@ -18,10 +25,8 @@ hold, the last untriggered window can be inspected offline with
 observations locally. [Desk 28](artifacts/real_bouncing/desk28/README.md)
 describes the timing tests and the fallback that stayed offline.
 
-The blue preview ring can move lower when only the table camera sees
-the held ball. Wait for **Drop now** before releasing. The new guide
-is optional and never commands a movement. [Desk 23](artifacts/real_bouncing/desk23/README.md)
-reports the wrist visibility tests and the release cues that stayed offline.
+The [preview guide](artifacts/real_bouncing/desk23/README.md) is optional
+and never commands a movement.
 
 Ready now estimates how quickly the pitch joints can lift the paddle.
 It learns from ordinary joint feedback and uses the estimate to time

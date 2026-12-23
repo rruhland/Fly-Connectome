@@ -8,7 +8,7 @@ from scripts.continual.bounce_pitch import response, strength
 from scripts.continual.bounce_motion import lift_note
 from scripts.continual.bounce_equilibrium import Equilibrium
 from scripts.continual.bounce_guide import guide, suggested_height
-from scripts.continual.bounce_sightline import Sightline
+from scripts.continual.bounce_color_guide import ColorGuide, low_hold
 from scripts.continual.bounce_arrival import arrival
 from .attempt import Attempt, EndTrial
 from .checkpoint import Checkpoints, identity
@@ -152,11 +152,14 @@ class Ready:
         trial.managed_wait = refresh
         locks = []
         last_lock = False
+        low = False
         def latest(sampled):
             return self.snapshot(trial,sampled)
         reason = "Hold"
         ring = guide(rig.blade,suggested_height(data["table"])) if refresh else None
-        sight = Sightline(ring,rig.blade) if ring is not None else None
+        sight = ColorGuide(ring,rig.blade) if ring is not None else None
+        if sight is not None:
+            trial.frames.preview = sight
         try:
             if refresh:
                 self.feed.colors = ()
@@ -186,7 +189,10 @@ class Ready:
                         if adjusted:
                             ring = sight.ring
                             trial.guide_change = sight.changed
-                        if len(session.log)==5 or (len(session.log)>5 and (locked!=last_lock or adjusted)):
+                        was_low = low
+                        low = not locks and low_hold(ring,rig.blade,trial.samples,trial.marks,row["sampled"])
+                        changed = locked!=last_lock or adjusted or low!=was_low
+                        if len(session.log)==5 or (len(session.log)>5 and changed):
                             if ring is not None:
                                 self.feed.drop_ring = (rig.scene,ring,locked)
                             if locked:
@@ -196,6 +202,8 @@ class Ready:
                                         if ring is not None else "Hold the ball over center in both views.")
                                 if adjusted:
                                     hint = "No wrist detection. Hold near the lower ring. Wait for Drop now."
+                                elif low:
+                                    hint = "Ball too low. Raise it to the dashed ring and wait for Drop now."
                                 elif last_lock:
                                     hint = "Lost the hold. Show the ball again and wait for Drop now."
                                 self.notify("Show ball",hint+"\n"+note)

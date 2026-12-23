@@ -56,6 +56,7 @@ class DeskFrames:
         self.latest_wrist = False
         self.wrist_times = []
         self.palette = None
+        self.preview = None
 
     def use_pause(self):
         """Acquire the supported drop pose before accepting an early cue."""
@@ -91,6 +92,8 @@ class DeskFrames:
                 table = row.get("spots",())
                 if "registered" in row:
                     table = aligned(table,marks.get("transform"))
+                if self.preview is not None and not self.track.released:
+                    self.preview.watch(t,table,wrist.get("spots") if valid else None)
                 pair = self.palette.select(t,self.track,table,wrist.get("spots",()) if valid else (),pair)
             if self.latest_wrist:
                 self.wrist_times.append(None if pair[1] is None else

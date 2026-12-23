@@ -21,6 +21,12 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 30](desk30/README.md) extends the lower-ring suggestion to
+additional ball colors and explains low holds while waiting. With the
+top of the wrist view clipped and a saved room background, detected
+releases rose from 34 to 63 in 96 simulated attempts. Repeats with
+recovery rose from 17 to 23. The frozen inverse also scored 23.
+
 [Desk 29](desk29/README.md) reports how much of the peak lift was
 already present at predicted ball arrival. With a camera turn and
 varied delay the median absolute height error was 1.04 mm on 95

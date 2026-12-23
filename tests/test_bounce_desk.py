@@ -83,7 +83,8 @@ def test_blurred_fall_and_held_control(case):
 @pytest.mark.parametrize("reset_scene,legacy_mode,delay,native",[
     (False,False,.16,False),(False,False,.20,False),(True,False,.16,False),
     (False,True,.16,False),(False,False,.20,True),(False,False,.23,False),
-    (False,False,.21,False),(False,False,10.3,False),(False,False,.27,False)])
+    (False,False,.21,False),(False,False,10.3,False),(False,False,.27,False),
+    (False,False,.24,False),(False,False,.25,False)])
 def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode,delay,native):
     from scripts.continual.bounce_pitch import strength
     from scripts.bouncing.desk_score import HOME, CL694, build, fake
@@ -101,9 +102,10 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     c.align(f.holding_targets,HOME.tolist()+[0.],[1]*6,verified=True)
     goals = f.holding_targets.copy()
     events,files = [],[]
-    clipped = delay==.23
-    multicolor = delay==.21
+    clipped = delay in (.23,.24)
+    multicolor = delay in (.21,.24)
     idle_gap = delay==.27
+    too_low = delay==.25
 
     class Feed:
         fast = not native
@@ -144,11 +146,17 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                     assert clipped and self.moved is None
                     assert f.bus.values["Goal_Position"]==goals
                     self.moved = self.now
+                if "Ball too low" in detail:
+                    assert too_low and self.moved is None
+                    assert f.bus.values["Goal_Position"]==goals
+                    self.moved = self.now
             if title=="Returning":
                 self.drop = None
                 self.moved = None
             if title=="Drop now":
                 assert self.drop_ring[2]
+                if too_low:
+                    assert self.moved is not None and self.now>self.moved+.25
                 if multicolor:
                     assert self.colors[0][3]==(-1 if len(files)==1 else 58)
                 if clipped:
@@ -167,6 +175,8 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             def row(t):
                 elapsed = max(0,t-self.drop) if self.drop is not None else 0
                 shift = 0. if self.moved is None else 55*np.clip((t-self.moved)/.18,0.,1.)
+                if too_low:
+                    shift = 138. if self.moved is None else 138.*np.clip(1.-(t-self.moved)/.25,0.,1.)
                 y = 154+shift+4905*elapsed**2
                 mark = dict(stamp=t,mode="auto",fast=self.fast,blade=[x,380],
                             shape=np.diag([76**2,20**2]),ball=[x,y,20] if y<385 else None)
@@ -188,8 +198,12 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             else:
                 rows = [row(self.now-i/30) for i in reversed(range(10))]
             if clipped:
-                wrist = [dict(r,ball=None) if r["ball"] is not None and r["ball"][1]<188
-                         else r for r in rows]
+                if multicolor:
+                    wrist = [dict(r,spots=[]) if r["spots"] and r["spots"][0][1]<188
+                             else r for r in rows]
+                else:
+                    wrist = [dict(r,ball=None) if r["ball"] is not None and r["ball"][1]<188
+                             else r for r in rows]
                 return dict(table=rows,arm=wrist)
             return dict(table=rows,arm=rows)
     feed = Feed()
@@ -225,6 +239,8 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             prediction = data["summary"]["motion"]["crossing"]
             assert 0<=prediction["crossing_ms"]<=200
             assert prediction["lift_range_mm"][0]<=prediction["lift_mm"]<=prediction["lift_range_mm"][1]
+        if too_low:
+            assert all(not r["wrote"] for r in data["exchanges"] if r["sampled"]<data["active"])
         if delay>10:
             waiting = [r for r in data["exchanges"] if r["sampled"]<data["active"]]
             assert len(waiting)>300 and not any(r["wrote"] for r in waiting)
@@ -233,6 +249,10 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             assert all(not r["wrote"] for r in data["exchanges"] if r["sampled"]<data["active"])
         if clipped:
             change = data["summary"]["guide_change"]
+            assert change.get("unpaired_color",False)==multicolor
+            if multicolor:
+                assert all(a is None and b is None for s,(_,a,b) in zip(data["samples"],data["marks"])
+                           if s["sampled"]<=change["sampled"])
             assert change["after"]==[390+40*i,209.,20.]
             assert change["sampled"]<data["active"]
             assert all(not r["wrote"] for r in data["exchanges"] if r["sampled"]<data["active"])
@@ -332,7 +352,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         elif not reset_scene and not native:
             # An early cue can start a small backswing, then reverse well
             # before the 100 ms response reading. Cover both transfer modes.
-            if delay==.16 and not legacy_mode:
+            if (delay==.16 and not legacy_mode) or too_low:
                 assert data["pitch"]["weight"]==0.
             else:
                 assert data["pitch"]["weight"]>0
