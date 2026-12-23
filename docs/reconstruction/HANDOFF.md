@@ -1,6 +1,12 @@
 # M1B research handoff
 
-## Current checkpoint · December 23 · CL707
+## Current checkpoint · December 23 · CL708
+
+[CL708](../../artifacts/cl708_ready_bearing/README.md) used six paired observations of the stationary paddle center for a passive correction. With 1–3° camera aim changes, active pairs 38/48 bearing, 36 pixel offset, 16 stale and 37 exact. With added camera roll and translation the bearing method missed eight releases and achieved 6/16 pairs vs exact 12. Both cameras saw the ball throughout. No false triggers in 40 clean synthetic non-drops per method. No real detector or safety claim. Retain the simpler pixel offset control. Nominal geometry, table tool calibration, synchronized sensors and visible landmarks are supplied.
+
+**Next.** Challenge combined camera changes using visible geometry beyond one bearing, quantify what is identifiable under missing points, and measure performance under changes of grip and delay. Avoid hand-entered scene calibration or scripted probing. Preserve the CL703 causal impact path, CL705 proportional and hold controls, CL706–707 memory findings and [goal boundaries](PLUG_AND_PLAY.md). The GitHub connector and V8 were usable while the managed instance reported connected but the selected terminal was unavailable. Verify a clean table-tennis checkout, sync and run the CL695–708 Node wrappers when accessible. Then compare behavior in native physics, actual table retention, qualification and timing. Work only on table-tennis, no live changes.
+
+## Previous checkpoint · December 23 · CL707
 
 [CL707](../../artifacts/cl707_recall_repeat/README.md) recognized the earlier arm 16/16 but the archive gave only 15 vs 14 four-hit openings on 32 repeats and lost on return A 6 vs 8. Exact identity gave 16/32. Stop archive tuning. Keep fresh timing per offer as a control. On 64 new offers that reached 59 pairs, 48 triples and 28 four-hit openings. Fixed timing got 52/39/23. Near-rest ending on 46/50 off-face losses. Proportional recovery improved aggregate four-hit results but slipped by one on the limited family. No camera transfer, raw visual or physical verification.
 

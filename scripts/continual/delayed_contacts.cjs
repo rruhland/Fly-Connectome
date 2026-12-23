@@ -46,14 +46,15 @@ function capture(cam,point,noise) {
 function ray(cam,uv) {
   return unit(add(add(cam.z,cam.x,uv[0]/cam.focal),cam.y,uv[1]/cam.focal));
 }
-function localize({outside,hand,enc}) {
+function localize({outside,hand,enc,registered}) {
   if (!outside || !hand) return null;
-  const b=wrist(enc),u=ray(external,outside),v=ray(b,hand);
-  const w=minus(b.center,external.center),c=dot(u,v),den=1-c*c;
+  const a=registered?.[0]??external,b=registered?.[1]??wrist(enc);
+  const u=ray(a,outside),v=ray(b,hand);
+  const w=minus(b.center,a.center),c=dot(u,v),den=1-c*c;
   if (den<.02) return null;
   const t=(dot(w,u)-c*dot(w,v))/den,s=c*t-dot(w,v);
   if (Math.min(t,s)<=0) return null;
-  const p=add(external.center,u,t),q=add(b.center,v,s);
+  const p=add(a.center,u,t),q=add(b.center,v,s);
   return norm(minus(p,q))<.012?scale(add(p,q),.5):null;
 }
 
