@@ -231,12 +231,22 @@ After a visible rise, Ready also estimates how much each lift joint
 contributes to upward speed. It assigns a larger share of the face
 tilt correction to joints expected to contribute less. This requires
 measured pitch response from a previous drop in the session.
-The current `pitch_allocation` profile is `unload1`. Older `leverage1`
-logs retain the original split rule without the timed recovery.
+The current `pitch_allocation` profile is `rebound1`. Older `unload1`
+logs retain only the first timed recovery and `leverage1` retains the
+original split rule without timed recovery.
 The summary's `pitch_shares` gives the average requested fractions for
 shoulder, elbow and wrist before clipping, or null when unused.
 [Desk 34](artifacts/real_bouncing/desk34/README.md) reports simulation
 results. Physical repeats remain unverified.
+
+On later descents, Ready can recover lift travel again. It requires a
+visible rise and a measured upward paddle speed above 100 mm/s during
+this drop, estimated from pitch encoders over two consecutive intervals.
+It can pull raised pitch targets toward the starting pose for 90 ms
+around the predicted return, up to 85% per exchange at 180 mm/s.
+This can reverse an increment. The log lists eligible exchange times
+in `summary.rebound_ms` relative to activation. They do not establish
+actual contact. See [Desk 37](artifacts/real_bouncing/desk37/README.md).
 
 Desk Ready now measures the first learned increment from the table motor's
 own starting reference. This keeps a loaded joint's initial sag from being
@@ -258,6 +268,11 @@ means there was insufficient evidence, including short recordings and
 reversals. The time includes communications and sampling. Lift and
 peak upward speed come from joint readings and the learned paddle model.
 Speed averages over two intervals. Neither value proves ball contact.
+When a first crossing can be estimated, **At arrival** shows the signed
+speed near that time. Positive means rising. The range in parentheses
+varies the assumed camera delay by ±15 ms with a blade fit or ±30 ms
+with frame timing alone. A range straddling zero means that even
+the direction is sensitive to timing.
 The line below shows the estimated contribution of each pitch joint
 during that same peak interval. A negative number means that joint
 opposed the lift. The total includes base and roll, so the three displayed

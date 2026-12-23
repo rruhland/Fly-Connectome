@@ -30,8 +30,12 @@ def test_first_crossing_uses_only_measured_pose_and_available_clocks():
     assert estimate["lift_mm"]==8.9 and estimate["lift_range_mm"]==[5.9,11.9]
     report = dict(estimated_lift_mm=15.,estimated_up_mm_s=100,span_ms=198,
                   target_deg=[1]*5,travel_deg=[1]*5,response_ms=[None]*5,crossing=estimate)
-    title = motion_text(report)[0]
+    title,details = motion_text(report)
     assert "predicted arrival ≈ 9 mm (timing sensitive)" in title and "Peak 15.0 mm" in title
+    assert "At arrival ≈ +100 mm/s (+100 to +100)" in details
+    report["crossing"] = dict(estimate,speed_mm_s=-15,range_mm_s=[-33,7])
+    assert "At arrival ≈ -15 mm/s (-33 to +7)" in motion_text(report)[1]
+    assert "At arrival" not in motion_text(dict(report,crossing=None))[1]
     args["rows"] = args["rows"][:-2]
     assert crossing(**args) is None
     args["terminal"] = example()["rows"][-2]

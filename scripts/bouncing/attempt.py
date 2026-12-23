@@ -144,13 +144,14 @@ class Attempt:
         tangent = self.drop.player.arm.tangent(self.home)
         self.window = Window(self.home,self.limits,tangent,prior)
 
-    def use_unload(self):
-        """Estimate one short pitch recovery interval from the release prefix."""
+    def use_unload(self,*,rebound=False):
+        """Recover after release and optionally on subsequent visible descents."""
+        from scripts.continual.bounce_rebound import Rebound
         from scripts.continual.bounce_unwind import Early
         if self.pitch_projection is not None or self.drop.reads or self.window is None:
             raise ValueError("Expected a new desk response window")
-        self.pitch_projection = Early(self.window,self.follow,self.center,lambda:self.session.last,
-                                      fixed=True)
+        args = self.window,self.follow,self.center,lambda:self.session.last
+        self.pitch_projection = Rebound(*args) if rebound else Early(*args,fixed=True)
 
     def reconstruct(self,t,blade,pair):
         if self.desk:

@@ -152,9 +152,10 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
         record["response_window"] = dict(profile="peak1",penalty=trial.window.penalty.tolist())
     if trial.pitch_projection is not None:
         from scripts.continual.bounce_leverage import Allocation
+        from scripts.continual.bounce_rebound import Rebound
         from scripts.continual.bounce_unwind import Early
         split = trial.pitch_projection
-        if type(split) not in (Allocation,Early) or (split.mode,split.phase)!=("weak","after"):
+        if type(split) not in (Allocation,Early,Rebound) or (split.mode,split.phase)!=("weak","after"):
             raise ValueError("Cannot save an experimental pitch allocation")
         record["pitch_allocation"] = "leverage1"
         stats["pitch_shares"] = split.mean()
@@ -164,6 +165,11 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
             record["pitch_allocation"] = "unload1"
             stats["unload_ms"] = (None if split.start is None else
                                   round(1000*(split.start-trial.active),2))
+            if isinstance(split,Rebound):
+                record["pitch_allocation"] = "rebound1"
+                completed = {round(1000*(r["sampled"]-trial.active)) for r in log
+                             if trial.active is not None and r["sampled"]>=trial.active}
+                stats["rebound_ms"] = [ms for ms in split.when if ms in completed]
     if getattr(trial,"guide_change",None) is not None:
         stats["guide_change"] = trial.guide_change
     if trial.desk and trial.frames.palette is not None and trial.frames.palette.pair:
@@ -266,7 +272,7 @@ class Replay(Attempt):
             raise ValueError("Expected recorded joint exchanges")
         if "pitch" in data and data["version"]!=3:
             raise ValueError("Pitch response requires desk observations")
-        if "pitch_allocation" in data and (data["pitch_allocation"] not in ("leverage1","unload1") or
+        if "pitch_allocation" in data and (data["pitch_allocation"] not in ("leverage1","unload1","rebound1") or
                                            "response_window" not in data):
             raise ValueError("Invalid pitch allocation")
         if "response_window" in data:
@@ -367,8 +373,8 @@ class Replay(Attempt):
                 self.compare_lift()
             if "response_window" in data:
                 self.use_window(penalty)
-            if data.get("pitch_allocation")=="unload1":
-                self.use_unload()
+            if data.get("pitch_allocation") in ("unload1","rebound1"):
+                self.use_unload(rebound=data["pitch_allocation"]=="rebound1")
             elif "pitch_allocation" in data:
                 from scripts.continual.bounce_leverage import Allocation
                 self.pitch_projection = Allocation(self.window,self.follow)
@@ -446,6 +452,9 @@ def replay_record(model,data,*,audit=None):
             raise ValueError(f"Unexpected target rounding at exchange {i}")
         trial.acknowledge(issued)
         previous = r
+    if (data.get("pitch_allocation")=="rebound1" and
+            trial.pitch_projection.when!=data["summary"].get("rebound_ms")):
+        raise ValueError("Rebound recovery timing mismatch")
     motion = data["summary"].get("motion")
     if motion and "lift_proposals" in motion:
         if (trial.contrast is None or

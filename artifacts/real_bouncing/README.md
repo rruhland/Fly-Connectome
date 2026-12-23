@@ -21,6 +21,13 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 37](desk37/README.md) recovers travel on later descents after
+measured upward motion. In 672 simulated attempts, three assisted
+hits with a settled return rose from 45 to 56 and two-hit returns
+from 246 to 249. The online and frozen inverses tied on repeats
+in matched controls. The extra recovery never engaged in the initial
+50 wrist-only trials. Slow drive response remains unresolved.
+
 [Desk 36](desk36/README.md) checks one more camera frame when the
 fingers appear to descend with the ball. In 960 rendered quick
 lowerings, false starts fell from 305 to 229. In 360 simulated

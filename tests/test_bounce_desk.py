@@ -86,7 +86,7 @@ def test_blurred_fall_and_held_control(case):
     (False,False,.21,False),(False,False,10.3,False),(False,False,.27,False),
     (False,False,.24,False),(False,False,.25,False),(False,False,.30,False),
     (False,False,"rebound",False),(False,False,"leverage",False),
-    (False,False,"follow",False)])
+    (False,False,"follow",False),(False,False,"unload",False)])
 def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode,delay,native):
     from scripts.continual.bounce_pitch import strength
     from scripts.bouncing.desk_score import HOME, CL694, build, fake
@@ -101,9 +101,14 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     previous_split = delay=="leverage"
     if previous_split:
         from scripts.continual.bounce_leverage import Allocation
-        def leverage_only(t):
+        def leverage_only(t,*,rebound):
             t.pitch_projection = Allocation(t.window,t.follow)
         monkeypatch.setattr("scripts.bouncing.attempt.Attempt.use_unload",leverage_only)
+    previous_unload = delay=="unload"
+    if previous_unload:
+        from scripts.bouncing.attempt import Attempt
+        prior_unload = Attempt.use_unload
+        monkeypatch.setattr(Attempt,"use_unload",lambda t,*,rebound:prior_unload(t))
     model = CL694()
     arm = build(model,HOME,"reset")[0].motor.__self__.player.arm
     f,c,s = fake()
@@ -115,7 +120,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     idle_gap = delay==.27
     too_low = delay==.25
     carrying = delay==.30
-    rebound = delay=="rebound" or previous_split
+    rebound = delay=="rebound" or previous_split or previous_unload
     following = delay=="follow"
     if rebound or following:
         delay = .20
@@ -329,7 +334,16 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             assert "response_window" not in data
         else:
             assert data["lift_readout"]=="contrast1"
-            assert data["pitch_allocation"]==("leverage1" if previous_split else "unload1")
+            profile = "leverage1" if previous_split else "unload1" if previous_unload else "rebound1"
+            assert data["pitch_allocation"]==profile
+            if profile=="rebound1":
+                assert "rebound_ms" in data["summary"]
+                if rebound and i:
+                    assert data["summary"]["rebound_ms"]
+                    altered = json.loads(path.read_bytes())
+                    altered["summary"]["rebound_ms"] = []
+                    with pytest.raises(ValueError,match="Rebound recovery"):
+                        replay_record(model,altered)
             if rebound and not previous_split and i==0:
                 assert data["summary"]["unload_ms"]==85.
                 old = json.loads(path.read_bytes())

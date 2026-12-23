@@ -75,6 +75,10 @@ def motion_text(report):
             change += f" (first +{proposals['first_ms']} ms)"
     details = (f"Shoulder / elbow / wrist flex    ·    Target change {angles('target_deg')}{change}\n"
                f"Measured span {angles('travel_deg')}    ·    Response {delays}")
+    if crossing and "range_mm_s" in crossing:
+        lo,hi = crossing["range_mm_s"]
+        details += (f"   ·   At arrival ≈ {crossing['speed_mm_s']:+d} mm/s"
+                    f" ({lo:+d} to {hi:+d})")
     mark = report.get("start_mark")
     if mark is not None:
         details += f"\nTrigger frame   ·   Ball height ≈ {mark['height_mm']} mm   ·   Host age {mark['age_ms']} ms"
