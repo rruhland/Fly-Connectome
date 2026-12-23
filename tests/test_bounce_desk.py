@@ -80,8 +80,8 @@ def test_blurred_fall_and_held_control(case):
         assert (rows["dim"]["lead"] is None)==held
 
 
-@pytest.mark.parametrize("reset_scene",[False,True])
-def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,reset_scene):
+@pytest.mark.parametrize("reset_scene,legacy_mode",[(False,False),(True,False),(False,True)])
+def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode):
     from scripts.continual.bounce_pitch import strength
     from scripts.bouncing.desk_score import HOME, CL694, build, fake
     from scripts.bouncing.practice import save, replay
@@ -89,6 +89,8 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,reset_scene):
     from scripts.bouncing.sandbox_demo import SANDBOX
     if not (SANDBOX/"tests/bridge_fake.py").is_file():
         pytest.skip("Requires the sibling Sandbox fixture")
+    if legacy_mode:
+        monkeypatch.setattr("scripts.bouncing.attempt.Attempt.use_follow_through",lambda t:None)
     model = CL694()
     arm = build(model,HOME,"reset")[0].motor.__self__.player.arm
     f,c,s = fake()
@@ -146,6 +148,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,reset_scene):
     weight = 0.
     for i,path in enumerate(files):
         data = json.loads(path.read_bytes())
+        assert data["pitch"]["profile"]==("pitch1" if legacy_mode else "pitch2")
         assert data["pitch"]["weight"]==weight
         measured = strength(data["pitch"]["travel_deg"])
         if measured is not None:
@@ -166,8 +169,9 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,reset_scene):
         if i==0:
             legacy = tmp_path/"legacy.json"
             pitch = data.pop("pitch")
-            legacy.write_text(json.dumps(data))
-            assert replay(model,legacy)["verified_marks"]==audit["verified_marks"]
+            if legacy_mode:
+                legacy.write_text(json.dumps(data))
+                assert replay(model,legacy)["verified_marks"]==audit["verified_marks"]
             data["pitch"] = dict(pitch,travel_deg=-99.)
             legacy.write_text(json.dumps(data))
             with pytest.raises(ValueError,match="Pitch response mismatch"):

@@ -47,6 +47,7 @@ class Attempt:
         self.frames = Frames(start)
         self.desk = False
         self.pitch_weight = None
+        self.lift_range = None
         self.samples = []
         self.marks = []
         self.last_feedback = None
@@ -66,6 +67,13 @@ class Attempt:
         self.frames = DeskFrames(blade,self.start)
         if self.drop.role in PAN_ROLES:
             advance_contact(self.drop.player,3 if fast else 4)
+
+    def use_follow_through(self):
+        from scripts.continual.bounce_lift_range import FixedRange
+        # Check the local SO-101 convention at the chosen drop pose.
+        # Never apply it to an axis with the opposite lifting direction.
+        if np.all(self.drop.player.arm.tangent(self.home)[2,1:4]<0.):
+            self.lift_range = FixedRange()
 
     def reset(self):
         # Session calls reset for a timing gap as well as on exceptions.
@@ -268,6 +276,10 @@ class Attempt:
                 from scripts.continual.bounce_pitch import project
                 action = project(action,reference-self.home,self.stride,self.pitch_weight)
                 action = np.clip(action,-cap,cap)
+                if self.lift_range is not None:
+                    from scripts.continual.bounce_lift_range import follow_through
+                    room = self.lift_range.observe(q)
+                    action = follow_through(action,reference-self.home,self.stride,room)
         # Bound the local trial relative to its initial target, preserving
         # continuous direct increments and the unchanged gripper.
         offset = reference-self.home

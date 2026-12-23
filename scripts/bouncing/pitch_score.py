@@ -53,9 +53,9 @@ def report(rows):
     return summary
 
 
-def paired(rows,prior):
-    delta = [int(len(assisted(r["adapt"]))>=2)-int(len(assisted(r[prior]))>=2) for r in rows]
-    return dict(band=compare(rows,"adapt",prior),
+def paired(rows,prior,role="adapt"):
+    delta = [int(len(assisted(r[role]))>=2)-int(len(assisted(r[prior]))>=2) for r in rows]
+    return dict(band=compare(rows,role,prior),
                 repeated=dict(gained=delta.count(1),lost=delta.count(-1)))
 
 

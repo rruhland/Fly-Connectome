@@ -108,6 +108,7 @@ class Ready:
         trial = Attempt(session,rig,self.model,self.role,self.clock(),memory=store.memory)
         if trial.desk and self.role=="pan":
             trial.pitch_weight = self.pitch_weight
+            trial.use_follow_through()
         learner = trial.drop.learner
         reason = "Hold"
         try:

@@ -142,7 +142,8 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
                   limits=trial.limits.tolist(),
                   center=trial.center.tolist(),samples=trial.samples,exchanges=log)
     if trial.pitch_weight is not None:
-        record["pitch"] = dict(profile="pitch1",weight=trial.pitch_weight,
+        profile = "pitch2" if trial.lift_range is not None else "pitch1"
+        record["pitch"] = dict(profile=profile,weight=trial.pitch_weight,
                                travel_deg=response(log,trial.active))
     if trial.initial_memory is not None:
         record["initial_memory"] = {k:np.asarray(v).tolist()
@@ -205,12 +206,16 @@ class Replay(Attempt):
             self.use_desk(data["survey"]["blade"],data["survey"]["fast"])
             if "pitch" in data:
                 pitch = data["pitch"]
-                if (not isinstance(pitch,dict) or pitch.get("profile")!="pitch1" or
+                if (not isinstance(pitch,dict) or pitch.get("profile") not in ("pitch1","pitch2") or
                         "travel_deg" not in pitch or self.drop.role!="pan" or
                         not isinstance(pitch.get("weight"),(int,float)) or
                         not 0.<=pitch["weight"]<=1.):
                     raise ValueError("Invalid pitch profile")
                 self.pitch_weight = pitch["weight"]
+                if pitch["profile"]=="pitch2":
+                    self.use_follow_through()
+                    if self.lift_range is None:
+                        raise ValueError("Incompatible pitch direction")
             for row,marks in zip(data["samples"],data["marks"],strict=True):
                 row["marks"] = marks
         elif data["version"]==2:

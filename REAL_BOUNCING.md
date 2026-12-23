@@ -15,7 +15,10 @@ with CL694 table motor memory, restores online joint learning and updates
 five joint targets at 30 Hz. The gripper holds. The browser shadow uses
 a different observation model and can propose different movements.
 
-Each Ready session starts with the original stroke. After a drop the
+Each Ready session starts with the table stroke and a
+[short backswing](artifacts/real_bouncing/desk07/README.md). In a
+normal drop pose the three pitch targets can lower past home by up to
+0.6° each. The full upward travel remains available. After a drop the
 controller measures how far the three lift joints moved in about 100 ms.
 If they responded quickly, it reduces their combined tilt on the next
 drop to leave time for another hit. The [response estimate](artifacts/real_bouncing/desk06/README.md)

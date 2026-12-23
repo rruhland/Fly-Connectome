@@ -21,6 +21,11 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 07](desk07/README.md) tests directional load and runs the actual
+return controller on the fake bus. Shortening the backswing raised
+successful returns from 162 to 187 of 187 detected simulated drops.
+Wrist-only lift still struggled to sustain height.
+
 [Desk 06](desk06/README.md) uses measured early pitch travel to adjust
 the following stroke. On 224 simulated drops, 48 had two assisted rises
 versus 40 previously and 46 with a frozen motor. Slow drives still struggle.

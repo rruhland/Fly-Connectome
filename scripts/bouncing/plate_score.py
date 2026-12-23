@@ -63,13 +63,16 @@ class Drive:
         while self.queue and self.queue[0][0]<=t+1.e-9:
             self.goal = self.queue.popleft()[1]
         delta = self.goal-self.q
+        self.integrate(delta,self.speed,self.a)
+
+    def integrate(self,delta,speed,acceleration):
         distance = np.maximum(0.,abs(delta)-self.slack)
-        desired = np.sign(delta)*np.minimum(self.speed,np.sqrt(2*self.a*distance))
-        self.velocity += np.clip(desired-self.velocity,-self.a*DT,self.a*DT)
+        desired = np.sign(delta)*np.minimum(speed,np.sqrt(2*acceleration*distance))
+        self.velocity += np.clip(desired-self.velocity,-acceleration*DT,acceleration*DT)
         self.q += DT*self.velocity
 
 
-def trace_error(record):
+def trace_error(record,*,profiles=BODIES,drive_factory=Drive):
     """Replay issued changes about a loaded equilibrium, without fitting a drive."""
     active = record["active"]
     if active is None:
@@ -82,8 +85,8 @@ def trace_error(record):
     ref = np.asarray(rows[0]["ref"][:5])
     result = dict(samples=len(rows),duration_ms=round(1000*(rows[-1]["sampled"]-t0)),
                   measured_span=np.degrees(np.ptp(q,axis=0)).round(3).tolist(),mae_deg={})
-    for name,body in BODIES.items():
-        drive = Drive(q[0],body)
+    for name,body in profiles.items():
+        drive = drive_factory(q[0],body)
         estimates = []
         step = 0
         for r in rows:
@@ -212,12 +215,12 @@ class Camera:
 
 
 def run(model,arm,seed,body,role,*,configure=None,memory=None,camera_factory=Camera,
-        world_factory=World):
+        world_factory=World,drive_factory=Drive,after=None):
     rng = np.random.default_rng(seed)
     home = HOME+np.deg2rad(rng.uniform(-3,3,5))
     world = world_factory(arm,home,rng)
     camera = camera_factory(body,np.random.default_rng(seed+100000))
-    drive = Drive(home,body)
+    drive = drive_factory(home,body)
     errors = np.deg2rad(rng.normal(0.,body.noise,(100,5)))
     now = [0.]
     reference = np.r_[camera.origin,camera.r]+rng.normal(size=3)*[1.5,1.5,2.5]
@@ -254,10 +257,13 @@ def run(model,arm,seed,body,role,*,configure=None,memory=None,camera_factory=Cam
                     first = t
                 drive.issue(t,row["issued"])
     hits = world.events
-    return dict(trigger=trial.active is not None,early=trial.active is not None and trial.active<RELEASE,
+    result = dict(trigger=trial.active is not None,early=trial.active is not None and trial.active<RELEASE,
                 first_ms=None if first is None else round(1000*(first-RELEASE)),
                 hits=hits,end=world.finished or "time",controller=end,
-                updates=trial.drop.player.model.n),trial
+                updates=trial.drop.player.model.n)
+    if after:
+        after(result,trial,drive,now,camera,world)
+    return result,trial
 
 
 def summarize(rows):
