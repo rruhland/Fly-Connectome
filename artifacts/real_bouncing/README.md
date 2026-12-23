@@ -1,10 +1,22 @@
 # From CL694 to a physical paddle
 
+[Shared learner handoff](../../docs/reconstruction/REAL_BOUNCING_TRANSFER.md) ·
+[Study index](STUDIES.md) · [Latest physical traces](desk65/README.md)
+
 [Live setup and first measurement](../../REAL_BOUNCING.md) ·
 [Original table replay](../../scripts/continual/real_bouncing.py) ·
 [Goal adaptation](../../scripts/continual/bounce_goal.py)
 
-## What runs
+## Current physical baseline
+
+[Reactive 8](../../Bounce-Reactive.cmd) runs the CL694-based learner with
+camera and joint feedback, direct verified position targets and task-specific
+stroke shaping. [Desk 65](desk65/README.md) covers eight activations and
+two paired recordings. Both recordings show a lift followed by a plateau.
+The phase observer dropped the approach even though the main tracker
+still had a ball position. No sustained active bouncing has been verified.
+
+## Earlier shadow and measurement tools
 
 The local monitor runs both USB cameras and lets the operator compare two
 shadow policies on a common stream. The CL694 prior comes from 22 strokes
@@ -20,6 +32,13 @@ verified targets and optical measurements in an attended session. No learned pol
 bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
+
+[Desk 64](desk64/README.md) evaluated the new opening and reload offline
+on [Reactive 7](desk63/README.md) observations. [Desk 62](desk62/README.md)
+documents the carried-ball trigger and lost return. [Desk 61](desk61/README.md)
+and [Desk 60](desk60/README.md) separate first movement from peak velocity.
+[Desk 59](desk59/README.md) covers the black-face grip and measured feedback.
+[Desk 58](desk58/README.md) covers output limits, stronger lifts and reset.
 
 [Desk 57](desk57/README.md) checks matching motion in dim patches
 before starting a stroke. Simulated false starts fell from 70 to 7

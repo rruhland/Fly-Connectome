@@ -1,5 +1,14 @@
 # M1B research handoff
 
+## Physical transfer on real-bouncing · Reactive 8
+
+Read the [shared learner handoff](REAL_BOUNCING_TRANSFER.md) and
+[Desk 65 real attempts](../../artifacts/real_bouncing/desk65/README.md) alongside the CL694 results below.
+The arm lifted, but both recorded returns found the paddle settling. The rebound observer
+lost approach on enlarged ball marks. No sustained physical bouncing or hardware learning
+gain has been demonstrated. [All transfer studies](../../artifacts/real_bouncing/STUDIES.md)
+include matched controls and earlier failures. This checkpoint starts no run.
+
 ## Current checkpoint · December 20 · CL694
 
 **Keep learning during the drop.** [CL692](../../artifacts/cl692_second_encounter/README.md) and [CL694](../../artifacts/cl694_encounter_repeat/README.md) found 32 vs 23 then 38 vs 31 qualified flights with motor updates vs the same motor frozen. Both sides continued learning visually. First releases after two distinct eight-game table histories. Four releases per panel, two registered camera setups, no outgoing targeting. Six gains, two ties, zero losses. Gains survived removing the largest improvement on each panel. In all six gains the first changed command came after first contact. No replicated advantage to carrying an earlier drop over returning to table memory. The second panel's worst motor p99 was 29.17 ms with concurrent simulation. No physical timing, safety or real-arm claim. See [CL691](../../artifacts/cl691_donor_precision/README.md) for separate initial controller and learning geometry interventions.

@@ -8,6 +8,10 @@ games, robot bodies, camera positions and physics, without backpropagation.
 [Research handoff](docs/reconstruction/HANDOFF.md) ·
 [Next experiments](docs/reconstruction/NEXT_SESSION.md)
 
+**On `real-bouncing`** start with [From simulated table tennis to a real SO-101 paddle](docs/reconstruction/REAL_BOUNCING_TRANSFER.md).
+It connects CL694 to [the latest physical attempts and joint traces](artifacts/real_bouncing/desk65/README.md)
+and [115 transfer studies](artifacts/real_bouncing/STUDIES.md). Sustained physical bouncing remains unverified.
+
 ## Research frontiers
 
 | Objective | Results and open questions |
@@ -22,9 +26,9 @@ games, robot bodies, camera positions and physics, without backpropagation.
 ## Branches
 
 [main](https://github.com/rruhland/Fly-Connectome/tree/main) brings together verified work across objectives.
-Use [table-tennis](https://github.com/rruhland/Fly-Connectome/tree/table-tennis) for ongoing SO-101 experiments.
-Bring validated changes and their evidence back to `main`. Both branches share
-the full history through the December 13 research checkpoint.
+The [table-tennis](https://github.com/rruhland/Fly-Connectome/tree/table-tennis) branch contains the source SO-101 research.
+Keep the shared learner and real transfer work on [real-bouncing](https://github.com/rruhland/Fly-Connectome/tree/real-bouncing).
+The branches share the full history through the December 13 research checkpoint.
 
 ## Visual learning baseline
 

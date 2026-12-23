@@ -1,0 +1,19 @@
+id,build,paired_clip,period_ms,end,span_ms,prior_updates,final_updates,shoulder_ms,elbow_ms,wrist_ms,peak_lift_mm,peak_up_mm_s,crossing_ms,lag_source,vary_ms,lift_mm,speed_mm_s,low_mm_s,high_mm_s,phases
+41,7,1,48,Optical stream expired,735,57585,58850,200,100,100,28.4,206,87,period,30,5.6,178,97,207,
+42,7,1,48,Optical stream expired,733,58850,60115,199,99,167,12.2,89,56,period,30,0.7,58,12,84,
+43,7,0,48,Optical stream expired,800,60115,61600,168,69,100,32.5,190,49,period,30,0.6,68,12,150,
+44,7,0,48,Optical stream expired,733,61600,62865,168,100,133,12.9,86,101,blade,15,4.3,74,70,74,
+45,7,0,48,Timing discontinuity,668,62865,63915,200,69,100,28.1,188,47,period,30,0.7,68,14,149,
+46,7,0,48,Optical stream expired,634,63915,64865,,100,,7.7,70,42,period,30,0.3,26,5,65,
+47,7,0,48,Optical stream expired,634,64865,65815,200,100,100,25.9,198,58,period,30,0.7,91,12,167,
+48,7,0,48,Optical stream expired,634,65815,66765,,99,,13.0,95,94,blade,15,4.0,70,59,70,
+49,7,0,48,Optical stream expired,700,66765,67920,200,100,100,26.8,187,83,period,30,4.1,150,72,187,
+50,7,0,48,Optical stream expired,634,67920,68870,,100,,7.7,65,46,period,30,0.4,32,7,64,
+51,8,1,32,Optical stream expired,967,68870,70905,200,100,134,28.5,182,,,,,,,,
+52,8,1,32,Optical stream expired,800,70905,72390,200,100,100,28.7,175,102,period,30,7.5,164,117,165,
+53,8,0,32,Optical stream expired,999,72390,74535,200,67,100,27.6,173,94,period,30,6.7,163,110,173,
+54,8,0,32,Optical stream expired,900,74535,76350,233,67,133,27.8,130,120,period,30,7.2,59,42,89,67_recover
+55,8,0,32,Timing discontinuity,567,76350,77115,200,67,100,31.5,206,49,period,30,0.9,77,17,159,233_recover
+56,8,0,32,Optical stream expired,999,77115,79260,433,99,199,16.6,106,43,period,30,0.3,34,6,79,66_recover 333_recover
+57,8,0,32,Optical stream expired,800,79260,80745,199,66,133,26.2,170,38,period,30,0.3,41,8,107,266_recover 299_rise 333_apex
+58,8,0,32,Timing discontinuity,732,80745,82010,,66,199,10.4,78,83,period,30,3.4,76,56,78,66_recover 399_rise 433_apex 467_recover

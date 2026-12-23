@@ -1,5 +1,11 @@
 # SO-101 paddle bouncing on this machine
 
+[Shared learner research handoff](docs/reconstruction/REAL_BOUNCING_TRANSFER.md) ·
+[Recorded Reactive 8 attempts and joint traces](artifacts/real_bouncing/desk65/README.md)
+
+The current build lifted and settled in the two recorded trials. Neither
+activated the new reload. Sustained active bouncing remains unverified.
+
 ## Current experiment
 
 Open **[Bounce-Reactive.cmd](Bounce-Reactive.cmd)** for the current black-face grip.

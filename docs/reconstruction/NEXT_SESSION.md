@@ -1,5 +1,11 @@
 # SO-101 next research session
 
+On `real-bouncing`, use the [shared learner plan](REAL_BOUNCING_TRANSFER.md#a-research-program-for-one-learner)
+with [CL694](../../artifacts/cl694_encounter_repeat/README.md) and
+[the latest physical evidence](../../artifacts/real_bouncing/desk65/README.md).
+The [cloud message](REAL_BOUNCING_TRANSFER.md#message-for-the-cloud-thread) is for a future session.
+The original plan below remains useful for attribution and retention tests.
+
 Prepared 13 December 2026. The user resumed research on December 14. See [current objectives](2026-12-14-continual.md). This document is preparation for a future session. It does not start a run, allocate new releases or change the goal.
 
 ## Primary question
