@@ -25,7 +25,7 @@ def scene(rng):
     return image
 
 
-def sequence(seed,case,background=None,*,negative=False,compress=True):
+def sequence(seed,case,background=None,*,negative=False,compress=True,pause_frames=5):
     rng = np.random.default_rng(seed)
     image = scene(rng) if background is None else background.copy()
     x,y = int(rng.uniform(300,472)),int(rng.uniform(350,408))
@@ -36,12 +36,12 @@ def sequence(seed,case,background=None,*,negative=False,compress=True):
     z = rng.uniform(.160,.236)
     phase = rng.uniform(0,1/fps)
     sun = rng.uniform(.86,1.14,3).astype(np.float32)
-    for i in range(-8,int(.21*fps)+1):
+    for i in range(-pause_frames-3,int(.21*fps)+1):
         t = i/fps+phase
         # Average a moving sphere's silhouettes over the exposure. Generate
         # occlusion alpha only, no simulated center enters the tracker.
         alpha = np.zeros(image.shape[:2],np.uint8)
-        held = i>=-5
+        held = i>=-pause_frames
         centers = []
         if held:
             for tau in np.linspace(t-shutter,t,11):

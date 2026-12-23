@@ -38,8 +38,10 @@ applies to fresh comparisons, which restart the motor model each drop.
    visible in the table view and the blue cross near its center. Clear
    the path and press **Ready**. It energizes at the measured pose.
    Remove the support once the arm holds.
-3. At **Show ball**, pause the orange 40 mm ball about 20 cm above
-   center. At **Drop now**, let go. The controller estimates local
+3. At **Show ball**, hold the orange 40 mm ball still about 20 cm above
+   center with both cameras able to see it. Allow about 0.3 seconds
+   for a steady reading. Wait for **Drop now**, then let go cleanly.
+   If it goes back to **Show ball**, pause again. The controller estimates local
    height relative to the visible blade and reacquires the blade on
    return. No held reference heights or hand-guided sweeps are needed.
    The requested profile remains acceleration 100 raw, speed 35°/s,
@@ -148,14 +150,15 @@ The table caption shows milliseconds from camera read completion to the
 tracked, aligned observation. This excludes exposure, USB buffering and the
 subsequent wait for a motor cycle. Each saved desk drop with timing samples
 includes `table_processing` rows of capture time, processed time and a direct
-camera flag, plus `summary.table_processing_ms_p50_p95`. On the first drop
-and after a weak early lift response, Ready checks the camera buffers
-again after reading the encoders. When the joints respond quickly it
-keeps the earlier snapshot for the whole attempt. It uses only observations
-completed by the feedback timestamp. `summary.table_during_read` counts
-consumed table frames completed during encoder reads. See the
-[offline timing comparison](artifacts/real_bouncing/desk09/README.md)
-and [feedback tests](artifacts/real_bouncing/desk10/README.md#feedback-timing).
+camera flag, plus `summary.table_processing_ms_p50_p95`. The default desk
+learner checks both camera buffers again after every encoder read. It
+uses only observations completed by the feedback timestamp.
+`summary.table_during_read` counts table frames completed during encoder
+reads and used by control. A wrist observation can confirm the start
+of a fall up to 50 ms after the table frame if it is already available.
+The table view must show descent against a stable blade. When both
+views lose the falling ball, a drop can still be missed. See the
+[release tests and archived misses](artifacts/real_bouncing/desk13/README.md).
 
 The default uses the configured table and wrist views. It assumes an
 upright side view of the drop, an approximately 152 mm blade, a level

@@ -21,6 +21,13 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 13](desk13/README.md) adds a steady hold before **Drop now** and
+checks for descent using both camera buffers after every encoder read.
+False starts fell from 332 to zero in 1,680 simulated negative trials.
+Repeats with return rose from 55 to 57 of 192 general drops and from 47
+to 48 of 160 slow drives. Both detectors caught only two of six selected
+archived physical drops. No new hardware test was run.
+
 [Desk 12](desk12/README.md) learned to predict pending pitch travel
 separately for the shoulder, elbow and wrist. Changing reversals based
 on those forecasts cost six repeats with return in 160 fresh slow-drive

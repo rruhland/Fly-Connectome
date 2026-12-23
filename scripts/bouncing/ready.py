@@ -7,7 +7,6 @@ import numpy as np
 from scripts.continual.bounce_pitch import response, strength
 from scripts.continual.bounce_motion import lift_note
 from scripts.continual.bounce_equilibrium import Equilibrium
-from scripts.continual.bounce_stroke import refresh_camera
 from .attempt import Attempt, EndTrial
 from .checkpoint import Checkpoints, identity
 from .desk import Desk
@@ -123,6 +122,7 @@ class Ready:
         trial = Attempt(session,rig,self.model,self.role,self.clock(),memory=store.memory)
         note = ""
         if trial.desk and self.role=="pan":
+            trial.frames.use_pause()
             trial.start_stroke()
             trial.pitch_weight = self.pitch_weight
             trial.follow_rise()
@@ -131,7 +131,7 @@ class Ready:
                 trial.equilibrium = Equilibrium(translate=False,trim=True)
                 note = lift_note(trial.home,trial.limits)
         learner = trial.drop.learner
-        refresh = trial.desk and refresh_camera(trial.pitch_weight)
+        refresh = trial.desk and trial.frames.latest_wrist
         def latest(sampled):
             return self.snapshot(trial,sampled)
         reason = "Hold"
@@ -151,8 +151,7 @@ class Ready:
                 row = trial.cycle(latest if refresh else data,deadline)
                 if trial.active is None:
                     if trial.desk:
-                        cue = trial.frames.track
-                        locked = cue.anchor is not None and row["sampled"]-cue.anchor[0]<.22
+                        locked = trial.frames.locked(row["sampled"])
                         if len(session.log)==5 or (len(session.log)>5 and locked!=last_lock):
                             if locked:
                                 self.notify("Drop now",f"Attempt {self.number+1}   ·   Release over center\n{note}")

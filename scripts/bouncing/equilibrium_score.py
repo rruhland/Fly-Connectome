@@ -61,7 +61,7 @@ def situation(seed,transfer,mode):
 
 
 def panel(first,count,*,transfer=False,mode="loaded",initial=None,roles=None,trim=False,
-          trim_only=False,camera_factories=None,stroke=None,profiles=None,record=None):
+          trim_only=False,camera_factories=None,stroke=None,profiles=None,record=None,acquire=None):
     if roles is None:
         roles = TRIM_ONLY if trim_only else TRIM if trim else ROLES
     model = CL694()
@@ -80,6 +80,8 @@ def panel(first,count,*,transfer=False,mode="loaded",initial=None,roles=None,tri
             row = {}
             for k,role in roles.items():
                 def configure(t):
+                    if acquire is not None:
+                        acquire(t,k)
                     if k in ("reset","hold"):
                         return
                     t.pitch_weight = weights[k]

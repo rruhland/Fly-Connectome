@@ -147,6 +147,8 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
                                 advance=trial.start_advance)
     if trial.follow is not None:
         record["follow"] = "follow1" if trial.drop.learner.baseline is not None else "carry1"
+    if trial.desk and trial.frames.latest_wrist:
+        record["onset"] = dict(profile="pause1",wrist=trial.frames.wrist_times[:len(trial.marks)])
     if trial.pitch_weight is not None:
         profile = "pitch2" if trial.lift_range is not None else "pitch1"
         record["pitch"] = dict(profile=profile,weight=trial.pitch_weight,
@@ -207,6 +209,8 @@ class Replay(Attempt):
             raise ValueError("Expected recorded joint exchanges")
         if "pitch" in data and data["version"]!=3:
             raise ValueError("Pitch response requires desk observations")
+        if "onset" in data and (data["version"]!=3 or data["summary"]["role"]!="pan"):
+            raise ValueError("Pause requires desk PAN")
         if "stroke" in data and data["version"]!=3:
             raise ValueError("Stroke origin requires desk observations")
         if "follow" in data and (data["version"]!=3 or data["follow"] not in ("follow1","carry1")
@@ -230,6 +234,21 @@ class Replay(Attempt):
             if data["survey"].get("profile")!="desk1":
                 raise ValueError("Unknown desk observation model")
             self.use_desk(data["survey"]["blade"],data["survey"]["fast"])
+            if "onset" in data:
+                onset = data["onset"]
+                if (not isinstance(onset,dict) or onset.get("profile")!="pause1"
+                        or not isinstance(onset.get("wrist"),list)):
+                    raise ValueError("Invalid pause profile")
+                self.frames.use_pause()
+                for sample,marks,timing in zip(data["samples"],data["marks"],onset["wrist"],strict=True):
+                    if timing is None and marks[2] is None:
+                        continue
+                    if (marks[2] is None or not isinstance(timing,list) or len(timing)!=2
+                            or not all(type(x) in (int,float) for x in timing)
+                            or not timing[0]<=timing[1]<=sample["sampled"]
+                            or not sample["stamp"]-timing[0]<.065
+                            or timing[0]>sample["stamp"]+.050):
+                        raise ValueError("Invalid wrist availability")
             if "stroke" in data:
                 stroke = data["stroke"]
                 if (not isinstance(stroke,dict) or stroke.get("profile")!="stroke1"

@@ -80,8 +80,9 @@ def test_blurred_fall_and_held_control(case):
         assert (rows["dim"]["lead"] is None)==held
 
 
-@pytest.mark.parametrize("reset_scene,legacy_mode",[(False,False),(True,False),(False,True)])
-def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode):
+@pytest.mark.parametrize("reset_scene,legacy_mode,delay",[
+    (False,False,.16),(False,False,.20),(True,False,.16),(False,True,.16)])
+def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode,delay):
     from scripts.continual.bounce_pitch import strength
     from scripts.bouncing.desk_score import HOME, CL694, build, fake
     from scripts.bouncing.practice import save, replay
@@ -100,14 +101,24 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
 
     class Feed:
         fast = True
+        # The Sandbox fake changes Present_Position immediately on write.
+        measured = f.bus.values["Present_Position"].copy()
         now = 0.
         drop = None
         stop = False
         scene = 1
-        def wait(self,delay):
-            self.now += delay
+        def wait(self,interval):
+            self.now += interval
             assert self.now<10
-            f.bus.values["Present_Position"] = f.bus.values["Goal_Position"].copy()
+            target = f.bus.values["Goal_Position"].copy()
+            if delay==.20:
+                # 12 counts per 30 Hz exchange is about 32 degrees/s.
+                # Instantaneous tracking of three maximum steps can exceed
+                # the 5 degree response estimator's validity window.
+                for axis,value in self.measured.items():
+                    target[axis] = value+max(-12,min(12,target[axis]-value))
+                self.measured = target.copy()
+            f.bus.values["Present_Position"] = target
         def is_set(self):
             return self.stop
         def message(self,title,detail):
@@ -119,7 +130,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                 if len(files)==2:
                     self.stop = True
                 else:
-                    self.drop = self.now+.16
+                    self.drop = self.now+delay
         def read(self):
             x = 390+len(files)*40
             if reset_scene and self.drop is not None and self.now>self.drop+.18:
@@ -163,7 +174,9 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             assert data["equilibrium"]==dict(profile="hold1",translate=False,trim=True,
                                              offset=[0.]*5)
         assert data["pitch"]["weight"]==weight
-        assert (i in refreshed)==(weight==0.)
+        assert i in refreshed
+        assert data["onset"]["profile"]=="pause1"
+        assert len(data["onset"]["wrist"])==len(data["marks"])
         measured = strength(data["pitch"]["travel_deg"])
         if measured is not None:
             weight = measured
@@ -182,6 +195,11 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         audit = replay(model,path)
         if i==0:
             legacy = tmp_path/"legacy.json"
+            bad = json.loads(path.read_bytes())
+            next(x for x in bad["onset"]["wrist"] if x is not None)[1] += 1.
+            legacy.write_text(json.dumps(bad))
+            with pytest.raises(ValueError,match="Invalid wrist availability"):
+                replay(model,legacy)
             pitch = data.pop("pitch")
             if legacy_mode:
                 legacy.write_text(json.dumps(data))
@@ -191,7 +209,12 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             with pytest.raises(ValueError,match="Pitch response mismatch"):
                 replay(model,legacy)
         elif not reset_scene:
-            assert data["pitch"]["weight"]>0
+            # An early cue can start a small backswing, then reverse well
+            # before the 100 ms response reading. Cover both transfer modes.
+            if delay==.16 and not legacy_mode:
+                assert data["pitch"]["weight"]==0.
+            else:
+                assert data["pitch"]["weight"]>0
         assert audit["verified_marks"]>5
         assert audit["desk_arcs"]==data["desk_arcs"]
         n = data["summary"]["updates"]

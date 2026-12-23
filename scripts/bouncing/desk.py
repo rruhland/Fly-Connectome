@@ -53,6 +53,18 @@ class DeskFrames:
         self.after = start
         self.transforms = []
         self.processing = []
+        self.latest_wrist = False
+        self.wrist_times = []
+
+    def use_pause(self):
+        """Acquire the supported drop pose before accepting an early cue."""
+        from scripts.continual.bounce_onset import Pause
+        self.track = Pause(self.track.blade,firm=True)
+        self.latest_wrist = True
+
+    def locked(self,sampled):
+        anchor = self.track.rest if self.latest_wrist else self.track.anchor
+        return anchor is not None and sampled-anchor[0]<(.215 if self.latest_wrist else .22)
 
     def take(self,data,through):
         for row in data["table"]:
@@ -63,10 +75,17 @@ class DeskFrames:
             if "processed" in row:
                 self.processing.append([t,row["processed"],row["native"]])
             key = row["mode"],row["fast"]
-            wrist = next((r for r in reversed(data["arm"]) if r["stamp"]<=t),None)
+            # Only use completed marks in this snapshot. A later wrist
+            # frame can corroborate table movement at decision time.
+            cutoff = min(through,t+.050) if self.latest_wrist else t
+            wrist = next((r for r in reversed(data["arm"]) if r["stamp"]<=cutoff
+                          and (not self.latest_wrist or r.get("processed",0.)<=through)),None)
             b = None
             if wrist and t-wrist["stamp"]<.065 and (wrist["mode"],wrist["fast"])==key:
                 b = wrist["ball"]
+            if self.latest_wrist:
+                self.wrist_times.append(None if b is None else
+                                        [wrist["stamp"],wrist.get("processed",wrist["stamp"])])
             marks = row.get("registered",row)
             if "scene" in marks:
                 transform = marks.get("transform")
