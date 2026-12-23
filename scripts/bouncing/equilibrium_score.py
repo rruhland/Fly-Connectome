@@ -62,7 +62,7 @@ def situation(seed,transfer,mode):
 
 def panel(first,count,*,transfer=False,mode="loaded",initial=None,roles=None,trim=False,
           trim_only=False,camera_factories=None,stroke=None,profiles=None,record=None,acquire=None,
-          history=None):
+          history=None,fixture=None):
     if roles is None:
         roles = TRIM_ONLY if trim_only else TRIM if trim else ROLES
     model = CL694()
@@ -83,6 +83,8 @@ def panel(first,count,*,transfer=False,mode="loaded",initial=None,roles=None,tri
             plant = mount(body,offset,transfer)
             row = {}
             for k,role in roles.items():
+                if fixture is not None:
+                    plant["fixture"] = fixture(k,begin,seed-begin,body,counts)
                 def configure(t):
                     if acquire is not None:
                         acquire(t,k)

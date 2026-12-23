@@ -515,6 +515,14 @@ Numeric practice logs now include the optical estimates used in the
 readout. Use `python -m scripts.bouncing.practice --replay PATH` for a
 separate reconstruction from the recorded measurements.
 
+When a paddle outline is available, new Ready logs also save its squared
+ellipse axes in `table_outlines`, paired with the table mark by timestamp.
+This adds numeric data only. For an offline check of the falling line,
+projected tilt and sideways rebound, use
+`python -m scripts.bouncing.plumb_audit --practice PATH`.
+Missing observations give null estimates. [Desk 44](artifacts/real_bouncing/desk44/README.md)
+tests next-drop adjustments in simulation. Ready does not apply them.
+
 ### Single-drop practice
 
 Use the project root. The four demo commands use simulated cameras and

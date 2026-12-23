@@ -52,6 +52,7 @@ class DeskFrames:
         self.track = Vertical(blade)
         self.after = start
         self.transforms = []
+        self.outlines = {}
         self.processing = []
         self.latest_wrist = False
         self.wrist_times = []
@@ -135,6 +136,10 @@ class DeskFrames:
                           and (not self.latest_wrist or r.get("processed",0.)<=through)),None)
             valid = wrist and t-wrist["stamp"]<.065 and (wrist["mode"],wrist["fast"])==key
             marks = row.get("registered",row)
+            # Same reference system as the blade center. Never pair a raw
+            # ellipse with a registered center. Only used after the attempt.
+            if marks.get("shape") is not None and marks.get("blade") is not None:
+                self.outlines[t] = marks["shape"]
             pair = marks["ball"],wrist["ball"] if valid else None
             if self.latest_wrist and ("spots" in row or self.palette is not None):
                 from scripts.continual.bounce_palette import Palette,aligned

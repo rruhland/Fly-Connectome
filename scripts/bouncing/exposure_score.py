@@ -108,7 +108,7 @@ class Exposure(Snapshot):
             points = np.empty((0,2))
         light = self.light*(self.change if t>=RELEASE else 1.)
         frame = self.render(row["blade"],points,light,round(t/DT))
-        row["blade"],_ = self.face(frame)
+        row["blade"],row["shape"] = self.face(frame)
         mark = row["ball"] = self.tracker.locate(row["stamp"],frame)
         if not len(points):
             return
@@ -127,7 +127,7 @@ class Exposure(Snapshot):
 
 def evaluate(first,count,*,transfer=False,background=None,roles=None,trackers=None,profiles=None,
              clocks=None,wrist_blur=False,numeric=False,detectors=None,placement=None,
-             adjust=None,outcome=None,initial=None,waiting=None,faces=None,history=None):
+             adjust=None,outcome=None,initial=None,waiting=None,faces=None,history=None,fixture=None):
     cv2.setNumThreads(1)
     roles = roles or dict(relative="pan")
     trackers = trackers or {}
@@ -173,7 +173,8 @@ def evaluate(first,count,*,transfer=False,background=None,roles=None,trackers=No
             outcome(t,k,r)
 
     return panel(first,count,transfer=transfer,roles=roles,trim_only=True,profiles=profiles,initial=initial,
-                 camera_factories=cameras,stroke=configure,record=save,acquire=acquire,history=history)
+                 camera_factories=cameras,stroke=configure,record=save,acquire=acquire,history=history,
+                 fixture=fixture)
 
 
 def negatives(first,count,background=None,*,previous=LightTrack,candidate=Streak):

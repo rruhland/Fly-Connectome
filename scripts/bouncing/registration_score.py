@@ -55,7 +55,7 @@ class CameraTurn:
             if not stream or stream[-1] is old or self.warp is None:
                 return
             row = stream[-1]
-            marks = self.scene.observe(self.frame,row["ball"],row["blade"],None)
+            marks = self.scene.observe(self.frame,row["ball"],row["blade"],row.get("shape"))
             row["registered"] = marks
             row["processed"] += extra
             if t<=self.start:

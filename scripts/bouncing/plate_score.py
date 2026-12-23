@@ -215,10 +215,14 @@ class Camera:
 
 
 def run(model,arm,seed,body,role,*,configure=None,memory=None,camera_factory=Camera,
-        world_factory=World,drive_factory=Drive,after=None,start_factory=start):
+        world_factory=World,drive_factory=Drive,after=None,start_factory=start,fixture=None):
     rng = np.random.default_rng(seed)
     home = HOME+np.deg2rad(rng.uniform(-3,3,5))
+    if fixture is not None:
+        home = fixture.pose(home)
     world = world_factory(arm,home,rng)
+    if fixture is not None:
+        fixture.initialize(world)
     camera = camera_factory(body,np.random.default_rng(seed+100000))
     drive = drive_factory(home,body)
     if hasattr(camera,"drive_saving"):

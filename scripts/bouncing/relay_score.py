@@ -159,7 +159,8 @@ def experiment(first,count,folder,*,study="pilot",transfer=False,fps=None,backgr
                       profiles=profiles,wrist_blur=True,numeric=fps is None,placement=placement,
                       adjust=configure,waiting=waiting,initial=initial,clocks=dict.fromkeys(roles,ExposureClock),
                       outcome=outcome,trackers=dict.fromkeys(roles,PersistentStreak),
-                      faces=getattr(comparison,"faces",None),history=getattr(comparison,"history",None))
+                      faces=getattr(comparison,"faces",None),history=getattr(comparison,"history",None),
+                      fixture=getattr(comparison,"fixture",None))
     result.update(study=study,fps=fps,reverse=reverse,room=background is not None,
                   recorded=folder is not None,method=method,stress=stress)
     for k,score in result["summary"].items():

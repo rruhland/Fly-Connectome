@@ -300,6 +300,11 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     weight = 0.
     for i,path in enumerate(files):
         data = json.loads(path.read_bytes())
+        assert data["table_outlines"]
+        times = {s["stamp"] for s in data["samples"]}
+        for stamp,m in data["table_outlines"]:
+            assert stamp in times
+            np.testing.assert_array_equal(m,np.diag([76**2,20**2]))
         if edge and not i:
             from scripts.bouncing.console import motion_text
             assert "Blur cue" in motion_text(data["summary"]["motion"])[1]

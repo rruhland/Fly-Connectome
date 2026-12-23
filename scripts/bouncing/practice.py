@@ -187,6 +187,17 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
         from scripts.continual.bounce_palette import label
         stats["ball_color"] = label(trial.frames.palette.pair)
     if trial.desk and trial.frames.latest_wrist:
+        # Diagnostic only. Preserve the original command replay inputs.
+        outlines = []
+        for sample in trial.samples:
+            t = sample["stamp"]
+            shape = trial.frames.outlines.get(t)
+            if shape is not None:
+                m = np.asarray(shape)
+                if m.shape==(2,2) and m.dtype.kind in "fiu" and np.isfinite(m).all():
+                    outlines.append([t,m.tolist()])
+        if outlines:
+            record["table_outlines"] = outlines
         profile = "pause2" if isinstance(trial.drop.clock,ExposureClock) else "pause1"
         record["onset"] = dict(profile=profile,wrist=trial.frames.wrist_times[:len(trial.marks)])
         trial.frames.save_context(record["onset"])

@@ -21,6 +21,14 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 44](desk44/README.md) estimated one component of paddle tilt and
+sideways rebound from ordinary drops and encoder readings. Adjusting
+the simulated starting angle increased three-hit returns from 67 to 90
+over 760 fresh attempts. Including a moving-camera follow-up, the
+512 rendered attempts gave 208 repeat returns versus 209 with Ready
+and 53 three-hit returns versus 44. Ready logs now retain detected
+blade outlines for later analysis. Live joint commands stay unchanged.
+
 [Desk 43](desk43/README.md) tested delaying the shoulder and elbow
 using their learned responses. With Desk 42's second lift, repeat
 returns rose from 119 to 145 on 472 fresh simulated attempts. Three-hit
