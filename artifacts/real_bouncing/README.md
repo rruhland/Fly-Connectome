@@ -21,6 +21,12 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 35](desk35/README.md) adds a short return toward the starting
+pitch targets after release. On 240 fresh offline drops, three
+assisted hits with a settled return rose from 13 to 25. Two-hit
+returns rose from 114 to 121, with no net improvement on camera turns.
+Repeated physical hits remain unverified.
+
 [Desk 34](desk34/README.md) uses joint feedback to split tilt corrections
 after the ball rises. Ready gained five repeat-and-return successes
 without displacing any on 240 rendered attempts. The fixed alternative

@@ -5,7 +5,6 @@ import time
 import numpy as np
 
 from scripts.continual.bounce_pitch import response, strength
-from scripts.continual.bounce_leverage import Allocation
 from scripts.continual.bounce_motion import lift_note
 from scripts.continual.bounce_equilibrium import Equilibrium
 from scripts.continual.bounce_guide import guide, suggested_height
@@ -149,7 +148,7 @@ class Ready:
                 trial.equilibrium = Equilibrium(translate=False,trim=True)
                 trial.compare_lift()
                 trial.use_window(None if comparison else self.response_prior)
-                trial.pitch_projection = Allocation(trial.window,trial.follow)
+                trial.use_unload()
                 note = lift_note(trial.home,trial.limits)
         learner = trial.drop.learner
         refresh = trial.desk and trial.frames.latest_wrist

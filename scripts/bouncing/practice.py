@@ -151,11 +151,19 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
     if trial.window is not None:
         record["response_window"] = dict(profile="peak1",penalty=trial.window.penalty.tolist())
     if trial.pitch_projection is not None:
+        from scripts.continual.bounce_leverage import Allocation
+        from scripts.continual.bounce_unwind import Early
         split = trial.pitch_projection
-        if (split.mode,split.phase)!=("weak","after"):
+        if type(split) not in (Allocation,Early) or (split.mode,split.phase)!=("weak","after"):
             raise ValueError("Cannot save an experimental pitch allocation")
         record["pitch_allocation"] = "leverage1"
         stats["pitch_shares"] = split.mean()
+        if isinstance(split,Early):
+            if (split.gain,split.delay,split.duration,split.fixed)!=(.85,0.,.10,True):
+                raise ValueError("Cannot save experimental pitch timing")
+            record["pitch_allocation"] = "unload1"
+            stats["unload_ms"] = (None if split.start is None else
+                                  round(1000*(split.start-trial.active),2))
     if getattr(trial,"guide_change",None) is not None:
         stats["guide_change"] = trial.guide_change
     if trial.desk and trial.frames.palette is not None and trial.frames.palette.pair:
@@ -259,7 +267,7 @@ class Replay(Attempt):
             raise ValueError("Expected recorded joint exchanges")
         if "pitch" in data and data["version"]!=3:
             raise ValueError("Pitch response requires desk observations")
-        if "pitch_allocation" in data and (data["pitch_allocation"]!="leverage1" or
+        if "pitch_allocation" in data and (data["pitch_allocation"] not in ("leverage1","unload1") or
                                            "response_window" not in data):
             raise ValueError("Invalid pitch allocation")
         if "response_window" in data:
@@ -363,7 +371,9 @@ class Replay(Attempt):
                 self.compare_lift()
             if "response_window" in data:
                 self.use_window(penalty)
-            if "pitch_allocation" in data:
+            if data.get("pitch_allocation")=="unload1":
+                self.use_unload()
+            elif "pitch_allocation" in data:
                 from scripts.continual.bounce_leverage import Allocation
                 self.pitch_projection = Allocation(self.window,self.follow)
             for row,marks in zip(data["samples"],data["marks"],strict=True):

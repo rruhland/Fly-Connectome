@@ -214,12 +214,23 @@ learner on the new drop before trusting them again. A slow response
 keeps the accumulated confidence. The saved log records these modes as
 `follow1` and `carry1`, respectively. Both keep learning.
 
+In a known lift pose, Ready uses the held ball and the first fall to
+estimate when the ball would reach the original paddle plane. If that
+estimate is between 0 and 200 ms ahead at activation, a short recovery
+starts 85 ms after activation. For 100 ms the controller pulls each
+raised pitch target 85% toward the starting reference. This can reverse
+a lift increment, including on the first drop. The existing step,
+backswing, speed and position limits still apply. If the estimate is
+missing or already elapsed, Ready skips this adjustment. The log records
+the scheduled start in `summary.unload_ms` or null. This is a timing
+decision, not a contact measurement. See [Desk 35](artifacts/real_bouncing/desk35/README.md).
+
 After a visible rise, Ready also estimates how much each lift joint
 contributes to upward speed. It assigns a larger share of the face
 tilt correction to joints expected to contribute less. This requires
-measured pitch response from a previous drop in the session. The first
-drop and the existing speed, step and position limits are unchanged.
-New logs identify this rule as `pitch_allocation: leverage1`.
+measured pitch response from a previous drop in the session.
+The current `pitch_allocation` profile is `unload1`. Older `leverage1`
+logs retain the original split rule without the timed recovery.
 The summary's `pitch_shares` gives the average requested fractions for
 shoulder, elbow and wrist before clipping, or null when unused.
 [Desk 34](artifacts/real_bouncing/desk34/README.md) reports simulation

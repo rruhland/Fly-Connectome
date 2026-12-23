@@ -85,7 +85,7 @@ def test_blurred_fall_and_held_control(case):
     (False,True,.16,False),(False,False,.20,True),(False,False,.23,False),
     (False,False,.21,False),(False,False,10.3,False),(False,False,.27,False),
     (False,False,.24,False),(False,False,.25,False),(False,False,.30,False),
-    (False,False,"rebound",False)])
+    (False,False,"rebound",False),(False,False,"leverage",False)])
 def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode,delay,native):
     from scripts.continual.bounce_pitch import strength
     from scripts.bouncing.desk_score import HOME, CL694, build, fake
@@ -97,6 +97,12 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     if legacy_mode:
         monkeypatch.setattr("scripts.bouncing.attempt.Attempt.use_follow_through",lambda t:None)
         monkeypatch.setattr("scripts.bouncing.attempt.Attempt.use_relay",lambda t:None)
+    previous_split = delay=="leverage"
+    if previous_split:
+        from scripts.continual.bounce_leverage import Allocation
+        def leverage_only(t):
+            t.pitch_projection = Allocation(t.window,t.follow)
+        monkeypatch.setattr("scripts.bouncing.attempt.Attempt.use_unload",leverage_only)
     model = CL694()
     arm = build(model,HOME,"reset")[0].motor.__self__.player.arm
     f,c,s = fake()
@@ -108,7 +114,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     idle_gap = delay==.27
     too_low = delay==.25
     carrying = delay==.30
-    rebound = delay=="rebound"
+    rebound = delay=="rebound" or previous_split
     if rebound:
         delay = .20
     if carrying:
@@ -269,6 +275,12 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             assert prediction["lift_range_mm"][0]<=prediction["lift_mm"]<=prediction["lift_range_mm"][1]
         if too_low:
             assert all(not r["wrote"] for r in data["exchanges"] if r["sampled"]<data["active"])
+            if not i:
+                # The first substantial lift starts one exchange late. The
+                # recovery at 100 ms keeps the elbow inside the response
+                # estimator's 5 degree per-axis rejection bound at 133 ms.
+                assert data["summary"]["unload_ms"]==85.
+                assert data["pitch"]["travel_deg"]==pytest.approx(3.87,abs=.01)
         if delay>10:
             waiting = [r for r in data["exchanges"] if r["sampled"]<data["active"]]
             assert len(waiting)>300 and not any(r["wrote"] for r in waiting)
@@ -308,7 +320,14 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             assert "response_window" not in data
         else:
             assert data["lift_readout"]=="contrast1"
-            assert data["pitch_allocation"]=="leverage1"
+            assert data["pitch_allocation"]==("leverage1" if previous_split else "unload1")
+            if rebound and not previous_split and i==0:
+                assert data["summary"]["unload_ms"]==85.
+                old = json.loads(path.read_bytes())
+                old["pitch_allocation"] = "leverage1"
+                old["summary"].pop("unload_ms")
+                with pytest.raises(ValueError,match="Proposal mismatch"):
+                    replay_record(model,old)
             if rebound and i:
                 assert sum(data["summary"]["pitch_shares"])==pytest.approx(1.,abs=.0002)
                 old = json.loads(path.read_bytes())
@@ -366,7 +385,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             bad["pitch_allocation"] = "unrecognized"
             with pytest.raises(ValueError,match="Invalid pitch allocation"):
                 replay_record(model,bad)
-            if data["pitch"]["weight"]==0.:
+            if data["summary"].get("unload_ms") is None and data["pitch"]["weight"]==0.:
                 old = json.loads(path.read_bytes())
                 del old["pitch_allocation"]
                 old["summary"].pop("pitch_shares")
@@ -405,8 +424,10 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         elif not reset_scene and not native:
             # An early cue can start a small backswing, then reverse well
             # before the 100 ms response reading. Cover both transfer modes.
-            if (delay==.16 and not legacy_mode) or too_low:
+            if delay==.16 and not legacy_mode:
                 assert data["pitch"]["weight"]==0.
+            elif too_low:
+                assert data["pitch"]["weight"]==1.
             else:
                 assert data["pitch"]["weight"]>0
         assert audit["verified_marks"]>5

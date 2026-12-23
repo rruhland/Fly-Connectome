@@ -103,6 +103,8 @@ def experiment(first,count,folder,*,study="pilot",transfer=False,fps=None,backgr
         camera.initial_tick = int(np.random.default_rng(int(camera.times[1]*1.e9)).integers(10))
         replay(camera,clocks[camera.body.fps],table_saving=.004)
         heights[k] = instrument(camera,stress)
+        if comparison is not None and hasattr(comparison,"vary_world"):
+            comparison.vary_world(camera,k)
         if fps:
             if comparison is not None and hasattr(comparison,"placement"):
                 comparison.placement(camera,k)
