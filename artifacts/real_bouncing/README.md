@@ -21,6 +21,10 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 03](desk03/README.md) tested a finite blade and delayed drives.
+Starting from a level face helped the fast simulated arm. The slow
+profile missed all 16 first lifts. The correction remains offline.
+
 [Desk 02](desk02/README.md) recovered 174 of 182 stationary table
 sightings in a dark physical scene. Simulated release detection improved
 from 30 to 48 of 48 trials. Moving physical balls remain unverified.
