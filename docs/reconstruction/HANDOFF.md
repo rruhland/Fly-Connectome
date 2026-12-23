@@ -1,6 +1,12 @@
 # M1B research handoff
 
-## Current checkpoint · December 23 · CL698
+## Current checkpoint · December 23 · CL699
+
+[CL699](../../artifacts/cl699_joint_identity/README.md) tested the CL694 inverse on public Desk 65 pitch histories. Opening reconstruction improved over freezing on 8/8 R8 activations, 0.311° vs 0.324°. Cold learned from the same trajectories scored 0.277° and won 7/8. The joint-label advantage over rotation was only 0.00089°. Stop the common plus differential split and further tuning on these traces. No new behavioral or hardware result.
+
+**Next.** Use the [active objective](PLUG_AND_PLAY.md) and CL695–698 below. Verify git state, sync a clean table-tennis branch and run the Node wrappers. If the executor is down, use public evidence to build a small closed-loop test that can falsify a proposed improvement. Do not count a simplified test toward native qualification. In native physics preserve the desired reference and compare CL694's original proposal learning with separate execution learning from acknowledged changes on real exchange clocks. Match the initial table response and controls. Include new nonuniform joint demands, first drop, early strikes, reset and active table retention. Continue independent work on self-calibration and optical loss near recovery. Keep the real-bouncing source read-only and all hardware untouched.
+
+## Previous checkpoint · December 23 · CL698
 
 [CL698](../../artifacts/cl698_action_identity/README.md) rebuilt both priors and reproduced all 4,650 issued commands on the 24 reset, joint-frozen and cold records from CL692/694. Keep the original flight results. The simulation trains on internal proposals, including 597 odd pitch changes with no write. Rotating joint labels preserved 7/8 first changes from frozen. On fixed histories the correct proposal labels beat frozen but lost to rotated, delayed and zero labels on both panels. Issued labels recovered issued increments better on 8/8. The real branch already trains separately on acknowledged actions. Compare those memory semantics, keep the reference path separate as CL458 warned, and test flight outcomes under native physics. V8 analysis only. Native simulation and Node loaders still await the cloud machine.
 

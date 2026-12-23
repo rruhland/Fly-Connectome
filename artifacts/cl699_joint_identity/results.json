@@ -1,0 +1,2556 @@
+{
+  "gates": {
+    "control": true,
+    "paired": true,
+    "table": false,
+    "repeat": true,
+    "split": false
+  },
+  "r8": {
+    "offset": 0,
+    "scores": {
+      "opening": {
+        "n": 120,
+        "attempts": 8,
+        "mae": {
+          "online": 0.3105641,
+          "frozen": 0.3238799,
+          "reset": 0.3229563,
+          "cold": 0.2769372,
+          "exposure": 0.3333665,
+          "rotated": 0.3114577,
+          "delayed": 0.3162467,
+          "shared": 0.3037078,
+          "split": 0.3078908,
+          "zero": 0.3668333,
+          "previous": 0.4075833
+        }
+      },
+      "active": {
+        "n": 97,
+        "attempts": 8,
+        "mae": {
+          "online": 0.3684009,
+          "frozen": 0.3905318,
+          "reset": 0.3889041,
+          "cold": 0.3148141,
+          "exposure": 0.4055792,
+          "rotated": 0.3703928,
+          "delayed": 0.3672161,
+          "shared": 0.3621366,
+          "split": 0.3650919,
+          "zero": 0.4512151,
+          "previous": 0.4611171
+        }
+      },
+      "small": {
+        "n": 23,
+        "attempts": 7,
+        "mae": {
+          "online": 0.0754449,
+          "frozen": 0.0519795,
+          "reset": 0.0552351,
+          "cold": 0.1484489,
+          "exposure": 0.0390445,
+          "rotated": 0.0725835,
+          "delayed": 0.1157523,
+          "shared": 0.0644981,
+          "split": 0.0754339,
+          "zero": 0.0160714,
+          "previous": 0.2388095
+        }
+      },
+      "all": {
+        "n": 543,
+        "attempts": 8,
+        "mae": {
+          "online": 0.161269,
+          "frozen": 0.1709226,
+          "reset": 0.1690724,
+          "cold": 0.1464698,
+          "exposure": 0.1768838,
+          "rotated": 0.162316,
+          "delayed": 0.1566169,
+          "shared": 0.1612613,
+          "split": 0.1610565,
+          "zero": 0.1862385,
+          "previous": 0.1816227
+        }
+      }
+    },
+    "first": {
+      "online": 0.3495018,
+      "frozen": 0.3523006,
+      "reset": 0.3495018,
+      "cold": 0.3181242,
+      "exposure": 0.3540501,
+      "rotated": 0.3497713,
+      "delayed": 0.3437105,
+      "shared": 0.3428355,
+      "split": 0.3489141,
+      "zero": 0.422,
+      "previous": 0.36
+    },
+    "pairs": {
+      "frozen": {
+        "wins": 8,
+        "losses": 0,
+        "gain": 0.0133158,
+        "withoutBest": 0.0117489
+      },
+      "reset": {
+        "wins": 7,
+        "losses": 0,
+        "gain": 0.0123922,
+        "withoutBest": 0.011096
+      },
+      "cold": {
+        "wins": 1,
+        "losses": 7,
+        "gain": -0.0336269,
+        "withoutBest": -0.0406057
+      },
+      "exposure": {
+        "wins": 8,
+        "losses": 0,
+        "gain": 0.0228023,
+        "withoutBest": 0.0195231
+      },
+      "rotated": {
+        "wins": 8,
+        "losses": 0,
+        "gain": 0.0008936,
+        "withoutBest": 0.0007231
+      },
+      "delayed": {
+        "wins": 5,
+        "losses": 3,
+        "gain": 0.0056826,
+        "withoutBest": 0.002866
+      },
+      "shared": {
+        "wins": 3,
+        "losses": 5,
+        "gain": -0.0068563,
+        "withoutBest": -0.007888
+      },
+      "split": {
+        "wins": 3,
+        "losses": 5,
+        "gain": -0.0026733,
+        "withoutBest": -0.0031074
+      },
+      "zero": {
+        "wins": 8,
+        "losses": 0,
+        "gain": 0.0562692,
+        "withoutBest": 0.0501021
+      },
+      "previous": {
+        "wins": 7,
+        "losses": 1,
+        "gain": 0.0970192,
+        "withoutBest": 0.0847854
+      }
+    },
+    "components": {
+      "online": {
+        "common": 0.3012951,
+        "differential": 0.0812214
+      },
+      "rotated": {
+        "common": 0.3031936,
+        "differential": 0.0807968
+      },
+      "split": {
+        "common": 0.3009489,
+        "differential": 0.0759975
+      },
+      "shared": {
+        "common": 0.3009489,
+        "differential": 0.0585556
+      }
+    },
+    "trials": [
+      {
+        "id": 51,
+        "opening": {
+          "n": 15,
+          "mae": {
+            "online": 0.3495018,
+            "frozen": 0.3523006,
+            "reset": 0.3495018,
+            "cold": 0.3181242,
+            "exposure": 0.3540501,
+            "rotated": 0.3497713,
+            "delayed": 0.3437105,
+            "shared": 0.3428355,
+            "split": 0.3489141,
+            "zero": 0.422,
+            "previous": 0.36
+          }
+        },
+        "active": {
+          "n": 13,
+          "mae": {
+            "online": 0.3943949,
+            "frozen": 0.3979176,
+            "reset": 0.3943949,
+            "cold": 0.3289914,
+            "exposure": 0.4001039,
+            "rotated": 0.3947331,
+            "delayed": 0.387312,
+            "shared": 0.3917408,
+            "split": 0.3940339,
+            "zero": 0.4730769,
+            "previous": 0.3753846
+          }
+        },
+        "small": {
+          "n": 2,
+          "mae": {
+            "online": 0.0576968,
+            "frozen": 0.0557899,
+            "reset": 0.0576968,
+            "cold": 0.2474872,
+            "exposure": 0.0547002,
+            "rotated": 0.0575199,
+            "delayed": 0.0603008,
+            "shared": 0.0249515,
+            "split": 0.0556353,
+            "zero": 0.09,
+            "previous": 0.26
+          }
+        },
+        "all": {
+          "n": 78,
+          "mae": {
+            "online": 0.1496855,
+            "frozen": 0.1530127,
+            "reset": 0.1496855,
+            "cold": 0.1258558,
+            "exposure": 0.1547076,
+            "rotated": 0.1498578,
+            "delayed": 0.1450937,
+            "shared": 0.1442914,
+            "split": 0.1491268,
+            "zero": 0.1669231,
+            "previous": 0.1325641
+          }
+        },
+        "components": {
+          "online": {
+            "common": 0.3431174,
+            "differential": 0.0838318
+          },
+          "frozen": {
+            "common": 0.3474515,
+            "differential": 0.0834118
+          },
+          "reset": {
+            "common": 0.3431174,
+            "differential": 0.0838318
+          },
+          "cold": {
+            "common": 0.2717245,
+            "differential": 0.1488263
+          },
+          "exposure": {
+            "common": 0.3500408,
+            "differential": 0.0831291
+          },
+          "rotated": {
+            "common": 0.3434541,
+            "differential": 0.0838229
+          },
+          "delayed": {
+            "common": 0.3350703,
+            "differential": 0.0846528
+          },
+          "shared": {
+            "common": 0.3428355,
+            "differential": 0.0666667
+          },
+          "split": {
+            "common": 0.3428355,
+            "differential": 0.0833573
+          },
+          "zero": {
+            "common": 0.422,
+            "differential": 0.0666667
+          },
+          "previous": {
+            "common": 0.36,
+            "differential": 0.1151111
+          }
+        }
+      },
+      {
+        "id": 52,
+        "opening": {
+          "n": 15,
+          "mae": {
+            "online": 0.3112277,
+            "frozen": 0.3355119,
+            "reset": 0.3311919,
+            "cold": 0.2204592,
+            "exposure": 0.3473444,
+            "rotated": 0.3123775,
+            "delayed": 0.2842106,
+            "shared": 0.3100339,
+            "split": 0.3100339,
+            "zero": 0.4106667,
+            "previous": 0.292
+          }
+        },
+        "active": {
+          "n": 15,
+          "mae": {
+            "online": 0.3112277,
+            "frozen": 0.3355119,
+            "reset": 0.3311919,
+            "cold": 0.2204592,
+            "exposure": 0.3473444,
+            "rotated": 0.3123775,
+            "delayed": 0.2842106,
+            "shared": 0.3100339,
+            "split": 0.3100339,
+            "zero": 0.4106667,
+            "previous": 0.292
+          }
+        },
+        "small": {
+          "n": 0,
+          "mae": {}
+        },
+        "all": {
+          "n": 63,
+          "mae": {
+            "online": 0.0972107,
+            "frozen": 0.1027213,
+            "reset": 0.1017795,
+            "cold": 0.0928496,
+            "exposure": 0.1053281,
+            "rotated": 0.0973817,
+            "delayed": 0.0911898,
+            "shared": 0.0953792,
+            "split": 0.0970055,
+            "zero": 0.1104762,
+            "previous": 0.0955556
+          }
+        },
+        "components": {
+          "online": {
+            "common": 0.3112277,
+            "differential": 0.0682631
+          },
+          "frozen": {
+            "common": 0.3355119,
+            "differential": 0.0648683
+          },
+          "reset": {
+            "common": 0.3311919,
+            "differential": 0.0654465
+          },
+          "cold": {
+            "common": 0.159685,
+            "differential": 0.1184417
+          },
+          "exposure": {
+            "common": 0.3473444,
+            "differential": 0.0626629
+          },
+          "rotated": {
+            "common": 0.3123775,
+            "differential": 0.0682312
+          },
+          "delayed": {
+            "common": 0.2842106,
+            "differential": 0.0731132
+          },
+          "shared": {
+            "common": 0.3100339,
+            "differential": 0.0395556
+          },
+          "split": {
+            "common": 0.3100339,
+            "differential": 0.0644248
+          },
+          "zero": {
+            "common": 0.4106667,
+            "differential": 0.0395556
+          },
+          "previous": {
+            "common": 0.292,
+            "differential": 0.0777778
+          }
+        }
+      },
+      {
+        "id": 53,
+        "opening": {
+          "n": 15,
+          "mae": {
+            "online": 0.3156142,
+            "frozen": 0.3371701,
+            "reset": 0.3361431,
+            "cold": 0.2628293,
+            "exposure": 0.3482602,
+            "rotated": 0.316686,
+            "delayed": 0.3051656,
+            "shared": 0.3144104,
+            "split": 0.3144104,
+            "zero": 0.3926667,
+            "previous": 0.3773333
+          }
+        },
+        "active": {
+          "n": 12,
+          "mae": {
+            "online": 0.3772989,
+            "frozen": 0.411334,
+            "reset": 0.4080637,
+            "cold": 0.267285,
+            "exposure": 0.4286122,
+            "rotated": 0.3788393,
+            "delayed": 0.3557285,
+            "shared": 0.3753716,
+            "split": 0.3753716,
+            "zero": 0.4908333,
+            "previous": 0.3908333
+          }
+        },
+        "small": {
+          "n": 3,
+          "mae": {
+            "online": 0.0688753,
+            "frozen": 0.0405142,
+            "reset": 0.0484605,
+            "cold": 0.2450064,
+            "exposure": 0.0268519,
+            "rotated": 0.0680725,
+            "delayed": 0.1029142,
+            "shared": 0.0705658,
+            "split": 0.0705658,
+            "zero": 0,
+            "previous": 0.3233333
+          }
+        },
+        "all": {
+          "n": 81,
+          "mae": {
+            "online": 0.1593129,
+            "frozen": 0.1708612,
+            "reset": 0.167727,
+            "cold": 0.1366345,
+            "exposure": 0.1766051,
+            "rotated": 0.1602237,
+            "delayed": 0.1480461,
+            "shared": 0.1586351,
+            "split": 0.1589269,
+            "zero": 0.1866667,
+            "previous": 0.1725926
+          }
+        },
+        "components": {
+          "online": {
+            "common": 0.3156142,
+            "differential": 0.0828562
+          },
+          "frozen": {
+            "common": 0.3371701,
+            "differential": 0.0785201
+          },
+          "reset": {
+            "common": 0.3361431,
+            "differential": 0.0789934
+          },
+          "cold": {
+            "common": 0.2159308,
+            "differential": 0.1034809
+          },
+          "exposure": {
+            "common": 0.3482602,
+            "differential": 0.0755868
+          },
+          "rotated": {
+            "common": 0.316686,
+            "differential": 0.0828118
+          },
+          "delayed": {
+            "common": 0.2901779,
+            "differential": 0.0893833
+          },
+          "shared": {
+            "common": 0.3144104,
+            "differential": 0.0511111
+          },
+          "split": {
+            "common": 0.3144104,
+            "differential": 0.0778116
+          },
+          "zero": {
+            "common": 0.3926667,
+            "differential": 0.0511111
+          },
+          "previous": {
+            "common": 0.376,
+            "differential": 0.1022222
+          }
+        }
+      },
+      {
+        "id": 54,
+        "opening": {
+          "n": 15,
+          "mae": {
+            "online": 0.3065933,
+            "frozen": 0.3101155,
+            "reset": 0.311239,
+            "cold": 0.2729054,
+            "exposure": 0.312066,
+            "rotated": 0.307247,
+            "delayed": 0.3112379,
+            "shared": 0.3067076,
+            "split": 0.3067076,
+            "zero": 0.3266667,
+            "previous": 0.4433333
+          }
+        },
+        "active": {
+          "n": 12,
+          "mae": {
+            "online": 0.3671027,
+            "frozen": 0.3776703,
+            "reset": 0.3786213,
+            "cold": 0.3170449,
+            "exposure": 0.3830843,
+            "rotated": 0.3685201,
+            "delayed": 0.3624992,
+            "shared": 0.3667218,
+            "split": 0.3667218,
+            "zero": 0.4083333,
+            "previous": 0.4966667
+          }
+        },
+        "small": {
+          "n": 3,
+          "mae": {
+            "online": 0.0645558,
+            "frozen": 0.0398965,
+            "reset": 0.0417098,
+            "cold": 0.0963474,
+            "exposure": 0.0279925,
+            "rotated": 0.0621544,
+            "delayed": 0.1061926,
+            "shared": 0.0666506,
+            "split": 0.0666506,
+            "zero": 0,
+            "previous": 0.23
+          }
+        },
+        "all": {
+          "n": 72,
+          "mae": {
+            "online": 0.1568363,
+            "frozen": 0.1661333,
+            "reset": 0.1649244,
+            "cold": 0.1449586,
+            "exposure": 0.1712035,
+            "rotated": 0.1580024,
+            "delayed": 0.1485967,
+            "shared": 0.1605942,
+            "split": 0.1575552,
+            "zero": 0.1788889,
+            "previous": 0.1663889
+          }
+        },
+        "components": {
+          "online": {
+            "common": 0.3065933,
+            "differential": 0.0616108
+          },
+          "frozen": {
+            "common": 0.3101155,
+            "differential": 0.0583008
+          },
+          "reset": {
+            "common": 0.311239,
+            "differential": 0.0583711
+          },
+          "cold": {
+            "common": 0.2705262,
+            "differential": 0.066308
+          },
+          "exposure": {
+            "common": 0.3113482,
+            "differential": 0.0557391
+          },
+          "rotated": {
+            "common": 0.307247,
+            "differential": 0.061388
+          },
+          "delayed": {
+            "common": 0.3055668,
+            "differential": 0.0699324
+          },
+          "shared": {
+            "common": 0.3067076,
+            "differential": 0.0431111
+          },
+          "split": {
+            "common": 0.3067076,
+            "differential": 0.0576506
+          },
+          "zero": {
+            "common": 0.3266667,
+            "differential": 0.0431111
+          },
+          "previous": {
+            "common": 0.4433333,
+            "differential": 0.0862222
+          }
+        }
+      },
+      {
+        "id": 55,
+        "opening": {
+          "n": 15,
+          "mae": {
+            "online": 0.3325729,
+            "frozen": 0.3556493,
+            "reset": 0.353673,
+            "cold": 0.3106208,
+            "exposure": 0.3771661,
+            "rotated": 0.3326111,
+            "delayed": 0.3475064,
+            "shared": 0.3013429,
+            "split": 0.3230489,
+            "zero": 0.4213333,
+            "previous": 0.46
+          }
+        },
+        "active": {
+          "n": 13,
+          "mae": {
+            "online": 0.3693365,
+            "frozen": 0.4011834,
+            "reset": 0.3981025,
+            "cold": 0.3307362,
+            "exposure": 0.4289411,
+            "rotated": 0.3698804,
+            "delayed": 0.3781546,
+            "shared": 0.3371314,
+            "split": 0.3583361,
+            "zero": 0.4861538,
+            "previous": 0.4907692
+          }
+        },
+        "small": {
+          "n": 2,
+          "mae": {
+            "online": 0.0936099,
+            "frozen": 0.0596781,
+            "reset": 0.0648807,
+            "cold": 0.1798707,
+            "exposure": 0.0406291,
+            "rotated": 0.0903608,
+            "delayed": 0.1482926,
+            "shared": 0.0687175,
+            "split": 0.0936816,
+            "zero": 0,
+            "previous": 0.26
+          }
+        },
+        "all": {
+          "n": 45,
+          "mae": {
+            "online": 0.2156429,
+            "frozen": 0.2277089,
+            "reset": 0.2261639,
+            "cold": 0.1943493,
+            "exposure": 0.2371593,
+            "rotated": 0.2165324,
+            "delayed": 0.2210223,
+            "shared": 0.2133494,
+            "split": 0.2141501,
+            "zero": 0.2575556,
+            "previous": 0.284
+          }
+        },
+        "components": {
+          "online": {
+            "common": 0.2845837,
+            "differential": 0.1277772
+          },
+          "frozen": {
+            "common": 0.3397352,
+            "differential": 0.1192571
+          },
+          "reset": {
+            "common": 0.3363714,
+            "differential": 0.119558
+          },
+          "cold": {
+            "common": 0.2399742,
+            "differential": 0.1318147
+          },
+          "exposure": {
+            "common": 0.3663317,
+            "differential": 0.1148865
+          },
+          "rotated": {
+            "common": 0.2916277,
+            "differential": 0.1265864
+          },
+          "delayed": {
+            "common": 0.2910624,
+            "differential": 0.1394889
+          },
+          "shared": {
+            "common": 0.2830182,
+            "differential": 0.1057778
+          },
+          "split": {
+            "common": 0.2830182,
+            "differential": 0.1188685
+          },
+          "zero": {
+            "common": 0.4213333,
+            "differential": 0.1057778
+          },
+          "previous": {
+            "common": 0.46,
+            "differential": 0.1533333
+          }
+        }
+      },
+      {
+        "id": 56,
+        "opening": {
+          "n": 15,
+          "mae": {
+            "online": 0.3205077,
+            "frozen": 0.3266367,
+            "reset": 0.3280212,
+            "cold": 0.2834816,
+            "exposure": 0.3297806,
+            "rotated": 0.3219267,
+            "delayed": 0.3409117,
+            "shared": 0.3208734,
+            "split": 0.3208734,
+            "zero": 0.3346667,
+            "previous": 0.4806667
+          }
+        },
+        "active": {
+          "n": 12,
+          "mae": {
+            "online": 0.3762068,
+            "frozen": 0.3933983,
+            "reset": 0.3944687,
+            "cold": 0.3387541,
+            "exposure": 0.4022484,
+            "rotated": 0.3797196,
+            "delayed": 0.3857843,
+            "shared": 0.3762661,
+            "split": 0.3762661,
+            "zero": 0.4183333,
+            "previous": 0.535
+          }
+        },
+        "small": {
+          "n": 3,
+          "mae": {
+            "online": 0.0977115,
+            "frozen": 0.0595902,
+            "reset": 0.0622311,
+            "cold": 0.0623915,
+            "exposure": 0.0399094,
+            "rotated": 0.0907549,
+            "delayed": 0.1614217,
+            "shared": 0.0993027,
+            "split": 0.0993027,
+            "zero": 0,
+            "previous": 0.2633333
+          }
+        },
+        "all": {
+          "n": 81,
+          "mae": {
+            "online": 0.1573524,
+            "frozen": 0.1714954,
+            "reset": 0.1692888,
+            "cold": 0.1552078,
+            "exposure": 0.1787133,
+            "rotated": 0.1595056,
+            "delayed": 0.1460296,
+            "shared": 0.1567686,
+            "split": 0.1568321,
+            "zero": 0.1824691,
+            "previous": 0.1619753
+          }
+        },
+        "components": {
+          "online": {
+            "common": 0.3205077,
+            "differential": 0.0693492
+          },
+          "frozen": {
+            "common": 0.3266367,
+            "differential": 0.0652773
+          },
+          "reset": {
+            "common": 0.3280212,
+            "differential": 0.0653164
+          },
+          "cold": {
+            "common": 0.2834816,
+            "differential": 0.0718803
+          },
+          "exposure": {
+            "common": 0.329146,
+            "differential": 0.0607939
+          },
+          "rotated": {
+            "common": 0.3219267,
+            "differential": 0.0691035
+          },
+          "delayed": {
+            "common": 0.3207455,
+            "differential": 0.0828202
+          },
+          "shared": {
+            "common": 0.3208734,
+            "differential": 0.048
+          },
+          "split": {
+            "common": 0.3208734,
+            "differential": 0.0643217
+          },
+          "zero": {
+            "common": 0.3346667,
+            "differential": 0.048
+          },
+          "previous": {
+            "common": 0.4806667,
+            "differential": 0.0871111
+          }
+        }
+      },
+      {
+        "id": 57,
+        "opening": {
+          "n": 15,
+          "mae": {
+            "online": 0.3033443,
+            "frozen": 0.3257982,
+            "reset": 0.3248102,
+            "cold": 0.3185691,
+            "exposure": 0.3491016,
+            "rotated": 0.3054311,
+            "delayed": 0.3287428,
+            "shared": 0.2882099,
+            "split": 0.2938898,
+            "zero": 0.376,
+            "previous": 0.486
+          }
+        },
+        "active": {
+          "n": 11,
+          "mae": {
+            "online": 0.3818343,
+            "frozen": 0.4177114,
+            "reset": 0.4155707,
+            "cold": 0.3880024,
+            "exposure": 0.4538884,
+            "rotated": 0.38525,
+            "delayed": 0.397442,
+            "shared": 0.3702955,
+            "split": 0.3704398,
+            "zero": 0.5045455,
+            "previous": 0.5827273
+          }
+        },
+        "small": {
+          "n": 4,
+          "mae": {
+            "online": 0.0874968,
+            "frozen": 0.0730369,
+            "reset": 0.0752188,
+            "cold": 0.1276275,
+            "exposure": 0.060938,
+            "rotated": 0.0859292,
+            "delayed": 0.1398201,
+            "shared": 0.0624745,
+            "split": 0.0833774,
+            "zero": 0.0225,
+            "previous": 0.22
+          }
+        },
+        "all": {
+          "n": 63,
+          "mae": {
+            "online": 0.2039257,
+            "frozen": 0.2196091,
+            "reset": 0.2173401,
+            "cold": 0.1793977,
+            "exposure": 0.2312266,
+            "rotated": 0.2057733,
+            "delayed": 0.2014163,
+            "shared": 0.2041063,
+            "split": 0.2031552,
+            "zero": 0.2414286,
+            "previous": 0.2552381
+          }
+        },
+        "components": {
+          "online": {
+            "common": 0.2835662,
+            "differential": 0.0949171
+          },
+          "frozen": {
+            "common": 0.3220127,
+            "differential": 0.085797
+          },
+          "reset": {
+            "common": 0.3213047,
+            "differential": 0.086386
+          },
+          "cold": {
+            "common": 0.2771309,
+            "differential": 0.1295212
+          },
+          "exposure": {
+            "common": 0.3441184,
+            "differential": 0.0776267
+          },
+          "rotated": {
+            "common": 0.2866192,
+            "differential": 0.0937259
+          },
+          "delayed": {
+            "common": 0.3287428,
+            "differential": 0.1178481
+          },
+          "shared": {
+            "common": 0.2844631,
+            "differential": 0.0751111
+          },
+          "split": {
+            "common": 0.2844631,
+            "differential": 0.0845294
+          },
+          "zero": {
+            "common": 0.376,
+            "differential": 0.0751111
+          },
+          "previous": {
+            "common": 0.486,
+            "differential": 0.1257778
+          }
+        }
+      },
+      {
+        "id": 58,
+        "opening": {
+          "n": 15,
+          "mae": {
+            "online": 0.2451507,
+            "frozen": 0.2478567,
+            "reset": 0.2490707,
+            "cold": 0.2285083,
+            "exposure": 0.2491626,
+            "rotated": 0.2456107,
+            "delayed": 0.2684881,
+            "shared": 0.2452486,
+            "split": 0.2452486,
+            "zero": 0.2506667,
+            "previous": 0.3613333
+          }
+        },
+        "active": {
+          "n": 9,
+          "mae": {
+            "online": 0.3698056,
+            "frozen": 0.3895273,
+            "reset": 0.3908192,
+            "cold": 0.3272392,
+            "exposure": 0.4004107,
+            "rotated": 0.3738226,
+            "delayed": 0.3865974,
+            "shared": 0.3695317,
+            "split": 0.3695317,
+            "zero": 0.4177778,
+            "previous": 0.5255556
+          }
+        },
+        "small": {
+          "n": 6,
+          "mae": {
+            "online": 0.0581684,
+            "frozen": 0.0353509,
+            "reset": 0.036448,
+            "cold": 0.0804119,
+            "exposure": 0.0222905,
+            "rotated": 0.0532928,
+            "delayed": 0.0913241,
+            "shared": 0.058824,
+            "split": 0.058824,
+            "zero": 0,
+            "previous": 0.115
+          }
+        },
+        "all": {
+          "n": 60,
+          "mae": {
+            "online": 0.1501853,
+            "frozen": 0.1558385,
+            "reset": 0.1556698,
+            "cold": 0.1425053,
+            "exposure": 0.1601269,
+            "rotated": 0.151251,
+            "delayed": 0.1515408,
+            "shared": 0.1569665,
+            "split": 0.1516998,
+            "zero": 0.1655,
+            "previous": 0.1846667
+          }
+        },
+        "components": {
+          "online": {
+            "common": 0.2451507,
+            "differential": 0.0611655
+          },
+          "frozen": {
+            "common": 0.2478567,
+            "differential": 0.0581229
+          },
+          "reset": {
+            "common": 0.2490707,
+            "differential": 0.0581875
+          },
+          "cold": {
+            "common": 0.2257993,
+            "differential": 0.0664732
+          },
+          "exposure": {
+            "common": 0.2489815,
+            "differential": 0.0526891
+          },
+          "rotated": {
+            "common": 0.2456107,
+            "differential": 0.0607046
+          },
+          "delayed": {
+            "common": 0.2485068,
+            "differential": 0.0780999
+          },
+          "shared": {
+            "common": 0.2452486,
+            "differential": 0.0391111
+          },
+          "split": {
+            "common": 0.2452486,
+            "differential": 0.0570159
+          },
+          "zero": {
+            "common": 0.2506667,
+            "differential": 0.0391111
+          },
+          "previous": {
+            "common": 0.3613333,
+            "differential": 0.0782222
+          }
+        }
+      }
+    ]
+  },
+  "r7": {
+    "offset": 0,
+    "scores": {
+      "opening": {
+        "n": 150,
+        "attempts": 10,
+        "mae": {
+          "online": 0.2857234,
+          "frozen": 0.2880472,
+          "reset": 0.2873436,
+          "cold": 0.2980075,
+          "exposure": 0.2993385,
+          "rotated": 0.2875946,
+          "delayed": 0.3041204,
+          "shared": 0.2731855,
+          "split": 0.2844948,
+          "zero": 0.3058,
+          "previous": 0.4402667
+        }
+      },
+      "active": {
+        "n": 78,
+        "attempts": 10,
+        "mae": {
+          "online": 0.5496255,
+          "frozen": 0.5598293,
+          "reset": 0.5586518,
+          "cold": 0.4874073,
+          "exposure": 0.5843297,
+          "rotated": 0.5570682,
+          "delayed": 0.5569912,
+          "shared": 0.5502656,
+          "split": 0.5484442,
+          "zero": 0.6241542,
+          "previous": 0.7090233
+        }
+      },
+      "small": {
+        "n": 72,
+        "attempts": 10,
+        "mae": {
+          "online": 0.0629408,
+          "frozen": 0.0588366,
+          "reset": 0.0586631,
+          "cold": 0.1368062,
+          "exposure": 0.0566582,
+          "rotated": 0.0597556,
+          "delayed": 0.0889891,
+          "shared": 0.0366783,
+          "split": 0.0615797,
+          "zero": 0.027213,
+          "previous": 0.1848113
+        }
+      },
+      "all": {
+        "n": 534,
+        "attempts": 10,
+        "mae": {
+          "online": 0.1851488,
+          "frozen": 0.1885493,
+          "reset": 0.1876508,
+          "cold": 0.1785991,
+          "exposure": 0.1941348,
+          "rotated": 0.1874784,
+          "delayed": 0.1937097,
+          "shared": 0.1860975,
+          "split": 0.1857184,
+          "zero": 0.200627,
+          "previous": 0.2534373
+        }
+      }
+    },
+    "first": {
+      "online": 0.4592844,
+      "frozen": 0.458565,
+      "reset": 0.4592844,
+      "cold": 0.4809754,
+      "exposure": 0.458638,
+      "rotated": 0.4589913,
+      "delayed": 0.4584697,
+      "shared": 0.4456703,
+      "split": 0.4597274,
+      "zero": 0.4273333,
+      "previous": 0.7846667
+    },
+    "pairs": {
+      "frozen": {
+        "wins": 5,
+        "losses": 5,
+        "gain": 0.0023238,
+        "withoutBest": 0.0006024
+      },
+      "reset": {
+        "wins": 5,
+        "losses": 4,
+        "gain": 0.0016203,
+        "withoutBest": -0.0000694
+      },
+      "cold": {
+        "wins": 7,
+        "losses": 3,
+        "gain": 0.0122841,
+        "withoutBest": 0.0095439
+      },
+      "exposure": {
+        "wins": 8,
+        "losses": 2,
+        "gain": 0.0136151,
+        "withoutBest": 0.0112209
+      },
+      "rotated": {
+        "wins": 6,
+        "losses": 4,
+        "gain": 0.0018712,
+        "withoutBest": 0.0000966
+      },
+      "delayed": {
+        "wins": 4,
+        "losses": 6,
+        "gain": 0.0183971,
+        "withoutBest": 0.0034554
+      },
+      "shared": {
+        "wins": 1,
+        "losses": 9,
+        "gain": -0.0125378,
+        "withoutBest": -0.0140465
+      },
+      "split": {
+        "wins": 5,
+        "losses": 5,
+        "gain": -0.0012286,
+        "withoutBest": -0.0020114
+      },
+      "zero": {
+        "wins": 8,
+        "losses": 2,
+        "gain": 0.0200766,
+        "withoutBest": 0.0174069
+      },
+      "previous": {
+        "wins": 10,
+        "losses": 0,
+        "gain": 0.1545433,
+        "withoutBest": 0.1355612
+      }
+    },
+    "components": {
+      "online": {
+        "common": 0.2707688,
+        "differential": 0.1002791
+      },
+      "rotated": {
+        "common": 0.2742237,
+        "differential": 0.0972387
+      },
+      "split": {
+        "common": 0.2705322,
+        "differential": 0.0980152
+      },
+      "shared": {
+        "common": 0.2705322,
+        "differential": 0.0792889
+      }
+    },
+    "trials": [
+      {
+        "id": 41,
+        "opening": {
+          "n": 15,
+          "mae": {
+            "online": 0.4592844,
+            "frozen": 0.458565,
+            "reset": 0.4592844,
+            "cold": 0.4809754,
+            "exposure": 0.458638,
+            "rotated": 0.4589913,
+            "delayed": 0.4584697,
+            "shared": 0.4456703,
+            "split": 0.4597274,
+            "zero": 0.4273333,
+            "previous": 0.7846667
+          }
+        },
+        "active": {
+          "n": 6,
+          "mae": {
+            "online": 0.9688726,
+            "frozen": 0.968797,
+            "reset": 0.9688726,
+            "cold": 0.887395,
+            "exposure": 0.9692196,
+            "rotated": 0.9689469,
+            "delayed": 0.9668686,
+            "shared": 0.9688283,
+            "split": 0.9688283,
+            "zero": 0.995,
+            "previous": 0.95
+          }
+        },
+        "small": {
+          "n": 9,
+          "mae": {
+            "online": 0.119559,
+            "frozen": 0.1184103,
+            "reset": 0.119559,
+            "cold": 0.210029,
+            "exposure": 0.1182502,
+            "rotated": 0.1190209,
+            "delayed": 0.1195371,
+            "shared": 0.0968983,
+            "split": 0.1203267,
+            "zero": 0.0488889,
+            "previous": 0.6744444
+          }
+        },
+        "all": {
+          "n": 57,
+          "mae": {
+            "online": 0.1518659,
+            "frozen": 0.1520438,
+            "reset": 0.1518659,
+            "cold": 0.187497,
+            "exposure": 0.1516886,
+            "rotated": 0.1517692,
+            "delayed": 0.1542453,
+            "shared": 0.1478801,
+            "split": 0.1520798,
+            "zero": 0.1340351,
+            "previous": 0.2463158
+          }
+        },
+        "components": {
+          "online": {
+            "common": 0.4433109,
+            "differential": 0.1566948
+          },
+          "frozen": {
+            "common": 0.4410494,
+            "differential": 0.1577056
+          },
+          "reset": {
+            "common": 0.4433109,
+            "differential": 0.1566948
+          },
+          "cold": {
+            "common": 0.3680411,
+            "differential": 0.2292132
+          },
+          "exposure": {
+            "common": 0.4424881,
+            "differential": 0.1568074
+          },
+          "rotated": {
+            "common": 0.4429424,
+            "differential": 0.1567055
+          },
+          "delayed": {
+            "common": 0.4328901,
+            "differential": 0.1631682
+          },
+          "shared": {
+            "common": 0.4430495,
+            "differential": 0.1062222
+          },
+          "split": {
+            "common": 0.4430495,
+            "differential": 0.1574897
+          },
+          "zero": {
+            "common": 0.4273333,
+            "differential": 0.1062222
+          },
+          "previous": {
+            "common": 0.7846667,
+            "differential": 0.2035556
+          }
+        }
+      },
+      {
+        "id": 42,
+        "opening": {
+          "n": 15,
+          "mae": {
+            "online": 0.2616455,
+            "frozen": 0.2576792,
+            "reset": 0.2556913,
+            "cold": 0.2906414,
+            "exposure": 0.2653685,
+            "rotated": 0.2623749,
+            "delayed": 0.2088422,
+            "shared": 0.2600343,
+            "split": 0.2608984,
+            "zero": 0.2873333,
+            "previous": 0.316
+          }
+        },
+        "active": {
+          "n": 9,
+          "mae": {
+            "online": 0.4018478,
+            "frozen": 0.3950828,
+            "reset": 0.3928749,
+            "cold": 0.4128482,
+            "exposure": 0.4063175,
+            "rotated": 0.4029274,
+            "delayed": 0.3226177,
+            "shared": 0.4007591,
+            "split": 0.4007591,
+            "zero": 0.45,
+            "previous": 0.4666667
+          }
+        },
+        "small": {
+          "n": 6,
+          "mae": {
+            "online": 0.0513419,
+            "frozen": 0.0515738,
+            "reset": 0.049916,
+            "cold": 0.1073312,
+            "exposure": 0.053945,
+            "rotated": 0.0515462,
+            "delayed": 0.038179,
+            "shared": 0.048947,
+            "split": 0.0511074,
+            "zero": 0.0433333,
+            "previous": 0.09
+          }
+        },
+        "all": {
+          "n": 57,
+          "mae": {
+            "online": 0.1708229,
+            "frozen": 0.1697813,
+            "reset": 0.1698176,
+            "cold": 0.1434196,
+            "exposure": 0.1713752,
+            "rotated": 0.1710641,
+            "delayed": 0.1588192,
+            "shared": 0.1717961,
+            "split": 0.1708121,
+            "zero": 0.1803509,
+            "previous": 0.2161404
+          }
+        },
+        "components": {
+          "online": {
+            "common": 0.2608372,
+            "differential": 0.034057
+          },
+          "frozen": {
+            "common": 0.2567004,
+            "differential": 0.0343769
+          },
+          "reset": {
+            "common": 0.25445,
+            "differential": 0.0345436
+          },
+          "cold": {
+            "common": 0.2847676,
+            "differential": 0.1387436
+          },
+          "exposure": {
+            "common": 0.2648374,
+            "differential": 0.0337732
+          },
+          "rotated": {
+            "common": 0.261524,
+            "differential": 0.0340121
+          },
+          "delayed": {
+            "common": 0.20807,
+            "differential": 0.037134
+          },
+          "shared": {
+            "common": 0.2600343,
+            "differential": 0.0088889
+          },
+          "split": {
+            "common": 0.2600343,
+            "differential": 0.0342004
+          },
+          "zero": {
+            "common": 0.2873333,
+            "differential": 0.0088889
+          },
+          "previous": {
+            "common": 0.316,
+            "differential": 0.0177778
+          }
+        }
+      },
+      {
+        "id": 43,
+        "opening": {
+          "n": 15,
+          "mae": {
+            "online": 0.3185003,
+            "frozen": 0.3216949,
+            "reset": 0.3205781,
+            "cold": 0.2891738,
+            "exposure": 0.3338695,
+            "rotated": 0.3201732,
+            "delayed": 0.3239915,
+            "shared": 0.2959321,
+            "split": 0.3171304,
+            "zero": 0.3573333,
+            "previous": 0.5146667
+          }
+        },
+        "active": {
+          "n": 8,
+          "mae": {
+            "online": 0.5368582,
+            "frozen": 0.5420928,
+            "reset": 0.5396669,
+            "cold": 0.4289163,
+            "exposure": 0.567435,
+            "rotated": 0.5399136,
+            "delayed": 0.5366316,
+            "shared": 0.5430755,
+            "split": 0.5346597,
+            "zero": 0.65875,
+            "previous": 0.88875
+          }
+        },
+        "small": {
+          "n": 7,
+          "mae": {
+            "online": 0.0689485,
+            "frozen": 0.0698115,
+            "reset": 0.0701909,
+            "cold": 0.1294682,
+            "exposure": 0.0669376,
+            "rotated": 0.0690413,
+            "delayed": 0.0809742,
+            "shared": 0.0134825,
+            "split": 0.0685254,
+            "zero": 0.0128571,
+            "previous": 0.0871429
+          }
+        },
+        "all": {
+          "n": 63,
+          "mae": {
+            "online": 0.2340463,
+            "frozen": 0.2408847,
+            "reset": 0.2340161,
+            "cold": 0.2005172,
+            "exposure": 0.2520994,
+            "rotated": 0.2415626,
+            "delayed": 0.2021385,
+            "shared": 0.2600274,
+            "split": 0.2365136,
+            "zero": 0.2774603,
+            "previous": 0.2539683
+          }
+        },
+        "components": {
+          "online": {
+            "common": 0.2968325,
+            "differential": 0.1341025
+          },
+          "frozen": {
+            "common": 0.2991273,
+            "differential": 0.1340242
+          },
+          "reset": {
+            "common": 0.2981405,
+            "differential": 0.1347097
+          },
+          "cold": {
+            "common": 0.2493917,
+            "differential": 0.207527
+          },
+          "exposure": {
+            "common": 0.3119768,
+            "differential": 0.1299548
+          },
+          "rotated": {
+            "common": 0.2983,
+            "differential": 0.133758
+          },
+          "delayed": {
+            "common": 0.2956922,
+            "differential": 0.1664202
+          },
+          "shared": {
+            "common": 0.2957662,
+            "differential": 0.1177778
+          },
+          "split": {
+            "common": 0.2957662,
+            "differential": 0.1330615
+          },
+          "zero": {
+            "common": 0.3573333,
+            "differential": 0.1177778
+          },
+          "previous": {
+            "common": 0.5146667,
+            "differential": 0.1986667
+          }
+        }
+      },
+      {
+        "id": 44,
+        "opening": {
+          "n": 15,
+          "mae": {
+            "online": 0.2432291,
+            "frozen": 0.2610457,
+            "reset": 0.2592357,
+            "cold": 0.2524005,
+            "exposure": 0.2783924,
+            "rotated": 0.2610718,
+            "delayed": 0.1887406,
+            "shared": 0.244269,
+            "split": 0.2490458,
+            "zero": 0.2873333,
+            "previous": 0.316
+          }
+        },
+        "active": {
+          "n": 9,
+          "mae": {
+            "online": 0.3723424,
+            "frozen": 0.3989409,
+            "reset": 0.3967101,
+            "cold": 0.3645916,
+            "exposure": 0.4249051,
+            "rotated": 0.3999426,
+            "delayed": 0.2790993,
+            "shared": 0.3813985,
+            "split": 0.3813985,
+            "zero": 0.45,
+            "previous": 0.4666667
+          }
+        },
+        "small": {
+          "n": 6,
+          "mae": {
+            "online": 0.049559,
+            "frozen": 0.0542028,
+            "reset": 0.053024,
+            "cold": 0.0841138,
+            "exposure": 0.0586233,
+            "rotated": 0.0527654,
+            "delayed": 0.0532025,
+            "shared": 0.0385749,
+            "split": 0.0505167,
+            "zero": 0.0433333,
+            "previous": 0.09
+          }
+        },
+        "all": {
+          "n": 57,
+          "mae": {
+            "online": 0.1837617,
+            "frozen": 0.1897321,
+            "reset": 0.1897003,
+            "cold": 0.1701664,
+            "exposure": 0.1950888,
+            "rotated": 0.1891267,
+            "delayed": 0.1735661,
+            "shared": 0.1815776,
+            "split": 0.1858708,
+            "zero": 0.2024561,
+            "previous": 0.2319298
+          }
+        },
+        "components": {
+          "online": {
+            "common": 0.2383371,
+            "differential": 0.038928
+          },
+          "frozen": {
+            "common": 0.2561012,
+            "differential": 0.0382273
+          },
+          "reset": {
+            "common": 0.2544311,
+            "differential": 0.0384148
+          },
+          "cold": {
+            "common": 0.2487664,
+            "differential": 0.12353
+          },
+          "exposure": {
+            "common": 0.2733051,
+            "differential": 0.0364411
+          },
+          "rotated": {
+            "common": 0.2561746,
+            "differential": 0.0374817
+          },
+          "delayed": {
+            "common": 0.1697312,
+            "differential": 0.0444558
+          },
+          "shared": {
+            "common": 0.244269,
+            "differential": 0.0088889
+          },
+          "split": {
+            "common": 0.244269,
+            "differential": 0.0385127
+          },
+          "zero": {
+            "common": 0.2873333,
+            "differential": 0.0088889
+          },
+          "previous": {
+            "common": 0.316,
+            "differential": 0.0177778
+          }
+        }
+      },
+      {
+        "id": 45,
+        "opening": {
+          "n": 15,
+          "mae": {
+            "online": 0.3227897,
+            "frozen": 0.3208982,
+            "reset": 0.319945,
+            "cold": 0.3330017,
+            "exposure": 0.3431387,
+            "rotated": 0.3191345,
+            "delayed": 0.4054884,
+            "shared": 0.3001629,
+            "split": 0.3163291,
+            "zero": 0.3626667,
+            "previous": 0.5613333
+          }
+        },
+        "active": {
+          "n": 8,
+          "mae": {
+            "online": 0.5535742,
+            "frozen": 0.5499401,
+            "reset": 0.5482821,
+            "cold": 0.5195643,
+            "exposure": 0.5955393,
+            "rotated": 0.5480346,
+            "delayed": 0.6981375,
+            "shared": 0.5458787,
+            "split": 0.5428861,
+            "zero": 0.67,
+            "previous": 0.9875
+          }
+        },
+        "small": {
+          "n": 7,
+          "mae": {
+            "online": 0.0590359,
+            "frozen": 0.059136,
+            "reset": 0.0589882,
+            "cold": 0.1197873,
+            "exposure": 0.0546809,
+            "rotated": 0.0575345,
+            "delayed": 0.0710322,
+            "shared": 0.0193449,
+            "split": 0.0574068,
+            "zero": 0.0114286,
+            "previous": 0.0742857
+          }
+        },
+        "all": {
+          "n": 54,
+          "mae": {
+            "online": 0.2184662,
+            "frozen": 0.2268255,
+            "reset": 0.2244587,
+            "cold": 0.1998508,
+            "exposure": 0.2414344,
+            "rotated": 0.2233565,
+            "delayed": 0.2286424,
+            "shared": 0.2133347,
+            "split": 0.2177401,
+            "zero": 0.2605556,
+            "previous": 0.2898148
+          }
+        },
+        "components": {
+          "online": {
+            "common": 0.2933832,
+            "differential": 0.1800854
+          },
+          "frozen": {
+            "common": 0.3033371,
+            "differential": 0.1664216
+          },
+          "reset": {
+            "common": 0.3025446,
+            "differential": 0.1670738
+          },
+          "cold": {
+            "common": 0.2771399,
+            "differential": 0.2017177
+          },
+          "exposure": {
+            "common": 0.3274302,
+            "differential": 0.1552315
+          },
+          "rotated": {
+            "common": 0.2968923,
+            "differential": 0.1684929
+          },
+          "delayed": {
+            "common": 0.3885716,
+            "differential": 0.2326306
+          },
+          "shared": {
+            "common": 0.2885369,
+            "differential": 0.1488889
+          },
+          "split": {
+            "common": 0.2885369,
+            "differential": 0.1719801
+          },
+          "zero": {
+            "common": 0.3626667,
+            "differential": 0.1488889
+          },
+          "previous": {
+            "common": 0.5613333,
+            "differential": 0.2617778
+          }
+        }
+      },
+      {
+        "id": 46,
+        "opening": {
+          "n": 15,
+          "mae": {
+            "online": 0.1608427,
+            "frozen": 0.1749784,
+            "reset": 0.1746039,
+            "cold": 0.1896337,
+            "exposure": 0.1879849,
+            "rotated": 0.1701377,
+            "delayed": 0.134872,
+            "shared": 0.1574982,
+            "split": 0.1622414,
+            "zero": 0.1873333,
+            "previous": 0.2106667
+          }
+        },
+        "active": {
+          "n": 8,
+          "mae": {
+            "online": 0.2721,
+            "frozen": 0.2983028,
+            "reset": 0.2976391,
+            "cold": 0.2535686,
+            "exposure": 0.3227867,
+            "rotated": 0.2898024,
+            "delayed": 0.2216595,
+            "shared": 0.2795423,
+            "split": 0.2758797,
+            "zero": 0.34125,
+            "previous": 0.3275
+          }
+        },
+        "small": {
+          "n": 7,
+          "mae": {
+            "online": 0.0336915,
+            "frozen": 0.0340362,
+            "reset": 0.0339922,
+            "cold": 0.1165652,
+            "exposure": 0.0339256,
+            "rotated": 0.0333781,
+            "delayed": 0.0356863,
+            "shared": 0.0180192,
+            "split": 0.032369,
+            "zero": 0.0114286,
+            "previous": 0.0771429
+          }
+        },
+        "all": {
+          "n": 48,
+          "mae": {
+            "online": 0.1660547,
+            "frozen": 0.1679468,
+            "reset": 0.168533,
+            "cold": 0.1621516,
+            "exposure": 0.1688129,
+            "rotated": 0.1668709,
+            "delayed": 0.1788812,
+            "shared": 0.1651252,
+            "split": 0.1663974,
+            "zero": 0.1708333,
+            "previous": 0.2354167
+          }
+        },
+        "components": {
+          "online": {
+            "common": 0.1554693,
+            "differential": 0.0318332
+          },
+          "frozen": {
+            "common": 0.1716582,
+            "differential": 0.03471
+          },
+          "reset": {
+            "common": 0.1710027,
+            "differential": 0.0347662
+          },
+          "cold": {
+            "common": 0.1830934,
+            "differential": 0.0768788
+          },
+          "exposure": {
+            "common": 0.187144,
+            "differential": 0.0357775
+          },
+          "rotated": {
+            "common": 0.1661089,
+            "differential": 0.0331477
+          },
+          "delayed": {
+            "common": 0.1215004,
+            "differential": 0.0422719
+          },
+          "shared": {
+            "common": 0.1574982,
+            "differential": 0.0435556
+          },
+          "split": {
+            "common": 0.1574982,
+            "differential": 0.0337222
+          },
+          "zero": {
+            "common": 0.1873333,
+            "differential": 0.0435556
+          },
+          "previous": {
+            "common": 0.2106667,
+            "differential": 0.0506667
+          }
+        }
+      },
+      {
+        "id": 47,
+        "opening": {
+          "n": 15,
+          "mae": {
+            "online": 0.3210788,
+            "frozen": 0.318406,
+            "reset": 0.3176913,
+            "cold": 0.3515674,
+            "exposure": 0.3460498,
+            "rotated": 0.3179429,
+            "delayed": 0.4414445,
+            "shared": 0.2933625,
+            "split": 0.3121777,
+            "zero": 0.3573333,
+            "previous": 0.5613333
+          }
+        },
+        "active": {
+          "n": 7,
+          "mae": {
+            "online": 0.6199872,
+            "frozen": 0.613634,
+            "reset": 0.6121412,
+            "cold": 0.5821288,
+            "exposure": 0.6759497,
+            "rotated": 0.6140577,
+            "delayed": 0.8417638,
+            "shared": 0.6146554,
+            "split": 0.6047735,
+            "zero": 0.7414286,
+            "previous": 1.1142857
+          }
+        },
+        "small": {
+          "n": 8,
+          "mae": {
+            "online": 0.059534,
+            "frozen": 0.0600815,
+            "reset": 0.0600476,
+            "cold": 0.1498263,
+            "exposure": 0.0573874,
+            "rotated": 0.0588425,
+            "delayed": 0.0911652,
+            "shared": 0.0122313,
+            "split": 0.0561563,
+            "zero": 0.02125,
+            "previous": 0.0775
+          }
+        },
+        "all": {
+          "n": 48,
+          "mae": {
+            "online": 0.2062813,
+            "frozen": 0.2139658,
+            "reset": 0.2124347,
+            "cold": 0.210769,
+            "exposure": 0.2300352,
+            "rotated": 0.2101911,
+            "delayed": 0.2228174,
+            "shared": 0.1986394,
+            "split": 0.2048928,
+            "zero": 0.2308333,
+            "previous": 0.2745833
+          }
+        },
+        "components": {
+          "online": {
+            "common": 0.2860757,
+            "differential": 0.1839618
+          },
+          "frozen": {
+            "common": 0.2949258,
+            "differential": 0.1677435
+          },
+          "reset": {
+            "common": 0.2942183,
+            "differential": 0.1685017
+          },
+          "cold": {
+            "common": 0.2765011,
+            "differential": 0.2375083
+          },
+          "exposure": {
+            "common": 0.3249787,
+            "differential": 0.1543887
+          },
+          "rotated": {
+            "common": 0.2838449,
+            "differential": 0.1725256
+          },
+          "delayed": {
+            "common": 0.4137739,
+            "differential": 0.2477028
+          },
+          "shared": {
+            "common": 0.2827621,
+            "differential": 0.1484444
+          },
+          "split": {
+            "common": 0.2827621,
+            "differential": 0.1734082
+          },
+          "zero": {
+            "common": 0.3573333,
+            "differential": 0.1484444
+          },
+          "previous": {
+            "common": 0.5613333,
+            "differential": 0.2608889
+          }
+        }
+      },
+      {
+        "id": 48,
+        "opening": {
+          "n": 15,
+          "mae": {
+            "online": 0.1835048,
+            "frozen": 0.200775,
+            "reset": 0.2003321,
+            "cold": 0.1751182,
+            "exposure": 0.2176356,
+            "rotated": 0.1938866,
+            "delayed": 0.161329,
+            "shared": 0.1823423,
+            "split": 0.1847063,
+            "zero": 0.2226667,
+            "previous": 0.246
+          }
+        },
+        "active": {
+          "n": 11,
+          "mae": {
+            "online": 0.237915,
+            "frozen": 0.2597639,
+            "reset": 0.2592535,
+            "cold": 0.1988332,
+            "exposure": 0.2798612,
+            "rotated": 0.2514206,
+            "delayed": 0.2068362,
+            "shared": 0.2427617,
+            "split": 0.2401096,
+            "zero": 0.2963636,
+            "previous": 0.2863636
+          }
+        },
+        "small": {
+          "n": 4,
+          "mae": {
+            "online": 0.0338768,
+            "frozen": 0.0385556,
+            "reset": 0.0382983,
+            "cold": 0.1099019,
+            "exposure": 0.0465152,
+            "rotated": 0.0356681,
+            "delayed": 0.0361841,
+            "shared": 0.016189,
+            "split": 0.0323473,
+            "zero": 0.02,
+            "previous": 0.135
+          }
+        },
+        "all": {
+          "n": 48,
+          "mae": {
+            "online": 0.1772766,
+            "frozen": 0.1853671,
+            "reset": 0.185823,
+            "cold": 0.1551259,
+            "exposure": 0.1924914,
+            "rotated": 0.1816047,
+            "delayed": 0.1906927,
+            "shared": 0.1890258,
+            "split": 0.1809619,
+            "zero": 0.1997917,
+            "previous": 0.2608333
+          }
+        },
+        "components": {
+          "online": {
+            "common": 0.180632,
+            "differential": 0.0308155
+          },
+          "frozen": {
+            "common": 0.2000689,
+            "differential": 0.0343083
+          },
+          "reset": {
+            "common": 0.199373,
+            "differential": 0.0343738
+          },
+          "cold": {
+            "common": 0.1669959,
+            "differential": 0.0787057
+          },
+          "exposure": {
+            "common": 0.2176356,
+            "differential": 0.0357337
+          },
+          "rotated": {
+            "common": 0.1922487,
+            "differential": 0.0321802
+          },
+          "delayed": {
+            "common": 0.1504156,
+            "differential": 0.0415927
+          },
+          "shared": {
+            "common": 0.1823423,
+            "differential": 0.0444444
+          },
+          "split": {
+            "common": 0.1823423,
+            "differential": 0.0331087
+          },
+          "zero": {
+            "common": 0.2226667,
+            "differential": 0.0444444
+          },
+          "previous": {
+            "common": 0.246,
+            "differential": 0.0515556
+          }
+        }
+      },
+      {
+        "id": 49,
+        "opening": {
+          "n": 15,
+          "mae": {
+            "online": 0.42615,
+            "frozen": 0.3931605,
+            "reset": 0.3930839,
+            "cold": 0.4204082,
+            "exposure": 0.3728754,
+            "rotated": 0.403608,
+            "delayed": 0.5790223,
+            "shared": 0.396455,
+            "split": 0.4219757,
+            "zero": 0.3813333,
+            "previous": 0.6813333
+          }
+        },
+        "active": {
+          "n": 4,
+          "mae": {
+            "online": 1.2591636,
+            "frozen": 1.2723133,
+            "reset": 1.2723157,
+            "cold": 0.9582448,
+            "exposure": 1.2730165,
+            "rotated": 1.2652583,
+            "delayed": 1.266064,
+            "shared": 1.2469324,
+            "split": 1.2598269,
+            "zero": 1.2975,
+            "previous": 1.275
+          }
+        },
+        "small": {
+          "n": 11,
+          "mae": {
+            "online": 0.123236,
+            "frozen": 0.0734686,
+            "reset": 0.0733633,
+            "cold": 0.2248312,
+            "exposure": 0.0455514,
+            "rotated": 0.0902806,
+            "delayed": 0.329189,
+            "shared": 0.0871904,
+            "split": 0.1173026,
+            "zero": 0.0481818,
+            "previous": 0.4654545
+          }
+        },
+        "all": {
+          "n": 54,
+          "mae": {
+            "online": 0.1880364,
+            "frozen": 0.1836489,
+            "reset": 0.1838741,
+            "cold": 0.1939611,
+            "exposure": 0.1830089,
+            "rotated": 0.1844597,
+            "delayed": 0.2447867,
+            "shared": 0.1773676,
+            "split": 0.1867156,
+            "zero": 0.1903704,
+            "previous": 0.2937037
+          }
+        },
+        "components": {
+          "online": {
+            "common": 0.3975427,
+            "differential": 0.1823115
+          },
+          "frozen": {
+            "common": 0.3662014,
+            "differential": 0.1687499
+          },
+          "reset": {
+            "common": 0.3676185,
+            "differential": 0.1683765
+          },
+          "cold": {
+            "common": 0.3269103,
+            "differential": 0.2485711
+          },
+          "exposure": {
+            "common": 0.3568976,
+            "differential": 0.1556825
+          },
+          "rotated": {
+            "common": 0.3788968,
+            "differential": 0.1725166
+          },
+          "delayed": {
+            "common": 0.5262489,
+            "differential": 0.2363708
+          },
+          "shared": {
+            "common": 0.3949348,
+            "differential": 0.1222222
+          },
+          "split": {
+            "common": 0.3949348,
+            "differential": 0.1721954
+          },
+          "zero": {
+            "common": 0.3813333,
+            "differential": 0.1222222
+          },
+          "previous": {
+            "common": 0.6573333,
+            "differential": 0.2431111
+          }
+        }
+      },
+      {
+        "id": 50,
+        "opening": {
+          "n": 15,
+          "mae": {
+            "online": 0.1602084,
+            "frozen": 0.1732688,
+            "reset": 0.1729905,
+            "cold": 0.1971544,
+            "exposure": 0.1894322,
+            "rotated": 0.1686249,
+            "delayed": 0.139004,
+            "shared": 0.1561287,
+            "split": 0.1607158,
+            "zero": 0.1873333,
+            "previous": 0.2106667
+          }
+        },
+        "active": {
+          "n": 8,
+          "mae": {
+            "online": 0.2735938,
+            "frozen": 0.2994258,
+            "reset": 0.2987619,
+            "cold": 0.2679822,
+            "exposure": 0.3282659,
+            "rotated": 0.2903782,
+            "delayed": 0.2302339,
+            "shared": 0.2788238,
+            "split": 0.2753207,
+            "zero": 0.34125,
+            "previous": 0.3275
+          }
+        },
+        "small": {
+          "n": 7,
+          "mae": {
+            "online": 0.0306251,
+            "frozen": 0.0290894,
+            "reset": 0.0292518,
+            "cold": 0.1162084,
+            "exposure": 0.0307651,
+            "rotated": 0.0294784,
+            "delayed": 0.0347413,
+            "shared": 0.0159057,
+            "split": 0.0297386,
+            "zero": 0.0114286,
+            "previous": 0.0771429
+          }
+        },
+        "all": {
+          "n": 48,
+          "mae": {
+            "online": 0.1548757,
+            "frozen": 0.1552967,
+            "reset": 0.1559847,
+            "cold": 0.1625323,
+            "exposure": 0.1553131,
+            "rotated": 0.1547788,
+            "delayed": 0.1825075,
+            "shared": 0.1562013,
+            "split": 0.1552003,
+            "zero": 0.1595833,
+            "previous": 0.2316667
+          }
+        },
+        "components": {
+          "online": {
+            "common": 0.1552672,
+            "differential": 0.0300017
+          },
+          "frozen": {
+            "common": 0.1709298,
+            "differential": 0.0339407
+          },
+          "reset": {
+            "common": 0.1702539,
+            "differential": 0.0340342
+          },
+          "cold": {
+            "common": 0.1920009,
+            "differential": 0.0881376
+          },
+          "exposure": {
+            "common": 0.1893091,
+            "differential": 0.0350068
+          },
+          "rotated": {
+            "common": 0.165304,
+            "differential": 0.0315664
+          },
+          "delayed": {
+            "common": 0.132977,
+            "differential": 0.0445733
+          },
+          "shared": {
+            "common": 0.1561287,
+            "differential": 0.0435556
+          },
+          "split": {
+            "common": 0.1561287,
+            "differential": 0.0324731
+          },
+          "zero": {
+            "common": 0.1873333,
+            "differential": 0.0435556
+          },
+          "previous": {
+            "common": 0.2106667,
+            "differential": 0.0506667
+          }
+        }
+      }
+    ]
+  },
+  "cl692": {
+    "offset": 0,
+    "opening": {
+      "n": 120,
+      "attempts": 8,
+      "mae": {
+        "online": 0.3107394,
+        "frozen": 0.3246578,
+        "reset": 0.3237446,
+        "cold": 0.2769372,
+        "exposure": 0.3339978,
+        "rotated": 0.3117866,
+        "delayed": 0.3150569,
+        "shared": 0.3045374,
+        "split": 0.3084647,
+        "zero": 0.3668333,
+        "previous": 0.4075833
+      }
+    },
+    "first": {
+      "online": 0.3495112,
+      "frozen": 0.3522319,
+      "reset": 0.3495112,
+      "cold": 0.3181242,
+      "exposure": 0.3538197,
+      "rotated": 0.3497536,
+      "delayed": 0.3439319,
+      "shared": 0.3418667,
+      "split": 0.3489831,
+      "zero": 0.422,
+      "previous": 0.36
+    },
+    "frozen": {
+      "wins": 8,
+      "losses": 0,
+      "gain": 0.0139184,
+      "withoutBest": 0.0121555
+    },
+    "rotated": {
+      "wins": 8,
+      "losses": 0,
+      "gain": 0.0010472,
+      "withoutBest": 0.0009171
+    },
+    "components": {
+      "online": {
+        "common": 0.3016723,
+        "differential": 0.0805761
+      },
+      "rotated": {
+        "common": 0.3039399,
+        "differential": 0.0801763
+      },
+      "split": {
+        "common": 0.3012795,
+        "differential": 0.0755744
+      },
+      "shared": {
+        "common": 0.3012795,
+        "differential": 0.0585556
+      }
+    }
+  },
+  "low": {
+    "offset": -0.25,
+    "opening": {
+      "n": 120,
+      "attempts": 8,
+      "mae": {
+        "online": 0.3059442,
+        "frozen": 0.318729,
+        "reset": 0.3177421,
+        "cold": 0.2843152,
+        "exposure": 0.3289785,
+        "rotated": 0.3066312,
+        "delayed": 0.3127106,
+        "shared": 0.2983481,
+        "split": 0.3031626,
+        "zero": 0.3668333,
+        "previous": 0.4075833
+      }
+    },
+    "first": {
+      "online": 0.3419572,
+      "frozen": 0.3446929,
+      "reset": 0.3419572,
+      "cold": 0.42482,
+      "exposure": 0.3465564,
+      "rotated": 0.3422451,
+      "delayed": 0.3361892,
+      "shared": 0.3342511,
+      "split": 0.3414239,
+      "zero": 0.422,
+      "previous": 0.36
+    },
+    "frozen": {
+      "wins": 8,
+      "losses": 0,
+      "gain": 0.0127847,
+      "withoutBest": 0.011149
+    },
+    "rotated": {
+      "wins": 7,
+      "losses": 1,
+      "gain": 0.0006869,
+      "withoutBest": 0.000567
+    },
+    "components": {
+      "online": {
+        "common": 0.2958903,
+        "differential": 0.0810169
+      },
+      "rotated": {
+        "common": 0.2975343,
+        "differential": 0.0805941
+      },
+      "split": {
+        "common": 0.2955976,
+        "differential": 0.0759975
+      },
+      "shared": {
+        "common": 0.2955976,
+        "differential": 0.0585556
+      }
+    }
+  },
+  "high": {
+    "offset": 0.25,
+    "opening": {
+      "n": 120,
+      "attempts": 8,
+      "mae": {
+        "online": 0.3152936,
+        "frozen": 0.329293,
+        "reset": 0.328328,
+        "cold": 0.292114,
+        "exposure": 0.3383019,
+        "rotated": 0.3161712,
+        "delayed": 0.319882,
+        "shared": 0.308733,
+        "split": 0.3125277,
+        "zero": 0.3668333,
+        "previous": 0.4075833
+      }
+    },
+    "first": {
+      "online": 0.3568836,
+      "frozen": 0.3599083,
+      "reset": 0.3568836,
+      "cold": 0.4122816,
+      "exposure": 0.361564,
+      "rotated": 0.3571346,
+      "delayed": 0.3511462,
+      "shared": 0.3512102,
+      "split": 0.3562404,
+      "zero": 0.422,
+      "previous": 0.36
+    },
+    "frozen": {
+      "wins": 8,
+      "losses": 0,
+      "gain": 0.0139994,
+      "withoutBest": 0.0121736
+    },
+    "rotated": {
+      "wins": 8,
+      "losses": 0,
+      "gain": 0.0008775,
+      "withoutBest": 0.0007196
+    },
+    "components": {
+      "online": {
+        "common": 0.3063432,
+        "differential": 0.0814607
+      },
+      "rotated": {
+        "common": 0.3084601,
+        "differential": 0.0810318
+      },
+      "split": {
+        "common": 0.305942,
+        "differential": 0.0759975
+      },
+      "shared": {
+        "common": 0.305942,
+        "differential": 0.0585556
+      }
+    }
+  }
+}
