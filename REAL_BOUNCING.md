@@ -131,6 +131,15 @@ not train the bounce motor. No lift test is needed before **Ready**.
 
 ### Reading the last stroke
 
+In the shoulder, elbow and wrist response line, **flat 301 ms** means
+the feedback spanned less than 0.25° for the whole active trace
+while the target stayed at least 1.75° from its starting value in one
+direction for 301 ms. This appears only after at least 150 ms of
+continuous readings. A dash means no confirmed response time or flat
+interval. Loading, clearance and feedback problems can look similar.
+This readout never stops or starts a movement. See the
+[offline checks](artifacts/real_bouncing/desk24/README.md).
+
 The saved motor update count measures completed regression pairs.
 To check how often the learner actually changed a proposed movement,
 run this offline on local PAN logs from the project root.

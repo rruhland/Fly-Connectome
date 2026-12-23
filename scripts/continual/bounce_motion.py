@@ -22,6 +22,29 @@ def lift_note(home,limits):
     return f"{name} lift travel left {max(0.,room[i]):.1f}°" if room[i]<1.75 else ""
 
 
+def flat_feedback(t,q,goals):
+    """Time under sustained target change with no resolved encoder travel.
+
+    Goals are degrees from the initial reference. Each goal starts at its
+    sample and only contributes if a following read confirms the interval.
+    This cannot distinguish loading, a joint stop and stale feedback.
+    """
+    span = np.degrees(np.ptp(q,axis=0))
+    duration = np.zeros(5)
+    longest = np.zeros(5)
+    previous = np.zeros(5)
+    for dt,goal in zip(np.diff(t),goals):
+        sign = np.where(abs(goal)>=1.75,np.sign(goal),0.)
+        duration = np.where(sign==previous,duration,0.)
+        duration = np.where((sign!=0)&(.016<=dt)&(dt<=.055),duration+dt,0.)
+        longest = np.maximum(longest,duration)
+        previous = sign
+    # Match the response threshold below. Two encoder counts of jitter
+    # can easily span more than 0.13 degrees on a stationary joint.
+    return [round(float(1000*d)) if d>=.15 and width<.25 else None
+            for d,width in zip(longest,span,strict=True)]
+
+
 def motion_report(record,arm):
     """Separate reference changes, measured joint travel and modeled blade lift.
 
@@ -79,6 +102,7 @@ def motion_report(record,arm):
         contributions = peak_contributions(arm,q[i],q[i+2],t[i+2]-t[i]).round(1).tolist()
     return dict(samples=len(t),span_ms=round(1000*(t[-1]-t[0])),
                 peak_axes_mm_s=contributions,
+                flat_feedback_ms=flat_feedback(t,q,goals),
                 target_deg=np.max(abs(goals),axis=0).round(2).tolist(),
                 travel_deg=np.rad2deg(np.ptp(q,axis=0)).round(2).tolist(),
                 response_ms=delay,estimated_lift_mm=round(float(1000*np.max(z-z[0])),1),

@@ -48,3 +48,30 @@ def test_reversal_and_gap_censor_response():
     assert m["response_ms"][3] is None and m["estimated_up_mm_s"] is None
     data["active"] = None
     assert motion_report(data,Arm()) is None
+
+
+def test_no_motion_over_a_sustained_change_is_visible_after_hold():
+    from scripts.bouncing.console import motion_text
+    data = record([0,0,.1,.4,.8,1.3,1.5])
+    report = motion_report(data,Arm())
+    assert report["flat_feedback_ms"]==[None,None,200,None,None]
+    assert "flat 200 ms" in motion_text(report)[1]
+    data["terminal_feedback"]["q"][2] = np.deg2rad(.18)
+    assert motion_report(data,Arm())["flat_feedback_ms"][2]==200
+    data["terminal_feedback"] = None
+    assert motion_report(data,Arm())["flat_feedback_ms"][2]==167
+
+
+@pytest.mark.parametrize("change",["moving","gap","small","reversal"])
+def test_flat_feedback_requires_continuity_and_a_resolved_request(change):
+    data = record([0]*7)
+    middle = data["exchanges"][4]
+    if change=="moving":
+        data["terminal_feedback"]["q"][2] = np.deg2rad(.26)
+    elif change=="gap":
+        middle["sampled"] += .025
+    elif change=="small":
+        middle["issued"][2] = np.deg2rad(.4)
+    else:
+        middle["issued"][2] *= -1
+    assert motion_report(data,Arm())["flat_feedback_ms"][2] is None

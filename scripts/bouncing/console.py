@@ -49,7 +49,9 @@ def motion_text(report):
         return "Last drop    ·    No measured response data", "Waiting for joint feedback"
     def angles(key):
         return "   /   ".join(f"{x:.1f}°" for x in report[key][1:4])
-    delays = "   /   ".join("—" if x is None else f"{x} ms" for x in report["response_ms"][1:4])
+    flat = report.get("flat_feedback_ms",[None]*5)
+    delays = "   /   ".join(f"flat {flat[i]} ms" if flat[i] else "—" if x is None else f"{x} ms"
+                            for i,x in enumerate(report["response_ms"][1:4],1))
     speed = report["estimated_up_mm_s"]
     rate = "" if speed is None else f"    ·    {speed} mm/s peak up"
     title = f"Estimated lift {report['estimated_lift_mm']:.1f} mm{rate}    ·    {report['span_ms']} ms observed"

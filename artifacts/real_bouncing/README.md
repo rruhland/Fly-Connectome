@@ -21,6 +21,12 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 24](desk24/README.md) found one sustained elbow target change
+with flat feedback in four earlier arm logs. The practice window now
+reports such intervals after a stroke. Reducing outstanding lift after
+the ball rose scored 74 vs 71 repeats with recovery on numeric marks
+but 46 vs 53 on rendered cameras. Ready keeps its previous motor.
+
 [Desk 23](desk23/README.md) adapts the visible drop suggestion when
 the wrist loses the top of the drop area. In 147 rendered trials with
 a shifted wrist view, following the lower ring increased releases from
