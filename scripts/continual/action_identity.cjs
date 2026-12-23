@@ -126,7 +126,7 @@ function prior(base,data) {
 
 // tt1065_rotary_transfer.Arm evaluated with the CL448 table snapshot.
 // The coefficient matrix contains point and normal columns, row-major.
-function body(q,deg=0) {
+function body(q,deg=0,poseOnly=false) {
   const coef=[0.0008401669894570237,0,-1.3056955069753984,0,0.8821349685708317,0,
     -0.000554079322421881,0,0.03173825451787446,0,0.03041567830563293,0,
     0.11334558349107197,0,0.13506672170056297,0,0.004790601387238517,0,
@@ -145,6 +145,7 @@ function body(q,deg=0) {
     basis.push(l.map((x,i)=>x*c(r)+up[i]*h(r)),l.map((x,i)=>-x*h(r)+up[i]*c(r)));
     return arr(6,i=>basis.reduce((a,u,j)=>a+u[i%3]*coef[2*j+Math.floor(i/3)],0));
   }
+  if (poseOnly) return pose(q);
   const tangent=arr(6,j=>q.map((_,i)=>{
     const at=d=>pose(q.map((x,k)=>k===i?x+d:x))[j];
     return (at(.0001)-at(-.0001))/.0002;
@@ -449,7 +450,9 @@ function main(read,write) {
   write(JSON.stringify(result,(_,v)=>typeof v==="number"?+v.toPrecision(10):v,2)+"\n");
 }
 
-module.exports={practice,prior,project,ridge,solve,mean,scale,dot,arr,check,stride};
+module.exports={practice,prior,project,ridge,solve,mean,scale,dot,arr,check,stride,
+  // Pure components reused in offline closed-loop comparisons.
+  body,drive,proposal,observe,state,goal,encoder,add,minus:(a,b)=>add(a,b,-1),norm};
 if (require.main===module) {
   const {readFileSync}=require("node:fs");
   const {gunzipSync}=require("node:zlib");

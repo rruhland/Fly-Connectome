@@ -1,6 +1,10 @@
 # M1B research handoff
 
-## Current checkpoint · December 23 · CL700
+## Current checkpoint · December 23 · CL701
+
+[CL701](../../artifacts/cl701_delayed_contacts/README.md) ran public CL694 with two registered projected views and simplified delayed arm and ball dynamics. All 24 first changes from internal or frozen updates were after first contact. Eight active first, zero pairs. All 24 second contacts met a descending face. Four of four fast carries fired. No promotion. First writes averaged 183 ms, arrival 212 and a 0.17° measured response 261. Retain observation history while waiting, test a hand-separation cue and separate a shift in reaction time from stronger motion. Keep the synthetic geometry, latency assumptions and no-reset limitation explicit. Still no native or hardware result.
+
+## Previous checkpoint · December 23 · CL700
 
 [CL700](../../artifacts/cl700_execution_memory/README.md) learns a per-axis action-to-encoder delay profile. Correct vs swapped retained memory won all 32 synthetic comparisons after restart. Do not promote the velocity lead rule. Reversal errors rose from 0.360° to 0.589° and 0.273° to 0.400° vs unmodified requests. Isolated tracking only. Move to fresh closed-loop contact behavior with the table donor, keeping the two delayed families as stress tests.
 
