@@ -45,12 +45,16 @@ def controls(seed,scenario):
     return dict(table=table,arm=arm)
 
 
-def onset(data,reference,*,until=2.04):
+def onset(data,reference,*,until=2.04,extra=None):
     views = {k:DeskFrames(reference,-1.) for k in ("prior","paired","aligned","firm","bridge")}
     for k,v in views.items():
         if k!="prior":
             v.track = Pause(reference,firm=k in ("firm","bridge"),bridge=k=="bridge")
             v.latest_wrist = k!="aligned"
+    if extra is not None:
+        views["extra"] = v = DeskFrames(reference,-1.)
+        v.track = extra(reference)
+        v.latest_wrist = True
     result = dict.fromkeys(views)
     for time in np.arange(0,until,1/30):
         if all(x is not None for x in result.values()):

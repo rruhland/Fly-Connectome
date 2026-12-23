@@ -8,6 +8,7 @@ from scripts.continual.bounce_pitch import response, strength
 from scripts.continual.bounce_motion import lift_note
 from scripts.continual.bounce_equilibrium import Equilibrium
 from scripts.continual.bounce_exposure import ExposureClock
+from scripts.continual.bounce_guide import guide, suggested_height
 from .attempt import Attempt, EndTrial
 from .checkpoint import Checkpoints, identity
 from .desk import Desk
@@ -137,6 +138,7 @@ class Ready:
         def latest(sampled):
             return self.snapshot(trial,sampled)
         reason = "Hold"
+        ring = guide(rig.blade,suggested_height(data["table"])) if refresh else None
         try:
             for data,deadline in self.windows():
                 if self.reset.is_set():
@@ -155,10 +157,14 @@ class Ready:
                     if trial.desk:
                         locked = trial.frames.locked(row["sampled"])
                         if len(session.log)==5 or (len(session.log)>5 and locked!=last_lock):
+                            if ring is not None:
+                                self.feed.drop_ring = (rig.scene,ring,locked)
                             if locked:
                                 self.notify("Drop now",f"Attempt {self.number+1}   ·   Release over center\n{note}")
                             else:
-                                self.notify("Show ball","Pause the ball 20 cm above center. Wait for Drop now.\n"+note)
+                                hint = ("Hold still near the dashed ring. Wait for Drop now."
+                                        if ring is not None else "Hold the ball over center in both views.")
+                                self.notify("Show ball",hint+"\n"+note)
                         last_lock = locked
                     elif len(session.log)==5:
                         progress = "Fresh table start" if comparison else f"{learner.model.n:,} saved motor updates"
@@ -168,6 +174,8 @@ class Ready:
                         return False
                     continue
                 if before is None:
+                    if ring is not None:
+                        self.feed.drop_ring = None
                     self.number += 1
                 store.update(learner,row["ack"])
                 if before is None or len(session.log)%6==0:
@@ -188,6 +196,8 @@ class Ready:
             reason = type(exc).__name__
             raise
         finally:
+            if ring is not None:
+                self.feed.drop_ring = None
             if trial.active is not None:
                 # On a stop, request hold before doing any blocking I/O.
                 try:

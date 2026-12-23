@@ -38,8 +38,11 @@ applies to fresh comparisons, which restart the motor model each drop.
    visible in the table view and the blue cross near its center. Clear
    the path and press **Ready**. It energizes at the measured pose.
    Remove the support once the arm holds.
-3. At **Show ball**, hold the orange 40 mm ball still about 20 cm above
-   center with both cameras able to see it. Allow about 0.3 seconds
+3. At **Show ball**, hold the orange 40 mm ball over the paddle center
+   near the dashed blue ring in the table preview. Keep the ball visible
+   in both cameras. If the ring is missing, about 20 cm above center is
+   a starting point. The ring turns green when the controller recognizes
+   a steady hold. It is only a suggestion. Allow about 0.3 seconds
    for a steady reading. Wait for **Drop now**, then let go cleanly.
    If it goes back to **Show ball**, pause again. The controller estimates local
    height relative to the visible blade and reacquires the blade on
@@ -162,6 +165,14 @@ views lose the falling ball, a drop can still be missed. See the
 
 The table tracker briefly searches near a recently seen ball for a
 washed-out streak if the regular detector misses it or jumps elsewhere.
+For 115 ms after a regular detection, a jump to a much smaller, distant
+orange patch leaves the local search in place. The [drop guide](artifacts/real_bouncing/desk15/README.md)
+uses the held blade size and recent table frame intervals. It aims for
+about 23 cm at 20 FPS or 20 cm at 30 FPS, leaving room at the top of
+the table image. A shifted camera or grip can change the apparent height.
+The ring is drawn after tracking, disappears during play and never
+triggers movement.
+
 Once released, the learner allows for exposure blur by projecting recent
 descending positions an extra 45% of the observed frame interval, within
 the original 90 ms limit. The recorded mark, time and release decision

@@ -13,6 +13,7 @@ import numpy as np
 
 from scripts.continual.bounce_rig import Rig
 from scripts.continual.bounce_desk import red_face
+from scripts.continual.bounce_guide import preview_ring
 from scripts.continual.bounce_mount import outline
 from scripts.continual.bounce_scene import Scene
 from scripts.continual.bounce_survey import Lens
@@ -249,6 +250,32 @@ class Streak(LightTrack):
         return mark
 
 
+class PersistentStreak(Streak):
+    """Keep the last local search through a brief jump to distant clutter."""
+    def locate(self,stamp,image):
+        seed = self.seed
+        mark = super().locate(stamp,image)
+        if seed is not None and mark is not None:
+            when,(x,y,r) = seed
+            if (r>=15 and 0<stamp-when<.115 and mark[2]<.74*r
+                    and (abs(mark[0]-x)>2*r or abs(mark[1]-y)>9*r)):
+                self.last = self.seed = seed
+                return None
+        return mark
+
+
+def draw_ring(image,ring,marks):
+    """Paint only on the post-detection preview copy."""
+    projected = preview_ring(ring,marks,image.shape)
+    if projected is None:
+        return
+    u,v,radius = projected
+    foreground = (182,245,90) if ring[2] else (255,224,95)
+    for angle in range(0,360,60):
+        for color,width in (((35,30,18),6),(foreground,3)):
+            cv2.ellipse(image,(u,v),(radius,radius),0,angle,angle+39,color,width,cv2.LINE_AA)
+
+
 class Views:
     """Use the monitor if present. Otherwise open the LeLab cameras locally."""
     def __init__(self,*,orange=False,fast=False,desk=False):
@@ -259,6 +286,7 @@ class Views:
         self.devices = [[c.index,c.rotation] for c in self.cameras]
         self.rows = [deque(maxlen=12),deque(maxlen=12)]
         self.previews = [None,None]
+        self.drop_ring = None
         self.closed = Event()
         self.workers = []
         try:
@@ -300,7 +328,7 @@ class Views:
         camera = self.cameras[index]
         stamp = 0.
         detector = Appearance(ellipses=True,rescue=True,dim=True)
-        orange = (Streak() if index==0 else LightTrack()) if self.desk else OrangeTrack()
+        orange = (PersistentStreak() if index==0 else LightTrack()) if self.desk else OrangeTrack()
         scene = Scene() if self.desk and index==0 else None
         conn = HTTPConnection(*ADDRESS,timeout=2)
         try:
@@ -350,6 +378,8 @@ class Views:
                         cv2.circle(image,(x,y),r,(92,255,142),3)
                     if face is not None and index==0:
                         cv2.drawMarker(image,tuple(np.rint(face).astype(int)),(255,217,59),0,24,3)
+                    if scene is not None:
+                        draw_ring(image,self.drop_ring,row["registered"])
                     small = cv2.resize(image,(320,240),interpolation=cv2.INTER_AREA)
                     label = f"{frame['fps']:.0f} fps"
                     if scene is not None:

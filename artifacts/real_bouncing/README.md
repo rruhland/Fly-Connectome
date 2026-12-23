@@ -21,6 +21,14 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 15](desk15/README.md) found that the six selected physical
+recordings suggest only 9–14 cm clearance from apparent ball size.
+Ready now shows a camera-relative drop ring and retains the orange
+track through short jumps to smaller background objects. Across 49
+simulations of low starts versus guided drops, upward first contacts
+increased from six to 22 and repeats with recovery from one to five.
+More balls went off the edge. Real release heights remain uncertain.
+
 [Desk 14](desk14/README.md) closes the simulation loop through rendered
 table exposures. Real desk backgrounds make a useful stress test.
 Searching locally for a washed-out ball and projecting recent descent

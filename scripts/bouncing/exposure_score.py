@@ -124,18 +124,22 @@ class Exposure(Snapshot):
 
 
 def evaluate(first,count,*,transfer=False,background=None,roles=None,trackers=None,profiles=None,
-             clocks=None,wrist_blur=False,numeric=False):
+             clocks=None,wrist_blur=False,numeric=False,detectors=None,placement=None):
     cv2.setNumThreads(1)
     roles = roles or dict(relative="pan")
     trackers = trackers or {}
     current = {}
 
     def cameras(k,weight):
-        if numeric:
-            return partial(Snapshot,budget=BUDGETS["native"])
         def create(body,rng):
-            current[k] = cam = Exposure(body,rng,background=background,wrist_blur=wrist_blur,
-                                        tracker=trackers.get(k,LightTrack))
+            if numeric:
+                cam = Snapshot(body,rng,budget=BUDGETS["native"])
+            else:
+                cam = Exposure(body,rng,background=background,wrist_blur=wrist_blur,
+                               tracker=trackers.get(k,LightTrack))
+            if placement is not None:
+                placement(cam,k)
+            current[k] = cam
             return cam
         return create
 
@@ -143,6 +147,8 @@ def evaluate(first,count,*,transfer=False,background=None,roles=None,trackers=No
         if not numeric and current[k].reference is not None:
             t.frames = DeskFrames(current[k].reference,t.start)
         t.frames.use_pause()
+        if detectors and k in detectors:
+            t.frames.track = detectors[k](t.frames.track.blade)
         if clocks and k in clocks:
             t.drop.clock = clocks[k]()
 
@@ -160,7 +166,7 @@ def evaluate(first,count,*,transfer=False,background=None,roles=None,trackers=No
                  camera_factories=cameras,stroke=configure,record=save,acquire=acquire)
 
 
-def negatives(first,count,background=None):
+def negatives(first,count,background=None,*,previous=LightTrack,candidate=Streak):
     """Compare release decisions on shared rendered no-drop sequences."""
     from .onset_controls import motion
     from .plate_score import BODIES
@@ -175,7 +181,7 @@ def negatives(first,count,background=None):
             if cam.reference is None:
                 continue
             totals["acquired"] += 1
-            trackers = dict(prior=LightTrack(),local=Streak())
+            trackers = dict(prior=previous(),local=candidate())
             views = {k:DeskFrames(cam.reference,0.) for k in trackers}
             for state in views.values():
                 state.use_pause()

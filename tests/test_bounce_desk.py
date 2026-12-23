@@ -125,9 +125,15 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             return self.stop
         def message(self,title,detail):
             events.append(title)
+            if title=="Playing":
+                assert self.drop_ring is None
+            if title=="Show ball":
+                assert not self.drop_ring[2]
             if title=="Returning":
                 self.drop = None
             if title=="Drop now":
+                assert self.drop_ring[2]
+                assert self.drop_ring[1][0]==390+40*len(files)
                 assert f.bus.values["Goal_Position"]==goals
                 if len(files)==2:
                     self.stop = True
@@ -162,6 +168,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     with ready.checkpoints(HOME) as store:
         ready.run(HOME,store)
     assert len(files)==2 and events.count("Returning")==3
+    assert feed.drop_ring is None
     assert not (tmp_path/"survey.json").exists()
     n = 0
     weight = 0.

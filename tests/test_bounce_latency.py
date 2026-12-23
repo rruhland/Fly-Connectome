@@ -72,6 +72,7 @@ def test_desk_poll_uses_capture_time_and_never_paints_source(monkeypatch,native)
     feed.closed = Event()
     feed.rows = [deque(),deque()]
     feed.previews = [None,None]
+    feed.drop_ring = (0,(342,110,20),False)
     feed.remote = not native
     feed.orange = feed.fast = feed.desk = True
     class Source:
@@ -85,6 +86,8 @@ def test_desk_poll_uses_capture_time_and_never_paints_source(monkeypatch,native)
     assert row["native"]==native and row["processed"]>=stamp==row["stamp"]
     assert row["ball"] is not None and row["blade"] is not None
     assert "ms" in feed.previews[0][2]
+    preview = cv2.imdecode(np.frombuffer(feed.previews[0][1],np.uint8),1)
+    assert preview[55,181,0]>180
     np.testing.assert_array_equal(image,held())
     frames = DeskFrames(np.array([342,380,75]),stamp-.1)
     assert len(list(frames.take(feed.read(),stamp)))==1
