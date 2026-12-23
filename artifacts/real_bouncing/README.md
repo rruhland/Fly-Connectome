@@ -21,6 +21,12 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 52](desk52/README.md) models a person aiming at the ring in
+both image dimensions. On 80 fresh draws with 13° camera roll,
+correcting both the ring and tracker increased simulated repeat
+returns from 22 to 33. Alignment alone raised false triggers in
+the hand challenge. Only a post-hold comparison runs in Ready.
+
 [Desk 51](desk51/README.md) tested predicting long camera gaps during
 idle readback. Repeat returns stayed at 34/96 with independent histories.
 Changing a rendered background also shifted the drop guide. A new replay

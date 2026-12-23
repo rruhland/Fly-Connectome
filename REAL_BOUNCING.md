@@ -539,6 +539,16 @@ means it had no cue by the end of the saved interval. The comparison
 is omitted without usable views or if replay disagrees with Ready.
 No video is saved. The comparison has no control over the arm.
 
+[Desk 52](artifacts/real_bouncing/desk52/README.md) adds an optional
+`direction` entry to that comparison. A stable, pre-drop outline
+estimates how much a vertical line would lean in the image if the
+paddle were level. Positive `slope` means toward the right as the
+line goes up. The `edge` and `guarded` entries give the first camera
+timestamps that would have triggered in this orientation, or null
+for no trigger in the replay window. The marks come from the actual
+attempt. The replay cannot tell where the ball would have landed
+if the operator had aimed elsewhere. Ready's ring and motion are unchanged.
+
 [Desk 47](artifacts/real_bouncing/desk47/README.md) checks for a
 more complete paddle rim when the largest red region fits poorly.
 This runs automatically in the table view. A second red object can

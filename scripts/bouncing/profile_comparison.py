@@ -4,6 +4,7 @@ from collections import deque
 import cv2
 import numpy as np
 
+from scripts.continual.bounce_aim import axes, inclination, reframe
 from scripts.continual.bounce_cadence import Boundary
 from scripts.continual.bounce_edge import Edge
 from scripts.continual.bounce_smear import Smear
@@ -11,9 +12,10 @@ from scripts.continual.bounce_smear import Smear
 
 class ProfileComparison:
     """Keep a short prefix around the last lock, never an entire waiting period."""
-    def __init__(self,blade,enabled):
+    def __init__(self,blade,enabled,*,references=()):
         self.blade = blade
         self.enabled = enabled
+        self.references = references
         self.recent = deque(maxlen=18)
         self.locked = ()
 
@@ -38,11 +40,47 @@ class ProfileComparison:
                 return None
             if released and self.locked[-1] is not self.recent[-1]:
                 return None
-            return compare(self.locked,self.blade,self.enabled,released)
+            result = compare(self.locked,self.blade,self.enabled,released)
+            if result is not None and self.references:
+                try:
+                    direction = aligned(self.locked,self.blade,self.enabled,self.references)
+                except (ValueError,TypeError,IndexError,cv2.error,np.linalg.LinAlgError):
+                    direction = None
+                if direction is not None:
+                    result["direction"] = direction
+            return result
         except (ValueError,TypeError,IndexError,cv2.error,np.linalg.LinAlgError):
             return None
         finally:
             self.clear()
+
+
+def aligned(window,blade,enabled,references):
+    """Replay the existing mark selection with a different image up direction."""
+    slope = inclination(blade,references)
+    if slope is None:
+        return None
+    matrix = axes(blade,slope)
+    timing = []
+    edge = Edge(blade,timing=timing,enabled=enabled)
+    guarded = Boundary(blade,timing,"guarded")
+    guarded.enabled = enabled
+    detectors = dict(edge=edge,guarded=guarded)
+    times = dict.fromkeys(detectors)
+    for (stamp,gray,transform),color,other,clock,center,(ball,wrist) in window:
+        timing.append(clock)
+        row = reframe(dict(transform=transform,blade=center,ball=ball),matrix)
+        for k,detector in detectors.items():
+            if detector.released:
+                continue
+            detector.frame = stamp,gray,row["transform"]
+            detector.color = color
+            if detector is guarded:
+                detector.wrist_color = other
+            detector.observe(stamp,row["ball"],wrist,row["blade"])
+            if detector.released:
+                times[k] = stamp
+    return dict(method="direction1",slope=round(slope,5),**times)
 
 
 def compare(window,blade,enabled,released):

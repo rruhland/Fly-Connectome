@@ -140,8 +140,15 @@ class Ready:
             trial.frames.use_pause()
             trial.frames.use_edge(enabled=self.pitch_weight==0.)
             if not comparison:
+                # Keep only pre-hold outline measurements for post-hold replay.
+                references = []
+                if isinstance(rig,Desk):
+                    for row in data["table"][-10:]:
+                        marks = row.get("registered",row)
+                        if marks.get("scene")==rig.scene:
+                            references.append(dict(blade=marks.get("blade"),shape=marks.get("shape")))
                 trial.frames.profile_comparison = ProfileComparison(
-                    trial.frames.track.blade,trial.frames.track.enabled)
+                    trial.frames.track.blade,trial.frames.track.enabled,references=references)
             trial.use_relay()
             trial.start_stroke()
             trial.pitch_weight = self.pitch_weight

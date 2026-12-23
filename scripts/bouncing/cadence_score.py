@@ -102,8 +102,11 @@ class Comparison(Ready):
         def record(t,w):
             capture(t,w)
             if t==0.:
-                self.scenes[k] = conditions(w,self.setups[k],cam,self.rigs[k])
+                self.scenes[k] = self.conditions(w,cam,k)
         cam.capture = record
+
+    def conditions(self,w,cam,k):
+        return conditions(w,self.setups[k],cam,self.rigs[k])
 
     def waiting(self,t,k):
         t.idle_interval = lambda now:delay("regular",now,t.frames.processing)
