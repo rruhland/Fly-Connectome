@@ -12,7 +12,8 @@ import cv2
 import numpy as np
 
 from scripts.continual.bounce_rig import Rig
-from scripts.continual.bounce_desk import red_face
+from scripts.continual.bounce_desk import red_face  # Legacy latency comparison.
+from scripts.continual.bounce_rim import rim_face
 from scripts.continual.bounce_guide import preview_ring
 from scripts.continual.bounce_mount import outline
 from scripts.continual.bounce_palette import aligned,match,spots
@@ -359,7 +360,7 @@ class Views:
                     face = vision.get("blade")
                     shape = vision.get("shape")
                     if self.desk and index==0:
-                        face,shape = red_face(image)
+                        face,shape = rim_face(image)
                     elif self.orange and index==0:
                         # With the paddle clipped, small red objects on the desk
                         # can otherwise drive a spurious camera rotation.

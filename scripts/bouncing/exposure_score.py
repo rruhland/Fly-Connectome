@@ -42,8 +42,10 @@ class Exposure(Snapshot):
     All projections, shutter history and scoring live on the evaluator side.
     The fake bus player receives only the measured marks and their timestamps.
     """
-    def __init__(self,body,rng,*,tracker=LightTrack,background=None,budget=None,wrist_blur=False):
+    def __init__(self,body,rng,*,tracker=LightTrack,background=None,budget=None,wrist_blur=False,
+                 face=red_face):
         super().__init__(body,rng,budget=budget or BUDGETS["native"])
+        self.face = face
         self.tracker = tracker()
         self.background = scene(rng) if background is None else background
         self.shutter = rng.uniform(.65,.99)/body.fps
@@ -61,7 +63,7 @@ class Exposure(Snapshot):
         refs = []
         for i in range(3):
             image = self.render(self.origin,[],self.light,i)
-            blade,shape = red_face(image)
+            blade,shape = self.face(image)
             refs.append(dict(blade=blade,shape=shape))
         try:
             self.reference = blade_reference(refs)
@@ -106,7 +108,7 @@ class Exposure(Snapshot):
             points = np.empty((0,2))
         light = self.light*(self.change if t>=RELEASE else 1.)
         frame = self.render(row["blade"],points,light,round(t/DT))
-        row["blade"],_ = red_face(frame)
+        row["blade"],_ = self.face(frame)
         mark = row["ball"] = self.tracker.locate(row["stamp"],frame)
         if not len(points):
             return
@@ -125,7 +127,7 @@ class Exposure(Snapshot):
 
 def evaluate(first,count,*,transfer=False,background=None,roles=None,trackers=None,profiles=None,
              clocks=None,wrist_blur=False,numeric=False,detectors=None,placement=None,
-             adjust=None,outcome=None,initial=None,waiting=None):
+             adjust=None,outcome=None,initial=None,waiting=None,faces=None):
     cv2.setNumThreads(1)
     roles = roles or dict(relative="pan")
     trackers = trackers or {}
@@ -137,6 +139,7 @@ def evaluate(first,count,*,transfer=False,background=None,roles=None,trackers=No
                 cam = Snapshot(body,rng,budget=BUDGETS["native"])
             else:
                 cam = Exposure(body,rng,background=background,wrist_blur=wrist_blur,
+                               face=(faces or {}).get(k,red_face),
                                tracker=trackers.get(k,LightTrack))
             if placement is not None:
                 placement(cam,k)

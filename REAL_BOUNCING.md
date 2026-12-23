@@ -2,6 +2,12 @@
 
 ## Current experiment
 
+Ready now uses the visible paddle rim to separate the blade from
+touching red clutter. No new setup is needed. **Once the ring is green,
+let go from a stationary hold.** Lowering the ball while holding it
+can start a stroke. [Desk 32](artifacts/real_bouncing/desk32/README.md)
+reports the camera, timing and hand-motion tests.
+
 After a drop, **Lift proposals changed** shows how often the online
 inverse selected a different shoulder, elbow or wrist flex increment
 from the table inverse at the same state. For example, **3/15 (first
@@ -119,8 +125,8 @@ applies to fresh comparisons, which restart the motor model each drop.
    near the dashed blue ring in the table preview. Keep the ball visible
    in both cameras. If the ring moves lower during **Show ball**,
    bring the ball to the new position and hold still. Once the ring
-   is green, avoid lowering the ball by hand. Slow hand movement has
-   occasionally looked like a release in simulation.
+   is green, avoid lowering the ball by hand. The cameras can confuse
+   a downward hand movement with a drop, especially a quick one.
    If the ring is missing, about 20 cm above center is
    a starting point. The ring turns green when the controller recognizes
    a steady hold. It is only a suggestion. Allow about 0.3 seconds

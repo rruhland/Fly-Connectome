@@ -154,6 +154,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                 self.drop = None
                 self.moved = None
             if title=="Drop now":
+                assert "Lowering the ball" in detail
                 assert self.drop_ring[2]
                 if too_low:
                     assert self.moved is not None and self.now>self.moved+.25

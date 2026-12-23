@@ -21,6 +21,12 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 32](desk32/README.md) fits visible paddle arcs when nearby
+red objects distort the full outline. On 96 rendered drops with
+recorded camera timing, estimates within five pixels increased from
+52 to 84 and repeats with recovery from 30 to 36. Frozen scored 37.
+Quick hand-lowering still often looks like a release.
+
 [Desk 31](desk31/README.md) shows how often the online inverse
 changes a lift proposal in Ready. Delaying feedback credit by two
 samples improved reconstruction of larger commands in simulation.

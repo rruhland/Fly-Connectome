@@ -196,7 +196,8 @@ class Ready:
                             if ring is not None:
                                 self.feed.drop_ring = (rig.scene,ring,locked)
                             if locked:
-                                self.notify("Drop now",f"Attempt {self.number+1}   ·   Release over center\n{note}")
+                                self.notify("Drop now",f"Attempt {self.number+1}   ·   Let go from still over center\n"
+                                            f"Lowering the ball can trigger a stroke.  {note}")
                             else:
                                 hint = ("Hold still near the dashed ring. Wait for Drop now."
                                         if ring is not None else "Hold the ball over center in both views.")
