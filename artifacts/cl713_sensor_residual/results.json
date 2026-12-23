@@ -1,0 +1,511 @@
+{
+  "summary": {
+    "local": {
+      "early": 0.11727201751999147,
+      "before": 0.03372763313662247,
+      "later": 0.12061468855851487,
+      "wrist": 0.18345868963759387,
+      "before_attempts": 0,
+      "large_attempts": 4,
+      "observed_attempts": 3,
+      "expected_before_attempts": 0
+    },
+    "constant": {
+      "early": 0.1651399017993427,
+      "before": 0.29477832212703026,
+      "later": 0.12350937211128818,
+      "wrist": 0.1801413531372209,
+      "before_attempts": 0,
+      "large_attempts": 0,
+      "observed_attempts": 3,
+      "expected_before_attempts": 0
+    },
+    "reverse": {
+      "early": 0.19577524870729143,
+      "before": 0.5209404784152019,
+      "later": 0.11787993125617267,
+      "wrist": 0.29158867929721943,
+      "before_attempts": 4,
+      "large_attempts": 0,
+      "observed_attempts": 3,
+      "expected_before_attempts": 0
+    },
+    "raw": {
+      "early": 0.37093633068088117,
+      "before": 0.05171200459170214,
+      "later": 0.22251195735912813,
+      "wrist": 0.22976884226884225,
+      "before_attempts": 0,
+      "large_attempts": 0,
+      "observed_attempts": 3,
+      "expected_before_attempts": 0
+    }
+  },
+  "tests": {
+    "early_constant": {
+      "without_best": 0.06050133642500455,
+      "gains": 3,
+      "losses": 1,
+      "passed": true
+    },
+    "early_reverse": {
+      "without_best": 0.16724694600471857,
+      "gains": 3,
+      "losses": 1,
+      "passed": true
+    },
+    "early_raw": {
+      "without_best": 0.6164653034301182,
+      "gains": 4,
+      "losses": 0,
+      "passed": true
+    },
+    "wrist_constant": {
+      "without_best": -0.06576623568949712,
+      "gains": 1,
+      "losses": 3,
+      "passed": false
+    },
+    "wrist_reverse": {
+      "without_best": 0.23377211557863156,
+      "gains": 4,
+      "losses": 0,
+      "passed": true
+    },
+    "wrist_raw": {
+      "without_best": -0.022327654069097258,
+      "gains": 3,
+      "losses": 1,
+      "passed": false
+    }
+  },
+  "radius_pass": true,
+  "wrist_pass": false,
+  "rows": {
+    "local": [
+      {
+        "mae": {
+          "early": 0.08709547475925547,
+          "later": 0.06403139105710183,
+          "before": 0.0361207286207908
+        },
+        "wrist": 0.0796889113920849,
+        "count": {
+          "early": 5,
+          "later": 13,
+          "before": 2,
+          "wrist": 20
+        },
+        "missing": 0,
+        "before": 0,
+        "large": 1,
+        "observed": 1,
+        "expected_before": 0,
+        "early_predictions": [
+          1.1038314260929443,
+          1.485736689317032,
+          1.453772394432641,
+          1.1754380618930096,
+          1.29878256689784
+        ]
+      },
+      {
+        "mae": {
+          "early": 0.16036237563427003,
+          "later": 0.14909261305143076,
+          "before": 0.04572395184566417
+        },
+        "wrist": 0.24697718995136372,
+        "count": {
+          "early": 5,
+          "later": 22,
+          "before": 3,
+          "wrist": 33
+        },
+        "missing": 3,
+        "before": 0,
+        "large": 1,
+        "observed": 0,
+        "expected_before": 0,
+        "early_predictions": [
+          1.2701872177497857,
+          1.5206082481711136,
+          1.388176643338504,
+          1.1335018213292516,
+          1.2614379475826951
+        ]
+      },
+      {
+        "mae": {
+          "early": 0.1151497848325727,
+          "later": 0.16259174893880918,
+          "before": 0.029204655772739452
+        },
+        "wrist": 0.2185769149472845,
+        "count": {
+          "early": 5,
+          "later": 10,
+          "before": 3,
+          "wrist": 27
+        },
+        "missing": 9,
+        "before": 0,
+        "large": 1,
+        "observed": 1,
+        "expected_before": 0,
+        "early_predictions": [
+          1.3116823204379666,
+          1.4647015649344517,
+          1.3675525353861726,
+          1.0981244013700882,
+          1.2684548945843905
+        ]
+      },
+      {
+        "mae": {
+          "early": 0.10648043485386771,
+          "later": 0.10674300118671773,
+          "before": 0.02386119630729548
+        },
+        "wrist": 0.1885917422596424,
+        "count": {
+          "early": 5,
+          "later": 18,
+          "before": 3,
+          "wrist": 26
+        },
+        "missing": 0,
+        "before": 0,
+        "large": 1,
+        "observed": 1,
+        "expected_before": 0,
+        "early_predictions": [
+          1.1166371264860404,
+          1.2679249901804817,
+          1.4867749139132964,
+          1.5138977445542126,
+          1.1603371117562673
+        ]
+      }
+    ],
+    "constant": [
+      {
+        "mae": {
+          "early": 0.14923068231900571,
+          "later": 0.11930304583535019,
+          "before": 0.2851737862891479
+        },
+        "wrist": 0.07578512396694213,
+        "count": {
+          "early": 5,
+          "later": 13,
+          "before": 2,
+          "wrist": 20
+        },
+        "missing": 0,
+        "before": 0,
+        "large": 0,
+        "observed": 1,
+        "expected_before": 0,
+        "early_predictions": [
+          1.2249517586983956,
+          1.1413063963510681,
+          1.1553328015072548,
+          1.2310954846105235,
+          1.2200636646345204
+        ]
+      },
+      {
+        "mae": {
+          "early": 0.10006143622046673,
+          "later": 0.20224543716295224,
+          "before": 0.3344161109736015
+        },
+        "wrist": 0.29947407963936895,
+        "count": {
+          "early": 5,
+          "later": 22,
+          "before": 3,
+          "wrist": 33
+        },
+        "missing": 3,
+        "before": 0,
+        "large": 0,
+        "observed": 0,
+        "expected_before": 0,
+        "early_predictions": [
+          1.200688503803023,
+          1.1531283797602763,
+          1.2157359587497445,
+          1.24444322591962,
+          1.2349397898897114
+        ]
+      },
+      {
+        "mae": {
+          "early": 0.24611998552497308,
+          "later": 0.05301140178671706,
+          "before": 0.2309447237531428
+        },
+        "wrist": 0.18931129476584022,
+        "count": {
+          "early": 5,
+          "later": 10,
+          "before": 3,
+          "wrist": 27
+        },
+        "missing": 9,
+        "before": 0,
+        "large": 0,
+        "observed": 1,
+        "expected_before": 0,
+        "early_predictions": [
+          1.1525288142238892,
+          1.065779459063463,
+          1.199571243161356,
+          1.2151000284417521,
+          1.2149205274846742
+        ]
+      },
+      {
+        "mae": {
+          "early": 0.1651475031329253,
+          "later": 0.11947760366013327,
+          "before": 0.3285786674922288
+        },
+        "wrist": 0.15599491417673234,
+        "count": {
+          "early": 5,
+          "later": 18,
+          "before": 3,
+          "wrist": 26
+        },
+        "missing": 0,
+        "before": 0,
+        "large": 0,
+        "observed": 1,
+        "expected_before": 0,
+        "early_predictions": [
+          1.250413305227642,
+          1.2087665941637211,
+          1.1276662152088865,
+          1.156147509077676,
+          1.235271340559826
+        ]
+      }
+    ],
+    "reverse": [
+      {
+        "mae": {
+          "early": 0.17640153338327264,
+          "later": 0.07571183658162149,
+          "before": 0.5137592110544509
+        },
+        "wrist": 0.21690726423817028,
+        "count": {
+          "early": 5,
+          "later": 13,
+          "before": 2,
+          "wrist": 20
+        },
+        "missing": 0,
+        "before": 1,
+        "large": 0,
+        "observed": 1,
+        "expected_before": 0,
+        "early_predictions": [
+          1.358399192219009,
+          1.2278261798930512,
+          1.1388099466962,
+          1.2280448931028658,
+          1.1507105056105287
+        ]
+      },
+      {
+        "mae": {
+          "early": 0.09885118225422063,
+          "later": 0.18841291349530795,
+          "before": 0.5609951536848113
+        },
+        "wrist": 0.4457250330112343,
+        "count": {
+          "early": 5,
+          "later": 22,
+          "before": 3,
+          "wrist": 33
+        },
+        "missing": 3,
+        "before": 1,
+        "large": 0,
+        "observed": 0,
+        "expected_before": 0,
+        "early_predictions": [
+          1.3092394744224334,
+          1.230664864934761,
+          1.1634961473000305,
+          1.1814146246854544,
+          1.1501330945284851
+        ]
+      },
+      {
+        "mae": {
+          "early": 0.26191576357705404,
+          "later": 0.11131747544782691,
+          "before": 0.4415878938832373
+        },
+        "wrist": 0.2676834189082318,
+        "count": {
+          "early": 5,
+          "later": 10,
+          "before": 3,
+          "wrist": 27
+        },
+        "missing": 9,
+        "before": 1,
+        "large": 0,
+        "observed": 1,
+        "expected_before": 0,
+        "early_predictions": [
+          1.2530009826255366,
+          1.0911157398354965,
+          1.1543988718579095,
+          1.145341135083185,
+          1.1250644527126021
+        ]
+      },
+      {
+        "mae": {
+          "early": 0.2459325156146185,
+          "later": 0.09607749949993433,
+          "before": 0.5674196550383079
+        },
+        "wrist": 0.23603900103124134,
+        "count": {
+          "early": 5,
+          "later": 18,
+          "before": 3,
+          "wrist": 26
+        },
+        "missing": 0,
+        "before": 1,
+        "large": 0,
+        "observed": 1,
+        "expected_before": 0,
+        "early_predictions": [
+          1.420773724697801,
+          1.3199543439316623,
+          1.210060815600503,
+          1.147825723276921,
+          1.0370789516789467
+        ]
+      }
+    ],
+    "raw": [
+      {
+        "mae": {
+          "early": 0.4007367913703785,
+          "later": 0.17769420026556565,
+          "before": 0.03249209610879933
+        },
+        "wrist": 0.05,
+        "count": {
+          "early": 5,
+          "later": 13,
+          "before": 2,
+          "wrist": 20
+        },
+        "missing": 0,
+        "before": 0,
+        "large": 0,
+        "observed": 1,
+        "expected_before": 0,
+        "early_predictions": [
+          0.9450788583733719,
+          0.8805445099844708,
+          0.8913662087803295,
+          0.9498188862397446,
+          0.9413075797701904
+        ]
+      },
+      {
+        "mae": {
+          "early": 0.22104097432432795,
+          "later": 0.2102051936688582,
+          "before": 0.053974313904956515
+        },
+        "wrist": 0.45454545454545453,
+        "count": {
+          "early": 5,
+          "later": 22,
+          "before": 3,
+          "wrist": 33
+        },
+        "missing": 3,
+        "before": 0,
+        "large": 0,
+        "observed": 0,
+        "expected_before": 0,
+        "early_predictions": [
+          0.9263591911912892,
+          0.8896654459762321,
+          0.9379686537203141,
+          0.9601169800452249,
+          0.9527848574452998
+        ]
+      },
+      {
+        "mae": {
+          "early": 0.5133417340460136,
+          "later": 0.30116472644769254,
+          "before": 0.08757634965061738
+        },
+        "wrist": 0.2222222222222222,
+        "count": {
+          "early": 5,
+          "later": 10,
+          "before": 3,
+          "wrist": 27
+        },
+        "missing": 9,
+        "before": 0,
+        "large": 0,
+        "observed": 1,
+        "expected_before": 0,
+        "early_predictions": [
+          0.8892028671778223,
+          0.8222737159214846,
+          0.9254971985419997,
+          0.9374780186522678,
+          0.9373395294763573
+        ]
+      },
+      {
+        "mae": {
+          "early": 0.34862582298280487,
+          "later": 0.20098370905439614,
+          "before": 0.032805258702435336
+        },
+        "wrist": 0.19230769230769232,
+        "count": {
+          "early": 5,
+          "later": 18,
+          "before": 3,
+          "wrist": 26
+        },
+        "missing": 0,
+        "before": 0,
+        "large": 0,
+        "observed": 1,
+        "expected_before": 0,
+        "early_predictions": [
+          0.9647230355055797,
+          0.9325916263559504,
+          0.8700207920255231,
+          0.8919947746769815,
+          0.9530406565219408
+        ]
+      }
+    ]
+  },
+  "training": 110
+}

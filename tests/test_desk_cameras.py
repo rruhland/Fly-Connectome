@@ -53,3 +53,15 @@ def test_sensor_rotation_and_detector():
         with pytest.raises(ValueError):
             stream.read(.03, lambda _: frame)
         assert stream.read(.25, lambda _: replace(frame, ball=None))['ball'] is None
+
+
+def test_missing_features_never_fabricate_a_mark():
+    from scripts.continual.sensor_residual import History, SensorError
+    h = History()
+    model = SensorError(np.zeros((5, 5)), np.ones((5, 2)))
+    assert model.predict('local', h.observe(.1, None, None), None, False) == (None, 0.)
+    x = h.observe(.2, 4., 1.)
+    assert x[0] == 0.
+    assert model.predict('local', x, 1., False)[1] == 0.
+    with pytest.raises(ValueError):
+        h.observe(.19, 3., .8)
