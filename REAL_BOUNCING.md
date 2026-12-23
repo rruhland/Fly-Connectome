@@ -2,6 +2,31 @@
 
 ## Current experiment
 
+For an attended test, launch `.\Bounce.cmd --strong-wrist` from PowerShell
+and check for **STRONG WRIST** in the header. Use ordinary **Ready** with
+both options unchecked. On a detected drop the [Desk 55](artifacts/real_bouncing/desk55/README.md)
+maximum profile can request up to 1.75° of wrist lift on the first
+command when the wrist lifts in that direction and early response is
+unknown or sluggish. It discounts the extra issued lift on the next
+upward request at step two. Speed, output cap and release detection
+stay unchanged. A false trigger can move the paddle farther.
+The drop log records `strong_wrist` and `summary.opening_wrist_extra_deg`
+(extra requested before travel limits and rounding). Check **Measured span**
+and **Lift at predicted arrival** for the actual response. Reopen normally
+for the original stroke.
+
+To compare speed limits, use `.\Bounce.cmd --strong-wrist --fast-stroke`.
+The header should show **70°/s**. This doubles the requested speed for
+the up-and-back **Lift test** and live strokes. The automatic Ready
+return still uses 35°/s. Acceleration stays at 100 raw, the maximum
+accepted by the local LeLab encoder. The output limit remains 150 raw.
+At 30 commands per second a 1.75° step repeated in the same direction
+advances the target by about 52.5°/s. Increasing the servo speed alone
+does not make the target move faster or make release detection earlier.
+For a comparison without camera timing, use **Test hold**, clear the
+support and hands, then press **Lift test**. Compare the files under
+`runs/ready/lifts` at the same pose.
+
 [Desk 57](artifacts/real_bouncing/desk57/README.md) adds a check for
 fingers moving down with the ball in dim light. If the green ring
 clears, hold still and wait for a new **Drop now**. Let go without

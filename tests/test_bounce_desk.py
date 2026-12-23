@@ -88,7 +88,7 @@ def test_blurred_fall_and_held_control(case):
     (False,False,"rebound",False),(False,False,"leverage",False),
     (False,False,"follow",False),(False,False,"unload",False),
     (False,False,"previous",False),(False,False,"sluggish",False),(False,False,"reuse",False),
-    (False,False,"edge",False)])
+    (False,False,"edge",False),(False,False,"strong",False)])
 def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode,delay,native):
     from scripts.continual.bounce_pitch import strength
     from scripts.bouncing.desk_score import HOME, CL694, build, fake
@@ -130,7 +130,8 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     carrying = delay==.30
     rebound = delay=="rebound" or previous_split or previous_unload or previous_rebound
     following = delay=="follow"
-    if rebound or following or sluggish or edge:
+    strong = delay=="strong"
+    if rebound or following or sluggish or edge or strong:
         delay = .20
     if carrying or following:
         texture = np.random.default_rng(101).integers(0,255,(480,640),dtype=np.uint8)
@@ -276,7 +277,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     def record(trial,reason,*,demo,root):
         files.append(save(trial,reason,demo=True,root=root))
     ready = Ready(model,f,c,s,rig,feed,feed,Event(),feed.message,root=tmp_path,
-                  clock=lambda:feed.now,recorder=record)
+                  clock=lambda:feed.now,recorder=record,strong_wrist=strong,fast_stroke=strong)
     refreshed = set()
     snapshot = ready.snapshot
     def observed(trial,sampled):
@@ -300,6 +301,11 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     weight = 0.
     for i,path in enumerate(files):
         data = json.loads(path.read_bytes())
+        assert (data.get("strong_wrist")=="maximum1")==strong
+        if strong and not i:
+            assert data["summary"]["opening_wrist_extra_deg"]>0
+            with pytest.raises(ValueError,match="Invalid strong wrist"):
+                replay_record(model,dict(data,strong_wrist="unknown"))
         assert data["table_outlines"]
         from scripts.continual.bounce_chord import report
         assert data["summary"]["optical_response"]==report(data)
@@ -322,7 +328,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             altered["onset"]["edge1"][0]["width"] = 0.
             with pytest.raises(ValueError,match="Optical reconstruction mismatch"):
                 replay_record(model,altered)
-        assert data["drive"]["requested_speed_raw"]==398
+        assert data["drive"]["requested_speed_raw"]==(796 if strong else 398)
         assert all(("output_caps_raw" in r)==r["wrote"] for r in data["exchanges"])
         if following:
             from scripts.continual.bounce_detach import separate
@@ -476,7 +482,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             bad["pitch_allocation"] = "unrecognized"
             with pytest.raises(ValueError,match="Invalid pitch allocation"):
                 replay_record(model,bad)
-            if data["summary"].get("unload_ms") is None and data["pitch"]["weight"]==0.:
+            if not strong and data["summary"].get("unload_ms") is None and data["pitch"]["weight"]==0.:
                 old = json.loads(path.read_bytes())
                 del old["pitch_allocation"]
                 old["summary"].pop("pitch_shares")

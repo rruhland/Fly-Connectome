@@ -183,6 +183,10 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
                     if isinstance(split,Recent):
                         record["pitch_allocation"] = "ascent1"
                         stats["ascent_ms"] = [ms for ms in split.supplemental() if ms in completed]
+    if trial.opening is not None:
+        record["strong_wrist"] = "maximum1"
+        extra = trial.opening.extra
+        stats["opening_wrist_extra_deg"] = float(np.degrees(extra[2])) if extra is not None else 0.
     if getattr(trial,"guide_change",None) is not None:
         stats["guide_change"] = trial.guide_change
     if trial.desk and trial.frames.palette is not None and trial.frames.palette.pair:
@@ -309,6 +313,8 @@ class Replay(Attempt):
         if "pitch_allocation" in data and (data["pitch_allocation"] not in profiles or
                                            "response_window" not in data):
             raise ValueError("Invalid pitch allocation")
+        if "strong_wrist" in data and (not ascent or data["strong_wrist"]!="maximum1"):
+            raise ValueError("Invalid strong wrist profile")
         if "response_window" in data:
             window = data["response_window"]
             if (not isinstance(window,dict) or window.get("profile")!="peak1"
@@ -414,6 +420,8 @@ class Replay(Attempt):
                 self.use_unload(rebound=data["pitch_allocation"]!="unload1",
                                 reuse=data["pitch_allocation"] in ("reuse1","ascent1"),
                                 ascent=data["pitch_allocation"]=="ascent1")
+                if "strong_wrist" in data:
+                    self.use_strong_wrist()
             elif "pitch_allocation" in data:
                 from scripts.continual.bounce_leverage import Allocation
                 self.pitch_projection = Allocation(self.window,self.follow)

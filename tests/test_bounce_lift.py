@@ -12,8 +12,9 @@ from scripts.bouncing.sandbox_demo import SANDBOX, fake
 from scripts.experimental.tt1065_rotary_transfer import Arm
 
 
+@pytest.mark.parametrize("fast_stroke",[False,True])
 @pytest.mark.parametrize("cancel,tight",[(None,False),(START+4,False),(None,True)])
-def test_lift_and_hold(tmp_path,cancel,tight):
+def test_lift_and_hold(tmp_path,cancel,tight,fast_stroke):
     if not (SANDBOX/"tests/bridge_fake.py").is_file():
         pytest.skip("Requires the sibling Sandbox fixture")
     f,c,s = fake()
@@ -34,12 +35,15 @@ def test_lift_and_hold(tmp_path,cancel,tight):
             mark = dict(mode="auto",fast=True,stamp=self.now,blade=[400,360])
             return dict(table=[mark],arm=[mark])
     feed = Feed()
-    ctl = Ready(None,f,c,s,None,feed,feed,Event(),None,clock=lambda:feed.now)
+    ctl = Ready(None,f,c,s,None,feed,feed,Event(),None,clock=lambda:feed.now,fast_stroke=fast_stroke)
+    assert ctl.session(returning=True).settings.speed_degrees==35
     report = run_lift(ctl,Arm(),root=tmp_path)
     assert json.loads(next(tmp_path.glob("*.json")).read_bytes())==report
     assert report["complete"]==(cancel is None)
     assert report["drive"]["joints"]==list(JOINTS)
-    assert report["drive"]["requested_speed_raw"]==398
+    assert report["drive"]["requested_speed_raw"]==(796 if fast_stroke else 398)
+    assert report["speed_deg_s"]==(70 if fast_stroke else 35)
+    assert report["acceleration_raw"]==100
     assert report["drive"]["requested_caps_raw"]==[150]*6
     assert all(row["output_caps_raw"]==report["caps"] for row in report["exchanges"])
     assert report["motion"]["pitch_cap_range_raw"]==[150,150]

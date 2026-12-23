@@ -98,7 +98,9 @@ def motion_text(report):
 
 class Operator:
     """Exactly one motor thread, with no queued starts or reconnect attempts."""
-    def __init__(self,root=Path("runs/ready")):
+    def __init__(self,root=Path("runs/ready"),*,strong_wrist=False,fast_stroke=False):
+        self.strong_wrist = strong_wrist
+        self.fast_stroke = fast_stroke
         self.root = root
         self.jobs,self.events = Queue(),Queue()
         self.stop,self.reset,self.closing = Event(),Event(),Event()
@@ -197,7 +199,7 @@ class Operator:
             from .lift import test_lift
             self.notify("Lift test","One small lift and return. Esc requests hold.")
             controller = Ready(self.model,self.follower,self.cart,self.settings,None,self.feed,
-                               self.stop,self.reset,self.notify)
+                               self.stop,self.reset,self.notify,fast_stroke=self.fast_stroke)
             result = test_lift(controller,arm,root=self.root/"lifts")
             title,details = motion_text(result["motion"])
             self.events.put(("result",title,None))
@@ -232,7 +234,8 @@ class Operator:
             raise ValueError("Match the saved exposure or repeat Setup")
         controller = Ready(self.model,self.follower,self.cart,self.settings,rig,self.feed,
                            self.stop,self.reset,self.notify,root=self.root,recorder=self.record,
-                           role=role,committed=self.committed)
+                           role=role,committed=self.committed,strong_wrist=self.strong_wrist,
+                           fast_stroke=self.fast_stroke)
         with controller.checkpoints(q) as store:
             self.impact = store.path.with_name("impact.json")
             self.history()
@@ -312,7 +315,9 @@ class Window:
         def line(widget,n):
             widget.grid(row=n,column=0,columnspan=2,sticky="ew")
             return widget
-        line(label("SO-101     /     CL694                                                 LOCAL  •  ONLINE LEARNING",10,MUTED),0)
+        mode = "STRONG WRIST  ·  1.75° MAX" if owner.strong_wrist else "LOCAL"
+        mode += "  ·  70°/s" if owner.fast_stroke else "  ·  35°/s"
+        line(label(f"SO-101     /     CL694                     {mode}  •  ONLINE LEARNING",10,MUTED),0)
         self.title = line(label("Loading table memory…",23,MINT),1)
         self.detail = line(label("Camera preview only",11,INK,height=2,wraplength=640,width=65),2)
         self.images,self.captions = [],[]
@@ -448,9 +453,16 @@ class Window:
 
 
 def main():
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--strong-wrist",action="store_true",
+                        help="Try the earlier wrist lift on eligible unsurveyed Ready drops")
+    parser.add_argument("--fast-stroke",action="store_true",
+                        help="Request 70 degrees/s for Lift test and drops, 35 for Ready returns")
+    args = parser.parse_args()
     cv2.setNumThreads(1)
     root = tk.Tk()
-    Window(root,Operator())
+    Window(root,Operator(strong_wrist=args.strong_wrist,fast_stroke=args.fast_stroke))
     root.mainloop()
 
 

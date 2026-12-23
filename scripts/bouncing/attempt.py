@@ -48,6 +48,7 @@ class Attempt:
         self.desk = False
         self.pitch_weight = None
         self.pitch_projection = None
+        self.opening = None
         self.contrast = None
         self.stroke_origin = False
         self.start_advance = None
@@ -164,6 +165,14 @@ class Attempt:
             self.pitch_projection = projection(*args)
         else:
             self.pitch_projection = Early(*args,fixed=True)
+
+    def use_strong_wrist(self):
+        """Front-load wrist lift on a new desk attempt, within the normal step cap."""
+        from scripts.continual.bounce_advance import Advance
+        from scripts.continual.bounce_ascent import Recent
+        if type(self.pitch_projection) is not Recent or self.drop.reads or self.opening is not None:
+            raise ValueError("Strong wrist requires a new ascent controller")
+        self.opening = Advance(self.pitch_projection,self.window,mode="maximum")
 
     def reconstruct(self,t,blade,pair):
         if self.desk:
@@ -373,7 +382,7 @@ class Attempt:
             action = np.clip(action*[1.,2.5,2.5,2.5,1.],-cap,cap)
             if self.desk and self.pitch_weight is not None and self.drop.role in PAN_ROLES:
                 from scripts.continual.bounce_pitch import project
-                projection = self.pitch_projection or project
+                projection = self.opening or self.pitch_projection or project
                 action = projection(action,reference-self.home,self.stride,self.pitch_weight)
                 action = np.clip(action,-cap,cap)
                 if self.lift_range is not None:

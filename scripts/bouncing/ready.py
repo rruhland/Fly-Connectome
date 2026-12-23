@@ -1,4 +1,5 @@
 """Repeating, attended PAN practice on one explicitly armed Sandbox follower."""
+from dataclasses import replace
 from pathlib import Path
 import time
 
@@ -45,10 +46,12 @@ class Ready:
     """One Ready press. Returning, waiting and playing all share the same owner."""
     def __init__(self,model,follower,cart,settings,rig,feed,stop,reset,notify,*,
                  root=Path("runs/ready"),clock=time.perf_counter,recorder=save,role="pan",
-                 committed=None):
+                 committed=None,strong_wrist=False,fast_stroke=False):
         if role not in ("pan","sweep"):
             raise ValueError("Unknown Ready tracker")
         self.role,self.committed = role,committed
+        self.strong_wrist = strong_wrist
+        self.fast_stroke = fast_stroke
         self.model,self.follower,self.cart,self.settings = model,follower,cart,settings
         self.rig,self.feed,self.stop,self.reset,self.notify = rig,feed,stop,reset,notify
         self.root,self.clock,self.recorder = root,clock,recorder
@@ -56,8 +59,12 @@ class Ready:
         self.pitch_weight = 0.
         self.response_prior = None
 
-    def session(self):
-        return Session(self.follower,self.cart,self.settings,clock=self.clock)
+    def session(self,*,returning=False):
+        settings = self.settings
+        if self.fast_stroke and not returning:
+            settings = replace(settings,speed_degrees=70)
+            settings.validate()
+        return Session(self.follower,self.cart,settings,clock=self.clock)
 
     def windows(self,trial=None):
         due = self.clock()
@@ -92,7 +99,7 @@ class Ready:
 
     def return_home(self):
         self.notify("Returning","Wait for the level pose")
-        session = self.session()
+        session = self.session(returning=True)
         back = Return(self.home)
         for _,deadline in self.windows():
             row = session.cycle(back,back.choose,deadline=deadline)
@@ -160,6 +167,8 @@ class Ready:
                 trial.compare_lift()
                 trial.use_window(None if comparison else self.response_prior)
                 trial.use_unload(rebound=True,reuse=True,ascent=True)
+                if self.strong_wrist:
+                    trial.use_strong_wrist()
                 note = lift_note(trial.home,trial.limits)
         learner = trial.drop.learner
         refresh = trial.desk and trial.frames.latest_wrist
