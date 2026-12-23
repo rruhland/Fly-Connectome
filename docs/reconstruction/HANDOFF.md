@@ -1,6 +1,10 @@
 # M1B research handoff
 
-## Current checkpoint · December 23 · CL695
+## Current checkpoint · December 23 · CL696
+
+[CL696](../../artifacts/cl696_desk_response/README.md) refit a delayed actuator curve on 10 public Reactive 7 traces. It passed the screen on eight R8 activations, predicting 108/117 post-reversal directions, but predicted just 0.083° of a 0.88° wrist difference two reads after the only matching R8 pair split. Keep the timing baseline. Do not rank policies with it. Next compare forecasting with current encoder innovations against frozen and simple controls. The native simulator is still offline. Verify the Node wrappers and resume CL694 work as below.
+
+## Previous checkpoint · December 23 · CL695
 
 **Primary direction.** [Plug in, choose Ready and drop](PLUG_AND_PLAY.md) is the new active research objective. Develop on table-tennis. Use [real-bouncing at aa3cc1be](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) for read-only hardware evidence. Its embedded branch instruction is superseded. Preserve CL694, R8, private setup files and the live launcher. Work offline without connecting to hardware.
 

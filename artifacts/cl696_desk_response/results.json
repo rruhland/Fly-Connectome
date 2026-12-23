@@ -1,0 +1,2208 @@
+{
+  "axes": [
+    "shoulder",
+    "elbow",
+    "wrist"
+  ],
+  "summary": {
+    "curve": {
+      "degrees": {
+        "opening": {
+          "byAxis": [
+            0.146963,
+            0.161728,
+            0.145259
+          ],
+          "mean": 0.151317
+        },
+        "middle": {
+          "byAxis": [
+            0.261595,
+            0.194551,
+            0.305598
+          ],
+          "mean": 0.253915
+        },
+        "late": {
+          "byAxis": [
+            0.264032,
+            0.127092,
+            0.185861
+          ],
+          "mean": 0.192329
+        },
+        "overall": {
+          "byAxis": [
+            0.243459,
+            0.160642,
+            0.225168
+          ],
+          "mean": 0.209756
+        }
+      },
+      "direction": {
+        "all": {
+          "correct": 191,
+          "count": 203,
+          "rate": 0.940887,
+          "trials": 8
+        },
+        "reversed": {
+          "correct": 108,
+          "count": 117,
+          "rate": 0.923077,
+          "trials": 7
+        }
+      },
+      "dynamics": [
+        {
+          "peakMAE": 0.266312,
+          "both": 7,
+          "missed": 0,
+          "spurious": 1,
+          "onsetMAEms": 52.024286
+        },
+        {
+          "peakMAE": 0.086492,
+          "both": 8,
+          "missed": 0,
+          "spurious": 0,
+          "onsetMAEms": 0
+        },
+        {
+          "peakMAE": 0.263141,
+          "both": 8,
+          "missed": 0,
+          "spurious": 0,
+          "onsetMAEms": 20.765
+        }
+      ]
+    },
+    "target": {
+      "degrees": {
+        "opening": {
+          "byAxis": [
+            0.969062,
+            0.829375,
+            1.106562
+          ],
+          "mean": 0.968333
+        },
+        "middle": {
+          "byAxis": [
+            0.638056,
+            0.263611,
+            0.461667
+          ],
+          "mean": 0.454444
+        },
+        "late": {
+          "byAxis": [
+            0.438053,
+            0.380397,
+            0.423436
+          ],
+          "mean": 0.413962
+        },
+        "overall": {
+          "byAxis": [
+            0.599019,
+            0.397648,
+            0.534596
+          ],
+          "mean": 0.510421
+        }
+      },
+      "direction": {
+        "all": {
+          "correct": 138,
+          "count": 203,
+          "rate": 0.679803,
+          "trials": 8
+        },
+        "reversed": {
+          "correct": 77,
+          "count": 117,
+          "rate": 0.65812,
+          "trials": 7
+        }
+      },
+      "dynamics": [
+        {
+          "peakMAE": 0.56,
+          "both": 7,
+          "missed": 0,
+          "spurious": 1,
+          "onsetMAEms": 161.382857
+        },
+        {
+          "peakMAE": 0.0675,
+          "both": 8,
+          "missed": 0,
+          "spurious": 0,
+          "onsetMAEms": 33.28125
+        },
+        {
+          "peakMAE": 0.42625,
+          "both": 8,
+          "missed": 0,
+          "spurious": 0,
+          "onsetMAEms": 87.36125
+        }
+      ]
+    },
+    "elapsed": {
+      "degrees": {
+        "opening": {
+          "byAxis": [
+            0.02427,
+            0.170804,
+            0.138166
+          ],
+          "mean": 0.11108
+        },
+        "middle": {
+          "byAxis": [
+            0.344185,
+            0.917844,
+            0.646237
+          ],
+          "mean": 0.636089
+        },
+        "late": {
+          "byAxis": [
+            0.416561,
+            0.893639,
+            0.759064
+          ],
+          "mean": 0.689755
+        },
+        "overall": {
+          "byAxis": [
+            0.325258,
+            0.772424,
+            0.605736
+          ],
+          "mean": 0.567806
+        }
+      },
+      "direction": {
+        "all": {
+          "correct": 156,
+          "count": 203,
+          "rate": 0.768473,
+          "trials": 8
+        },
+        "reversed": {
+          "correct": 75,
+          "count": 117,
+          "rate": 0.641026,
+          "trials": 7
+        }
+      },
+      "dynamics": [
+        {
+          "peakMAE": 0.415612,
+          "both": 7,
+          "missed": 0,
+          "spurious": 1,
+          "onsetMAEms": 4.76
+        },
+        {
+          "peakMAE": 1.071542,
+          "both": 8,
+          "missed": 0,
+          "spurious": 0,
+          "onsetMAEms": 0
+        },
+        {
+          "peakMAE": 0.644868,
+          "both": 8,
+          "missed": 0,
+          "spurious": 0,
+          "onsetMAEms": 20.765
+        }
+      ]
+    }
+  },
+  "gates": {
+    "opening": true,
+    "middle": true,
+    "controls": true,
+    "reversal": true,
+    "fork": true
+  },
+  "development": [
+    {
+      "pair": [
+        46,
+        50
+      ],
+      "matchingCommands": 7,
+      "observed": [
+        [
+          0,
+          0.08,
+          0
+        ],
+        [
+          0,
+          -0.08,
+          -0.18
+        ],
+        [
+          -0.26,
+          -0.08,
+          -0.44
+        ]
+      ],
+      "matched": [
+        [
+          -0.00212,
+          0.006378,
+          -0.003676
+        ],
+        [
+          -0.02917,
+          0.003379,
+          -0.078912
+        ],
+        [
+          -0.069257,
+          0.007979,
+          -0.242068
+        ]
+      ],
+      "swapped": [
+        [
+          0.001645,
+          0.006378,
+          0.006739
+        ],
+        [
+          0.028187,
+          0.003379,
+          0.081543
+        ],
+        [
+          0.068971,
+          0.007979,
+          0.242406
+        ]
+      ],
+      "mae": {
+        "matched": 0.085523,
+        "zero": 0.124444,
+        "swapped": 0.172719
+      }
+    }
+  ],
+  "evaluation": [
+    {
+      "pair": [
+        52,
+        56
+      ],
+      "matchingCommands": 2,
+      "observed": [
+        [
+          0,
+          -0.08,
+          -0.35
+        ],
+        [
+          0,
+          -0.35,
+          -0.88
+        ],
+        [
+          0,
+          -0.7,
+          -1.23
+        ]
+      ],
+      "matched": [
+        [
+          -0.000897,
+          -0.006049,
+          -0.000901
+        ],
+        [
+          -0.0557,
+          -0.266308,
+          -0.083381
+        ],
+        [
+          -0.125632,
+          -0.582097,
+          -0.2694
+        ]
+      ],
+      "swapped": [
+        [
+          0.000211,
+          -0.000848,
+          0.000796
+        ],
+        [
+          0.057552,
+          0.265026,
+          0.090559
+        ],
+        [
+          0.129243,
+          0.579159,
+          0.275029
+        ]
+      ],
+      "mae": {
+        "matched": 0.284899,
+        "zero": 0.398889,
+        "swapped": 0.554081
+      }
+    }
+  ],
+  "gain": [
+    [
+      0.091194,
+      0.152805,
+      0.259979,
+      0.424726,
+      0.58508,
+      0.662873,
+      0.650466,
+      0.642581,
+      0.74184
+    ],
+    [
+      0.421119,
+      0.684198,
+      0.830801,
+      0.951901,
+      1.020805,
+      1.03809,
+      0.984879,
+      0.911085,
+      0.973731
+    ],
+    [
+      0.139671,
+      0.356054,
+      0.640835,
+      0.79324,
+      0.892764,
+      0.9175,
+      0.921689,
+      0.918755,
+      0.911817
+    ]
+  ],
+  "details": {
+    "curve": [
+      {
+        "id": 51,
+        "mae": {
+          "opening": [
+            0.169683,
+            0.1855,
+            0.140627
+          ],
+          "middle": [
+            0.234673,
+            0.143856,
+            0.126905
+          ],
+          "late": [
+            0.283924,
+            0.138162,
+            0.151434
+          ],
+          "overall": [
+            0.251773,
+            0.146755,
+            0.142006
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": 200.11,
+            "predictedOnset": 166.86,
+            "reversal": 474.69,
+            "peakError": -0.399649,
+            "direction": {
+              "all": [
+                8,
+                9
+              ],
+              "reversed": [
+                4,
+                4
+              ]
+            }
+          },
+          {
+            "observedOnset": 100.22,
+            "predictedOnset": 100.22,
+            "reversal": 474.69,
+            "peakError": -0.068541,
+            "direction": {
+              "all": [
+                11,
+                11
+              ],
+              "reversed": [
+                6,
+                6
+              ]
+            }
+          },
+          {
+            "observedOnset": 166.86,
+            "predictedOnset": 133.73,
+            "reversal": 474.69,
+            "peakError": 0.157615,
+            "direction": {
+              "all": [
+                10,
+                10
+              ],
+              "reversed": [
+                5,
+                5
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 52,
+        "mae": {
+          "opening": [
+            0.139209,
+            0.167061,
+            0.069537
+          ],
+          "middle": [
+            0.206773,
+            0.169201,
+            0.370637
+          ],
+          "late": [
+            0.224311,
+            0.031379,
+            0.277461
+          ],
+          "overall": [
+            0.202648,
+            0.108906,
+            0.27776
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": 233.15,
+            "predictedOnset": 166.64,
+            "reversal": null,
+            "peakError": -0.102936,
+            "direction": {
+              "all": [
+                4,
+                5
+              ],
+              "reversed": [
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "observedOnset": 100.12,
+            "predictedOnset": 100.12,
+            "reversal": null,
+            "peakError": 0.028776,
+            "direction": {
+              "all": [
+                5,
+                5
+              ],
+              "reversed": [
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "observedOnset": 133.12,
+            "predictedOnset": 133.12,
+            "reversal": null,
+            "peakError": -0.350433,
+            "direction": {
+              "all": [
+                6,
+                6
+              ],
+              "reversed": [
+                0,
+                0
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 53,
+        "mae": {
+          "opening": [
+            0.151834,
+            0.209577,
+            0.064781
+          ],
+          "middle": [
+            0.210602,
+            0.21048,
+            0.077846
+          ],
+          "late": [
+            0.31574,
+            0.145631,
+            0.137552
+          ],
+          "overall": [
+            0.260503,
+            0.174577,
+            0.108985
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": 232.8,
+            "predictedOnset": 166.87,
+            "reversal": 474.15,
+            "peakError": 0.378848,
+            "direction": {
+              "all": [
+                7,
+                7
+              ],
+              "reversed": [
+                4,
+                4
+              ]
+            }
+          },
+          {
+            "observedOnset": 100.12,
+            "predictedOnset": 100.12,
+            "reversal": 274.533,
+            "peakError": -0.207219,
+            "direction": {
+              "all": [
+                14,
+                14
+              ],
+              "reversed": [
+                8,
+                8
+              ]
+            }
+          },
+          {
+            "observedOnset": 133.52,
+            "predictedOnset": 133.52,
+            "reversal": 640.745,
+            "peakError": 0.128071,
+            "direction": {
+              "all": [
+                10,
+                10
+              ],
+              "reversed": [
+                4,
+                4
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 54,
+        "mae": {
+          "opening": [
+            0.115857,
+            0.153994,
+            0.116702
+          ],
+          "middle": [
+            0.219632,
+            0.186616,
+            0.166449
+          ],
+          "late": [
+            0.195618,
+            0.093676,
+            0.090634
+          ],
+          "overall": [
+            0.19166,
+            0.135127,
+            0.120888
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": 233.01,
+            "predictedOnset": 199.67,
+            "reversal": 240.928,
+            "peakError": 0.099229,
+            "direction": {
+              "all": [
+                4,
+                4
+              ],
+              "reversed": [
+                2,
+                2
+              ]
+            }
+          },
+          {
+            "observedOnset": 100.35,
+            "predictedOnset": 100.35,
+            "reversal": 74.109,
+            "peakError": -0.053636,
+            "direction": {
+              "all": [
+                13,
+                13
+              ],
+              "reversed": [
+                10,
+                10
+              ]
+            }
+          },
+          {
+            "observedOnset": 133.16,
+            "predictedOnset": 133.16,
+            "reversal": 74.109,
+            "peakError": 0.057485,
+            "direction": {
+              "all": [
+                7,
+                7
+              ],
+              "reversed": [
+                6,
+                6
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 55,
+        "mae": {
+          "opening": [
+            0.179349,
+            0.164715,
+            0.132865
+          ],
+          "middle": [
+            0.213841,
+            0.316534,
+            0.402468
+          ],
+          "late": [
+            0.201576,
+            0.15784,
+            0.173597
+          ],
+          "overall": [
+            0.20284,
+            0.243472,
+            0.28518
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": 232.62,
+            "predictedOnset": 166.88,
+            "reversal": 240.362,
+            "peakError": -0.242305,
+            "direction": {
+              "all": [
+                5,
+                8
+              ],
+              "reversed": [
+                2,
+                5
+              ]
+            }
+          },
+          {
+            "observedOnset": 100.09,
+            "predictedOnset": 100.09,
+            "reversal": 240.362,
+            "peakError": -0.130961,
+            "direction": {
+              "all": [
+                8,
+                9
+              ],
+              "reversed": [
+                2,
+                3
+              ]
+            }
+          },
+          {
+            "observedOnset": 133.47,
+            "predictedOnset": 133.47,
+            "reversal": 240.362,
+            "peakError": -0.160917,
+            "direction": {
+              "all": [
+                5,
+                5
+              ],
+              "reversed": [
+                0,
+                0
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 56,
+        "mae": {
+          "opening": [
+            0.125411,
+            0.126202,
+            0.276015
+          ],
+          "middle": [
+            0.449482,
+            0.175151,
+            0.606439
+          ],
+          "late": [
+            0.249567,
+            0.16326,
+            0.164858
+          ],
+          "overall": [
+            0.294485,
+            0.161839,
+            0.317233
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": 232.87,
+            "predictedOnset": 199.48,
+            "reversal": 74.088,
+            "peakError": 0.354921,
+            "direction": {
+              "all": [
+                10,
+                12
+              ],
+              "reversed": [
+                10,
+                12
+              ]
+            }
+          },
+          {
+            "observedOnset": 99.37,
+            "predictedOnset": 99.37,
+            "reversal": 74.088,
+            "peakError": -0.053923,
+            "direction": {
+              "all": [
+                12,
+                14
+              ],
+              "reversed": [
+                10,
+                12
+              ]
+            }
+          },
+          {
+            "observedOnset": 232.87,
+            "predictedOnset": 132.59,
+            "reversal": 74.088,
+            "peakError": 0.500929,
+            "direction": {
+              "all": [
+                8,
+                8
+              ],
+              "reversed": [
+                8,
+                8
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 57,
+        "mae": {
+          "opening": [
+            0.177822,
+            0.156975,
+            0.179966
+          ],
+          "middle": [
+            0.211462,
+            0.215247,
+            0.218967
+          ],
+          "late": [
+            0.18654,
+            0.195186,
+            0.153254
+          ],
+          "overall": [
+            0.194776,
+            0.196391,
+            0.183613
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": 232.34,
+            "predictedOnset": 166.33,
+            "reversal": 273.331,
+            "peakError": -0.10437,
+            "direction": {
+              "all": [
+                6,
+                8
+              ],
+              "reversed": [
+                4,
+                5
+              ]
+            }
+          },
+          {
+            "observedOnset": 99.72,
+            "predictedOnset": 99.72,
+            "reversal": 273.331,
+            "peakError": -0.146457,
+            "direction": {
+              "all": [
+                13,
+                13
+              ],
+              "reversed": [
+                6,
+                6
+              ]
+            }
+          },
+          {
+            "observedOnset": 133.23,
+            "predictedOnset": 133.23,
+            "reversal": 273.331,
+            "peakError": 0.241356,
+            "direction": {
+              "all": [
+                10,
+                10
+              ],
+              "reversed": [
+                5,
+                5
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 58,
+        "mae": {
+          "opening": [
+            0.11654,
+            0.129802,
+            0.18158
+          ],
+          "middle": [
+            0.346297,
+            0.139326,
+            0.475074
+          ],
+          "late": [
+            0.454983,
+            0.091603,
+            0.338097
+          ],
+          "overall": [
+            0.348985,
+            0.118071,
+            0.365675
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": null,
+            "predictedOnset": 199.09,
+            "reversal": 206.593,
+            "peakError": 0.448238,
+            "direction": {
+              "all": [
+                2,
+                2
+              ],
+              "reversed": [
+                2,
+                2
+              ]
+            }
+          },
+          {
+            "observedOnset": 99.57,
+            "predictedOnset": 99.57,
+            "reversal": 73.95,
+            "peakError": 0.002426,
+            "direction": {
+              "all": [
+                10,
+                10
+              ],
+              "reversed": [
+                7,
+                7
+              ]
+            }
+          },
+          {
+            "observedOnset": 165.97,
+            "predictedOnset": 133.26,
+            "reversal": 73.95,
+            "peakError": 0.508324,
+            "direction": {
+              "all": [
+                3,
+                3
+              ],
+              "reversed": [
+                3,
+                3
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "target": [
+      {
+        "id": 51,
+        "mae": {
+          "opening": [
+            1.1675,
+            1.01,
+            1.3175
+          ],
+          "middle": [
+            0.485556,
+            0.078889,
+            0.498889
+          ],
+          "late": [
+            0.594,
+            0.410667,
+            0.394667
+          ],
+          "overall": [
+            0.641071,
+            0.389643,
+            0.56
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": 200.11,
+            "predictedOnset": 66.97,
+            "reversal": 474.69,
+            "peakError": 0.09,
+            "direction": {
+              "all": [
+                6,
+                9
+              ],
+              "reversed": [
+                4,
+                4
+              ]
+            }
+          },
+          {
+            "observedOnset": 100.22,
+            "predictedOnset": 66.97,
+            "reversal": 474.69,
+            "peakError": 0,
+            "direction": {
+              "all": [
+                10,
+                11
+              ],
+              "reversed": [
+                5,
+                6
+              ]
+            }
+          },
+          {
+            "observedOnset": 166.86,
+            "predictedOnset": 66.97,
+            "reversal": 474.69,
+            "peakError": 0.35,
+            "direction": {
+              "all": [
+                9,
+                10
+              ],
+              "reversed": [
+                4,
+                5
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 52,
+        "mae": {
+          "opening": [
+            1.1,
+            0.9025,
+            1.0975
+          ],
+          "middle": [
+            0.811111,
+            0.127778,
+            0.237778
+          ],
+          "late": [
+            0.683,
+            0.099,
+            0.09
+          ],
+          "overall": [
+            0.805652,
+            0.25,
+            0.323043
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": 233.15,
+            "predictedOnset": 67.03,
+            "reversal": null,
+            "peakError": 0.35,
+            "direction": {
+              "all": [
+                1,
+                5
+              ],
+              "reversed": [
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "observedOnset": 100.12,
+            "predictedOnset": 67.03,
+            "reversal": null,
+            "peakError": 0.09,
+            "direction": {
+              "all": [
+                5,
+                5
+              ],
+              "reversed": [
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "observedOnset": 133.12,
+            "predictedOnset": 67.03,
+            "reversal": null,
+            "peakError": -0.09,
+            "direction": {
+              "all": [
+                5,
+                6
+              ],
+              "reversed": [
+                0,
+                0
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 53,
+        "mae": {
+          "opening": [
+            1.1675,
+            0.945,
+            1.2325
+          ],
+          "middle": [
+            0.966667,
+            0.205556,
+            0.296667
+          ],
+          "late": [
+            0.475,
+            0.3625,
+            0.52125
+          ],
+          "overall": [
+            0.723103,
+            0.394138,
+            0.549655
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": 232.8,
+            "predictedOnset": 66.74,
+            "reversal": 474.15,
+            "peakError": 1.06,
+            "direction": {
+              "all": [
+                5,
+                7
+              ],
+              "reversed": [
+                3,
+                4
+              ]
+            }
+          },
+          {
+            "observedOnset": 100.12,
+            "predictedOnset": 66.74,
+            "reversal": 274.533,
+            "peakError": -0.09,
+            "direction": {
+              "all": [
+                12,
+                14
+              ],
+              "reversed": [
+                6,
+                8
+              ]
+            }
+          },
+          {
+            "observedOnset": 133.52,
+            "predictedOnset": 66.74,
+            "reversal": 640.745,
+            "peakError": 0.35,
+            "direction": {
+              "all": [
+                10,
+                10
+              ],
+              "reversed": [
+                4,
+                4
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 54,
+        "mae": {
+          "opening": [
+            0.6625,
+            0.5025,
+            0.79
+          ],
+          "middle": [
+            0.45,
+            0.281111,
+            0.434444
+          ],
+          "late": [
+            0.713077,
+            0.197692,
+            0.483846
+          ],
+          "overall": [
+            0.614231,
+            0.273462,
+            0.513846
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": 233.01,
+            "predictedOnset": 66.61,
+            "reversal": 240.928,
+            "peakError": 0.44,
+            "direction": {
+              "all": [
+                2,
+                4
+              ],
+              "reversed": [
+                0,
+                2
+              ]
+            }
+          },
+          {
+            "observedOnset": 100.35,
+            "predictedOnset": 66.61,
+            "reversal": 74.109,
+            "peakError": 0,
+            "direction": {
+              "all": [
+                10,
+                13
+              ],
+              "reversed": [
+                8,
+                10
+              ]
+            }
+          },
+          {
+            "observedOnset": 133.16,
+            "predictedOnset": 66.61,
+            "reversal": 74.109,
+            "peakError": 0.26,
+            "direction": {
+              "all": [
+                5,
+                7
+              ],
+              "reversed": [
+                5,
+                6
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 55,
+        "mae": {
+          "opening": [
+            1.185,
+            1.145,
+            1.2075
+          ],
+          "middle": [
+            0.42,
+            0.313333,
+            0.253333
+          ],
+          "late": [
+            0.3325,
+            0.9,
+            0.835
+          ],
+          "overall": [
+            0.579412,
+            0.647059,
+            0.614706
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": 232.62,
+            "predictedOnset": 67.11,
+            "reversal": 240.362,
+            "peakError": 0.35,
+            "direction": {
+              "all": [
+                2,
+                8
+              ],
+              "reversed": [
+                2,
+                5
+              ]
+            }
+          },
+          {
+            "observedOnset": 100.09,
+            "predictedOnset": 67.11,
+            "reversal": 240.362,
+            "peakError": 0,
+            "direction": {
+              "all": [
+                7,
+                9
+              ],
+              "reversed": [
+                1,
+                3
+              ]
+            }
+          },
+          {
+            "observedOnset": 133.47,
+            "predictedOnset": 67.11,
+            "reversal": 240.362,
+            "peakError": 0.18,
+            "direction": {
+              "all": [
+                4,
+                5
+              ],
+              "reversed": [
+                0,
+                0
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 56,
+        "mae": {
+          "opening": [
+            0.7075,
+            0.6125,
+            1.0125
+          ],
+          "middle": [
+            0.898889,
+            0.605556,
+            0.83
+          ],
+          "late": [
+            0.105625,
+            0.231875,
+            0.1725
+          ],
+          "overall": [
+            0.434828,
+            0.400345,
+            0.492414
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": 232.87,
+            "predictedOnset": 66.39,
+            "reversal": 74.088,
+            "peakError": 1.14,
+            "direction": {
+              "all": [
+                5,
+                12
+              ],
+              "reversed": [
+                5,
+                12
+              ]
+            }
+          },
+          {
+            "observedOnset": 99.37,
+            "predictedOnset": 66.39,
+            "reversal": 74.088,
+            "peakError": 0.27,
+            "direction": {
+              "all": [
+                8,
+                14
+              ],
+              "reversed": [
+                7,
+                12
+              ]
+            }
+          },
+          {
+            "observedOnset": 232.87,
+            "predictedOnset": 66.39,
+            "reversal": 74.088,
+            "peakError": 0.96,
+            "direction": {
+              "all": [
+                4,
+                8
+              ],
+              "reversed": [
+                4,
+                8
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 57,
+        "mae": {
+          "opening": [
+            1.1,
+            1.035,
+            1.4075
+          ],
+          "middle": [
+            0.485556,
+            0.235556,
+            0.555556
+          ],
+          "late": [
+            0.239,
+            0.607,
+            0.528
+          ],
+          "overall": [
+            0.485217,
+            0.536087,
+            0.691739
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": 232.34,
+            "predictedOnset": 66.37,
+            "reversal": 273.331,
+            "peakError": 0.35,
+            "direction": {
+              "all": [
+                3,
+                8
+              ],
+              "reversed": [
+                2,
+                5
+              ]
+            }
+          },
+          {
+            "observedOnset": 99.72,
+            "predictedOnset": 66.37,
+            "reversal": 273.331,
+            "peakError": 0,
+            "direction": {
+              "all": [
+                9,
+                13
+              ],
+              "reversed": [
+                5,
+                6
+              ]
+            }
+          },
+          {
+            "observedOnset": 133.23,
+            "predictedOnset": 66.37,
+            "reversal": 273.331,
+            "peakError": 0.52,
+            "direction": {
+              "all": [
+                7,
+                10
+              ],
+              "reversed": [
+                5,
+                5
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 58,
+        "mae": {
+          "opening": [
+            0.6625,
+            0.4825,
+            0.7875
+          ],
+          "middle": [
+            0.586667,
+            0.261111,
+            0.586667
+          ],
+          "late": [
+            0.362222,
+            0.234444,
+            0.362222
+          ],
+          "overall": [
+            0.508636,
+            0.290455,
+            0.531364
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": null,
+            "predictedOnset": 66.09,
+            "reversal": 206.593,
+            "peakError": 0.7,
+            "direction": {
+              "all": [
+                1,
+                2
+              ],
+              "reversed": [
+                1,
+                2
+              ]
+            }
+          },
+          {
+            "observedOnset": 99.57,
+            "predictedOnset": 66.09,
+            "reversal": 73.95,
+            "peakError": 0.09,
+            "direction": {
+              "all": [
+                6,
+                10
+              ],
+              "reversed": [
+                4,
+                7
+              ]
+            }
+          },
+          {
+            "observedOnset": 165.97,
+            "predictedOnset": 66.09,
+            "reversal": 73.95,
+            "peakError": 0.7,
+            "direction": {
+              "all": [
+                2,
+                3
+              ],
+              "reversed": [
+                2,
+                3
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "elapsed": [
+      {
+        "id": 51,
+        "mae": {
+          "opening": [
+            0.038451,
+            0.20001,
+            0.124763
+          ],
+          "middle": [
+            0.62318,
+            1.30238,
+            0.349206
+          ],
+          "late": [
+            0.542928,
+            0.600298,
+            0.399567
+          ],
+          "overall": [
+            0.496655,
+            0.768783,
+            0.344122
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": 200.11,
+            "predictedOnset": 233.43,
+            "reversal": 474.69,
+            "peakError": -0.804611,
+            "direction": {
+              "all": [
+                8,
+                9
+              ],
+              "reversed": [
+                3,
+                4
+              ]
+            }
+          },
+          {
+            "observedOnset": 100.22,
+            "predictedOnset": 100.22,
+            "reversal": 474.69,
+            "peakError": -1.183895,
+            "direction": {
+              "all": [
+                10,
+                11
+              ],
+              "reversed": [
+                5,
+                6
+              ]
+            }
+          },
+          {
+            "observedOnset": 166.86,
+            "predictedOnset": 133.73,
+            "reversal": 474.69,
+            "peakError": -0.34724,
+            "direction": {
+              "all": [
+                9,
+                10
+              ],
+              "reversed": [
+                4,
+                5
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 52,
+        "mae": {
+          "opening": [
+            0.015726,
+            0.133288,
+            0.0082
+          ],
+          "middle": [
+            0.453114,
+            1.084319,
+            0.748973
+          ],
+          "late": [
+            0.754447,
+            1.431261,
+            1.245518
+          ],
+          "overall": [
+            0.508061,
+            1.069767,
+            0.836032
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": 233.15,
+            "predictedOnset": 233.15,
+            "reversal": null,
+            "peakError": -0.636429,
+            "direction": {
+              "all": [
+                4,
+                5
+              ],
+              "reversed": [
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "observedOnset": 100.12,
+            "predictedOnset": 100.12,
+            "reversal": null,
+            "peakError": -1.003891,
+            "direction": {
+              "all": [
+                5,
+                5
+              ],
+              "reversed": [
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "observedOnset": 133.12,
+            "predictedOnset": 133.12,
+            "reversal": null,
+            "peakError": -0.787309,
+            "direction": {
+              "all": [
+                6,
+                6
+              ],
+              "reversed": [
+                0,
+                0
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 53,
+        "mae": {
+          "opening": [
+            0.015859,
+            0.257033,
+            0.038522
+          ],
+          "middle": [
+            0.365418,
+            1.105253,
+            0.519824
+          ],
+          "late": [
+            0.52707,
+            0.628883,
+            0.655711
+          ],
+          "overall": [
+            0.40639,
+            0.725432,
+            0.52841
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": 232.8,
+            "predictedOnset": 232.8,
+            "reversal": 474.15,
+            "peakError": -0.368847,
+            "direction": {
+              "all": [
+                3,
+                7
+              ],
+              "reversed": [
+                0,
+                4
+              ]
+            }
+          },
+          {
+            "observedOnset": 100.12,
+            "predictedOnset": 100.12,
+            "reversal": 274.533,
+            "peakError": -1.184049,
+            "direction": {
+              "all": [
+                7,
+                14
+              ],
+              "reversed": [
+                1,
+                8
+              ]
+            }
+          },
+          {
+            "observedOnset": 133.52,
+            "predictedOnset": 133.52,
+            "reversal": 640.745,
+            "peakError": -0.517216,
+            "direction": {
+              "all": [
+                6,
+                10
+              ],
+              "reversed": [
+                0,
+                4
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 54,
+        "mae": {
+          "opening": [
+            0.015683,
+            0.079786,
+            0.167867
+          ],
+          "middle": [
+            0.191943,
+            0.437736,
+            0.4366
+          ],
+          "late": [
+            0.416579,
+            1.428385,
+            1.054662
+          ],
+          "overall": [
+            0.277144,
+            0.877991,
+            0.704287
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": 233.01,
+            "predictedOnset": 233.01,
+            "reversal": 240.928,
+            "peakError": -0.107379,
+            "direction": {
+              "all": [
+                2,
+                4
+              ],
+              "reversed": [
+                0,
+                2
+              ]
+            }
+          },
+          {
+            "observedOnset": 100.35,
+            "predictedOnset": 100.35,
+            "reversal": 74.109,
+            "peakError": -1.273889,
+            "direction": {
+              "all": [
+                5,
+                13
+              ],
+              "reversed": [
+                2,
+                10
+              ]
+            }
+          },
+          {
+            "observedOnset": 133.16,
+            "predictedOnset": 133.16,
+            "reversal": 74.109,
+            "peakError": -0.607279,
+            "direction": {
+              "all": [
+                4,
+                7
+              ],
+              "reversed": [
+                3,
+                6
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 55,
+        "mae": {
+          "opening": [
+            0.038371,
+            0.321668,
+            0.139306
+          ],
+          "middle": [
+            0.180159,
+            1.68201,
+            0.767327
+          ],
+          "late": [
+            0.19467,
+            1.734737,
+            1.023914
+          ],
+          "overall": [
+            0.150211,
+            1.374336,
+            0.679931
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": 232.62,
+            "predictedOnset": 232.62,
+            "reversal": 240.362,
+            "peakError": -0.370117,
+            "direction": {
+              "all": [
+                7,
+                8
+              ],
+              "reversed": [
+                4,
+                5
+              ]
+            }
+          },
+          {
+            "observedOnset": 100.09,
+            "predictedOnset": 100.09,
+            "reversal": 240.362,
+            "peakError": -1.884229,
+            "direction": {
+              "all": [
+                8,
+                9
+              ],
+              "reversed": [
+                2,
+                3
+              ]
+            }
+          },
+          {
+            "observedOnset": 133.47,
+            "predictedOnset": 133.47,
+            "reversal": 240.362,
+            "peakError": -0.867226,
+            "direction": {
+              "all": [
+                5,
+                5
+              ],
+              "reversed": [
+                0,
+                0
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 56,
+        "mae": {
+          "opening": [
+            0.015884,
+            0.028644,
+            0.294872
+          ],
+          "middle": [
+            0.412618,
+            0.327135,
+            0.923886
+          ],
+          "late": [
+            0.258507,
+            0.612113,
+            0.628349
+          ],
+          "overall": [
+            0.272869,
+            0.443193,
+            0.674071
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": 232.87,
+            "predictedOnset": 232.87,
+            "reversal": 74.088,
+            "peakError": 0.241647,
+            "direction": {
+              "all": [
+                10,
+                12
+              ],
+              "reversed": [
+                10,
+                12
+              ]
+            }
+          },
+          {
+            "observedOnset": 99.37,
+            "predictedOnset": 99.37,
+            "reversal": 74.088,
+            "peakError": -0.563979,
+            "direction": {
+              "all": [
+                11,
+                14
+              ],
+              "reversed": [
+                9,
+                12
+              ]
+            }
+          },
+          {
+            "observedOnset": 232.87,
+            "predictedOnset": 132.59,
+            "reversal": 74.088,
+            "peakError": 0.53263,
+            "direction": {
+              "all": [
+                6,
+                8
+              ],
+              "reversed": [
+                6,
+                8
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 57,
+        "mae": {
+          "opening": [
+            0.038316,
+            0.30188,
+            0.078533
+          ],
+          "middle": [
+            0.077194,
+            1.195976,
+            0.277255
+          ],
+          "late": [
+            0.226895,
+            0.562327,
+            0.236813
+          ],
+          "overall": [
+            0.13552,
+            0.764981,
+            0.225111
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": 232.34,
+            "predictedOnset": 232.34,
+            "reversal": 273.331,
+            "peakError": -0.112092,
+            "direction": {
+              "all": [
+                8,
+                8
+              ],
+              "reversed": [
+                5,
+                5
+              ]
+            }
+          },
+          {
+            "observedOnset": 99.72,
+            "predictedOnset": 99.72,
+            "reversal": 273.331,
+            "peakError": -1.444509,
+            "direction": {
+              "all": [
+                11,
+                13
+              ],
+              "reversed": [
+                6,
+                6
+              ]
+            }
+          },
+          {
+            "observedOnset": 133.23,
+            "predictedOnset": 133.23,
+            "reversal": 273.331,
+            "peakError": -0.347456,
+            "direction": {
+              "all": [
+                8,
+                10
+              ],
+              "reversed": [
+                5,
+                5
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": 58,
+        "mae": {
+          "opening": [
+            0.015867,
+            0.044124,
+            0.253266
+          ],
+          "middle": [
+            0.449856,
+            0.207947,
+            1.146828
+          ],
+          "late": [
+            0.411394,
+            0.151105,
+            0.82798
+          ],
+          "overall": [
+            0.355214,
+            0.154907,
+            0.853924
+          ]
+        },
+        "axis": [
+          {
+            "observedOnset": null,
+            "predictedOnset": 233.18,
+            "reversal": 206.593,
+            "peakError": 0.683775,
+            "direction": {
+              "all": [
+                1,
+                2
+              ],
+              "reversed": [
+                1,
+                2
+              ]
+            }
+          },
+          {
+            "observedOnset": 99.57,
+            "predictedOnset": 99.57,
+            "reversal": 73.95,
+            "peakError": -0.033892,
+            "direction": {
+              "all": [
+                10,
+                10
+              ],
+              "reversed": [
+                7,
+                7
+              ]
+            }
+          },
+          {
+            "observedOnset": 165.97,
+            "predictedOnset": 133.26,
+            "reversal": 73.95,
+            "peakError": 1.152586,
+            "direction": {
+              "all": [
+                2,
+                3
+              ],
+              "reversed": [
+                2,
+                3
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
