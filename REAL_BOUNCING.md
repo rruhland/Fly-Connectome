@@ -558,6 +558,14 @@ and support displacements are in apparent ball radii. A null
 support value means there was no local displacement estimate.
 This diagnostic runs after hold and cannot certify hand clearance.
 
+[Desk 54](artifacts/real_bouncing/desk54/README.md) tests how soon
+the learner can adjust its stroke using completed joint exchanges.
+Only two archived attempts supplied a usable measurement, at 133
+and 166 ms. Both matched Ready's initial assumption of slow travel.
+Ready retains the table inverse across sessions and starts fresh
+on the pitch estimate at each new Ready pose. The experimental
+mid-stroke correction is available in offline evaluation only.
+
 [Desk 47](artifacts/real_bouncing/desk47/README.md) checks for a
 more complete paddle rim when the largest red region fits poorly.
 This runs automatically in the table view. A second red object can

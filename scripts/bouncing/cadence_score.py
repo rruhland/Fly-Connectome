@@ -150,11 +150,13 @@ class Comparison(Ready):
             r["trace"] = t.trace
 
 
-def experiment(first,count,folder,background,transfer=False,mode="timing",*,comparison=Comparison):
+def experiment(first,count,folder,background,transfer=False,mode="timing",*,comparison=Comparison,
+               profiles=None):
     clocks = {20:timestamps(folder/("observed.jsonl" if transfer else "fall.jsonl")),
               30:timestamps(folder/"litmarks.jsonl")}
     study = comparison(clocks,transfer,mode)
-    profiles = {k.removesuffix("_30"):v for k,v in wrist_drives({30}).items()}
+    if profiles is None:
+        profiles = {k.removesuffix("_30"):v for k,v in wrist_drives({30}).items()}
     result = evaluate(first,count,transfer=transfer,background=background,roles=study.roles,
                       profiles=profiles,wrist_blur=True,placement=study.prepare,
                       adjust=study.configure,waiting=study.waiting,outcome=study.outcome,
