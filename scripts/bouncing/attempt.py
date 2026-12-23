@@ -46,6 +46,7 @@ class Attempt:
         self.home = q
         self.frames = Frames(start)
         self.desk = False
+        self.pitch_weight = None
         self.samples = []
         self.marks = []
         self.last_feedback = None
@@ -263,6 +264,10 @@ class Attempt:
             # actual rounded acknowledgements in the original joint basis.
             cap = np.minimum(.8,np.deg2rad(1.75)/self.stride)
             action = np.clip(action*[1.,2.5,2.5,2.5,1.],-cap,cap)
+            if self.desk and self.pitch_weight is not None and self.drop.role in PAN_ROLES:
+                from scripts.continual.bounce_pitch import project
+                action = project(action,reference-self.home,self.stride,self.pitch_weight)
+                action = np.clip(action,-cap,cap)
         # Bound the local trial relative to its initial target, preserving
         # continuous direct increments and the unchanged gripper.
         offset = reference-self.home

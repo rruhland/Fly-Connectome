@@ -211,10 +211,11 @@ class Camera:
         return {k:[r for r in v if r["stamp"]<=t-.008] for k,v in self.rows.items()}
 
 
-def run(model,arm,seed,body,role,*,configure=None,memory=None,camera_factory=Camera):
+def run(model,arm,seed,body,role,*,configure=None,memory=None,camera_factory=Camera,
+        world_factory=World):
     rng = np.random.default_rng(seed)
     home = HOME+np.deg2rad(rng.uniform(-3,3,5))
-    world = World(arm,home,rng)
+    world = world_factory(arm,home,rng)
     camera = camera_factory(body,np.random.default_rng(seed+100000))
     drive = Drive(home,body)
     errors = np.deg2rad(rng.normal(0.,body.noise,(100,5)))

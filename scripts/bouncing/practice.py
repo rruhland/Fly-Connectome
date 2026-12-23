@@ -9,6 +9,7 @@ from types import SimpleNamespace
 import numpy as np
 
 from scripts.continual.bounce_arc import report as desk_arcs
+from scripts.continual.bounce_pitch import response
 from scripts.continual.bounce_contact import candidates
 from scripts.continual.bounce_compete import Memory
 from scripts.continual.bounce_mount import Mounted
@@ -140,6 +141,9 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
                   survey=trial.views.status(),home=trial.home.tolist(),
                   limits=trial.limits.tolist(),
                   center=trial.center.tolist(),samples=trial.samples,exchanges=log)
+    if trial.pitch_weight is not None:
+        record["pitch"] = dict(profile="pitch1",weight=trial.pitch_weight,
+                               travel_deg=response(log,trial.active))
     if trial.initial_memory is not None:
         record["initial_memory"] = {k:np.asarray(v).tolist()
                                     for k,v in asdict(trial.initial_memory).items()}
@@ -181,6 +185,8 @@ class Replay(Attempt):
     def __init__(self,model,data):
         if data["version"] not in (1,2,3) or not data["exchanges"]:
             raise ValueError("Expected recorded joint exchanges")
+        if "pitch" in data and data["version"]!=3:
+            raise ValueError("Pitch response requires desk observations")
         if data["version"]==1 and data["summary"]["role"] in RANGE_ROLES:
             raise ValueError("Range correction requires paired marks")
         self.session = SimpleNamespace(last=None)
@@ -197,6 +203,14 @@ class Replay(Attempt):
             if data["survey"].get("profile")!="desk1":
                 raise ValueError("Unknown desk observation model")
             self.use_desk(data["survey"]["blade"],data["survey"]["fast"])
+            if "pitch" in data:
+                pitch = data["pitch"]
+                if (not isinstance(pitch,dict) or pitch.get("profile")!="pitch1" or
+                        "travel_deg" not in pitch or self.drop.role!="pan" or
+                        not isinstance(pitch.get("weight"),(int,float)) or
+                        not 0.<=pitch["weight"]<=1.):
+                    raise ValueError("Invalid pitch profile")
+                self.pitch_weight = pitch["weight"]
             for row,marks in zip(data["samples"],data["marks"],strict=True):
                 row["marks"] = marks
         elif data["version"]==2:
@@ -265,6 +279,10 @@ def replay(model,path,*,audit=None):
         trial.acknowledge(issued)
         previous = r
     terminal = data.get("terminal_feedback")
+    if "pitch" in data:
+        observed = response(data["exchanges"],trial.active)
+        if data["pitch"]["travel_deg"]!=observed:
+            raise ValueError("Pitch response mismatch")
     times = {r["sampled"] for r in data["exchanges"]}
     last_command_samples = len(trial.samples)
     if terminal:

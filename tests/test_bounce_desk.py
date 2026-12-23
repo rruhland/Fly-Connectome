@@ -82,6 +82,7 @@ def test_blurred_fall_and_held_control(case):
 
 @pytest.mark.parametrize("reset_scene",[False,True])
 def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,reset_scene):
+    from scripts.continual.bounce_pitch import strength
     from scripts.bouncing.desk_score import HOME, CL694, build, fake
     from scripts.bouncing.practice import save, replay
     from scripts.bouncing.ready import Ready
@@ -142,8 +143,13 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,reset_scene):
     assert len(files)==2 and events.count("Returning")==3
     assert not (tmp_path/"survey.json").exists()
     n = 0
+    weight = 0.
     for i,path in enumerate(files):
         data = json.loads(path.read_bytes())
+        assert data["pitch"]["weight"]==weight
+        measured = strength(data["pitch"]["travel_deg"])
+        if measured is not None:
+            weight = measured
         if reset_scene:
             assert data["survey"]["scene"]==i+1
             assert len(data["table_transforms"])==len(data["marks"])
@@ -157,6 +163,17 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,reset_scene):
         assert len(data["summary"]["motion"]["response_ms"])==5
         assert max(data["summary"]["target_span_deg"])>0
         audit = replay(model,path)
+        if i==0:
+            legacy = tmp_path/"legacy.json"
+            pitch = data.pop("pitch")
+            legacy.write_text(json.dumps(data))
+            assert replay(model,legacy)["verified_marks"]==audit["verified_marks"]
+            data["pitch"] = dict(pitch,travel_deg=-99.)
+            legacy.write_text(json.dumps(data))
+            with pytest.raises(ValueError,match="Pitch response mismatch"):
+                replay(model,legacy)
+        elif not reset_scene:
+            assert data["pitch"]["weight"]>0
         assert audit["verified_marks"]>5
         assert audit["desk_arcs"]==data["desk_arcs"]
         n = data["summary"]["updates"]

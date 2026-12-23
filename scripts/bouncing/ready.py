@@ -4,6 +4,7 @@ import time
 
 import numpy as np
 
+from scripts.continual.bounce_pitch import response, strength
 from .attempt import Attempt, EndTrial
 from .checkpoint import Checkpoints, identity
 from .desk import Desk
@@ -45,6 +46,7 @@ class Ready:
         self.rig,self.feed,self.stop,self.reset,self.notify = rig,feed,stop,reset,notify
         self.root,self.clock,self.recorder = root,clock,recorder
         self.number = 0
+        self.pitch_weight = 0.
 
     def session(self):
         return Session(self.follower,self.cart,self.settings,clock=self.clock)
@@ -104,6 +106,8 @@ class Ready:
         else:
             rig.encoders.clear()
         trial = Attempt(session,rig,self.model,self.role,self.clock(),memory=store.memory)
+        if trial.desk and self.role=="pan":
+            trial.pitch_weight = self.pitch_weight
         learner = trial.drop.learner
         reason = "Hold"
         try:
@@ -165,10 +169,17 @@ class Ready:
                     session.hold()
                 finally:
                     store.update(learner,self.clock(),final=True)
+                    if trial.pitch_weight is not None:
+                        weight = strength(response(session.log,trial.active))
+                        if weight is not None:
+                            self.pitch_weight = weight
                     folder = store.path.parent if comparison else self.root
                     self.recorder(trial,reason,demo=False,root=folder/"drops")
 
     def run(self,home,store,*,comparison=False):
+        # A new Ready pose can have different loading. Relearn its early
+        # response from normal drops, independently of the persistent inverse.
+        self.pitch_weight = 0.
         self.home = np.asarray(home,float).copy()
         if self.home.shape!=(5,) or not np.isfinite(self.home).all():
             raise ValueError("Invalid drop pose")

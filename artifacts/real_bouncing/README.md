@@ -21,6 +21,10 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 06](desk06/README.md) uses measured early pitch travel to adjust
+the following stroke. On 224 simulated drops, 48 had two assisted rises
+versus 40 previously and 46 with a frozen motor. Slow drives still struggle.
+
 [Desk 05](desk05/README.md) corrects small table camera movements
 without a survey. During simulated turns, the saved learner remained
 active at second contact on 25 of 32 drops versus nine without correction.
