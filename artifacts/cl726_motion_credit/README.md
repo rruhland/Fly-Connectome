@@ -2,7 +2,7 @@
 
 [Protocol](PROTOCOL.md) · [Online controller](../../scripts/continual/motion_credit.cjs) · [Panel](../../scripts/continual/motion_credit.py) · [Verification](../../scripts/continual/motion_credit_score.py) · [Results](results.json)
 
-**Reject this correction.** The online method reached nine consecutive active second and third hits in 16 offers vs five without preview. It won the exact same four as a 50 ms lead, a fixed response curve, exchanged shoulder and elbow curves, and ignoring pending motion. All four gains were on the moved camera (72604, 72608, 72610 and 72612). Aggregate improvement survives removing a seed and each body gains. There is no demonstrated dependence on learning these curves. Worse, all 16 online trials ended at the edge, with zero active fourth hits. Only two ended near ready.
+**Reject this correction.** The online method reached nine consecutive active second and third hits in 16 offers vs five without preview. It won the exact same four as a 50 ms lead, a fixed response curve, exchanged shoulder and elbow curves, and ignoring pending motion. All four gains were on the moved camera (72604, 72608, 72610 and 72612). Aggregate improvement survives removing a seed and each body gains. There is no demonstrated dependence on learning these curves. Fifteen of 16 online trials ended at the edge and 72603 settled. No fourth hit was active. Only two ended near ready.
 
 | Role | Pairs on lower / higher | Median third speed, mm/s | Active hits | Near ready | Reversals | Jerk/speed, s⁻² | Total late travel, ° |
 |---|---|---:|---:|---:|---:|---:|---:|
