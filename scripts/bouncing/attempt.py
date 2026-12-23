@@ -59,6 +59,7 @@ class Attempt:
         self.last_feedback = None
         self.active = None
         self.start = start
+        self.managed_wait = False
         self.prior = None
         self.ended = False
         self.clips = 0
@@ -278,7 +279,7 @@ class Attempt:
             # This can finish the last acknowledged movement even if expiry
             # or a missed deadline prevents any following write.
             self.last_feedback = dict(sampled=sampled,q=measured.tolist(),ref=reference.tolist())
-        elif sampled-self.start > 10:
+        elif not self.managed_wait and sampled-self.start > 10:
             raise EndTrial("No release observed")
 
     def release(self,t,point):

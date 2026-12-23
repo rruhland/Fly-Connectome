@@ -16,6 +16,7 @@ from .desk import Desk
 from .encounter import Encounter, Observer
 from .practice import check, save
 from .sandbox_stream import IdleGap, Session
+from .waiting import save_wait, renew
 
 
 class Return(Observer):
@@ -148,6 +149,9 @@ class Ready:
                 note = lift_note(trial.home,trial.limits)
         learner = trial.drop.learner
         refresh = trial.desk and trial.frames.latest_wrist
+        trial.managed_wait = refresh
+        locks = []
+        last_lock = False
         def latest(sampled):
             return self.snapshot(trial,sampled)
         reason = "Hold"
@@ -176,6 +180,8 @@ class Ready:
                 if trial.active is None:
                     if trial.desk:
                         locked = trial.frames.locked(row["sampled"])
+                        if locked!=last_lock:
+                            locks.append([row["sampled"],locked])
                         adjusted = sight is not None and sight.update(trial.samples,trial.marks,locked)
                         if adjusted:
                             ring = sight.ring
@@ -190,13 +196,17 @@ class Ready:
                                         if ring is not None else "Hold the ball over center in both views.")
                                 if adjusted:
                                     hint = "No wrist detection. Hold near the lower ring. Wait for Drop now."
+                                elif last_lock:
+                                    hint = "Lost the hold. Show the ball again and wait for Drop now."
                                 self.notify("Show ball",hint+"\n"+note)
                         last_lock = locked
                     elif len(session.log)==5:
                         progress = "Fresh table start" if comparison else f"{learner.model.n:,} saved motor updates"
                         self.notify("Drop now",f"Attempt {self.number+1}   ·   {progress}")
-                    # Bound idle memory. Use only new frames in the next window.
-                    if len(session.log)>=270:
+                    if renew(trial,row["sampled"]):
+                        reason = "Waiting window ended"
+                        if refresh and locked:
+                            self.notify("Finding paddle","Refreshing the view. Wait for Drop now.")
                         return False
                     continue
                 if before is None:
@@ -212,6 +222,9 @@ class Ready:
             return False
         except IdleGap:
             # No action was taken or pending. Reopen the observation window.
+            reason = "Idle gap"
+            if refresh and last_lock:
+                self.notify("Finding paddle","Checking the camera feed. Wait for Drop now.")
             return False
         except EndTrial as exc:
             reason = str(exc)
@@ -226,6 +239,8 @@ class Ready:
                 self.feed.colors = None
             if ring is not None:
                 self.feed.drop_ring = None
+            if refresh and locks and trial.active is None and not comparison:
+                save_wait(trial,locks,reason,self.root)
             if trial.active is not None:
                 # On a stop, request hold before doing any blocking I/O.
                 try:

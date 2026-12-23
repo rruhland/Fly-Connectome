@@ -294,6 +294,9 @@ class Replay(Attempt):
                         or not isinstance(onset.get("wrist"),list)):
                     raise ValueError("Invalid pause profile")
                 self.frames.use_pause()
+                # Repeating Ready owns its wait limit. Replay ends at the
+                # last recorded exchange, including any extended quiet hold.
+                self.managed_wait = True
                 if "wrist_relay" in data:
                     self.use_relay()
                 elif onset["profile"]=="pause2":

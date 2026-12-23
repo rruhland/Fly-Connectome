@@ -21,6 +21,12 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 28](desk28/README.md) keeps a steady ball tracked across the
+old nine-second wait limit and records untriggered holds locally.
+A wrist cue recovered one archived miss but increased false starts
+on hand movements. It stayed offline. Across 192 rendered attempts,
+11 extra starts yielded one additional repeat with recovery.
+
 [Desk 27](desk27/README.md) estimates camera lag after a drop from
 registered blade motion and measured joints. In 354 simulated
 activations the estimator returned 99 fits, all within 20 ms of the

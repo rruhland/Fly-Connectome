@@ -83,7 +83,7 @@ def test_blurred_fall_and_held_control(case):
 @pytest.mark.parametrize("reset_scene,legacy_mode,delay,native",[
     (False,False,.16,False),(False,False,.20,False),(True,False,.16,False),
     (False,True,.16,False),(False,False,.20,True),(False,False,.23,False),
-    (False,False,.21,False)])
+    (False,False,.21,False),(False,False,10.3,False),(False,False,.27,False)])
 def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode,delay,native):
     from scripts.continual.bounce_pitch import strength
     from scripts.bouncing.desk_score import HOME, CL694, build, fake
@@ -103,6 +103,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     events,files = [],[]
     clipped = delay==.23
     multicolor = delay==.21
+    idle_gap = delay==.27
 
     class Feed:
         fast = not native
@@ -115,7 +116,9 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         moved = None
         def wait(self,interval):
             self.now += interval
-            assert self.now<10
+            if idle_gap and self.drop is not None and "Finding paddle" not in events:
+                self.now += .07
+            assert self.now<10+2*delay
             target = f.bus.values["Goal_Position"].copy()
             if delay==.20:
                 # 12 counts per 30 Hz exchange is about 32 degrees/s.
@@ -129,6 +132,10 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             return self.stop
         def message(self,title,detail):
             events.append(title)
+            if idle_gap and title=="Finding paddle":
+                assert events[-2]=="Drop now" and "Wait for Drop now" in detail
+                assert f.bus.values["Goal_Position"]==goals
+                self.drop = None
             if title=="Playing":
                 assert self.drop_ring is None
             if title=="Show ball":
@@ -200,6 +207,13 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     with ready.checkpoints(HOME) as store:
         ready.run(HOME,store)
     assert len(files)==2 and events.count("Returning")==3
+    if delay>10:
+        assert events.count("Drop now")==3
+    if idle_gap:
+        from scripts.bouncing.dip_audit import waiting
+        assert events.count("Drop now")==4
+        missed = waiting(tmp_path/"waiting/latest.json")
+        assert missed["reason"]=="Idle gap" and missed["triggers"]["prior"] is None
     assert feed.drop_ring is None
     assert feed.colors is None
     assert not (tmp_path/"survey.json").exists()
@@ -207,6 +221,9 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     weight = 0.
     for i,path in enumerate(files):
         data = json.loads(path.read_bytes())
+        if delay>10:
+            waiting = [r for r in data["exchanges"] if r["sampled"]<data["active"]]
+            assert len(waiting)>300 and not any(r["wrote"] for r in waiting)
         if multicolor:
             assert data["summary"]["ball_color"]==("Green","White")[i]
             assert all(not r["wrote"] for r in data["exchanges"] if r["sampled"]<data["active"])

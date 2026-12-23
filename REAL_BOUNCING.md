@@ -2,6 +2,14 @@
 
 ## Current experiment
 
+Ready keeps tracking a steady ball across the old nine-second reset.
+Release only while **Drop now** is visible. If the prompt clears,
+hold the ball over the paddle again until it returns. After a missed
+hold, the last untriggered window can be inspected offline with
+`python -m scripts.bouncing.dip_audit waiting`. It stores only numeric
+observations locally. [Desk 28](artifacts/real_bouncing/desk28/README.md)
+describes the timing tests and the fallback that stayed offline.
+
 The blue preview ring can move lower when only the table camera sees
 the held ball. Wait for **Drop now** before releasing. The new guide
 is optional and never commands a movement. [Desk 23](artifacts/real_bouncing/desk23/README.md)
