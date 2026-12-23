@@ -87,7 +87,8 @@ def test_blurred_fall_and_held_control(case):
     (False,False,.24,False),(False,False,.25,False),(False,False,.30,False),
     (False,False,"rebound",False),(False,False,"leverage",False),
     (False,False,"follow",False),(False,False,"unload",False),
-    (False,False,"previous",False),(False,False,"sluggish",False)])
+    (False,False,"previous",False),(False,False,"sluggish",False),
+    (False,False,"edge",False)])
 def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode,delay,native):
     from scripts.continual.bounce_pitch import strength
     from scripts.bouncing.desk_score import HOME, CL694, build, fake
@@ -108,6 +109,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     previous_unload = delay=="unload"
     previous_rebound = delay=="previous"
     sluggish = delay=="sluggish"
+    edge = delay=="edge"
     if previous_unload or previous_rebound:
         from scripts.bouncing.attempt import Attempt
         prior_unload = Attempt.use_unload
@@ -127,10 +129,20 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     carrying = delay==.30
     rebound = delay=="rebound" or previous_split or previous_unload or previous_rebound
     following = delay=="follow"
-    if rebound or following or sluggish:
+    if rebound or following or sluggish or edge:
         delay = .20
     if carrying or following:
         texture = np.random.default_rng(101).integers(0,255,(480,640),dtype=np.uint8)
+    if edge:
+        from scripts.bouncing.exposure_score import expose
+        images = {}
+        for u in (390,430):
+            for moving in (False,True):
+                im = np.full((480,640,3),140,np.uint8)
+                offsets = range(12) if moving else (0,)
+                expose(im,[[u,154+v] for v in offsets],20,np.array([22.,122.,230.]))
+                gray = np.random.default_rng(216).integers(0,255,(480,640),dtype=np.uint8)
+                images[u,moving] = im,np.roll(gray,-10 if moving else 0,axis=0)
 
     class Feed:
         fast = not native
@@ -228,6 +240,9 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                     mark.update(ball=None,spots=[(x,y,20,hue,1.)] if y<385 else [])
                 if native:
                     mark.update(processed=t+.005,native=True)
+                if edge and x<=430 and elapsed<.05:
+                    color,gray = images[x,elapsed>.01]
+                    mark.update(edge_color=color,gray=gray,transform=np.eye(2,3))
                 if carrying or following:
                     offset = 0 if self.challenged else round(y-154)
                     if following:
@@ -284,6 +299,16 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     weight = 0.
     for i,path in enumerate(files):
         data = json.loads(path.read_bytes())
+        if edge and not i:
+            from scripts.bouncing.console import motion_text
+            assert "Blur cue" in motion_text(data["summary"]["motion"])[1]
+            early, = data["onset"]["edge1"]
+            assert early["stamp"]==pytest.approx(data["active"])
+            assert "edge_color" not in path.read_text()
+            altered = json.loads(path.read_bytes())
+            altered["onset"]["edge1"][0]["width"] = 0.
+            with pytest.raises(ValueError,match="Optical reconstruction mismatch"):
+                replay_record(model,altered)
         assert data["drive"]["requested_speed_raw"]==398
         assert all(("output_caps_raw" in r)==r["wrote"] for r in data["exchanges"])
         if following:
@@ -470,7 +495,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         elif not reset_scene and not native:
             # An early cue can start a small backswing, then reverse well
             # before the 100 ms response reading. Cover both transfer modes.
-            if (delay==.16 and not legacy_mode) or sluggish:
+            if (delay==.16 and not legacy_mode) or sluggish or edge:
                 assert data["pitch"]["weight"]==0.
             elif too_low:
                 assert data["pitch"]["weight"]==1.

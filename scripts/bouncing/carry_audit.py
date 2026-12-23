@@ -82,6 +82,8 @@ def run(seed,case,patches,background,*,detectors=None):
         blade = rim_face(frame)[0]
         mark = tracker.locate(t,frame)
         candidate.frame = t,cv2.cvtColor(frame,cv2.COLOR_BGR2GRAY),IDENTITY
+        if hasattr(candidate,"color"):
+            candidate.color = frame
         if detectors is not None:
             prior.frame = candidate.frame
         for j,detector in enumerate((prior,candidate)):
@@ -91,13 +93,18 @@ def run(seed,case,patches,background,*,detectors=None):
                     actuated[j] = round(t*1000)
         if candidate.released and prior.released:
             break
+    if hasattr(candidate,"edges"):
+        return actuated,candidate.edges,candidate.cue
     return actuated,candidate.events if detectors is None else candidate.checks
 
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("cases",nargs="+",choices=CASES+("plunge","brake","dash"))
-    cli.add_argument("--detach",action="store_true",help="Compare Carry and Detach on identical images")
+    compare = cli.add_mutually_exclusive_group()
+    compare.add_argument("--detach",action="store_true",help="Compare Carry and Detach on identical images")
+    compare.add_argument("--front",choices=("relative","blur","context","retreat"),
+                         help="Compare Detach with early color evidence on identical images")
     cli.add_argument("--background",type=Path)
     cli.add_argument("--folder",type=Path)
     cli.add_argument("--first",type=int,default=159000)
@@ -113,10 +120,24 @@ def main():
     if a.detach:
         from scripts.continual.bounce_detach import Detach, separate
         detectors = Carry,Detach
+    if a.front:
+        from functools import partial
+        from scripts.continual.bounce_detach import Detach
+        from scripts.continual.bounce_edge import Edge
+        detectors = Detach,partial(Edge,mode=a.front)
     for case in a.cases:
         rows = [run(i,case,patches,bg,detectors=detectors) for i in range(a.first,a.first+a.count)]
         scores[case] = rows
         trials = [x for x in rows if x is not None]
+        if a.front:
+            pairs = [t for t,_,_ in trials]
+            print(case,dict(acquired=len(trials),prior=sum(u is not None for u,v in pairs),
+                            candidate=sum(v is not None for u,v in pairs),
+                            gained=sum(u is None and v is not None for u,v in pairs),
+                            lost=sum(u is not None and v is None for u,v in pairs),
+                            earlier=sum(u is not None and v is not None and v<u for u,v in pairs),
+                            edge=sum(cue=="edge" for _,_,cue in trials)),flush=True)
+            continue
         events = [row for _,records in trials for row in records]
         counts = (dict(checked=len(events),separated=sum(map(separate,events))) if a.detach else
                   dict(observed=len(events),rejected=sum(map(coupled,events))))

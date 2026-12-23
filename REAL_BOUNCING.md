@@ -297,7 +297,12 @@ not change the commands or trigger stops.
 
 The trigger frame readout shows the last estimated ball height above
 the starting paddle and the time since the frame reached the host.
-It excludes shutter and USB delays. The separate `summary.approach`
+**Table cue** or **Paired cue** identifies a descent confirmed by the
+table alone or both cameras. **Separation** indicates that a second
+frame resolved ambiguous hand motion. **Blur cue** means the lower
+edge of the ball moved and spread while texture above it stayed put
+or moved up. These labels describe the release decision.
+Host age excludes shutter and USB delays. The separate `summary.approach`
 estimates use the last two heights or the fall from the held height
 to project arrival in milliseconds from activation. They can be late
 by a full frame or more. They are diagnostics only.
@@ -345,6 +350,15 @@ of a fall up to 50 ms after the table frame if it is already available.
 The table view must show descent against a stable blade. When both
 views lose the falling ball, a drop can still be missed. See the
 [release tests and archived misses](artifacts/real_bouncing/desk13/README.md).
+
+With direct camera input, Ready can recognize early motion from the
+color streak below a held ball. It tries this on the first drop and
+while early joint response remains weak. A short jump to a much lower
+object can also be ignored when its size changes or wrist confirmation
+is missing. These tests use the ordinary drop pose and add no setup
+steps. Lowering the ball by hand can still start a stroke. The local
+log stores numeric comparisons in `onset.edge1` and timestamps under
+`onset.ignored_jumps`. See [Desk 39](artifacts/real_bouncing/desk39/README.md).
 
 The table tracker briefly searches near a recently seen ball for a
 washed-out streak if the regular detector misses it or jumps elsewhere.

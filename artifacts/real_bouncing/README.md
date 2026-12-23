@@ -21,6 +21,14 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 39](desk39/README.md) checks sudden tracking jumps and uses
+color blur for earlier release on slow arms. False starts dropped
+from 354 to 46 on 400 simulated holds with a lower distractor.
+Across 312 rendered drops, first upward hits rose from 161 to 166
+and repeat returns from 110 to 112 at matched timing. Adding 1 ms
+of table processing on the varied panel erased the repeat gain.
+Fast hand lowering still causes false starts.
+
 [Desk 38](desk38/README.md) reuses the opening lift after a visible
 rise on slow arms. In 624 simulated attempts, two assisted hits and
 a settled return rose from 237 to 265. Only three extra successes

@@ -81,7 +81,9 @@ def motion_text(report):
                     f" ({lo:+d} to {hi:+d})")
     mark = report.get("start_mark")
     if mark is not None:
-        details += f"\nTrigger frame   ·   Ball height ≈ {mark['height_mm']} mm   ·   Host age {mark['age_ms']} ms"
+        cue = {"edge":"Blur cue","separated":"Separation","table":"Table cue","paired":"Paired cue"}
+        label = cue.get(mark.get("cue"),"Trigger frame")
+        details += f"\n{label}   ·   Ball height ≈ {mark['height_mm']} mm   ·   Host age {mark['age_ms']} ms"
     if report.get("peak_axes_mm_s") is not None:
         values = "   /   ".join(f"{v:+.0f}" for v in report["peak_axes_mm_s"][1:4])
         details += (f"   ·   At peak (mm/s)   {values}" if mark is not None else

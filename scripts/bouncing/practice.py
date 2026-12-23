@@ -235,6 +235,8 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
                     stats["approach"]["aligned_fall_ms"] = stats["approach"]["fall_ms"]-timing["delay_ms"]
             if trial.motion is not None and stats["approach"] is not None:
                 trial.motion["start_mark"] = {k:stats["approach"][k] for k in ("height_mm","age_ms")}
+                if hasattr(trial.frames.track,"edges"):
+                    trial.motion["start_mark"]["cue"] = trial.frames.track.cue
             stats["motion"] = trial.motion
             if trial.frames.transforms:
                 record["table_transforms"] = trial.frames.transforms
@@ -331,6 +333,9 @@ class Replay(Attempt):
                     raise ValueError("Invalid pause profile")
                 self.frames.use_pause()
                 self.frames.restore_context(onset)
+                if ("edge1" in onset and "pitch" in data and
+                        onset["edge_enabled"]!=(data["pitch"]["weight"]==0.)):
+                    raise ValueError("Release profile does not match pitch response")
                 # Repeating Ready owns its wait limit. Replay ends at the
                 # last recorded exchange, including any extended quiet hold.
                 self.managed_wait = True

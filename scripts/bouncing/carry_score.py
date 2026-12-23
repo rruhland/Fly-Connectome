@@ -59,6 +59,9 @@ class Comparison(Rim):
                 stream[-1]["processed"] += .0005
                 if self.context_enabled(k):
                     stream[-1]["gray"] = cv2.cvtColor(rig.frame,cv2.COLOR_BGR2GRAY)
+                    if getattr(rig,"edge_color",False):
+                        stream[-1]["edge_color"] = rig.frame
+                        stream[-1]["processed"] += getattr(rig,"edge_cost",0.)
                     if self.study!="equal":
                         stream[-1]["processed"] += .0003
         camera.capture = context

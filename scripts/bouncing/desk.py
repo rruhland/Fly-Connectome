@@ -79,8 +79,24 @@ class DeskFrames:
         self.carry = self.track = Detach(self.track.blade,timing=self.wrist_times,
                                          replay=replay,checks=checks)
 
+    def use_edge(self, *, enabled=True, replay=None, checks=None, edges=None):
+        from scripts.continual.bounce_edge import Edge
+        if not self.latest_wrist or self.wrist_times:
+            raise ValueError("Expected a fresh desk pause")
+        self.carry = self.track = Edge(self.track.blade,timing=self.wrist_times,enabled=enabled,
+                                      replay=replay,checks=checks,edges=edges)
+
     def restore_context(self,record):
-        if "separation" in record:
+        if "edge1" in record:
+            if (not all(isinstance(record.get(k),list)
+                        for k in ("context","separation","edge1","ignored_jumps"))
+                    or type(record.get("edge_enabled")) is not bool
+                    or (not record["edge_enabled"] and record["edge1"])):
+                raise ValueError("Invalid edge history")
+            self.use_edge(replay=record["context"],checks=record["separation"],edges=record["edge1"],
+                          enabled=record["edge_enabled"])
+            self.carry.expected_skips = record["ignored_jumps"]
+        elif "separation" in record:
             if not isinstance(record.get("context"),list) or not isinstance(record["separation"],list):
                 raise ValueError("Invalid separation history")
             self.use_detach(replay=record["context"],checks=record["separation"])
@@ -94,6 +110,10 @@ class DeskFrames:
             record["context"] = self.carry.events
             if hasattr(self.carry,"checks"):
                 record["separation"] = self.carry.checks
+            if hasattr(self.carry,"edges"):
+                record["edge1"] = self.carry.edges
+                record["edge_enabled"] = self.carry.enabled
+                record["ignored_jumps"] = self.carry.skipped
 
     def locked(self,sampled):
         anchor = self.track.rest if self.latest_wrist else self.track.anchor
@@ -134,6 +154,8 @@ class DeskFrames:
                 self.transforms.append([t,None if transform is None else transform.tolist()])
             if self.carry is not None and not self.track.released:
                 self.carry.frame = t,row.get("gray"),marks.get("transform")
+                if hasattr(self.carry,"color"):
+                    self.carry.color = row.get("edge_color")
             yield t,key,marks["blade"],None,pair
 
     def point(self,t,blade,pair,center):

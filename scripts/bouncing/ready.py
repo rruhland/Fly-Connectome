@@ -137,7 +137,7 @@ class Ready:
         note = ""
         if trial.desk and self.role=="pan":
             trial.frames.use_pause()
-            trial.frames.use_detach()
+            trial.frames.use_edge(enabled=self.pitch_weight==0.)
             trial.use_relay()
             trial.start_stroke()
             trial.pitch_weight = self.pitch_weight
