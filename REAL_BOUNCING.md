@@ -160,6 +160,16 @@ The table view must show descent against a stable blade. When both
 views lose the falling ball, a drop can still be missed. See the
 [release tests and archived misses](artifacts/real_bouncing/desk13/README.md).
 
+The table tracker briefly searches near a recently seen ball for a
+washed-out streak if the regular detector misses it or jumps elsewhere.
+Once released, the learner allows for exposure blur by projecting recent
+descending positions an extra 45% of the observed frame interval, within
+the original 90 ms limit. The recorded mark, time and release decision
+use the measured position. New `pause2` logs replay this timing.
+[Rendered tests](artifacts/real_bouncing/desk14/README.md) improved
+repeat counts but still missed releases. This timing estimate has not
+been validated during a physical bounce.
+
 The default uses the configured table and wrist views. It assumes an
 upright side view of the drop, an approximately 152 mm blade, a level
 start and enough color contrast to see orange and red. It estimates

@@ -92,6 +92,8 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         pytest.skip("Requires the sibling Sandbox fixture")
     if legacy_mode:
         monkeypatch.setattr("scripts.bouncing.attempt.Attempt.use_follow_through",lambda t:None)
+        from scripts.continual.bounce_time import Clock
+        monkeypatch.setattr("scripts.bouncing.ready.ExposureClock",Clock)
     model = CL694()
     arm = build(model,HOME,"reset")[0].motor.__self__.player.arm
     f,c,s = fake()
@@ -175,7 +177,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                                              offset=[0.]*5)
         assert data["pitch"]["weight"]==weight
         assert i in refreshed
-        assert data["onset"]["profile"]=="pause1"
+        assert data["onset"]["profile"]==("pause1" if legacy_mode else "pause2")
         assert len(data["onset"]["wrist"])==len(data["marks"])
         measured = strength(data["pitch"]["travel_deg"])
         if measured is not None:

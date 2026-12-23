@@ -11,6 +11,7 @@ import numpy as np
 from scripts.continual.bounce_arc import report as desk_arcs
 from scripts.continual.bounce_pitch import response
 from scripts.continual.bounce_equilibrium import Equilibrium
+from scripts.continual.bounce_exposure import ExposureClock
 from scripts.continual.bounce_contact import candidates
 from scripts.continual.bounce_compete import Memory
 from scripts.continual.bounce_mount import Mounted
@@ -148,7 +149,8 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
     if trial.follow is not None:
         record["follow"] = "follow1" if trial.drop.learner.baseline is not None else "carry1"
     if trial.desk and trial.frames.latest_wrist:
-        record["onset"] = dict(profile="pause1",wrist=trial.frames.wrist_times[:len(trial.marks)])
+        profile = "pause2" if isinstance(trial.drop.clock,ExposureClock) else "pause1"
+        record["onset"] = dict(profile=profile,wrist=trial.frames.wrist_times[:len(trial.marks)])
     if trial.pitch_weight is not None:
         profile = "pitch2" if trial.lift_range is not None else "pitch1"
         record["pitch"] = dict(profile=profile,weight=trial.pitch_weight,
@@ -236,10 +238,12 @@ class Replay(Attempt):
             self.use_desk(data["survey"]["blade"],data["survey"]["fast"])
             if "onset" in data:
                 onset = data["onset"]
-                if (not isinstance(onset,dict) or onset.get("profile")!="pause1"
+                if (not isinstance(onset,dict) or onset.get("profile") not in ("pause1","pause2")
                         or not isinstance(onset.get("wrist"),list)):
                     raise ValueError("Invalid pause profile")
                 self.frames.use_pause()
+                if onset["profile"]=="pause2":
+                    self.drop.clock = ExposureClock()
                 for sample,marks,timing in zip(data["samples"],data["marks"],onset["wrist"],strict=True):
                     if timing is None and marks[2] is None:
                         continue

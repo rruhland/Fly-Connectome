@@ -21,6 +21,15 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 14](desk14/README.md) closes the simulation loop through rendered
+table exposures. Real desk backgrounds make a useful stress test.
+Searching locally for a washed-out ball and projecting recent descent
+through part of an exposure improved repeats with recovery from 10 to
+18 of 96 drops. Both policies detected 75 releases. On 36 separate
+synthetic scenes, restarting each drop or freezing the inverse scored
+nine repeats versus seven with continual learning. Motor credit and
+real release acquisition remain open.
+
 [Desk 13](desk13/README.md) adds a steady hold before **Drop now** and
 checks for descent using both camera buffers after every encoder read.
 False starts fell from 332 to zero in 1,680 simulated negative trials.

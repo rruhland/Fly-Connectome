@@ -194,6 +194,61 @@ class LightTrack(OrangeTrack):
         return None
 
 
+class Streak(LightTrack):
+    """Short fallback seeded by a regular detection, never by its own output."""
+    def __init__(self):
+        super().__init__()
+        self.seed = None
+
+    @staticmethod
+    def recover(image,prior):
+        """Relax saturation locally where a moving ball mixes with the background."""
+        x,y,r = prior
+        rows,cols = image.shape[:2]
+        x0,x1 = max(0,int(x-3.2*r)),min(cols,int(x+3.2*r))
+        y0,y1 = max(0,int(y-8*r)),min(rows,int(y+10*r))
+        if x0>=x1 or y0>=y1:
+            return None
+        hsv = cv2.cvtColor(image[y0:y1,x0:x1],cv2.COLOR_BGR2HSV)
+        mask = cv2.inRange(hsv,(7,80,48),(31,255,255))
+        mask = cv2.morphologyEx(mask,cv2.MORPH_OPEN,np.ones((3,3),np.uint8))
+        mask = cv2.morphologyEx(mask,cv2.MORPH_CLOSE,np.ones((5,5),np.uint8))
+        choices = []
+        for c in cv2.findContours(mask,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_SIMPLE)[0]:
+            a,b,w,h = cv2.boundingRect(c)
+            if (not 1.2*r<w<2.6*r or not 1.45*r<h<5.8*r
+                    or min(a,b,x1-x0-a-w,y1-y0-b-h)<2):
+                continue
+            area = cv2.contourArea(c)
+            if area<max(1.65*r*r,.53*w*h):
+                continue
+            m = cv2.moments(c)
+            u,v = x0+m["m10"]/area,y0+m["m01"]/area
+            if abs(u-x)<1.55*r and abs(v-y)<8*r:
+                choices.append((abs(u-x)+.25*abs(v-y),u,v))
+        if choices:
+            _,u,v = min(choices)
+            return u,v,r
+        return None
+
+    def locate(self,stamp,image):
+        mark = super().locate(stamp,image)
+        if self.seed is not None:
+            t,prior = self.seed
+            x,y,r = prior
+            dt = stamp-t
+            if r>=15 and 0<dt<.115:
+                if (mark is None or not .69*r<mark[2]<1.52*r
+                        or abs(mark[0]-x)>2*r or abs(mark[1]-y)>9*r):
+                    found = self.recover(image,prior)
+                    if found is not None:
+                        self.last = stamp,found
+                        return found
+        if mark is not None:
+            self.seed = stamp,mark
+        return mark
+
+
 class Views:
     """Use the monitor if present. Otherwise open the LeLab cameras locally."""
     def __init__(self,*,orange=False,fast=False,desk=False):
@@ -245,7 +300,7 @@ class Views:
         camera = self.cameras[index]
         stamp = 0.
         detector = Appearance(ellipses=True,rescue=True,dim=True)
-        orange = LightTrack() if self.desk else OrangeTrack()
+        orange = (Streak() if index==0 else LightTrack()) if self.desk else OrangeTrack()
         scene = Scene() if self.desk and index==0 else None
         conn = HTTPConnection(*ADDRESS,timeout=2)
         try:

@@ -7,6 +7,7 @@ import numpy as np
 from scripts.continual.bounce_pitch import response, strength
 from scripts.continual.bounce_motion import lift_note
 from scripts.continual.bounce_equilibrium import Equilibrium
+from scripts.continual.bounce_exposure import ExposureClock
 from .attempt import Attempt, EndTrial
 from .checkpoint import Checkpoints, identity
 from .desk import Desk
@@ -123,6 +124,7 @@ class Ready:
         note = ""
         if trial.desk and self.role=="pan":
             trial.frames.use_pause()
+            trial.drop.clock = ExposureClock()
             trial.start_stroke()
             trial.pitch_weight = self.pitch_weight
             trial.follow_rise()
