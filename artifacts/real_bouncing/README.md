@@ -21,6 +21,14 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 43](desk43/README.md) tested delaying the shoulder and elbow
+using their learned responses. With Desk 42's second lift, repeat
+returns rose from 119 to 145 on 472 fresh simulated attempts. Three-hit
+returns fell from 30 to 26. In a separate simulated comparison, an
+initially level paddle increased three-hit returns from 19 to 35 in
+240 attempts. Estimating the face angle relative to gravity from an
+ordinary drop remains open. Ready is unchanged.
+
 [Desk 42](desk42/README.md) found that even the best sampled wrist
 speeds produced at most 33.3 mm of rise at the same second impacts in
 48 low-rebound simulations. A revised lift schedule improved repeat
