@@ -67,7 +67,13 @@ def motion_text(report):
         title = (f"Lift at predicted arrival ≈ {crossing['lift_mm']:.0f} mm{caution}"
                  f"   ·   Peak {report['estimated_lift_mm']:.1f} mm"
                  f"{rate}{lag}")
-    details = (f"Shoulder / elbow / wrist flex    ·    Target change {angles('target_deg')}\n"
+    proposals = report.get("lift_proposals")
+    change = ""
+    if proposals:
+        change = f"   ·   Lift proposals changed {proposals['changed']}/{proposals['compared']}"
+        if proposals["first_ms"] is not None:
+            change += f" (first +{proposals['first_ms']} ms)"
+    details = (f"Shoulder / elbow / wrist flex    ·    Target change {angles('target_deg')}{change}\n"
                f"Measured span {angles('travel_deg')}    ·    Response {delays}")
     mark = report.get("start_mark")
     if mark is not None:

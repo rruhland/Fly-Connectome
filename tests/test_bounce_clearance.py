@@ -123,3 +123,20 @@ def test_current_and_table_inverse_share_the_interpolated_goal(mode,desired):
     proposed = model.command(aim,velocity,2.5)
     np.testing.assert_allclose(proposed[1:4],desired)
     assert learner.prior[0,0]==2. and learner.model.n==0
+    if mode=="up":
+        from scripts.bouncing.console import motion_text
+        # Mutating the player result later cannot rewrite the comparison.
+        proposed[:] = 1.
+        assert learner.model.command.__self__.lift_report([],0.) is None
+        comparison = learner.model.command.__self__
+        log = [dict(sampled=1.+i/30) for i in range(4)]
+        comparison.lift_deltas.extend([(2,np.zeros(3)),(4,np.full(3,.001)),
+                                       (6,np.array([.02,0.,0.])),(6,np.zeros(3)),
+                                       (8,np.ones(3))])
+        report = comparison.lift_report(log,1.)
+        assert report==dict(compared=4,changed=2,first_ms=0,peak_deg=round(np.degrees(.08),5))
+        report = comparison.lift_report(log,log[1]["sampled"])
+        assert report==dict(compared=3,changed=1,first_ms=67,peak_deg=round(np.degrees(.0016),5))
+        motion = dict(estimated_up_mm_s=0,estimated_lift_mm=0,span_ms=99,
+                      response_ms=[None]*5,target_deg=[0]*5,travel_deg=[0]*5,lift_proposals=report)
+        assert "Lift proposals changed 1/3 (first +67 ms)" in motion_text(motion)[1]

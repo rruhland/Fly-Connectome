@@ -279,6 +279,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             assert "response_window" not in data
         else:
             assert data["lift_readout"]=="contrast1"
+            assert "lift_proposals" in data["summary"]["motion"]
             window = data["response_window"]
             assert window["profile"]=="peak1"
             penalty = np.array(window["penalty"])
@@ -314,6 +315,13 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         audit = replay(model,path)
         if not legacy_mode:
             from scripts.bouncing.practice import replay_record
+            if i==0 and not reset_scene:
+                bad = json.loads(path.read_bytes())
+                counts = bad["summary"]["motion"]["lift_proposals"]
+                assert 0<=counts["changed"]<=counts["compared"]
+                counts["changed"] += 1
+                with pytest.raises(ValueError,match="Lift proposal summary"):
+                    replay_record(model,bad)
             bad = json.loads(path.read_bytes())
             bad["response_window"]["penalty"][0][0] = 2.
             with pytest.raises(ValueError,match="Invalid response penalty"):

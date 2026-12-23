@@ -38,6 +38,7 @@ class Contrast:
             raise ValueError("Unknown inverse comparison")
         self.learner,self.mode = learner,mode
         self.original = learner.model.command
+        self.lift_deltas = []
         learner.model.command = self.command
 
     def command(self,goal,velocity,remaining):
@@ -66,7 +67,30 @@ class Contrast:
         if self.mode in ("strike","away"):
             up = (remaining<=4.)==(self.mode=="strike")
         a[PITCH] = (np.minimum if up else np.maximum)(a[PITCH],base[PITCH])
+        if self.mode=="up":
+            # Snapshot before the player clips or rescales the action.
+            self.lift_deltas.append((learner.tick,base[PITCH]-a[PITCH]))
         return a
+
+    def lift_report(self,log,active):
+        """Same-state proposal differences on completed exchanges only."""
+        if active is None or self.mode!="up":
+            return None
+        # A bus exchange spans two table ticks. Multiple inverse reads in
+        # one exchange count once. Ignore an interrupted final proposal.
+        changes = {}
+        for tick,delta in self.lift_deltas:
+            i = tick//2
+            if i>=len(log) or log[i]["sampled"]<active:
+                continue
+            degrees = np.degrees(delta*self.learner.stride[PITCH])
+            changes[i] = max(changes.get(i,0.),float(degrees.max()))
+        if not changes:
+            return None
+        changed = [i for i,value in changes.items() if value>=360/4095]
+        first = round(1000*(log[min(changed)]["sampled"]-active)) if changed else None
+        return dict(compared=len(changes),changed=len(changed),first_ms=first,
+                    peak_deg=round(max(changes.values()),5))
 
 
 class Clearance:

@@ -196,6 +196,8 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
             from scripts.continual.bounce_sync import registration
             stats["approach"] = approach(trial.samples,trial.center,trial.active)
             trial.motion = motion_report(record,trial.views.arm)
+            if trial.motion is not None and trial.contrast is not None:
+                trial.motion["lift_proposals"] = trial.contrast.lift_report(log,trial.active)
             if trial.motion is not None:
                 timing = registration(trial.samples,trial.marks,trial.active,trial.frames.track.blade,
                                       log,terminal,trial.views.arm)
@@ -420,6 +422,11 @@ def replay_record(model,data,*,audit=None):
             raise ValueError(f"Unexpected target rounding at exchange {i}")
         trial.acknowledge(issued)
         previous = r
+    motion = data["summary"].get("motion")
+    if motion and "lift_proposals" in motion:
+        if (trial.contrast is None or
+                trial.contrast.lift_report(data["exchanges"],trial.active)!=motion["lift_proposals"]):
+            raise ValueError("Lift proposal summary mismatch")
     if "wrist_relay" in data and data["wrist_relay"].get("uses")!=[
             [t,w] for t,w,*_ in trial.relay.used]:
         raise ValueError("Wrist fallback timing mismatch")

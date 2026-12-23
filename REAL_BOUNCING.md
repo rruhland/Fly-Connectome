@@ -2,6 +2,15 @@
 
 ## Current experiment
 
+After a drop, **Lift proposals changed** shows how often the online
+inverse selected a different shoulder, elbow or wrist flex increment
+from the table inverse at the same state. For example, **3/15 (first
++67 ms)** means three of 15 compared exchanges differed by at least
+one encoder count, starting 67 ms after activation. These proposals
+precede scaling, limits and rounding. Use **Measured span** to see
+how far the joints moved. [Desk 31](artifacts/real_bouncing/desk31/README.md)
+explains the comparison and the offline feedback delay experiment.
+
 While Ready waits, **Ball too low** means both cameras see the ball
 too close to the paddle. Raise it toward the dashed ring. If the ring
 moves down because the wrist camera lost the ball, follow it and hold

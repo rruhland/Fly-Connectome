@@ -21,6 +21,12 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 31](desk31/README.md) shows how often the online inverse
+changes a lift proposal in Ready. Delaying feedback credit by two
+samples improved reconstruction of larger commands in simulation.
+It tied the frozen inverse at 20 repeats with recovery on 96 rendered
+drops and stays offline.
+
 [Desk 30](desk30/README.md) extends the lower-ring suggestion to
 additional ball colors and explains low holds while waiting. With the
 top of the wrist view clipped and a saved room background, detected
