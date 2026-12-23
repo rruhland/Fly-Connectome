@@ -91,7 +91,8 @@ def panel(first,count,*,transfer=False,mode="loaded",initial=None,roles=None,tri
                     if stroke is not None:
                         stroke(t,k)
                 if camera_factories is not None:
-                    plant["camera_factory"] = camera_factories[k]
+                    plant["camera_factory"] = (camera_factories(k,weights[k])
+                                               if callable(camera_factories) else camera_factories[k])
                 r,t = run(model,arm,seed,body,role,configure=configure,memory=memory.get(k),
                           start_factory=partial(start,lift_counts=(counts,160,160)),
                           after=recovery(seed,body.noise),**plant)

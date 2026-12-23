@@ -6,8 +6,18 @@ import pytest
 
 from scripts.bouncing.desk_score import CL694, HOME, build, start
 from scripts.bouncing.practice import Replay, replay, save
+from scripts.bouncing.ready import Ready, IdleGap, EndTrial
 from scripts.bouncing.sandbox_demo import SANDBOX
-from scripts.continual.bounce_stroke import lead, start_earlier
+from scripts.continual.bounce_pitch import strength
+from scripts.continual.bounce_stroke import lead, start_earlier, refresh_camera
+
+
+def test_weak_early_response_selects_newer_camera_sample():
+    assert refresh_camera(0.)
+    assert refresh_camera(strength(.65))
+    assert not refresh_camera(strength(.75))
+    assert not refresh_camera(strength(1.5))
+    assert not refresh_camera(None)
 
 
 def test_lead_uses_only_early_travel_and_preserves_optical_deadline():
@@ -92,3 +102,45 @@ def test_origin_replay_uses_actual_acknowledgements(desk,advance,tmp_path):
     data["stroke"]["origin"] = "yes"
     with pytest.raises(ValueError,match="Invalid stroke profile"):
         Replay(model,data)
+
+
+@pytest.mark.parametrize("change",["none","held","playing"])
+def test_camera_result_during_feedback_read(desk,change,tmp_path):
+    trial,step = held(desk)
+    if change=="playing":
+        step(164)
+        assert trial.active is not None
+    start_time = trial.session.last+.022
+    clock = [start_time]
+    trial.session.clock = lambda:clock[0]
+    owner = Ready.__new__(Ready)
+    owner.notify = lambda *_:None
+    previous = trial.session.follower.holding_status
+    latest = []
+    def readback():
+        value = previous()
+        clock[0] += .011
+        row = dict(mode="auto",fast=True,stamp=start_time-.003,processed=start_time+.006,
+                   native=True,ball=[410,168,22],blade=[410,375])
+        if change!="none":
+            row["scene"] = 2
+        latest.extend([row,dict(row,stamp=start_time+.003,processed=start_time+.014,
+                                ball=[410,205,22],scene=3)])
+        return value
+    trial.session.follower.holding_status = readback
+    owner.feed = SimpleNamespace(fast=True,read=lambda:dict(table=latest,arm=latest))
+    count = len(trial.samples)
+    def cycle():
+        return trial.cycle(lambda t:owner.snapshot(trial,t),start_time+.05)
+    if change!="none":
+        with pytest.raises(IdleGap if change=="held" else EndTrial):
+            cycle()
+        assert len(trial.samples)==count and trial.session.stopped
+        return
+    row = cycle()
+    assert row["sampled"]==trial.active==clock[0]
+    assert len(trial.samples)==count+1
+    assert trial.samples[-1]["stamp"]==start_time-.003
+    path = save(trial,"Demo",demo=True,root=tmp_path)
+    assert json.loads(path.read_bytes())["summary"]["table_during_read"]==1
+    assert replay(desk[0],path)["verified"]==len(trial.session.log)

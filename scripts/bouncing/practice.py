@@ -176,6 +176,11 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
                 record["table_processing"] = trial.frames.processing
                 stats["table_processing_ms_p50_p95"] = np.percentile(
                     [1000*(end-t) for t,end,_ in trial.frames.processing],[50,95]).round(2).tolist()
+                starts = {row["sampled"]:row["start"] for row in log}
+                completed = {t:end for t,end,_ in trial.frames.processing}
+                stats["table_during_read"] = sum(
+                    starts[r["sampled"]]<completed[r["stamp"]]<=r["sampled"]
+                    for r in trial.samples if r["sampled"] in starts and r["stamp"] in completed)
             record["desk_arcs"] = desk_arcs(trial.samples,trial.center,trial.active)
         else:
             trial.outcome = optical_report(record,trial.views.arm)

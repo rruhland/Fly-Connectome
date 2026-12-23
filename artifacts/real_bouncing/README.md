@@ -24,8 +24,10 @@ bounced the physical ball here. Control of a different arm is unverified.
 [Desk 10](desk10/README.md) corrects the starting reference used to
 calculate the first learned joint increment under load. Repeated assisted
 rises with recovery improved from 28 to 41 of 192 simulated drops. A
-frozen table motor with the same correction also scored 41. Additional
-timing advance remains experimental.
+frozen table motor with the same correction also scored 41. In a separate
+192-drop test, refreshing the camera snapshot during encoder readback for
+sluggish drives raised repeats with recovery from 41 to 47. The additional
+inverse timing shift remains experimental.
 
 [Desk 09](desk09/README.md) removes duplicate detection and JPEG conversion
 from local Ready. In archived replay, median table processing took about

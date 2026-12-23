@@ -132,7 +132,10 @@ class Attempt:
         views = self.views
         if not self.desk:
             views.observe(sampled,q)
-        for t,key,blade,_,pair in self.frames.take(self.data,self.readout):
+        # A live desk can snapshot the already processed camera buffers
+        # after the encoder read. Never wait for another exposure here.
+        data = self.data(self.readout) if callable(self.data) else self.data
+        for t,key,blade,_,pair in self.frames.take(data,self.readout):
             if key != views.key:
                 if not self.desk:
                     views.moved = True
@@ -314,4 +317,8 @@ class Attempt:
 
     def cycle(self, data, deadline):
         self.data = data
-        return self.session.cycle(self,self.choose,deadline=deadline)
+        try:
+            return self.session.cycle(self,self.choose,deadline=deadline)
+        finally:
+            if callable(data):
+                self.data = None  # Do not retain the owner's live observation callback.

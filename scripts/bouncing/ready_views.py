@@ -284,6 +284,7 @@ class Views:
                     if scene is not None:
                         # Retain raw measurements for survey, lift and stereo.
                         row["registered"] = scene.observe(image,ball,face,shape)
+                    if self.desk:
                         row["processed"] = time.perf_counter()
                         row["native"] = native
                     self.rows[index].append(row)

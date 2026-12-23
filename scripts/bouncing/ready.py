@@ -7,6 +7,7 @@ import numpy as np
 from scripts.continual.bounce_pitch import response, strength
 from scripts.continual.bounce_motion import lift_note
 from scripts.continual.bounce_equilibrium import Equilibrium
+from scripts.continual.bounce_stroke import refresh_camera
 from .attempt import Attempt, EndTrial
 from .checkpoint import Checkpoints, identity
 from .desk import Desk
@@ -89,6 +90,18 @@ class Ready:
                                    "Holding. Clear the path and press Ready to retry.")
         return False
 
+    def snapshot(self,trial,sampled):
+        """Use only marks that were available by this feedback sample."""
+        data = {k:[r for r in rows if r["stamp"]<=sampled and r.get("processed",0.)<=sampled]
+                for k,rows in self.feed.read().items()}
+        check(data,sampled,fast=self.feed.fast)
+        if trial.views.changed(data,waiting=trial.active is None):
+            self.notify("Finding paddle","Acquiring the new table view")
+            if trial.active is None:
+                raise IdleGap()
+            raise EndTrial("Camera reference changed")
+        return data
+
     def play(self,store,*,comparison=False):
         session = self.session()
         session.idle_readback = True
@@ -117,6 +130,9 @@ class Ready:
                 trial.equilibrium = Equilibrium(translate=False,trim=True)
                 note = lift_note(trial.home,trial.limits)
         learner = trial.drop.learner
+        refresh = trial.desk and refresh_camera(trial.pitch_weight)
+        def latest(sampled):
+            return self.snapshot(trial,sampled)
         reason = "Hold"
         try:
             for data,deadline in self.windows():
@@ -131,7 +147,7 @@ class Ready:
                     self.notify("Finding paddle","Acquiring the new table view")
                     return trial.active is not None
                 before = trial.active
-                row = trial.cycle(data,deadline)
+                row = trial.cycle(latest if refresh else data,deadline)
                 if trial.active is None:
                     if trial.desk:
                         cue = trial.frames.track
@@ -163,7 +179,7 @@ class Ready:
             return False
         except EndTrial as exc:
             reason = str(exc)
-            if reason in ("Time limit","Optical stream expired"):
+            if reason in ("Time limit","Optical stream expired","Camera reference changed"):
                 return True
             raise
         except BaseException as exc:

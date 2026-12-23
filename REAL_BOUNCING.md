@@ -121,8 +121,14 @@ The table caption shows milliseconds from camera read completion to the
 tracked, aligned observation. This excludes exposure, USB buffering and the
 subsequent wait for a motor cycle. Each saved desk drop with timing samples
 includes `table_processing` rows of capture time, processed time and a direct
-camera flag, plus `summary.table_processing_ms_p50_p95`. See the
-[offline comparison](artifacts/real_bouncing/desk09/README.md).
+camera flag, plus `summary.table_processing_ms_p50_p95`. On the first drop
+and after a weak early lift response, Ready checks the camera buffers
+again after reading the encoders. When the joints respond quickly it
+keeps the earlier snapshot for the whole attempt. It uses only observations
+completed by the feedback timestamp. `summary.table_during_read` counts
+consumed table frames completed during encoder reads. See the
+[offline timing comparison](artifacts/real_bouncing/desk09/README.md)
+and [feedback tests](artifacts/real_bouncing/desk10/README.md#feedback-timing).
 
 The default uses the configured table and wrist views. It assumes an
 upright side view of the drop, an approximately 152 mm blade, a level

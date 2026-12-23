@@ -2,6 +2,11 @@
 import math
 
 
+def refresh_camera(weight):
+    """Give a slower drive earlier access to marks, including the first drop."""
+    return weight==0.
+
+
 def lead(weight):
     """Up to 50 ms extra for a sluggish response, none for a fast one."""
     if not 0.<=weight<=1.:

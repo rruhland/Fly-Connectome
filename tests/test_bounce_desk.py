@@ -140,6 +140,12 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         files.append(save(trial,reason,demo=True,root=root))
     ready = Ready(model,f,c,s,rig,feed,feed,Event(),feed.message,root=tmp_path,
                   clock=lambda:feed.now,recorder=record)
+    refreshed = set()
+    snapshot = ready.snapshot
+    def observed(trial,sampled):
+        refreshed.add(len(files))
+        return snapshot(trial,sampled)
+    monkeypatch.setattr(ready,"snapshot",observed)
     with ready.checkpoints(HOME) as store:
         ready.run(HOME,store)
     assert len(files)==2 and events.count("Returning")==3
@@ -156,6 +162,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             assert data["equilibrium"]==dict(profile="hold1",translate=False,trim=True,
                                              offset=[0.]*5)
         assert data["pitch"]["weight"]==weight
+        assert (i in refreshed)==(weight==0.)
         measured = strength(data["pitch"]["travel_deg"])
         if measured is not None:
             weight = measured

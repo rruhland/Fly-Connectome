@@ -139,3 +139,68 @@ python -m scripts.bouncing.stroke_score --first 97900 --transfer --out runs/desk
 python -m scripts.bouncing.stroke_score --slow --count 40 --first 98000 --out runs/desk/joint98000.json
 python -m scripts.bouncing.stroke_score --slow --count 40 --first 98100 --transfer --out runs/desk/joint98100.json
 ```
+
+## Feedback timing
+
+The encoder transaction often overlaps image processing. In the newer
+snapshot experiment the desk takes the latest completed marks after
+reading the joints. Reject any frame captured or processed after the
+feedback timestamp. A changed scene during that read invalidates the old
+cue and triggers reacquisition. The fake bus test checks a mark completed
+6 ms into an 11 ms read, another completed at 14 ms, and camera changes
+both while waiting and during play.
+
+Both arms of the experiment use the corrected starting reference.
+Use the original 9/1 ms processing model. Only the earlier snapshot pays
+the additional 11 ms. Scores below use the same definitions as above.
+
+| Matched cases | Up, earlier / newer | Band | Returns | Repeat | Switch |
+|---|---:|---:|---:|---:|---:|
+| 96 table start | 55 / 60 | 39 / 38 | 93 / 93 | 20 / 19 | 12 / 11 |
+| 96 private start | 55 / 60 | 38 / 38 | 93 / 93 | 20 / 21 | 12 / 12 |
+| 192 new, table start | 108 / 118 | 68 / 85 | 182 / 183 | 40 / 36 | 6 / 4 |
+
+Table starts gained 22 repeat-and-return cases and displaced 27.
+The changed panels declined from 32 to 24. Frozen scored 22 then 34 with
+newer frames. On the first 96, fresh scored 22, cold, reset and passive
+each zero. Those tests used four drops per profile at seeds 98200 and
+98300, then eight at 98400 and 98500 for the online and frozen comparison.
+The slow-profile result above did not generalize to all drives.
+
+**Ready decision.** Refresh only when the existing early pitch response
+weight is zero. Each Ready pose starts there. The most recent usable
+[early travel](../desk06/README.md) of at most 0.65° also gives zero.
+Keep the choice fixed within each attempt. The new summary field
+`table_during_read` counts used table measurements that completed during
+encoder transactions. Camera and encoder sample times stay unchanged.
+
+On two new 96-drop panels, the conditional rule detected 188 releases
+with no early triggers. From table memory it gained 13 repeats with
+return and displaced seven. From the private checkpoint it gained ten
+and displaced four. One fewer drop settled on return in both comparisons.
+The conditional frozen motor still matched or exceeded online overall.
+On the two wrist-only profiles, the conditional and earlier online snapshots
+both gave three upward first hits and two repeats with return in 16 trials.
+
+| Start | Up | Band | Returns | Repeat | Changed | Switch |
+|---|---:|---:|---:|---:|---:|---:|
+| Earlier, online | 105 | 68 | 183 | 41 | 20 | 8 |
+| Conditional, online | 106 | 69 | 182 | 47 | 23 | 8 |
+| Conditional, frozen | 111 | 74 | 182 | 48 | 28 | 11 |
+| Earlier, saved | 105 | 68 | 183 | 41 | 20 | 8 |
+| Conditional, saved | 104 | 69 | 182 | 47 | 24 | 9 |
+
+These experiments compare access to simulated delayed marks. Desktop
+timing, measured motor travel and repeated physical contacts still need
+an attended trial. To repeat the timing panels, use the commands below.
+The eight-drop runs include extra controls by default. They are independent
+of the online and frozen arms used for the comparisons.
+
+```powershell
+python -m scripts.bouncing.stroke_score --refresh --first 98200 --count 4 --out runs/desk/snap98200.json
+python -m scripts.bouncing.stroke_score --refresh --first 98300 --count 4 --transfer --out runs/desk/snap98300.json
+python -m scripts.bouncing.stroke_score --refresh --first 98400 --out runs/desk/replicate98400.json
+python -m scripts.bouncing.stroke_score --refresh --first 98500 --transfer --out runs/desk/replicate98500.json
+python -m scripts.bouncing.stroke_score --conditional --first 98600 --out runs/desk/conditional98600.json
+python -m scripts.bouncing.stroke_score --conditional --first 98700 --transfer --out runs/desk/conditional98700.json
+```
