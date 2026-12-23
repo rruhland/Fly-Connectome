@@ -235,7 +235,7 @@ def run(model,arm,seed,body,role,*,configure=None,memory=None,camera_factory=Cam
         configure(trial)
     session = trial.session
     end,first = None,None
-    due = 0
+    due = getattr(camera,"initial_tick",0)
     idle_interval = getattr(trial,"idle_interval",None)
     for i in range(900):
         t = now[0] = i*DT
@@ -268,6 +268,12 @@ def run(model,arm,seed,body,role,*,configure=None,memory=None,camera_factory=Cam
                 first_ms=None if first is None else round(1000*(first-RELEASE)),
                 hits=hits,end=world.finished or "time",end_ms=round(1000*(t-RELEASE)),controller=end,
                 updates=trial.drop.player.model.n)
+    if hasattr(camera,"initial_tick"):
+        result["initial_tick"] = camera.initial_tick
+        result["idle_reads"] = sum(not r["wrote"] for r in session.log)
+        result["age_ms"] = next((round(1000*(trial.active-p["stamp"]),2)
+                                 for p in reversed(trial.samples)
+                                 if p["sampled"]==trial.active),None)
     if after:
         after(result,trial,drive,now,camera,world)
     return result,trial

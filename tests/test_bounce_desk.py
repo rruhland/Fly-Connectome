@@ -80,9 +80,10 @@ def test_blurred_fall_and_held_control(case):
         assert (rows["dim"]["lead"] is None)==held
 
 
-@pytest.mark.parametrize("reset_scene,legacy_mode,delay",[
-    (False,False,.16),(False,False,.20),(True,False,.16),(False,True,.16)])
-def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode,delay):
+@pytest.mark.parametrize("reset_scene,legacy_mode,delay,native",[
+    (False,False,.16,False),(False,False,.20,False),(True,False,.16,False),
+    (False,True,.16,False),(False,False,.20,True)])
+def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode,delay,native):
     from scripts.continual.bounce_pitch import strength
     from scripts.bouncing.desk_score import HOME, CL694, build, fake
     from scripts.bouncing.practice import save, replay
@@ -102,7 +103,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     events,files = [],[]
 
     class Feed:
-        fast = True
+        fast = not native
         # The Sandbox fake changes Present_Position immediately on write.
         measured = f.bus.values["Present_Position"].copy()
         now = 0.
@@ -146,15 +147,21 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             def row(t):
                 elapsed = max(0,t-self.drop) if self.drop is not None else 0
                 y = 154+4905*elapsed**2
-                mark = dict(stamp=t,mode="auto",fast=True,blade=[x,380],
+                mark = dict(stamp=t,mode="auto",fast=self.fast,blade=[x,380],
                             shape=np.diag([76**2,20**2]),ball=[x,y,20] if y<385 else None)
+                if native:
+                    mark.update(processed=t+.005,native=True)
                 if reset_scene:
                     mark["registered"] = dict(mark,scene=self.scene,transform=np.eye(2,3))
                 return mark
-            rows = [row(self.now-i/30) for i in reversed(range(10))]
+            if native:
+                tick = int(np.floor((self.now-.005)/.048))
+                rows = [row((tick-i)*.048) for i in reversed(range(10))]
+            else:
+                rows = [row(self.now-i/30) for i in reversed(range(10))]
             return dict(table=rows,arm=rows)
     feed = Feed()
-    rig = Desk.acquire(arm,HOME,feed.read(),True)
+    rig = Desk.acquire(arm,HOME,feed.read(),feed.fast)
     def record(trial,reason,*,demo,root):
         files.append(save(trial,reason,demo=True,root=root))
     ready = Ready(model,f,c,s,rig,feed,feed,Event(),feed.message,root=tmp_path,
@@ -174,6 +181,16 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     weight = 0.
     for i,path in enumerate(files):
         data = json.loads(path.read_bytes())
+        if native:
+            idle = [r for r in data["exchanges"] if "idle_interval_ms" in r]
+            assert idle and all(not r["wrote"] and r["sampled"]<data["active"] for r in idle)
+            assert any(r["idle_interval_ms"]<30 for r in idle)
+            stats = data["summary"]
+            assert stats["scheduled_idle_reads"]==len(idle)
+            assert stats["release_frame_age_ms"]==pytest.approx(5+stats["release_after_processing_ms"])
+            writes = [r["sampled"] for r in data["exchanges"] if r["wrote"]]
+            assert len(writes)>2
+            np.testing.assert_allclose(np.diff(writes),1/30)
         assert data["stroke"]==dict(profile="stroke1",origin=True,advance=0.)
         assert data["follow"]==("carry1" if weight==0. else "follow1")
         assert data["pitch"]["profile"]==("pitch1" if legacy_mode else "pitch2")
@@ -222,7 +239,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             legacy.write_text(json.dumps(data))
             with pytest.raises(ValueError,match="Pitch response mismatch"):
                 replay(model,legacy)
-        elif not reset_scene:
+        elif not reset_scene and not native:
             # An early cue can start a small backswing, then reverse well
             # before the 100 ms response reading. Cover both transfer modes.
             if delay==.16 and not legacy_mode:

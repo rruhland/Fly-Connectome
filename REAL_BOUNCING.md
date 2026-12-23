@@ -2,7 +2,14 @@
 
 ## Current experiment
 
-Ready now uses faster red paddle detection. On 11 saved images the
+While waiting for a drop, Ready now times idle joint reads to the
+table camera when local frames arrive regularly. It automatically
+falls back to the original schedule on irregular feeds. Active joint
+writes and return still run at 30 Hz. [Desk 19](artifacts/real_bouncing/desk19/README.md)
+reports the timing, repeat and recovery results. The saved summary
+includes the age of the latest table frame at release in milliseconds.
+
+Ready uses faster red paddle detection. On 11 saved images the
 median table processing time fell from 8.7 to 4.7 ms with identical
 marks. Camera FPS, motor cadence and release rules are unchanged.
 [Desk 18](artifacts/real_bouncing/desk18/README.md) replays the camera

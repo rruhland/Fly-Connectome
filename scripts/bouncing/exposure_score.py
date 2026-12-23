@@ -125,7 +125,7 @@ class Exposure(Snapshot):
 
 def evaluate(first,count,*,transfer=False,background=None,roles=None,trackers=None,profiles=None,
              clocks=None,wrist_blur=False,numeric=False,detectors=None,placement=None,
-             adjust=None,outcome=None,initial=None):
+             adjust=None,outcome=None,initial=None,waiting=None):
     cv2.setNumThreads(1)
     roles = roles or dict(relative="pan")
     trackers = trackers or {}
@@ -152,6 +152,8 @@ def evaluate(first,count,*,transfer=False,background=None,roles=None,trackers=No
             t.frames.track = detectors[k](t.frames.track.blade)
         if clocks and k in clocks:
             t.drop.clock = clocks[k]()
+        if waiting is not None:
+            waiting(t,k)
 
     def configure(t,k):
         prepare(t,k if k in ("frozen","broken","cold") else "relative",

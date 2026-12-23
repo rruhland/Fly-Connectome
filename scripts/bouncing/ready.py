@@ -9,6 +9,7 @@ from scripts.continual.bounce_motion import lift_note
 from scripts.continual.bounce_equilibrium import Equilibrium
 from scripts.continual.bounce_exposure import ExposureClock
 from scripts.continual.bounce_guide import guide, suggested_height
+from scripts.continual.bounce_arrival import arrival
 from .attempt import Attempt, EndTrial
 from .checkpoint import Checkpoints, identity
 from .desk import Desk
@@ -55,7 +56,7 @@ class Ready:
     def session(self):
         return Session(self.follower,self.cart,self.settings,clock=self.clock)
 
-    def windows(self):
+    def windows(self,trial=None):
         due = self.clock()
         while not self.stop.is_set():
             delay = max(0.,due-self.clock())
@@ -72,10 +73,19 @@ class Ready:
             if self.stop.is_set():
                 return
             start = self.clock()
-            # Keep 30 Hz cadence separate from the maximum age of a command.
-            # A late wakeup must never compress the following exchange.
+            # Motor output and return keep the original 30 Hz schedule.
             due = max(due+1/30,start+.030)
             yield data,start+.050
+            if trial is not None and trial.active is None and trial.session.log:
+                row = trial.session.log[-1]
+                # Only reschedule after an idle feedback read with no output.
+                # The last read duration estimates the next one, so the
+                # sample-to-sample interval is also the start interval.
+                if not row["wrote"] and row["sampled"]-row["start"]<=.014:
+                    period = arrival(row["sampled"],trial.frames.processing)
+                    if period is not None:
+                        due = start+period
+                        row["idle_interval_ms"] = round(period*1000,3)
 
     def return_home(self):
         self.notify("Returning","Wait for the level pose")
@@ -141,7 +151,7 @@ class Ready:
         reason = "Hold"
         ring = guide(rig.blade,suggested_height(data["table"])) if refresh else None
         try:
-            for data,deadline in self.windows():
+            for data,deadline in self.windows(trial if refresh else None):
                 if self.reset.is_set():
                     self.reset.clear()
                     reason = "Manual return"

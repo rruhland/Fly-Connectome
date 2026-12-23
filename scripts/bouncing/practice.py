@@ -189,6 +189,13 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
                 stats["table_during_read"] = sum(
                     starts[r["sampled"]]<completed[r["stamp"]]<=r["sampled"]
                     for r in trial.samples if r["sampled"] in starts and r["stamp"] in completed)
+                stats["scheduled_idle_reads"] = sum("idle_interval_ms" in r for r in log)
+                if trial.active is not None:
+                    marks = [r["stamp"] for r in trial.samples if r["sampled"]==trial.active]
+                    if marks and marks[-1] in completed:
+                        stamp = marks[-1]
+                        stats["release_frame_age_ms"] = round(1000*(trial.active-stamp),2)
+                        stats["release_after_processing_ms"] = round(1000*(trial.active-completed[stamp]),2)
             record["desk_arcs"] = desk_arcs(trial.samples,trial.center,trial.active)
         else:
             trial.outcome = optical_report(record,trial.views.arm)

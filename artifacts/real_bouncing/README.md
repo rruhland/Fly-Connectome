@@ -21,6 +21,13 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 19](desk19/README.md) times idle feedback reads to predictable
+table frame arrivals. In 192 rendered trials with saved camera clocks,
+activation advanced by 5.9 ms on average and repeats with recovery
+rose from 44 to 48. The 20 FPS cases tied at six. Irregular synthetic
+timing cost two repeats on a separate 104 trials. Ready keeps the same
+release rule, active cadence and return.
+
 [Desk 18](desk18/README.md) replays two recorded camera clocks and
 separates image processing, delivery and drive delay. Ready uses an
 equivalent red mask that saved about 4 ms per table image offline.
