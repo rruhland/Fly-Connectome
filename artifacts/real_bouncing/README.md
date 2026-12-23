@@ -21,6 +21,11 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 55](desk55/README.md) tests an opening wrist adjustment learned
+from archived motor response and the previous second-step proposal.
+It gained three repeats and lost none in 176 simulated drops versus
+Ready, with one gain over freezing. The live profile stays unchanged.
+
 [Desk 54](desk54/README.md) tests updating the pitch correction
 during each stroke. With independent histories it returned home after
 two assisted hits on 74 of 192 simulated drops versus 72 for Ready.

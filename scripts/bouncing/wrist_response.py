@@ -54,7 +54,7 @@ def paths(times,targets,grid):
     return np.array(result)[np.rint(times/DT).astype(int)]
 
 
-def fit(traces):
+def candidates(traces):
     grid = np.asarray(list(product((6.,8.,10.,10.5,11.,12.,15.,22.,35.),
                                    (80,160,250,400,600,900),
                                    range(10,116,5),(.1,.3,.5,.7,1.,1.3,1.6))))
@@ -66,6 +66,11 @@ def fit(traces):
     best = int(np.argmin(loss))
     # Keep every fit within roughly half an encoder count in MAE.
     good = grid[loss<=loss[best]+.044]
+    return grid,train,errors,best,good
+
+
+def fit(traces):
+    grid,train,errors,best,good = candidates(traces)
     return dict(order=["deg_s","deg_s2","extra_lag_ms","slack_deg"],candidates=len(grid),
                 training_indices=train,best=grid[best].tolist(),near_count=len(good),
                 low=good.min(axis=0).tolist(),high=good.max(axis=0).tolist(),

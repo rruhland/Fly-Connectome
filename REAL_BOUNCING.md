@@ -566,6 +566,13 @@ Ready retains the table inverse across sessions and starts fresh
 on the pitch estimate at each new Ready pose. The experimental
 mid-stroke correction is available in offline evaluation only.
 
+[Desk 55](artifacts/real_bouncing/desk55/README.md) measures how
+much the first wrist command can change the opening lift. A 15-count
+target matched the first 33 ms of movement after command delay for
+all 184 candidate wrist models compared with the larger 20-count
+target. The result comes from one recorded sustained movement and
+simulated responses. The new projection runs only in offline tests.
+
 [Desk 47](artifacts/real_bouncing/desk47/README.md) checks for a
 more complete paddle rim when the largest red region fits poorly.
 This runs automatically in the table view. A second red object can
