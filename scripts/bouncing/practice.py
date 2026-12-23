@@ -8,6 +8,7 @@ from types import SimpleNamespace
 
 import numpy as np
 
+from scripts.continual.bounce_arc import report as desk_arcs
 from scripts.continual.bounce_contact import candidates
 from scripts.continual.bounce_compete import Memory
 from scripts.continual.bounce_mount import Mounted
@@ -156,6 +157,7 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
         if trial.desk:
             trial.motion = motion_report(record,trial.views.arm)
             stats["motion"] = trial.motion
+            record["desk_arcs"] = desk_arcs(trial.samples,trial.center,trial.active)
         else:
             trial.outcome = optical_report(record,trial.views.arm)
     except (ValueError,np.linalg.LinAlgError) as exc:
@@ -298,7 +300,11 @@ def replay(model,path,*,audit=None):
     optical = optical_report(data,trial.views.arm) if data.get("version")==2 else None
     depth = getattr(trial,"depth",None)
     pan = getattr(trial,"pan",None)
+    local = desk_arcs(trial.samples,trial.center,trial.active) if data.get("version")==3 else None
+    if "desk_arcs" in data and len(trial.samples)==len(data["samples"]) and data["desk_arcs"]!=local:
+        raise ValueError("Desk arc replay mismatch")
     return dict(demo=data["summary"]["demo"],verified=len(data["exchanges"]),optical=optical,
+                desk_arcs=local,
                 estimated_axes=estimates,
                 range_changes=depth.changes if depth else None,
                 camera_turns=len(pan.updates) if pan else None,

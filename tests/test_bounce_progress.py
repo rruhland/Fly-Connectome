@@ -50,3 +50,19 @@ def test_ui_keeps_comparisons_separate_and_history_optional(tmp_path):
     owner.history()
     assert "unavailable" in owner.events.get_nowait()[1]
     assert owner.jobs.empty() and owner.follower is None
+
+
+def test_local_arcs_stay_separate_from_stereo_rises(tmp_path):
+    path = tmp_path/"progress.json"
+    for i,local in enumerate((None,dict(rise_mm=[141,102]))):
+        log = drop(tmp_path,i,None)
+        record = json.loads(log.read_bytes())
+        record["desk_arcs"] = local
+        log.write_text(json.dumps(record))
+        rows = progress.append(path,log)
+        assert rows[-1]["rises"] is None and rows[-1]["band"] is None
+        text = progress.describe(rows,False)
+        if local is None:
+            assert "unknown" in text
+        else:
+            assert "14.1   /   10.2" in text and "unverified" in text

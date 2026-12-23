@@ -144,7 +144,9 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path):
         assert data["summary"]["motion"]["samples"]>=2
         assert len(data["summary"]["motion"]["response_ms"])==5
         assert max(data["summary"]["target_span_deg"])>0
-        assert replay(model,path)["verified_marks"]>5
+        audit = replay(model,path)
+        assert audit["verified_marks"]>5
+        assert audit["desk_arcs"]==data["desk_arcs"]
         n = data["summary"]["updates"]
     assert store.memory.updates==n
     assert f.bus.values["Goal_Position"]==goals

@@ -21,6 +21,11 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 04](desk04/README.md) added an estimate of visible ball arcs.
+Adjusting the next stroke from apparent rise improved target heights
+on fresh starts but gave mixed results with saved motor memory.
+Only the measurement runs in the practice window.
+
 [Desk 03](desk03/README.md) tested a finite blade and delayed drives.
 Starting from a level face helped the fast simulated arm. The slow
 profile missed all 16 first lifts. The correction remains offline.

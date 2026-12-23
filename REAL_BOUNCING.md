@@ -74,6 +74,14 @@ Speed averages over two intervals. Neither value proves ball contact.
 The numeric report is saved under `summary.motion` after hold. It does
 not change the commands or trigger stops.
 
+The camera line shows the latest **estimated arcs** in centimeters.
+The desk looks for a descent, a reversal near the initial paddle plane,
+an upward flight and a visible apex. A missing arc means the video
+could not establish that sequence. A hand, a moving camera or a bounce
+on another surface can also cause an apparent reversal. These estimates
+are saved as `desk_arcs`, separate from the stereo contact analysis.
+They do not select any motor command in Ready.
+
 ### Camera and setup assumptions
 
 The default uses the configured table and wrist views. It assumes an
