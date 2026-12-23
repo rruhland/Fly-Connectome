@@ -374,6 +374,9 @@ class Views:
                     if scene is not None:
                         # Retain raw measurements for survey, lift and stereo.
                         row["registered"] = scene.observe(image,ball,face,shape)
+                        # A bounded table buffer for the release comparison.
+                        # Never retain an annotated preview or log these pixels.
+                        row["gray"] = cv2.cvtColor(image,cv2.COLOR_BGR2GRAY)
                     colors = self.colors
                     if colors is not None:
                         row["spots"] = spots(image)

@@ -2,6 +2,13 @@
 
 ## Current experiment
 
+**Let go from stillness, then move your hand away.** If Ready shows
+**Motion above the ball**, the camera saw part of the scene above
+the ball moving down with it. Ready keeps holding the paddle. Show
+the ball again and wait for a fresh **Drop now**. This check can miss
+hand movement or reject a real release if the hand follows the ball.
+See [Desk 33](artifacts/real_bouncing/desk33/README.md).
+
 Ready now uses the visible paddle rim to separate the blade from
 touching red clutter. No new setup is needed. **Once the ring is green,
 let go from a stationary hold.** Lowering the ball while holding it

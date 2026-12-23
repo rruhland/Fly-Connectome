@@ -57,12 +57,20 @@ class DeskFrames:
         self.wrist_times = []
         self.palette = None
         self.preview = None
+        self.carry = None
 
     def use_pause(self):
         """Acquire the supported drop pose before accepting an early cue."""
         from scripts.continual.bounce_onset import Pause
         self.track = Pause(self.track.blade,firm=True)
+        self.carry = None
         self.latest_wrist = True
+
+    def use_carry(self, *, replay=None):
+        from scripts.continual.bounce_carry import Carry
+        if not self.latest_wrist or self.wrist_times:
+            raise ValueError("Expected a fresh desk pause")
+        self.carry = self.track = Carry(self.track.blade, replay=replay)
 
     def locked(self,sampled):
         anchor = self.track.rest if self.latest_wrist else self.track.anchor
@@ -101,6 +109,8 @@ class DeskFrames:
             if "scene" in marks:
                 transform = marks.get("transform")
                 self.transforms.append([t,None if transform is None else transform.tolist()])
+            if self.carry is not None and not self.track.released:
+                self.carry.frame = t,row.get("gray"),marks.get("transform")
             yield t,key,marks["blade"],None,pair
 
     def point(self,t,blade,pair,center):

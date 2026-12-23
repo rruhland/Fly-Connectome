@@ -1,0 +1,114 @@
+"""Challenge candidate drops with and without a moving hand in the table view."""
+import argparse
+import json
+from pathlib import Path
+
+import cv2
+import numpy as np
+
+from scripts.continual.bounce_carry import Carry, coupled
+from scripts.continual.bounce_onset import Pause
+from scripts.continual.bounce_rim import rim_face
+from scripts.continual.bounce_scene import IDENTITY
+from .exposure_score import Exposure
+from .grip_pixels import hands, fingers, place
+from .plate_score import BODIES
+from .ready_views import PersistentStreak
+
+
+CASES = ("slow","fast","ease","lurch","hold","tremor","fall","open","follow","alone")
+
+
+def displacement(case,t):
+    t = max(0.,t)
+    if case=="ease":
+        a = min(1.,t/.28)
+        return .055*a*a*(3.-2.*a)
+    if case=="lurch":
+        return .055*min(1.,t/.16)**2
+    if case=="tremor":
+        return .003*np.sin(8*np.pi*t)
+    if case in ("slow","fast"):
+        return (.13 if case=="slow" else .26)*t
+    return 0. if case=="hold" else 4.905*t*t
+
+
+def run(seed,case,patches,background):
+    rng = np.random.default_rng(seed)
+    cam = Exposure(BODIES["bright" if seed%2 else "room"],rng,background=background,face=rim_face)
+    if cam.reference is None:
+        return None
+    prior = Pause(cam.reference,firm=True)
+    candidate = Carry(cam.reference)
+    patch = patches[(seed//2)%len(patches)] if patches else fingers(seed)
+    tracker = PersistentStreak()
+    fps = cam.body.fps
+    phase = rng.uniform(0.,1/fps)
+    roll = rng.uniform(-14.,14.)
+    clock = np.linspace(-cam.shutter,0.,9)
+    actuated = [None,None]
+    for i in range(-round(.44*fps),round(.36*fps)):
+        t = i/fps+phase
+        if case in ("fall","follow","open","alone") and t>.205:
+            break
+        offsets = np.array([displacement(case,t+dt) for dt in clock])
+        wrist = [320.,106+1000*offsets.mean()+rng.normal(0.,1.25),27.]
+        moving = offsets
+        if case=="fall":
+            moving = np.zeros_like(offsets)
+        elif case=="open":
+            moving = -.28*np.maximum(0.,clock+t)
+        elif case=="follow":
+            moving = np.minimum(.019,.20*np.maximum(0.,clock+t))
+        origin = cam.origin+[0.,-.216*cam.scale]+rng.normal(0.,.85,2)
+        bg = cam.background
+        if case!="alone":
+            cam.background = bg.copy()
+            center = origin+[0.,cam.scale*moving.mean()]+rng.normal(0.,.7,2)
+            place(cam.background,patch,center,cam.ball_r,turn=roll,smear=cam.scale*np.ptp(moving))
+        points = origin+np.outer(offsets*cam.scale,[0.,1.])
+        light = cam.light*(cam.change if t>=0. else 1.)
+        frame = cam.render(cam.origin+rng.normal(0.,1.,2), points,light,i)
+        cam.background = bg
+        blade = rim_face(frame)[0]
+        mark = tracker.locate(t,frame)
+        candidate.frame = t,cv2.cvtColor(frame,cv2.COLOR_BGR2GRAY),IDENTITY
+        for j,detector in enumerate((prior,candidate)):
+            if not detector.released:
+                detector.observe(t,mark,wrist,blade)
+                if detector.released:
+                    actuated[j] = round(t*1000)
+        if candidate.released:
+            break
+    return actuated,candidate.events
+
+
+def main():
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("cases",nargs="+",choices=CASES)
+    cli.add_argument("--background",type=Path)
+    cli.add_argument("--folder",type=Path)
+    cli.add_argument("--first",type=int,default=159000)
+    cli.add_argument("--count",type=int,default=48)
+    cli.add_argument("--out",type=Path)
+    a = cli.parse_args()
+    cv2.setNumThreads(1)
+    patches = hands(a.folder)
+    print("Local patches",len(patches),flush=True)
+    bg = None if a.background is None else np.ascontiguousarray(np.load(a.background,allow_pickle=False)[0,:,:,::-1])
+    scores = {}
+    for case in a.cases:
+        rows = [run(i,case,patches,bg) for i in range(a.first,a.first+a.count)]
+        scores[case] = rows
+        trials = [x for x in rows if x is not None]
+        events = [row for _,records in trials for row in records]
+        print(case,dict(acquired=len(trials),prior=sum(t[0] is not None for t,_ in trials),
+                        candidate=sum(t[1] is not None for t,_ in trials),observed=len(events),
+                        rejected=sum(coupled(row) for row in events)),flush=True)
+    if a.out:
+        a.out.parent.mkdir(parents=True,exist_ok=True)
+        a.out.write_text(json.dumps(scores,allow_nan=False)+"\n")
+
+
+if __name__=="__main__":
+    main()

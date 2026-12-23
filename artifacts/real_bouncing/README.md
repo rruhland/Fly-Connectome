@@ -21,6 +21,12 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 33](desk33/README.md) compares motion above the ball with
+the apparent descent. False starts during simulated quick lowering
+fell from 59 to 16 in 64 trials using four grip images. Free drops
+with a stationary hand stayed at 59 detections. Following the ball
+down by hand cost eight detections.
+
 [Desk 32](desk32/README.md) fits visible paddle arcs when nearby
 red objects distort the full outline. On 96 rendered drops with
 recorded camera timing, estimates within five pixels increased from

@@ -158,6 +158,8 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
     if trial.desk and trial.frames.latest_wrist:
         profile = "pause2" if isinstance(trial.drop.clock,ExposureClock) else "pause1"
         record["onset"] = dict(profile=profile,wrist=trial.frames.wrist_times[:len(trial.marks)])
+        if trial.frames.carry is not None:
+            record["onset"]["context"] = trial.frames.carry.events
         if trial.relay is not None:
             if trial.relay.mode!="fit":
                 raise ValueError("Cannot save an experimental wrist estimator")
@@ -299,6 +301,10 @@ class Replay(Attempt):
                         or not isinstance(onset.get("wrist"),list)):
                     raise ValueError("Invalid pause profile")
                 self.frames.use_pause()
+                if "context" in onset:
+                    if not isinstance(onset["context"],list):
+                        raise ValueError("Invalid context history")
+                    self.frames.use_carry(replay=onset["context"])
                 # Repeating Ready owns its wait limit. Replay ends at the
                 # last recorded exchange, including any extended quiet hold.
                 self.managed_wait = True
@@ -456,6 +462,8 @@ def replay_record(model,data,*,audit=None):
         times.add(t)
     if any(t <= trial.session.last for t in trial.frames_by_read.keys()-times):
         raise ValueError("Capture lacks an associated exchange")
+    if "context" in data.get("onset",{}):
+        trial.frames.carry.verify()
     if ("terminal_feedback" in data and trial.drop.role in ("compete","issued","range","pan","sweep",*FEEDBACK_ROLES)
             and trial.drop.player.model.n!=data["summary"]["updates"]):
         raise ValueError("Motor update count mismatch")

@@ -84,7 +84,7 @@ def test_blurred_fall_and_held_control(case):
     (False,False,.16,False),(False,False,.20,False),(True,False,.16,False),
     (False,True,.16,False),(False,False,.20,True),(False,False,.23,False),
     (False,False,.21,False),(False,False,10.3,False),(False,False,.27,False),
-    (False,False,.24,False),(False,False,.25,False)])
+    (False,False,.24,False),(False,False,.25,False),(False,False,.30,False)])
 def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode,delay,native):
     from scripts.continual.bounce_pitch import strength
     from scripts.bouncing.desk_score import HOME, CL694, build, fake
@@ -106,6 +106,9 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     multicolor = delay in (.21,.24)
     idle_gap = delay==.27
     too_low = delay==.25
+    carrying = delay==.30
+    if carrying:
+        texture = np.random.default_rng(101).integers(0,255,(480,640),dtype=np.uint8)
 
     class Feed:
         fast = not native
@@ -116,6 +119,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         stop = False
         scene = 1
         moved = None
+        challenged = False
         def wait(self,interval):
             self.now += interval
             if idle_gap and self.drop is not None and "Finding paddle" not in events:
@@ -142,6 +146,11 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                 assert self.drop_ring is None
             if title=="Show ball":
                 assert not self.drop_ring[2]
+                if "Motion above" in detail:
+                    assert carrying and not self.challenged
+                    assert f.bus.values["Goal_Position"]==goals
+                    self.challenged = True
+                    self.drop = None
                 if "lower ring" in detail:
                     assert clipped and self.moved is None
                     assert f.bus.values["Goal_Position"]==goals
@@ -186,6 +195,10 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                     mark.update(ball=None,spots=[(x,y,20,hue,1.)] if y<385 else [])
                 if native:
                     mark.update(processed=t+.005,native=True)
+                if carrying:
+                    offset = 0 if self.challenged else round(y-154)
+                    mark.update(gray=np.roll(texture,offset,axis=0) if offset else texture,
+                                transform=np.eye(2,3))
                 if reset_scene:
                     mark["registered"] = dict(mark,scene=self.scene,transform=np.eye(2,3))
                 return mark
@@ -236,6 +249,12 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     weight = 0.
     for i,path in enumerate(files):
         data = json.loads(path.read_bytes())
+        if carrying:
+            from scripts.continual.bounce_carry import coupled
+            assert feed.challenged and events.count("Drop now")==4
+            assert [coupled(row) for row in data["onset"]["context"]]==([True,False] if i==0 else [False])
+            assert all(not r["wrote"] for r in data["exchanges"] if r["sampled"]<data["active"])
+            assert "gray" not in path.read_text()
         if delay==.20 and not native:
             prediction = data["summary"]["motion"]["crossing"]
             assert 0<=prediction["crossing_ms"]<=200

@@ -71,6 +71,11 @@ def waiting(path):
     frames = DeskFrames(data["blade"],0.)
     frames.use_pause()
     states = dict(prior=frames.track,gap=Dip(data["blade"],frames.wrist_times,"gap"))
+    if "context" in data:
+        if not isinstance(data["context"],list):
+            raise ValueError("Invalid context history")
+        frames.use_carry(replay=data["context"])
+        states["ready"] = frames.carry
     result = dict.fromkeys(states)
     for row in data["rows"]:
         frames.wrist_times.append(row["wrist"])
@@ -80,6 +85,8 @@ def waiting(path):
                 track.observe(row["stamp"],table,wrist,blade)
                 if track.released:
                     result[name] = dict(sampled=row["sampled"],cue=track.cue)
+    if frames.carry is not None:
+        frames.carry.verify()
     return dict(reason=data["reason"],locks=data["locks"],triggers=result)
 
 

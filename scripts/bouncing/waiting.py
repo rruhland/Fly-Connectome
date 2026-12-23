@@ -30,6 +30,8 @@ def save_wait(trial,locks,reason,root):
             for s,m,w in zip(trial.samples,trial.marks,trial.frames.wrist_times)]
     data = dict(profile="wait1",reason=reason,blade=trial.frames.track.blade.tolist(),
                 locks=locks,rows=rows)
+    if trial.frames.carry is not None:
+        data["context"] = trial.frames.carry.events
     try:
         with atomic(root/"waiting"/"latest.json") as handle:
             handle.write(json.dumps(data,allow_nan=False).encode())

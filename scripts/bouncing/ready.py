@@ -10,6 +10,7 @@ from scripts.continual.bounce_equilibrium import Equilibrium
 from scripts.continual.bounce_guide import guide, suggested_height
 from scripts.continual.bounce_color_guide import ColorGuide, low_hold
 from scripts.continual.bounce_arrival import arrival
+from scripts.continual.bounce_carry import coupled
 from .attempt import Attempt, EndTrial
 from .checkpoint import Checkpoints, identity
 from .desk import Desk
@@ -137,6 +138,7 @@ class Ready:
         note = ""
         if trial.desk and self.role=="pan":
             trial.frames.use_pause()
+            trial.frames.use_carry()
             trial.use_relay()
             trial.start_stroke()
             trial.pitch_weight = self.pitch_weight
@@ -207,6 +209,10 @@ class Ready:
                                     hint = "Ball too low. Raise it to the dashed ring and wait for Drop now."
                                 elif last_lock:
                                     hint = "Lost the hold. Show the ball again and wait for Drop now."
+                                    carry = trial.frames.carry
+                                    if (carry and carry.events and coupled(carry.events[-1])
+                                            and carry.events[-1]["stamp"]==trial.samples[-1]["stamp"]):
+                                        hint = "Motion above the ball. Hold still again and wait for Drop now."
                                 self.notify("Show ball",hint+"\n"+note)
                         last_lock = locked
                     elif len(session.log)==5:
