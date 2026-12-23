@@ -48,7 +48,7 @@ class Ready:
     def __init__(self,model,follower,cart,settings,rig,feed,stop,reset,notify,*,
                  root=Path("runs/ready"),clock=time.perf_counter,recorder=save,role="pan",
                  committed=None,strong_wrist=False,stroke_speed=None,drive_opening=False,
-                 predictive=False,continuous=False,reactive=False):
+                 predictive=False,continuous=False,reactive=False,reactive7=False):
         if role not in ("pan","sweep"):
             raise ValueError("Unknown Ready tracker")
         self.role,self.committed = role,committed
@@ -57,6 +57,9 @@ class Ready:
         self.predictive = predictive
         self.continuous = continuous
         self.reactive = reactive
+        self.reactive7 = reactive7
+        if reactive7 and not (reactive and continuous):
+            raise ValueError("Reactive 7 needs the continuous desk profile")
         if continuous and not (predictive!=reactive and drive_opening and role=="pan"):
             raise ValueError("Continuous mode needs one desk tracker with drive opening")
         self.stroke_speed = stroke_speed
@@ -163,7 +166,8 @@ class Ready:
         note = ""
         if trial.desk and self.role=="pan":
             trial.frames.use_pause()
-            trial.frames.use_edge(enabled=self.pitch_weight==0.,grip=True,reactive=self.reactive)
+            trial.frames.use_edge(enabled=self.pitch_weight==0.,grip=True,reactive=self.reactive,
+                                  grip7=self.reactive7)
             session.retain_profiles = self.continuous
             session.flexible_wait = self.reactive
             if self.reactive:
@@ -205,6 +209,11 @@ class Ready:
                         trial.use_damping(smooth=True)
                         trial.use_rise_drive(unload=True)
                 note = lift_note(trial.home,trial.limits)
+            if self.reactive7:
+                from scripts.continual.bounce_lateral7 import handle_direction
+                tip = handle_direction([r for r in data["table"] if since is None or r["stamp"]>since])
+                trial.use_reactive7(tip)
+                note += ("  Tip right" if tip==1 else "  Tip left" if tip==-1 else "  No side cue")
         learner = trial.drop.learner
         refresh = trial.desk and trial.frames.latest_wrist
         trial.managed_wait = refresh

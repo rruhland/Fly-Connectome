@@ -3,7 +3,7 @@
 ## Current experiment
 
 Open **[Bounce-Reactive.cmd](Bounce-Reactive.cmd)** for the current black-face grip.
-The window should show **REACTIVE 6**, 100°/s and output 400. The cameras run
+The window should show **REACTIVE 7**, 100°/s and output 400. The cameras run
 directly in the app, so close any other camera preview first. Keep both options
 unchecked. This is an attended drop experiment. It starts in Standby.
 
@@ -19,14 +19,25 @@ No manual survey is required in this mode. The wrist view rotates left for
 this grip. Direct joint control still uses CL694's learned timing. The adapter
 uses measured sightings, pauses on lost tracking, and damps accumulated
 lift using the encoders. A visible rise and descent adjust the next lift
-proposal toward a 16 cm rise. It cannot yet steer from measured lateral ball
-position in this mode. After each return the app waits for fresh paddle
+proposal toward a 16 cm rise. After each return the app waits for fresh paddle
 images. **Wrist first · amplified** means the wrist saw a descent one
 frame before the table confirmed it. That can increase the first lift to
 3° per pitch axis, including on a false release. It does not start a
 stroke on wrist motion alone.
 
-Reactive 6 allows a short follow-through on measured descent, softens abrupt
+Reactive 7 shares concentrated lifts across shoulder, elbow and wrist flex.
+It uses the two views to check hand motion and recover a measured return after
+brief blur. **Tip right** or **Tip left** identifies the tip in the table view.
+The tip must agree with the image. Use **Hold** if it points the wrong way.
+**No side cue** means vertical control only. After a visible rise, the app
+uses the fall direction and the recent paddle center to measure drift along
+one axis. Positive offset means toward the tip. The other depth component
+remains unobserved. [Desk 63](artifacts/real_bouncing/desk63/README.md)
+has the comparison, remaining misses and instructions for repeating it.
+
+The earlier Reactive 6 profile is still available with
+`.\Bounce.cmd --reactive --edge-grip --stroke-speed 100 --arm-output 400`.
+It allows a short follow-through on measured descent, softens abrupt
 reversals, and limits repeated lowering during a small rebound. It can move
 farther during the first 100 ms. Use the same supported level pose and
 clearance as before. [Desk 61](artifacts/real_bouncing/desk61/README.md)
@@ -42,8 +53,8 @@ attempts with the motor log. One triggered while the ball was still held.
 The other lost tracking across the first rebound. Keep the space above
 the paddle clear even while positioning the ball.
 
-Recording is off by default. For an attended session with the same profile,
-launch `.\Bounce.cmd --reactive --edge-grip --stroke-speed 100 --arm-output 400 --record-drops 2`.
+Recording is off by default. For an attended Reactive 7 session with clips,
+launch `.\Bounce-Reactive.cmd --record-drops 2`.
 Use ordinary **Ready** with both options unchecked. **REC 2** counts remaining
 triggers, including false starts. Use `1` for a single trigger. **REC OFF**
 means no more triggers will be recorded in that window. The two views

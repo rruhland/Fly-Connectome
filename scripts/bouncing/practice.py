@@ -247,6 +247,10 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
         profile = "pause2" if isinstance(trial.drop.clock,ExposureClock) else "pause1"
         record["onset"] = dict(profile=profile,wrist=trial.frames.wrist_times[:len(trial.marks)])
         trial.frames.save_context(record["onset"])
+        if trial.lateral is not None:
+            completed_rows = {row["sampled"] for row in log}
+            record["lateral7"] = dict(tip=trial.lateral.tip,
+                                     events=[e for e in trial.lateral.events if e[0] in completed_rows])
         if trial.relay is not None:
             if trial.relay.mode!="fit":
                 raise ValueError("Cannot save an experimental wrist estimator")
@@ -491,6 +495,10 @@ class Replay(Attempt):
                 if data["clearance"] not in ("rise1","rise2"):
                     raise ValueError("Invalid clearance profile")
                 self.use_rise_drive(unload=data["clearance"]=="rise2")
+            if ("lateral7" in data)!=self.frames.grip7:
+                raise ValueError("Reactive 7 profile mismatch")
+            if self.frames.grip7:
+                self.use_reactive7(data["lateral7"]["tip"])
             for row,marks in zip(data["samples"],data["marks"],strict=True):
                 row["marks"] = marks
         elif data["version"]==2:
@@ -583,6 +591,8 @@ def replay_record(model,data,*,audit=None):
         raise ValueError("Opening lift mismatch")
     if data.get("strong_wrist")=="measured2" and data["summary"].get("staggered") is not trial.staggered:
         raise ValueError("Staggered opening mismatch")
+    if "lateral7" in data and data["lateral7"].get("events")!=trial.lateral.events:
+        raise ValueError("Lateral observations differ from replay")
     if data.get("damping")=="glide1":
         for k in ("reversals","extensions"):
             if getattr(trial.damping,k)!=data["summary"].get(k):

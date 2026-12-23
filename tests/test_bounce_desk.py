@@ -91,7 +91,7 @@ def test_blurred_fall_and_held_control(case):
     (False,False,"edge",False),(False,False,"strong",False),(False,False,"drive",False),
     (False,False,"predictive",False),(False,False,"resume",False),
     (False,False,"continuous",False),(False,False,"reactive",False),
-    (False,False,"reactive_gap",False)])
+    (False,False,"reactive_gap",False),(False,False,"reactive7",False)])
 def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode,delay,native):
     from scripts.continual.bounce_pitch import strength
     from scripts.bouncing.desk_score import HOME, CL694, build, fake
@@ -134,7 +134,8 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     rebound = delay=="rebound" or previous_split or previous_unload or previous_rebound
     following = delay=="follow"
     short_gap = delay=="reactive_gap"
-    reactive = delay=="reactive" or short_gap
+    reactive7 = delay=="reactive7"
+    reactive = delay=="reactive" or short_gap or reactive7
     continuous = delay=="continuous" or reactive
     resume = delay=="resume" or continuous
     predictive = delay=="predictive" or resume
@@ -255,6 +256,12 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                     y = 350-1550*dt+4905*dt**2
                 mark = dict(stamp=t,mode="auto",fast=self.fast,blade=[x,380],
                             shape=np.diag([76**2,20**2]),ball=[x,y,20] if y<385 else None)
+                if reactive7:
+                    gray = np.full((480,640),162,np.uint8)
+                    gray[375:385,x-120:x-75] = 81
+                    mark.update(gray=gray)
+                    if mark["ball"] and elapsed>.20:
+                        mark["ball"][0] += (elapsed-.20)*90.
                 if resume and len(files)==1 and .15<elapsed<(.25 if reactive else .28):
                     # Both cameras lose the ball around the first impact.
                     mark["ball"] = None
@@ -300,7 +307,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     ready = Ready(model,f,c,s,rig,feed,feed,Event(),feed.message,root=tmp_path,
                   clock=lambda:feed.now,recorder=record,strong_wrist=strong,stroke_speed=70 if strong else None,
                   drive_opening=drive,predictive=predictive and not reactive,continuous=continuous,
-                  reactive=reactive)
+                  reactive=reactive,reactive7=reactive7)
     refreshed = set()
     snapshot = ready.snapshot
     def observed(trial,sampled):
@@ -339,6 +346,18 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                     assert data["summary"]["retained_profiles"]>0
             if reactive:
                 assert isinstance(data["onset"]["gap_grip"],list)
+                if reactive7:
+                    assert data["onset"]["grip7"] and data["lateral7"]["tip"]==1
+                    if i:
+                        assert data["lateral7"]["events"]
+                        bad = json.loads(path.read_bytes())
+                        bad["lateral7"]["events"].clear()
+                        with pytest.raises(ValueError,match="Lateral observations"):
+                            replay_record(model,bad)
+                        bad = json.loads(path.read_bytes())
+                        del bad["onset"]["grip7"]
+                        with pytest.raises(ValueError,match="profile mismatch"):
+                            replay_record(model,bad)
                 assert data["damping"]=="glide1"
                 with pytest.raises(ValueError,match="Smooth motion history mismatch"):
                     bad = json.loads(path.read_bytes())

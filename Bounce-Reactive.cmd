@@ -1,2 +1,2 @@
 @echo off
-call "%~dp0Bounce.cmd" --reactive --edge-grip --stroke-speed 100 --arm-output 400
+call "%~dp0Bounce.cmd" --reactive-7 --edge-grip --stroke-speed 100 --arm-output 400 %*

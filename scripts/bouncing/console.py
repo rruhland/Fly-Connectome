@@ -101,7 +101,8 @@ class Operator:
     """Exactly one motor thread, with no queued starts or reconnect attempts."""
     def __init__(self,root=Path("runs/ready"),*,strong_wrist=False,stroke_speed=35,
                  arm_output=150,drive_opening=False,edge_grip=False,predictive=False,direct=False,
-                 continuous=False,reactive=False,record_drops=0):
+                 continuous=False,reactive=False,record_drops=0,reactive7=False):
+        self.reactive7 = reactive7
         self.clips = None
         if record_drops:
             from .drop_clips import DropClips
@@ -173,6 +174,14 @@ class Operator:
                             detail += "   ·   Feedback refreshed"
                         elif trial.rise_drive.events:
                             detail += f"   ·   Rise ≈ {trial.rise_drive.events[-1][1]:.0f} mm"
+                    if self.reactive7:
+                        cues = trial.lateral.events
+                        side = ("Side cue unavailable" if not trial.lateral.tip else
+                                f"Side readings {len(cues)}")
+                        if cues:
+                            side += f"  ·  Last offset {cues[-1][2]:+.0f} mm"
+                        detail = (f"Reacquired {len(trial.reacquire.resumed)}  ·  "
+                                  f"Gap holds {len(trial.reacquire.holds)}  ·  {side}")
                     self.events.put(("forecast",detail,None))
                 elif trial.intercept is not None:
                     forecast = trial.intercept.report()["arrival_ms"]
@@ -298,7 +307,8 @@ class Operator:
                            role=role,committed=self.committed,strong_wrist=self.strong_wrist,
                            stroke_speed=self.stroke_speed,drive_opening=self.drive_opening,
                            predictive=self.predictive,continuous=self.continuous and isinstance(rig,Desk),
-                           reactive=self.reactive and isinstance(rig,Desk))
+                           reactive=self.reactive and isinstance(rig,Desk),
+                           reactive7=self.reactive7 and isinstance(rig,Desk))
         with controller.checkpoints(q) as store:
             self.impact = store.path.with_name("impact.json")
             self.history()
@@ -405,7 +415,7 @@ class Window:
         if owner.continuous:
             mode = "PREDICTIVE 3  ·  3° MAX"
         if owner.reactive:
-            mode = "REACTIVE 6  ·  3° MAX"
+            mode = ("REACTIVE 7" if owner.reactive7 else "REACTIVE 6")+"  ·  3° MAX"
         self.record_count = owner.clips.remaining if owner.clips else None
         if self.record_count:
             mode += f"  ·  REC {self.record_count}"
@@ -575,9 +585,14 @@ def main():
     parser.add_argument("--predictive",action="store_true",help="Bridge brief gaps and refine approach timing in desk mode")
     parser.add_argument("--continuous",action="store_true",help="Use direct cameras and the predictive follow-up controller")
     parser.add_argument("--reactive",action="store_true",help="Drive desk feedback from camera observations only")
+    parser.add_argument("--reactive-7",action="store_true",help="Use coordinated reactive strokes with lateral feedback")
     parser.add_argument("--record-drops",type=int,choices=(1,2),default=0,
                         help="Save both native camera views locally for the next one or two Ready drops")
     args = parser.parse_args()
+    if args.reactive_7:
+        if not args.edge_grip:
+            parser.error("Reactive 7 requires the black face and rotated wrist camera (--edge-grip)")
+        args.reactive = True
     if args.record_drops and not args.reactive:
         parser.error("Drop recording requires --reactive")
     if args.reactive:
@@ -591,7 +606,8 @@ def main():
     Window(root,Operator(strong_wrist=args.strong_wrist,stroke_speed=args.stroke_speed,
                          arm_output=args.arm_output,drive_opening=args.drive_opening,
                          edge_grip=args.edge_grip,predictive=args.predictive,direct=args.direct_cameras,
-                         continuous=args.continuous,reactive=args.reactive,record_drops=args.record_drops))
+                         continuous=args.continuous,reactive=args.reactive,record_drops=args.record_drops,
+                         reactive7=args.reactive_7))
     root.mainloop()
 
 

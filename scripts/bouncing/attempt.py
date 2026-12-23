@@ -83,6 +83,7 @@ class Attempt:
         self.unstick = None
         self.flow = None
         self.reacquire = None
+        self.lateral = None
         self.verified_restart = None
         self.last_pair = None
         self.held = []
@@ -272,6 +273,20 @@ class Attempt:
         self.rise_drive = RiseDrive(self.drop.goal.target)
         if unload:
             self.unstick = Unload()
+
+    def use_reactive7(self,tip):
+        """Opt in as one replayable profile after configuring the reactive stroke."""
+        from scripts.continual.bounce_lateral7 import Lateral
+        from scripts.continual.bounce_reacquire7 import Reacquire7
+        from scripts.continual.bounce_smooth7 import Coordinated
+        if (not self.reactive or not self.continuous or self.drop.reads or not self.frames.grip7
+                or self.lateral is not None or (self.lift_range is not None and
+                (getattr(self.damping,"profile",None)!="glide1" or self.unstick is None))):
+            raise ValueError("Expected a fresh Reactive 7 attempt")
+        self.reacquire = Reacquire7(wrist_times=self.frames.wrist_times)
+        self.lateral = Lateral(tip,self.frames.track.blade,self.drop.player.arm.tangent(self.home))
+        if self.damping is not None:
+            self.damping = Coordinated()
 
     def reconstruct(self,t,blade,pair):
         if self.desk:
@@ -493,6 +508,8 @@ class Attempt:
                 self.drop.accept(restored[0],velocity=restored[1])
             else:
                 self.drop.accept(position)
+        if self.lateral is not None and self.damping is not None:
+            self.lateral.observe(self.drop.packet,self.session.last,self.active,self.samples,self.marks)
         action = self.drop.choose(q,reference)
         if self.drop.policy.stop is not None:
             raise EndTrial("Optical stream expired")
@@ -510,6 +527,8 @@ class Attempt:
                 action = projection(action,reference-self.home,self.stride,self.pitch_weight)
                 if self.rise_drive is not None:
                     action = self.rise_drive.apply(self.readout,action)
+                if self.lateral is not None:
+                    action = self.lateral.trim(action,self.stride)
                 action = np.clip(action,-cap,cap)
                 if self.opening_profile in ("drive1","drive2","drive3","measured1","measured2") and self.opening.steps==1:
                     args = self.marks,self.samples,self.frames.wrist_times,self.session.last
@@ -558,6 +577,8 @@ class Attempt:
             bounded[1:4] = self.damping.apply(
                 bounded[1:4]*stride,(reference-self.window.home)[1:4],
                 np.radians(self.window.measured),self.window.vertical)/stride
+            if self.lateral is not None:
+                bounded = np.clip(np.clip(bounded,low/self.stride,high/self.stride),-.8,.8)
         return bounded
 
     def cycle(self, data, deadline):
