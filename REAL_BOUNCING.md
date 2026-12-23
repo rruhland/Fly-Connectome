@@ -42,6 +42,24 @@ a different observation model and can propose different movements.
    Ready. Closing the window requests hold and disconnects without
    disabling torque. A disconnected bus cannot confirm a hold.
 
+### Reading the last stroke
+
+After a desk drop, the window compares target changes and measured
+joint spans for shoulder, elbow and wrist flex in that order. Target
+change is the largest absolute change from the initial goal. Span is
+the encoder range during the active exchange, including the final
+readback if available. A large target with little span means that the
+issued motion did not show up in that window.
+
+Response measures time from the sample preceding a 0.25° target change
+to the first of two readings at least 0.25° in that direction. A dash
+means there was insufficient evidence, including short recordings and
+reversals. The time includes communications and sampling. Lift and
+peak upward speed come from joint readings and the learned paddle model.
+Speed averages over two intervals. Neither value proves ball contact.
+The numeric report is saved under `summary.motion` after hold. It does
+not change the commands or trigger stops.
+
 ### Camera and setup assumptions
 
 The default uses the configured table and wrist views. It assumes an

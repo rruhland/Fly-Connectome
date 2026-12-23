@@ -141,6 +141,8 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path):
         assert data["summary"].get("starting_updates",0)==n
         assert data["summary"]["updates"]>n
         assert data["lenses"]==[] and data["optical"] is None
+        assert data["summary"]["motion"]["samples"]>=2
+        assert len(data["summary"]["motion"]["response_ms"])==5
         assert max(data["summary"]["target_span_deg"])>0
         assert replay(model,path)["verified_marks"]>5
         n = data["summary"]["updates"]

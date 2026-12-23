@@ -43,6 +43,20 @@ def prediction_text(name,report):
             f"    /    {report['frozen_mae_mm']:.1f} mm original    ·    {report['learned']} matched")
 
 
+def motion_text(report):
+    if report is None:
+        return "Last drop    ·    No measured response data", "Waiting for joint feedback"
+    def angles(key):
+        return "   /   ".join(f"{x:.1f}°" for x in report[key][1:4])
+    delays = "   /   ".join("—" if x is None else f"{x} ms" for x in report["response_ms"][1:4])
+    speed = report["estimated_up_mm_s"]
+    rate = "" if speed is None else f"    ·    {speed} mm/s peak up"
+    title = f"Estimated lift {report['estimated_lift_mm']:.1f} mm{rate}    ·    {report['span_ms']} ms observed"
+    details = (f"Shoulder / elbow / wrist flex    ·    Target change {angles('target_deg')}\n"
+               f"Measured span {angles('travel_deg')}    ·    Response {delays}")
+    return title,details
+
+
 class Operator:
     """Exactly one motor thread, with no queued starts or reconnect attempts."""
     def __init__(self,root=Path("runs/ready")):
@@ -78,13 +92,9 @@ class Operator:
         if not demo:
             self.history(path)
             if trial.desk:
-                rows = [r for r in trial.session.log if r["sampled"]>=trial.active]
-                if rows:
-                    goal = np.rad2deg(np.max(np.abs(np.array([r["issued"][:5] for r in rows])-trial.home)))
-                    motion = np.rad2deg(np.max(np.ptp([r["q"][:5] for r in rows],axis=0)))
-                    text = f"Peak target offset {goal:.1f}°    ·    Largest measured joint span {motion:.1f}°"
-                    self.events.put(("result",text,None))
-                self.events.put(("prediction","Local height only    ·    Stereo rise scoring unavailable",None))
+                title,details = motion_text(trial.motion)
+                self.events.put(("result",title,None))
+                self.events.put(("prediction",details,None))
                 return path
             lines = []
             for name,fit,store in (("Rise height",remember,self.impact),

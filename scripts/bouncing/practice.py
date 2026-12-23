@@ -11,6 +11,7 @@ import numpy as np
 from scripts.continual.bounce_contact import candidates
 from scripts.continual.bounce_compete import Memory
 from scripts.continual.bounce_mount import Mounted
+from scripts.continual.bounce_motion import motion_report
 from scripts.continual.bounce_release import Descent
 from scripts.continual.bounce_rig import Rig
 from scripts.continual.bounce_survey import Lens
@@ -150,11 +151,15 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
         record["substitutions"] = changes
         stats["estimated_axes"] = sum(len(x["axes"]) for x in changes)
     trial.outcome = None
+    trial.motion = None
     try:
-        if not trial.desk:
+        if trial.desk:
+            trial.motion = motion_report(record,trial.views.arm)
+            stats["motion"] = trial.motion
+        else:
             trial.outcome = optical_report(record,trial.views.arm)
     except (ValueError,np.linalg.LinAlgError) as exc:
-        print("No optical estimate",exc)
+        print("No drop estimate",exc)
     record["optical"] = trial.outcome
     root.mkdir(parents=True,exist_ok=True)
     path = root/f"{time.time_ns()}.json"
