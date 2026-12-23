@@ -88,7 +88,7 @@ def test_blurred_fall_and_held_control(case):
     (False,False,"rebound",False),(False,False,"leverage",False),
     (False,False,"follow",False),(False,False,"unload",False),
     (False,False,"previous",False),(False,False,"sluggish",False),(False,False,"reuse",False),
-    (False,False,"edge",False),(False,False,"strong",False)])
+    (False,False,"edge",False),(False,False,"strong",False),(False,False,"drive",False)])
 def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode,delay,native):
     from scripts.continual.bounce_pitch import strength
     from scripts.bouncing.desk_score import HOME, CL694, build, fake
@@ -130,7 +130,8 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     carrying = delay==.30
     rebound = delay=="rebound" or previous_split or previous_unload or previous_rebound
     following = delay=="follow"
-    strong = delay=="strong"
+    drive = delay=="drive"
+    strong = delay=="strong" or drive
     if rebound or following or sluggish or edge or strong:
         delay = .20
     if carrying or following:
@@ -158,6 +159,10 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         challenged = False
         def wait(self,interval):
             self.now += interval
+            if (drive and not files and "Playing" in events and self.drop is not None
+                    and self.now>self.drop+.22 and not self.challenged):
+                self.now += .07
+                self.challenged = True
             if idle_gap and self.drop is not None and "Finding paddle" not in events:
                 self.now += .07
             assert self.now<10+2*delay
@@ -277,7 +282,8 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     def record(trial,reason,*,demo,root):
         files.append(save(trial,reason,demo=True,root=root))
     ready = Ready(model,f,c,s,rig,feed,feed,Event(),feed.message,root=tmp_path,
-                  clock=lambda:feed.now,recorder=record,strong_wrist=strong,fast_stroke=strong)
+                  clock=lambda:feed.now,recorder=record,strong_wrist=strong,fast_stroke=strong,
+                  drive_opening=drive)
     refreshed = set()
     snapshot = ready.snapshot
     def observed(trial,sampled):
@@ -301,7 +307,9 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     weight = 0.
     for i,path in enumerate(files):
         data = json.loads(path.read_bytes())
-        assert (data.get("strong_wrist")=="maximum1")==strong
+        assert (data.get("strong_wrist")==("drive2" if drive else "maximum1"))==strong
+        if drive and not i:
+            assert data["summary"]["end"]=="Timing discontinuity"
         if strong and not i:
             assert data["summary"]["opening_wrist_extra_deg"]>0
             with pytest.raises(ValueError,match="Invalid strong wrist"):
@@ -341,7 +349,10 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             assert [coupled(row) for row in data["onset"]["context"]]==([True,False] if i==0 else [False])
             assert all(not r["wrote"] for r in data["exchanges"] if r["sampled"]<data["active"])
             assert "gray" not in path.read_text()
-        if delay==.20 and not native:
+        if drive and not i:
+            assert data["summary"]["motion"]["crossing"] is None
+            assert max(data["summary"]["motion"]["target_deg"][1:4])>2.
+        elif delay==.20 and not native:
             prediction = data["summary"]["motion"]["crossing"]
             assert 0<=prediction["crossing_ms"]<=200
             assert prediction["lift_range_mm"][0]<=prediction["lift_mm"]<=prediction["lift_range_mm"][1]

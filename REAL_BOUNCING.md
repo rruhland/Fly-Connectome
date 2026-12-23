@@ -2,6 +2,22 @@
 
 ## Current experiment
 
+**[Bounce-Drive.cmd](Bounce-Drive.cmd)** opens the attended 70°/s,
+300 output profile with a larger two-camera opening. Press **Ready**
+with the paddle level and both options unchecked. The desktop starts
+in preview. **Lift amplified** means an upward pitch command increased
+on the first step, before travel limits and rounding. **Standard lift**
+means the larger step was skipped. Subsequent steps retain the 1.75°
+limit. The separate **Lift test** always uses the small 1.75° step.
+See [the hardware comparison and simulation replay](artifacts/real_bouncing/desk58/README.md).
+
+After moving the grip, begin a new Ready session to measure the new
+blade position, ball scale and response. Keep the red face visible
+from the table and allow the wrist camera to see the held ball and
+start of the descent. The controller tolerates a tilted wrist view.
+It still needs a downward image component and cannot infer an arbitrary
+new paddle mount or a fully occluded release. The joint model persists.
+
 For an attended test, launch `.\Bounce.cmd --strong-wrist` from PowerShell
 and check for **STRONG WRIST** in the header. Use ordinary **Ready** with
 both options unchecked. On a detected drop the [Desk 55](artifacts/real_bouncing/desk55/README.md)

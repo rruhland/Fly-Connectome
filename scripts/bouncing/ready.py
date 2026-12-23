@@ -46,11 +46,12 @@ class Ready:
     """One Ready press. Returning, waiting and playing all share the same owner."""
     def __init__(self,model,follower,cart,settings,rig,feed,stop,reset,notify,*,
                  root=Path("runs/ready"),clock=time.perf_counter,recorder=save,role="pan",
-                 committed=None,strong_wrist=False,fast_stroke=False):
+                 committed=None,strong_wrist=False,fast_stroke=False,drive_opening=False):
         if role not in ("pan","sweep"):
             raise ValueError("Unknown Ready tracker")
         self.role,self.committed = role,committed
-        self.strong_wrist = strong_wrist
+        self.strong_wrist = strong_wrist or drive_opening
+        self.drive_opening = drive_opening
         self.fast_stroke = fast_stroke
         self.model,self.follower,self.cart,self.settings = model,follower,cart,settings
         self.rig,self.feed,self.stop,self.reset,self.notify = rig,feed,stop,reset,notify
@@ -168,7 +169,7 @@ class Ready:
                 trial.use_window(None if comparison else self.response_prior)
                 trial.use_unload(rebound=True,reuse=True,ascent=True)
                 if self.strong_wrist:
-                    trial.use_strong_wrist()
+                    trial.use_strong_wrist(profile="drive2" if self.drive_opening else "maximum1")
                 note = lift_note(trial.home,trial.limits)
         learner = trial.drop.learner
         refresh = trial.desk and trial.frames.latest_wrist
@@ -263,7 +264,8 @@ class Ready:
             return False
         except EndTrial as exc:
             reason = str(exc)
-            if reason in ("Time limit","Optical stream expired","Camera reference changed"):
+            if reason in ("Time limit","Optical stream expired","Camera reference changed",
+                          "Timing discontinuity"):
                 return True
             raise
         except BaseException as exc:

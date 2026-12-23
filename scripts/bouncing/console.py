@@ -99,7 +99,8 @@ def motion_text(report):
 class Operator:
     """Exactly one motor thread, with no queued starts or reconnect attempts."""
     def __init__(self,root=Path("runs/ready"),*,strong_wrist=False,fast_stroke=False,
-                 output_300=False):
+                 output_300=False,drive_opening=False):
+        self.drive_opening = drive_opening
         self.output_300 = output_300
         self.strong_wrist = strong_wrist
         self.fast_stroke = fast_stroke
@@ -136,6 +137,9 @@ class Operator:
             self.history(path)
             if trial.desk:
                 title,details = motion_text(trial.motion)
+                if trial.opening_profile=="drive2":
+                    opening = "Lift amplified" if trial.opening_used else "Standard lift"
+                    title = f"{opening}    ·    {title}"
                 self.events.put(("result",title,None))
                 self.events.put(("prediction",details,None))
                 return path
@@ -250,7 +254,7 @@ class Operator:
         controller = Ready(self.model,self.follower,self.cart,self.settings,rig,self.feed,
                            self.stop,self.reset,self.notify,root=self.root,recorder=self.record,
                            role=role,committed=self.committed,strong_wrist=self.strong_wrist,
-                           fast_stroke=self.fast_stroke)
+                           fast_stroke=self.fast_stroke,drive_opening=self.drive_opening)
         with controller.checkpoints(q) as store:
             self.impact = store.path.with_name("impact.json")
             self.history()
@@ -339,6 +343,8 @@ class Window:
             widget.grid(row=n,column=0,columnspan=2,sticky="ew")
             return widget
         mode = "STRONG WRIST  ·  1.75° MAX" if owner.strong_wrist else "LOCAL"
+        if owner.drive_opening:
+            mode = "TWO-VIEW LIFT  ·  3° MAX"
         mode += "  ·  70°/s" if owner.fast_stroke else "  ·  35°/s"
         mode += "  ·  OUTPUT 300" if owner.output_300 else "  ·  OUTPUT 150"
         line(label(f"CL694   /   {mode}  •  ONLINE LEARNING",10,MUTED),0)
@@ -481,6 +487,8 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--strong-wrist",action="store_true",
                         help="Try the earlier wrist lift on eligible unsurveyed Ready drops")
+    parser.add_argument("--drive-opening",action="store_true",
+                        help="Strong wrist plus up to 3 degrees on a two-camera opening lift")
     parser.add_argument("--fast-stroke",action="store_true",
                         help="Request 70 degrees/s for Lift test and drops, 35 for Ready returns")
     parser.add_argument("--output-300",action="store_true",
@@ -489,7 +497,7 @@ def main():
     cv2.setNumThreads(1)
     root = tk.Tk()
     Window(root,Operator(strong_wrist=args.strong_wrist,fast_stroke=args.fast_stroke,
-                         output_300=args.output_300))
+                         output_300=args.output_300,drive_opening=args.drive_opening))
     root.mainloop()
 
 

@@ -184,7 +184,9 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
                         record["pitch_allocation"] = "ascent1"
                         stats["ascent_ms"] = [ms for ms in split.supplemental() if ms in completed]
     if trial.opening is not None:
-        record["strong_wrist"] = "maximum1"
+        record["strong_wrist"] = trial.opening_profile
+        if trial.opening_profile=="drive2":
+            stats["opening_scaled"] = trial.opening_used
         extra = trial.opening.extra
         stats["opening_wrist_extra_deg"] = float(np.degrees(extra[2])) if extra is not None else 0.
     if getattr(trial,"guide_change",None) is not None:
@@ -313,7 +315,7 @@ class Replay(Attempt):
         if "pitch_allocation" in data and (data["pitch_allocation"] not in profiles or
                                            "response_window" not in data):
             raise ValueError("Invalid pitch allocation")
-        if "strong_wrist" in data and (not ascent or data["strong_wrist"]!="maximum1"):
+        if "strong_wrist" in data and not ascent:
             raise ValueError("Invalid strong wrist profile")
         if "response_window" in data:
             window = data["response_window"]
@@ -421,7 +423,7 @@ class Replay(Attempt):
                                 reuse=data["pitch_allocation"] in ("reuse1","ascent1"),
                                 ascent=data["pitch_allocation"]=="ascent1")
                 if "strong_wrist" in data:
-                    self.use_strong_wrist()
+                    self.use_strong_wrist(profile=data["strong_wrist"])
             elif "pitch_allocation" in data:
                 from scripts.continual.bounce_leverage import Allocation
                 self.pitch_projection = Allocation(self.window,self.follow)
@@ -499,6 +501,8 @@ def replay_record(model,data,*,audit=None):
             raise ValueError(f"Unexpected target rounding at exchange {i}")
         trial.acknowledge(issued)
         previous = r
+    if data.get("strong_wrist")=="drive2" and data["summary"].get("opening_scaled") is not trial.opening_used:
+        raise ValueError("Opening lift mismatch")
     if (data.get("pitch_allocation") in ("rebound1","reuse1","ascent1") and
             trial.pitch_projection.when!=data["summary"].get("rebound_ms")):
         raise ValueError("Rebound recovery timing mismatch")

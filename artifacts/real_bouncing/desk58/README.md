@@ -47,3 +47,35 @@ main joint movement. Flex, drivetrain play and camera movement have not
 been separated. Compare a tapered return at the same pose before
 attributing it to a particular component. These lifts establish neither
 ball contact nor a learning gain.
+
+## Larger opening and automatic return
+
+After a gap in active joint sampling, Ready now discards the interrupted
+attempt and starts a fresh return to the saved pose. Esc still holds.
+With the initial two-view profile, one of eight physical drops issued a
+2.99° first step. Five had a usable crossing estimate. Estimated lift at
+that instant was 0–0.6 mm even though later peaks reached 87.6 mm. All
+eight ended with an expired optical stream. The return worked in the
+operator's test. Continued bouncing was not verified.
+
+The revised profile allows 110 ms between wrist samples while preserving
+the 75 ms age bound for the latest image. It measures oblique wrist motion
+in local ball radii. Only a new pair of sightings on an already triggered
+release can increase an upward increment. Independent replay reproduced
+the eight original command sequences. With the new rule six of their
+opening observations qualified, including the previous one. The others
+had a missing or repeated wrist frame. This is an in-sample command
+comparison, not a physical test of the revised rule.
+
+## Simulation reference
+
+[Watch CL694 at normal and quarter speed](CL694-bouncing.mp4).
+This spectator render reissues the recorded commands from
+[trial 4](../../cl694_encounter_repeat/reset-3.json.gz) in the local
+MuJoCo wrist world with the saved release, physics, blade twist and
+6 mm neck extension. It shows the first 5.17 simulated seconds through
+13 scored flights. The archived trial eventually ends on a rim or
+underside contact. Local physics diverges slightly in later flights
+so this is not a frame-exact reproduction. The paddle center ranged
+from 7 mm below to 12 mm above its initial height. The peak vertical
+speed was about 191 mm/s, estimated by centered differences at 60 Hz.

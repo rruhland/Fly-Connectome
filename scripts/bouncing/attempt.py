@@ -5,6 +5,7 @@ from scripts.continual.bounce_range import Range
 from scripts.continual.bounce_pan import Pan
 from scripts.continual.bounce_sweep import Sweep
 from scripts.continual.bounce_feedback import Feedback
+from scripts.continual.bounce_opening import descending, drive
 from scripts.continual.bounce_release import Descent
 from .encounter import Encounter, RANGE_ROLES, PAN_ROLES, FEEDBACK_ROLES, LAST_ROLES
 from .feed import Frames
@@ -49,6 +50,8 @@ class Attempt:
         self.pitch_weight = None
         self.pitch_projection = None
         self.opening = None
+        self.opening_profile = None
+        self.opening_used = False
         self.contrast = None
         self.stroke_origin = False
         self.start_advance = None
@@ -166,13 +169,16 @@ class Attempt:
         else:
             self.pitch_projection = Early(*args,fixed=True)
 
-    def use_strong_wrist(self):
-        """Front-load wrist lift on a new desk attempt, within the normal step cap."""
+    def use_strong_wrist(self,*,profile="maximum1"):
+        """Select a replayable first-step profile for a new desk attempt."""
         from scripts.continual.bounce_advance import Advance
         from scripts.continual.bounce_ascent import Recent
         if type(self.pitch_projection) is not Recent or self.drop.reads or self.opening is not None:
             raise ValueError("Strong wrist requires a new ascent controller")
+        if profile not in ("maximum1","drive1","drive2"):
+            raise ValueError("Invalid strong wrist profile")
         self.opening = Advance(self.pitch_projection,self.window,mode="maximum")
+        self.opening_profile = profile
 
     def reconstruct(self,t,blade,pair):
         if self.desk:
@@ -385,6 +391,12 @@ class Attempt:
                 projection = self.opening or self.pitch_projection or project
                 action = projection(action,reference-self.home,self.stride,self.pitch_weight)
                 action = np.clip(action,-cap,cap)
+                if self.opening_profile in ("drive1","drive2") and self.opening.steps==1:
+                    if descending(self.marks,self.samples,self.frames.wrist_times,self.session.last,
+                                  relative=self.opening_profile=="drive2"):
+                        lifted = drive(action,self.stride,self.window.vertical)
+                        self.opening_used = bool(np.any(lifted!=action))
+                        action = lifted
                 if self.lift_range is not None:
                     from scripts.continual.bounce_lift_range import follow_through
                     room = self.lift_range.observe(q)
