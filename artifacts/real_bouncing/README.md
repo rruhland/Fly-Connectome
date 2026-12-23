@@ -21,6 +21,14 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 21](desk21/README.md) separates motor prediction from bounce
+performance. In 192 simulated attempts current Ready achieved 79
+repeats with recovery versus 62 frozen and 78 with only the endpoint
+exposure term at readout. Retaining joint response estimates improved
+early forecasts but hurt the first attempt after changing drives.
+Using them to slow the downward stroke lost two repeats in a fresh
+comparison. The experiments stay offline.
+
 [Desk 20](desk20/README.md) learns a local wrist height scale after
 release. On 180 rendered trials, active control at second contact
 rose from 84 to 104 and repeat with recovery from 31 to 37. A

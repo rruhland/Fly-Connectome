@@ -70,14 +70,16 @@ def instrument(camera,stress):
 
 
 def experiment(first,count,folder,*,study="pilot",transfer=False,fps=None,background=None,
-               reverse=False,initial=None,method="fit",stress=False):
+               reverse=False,initial=None,method="fit",stress=False,comparison=None):
     profiles = {**CHANGED,**TRANSFER} if transfer else {**LOADS,**PROFILES}
     if fps:
         profiles = {k:b for k,b in profiles.items() if b.fps==fps}
     if reverse:
         profiles = dict(reversed(list(profiles.items())))
     roles = dict(prior="pan",relative="pan")
-    if study=="pilot":
+    if comparison is not None:
+        roles = comparison.roles
+    elif study=="pilot":
         roles.update(flat="pan",size="pan",short="pan")
     elif study=="latest":
         roles.update(fixed="pan",still="pan",fit="pan")
@@ -105,11 +107,13 @@ def experiment(first,count,folder,*,study="pilot",transfer=False,fps=None,backgr
     def configure(t,k):
         if t.lift_range is not None and roles[k]=="pan":
             t.compare_lift()
+        if comparison is not None:
+            comparison.configure(t,k)
 
     def waiting(t,k):
         t.idle_interval = lambda now:delay("regular",now,t.frames.processing)
-        if k!="prior":
-            mode = k if k in ("flat","size","short","fit","fixed","still") else method
+        if k!="prior" or comparison is not None:
+            mode = k if comparison is None and k in ("flat","size","short","fit","fixed","still") else method
             t.drop.clock = t.relay = Relay(mode)
             if t.relay.independent:
                 independent(t)
@@ -121,6 +125,8 @@ def experiment(first,count,folder,*,study="pilot",transfer=False,fps=None,backgr
         r["errors_mm"] = [[round(1000*abs(z-heights[k][now]),2) for z in estimates]
                           for now,_,_,*estimates in (clock.used if clock else ()) if now in heights[k]]
         r["last_ms"] = r["targets"][-1][0] if r["targets"] else None
+        if comparison is not None:
+            comparison.outcome(t,k,r)
 
     result = evaluate(first,count,transfer=transfer,background=background,roles=roles,
                       profiles=profiles,wrist_blur=True,numeric=fps is None,placement=placement,
