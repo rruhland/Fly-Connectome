@@ -42,6 +42,20 @@ a different observation model and can propose different movements.
    Ready. Closing the window requests hold and disconnects without
    disabling torque. A disconnected bus cannot confirm a hold.
 
+### Optional one-shot measurement
+
+For a motor test without a ball, support the arm in the drop pose with
+the full blade in view and press **Test hold**. This holds the current
+pose. Remove support and clear the path. **Lift test** on a held arm
+requests a 1.75° change in shoulder lift, elbow flex and wrist flex
+together, then returns to the original targets. The base, roll and
+gripper targets stay unchanged. The regular stream and limits apply.
+Esc requests hold at the measured pose. Support before **Release**.
+
+The test writes joint exchanges, raw load readings when time permits,
+and numeric table-camera blade centers to `runs/ready/lifts`. It does
+not train the bounce motor. No lift test is needed before **Ready**.
+
 ### Reading the last stroke
 
 After a desk drop, the window compares target changes and measured

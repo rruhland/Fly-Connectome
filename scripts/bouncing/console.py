@@ -142,6 +142,29 @@ class Operator:
         policy,_ = build(self.model,q,"reset")
         arm = policy.motor.__self__.player.arm
         profile_id = self.cart.profile["id"]
+        if job=="test_hold":
+            if self.follower.owned:
+                raise ValueError("Already holding")
+            if self.stop.is_set():
+                self.disconnect()
+                return
+            self.follower.arm(JOINTS)
+            self.home = np.array(self.cart.q_from_raw(self.follower.holding_targets)[:5])
+            self.notify("Test hold","Remove support and clear the path. Lift test moves three pitch "
+                        "joints by 1.75° and returns. Esc requests hold.")
+            return
+        if job=="lift":
+            from .lift import test_lift
+            self.notify("Lift test","One small lift and return. Esc requests hold.")
+            controller = Ready(self.model,self.follower,self.cart,self.settings,None,self.feed,
+                               self.stop,self.reset,self.notify)
+            result = test_lift(controller,arm,root=self.root/"lifts")
+            title,details = motion_text(result["motion"])
+            self.events.put(("result",title,None))
+            self.events.put(("prediction",details,None))
+            self.notify("Holding","Lift test finished. Support before Release." if result["complete"]
+                        else "Lift interrupted. Holding the measured pose.")
+            return
         if job=="setup":
             if self.follower.owned:
                 raise ValueError("Support and release before Setup")
@@ -274,13 +297,14 @@ class Window:
                           font=("Segoe UI",11,"bold"),padx=14,pady=9,state="disabled")
             b.pack(side="left",padx=3,pady=14,fill="x",expand=True)
             return b
-        self.setup = button("Survey • optional",lambda:self.start("setup"))
+        self.setup = button("Survey",lambda:self.start("setup"))
+        self.test = button("Test hold",lambda:self.start("lift" if self.owned else "test_hold"))
         self.ready = button("Ready",lambda:self.start("ready"),MINT,BG)
         self.reset = button("Return",owner.reset.set)
         self.hold = button("Hold  ·  Esc",self.cancel,"#ffac83",BG)
         self.release = button("Release",self.supported)
         line(label("Ready enables torque and repeated drops. Keep the path clear and the base clamped.",10,MUTED),10)
-        line(label("Use one bus owner. Disconnect LeLab preview first. Closing requests hold.",10,MUTED),11)
+        line(label("Test hold enables torque only. Lift test moves up and back once. Closing requests hold.",10,MUTED),11)
         self.compare = tk.BooleanVar(value=False)
         self.option = line(tk.Checkbutton(root,text="Compare fresh starts each drop   ·   Save separately",
                            variable=self.compare,anchor="w",bg=BG,fg=MUTED,selectcolor=BG,
@@ -301,7 +325,7 @@ class Window:
         self.busy = True
         self.owner.stop.clear()
         self.owner.reset.clear()
-        for button in (self.setup,self.ready,self.release,self.option,self.tracker):
+        for button in (self.setup,self.test,self.ready,self.release,self.option,self.tracker):
             button.configure(state="disabled")
         if job!="release":
             self.hold.configure(state="normal")
@@ -355,6 +379,7 @@ class Window:
                 self.detail.configure(text=b)
             else:
                 self.busy,self.fitted,self.owned = False,a,b
+                self.test.configure(text="Lift test" if b else "Test hold",state="normal")
                 self.option.configure(state="normal")
                 self.tracker.configure(state="normal" if a else "disabled")
                 for button,enabled in ((self.setup,not b),(self.ready,True),(self.release,b),
