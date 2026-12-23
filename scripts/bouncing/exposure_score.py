@@ -82,6 +82,9 @@ class Exposure(Snapshot):
         frame = cv2.add(frame,cv2.merge([grain]*3),dtype=cv2.CV_8U)
         return cv2.GaussianBlur(frame,(5,5),1.15)
 
+    def expected_center(self,points):
+        return points.mean(axis=0)
+
     def capture(self,t,w):
         # Use both independent clocks and the same frame losses as Camera.
         # Recovery in the shared rig sends an absent ball after scoring ends.
@@ -89,7 +92,7 @@ class Exposure(Snapshot):
             if self.reference is not None:
                 super().capture(t,w)
             return
-        center = self.origin+self.scale*np.array([self.horizontal@w.ball[:2],-w.ball[2]])
+        center = self.ball_center(w.ball)
         self.history.append(center)
         pending = self.times[0]<=t
         arm = self.times[1]<=t
@@ -112,7 +115,7 @@ class Exposure(Snapshot):
         mark = row["ball"] = self.tracker.locate(row["stamp"],frame)
         if not len(points):
             return
-        good = mark is not None and np.linalg.norm(mark[:2]-points.mean(axis=0))<.5*self.ball_r
+        good = mark is not None and np.linalg.norm(mark[:2]-self.expected_center(points))<.5*self.ball_r
         s = self.stats
         if t<RELEASE:
             s["held"] += 1

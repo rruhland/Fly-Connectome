@@ -21,6 +21,14 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 45](desk45/README.md) tested the relationship between measured
+joint movement and visible paddle rotation on archived hand-guided
+movements. On 432 new simulated drops, the revised pose adjustment
+got 218 repeat returns and 58 three-hit returns versus 216 and 59
+with Desk 44. All five missed triggers immediately after changing the
+simulated camera pose were at 20 FPS. Ready records measured optical
+response after hold. The pose adjustment stays offline.
+
 [Desk 44](desk44/README.md) estimated one component of paddle tilt and
 sideways rebound from ordinary drops and encoder readings. Adjusting
 the simulated starting angle increased three-hit returns from 67 to 90

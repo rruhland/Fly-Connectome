@@ -191,13 +191,16 @@ class Comparison(Ready):
     def vary_world(self,camera,k):
         self.setups[k].attach(camera)
 
+    def measurement(self,rows,active,enc,k):
+        return observe(rows,active,enc,weighted=k=="weighted")
+
     def outcome(self,t,k,r):
         s = self.setups[k]
         bank = self.sensors[k]
         rows = [(sample["stamp"],m[1],m[0],t.frames.outlines.get(sample["stamp"]))
                 for sample,m in zip(t.samples,t.marks,strict=True)]
         enc = [(x["sampled"],x["q"]) for x in t.session.log]
-        measurement = observe(rows,t.active,enc,weighted=k=="weighted")
+        measurement = self.measurement(rows,t.active,enc,k)
         offset = s.request
         if k=="feedback" and enc:
             q = np.array(enc[0][1][3:5])

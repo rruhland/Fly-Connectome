@@ -9,6 +9,7 @@ from types import SimpleNamespace
 import numpy as np
 
 from scripts.continual.bounce_arc import report as desk_arcs
+from scripts.continual.bounce_chord import report as optical_response
 from scripts.continual.bounce_pitch import response
 from scripts.continual.bounce_equilibrium import Equilibrium
 from scripts.continual.bounce_exposure import ExposureClock
@@ -273,6 +274,8 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
                         stats["release_frame_age_ms"] = round(1000*(trial.active-stamp),2)
                         stats["release_after_processing_ms"] = round(1000*(trial.active-completed[stamp]),2)
             record["desk_arcs"] = desk_arcs(trial.samples,trial.center,trial.active)
+            if "table_outlines" in record:
+                stats["optical_response"] = optical_response(record)
         else:
             trial.outcome = optical_report(record,trial.views.arm)
     except (ValueError,np.linalg.LinAlgError) as exc:

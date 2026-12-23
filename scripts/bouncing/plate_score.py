@@ -190,6 +190,9 @@ class Camera:
         self.rows = {"table":deque(maxlen=12),"arm":deque(maxlen=12)}
         self.rng = rng
 
+    def ball_center(self,ball):
+        return self.origin+self.scale*np.array([self.horizontal@ball[:2],-ball[2]])
+
     def capture(self,t,w):
         for i,stream in enumerate(self.rows.values()):
             if self.times[i]>t:
@@ -198,7 +201,7 @@ class Camera:
             self.times[i] += 1/self.body.fps+np.clip(.003*e[0],-.006,.006)
             blade = self.origin+self.scale*np.array([self.horizontal@w.blade[:2],-w.blade[2]])
             if i==0:
-                xy = self.origin+self.scale*np.array([self.horizontal@w.ball[:2],-w.ball[2]])
+                xy = self.ball_center(w.ball)
                 r = self.scale*RADIUS*(1+.05*abs(w.v[2]))
             else:
                 xy = [320+900*(w.ball[1]-w.blade[1]),322-1000*(w.ball[2]-w.blade[2])]

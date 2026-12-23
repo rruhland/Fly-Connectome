@@ -522,6 +522,12 @@ projected tilt and sideways rebound, use
 `python -m scripts.bouncing.plumb_audit --practice PATH`.
 Missing observations give null estimates. [Desk 44](artifacts/real_bouncing/desk44/README.md)
 tests next-drop adjustments in simulation. Ready does not apply them.
+The [Desk 45](artifacts/real_bouncing/desk45/README.md) post-drop
+report in `summary.optical_response` estimates how measured pitch and
+roll rotate the visible paddle. It also estimates ball speed across
+the falling line when a clear rebound is visible. With no descent,
+`reference` is `image` and only image-relative motion can be estimated.
+These optional diagnostics run after hold and require no setup movements.
 
 ### Single-drop practice
 
