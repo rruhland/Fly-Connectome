@@ -21,6 +21,10 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 02](desk02/README.md) recovered 174 of 182 stationary table
+sightings in a dark physical scene. Simulated release detection improved
+from 30 to 48 of 48 trials. Moving physical balls remain unverified.
+
 [Desk 01](desk01/README.md) starts from a visible blade and ball without
 a camera survey. Earlier response improved upward timing in the vertical
 simulator. The shifted online motor tied unshifted on in-band rises and

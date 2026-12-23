@@ -84,9 +84,9 @@ def remote(conn,index,stamp,fast=False):
     return data
 
 
-def orange_ball(image):
+def orange_ball(image,*,floor=136):
     """Local 40 mm orange ball profile for a bright monitor behind a red blade."""
-    mask = cv2.inRange(cv2.cvtColor(image,cv2.COLOR_BGR2HSV),(8,158,136),(32,255,255))
+    mask = cv2.inRange(cv2.cvtColor(image,cv2.COLOR_BGR2HSV),(8,158,floor),(32,255,255))
     mask = cv2.morphologyEx(mask,cv2.MORPH_CLOSE,np.ones((5,5),np.uint8))
     for contour in sorted(cv2.findContours(mask,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE)[0],
                           key=cv2.contourArea,reverse=True):
@@ -141,6 +141,58 @@ class OrangeTrack:
         return None
 
 
+def partial_orange(image,*,dark=False):
+    """Look for a surviving circular rim when the blade or fingers touch it."""
+    low = (6,148,72) if dark else (7,148,150)
+    mask = cv2.inRange(cv2.cvtColor(image,cv2.COLOR_BGR2HSV),low,(31,255,255))
+    mask = cv2.morphologyEx(mask,cv2.MORPH_OPEN,np.ones((5,5),np.uint8))
+    options = []
+    for c in cv2.findContours(mask,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE)[0]:
+        x,y,w,h = cv2.boundingRect(c)
+        if not (19<=min(w,h) and max(w,h)<95 and min(w,h)>.69*max(w,h)):
+            continue
+        if min(x,y,image.shape[1]-x-w,image.shape[0]-y-h)<=1:
+            continue
+        (u,v),r = cv2.minEnclosingCircle(c)
+        fill = cv2.contourArea(c)/(np.pi*r*r)
+        if fill<.44:
+            continue
+        rim = np.linalg.norm(c[:,0]-[u,v],axis=1)
+        support = np.mean(rim>.85*r)
+        if support>.41:
+            options.append((fill+support,u,v,r))
+    if options:
+        _,u,v,r = max(options)
+        return u,v,r
+    return None
+
+
+class LightTrack(OrangeTrack):
+    """Recover dark spheres from chroma when the bright profile fails."""
+    def locate(self,stamp,image):
+        bright = super().locate(stamp,image)
+        if bright is not None:
+            return bright
+        # Use the high end of the local luminance distribution to exclude
+        # sensor noise. Keep a separate ceiling for a bright monitor.
+        peak = np.percentile(image[::12,::12].max(axis=2),85)
+        floor = round(float(np.clip(.58*peak,43,82)))
+        smooth = cv2.GaussianBlur(image,(5,5),1.)
+        dim = orange_ball(smooth,floor=floor)
+        if dim is None:
+            dim = partial_orange(smooth,dark=peak<115)
+        if dim is not None and self.last is not None and 0<stamp-self.last[0]<.12:
+            # A remote orange patch should not steal the dim track on a
+            # single noisy frame. Do allow a large vertical fall.
+            x,y,r = self.last[1]
+            if abs(dim[0]-x)>3*r or abs(dim[1]-y)>10*r:
+                return None
+        if dim is not None:
+            self.last = stamp,dim
+            return dim
+        return None
+
+
 class Views:
     """Use the monitor if present. Otherwise open the LeLab cameras locally."""
     def __init__(self,*,orange=False,fast=False,desk=False):
@@ -192,7 +244,7 @@ class Views:
         camera = self.cameras[index]
         stamp = 0.
         detector = Appearance(ellipses=True,rescue=True,dim=True)
-        orange = OrangeTrack()
+        orange = LightTrack() if self.desk else OrangeTrack()
         conn = HTTPConnection(*ADDRESS,timeout=2)
         try:
             while not self.closed.is_set():

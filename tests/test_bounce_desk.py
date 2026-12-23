@@ -7,7 +7,7 @@ import pytest
 
 from scripts.continual.bounce_desk import Vertical, blade_reference, red_face
 from scripts.bouncing.desk import Desk, DeskFrames
-from scripts.bouncing.ready_views import fast_usable
+from scripts.bouncing.ready_views import LightTrack, fast_usable
 
 
 @pytest.mark.parametrize("level",[.27,.6,1.])
@@ -58,6 +58,26 @@ def test_exposure_fallback_in_dim_or_stalled_view():
     assert fast_usable(data)
     for poor in (stream(1,70),stream(30,26),[]):
         assert not fast_usable(dict(data,arm=poor))
+
+
+def test_dim_rim_rejects_jump_and_reacquires():
+    tracker = LightTrack()
+    def mark(t,x):
+        image = np.zeros((480,640,3),np.uint8)
+        cv2.circle(image,(x,154),17,(18,56,108),-1)
+        return tracker.locate(t,image)
+    np.testing.assert_allclose(mark(1.,320)[:2],[320,154],atol=1)
+    assert mark(1.05,125) is None
+    np.testing.assert_allclose(mark(1.19,125)[:2],[125,154],atol=1)
+
+
+@pytest.mark.parametrize("case",["auto","fast","dim","change"])
+def test_blurred_fall_and_held_control(case):
+    from scripts.bouncing.desk_pixels import sequence,evaluate
+    for held in (True,False):
+        rows = evaluate(sequence(92801,case,negative=held),{"dim":LightTrack()})
+        assert rows["dim"]["false"]==0
+        assert (rows["dim"]["lead"] is None)==held
 
 
 def test_two_drops_no_survey_replay_and_checkpoint(tmp_path):
