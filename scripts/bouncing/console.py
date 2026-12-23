@@ -59,6 +59,14 @@ def motion_text(report):
     sync = report.get("image_sync")
     if sync:
         title = f"Lift ≈ {report['estimated_lift_mm']:.1f} mm{rate}    ·    Image lag ≈ {sync['delay_ms']} ms"
+    crossing = report.get("crossing")
+    if crossing:
+        low,high = crossing["lift_range_mm"]
+        caution = " (timing sensitive)" if high-low>=3. else ""
+        lag = f"   ·   Image lag ≈ {sync['delay_ms']} ms" if sync else ""
+        title = (f"Lift at predicted arrival ≈ {crossing['lift_mm']:.0f} mm{caution}"
+                 f"   ·   Peak {report['estimated_lift_mm']:.1f} mm"
+                 f"{rate}{lag}")
     details = (f"Shoulder / elbow / wrist flex    ·    Target change {angles('target_deg')}\n"
                f"Measured span {angles('travel_deg')}    ·    Response {delays}")
     mark = report.get("start_mark")

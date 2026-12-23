@@ -192,6 +192,7 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
     try:
         if trial.desk:
             from scripts.continual.bounce_fall import approach
+            from scripts.continual.bounce_intercept import crossing
             from scripts.continual.bounce_sync import registration
             stats["approach"] = approach(trial.samples,trial.center,trial.active)
             trial.motion = motion_report(record,trial.views.arm)
@@ -199,6 +200,8 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
                 timing = registration(trial.samples,trial.marks,trial.active,trial.frames.track.blade,
                                       log,terminal,trial.views.arm)
                 trial.motion["image_sync"] = timing
+                trial.motion["crossing"] = crossing(stats["approach"],timing,trial.active,
+                                                    log,terminal,trial.views.arm)
                 if timing and stats["approach"] and stats["approach"]["fall_ms"] is not None:
                     stats["approach"]["aligned_fall_ms"] = stats["approach"]["fall_ms"]-timing["delay_ms"]
             if trial.motion is not None and stats["approach"] is not None:

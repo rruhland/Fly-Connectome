@@ -21,6 +21,12 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 29](desk29/README.md) reports how much of the peak lift was
+already present at predicted ball arrival. With a camera turn and
+varied delay the median absolute height error was 1.04 mm on 95
+simulated estimates. Scaling the table reflex using measured joint
+response tied Ready on rendered drops and remains offline.
+
 [Desk 28](desk28/README.md) keeps a steady ball tracked across the
 old nine-second wait limit and records untriggered holds locally.
 A wrist cue recovered one archived miss but increased false starts

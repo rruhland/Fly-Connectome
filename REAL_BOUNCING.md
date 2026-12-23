@@ -2,6 +2,14 @@
 
 ## Current experiment
 
+After each attempt, compare **Lift at predicted arrival** with **Peak**
+in the practice window. A small first value and a larger peak suggest
+that most of the movement came late. **Timing sensitive** means the
+estimate changes by at least 3 mm across the tested camera delay range.
+The estimate uses encoders and the initial fall. It cannot confirm
+contact. [Desk 29](artifacts/real_bouncing/desk29/README.md) describes
+the checks and the stroke strength experiments.
+
 Ready keeps tracking a steady ball across the old nine-second reset.
 Release only while **Drop now** is visible. If the prompt clears,
 hold the ball over the paddle again until it returns. After a missed

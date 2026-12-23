@@ -221,6 +221,10 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     weight = 0.
     for i,path in enumerate(files):
         data = json.loads(path.read_bytes())
+        if delay==.20 and not native:
+            prediction = data["summary"]["motion"]["crossing"]
+            assert 0<=prediction["crossing_ms"]<=200
+            assert prediction["lift_range_mm"][0]<=prediction["lift_mm"]<=prediction["lift_range_mm"][1]
         if delay>10:
             waiting = [r for r in data["exchanges"] if r["sampled"]<data["active"]]
             assert len(waiting)>300 and not any(r["wrote"] for r in waiting)
