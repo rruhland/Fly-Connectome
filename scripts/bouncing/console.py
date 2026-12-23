@@ -11,6 +11,7 @@ import traceback
 import cv2
 import numpy as np
 
+from scripts.continual.bounce_motion import lift_note
 from .bridge import JOINTS
 from .control_score import build
 from .desk import Desk
@@ -54,6 +55,9 @@ def motion_text(report):
     title = f"Estimated lift {report['estimated_lift_mm']:.1f} mm{rate}    ·    {report['span_ms']} ms observed"
     details = (f"Shoulder / elbow / wrist flex    ·    Target change {angles('target_deg')}\n"
                f"Measured span {angles('travel_deg')}    ·    Response {delays}")
+    if report.get("peak_axes_mm_s") is not None:
+        values = "   /   ".join(f"{v:+.0f}" for v in report["peak_axes_mm_s"][1:4])
+        details += f"\nEstimated lift at peak (mm/s)    {values}"
     return title,details
 
 
@@ -150,8 +154,9 @@ class Operator:
                 return
             self.follower.arm(JOINTS)
             self.home = np.array(self.cart.q_from_raw(self.follower.holding_targets)[:5])
-            self.notify("Test hold","Remove support and clear the path. Lift test moves three pitch "
-                        "joints by 1.75° and returns. Esc requests hold.")
+            note = lift_note(self.home,self.cart.context()["joint_limits"])
+            self.notify("Test hold","Clear support and hands. Lift test moves up to 1.75° and returns. "
+                        "Esc holds. "+note)
             return
         if job=="lift":
             from .lift import test_lift
@@ -288,7 +293,7 @@ class Window:
         bar = tk.Frame(root,bg=BG)
         self.result = line(label("Camera estimate    ·    Waiting for a completed drop",11,MINT,pady=2),5)
         self.prediction = line(label("Rise height and return position    ·    Evaluated after each drop",
-                                     10,MUTED,height=2),7)
+                                     10,MUTED,height=3),7)
         self.history = line(label("Recent camera rises    ·    Ready loads previous results",10,MUTED),6)
         self.memory = line(label("Motor memory    ·    Ready restores saved learning and turns on autosave",10,MUTED),8)
         line(bar,9)

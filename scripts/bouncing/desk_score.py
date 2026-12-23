@@ -25,9 +25,20 @@ CASES = {
 }
 
 
-def start(model,arm,q,role,fast,blade,now,memory=None):
+def start(model,arm,q,role,fast,blade,now,memory=None,*,lift_counts=None):
     f,c,s = fake()
     c.align(f.holding_targets,q.tolist()+[0.],[1]*6,verified=True)
+    if lift_counts is not None:
+        # Restrict legal commands in the fake session, leaving physical
+        # readback unclipped so the plant may overshoot or report noise.
+        context = c.context
+        def bounded():
+            view = context()
+            for i,count in enumerate(lift_counts,1):
+                low = q[i]-count*2*np.pi/4095
+                view["joint_limits"][i][0] = max(low,view["joint_limits"][i][0])
+            return view
+        c.context = bounded
     session = Session(f,c,s,clock=lambda:now[0],idle_readback=True)
     u,v,r = blade
     marks = [dict(blade=[u,v],shape=np.diag([r*r,(.28*r)**2])) for _ in range(4)]

@@ -215,7 +215,7 @@ class Camera:
 
 
 def run(model,arm,seed,body,role,*,configure=None,memory=None,camera_factory=Camera,
-        world_factory=World,drive_factory=Drive,after=None):
+        world_factory=World,drive_factory=Drive,after=None,start_factory=start):
     rng = np.random.default_rng(seed)
     home = HOME+np.deg2rad(rng.uniform(-3,3,5))
     world = world_factory(arm,home,rng)
@@ -225,7 +225,7 @@ def run(model,arm,seed,body,role,*,configure=None,memory=None,camera_factory=Cam
     now = [0.]
     reference = np.r_[camera.origin,camera.r]+rng.normal(size=3)*[1.5,1.5,2.5]
     base = "pan" if role=="carry" else role.replace("level","pan")
-    trial = start(model,arm,home,base,body.fps==30,reference,now,memory)
+    trial = start_factory(model,arm,home,base,body.fps==30,reference,now,memory)
     if role.startswith("level") or role=="carry":
         player = trial.drop.player
         player.arm = Level(player.arm,trial.home)

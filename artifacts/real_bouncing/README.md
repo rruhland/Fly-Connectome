@@ -21,6 +21,11 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 08](desk08/README.md) models the offset between held and commanded
+poses. Ready uses it to shorten the backswing under load. In 96 new
+simulation drops, repeats with return moved from 18 to 19. The wider
+encoder correction hurt transfer from saved motor memory.
+
 [Desk 07](desk07/README.md) tests directional load and runs the actual
 return controller on the fake bus. Shortening the backswing raised
 successful returns from 162 to 187 of 187 detected simulated drops.

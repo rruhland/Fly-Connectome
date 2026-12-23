@@ -10,6 +10,7 @@ import numpy as np
 
 from scripts.continual.bounce_arc import report as desk_arcs
 from scripts.continual.bounce_pitch import response
+from scripts.continual.bounce_equilibrium import Equilibrium
 from scripts.continual.bounce_contact import candidates
 from scripts.continual.bounce_compete import Memory
 from scripts.continual.bounce_mount import Mounted
@@ -145,6 +146,10 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
         profile = "pitch2" if trial.lift_range is not None else "pitch1"
         record["pitch"] = dict(profile=profile,weight=trial.pitch_weight,
                                travel_deg=response(log,trial.active))
+    if trial.equilibrium is not None:
+        eq = trial.equilibrium
+        record["equilibrium"] = dict(profile="hold1",translate=eq.translate,trim=eq.trim,
+                                     offset=eq.offset.tolist())
     if trial.initial_memory is not None:
         record["initial_memory"] = {k:np.asarray(v).tolist()
                                     for k,v in asdict(trial.initial_memory).items()}
@@ -188,6 +193,8 @@ class Replay(Attempt):
             raise ValueError("Expected recorded joint exchanges")
         if "pitch" in data and data["version"]!=3:
             raise ValueError("Pitch response requires desk observations")
+        if "equilibrium" in data and (data["version"]!=3 or data["summary"]["role"]!="pan"):
+            raise ValueError("Hold estimate requires desk PAN")
         if data["version"]==1 and data["summary"]["role"] in RANGE_ROLES:
             raise ValueError("Range correction requires paired marks")
         self.session = SimpleNamespace(last=None)
@@ -204,6 +211,12 @@ class Replay(Attempt):
             if data["survey"].get("profile")!="desk1":
                 raise ValueError("Unknown desk observation model")
             self.use_desk(data["survey"]["blade"],data["survey"]["fast"])
+            if "equilibrium" in data:
+                eq = data["equilibrium"]
+                if (not isinstance(eq,dict) or eq.get("profile")!="hold1" or
+                        type(eq.get("translate")) is not bool or type(eq.get("trim")) is not bool):
+                    raise ValueError("Invalid hold estimate")
+                self.equilibrium = Equilibrium(translate=eq["translate"],trim=eq["trim"])
             if "pitch" in data:
                 pitch = data["pitch"]
                 if (not isinstance(pitch,dict) or pitch.get("profile") not in ("pitch1","pitch2") or
@@ -284,6 +297,8 @@ def replay(model,path,*,audit=None):
         trial.acknowledge(issued)
         previous = r
     terminal = data.get("terminal_feedback")
+    if "equilibrium" in data and data["equilibrium"].get("offset")!=trial.equilibrium.offset.tolist():
+        raise ValueError("Hold estimate mismatch")
     if "pitch" in data:
         observed = response(data["exchanges"],trial.active)
         if data["pitch"]["travel_deg"]!=observed:

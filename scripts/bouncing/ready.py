@@ -5,6 +5,8 @@ import time
 import numpy as np
 
 from scripts.continual.bounce_pitch import response, strength
+from scripts.continual.bounce_motion import lift_note
+from scripts.continual.bounce_equilibrium import Equilibrium
 from .attempt import Attempt, EndTrial
 from .checkpoint import Checkpoints, identity
 from .desk import Desk
@@ -106,9 +108,13 @@ class Ready:
         else:
             rig.encoders.clear()
         trial = Attempt(session,rig,self.model,self.role,self.clock(),memory=store.memory)
+        note = ""
         if trial.desk and self.role=="pan":
             trial.pitch_weight = self.pitch_weight
             trial.use_follow_through()
+            if trial.lift_range is not None:
+                trial.equilibrium = Equilibrium(translate=False,trim=True)
+                note = lift_note(trial.home,trial.limits)
         learner = trial.drop.learner
         reason = "Hold"
         try:
@@ -131,10 +137,9 @@ class Ready:
                         locked = cue.anchor is not None and row["sampled"]-cue.anchor[0]<.22
                         if len(session.log)==5 or (len(session.log)>5 and locked!=last_lock):
                             if locked:
-                                self.notify("Drop now",f"Attempt {self.number+1}   ·   Release over center")
+                                self.notify("Drop now",f"Attempt {self.number+1}   ·   Release over center\n{note}")
                             else:
-                                self.notify("Show ball","Pause the orange ball about 20 cm above center. "
-                                            "Wait for Drop now.")
+                                self.notify("Show ball","Pause the ball 20 cm above center. Wait for Drop now.\n"+note)
                         last_lock = locked
                     elif len(session.log)==5:
                         progress = "Fresh table start" if comparison else f"{learner.model.n:,} saved motor updates"

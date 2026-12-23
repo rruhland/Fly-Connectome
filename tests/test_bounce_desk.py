@@ -149,6 +149,11 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     for i,path in enumerate(files):
         data = json.loads(path.read_bytes())
         assert data["pitch"]["profile"]==("pitch1" if legacy_mode else "pitch2")
+        if legacy_mode:
+            assert "equilibrium" not in data
+        else:
+            assert data["equilibrium"]==dict(profile="hold1",translate=False,trim=True,
+                                             offset=[0.]*5)
         assert data["pitch"]["weight"]==weight
         measured = strength(data["pitch"]["travel_deg"])
         if measured is not None:

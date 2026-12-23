@@ -12,13 +12,15 @@ from scripts.bouncing.sandbox_demo import SANDBOX, fake
 from scripts.experimental.tt1065_rotary_transfer import Arm
 
 
-@pytest.mark.parametrize("cancel",[None,START+4])
-def test_lift_and_hold(tmp_path,cancel):
+@pytest.mark.parametrize("cancel,tight",[(None,False),(START+4,False),(None,True)])
+def test_lift_and_hold(tmp_path,cancel,tight):
     if not (SANDBOX/"tests/bridge_fake.py").is_file():
         pytest.skip("Requires the sibling Sandbox fixture")
     f,c,s = fake()
     c.align(f.holding_targets,HOME.tolist()+[0.],[1]*6,verified=True)
     original = f.holding_targets.copy()
+    if tight:
+        c.calibration["shoulder_lift"]["range_min"] = original["shoulder_lift"]-11
 
     class Feed:
         fast = True
@@ -45,6 +47,7 @@ def test_lift_and_hold(tmp_path,cancel):
         delta = np.rad2deg(np.array(r["issued"][:5])-HOME)
         np.testing.assert_allclose(delta[[0,4]],0.,atol=1.e-7)
         assert r["issued"][5]==r["ref"][5]
-        np.testing.assert_allclose(delta[1:4],-1.75 if START<=i<RETURN else 0.,atol=.05)
+        expected = [-11*360/4095,-1.75,-1.75] if tight else -1.75
+        np.testing.assert_allclose(delta[1:4],expected if START<=i<RETURN else 0.,atol=.05)
     if cancel is None:
         assert original==f.holding_targets

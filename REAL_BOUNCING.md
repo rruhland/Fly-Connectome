@@ -18,7 +18,10 @@ a different observation model and can propose different movements.
 Each Ready session starts with the table stroke and a
 [short backswing](artifacts/real_bouncing/desk07/README.md). In a
 normal drop pose the three pitch targets can lower past home by up to
-0.6° each. The full upward travel remains available. After a drop the
+0.6° each. Ready measures the difference between held targets and
+encoders while waiting. If a joint has already settled lower under
+load, it can shorten that joint's backswing for this drop. The full
+upward travel remains available. After a drop the
 controller measures how far the three lift joints moved in about 100 ms.
 If they responded quickly, it reduces their combined tilt on the next
 drop to leave time for another hit. The [response estimate](artifacts/real_bouncing/desk06/README.md)
@@ -41,6 +44,9 @@ applies to fresh comparisons, which restart the motor model each drop.
    return. No held reference heights or hand-guided sweeps are needed.
    The requested profile remains acceleration 100 raw, speed 35°/s,
    Sandbox starter output and ±8° local travel within the joint limits.
+   If a lift joint has less than 1.75° of travel left, the window names
+   the most constrained joint. This is an advisory. No extra setup step
+   or calibration is required.
 4. After loss of the ball, six seconds of play, or **Return**, wait for
    **Drop now** again. A separate return controller steps toward the same
    target by up to 0.8° per exchange and checks five consecutive encoder
@@ -57,8 +63,9 @@ applies to fresh comparisons, which restart the motor model each drop.
 For a motor test without a ball, support the arm in the drop pose with
 the full blade in view and press **Test hold**. This holds the current
 pose. Remove support and clear the path. **Lift test** on a held arm
-requests a 1.75° change in shoulder lift, elbow flex and wrist flex
-together, then returns to the original targets. The base, roll and
+requests up to 1.75° of shoulder lift, elbow flex and wrist flex
+together, then returns to the original targets. A joint near its limit
+uses only the remaining travel. The base, roll and
 gripper targets stay unchanged. The regular stream and limits apply.
 Esc requests hold at the measured pose. Support before **Release**.
 
@@ -81,6 +88,10 @@ means there was insufficient evidence, including short recordings and
 reversals. The time includes communications and sampling. Lift and
 peak upward speed come from joint readings and the learned paddle model.
 Speed averages over two intervals. Neither value proves ball contact.
+The line below shows the estimated contribution of each pitch joint
+during that same peak interval. A negative number means that joint
+opposed the lift. The total includes base and roll, so the three displayed
+values can differ from it. See [Desk 08](artifacts/real_bouncing/desk08/README.md).
 The numeric report is saved under `summary.motion` after hold. It does
 not change the commands or trigger stops.
 

@@ -2,6 +2,26 @@
 import numpy as np
 
 
+def peak_contributions(arm,first,last,dt):
+    """Split observed vertical speed across axes using the paddle model.
+
+    Telescope the height change in both joint orders to share nonlinear
+    terms. These estimates sum to the measured interval's modeled speed.
+    """
+    changed = np.arange(5)[None,:]<np.arange(6)[:,None]
+    paths = np.vstack((np.where(changed,last,first),np.where(changed,first,last)))
+    z = arm.pose(paths)[:,2].reshape(2,6)
+    return 500.*np.diff(z[0]-z[1])/dt
+
+
+def lift_note(home,limits):
+    """Short advisory for a normal desk pose, in the direction of the lift test."""
+    room = np.rad2deg(np.asarray(home)[1:4]-np.asarray(limits)[1:4,0])
+    i = int(np.argmin(room))
+    name = ("Shoulder","Elbow","Wrist")[i]
+    return f"{name} lift travel left {max(0.,room[i]):.1f}°" if room[i]<1.75 else ""
+
+
 def motion_report(record,arm):
     """Separate reference changes, measured joint travel and modeled blade lift.
 
@@ -53,7 +73,12 @@ def motion_report(record,arm):
     intervals = (.016<=dt)&(dt<=.055)
     valid = intervals[1:]&intervals[:-1]
     speed = (z[2:]-z[:-2])[valid]/(t[2:]-t[:-2])[valid]
+    contributions = None
+    if len(speed) and speed.max()>0:
+        i = np.flatnonzero(valid)[np.argmax(speed)]
+        contributions = peak_contributions(arm,q[i],q[i+2],t[i+2]-t[i]).round(1).tolist()
     return dict(samples=len(t),span_ms=round(1000*(t[-1]-t[0])),
+                peak_axes_mm_s=contributions,
                 target_deg=np.max(abs(goals),axis=0).round(2).tolist(),
                 travel_deg=np.rad2deg(np.ptp(q,axis=0)).round(2).tolist(),
                 response_ms=delay,estimated_lift_mm=round(float(1000*np.max(z-z[0])),1),

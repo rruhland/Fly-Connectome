@@ -48,6 +48,7 @@ class Attempt:
         self.desk = False
         self.pitch_weight = None
         self.lift_range = None
+        self.equilibrium = None
         self.samples = []
         self.marks = []
         self.last_feedback = None
@@ -197,15 +198,18 @@ class Attempt:
                     # Retain Clock's short extrapolation through one blank frame.
                     continue
             self.drop.capture(t,point)
+        if self.active is None and self.equilibrium is not None:
+            self.equilibrium.hold(measured,reference)
         if self.active is not None:
             if self.drop.policy.tick>=359 or sampled-self.active >= 6:
                 raise EndTrial("Time limit")
             if not self.samples or sampled-self.samples[-1]["stamp"] > .2:
                 raise EndTrial("Camera feed ended")
+            state = self.equilibrium.relative(measured) if self.equilibrium is not None else measured
             if self.feedback is not None and FEEDBACK_ROLES[self.drop.role]!="frozen":
-                self.drop.learner.observe(tick,measured,reference,valid=~self.feedback.mask)
+                self.drop.learner.observe(tick,state,reference,valid=~self.feedback.mask)
             else:
-                self.drop.learner.observe(tick,measured,reference)
+                self.drop.learner.observe(tick,state,reference)
             # This can finish the last acknowledged movement even if expiry
             # or a missed deadline prevents any following write.
             self.last_feedback = dict(sampled=sampled,q=measured.tolist(),ref=reference.tolist())
@@ -233,6 +237,8 @@ class Attempt:
     def choose(self,q,reference):
         if self.feedback is not None:
             q = self.feedback.last.copy()
+        if self.equilibrium is not None:
+            q = self.equilibrium.relative(q)
         if self.active is None:
             if self.drop.reads < 2:
                 # Advance the two empty startup slots on real, held exchanges.
@@ -279,6 +285,8 @@ class Attempt:
                 if self.lift_range is not None:
                     from scripts.continual.bounce_lift_range import follow_through
                     room = self.lift_range.observe(q)
+                    if self.equilibrium is not None:
+                        room = self.equilibrium.room(room)
                     action = follow_through(action,reference-self.home,self.stride,room)
         # Bound the local trial relative to its initial target, preserving
         # continuous direct increments and the unchanged gripper.

@@ -17,8 +17,10 @@ class Lift(Observer):
         super().__init__(np.full(5,np.deg2rad(2.5)))
         self.home = np.asarray(home,float).copy()
         self.target = self.home.copy()
-        self.target[1:4] -= np.deg2rad(1.75)
         low,high = np.asarray(limits,float)[:5].T
+        if not np.all((self.home>=low)&(self.home<=high)):
+            raise ValueError("Drop pose outside joint range")
+        self.target[1:4] = np.maximum(low[1:4],self.home[1:4]-np.deg2rad(1.75))
         if not np.all((self.target>=low)&(self.target<=high)):
             raise ValueError("Lift outside joint range")
         delta = np.diff(arm.pose([self.home,self.target])[:,:3],axis=0)[0]
