@@ -9,10 +9,29 @@ import cv2
 import numpy as np
 
 
+# For integer red values, r > threshold equals r > floor(threshold).
+# Saturation at 255 still rejects every value above the sensor's range.
+_LEVELS = np.arange(256,dtype=np.int16)
+_GREEN = np.clip(1.7*_LEVELS+4,33,255).astype(np.uint8)
+_BLUE = np.clip(1.45*_LEVELS+4,33,255).astype(np.uint8)
+
+
+def red_mask(smooth):
+    """Exact red-blade thresholds without full-frame floating point arrays."""
+    if smooth.dtype!=np.uint8:
+        b,g,r = cv2.split(smooth.astype(np.int16))
+        return ((r>33)&(r>1.7*g+4)&(r>1.45*b+4)).astype(np.uint8)
+    b,g,r = cv2.split(smooth)
+    threshold = cv2.max(cv2.LUT(g,_GREEN),cv2.LUT(b,_BLUE))
+    return cv2.compare(r,threshold,cv2.CMP_GT) >> 7
+
+
 def red_face(image):
     """Outer blade contour, including a dim or foreshortened red face."""
-    b,g,r = cv2.split(cv2.GaussianBlur(image,(5,5),0).astype(np.int16))
-    mask = ((r>33)&(r>1.7*g+4)&(r>1.45*b+4)).astype('uint8')
+    return blade_contour(red_mask(cv2.GaussianBlur(image,(5,5),0)))
+
+
+def blade_contour(mask):
     mask = cv2.morphologyEx(mask,cv2.MORPH_CLOSE,np.ones((7,7),np.uint8))
     for c in sorted(cv2.findContours(mask,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE)[0],
                     key=cv2.contourArea,reverse=True):
@@ -20,7 +39,7 @@ def red_face(image):
         if area<750:
             break
         x,y,w,h = cv2.boundingRect(c)
-        if min(x,y,image.shape[1]-x-w,image.shape[0]-y-h)<2 or w<88 or h>w*.85:
+        if min(x,y,mask.shape[1]-x-w,mask.shape[0]-y-h)<2 or w<88 or h>w*.85:
             continue
         center,(a,b),theta = cv2.fitEllipse(c)
         if not (90<b<355 and .10<a/b<.84 and .58<4*area/(np.pi*a*b)<1.22):

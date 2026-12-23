@@ -2,6 +2,12 @@
 
 ## Current experiment
 
+Ready now uses faster red paddle detection. On 11 saved images the
+median table processing time fell from 8.7 to 4.7 ms with identical
+marks. Camera FPS, motor cadence and release rules are unchanged.
+[Desk 18](artifacts/real_bouncing/desk18/README.md) replays the camera
+timing and shows where delayed lift still costs the first hit.
+
 To inspect saved drops offline, run `python -m scripts.bouncing.edge_review`
 from the repo root in the project environment. It reads local numeric
 tracks without opening cameras or a motor connection. Positive horizontal

@@ -21,6 +21,12 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 18](desk18/README.md) replays two recorded camera clocks and
+separates image processing, delivery and drive delay. Ready uses an
+equivalent red mask that saved about 4 ms per table image offline.
+That saving alone left repeats with recovery at 9/55 in rendered
+trials. Earlier release cues and variable polling remain experiments.
+
 [Desk 17](desk17/README.md) compares both the table and updated inverse
 on each desk read. Ready keeps the proposal favoring lift on each of
 the three pitch joints before the existing shaping and limits. Repeats

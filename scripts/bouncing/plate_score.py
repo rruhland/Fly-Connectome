@@ -221,6 +221,8 @@ def run(model,arm,seed,body,role,*,configure=None,memory=None,camera_factory=Cam
     world = world_factory(arm,home,rng)
     camera = camera_factory(body,np.random.default_rng(seed+100000))
     drive = drive_factory(home,body)
+    if hasattr(camera,"drive_saving"):
+        drive.delay -= camera.drive_saving
     errors = np.deg2rad(rng.normal(0.,body.noise,(100,5)))
     now = [0.]
     reference = np.r_[camera.origin,camera.r]+rng.normal(size=3)*[1.5,1.5,2.5]
@@ -233,6 +235,8 @@ def run(model,arm,seed,body,role,*,configure=None,memory=None,camera_factory=Cam
         configure(trial)
     session = trial.session
     end,first = None,None
+    due = 0
+    idle_interval = getattr(trial,"idle_interval",None)
     for i in range(900):
         t = now[0] = i*DT
         if i:
@@ -243,7 +247,7 @@ def run(model,arm,seed,body,role,*,configure=None,memory=None,camera_factory=Cam
         if world.finished:
             break
         camera.capture(t,world)
-        if i%10==0 and end is None:
+        if i==due and end is None:
             reading = np.r_[drive.q+errors[i//10],0.]
             session.follower.bus.values["Present_Position"] = session.cart.raw_from_q(reading.tolist())
             try:
@@ -256,6 +260,9 @@ def run(model,arm,seed,body,role,*,configure=None,memory=None,camera_factory=Cam
                 if first is None and max(abs(row["issued"][:5]-home))>np.deg2rad(.15):
                     first = t
                 drive.issue(t,row["issued"])
+                interval = (idle_interval(t) if idle_interval is not None and trial.active is None
+                            else 1/30)
+                due = i+round(interval/DT)
     hits = world.events
     result = dict(trigger=trial.active is not None,early=trial.active is not None and trial.active<RELEASE,
                 first_ms=None if first is None else round(1000*(first-RELEASE)),
