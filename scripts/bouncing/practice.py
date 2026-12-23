@@ -150,6 +150,8 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
         record["follow"] = "follow1" if trial.drop.learner.baseline is not None else "carry1"
     if trial.window is not None:
         record["response_window"] = dict(profile="peak1",penalty=trial.window.penalty.tolist())
+    if getattr(trial,"guide_change",None) is not None:
+        stats["guide_change"] = trial.guide_change
     if trial.desk and trial.frames.latest_wrist:
         profile = "pause2" if isinstance(trial.drop.clock,ExposureClock) else "pause1"
         record["onset"] = dict(profile=profile,wrist=trial.frames.wrist_times[:len(trial.marks)])

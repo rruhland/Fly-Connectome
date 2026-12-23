@@ -8,6 +8,7 @@ from scripts.continual.bounce_pitch import response, strength
 from scripts.continual.bounce_motion import lift_note
 from scripts.continual.bounce_equilibrium import Equilibrium
 from scripts.continual.bounce_guide import guide, suggested_height
+from scripts.continual.bounce_sightline import Sightline
 from scripts.continual.bounce_arrival import arrival
 from .attempt import Attempt, EndTrial
 from .checkpoint import Checkpoints, identity
@@ -151,6 +152,7 @@ class Ready:
             return self.snapshot(trial,sampled)
         reason = "Hold"
         ring = guide(rig.blade,suggested_height(data["table"])) if refresh else None
+        sight = Sightline(ring,rig.blade) if ring is not None else None
         try:
             for data,deadline in self.windows(trial if refresh else None):
                 if self.reset.is_set():
@@ -168,7 +170,11 @@ class Ready:
                 if trial.active is None:
                     if trial.desk:
                         locked = trial.frames.locked(row["sampled"])
-                        if len(session.log)==5 or (len(session.log)>5 and locked!=last_lock):
+                        adjusted = sight is not None and sight.update(trial.samples,trial.marks,locked)
+                        if adjusted:
+                            ring = sight.ring
+                            trial.guide_change = sight.changed
+                        if len(session.log)==5 or (len(session.log)>5 and (locked!=last_lock or adjusted)):
                             if ring is not None:
                                 self.feed.drop_ring = (rig.scene,ring,locked)
                             if locked:
@@ -176,6 +182,8 @@ class Ready:
                             else:
                                 hint = ("Hold still near the dashed ring. Wait for Drop now."
                                         if ring is not None else "Hold the ball over center in both views.")
+                                if adjusted:
+                                    hint = "No wrist detection. Hold near the lower ring. Wait for Drop now."
                                 self.notify("Show ball",hint+"\n"+note)
                         last_lock = locked
                     elif len(session.log)==5:

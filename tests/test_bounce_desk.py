@@ -82,7 +82,7 @@ def test_blurred_fall_and_held_control(case):
 
 @pytest.mark.parametrize("reset_scene,legacy_mode,delay,native",[
     (False,False,.16,False),(False,False,.20,False),(True,False,.16,False),
-    (False,True,.16,False),(False,False,.20,True)])
+    (False,True,.16,False),(False,False,.20,True),(False,False,.23,False)])
 def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode,delay,native):
     from scripts.continual.bounce_pitch import strength
     from scripts.bouncing.desk_score import HOME, CL694, build, fake
@@ -100,6 +100,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     c.align(f.holding_targets,HOME.tolist()+[0.],[1]*6,verified=True)
     goals = f.holding_targets.copy()
     events,files = [],[]
+    clipped = delay==.23
 
     class Feed:
         fast = not native
@@ -109,6 +110,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         drop = None
         stop = False
         scene = 1
+        moved = None
         def wait(self,interval):
             self.now += interval
             assert self.now<10
@@ -129,10 +131,18 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                 assert self.drop_ring is None
             if title=="Show ball":
                 assert not self.drop_ring[2]
+                if "lower ring" in detail:
+                    assert clipped and self.moved is None
+                    assert f.bus.values["Goal_Position"]==goals
+                    self.moved = self.now
             if title=="Returning":
                 self.drop = None
+                self.moved = None
             if title=="Drop now":
                 assert self.drop_ring[2]
+                if clipped:
+                    assert self.moved is not None
+                    assert self.drop_ring[1][1]==pytest.approx(209.)
                 assert self.drop_ring[1][0]==390+40*len(files)
                 assert f.bus.values["Goal_Position"]==goals
                 if len(files)==2:
@@ -145,7 +155,8 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                 self.scene = 2
             def row(t):
                 elapsed = max(0,t-self.drop) if self.drop is not None else 0
-                y = 154+4905*elapsed**2
+                shift = 0. if self.moved is None else 55*np.clip((t-self.moved)/.18,0.,1.)
+                y = 154+shift+4905*elapsed**2
                 mark = dict(stamp=t,mode="auto",fast=self.fast,blade=[x,380],
                             shape=np.diag([76**2,20**2]),ball=[x,y,20] if y<385 else None)
                 if native:
@@ -162,6 +173,10 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                     return dict(table=masked,arm=rows)
             else:
                 rows = [row(self.now-i/30) for i in reversed(range(10))]
+            if clipped:
+                wrist = [dict(r,ball=None) if r["ball"] is not None and r["ball"][1]<188
+                         else r for r in rows]
+                return dict(table=rows,arm=wrist)
             return dict(table=rows,arm=rows)
     feed = Feed()
     rig = Desk.acquire(arm,HOME,feed.read(),feed.fast)
@@ -184,6 +199,13 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     weight = 0.
     for i,path in enumerate(files):
         data = json.loads(path.read_bytes())
+        if clipped:
+            change = data["summary"]["guide_change"]
+            assert change["after"]==[390+40*i,209.,20.]
+            assert change["sampled"]<data["active"]
+            assert all(not r["wrote"] for r in data["exchanges"] if r["sampled"]<data["active"])
+        else:
+            assert "guide_change" not in data["summary"]
         if native:
             idle = [r for r in data["exchanges"] if "idle_interval_ms" in r]
             assert idle and all(not r["wrote"] and r["sampled"]<data["active"] for r in idle)

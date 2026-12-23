@@ -102,7 +102,10 @@ def experiment(first,count,folder,*,study="pilot",transfer=False,fps=None,backgr
         replay(camera,clocks[camera.body.fps],table_saving=.004)
         heights[k] = instrument(camera,stress)
         if fps:
-            place(camera,k,offsets={},heights={k:.23 if fps==20 else .20},spread=.0325)
+            if comparison is not None and hasattr(comparison,"placement"):
+                comparison.placement(camera,k)
+            else:
+                place(camera,k,offsets={},heights={k:.23 if fps==20 else .20},spread=.0325)
 
     def configure(t,k):
         if t.lift_range is not None and roles[k]=="pan":

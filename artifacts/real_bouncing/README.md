@@ -21,6 +21,12 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 23](desk23/README.md) adapts the visible drop suggestion when
+the wrist loses the top of the drop area. In 147 rendered trials with
+a shifted wrist view, following the lower ring increased releases from
+75 to 138 and repeats with recovery from 22 to 45. With a normal wrist
+view it rarely moved. The release detector stays unchanged.
+
 [Desk 22](desk22/README.md) estimates time to peak lift from the motor
 response bank and retimes strokes after a visible rise. Ready achieved
 78 vs 69 repeats with recovery on 192 simulated attempts and 50 vs 45

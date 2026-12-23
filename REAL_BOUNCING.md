@@ -2,6 +2,11 @@
 
 ## Current experiment
 
+The blue preview ring can move lower when only the table camera sees
+the held ball. Wait for **Drop now** before releasing. The new guide
+is optional and never commands a movement. [Desk 23](artifacts/real_bouncing/desk23/README.md)
+reports the wrist visibility tests and the release cues that stayed offline.
+
 Ready now estimates how quickly the pitch joints can lift the paddle.
 It learns from ordinary joint feedback and uses the estimate to time
 later strokes once it sees a rise. No test move or calibration is
@@ -82,7 +87,11 @@ applies to fresh comparisons, which restart the motor model each drop.
    Remove the support once the arm holds.
 3. At **Show ball**, hold the orange 40 mm ball over the paddle center
    near the dashed blue ring in the table preview. Keep the ball visible
-   in both cameras. If the ring is missing, about 20 cm above center is
+   in both cameras. If the ring moves lower during **Show ball**,
+   bring the ball to the new position and hold still. Once the ring
+   is green, avoid lowering the ball by hand. Slow hand movement has
+   occasionally looked like a release in simulation.
+   If the ring is missing, about 20 cm above center is
    a starting point. The ring turns green when the controller recognizes
    a steady hold. It is only a suggestion. Allow about 0.3 seconds
    for a steady reading. Wait for **Drop now**, then let go cleanly.
@@ -223,6 +232,10 @@ orange patch leaves the local search in place. The [drop guide](artifacts/real_b
 uses the held blade size and recent table frame intervals. It aims for
 about 23 cm at 20 FPS or 20 cm at 30 FPS, leaving room at the top of
 the table image. A shifted camera or grip can change the apparent height.
+After a steady table track for at least 240 ms without a paired wrist
+mark, Ready can suggest a position about 5.5 cm lower. This happens at
+most once per waiting window, before a wrist sighting or lock. The saved
+drop log includes `summary.guide_change` if the suggestion changed.
 The ring is drawn after tracking, disappears during play and never
 triggers movement.
 
