@@ -75,6 +75,33 @@ not train the bounce motor. No lift test is needed before **Ready**.
 
 ### Reading the last stroke
 
+The saved motor update count measures completed regression pairs.
+To check how often the learner actually changed a proposed movement,
+run this offline on local PAN logs from the project root.
+
+```powershell
+python -m scripts.bouncing.influence (Get-ChildItem runs/ready/drops/*.json).FullName
+```
+
+Each line compares the logged learner against the frozen table fit
+(`versus_table`), the fit at the start of that drop (`versus_start`),
+and a fresh table fit learning during the drop (`versus_fresh`).
+`count` reports active exchanges with at least one
+encoder count of proposal difference. `first_ms` starts at controller
+activation and `peak_deg` is the largest absolute per-axis difference.
+The replay keeps the observations and acknowledgements fixed. It cannot
+predict a physical bounce for the alternatives. See
+[Desk 11](artifacts/real_bouncing/desk11/README.md).
+
+After the cameras see the ball rise, Ready advances the table player's
+arrival estimate for later strokes by up to 67 ms. This changes timing
+within the existing joint limits. The first drop uses the saved motor
+fit with its accumulated confidence. After a responsive stroke, Ready
+keeps the fit and checks its predictions against the original table
+learner on the new drop before trusting them again. A slow response
+keeps the accumulated confidence. The saved log records these modes as
+`follow1` and `carry1`, respectively. Both keep learning.
+
 Desk Ready now measures the first learned increment from the table motor's
 own starting reference. This keeps a loaded joint's initial sag from being
 issued as part of the stroke. Actual encoder angles and confirmed targets

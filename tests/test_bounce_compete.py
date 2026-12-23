@@ -61,6 +61,35 @@ def test_discontinuity_cannot_supply_credit():
         make(prior)
 
 
+def test_recheck_keeps_all_pairs_but_requires_new_success_to_use_them():
+    first = make()
+    ref = np.zeros(5)
+    rng = np.random.default_rng(455)
+    for i in range(60):
+        first.observe(2*i,ref,ref)
+        ref += rng.normal(size=5)*.01
+        first.acknowledge(ref)
+    saved = first.export()
+    assert first.weights()[0]>.5
+    restored = make(saved)
+    restored.recheck()
+    assert not restored.weights().any()
+    np.testing.assert_array_equal(restored.coefficient(2),restored.prior[0])
+    for key,value in vars(saved).items():
+        np.testing.assert_array_equal(value,getattr(restored.export(),key))
+    with pytest.raises(ValueError):
+        restored.recheck()
+    restored.observe(0,ref,ref)
+    restored.acknowledge(ref+.01)
+    assert restored.model.n==saved.updates
+    restored.observe(2,ref+.01,ref+.01)
+    assert restored.model.n==saved.updates+5
+    assert 0.<restored.weights()[0]<.12
+    assert not restored.weights()[1:].any()
+    assert np.any(restored.coefficient(2)!=restored.prior[0])
+    assert restored.count[0]==saved.count[0]+1
+
+
 def test_exclude_corrupt_axis_from_fit_and_competition_but_keep_clean_pairs():
     def replay(spike):
         m = make()

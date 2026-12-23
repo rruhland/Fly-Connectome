@@ -21,6 +21,14 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 11](desk11/README.md) compares actual motor proposals with frozen
+readouts. Learning changed one of 50 active proposals by at least one
+encoder count in the older four physical logs. Advancing the predicted
+arrival after a visible rise and conditioning trust on the previous
+stroke improved repeats with return from 51 to 59 of 192 simulated drops
+and from 36 to 43 of 160 slow drives. Rotating the joint labels scored
+63 and 47. The value of correct motor credit remains unresolved.
+
 [Desk 10](desk10/README.md) corrects the starting reference used to
 calculate the first learned joint increment under load. Repeated assisted
 rises with recovery improved from 28 to 41 of 192 simulated drops. A

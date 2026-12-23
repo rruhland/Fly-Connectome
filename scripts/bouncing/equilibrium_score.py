@@ -61,7 +61,7 @@ def situation(seed,transfer,mode):
 
 
 def panel(first,count,*,transfer=False,mode="loaded",initial=None,roles=None,trim=False,
-          trim_only=False,camera_factories=None,stroke=None,profiles=None):
+          trim_only=False,camera_factories=None,stroke=None,profiles=None,record=None):
     if roles is None:
         roles = TRIM_ONLY if trim_only else TRIM if trim else ROLES
     model = CL694()
@@ -97,6 +97,8 @@ def panel(first,count,*,transfer=False,mode="loaded",initial=None,roles=None,tri
                           start_factory=partial(start,lift_counts=(counts,160,160)),
                           after=recovery(seed,body.noise),**plant)
                 r["weight"] = t.pitch_weight
+                if record is not None:
+                    record(t,k,r)
                 if t.equilibrium is not None:
                     r["error_deg"] = np.degrees(abs(t.equilibrium.offset-offset)).round(4).tolist()
                 travel = response(t.session.log,t.active)

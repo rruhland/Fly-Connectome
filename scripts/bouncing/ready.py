@@ -125,6 +125,7 @@ class Ready:
         if trial.desk and self.role=="pan":
             trial.start_stroke()
             trial.pitch_weight = self.pitch_weight
+            trial.follow_rise()
             trial.use_follow_through()
             if trial.lift_range is not None:
                 trial.equilibrium = Equilibrium(translate=False,trim=True)

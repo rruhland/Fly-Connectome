@@ -145,6 +145,8 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
     if trial.start_advance is not None:
         record["stroke"] = dict(profile="stroke1",origin=trial.stroke_origin,
                                 advance=trial.start_advance)
+    if trial.follow is not None:
+        record["follow"] = "follow1" if trial.drop.learner.baseline is not None else "carry1"
     if trial.pitch_weight is not None:
         profile = "pitch2" if trial.lift_range is not None else "pitch1"
         record["pitch"] = dict(profile=profile,weight=trial.pitch_weight,
@@ -207,6 +209,9 @@ class Replay(Attempt):
             raise ValueError("Pitch response requires desk observations")
         if "stroke" in data and data["version"]!=3:
             raise ValueError("Stroke origin requires desk observations")
+        if "follow" in data and (data["version"]!=3 or data["follow"] not in ("follow1","carry1")
+                                 or data["summary"]["role"]!="pan"):
+            raise ValueError("Invalid follow-up profile")
         if "equilibrium" in data and (data["version"]!=3 or data["summary"]["role"]!="pan"):
             raise ValueError("Hold estimate requires desk PAN")
         if data["version"]==1 and data["summary"]["role"] in RANGE_ROLES:
@@ -232,6 +237,8 @@ class Replay(Attempt):
                         or type(stroke.get("advance")) not in (int,float)):
                     raise ValueError("Invalid stroke profile")
                 self.start_stroke(origin=stroke["origin"],advance=stroke["advance"])
+            if "follow" in data:
+                self.follow_rise(recheck=data["follow"]=="follow1")
             if "equilibrium" in data:
                 eq = data["equilibrium"]
                 if (not isinstance(eq,dict) or eq.get("profile")!="hold1" or
@@ -291,6 +298,11 @@ class Replay(Attempt):
 
 def replay(model,path,*,audit=None):
     data = json.loads(Path(path).read_text(encoding="utf8"))
+    return replay_record(model,data,audit=audit)
+
+
+def replay_record(model,data,*,audit=None):
+    """Verify one decoded log. Replay associates marks with its sample rows."""
     trial = Replay(model,data)
     previous = None
     for i,r in enumerate(data["exchanges"]):

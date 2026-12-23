@@ -49,6 +49,7 @@ class Attempt:
         self.pitch_weight = None
         self.stroke_origin = False
         self.start_advance = None
+        self.follow = None
         self.lift_range = None
         self.equilibrium = None
         self.samples = []
@@ -87,6 +88,20 @@ class Attempt:
         start_earlier(self.drop.player,advance)
         self.stroke_origin = origin
         self.start_advance = advance
+
+    def follow_rise(self,*,recheck=None):
+        """Retain pooled confidence on slow starts. Retime later approaches."""
+        from scripts.continual.bounce_follow import Follow
+        from scripts.continual.bounce_stroke import refresh_camera
+        if not self.desk or self.drop.role!="pan" or self.drop.reads or self.follow is not None:
+            raise ValueError("Expected a new desk PAN attempt")
+        if recheck is None:
+            if self.pitch_weight is None:
+                raise ValueError("Expected pitch response")
+            recheck = not refresh_camera(self.pitch_weight)
+        if recheck:
+            self.drop.learner.recheck()
+        self.follow = Follow(self.drop.player,self.samples,4.)
 
     def reset(self):
         # Session calls reset for a timing gap as well as on exceptions.

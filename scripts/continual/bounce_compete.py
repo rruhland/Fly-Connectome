@@ -29,6 +29,7 @@ class Competitive(Issued):
         self.evidence = np.zeros(len(self.prior))
         self.count = np.zeros(len(self.prior),dtype=int)
         self.selector = None
+        self.baseline = None
         if memory is not None:
             for dest, source in ((self.evidence,memory.evidence),(self.count,memory.count),
                                  (self.model.gram,memory.gram),(self.model.rhs,memory.rhs)):
@@ -42,12 +43,22 @@ class Competitive(Issued):
         return Memory(self.model.gram.copy(), self.model.rhs.copy(),
                       self.evidence.copy(), self.count.copy(), self.model.n)
 
+    def recheck(self):
+        """Keep the pooled inverse. Require evidence on this drop to trust it."""
+        if self.tick is not None or self.baseline is not None or self.selector is not None:
+            raise ValueError("Expected a fresh competition")
+        self.baseline = self.evidence.copy(),self.count.copy()
+
     def weights(self):
         if self.selector is not None:
             return self.selector.weights(self.last)
         # Scale by absolute action error. Shrink short records towards the
         # table. A zero or negative measured advantage keeps the prior.
-        return np.clip(self.evidence/(8+np.sqrt(self.count)),0.,1.)
+        evidence,count = self.evidence,self.count
+        if self.baseline is not None:
+            evidence = evidence-self.baseline[0]
+            count = count-self.baseline[1]
+        return np.clip(evidence/(8+np.sqrt(count)),0.,1.)
 
     def coefficient(self,h):
         if h%2:
