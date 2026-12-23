@@ -1,6 +1,7 @@
 """CL735. Recompute optical features before checking control receipts."""
 from hashlib import sha256
 import json
+import math
 from statistics import mean
 from unittest.mock import patch
 
@@ -39,9 +40,11 @@ def detail(row,ref):
     assert first(row)==first(ref)
     r=base.evaluate(row)
     shaft=[1000*h['outgoing'][1] for h in row['contacts']]
+    bias=[math.degrees(c['bias']) for t in row['trace'] if
+          (c:=t['effect']['cue']) and 'bias' in c and c['at']==(t['i']+15)/30]
     return dict(r,swap=row['swap'],shaft=shaft,impulse=[b-a for a,b in zip(shaft,shaft[1:])],
                 opened=opened is not None,opening_lead_ms=(1000*(row['contacts'][1]['time']+.5-opened['at'])
-                if opened and len(row['contacts'])>1 else None),difference=delta,bias_deg=[],
+                if opened and len(row['contacts'])>1 else None),difference=delta,bias_deg=bias,
                 changed_early=r['contacts'][:2]!=base_contacts(ref))
 
 
