@@ -1,5 +1,11 @@
 # Desk 47 · Finding the correct paddle after a camera change
 
+**Correction from [Desk 48](../desk48/README.md).** These original
+simulations carried the inverse learner and pitch weight but omitted
+the response bank used by Ready between drops. With that bank restored,
+the matched comparisons below became 78 vs 76 and 73 vs 70 repeat
+returns. The original runs remain reproducible as recorded.
+
 **Ready now checks competing red contours.** When the largest
 plausible red region poorly matches a paddle, another complete rim
 can win. The new selector improved repeat returns in two fresh rendered

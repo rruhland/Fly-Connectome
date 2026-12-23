@@ -546,6 +546,14 @@ still distract it. If the cross is on the wrong object, keep the
 ball out of view until the cross is back on the blade. Lowering a
 held ball quickly can trigger a stroke.
 
+[Desk 48](artifacts/real_bouncing/desk48/README.md) adds a post-hold
+estimate in `summary.roll_comparison`. When measured joints, visible
+paddle outlines and a rebound provide enough information, it reports
+the first available decision time after release detection, apparent
+sideways speed and a hypothetical wrist-roll target relative to home.
+A null value indicates insufficient evidence. This estimate never
+commands the arm or changes the learner.
+
 ### Single-drop practice
 
 Use the project root. The four demo commands use simulated cameras and

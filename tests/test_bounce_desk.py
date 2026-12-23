@@ -304,6 +304,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         from scripts.continual.bounce_chord import report
         assert data["summary"]["optical_response"]==report(data)
         assert data["summary"]["optical_response"]["response"] is None
+        assert data["summary"]["roll_comparison"] is None
         times = {s["stamp"] for s in data["samples"]}
         for stamp,m in data["table_outlines"]:
             assert stamp in times

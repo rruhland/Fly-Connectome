@@ -21,6 +21,15 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 48](desk48/README.md) restored Ready's lift response history
+to the comparison. On the same 384 rendered attempts as Desk 47,
+the new paddle selector got 151 repeat returns versus 146 for the
+old one. A simulated wrist-roll adjustment reduced lateral drift but
+did not increase repeat returns with identical starting histories.
+Ready compares it only after hold. The correction below also applies
+to the response history omitted from the Desk 44–46 pose and release
+simulations. Their original results stay attached to those setups.
+
 [Desk 47](desk47/README.md) corrected large paddle-position errors
 when an irregular red object was larger than the visible blade.
 Ready now checks competing rims. On two fresh sets of 192 simulated
