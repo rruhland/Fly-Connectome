@@ -11,10 +11,11 @@ def active(hit):
     return hit['speed']>.05 and hit['rise']>=.045
 
 
-def check(row, step):
+def check(row, step, *, authorization="allowed", frequency=1.):
     role = row['role']
     rig, _ = play.rig_for(row['mode'],row['flex'])
     world = desk.World(rig,row['seed'],'drop')
+    world.flex.omega *= frequency
     trace = row['trace']
     assert [r['i'] for r in trace]==list(range(-15,46))
     detections = iter(row['detections'])
@@ -28,7 +29,7 @@ def check(row, step):
             assert note['read']==i/30. and note['stamp']+.009<=note['read']
             if sample:
                 assert sample['t']==note['stamp']+.5
-            if note['allowed'] and not started:
+            if note[authorization] and not started:
                 assert note['clearance']>.1 and note['evidence'] and note['read']>=0.
                 started = True
         assert started==r['obs']['allowed']

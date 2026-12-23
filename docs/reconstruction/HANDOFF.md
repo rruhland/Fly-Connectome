@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 23 · CL716
+## Current checkpoint · December 23 · CL722
+
+**Useful second strikes are possible in the rendered desk simulation. Sustained active bouncing, safe release on real images and beneficial cross-drop retention remain open.** Continue only on table-tennis and follow [the objective](PLUG_AND_PLAY.md). Keep real-bouncing@aa3cc1bef6b0 read-only. No hardware or launcher changes.
+
+- [CL717](../../artifacts/cl717_separation/README.md) used positive visual separation. Independent challenge exposed a second object inheriting the original identity. **Use [CL721](../../artifacts/cl721_identity_gap/README.md) for future simulation.** Requiring a continuous departure on both views reduced false triggers on 60 synthetic non-drops from 36 to zero, with 42/48 true releases detected before static contact, four late and two missed. This test cannot exclude an indistinguishable substitution or certify physical safety.
+- [CL718](../../artifacts/cl718_exposure_play/README.md) on six seeds and two bodies got 6/12 active seconds with acquired table control vs zero cold or held. Correct timing gained later contacts but missed the primary threshold. [CL719](../../artifacts/cl719_observed_effect/README.md) conditioning on a 160 mm goal got 8/8 seconds and 3/8 consecutive seconds and thirds. A constant matched. [CL720](../../artifacts/cl720_rising_pair/README.md) confirmed frequent active seconds. Earlier updates failed to improve third hits and increased reversals. Keep three observations. These three studies used CL717, before CL721. No active first hits. No native or physical success.
+- [CL722](../../artifacts/cl722_desk_memory/README.md) combines CL721, the CL719 three-point motor and true restarts with hidden camera and body changes. On 12 noninitial offers retaining both timing and effect gained two pairs and displaced two vs reset. Timing alone got 4/12 pairs vs 3/12 reset and pooled. Carrying both earned only 13 individual active contacts vs 15 reset. Four of seven lost continuations after a useful second met a descending blade. Stop pooling by default.
+
+**Next.** Estimate the causal effect of issued motion on the subsequent return while the paddle is still moving, as described in CL722. Keep the three-sample goal controller and reset as controls. Use matched bounded simulated branches at identical observed prefixes, distinguish earlier unloading from a stronger lift, and test actual play on fresh low and high bounces with changed load and unknown camera delay. Measure gains, displaced wins, speed, tilt, late travel and jerk on every axis. Stop if a change affects only easy trials. Use a matched frozen, reset and misassigned control for learning credit. Resume active table retention when there is a transfer candidate. Continue checking harder hand and camera negatives separately. CL718–720 results replayed identically after optional hooks. OpenCV 4.12.0.88 is available in /workspace/scratch/cl709/cv in this environment.
+
+## Previous checkpoint · December 23 · CL716
 
 **The current desk simulation fails release safety and stroke timing. No physical changes.** Follow [the active objective](PLUG_AND_PLAY.md), including the operator's report of jitter and post-motion bounce. Work only on table-tennis. The terminal is back. CL695–708 wrappers and both public native donors were checked. Keep real-bouncing at aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91 read-only. The public lens, geometry assumptions and limitations matter.
 

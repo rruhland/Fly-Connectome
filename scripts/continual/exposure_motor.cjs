@@ -63,8 +63,8 @@ function request() {
   };
 }
 
-function policy(role,effect=null,fitWindow=forecast) {
-  const recover=new Recover("proportional","original",-optics[0][3]);
+function policy(role,effect=null,fitWindow=forecast,
+                recover=new Recover("proportional","original",-optics[0][3])) {
   if(role==="fixed") recover.phase="fixed";
   const bank=role==="cold"?ridge().map(g=>scale(g,1/560)):donor.bank;
   const action=request();
@@ -108,9 +108,9 @@ function policy(role,effect=null,fitWindow=forecast) {
 }
 
 // Physics wrapper. Neither simulated motion nor body settings enter policy().
-function episode(role,effect=null,fitWindow=forecast) {
-  const motor=arm(read("cl696_desk_response/results.json").gain,"curve",false);
-  const play=policy(role,effect,fitWindow);
+function episode(role,effect=null,fitWindow=forecast,recover,swap=false) {
+  const motor=arm(read("cl696_desk_response/results.json").gain,"curve",swap);
+  const play=policy(role,effect,fitWindow,recover);
   let q=ready;
   return observation=>{
     const cmd=play(observation,encoder(q));

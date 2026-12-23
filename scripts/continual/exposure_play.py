@@ -36,11 +36,12 @@ def rig_for(mode, flexible):
     return rig, sensor
 
 
-def trial(seed, role, mode, flexible, model, step):
+def trial(seed, role, mode, flexible, model, step, *, gate_type=Clearance, frequency=1.):
     rig, sensor = rig_for(mode, flexible)
     world = desk.World(rig,seed,'drop')
+    world.flex.omega *= frequency
     image = Images(rig,sensor,seed,model)
-    release, observer = Clearance(), desk.Vision()
+    release, observer = gate_type(), desk.Vision()
     trace, detections = [], []
     for i in range(-15,46):
         now = i/30.
