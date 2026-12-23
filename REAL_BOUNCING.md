@@ -2,6 +2,13 @@
 
 ## Current experiment
 
+To inspect saved drops offline, run `python -m scripts.bouncing.edge_review`
+from the repo root in the project environment. It reads local numeric
+tracks without opening cameras or a motor connection. Positive horizontal
+motion is to the right in the table image. A visible reversal alone
+cannot establish contact. [Desk 16](artifacts/real_bouncing/desk16/README.md)
+evaluates edge misses and explains why the live ring stays centered.
+
 The [research index](artifacts/real_bouncing/README.md) separates rendered
 closed-loop tests, hardware observations and remaining transfer work. The
 browser is a shadow display. The native [Bounce window](Bounce.cmd) and

@@ -124,7 +124,8 @@ class Exposure(Snapshot):
 
 
 def evaluate(first,count,*,transfer=False,background=None,roles=None,trackers=None,profiles=None,
-             clocks=None,wrist_blur=False,numeric=False,detectors=None,placement=None):
+             clocks=None,wrist_blur=False,numeric=False,detectors=None,placement=None,
+             adjust=None,outcome=None):
     cv2.setNumThreads(1)
     roles = roles or dict(relative="pan")
     trackers = trackers or {}
@@ -155,12 +156,16 @@ def evaluate(first,count,*,transfer=False,background=None,roles=None,trackers=No
     def configure(t,k):
         prepare(t,k if k in ("frozen","broken","cold") else "relative",
                 timing=True,recheck=True,conditional=True)
+        if adjust is not None:
+            adjust(t,k)
 
     def save(t,k,r):
         record(t,k,r)
         r.update(seeing={} if numeric else current[k].stats,
                  acquired=numeric or current[k].reference is not None,
                  cue=t.frames.track.cue,at=round((t.active-RELEASE)*1000) if t.active is not None else None)
+        if outcome is not None:
+            outcome(t,k,r)
 
     return panel(first,count,transfer=transfer,roles=roles,trim_only=True,profiles=profiles,
                  camera_factories=cameras,stroke=configure,record=save,acquire=acquire)

@@ -21,6 +21,14 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 16](desk16/README.md) found that the initial grip angle explained
+more simulated edge losses than horizontal paddle travel. Projected
+sideways motion flagged 22 of 106 early edge losses on numeric inputs
+and one of 16 on rendered inputs. The shifted guide improved repeat
+counts on one desk background but lost ground on synthetic scenes.
+The frozen table inverse also beat the online inverse in the matched
+forecast trials. These diagnostics stay offline.
+
 [Desk 15](desk15/README.md) found that the six selected physical
 recordings suggest only 9–14 cm clearance from apparent ball size.
 Ready now shows a camera-relative drop ring and retains the orange

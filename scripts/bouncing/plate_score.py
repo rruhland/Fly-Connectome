@@ -259,7 +259,7 @@ def run(model,arm,seed,body,role,*,configure=None,memory=None,camera_factory=Cam
     hits = world.events
     result = dict(trigger=trial.active is not None,early=trial.active is not None and trial.active<RELEASE,
                 first_ms=None if first is None else round(1000*(first-RELEASE)),
-                hits=hits,end=world.finished or "time",controller=end,
+                hits=hits,end=world.finished or "time",end_ms=round(1000*(t-RELEASE)),controller=end,
                 updates=trial.drop.player.model.n)
     if after:
         after(result,trial,drive,now,camera,world)
