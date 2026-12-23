@@ -22,6 +22,15 @@ with CL694 table motor memory, restores online joint learning and updates
 five joint targets at 30 Hz. The gripper holds. The browser shadow uses
 a different observation model and can propose different movements.
 
+In a desk pose with known lift direction, Ready now compares the
+original table inverse with the online inverse on the same input.
+For each of the three lift joints it takes the proposal that favors
+upward motion before the normal pitch correction and limits. This
+can also reduce a downward step. [Desk 17](artifacts/real_bouncing/desk17/README.md)
+details the change. The improvement was strongest on slow simulated
+drives. Repeats on rendered camera trials were unchanged. The same
+saved motor history loads automatically.
+
 Each Ready session starts with the table stroke and a
 [short backswing](artifacts/real_bouncing/desk07/README.md). In a
 normal drop pose the three pitch targets can lower past home by up to

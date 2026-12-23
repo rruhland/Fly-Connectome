@@ -47,6 +47,7 @@ class Attempt:
         self.frames = Frames(start)
         self.desk = False
         self.pitch_weight = None
+        self.contrast = None
         self.stroke_origin = False
         self.start_advance = None
         self.follow = None
@@ -78,6 +79,14 @@ class Attempt:
         # Never apply it to an axis with the opposite lifting direction.
         if np.all(self.drop.player.arm.tangent(self.home)[2,1:4]<0.):
             self.lift_range = FixedRange()
+
+    def compare_lift(self):
+        """Read both inverse proposals before applying the usual desk limits."""
+        from scripts.continual.bounce_clearance import Contrast
+        if (not self.desk or self.drop.role!="pan" or self.lift_range is None or
+                self.drop.reads or self.contrast is not None):
+            raise ValueError("Expected a new desk PAN attempt with known lift direction")
+        self.contrast = Contrast(self.drop.learner,"up")
 
     def start_stroke(self,*,origin=True,advance=0.):
         """Configure the first response before consuming any optical readouts."""

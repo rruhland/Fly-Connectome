@@ -23,6 +23,7 @@ class Issued:
         self.stride = vector(model.stride)
         self.history = deque(maxlen=len(model.gram)//2)
         self.validity = deque(maxlen=self.history.maxlen)
+        self.eligibility = None
         self.reset()
 
     def reset(self):
@@ -62,6 +63,8 @@ class Issued:
             end = np.broadcast_to(self.start[1:4],(n,3,5))
             x = np.concatenate((delta[:,None],end,rows[:,1:5]),axis=1)
             self.pairs = np.asarray(list(reversed(self.validity))) & self.current_valid
+            if self.eligibility is not None:
+                self.pairs &= self.eligibility(rows,q,self.stride)
             x = np.where(self.pairs[:,None,:],x,0.)
             y = rows[:,5]
             if self.broken:

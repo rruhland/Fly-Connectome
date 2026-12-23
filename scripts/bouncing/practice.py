@@ -155,6 +155,8 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
         profile = "pitch2" if trial.lift_range is not None else "pitch1"
         record["pitch"] = dict(profile=profile,weight=trial.pitch_weight,
                                travel_deg=response(log,trial.active))
+    if trial.contrast is not None:
+        record["lift_readout"] = "contrast1"
     if trial.equilibrium is not None:
         eq = trial.equilibrium
         record["equilibrium"] = dict(profile="hold1",translate=eq.translate,trim=eq.trim,
@@ -211,6 +213,9 @@ class Replay(Attempt):
             raise ValueError("Expected recorded joint exchanges")
         if "pitch" in data and data["version"]!=3:
             raise ValueError("Pitch response requires desk observations")
+        if "lift_readout" in data and (data["version"]!=3 or data["lift_readout"]!="contrast1"
+                                        or "pitch" not in data):
+            raise ValueError("Invalid lift readout")
         if "onset" in data and (data["version"]!=3 or data["summary"]["role"]!="pan"):
             raise ValueError("Pause requires desk PAN")
         if "stroke" in data and data["version"]!=3:
@@ -280,6 +285,8 @@ class Replay(Attempt):
                     self.use_follow_through()
                     if self.lift_range is None:
                         raise ValueError("Incompatible pitch direction")
+            if "lift_readout" in data:
+                self.compare_lift()
             for row,marks in zip(data["samples"],data["marks"],strict=True):
                 row["marks"] = marks
         elif data["version"]==2:

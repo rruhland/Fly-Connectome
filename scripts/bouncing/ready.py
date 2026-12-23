@@ -132,6 +132,7 @@ class Ready:
             trial.use_follow_through()
             if trial.lift_range is not None:
                 trial.equilibrium = Equilibrium(translate=False,trim=True)
+                trial.compare_lift()
                 note = lift_note(trial.home,trial.limits)
         learner = trial.drop.learner
         refresh = trial.desk and trial.frames.latest_wrist

@@ -21,6 +21,14 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 17](desk17/README.md) compares both the table and updated inverse
+on each desk read. Ready keeps the proposal favoring lift on each of
+the three pitch joints before the existing shaping and limits. Repeats
+with recovery increased from 119 to 128 on 336 selection draws and
+from 127 to 128 on 352 fresh draws with reversed drive order. Edge
+losses increased. The simulated camera tests tied at 30 repeats in
+131 drops. No devices were connected for these tests.
+
 [Desk 16](desk16/README.md) found that the initial grip angle explained
 more simulated edge losses than horizontal paddle travel. Projected
 sideways motion flagged 22 of 106 early edge losses on numeric inputs

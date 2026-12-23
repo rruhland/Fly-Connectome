@@ -179,7 +179,9 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         assert data["pitch"]["profile"]==("pitch1" if legacy_mode else "pitch2")
         if legacy_mode:
             assert "equilibrium" not in data
+            assert "lift_readout" not in data
         else:
+            assert data["lift_readout"]=="contrast1"
             assert data["equilibrium"]==dict(profile="hold1",translate=False,trim=True,
                                              offset=[0.]*5)
         assert data["pitch"]["weight"]==weight
@@ -204,6 +206,9 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         audit = replay(model,path)
         if i==0:
             legacy = tmp_path/"legacy.json"
+            legacy.write_text(json.dumps(dict(data,lift_readout="unknown")))
+            with pytest.raises(ValueError,match="Invalid lift readout"):
+                replay(model,legacy)
             bad = json.loads(path.read_bytes())
             next(x for x in bad["onset"]["wrist"] if x is not None)[1] += 1.
             legacy.write_text(json.dumps(bad))
