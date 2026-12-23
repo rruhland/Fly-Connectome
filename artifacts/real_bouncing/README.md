@@ -21,6 +21,13 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 26](desk26/README.md) matches ball colors across both cameras
+during the normal Ready hold. With four simulated alternatives to orange
+on a saved room background, it detected 69 of 96 drops and scored 28
+repeats with recovery. The orange-only detector missed all 96. A frozen
+inverse with the same new vision scored 29 repeats. These tests show
+a perception gain. Repeated physical bounces remain unverified.
+
 [Desk 25](desk25/README.md) updates table camera registration for
 simultaneous tilt and exposure changes. With a saved room image and
 a simulated camera turn, repeats with recovery rose from 65 to 71 on

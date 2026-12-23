@@ -12,6 +12,7 @@ import cv2
 import numpy as np
 
 from scripts.continual.bounce_motion import lift_note
+from scripts.continual.bounce_palette import label as ball_label
 from .bridge import JOINTS
 from .control_score import build
 from .desk import Desk
@@ -409,7 +410,9 @@ class Window:
                     label = "Feed stale"
                 name = ("Table","Wrist")[i]
                 if self.owner.feed.orange:
-                    name += " · Orange"
+                    colors = self.owner.feed.colors
+                    profile = "Orange" if colors is None else "Auto"
+                    name += " · "+(ball_label(colors) if colors else profile)
                 if self.owner.feed.fast:
                     name += " · Fast"
                 self.captions[i].configure(text=f"{name}    {label[:36]}")

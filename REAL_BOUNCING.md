@@ -85,7 +85,7 @@ applies to fresh comparisons, which restart the motor model each drop.
    visible in the table view and the blue cross near its center. Clear
    the path and press **Ready**. It energizes at the measured pose.
    Remove the support once the arm holds.
-3. At **Show ball**, hold the orange 40 mm ball over the paddle center
+3. At **Show ball**, hold one 40 mm ball over the paddle center
    near the dashed blue ring in the table preview. Keep the ball visible
    in both cameras. If the ring moves lower during **Show ball**,
    bring the ball to the new position and hold still. Once the ring
@@ -264,9 +264,20 @@ timestamps were used in `wrist_relay.uses`, plus
 `summary.wrist_fallback_reads` and `summary.wrist_scale_pairs`.
 The measured table history stays separate from these estimates.
 
+Orange has the most physical camera evidence. Ready can also
+[look for white, bright green, blue or violet](artifacts/real_bouncing/desk26/README.md)
+during the same hold. These colors have only been tested in simulation.
+You can switch balls between attempts without changing a setting.
+The preview says **Auto** during search and shows the estimated color
+when selected. Wait for **Drop now**. The other colors need both views
+to see the hold and the start of the fall. Glare, similar objects and
+an obscured wrist view can prevent detection. The automatic lower ring
+suggestion still uses orange observations. Logs store the selected
+measurements for replay and report alternate colors in `summary.ball_color`.
+
 The default uses the configured table and wrist views. It assumes an
 upright side view of the drop, an approximately 152 mm blade, a level
-start and enough color contrast to see orange and red. It estimates
+start and enough contrast to see the ball and the red blade. It estimates
 height only. It cannot reconstruct lateral depth, certify rebounds or
 compensate for arbitrary camera roll.
 

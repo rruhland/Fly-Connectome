@@ -154,6 +154,8 @@ class Ready:
         ring = guide(rig.blade,suggested_height(data["table"])) if refresh else None
         sight = Sightline(ring,rig.blade) if ring is not None else None
         try:
+            if refresh:
+                self.feed.colors = ()
             for data,deadline in self.windows(trial if refresh else None):
                 if self.reset.is_set():
                     self.reset.clear()
@@ -167,6 +169,10 @@ class Ready:
                     return trial.active is not None
                 before = trial.active
                 row = trial.cycle(latest if refresh else data,deadline)
+                if refresh:
+                    pair = trial.frames.palette.pair if trial.frames.palette else None
+                    searching = trial.active is None and not trial.frames.locked(row["sampled"])
+                    self.feed.colors = pair or (() if searching else None)
                 if trial.active is None:
                     if trial.desk:
                         locked = trial.frames.locked(row["sampled"])
@@ -216,6 +222,8 @@ class Ready:
             reason = type(exc).__name__
             raise
         finally:
+            if refresh:
+                self.feed.colors = None
             if ring is not None:
                 self.feed.drop_ring = None
             if trial.active is not None:

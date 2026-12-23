@@ -82,7 +82,8 @@ def test_blurred_fall_and_held_control(case):
 
 @pytest.mark.parametrize("reset_scene,legacy_mode,delay,native",[
     (False,False,.16,False),(False,False,.20,False),(True,False,.16,False),
-    (False,True,.16,False),(False,False,.20,True),(False,False,.23,False)])
+    (False,True,.16,False),(False,False,.20,True),(False,False,.23,False),
+    (False,False,.21,False)])
 def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode,delay,native):
     from scripts.continual.bounce_pitch import strength
     from scripts.bouncing.desk_score import HOME, CL694, build, fake
@@ -101,6 +102,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     goals = f.holding_targets.copy()
     events,files = [],[]
     clipped = delay==.23
+    multicolor = delay==.21
 
     class Feed:
         fast = not native
@@ -140,6 +142,8 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                 self.moved = None
             if title=="Drop now":
                 assert self.drop_ring[2]
+                if multicolor:
+                    assert self.colors[0][3]==(-1 if len(files)==1 else 58)
                 if clipped:
                     assert self.moved is not None
                     assert self.drop_ring[1][1]==pytest.approx(209.)
@@ -159,6 +163,9 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                 y = 154+shift+4905*elapsed**2
                 mark = dict(stamp=t,mode="auto",fast=self.fast,blade=[x,380],
                             shape=np.diag([76**2,20**2]),ball=[x,y,20] if y<385 else None)
+                if multicolor:
+                    hue = -1 if len(files)==1 else 58
+                    mark.update(ball=None,spots=[(x,y,20,hue,1.)] if y<385 else [])
                 if native:
                     mark.update(processed=t+.005,native=True)
                 if reset_scene:
@@ -194,11 +201,15 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         ready.run(HOME,store)
     assert len(files)==2 and events.count("Returning")==3
     assert feed.drop_ring is None
+    assert feed.colors is None
     assert not (tmp_path/"survey.json").exists()
     n = 0
     weight = 0.
     for i,path in enumerate(files):
         data = json.loads(path.read_bytes())
+        if multicolor:
+            assert data["summary"]["ball_color"]==("Green","White")[i]
+            assert all(not r["wrote"] for r in data["exchanges"] if r["sampled"]<data["active"])
         if clipped:
             change = data["summary"]["guide_change"]
             assert change["after"]==[390+40*i,209.,20.]

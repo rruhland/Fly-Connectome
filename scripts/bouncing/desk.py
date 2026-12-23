@@ -55,6 +55,7 @@ class DeskFrames:
         self.processing = []
         self.latest_wrist = False
         self.wrist_times = []
+        self.palette = None
 
     def use_pause(self):
         """Acquire the supported drop pose before accepting an early cue."""
@@ -80,17 +81,24 @@ class DeskFrames:
             cutoff = min(through,t+.050) if self.latest_wrist else t
             wrist = next((r for r in reversed(data["arm"]) if r["stamp"]<=cutoff
                           and (not self.latest_wrist or r.get("processed",0.)<=through)),None)
-            b = None
-            if wrist and t-wrist["stamp"]<.065 and (wrist["mode"],wrist["fast"])==key:
-                b = wrist["ball"]
-            if self.latest_wrist:
-                self.wrist_times.append(None if b is None else
-                                        [wrist["stamp"],wrist.get("processed",wrist["stamp"])])
+            valid = wrist and t-wrist["stamp"]<.065 and (wrist["mode"],wrist["fast"])==key
             marks = row.get("registered",row)
+            pair = marks["ball"],wrist["ball"] if valid else None
+            if self.latest_wrist and ("spots" in row or self.palette is not None):
+                from scripts.continual.bounce_palette import Palette,aligned
+                if self.palette is None:
+                    self.palette = Palette()
+                table = row.get("spots",())
+                if "registered" in row:
+                    table = aligned(table,marks.get("transform"))
+                pair = self.palette.select(t,self.track,table,wrist.get("spots",()) if valid else (),pair)
+            if self.latest_wrist:
+                self.wrist_times.append(None if pair[1] is None else
+                                        [wrist["stamp"],wrist.get("processed",wrist["stamp"])])
             if "scene" in marks:
                 transform = marks.get("transform")
                 self.transforms.append([t,None if transform is None else transform.tolist()])
-            yield t,key,marks["blade"],None,(marks["ball"],b)
+            yield t,key,marks["blade"],None,pair
 
     def point(self,t,blade,pair,center):
         height = self.track.observe(t,pair[0],pair[1],blade)

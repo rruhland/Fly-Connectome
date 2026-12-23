@@ -15,6 +15,7 @@ from scripts.continual.bounce_rig import Rig
 from scripts.continual.bounce_desk import red_face
 from scripts.continual.bounce_guide import preview_ring
 from scripts.continual.bounce_mount import outline
+from scripts.continual.bounce_palette import aligned,match,spots
 from scripts.continual.bounce_perspective import Relight
 from scripts.continual.bounce_scene import Scene  # Original latency benchmark imports this name.
 from scripts.continual.bounce_survey import Lens
@@ -279,6 +280,10 @@ def draw_ring(image,ring,marks):
 
 class Views:
     """Use the monitor if present. Otherwise open the LeLab cameras locally."""
+    # The owner publishes one immutable snapshot to both workers.
+    # None skips extra masks, () searches, a pair selects the overlay.
+    colors = None
+
     def __init__(self,*,orange=False,fast=False,desk=False):
         self.orange = orange
         self.fast = fast
@@ -368,12 +373,23 @@ class Views:
                     if scene is not None:
                         # Retain raw measurements for survey, lift and stereo.
                         row["registered"] = scene.observe(image,ball,face,shape)
+                    colors = self.colors
+                    if colors is not None:
+                        row["spots"] = spots(image)
                     if self.desk:
                         row["processed"] = time.perf_counter()
                         row["native"] = native
                     self.rows[index].append(row)
                     if native:
                         image = image.copy()  # Preview marks never enter a shared frame.
+                    if colors:
+                        if scene is None:
+                            ball = match(row["spots"],colors[1])
+                        else:
+                            marks = row["registered"]
+                            spot = match(aligned(row["spots"],marks["transform"]),colors[0])
+                            ball = None if spot is None else preview_ring(
+                                (marks["scene"],spot,False),marks,image.shape)
                     if ball is not None:
                         x,y,r = np.rint(ball).astype(int)
                         cv2.circle(image,(x,y),r,(92,255,142),3)
