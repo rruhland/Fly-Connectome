@@ -1,0 +1,1630 @@
+[
+  {
+    "seed": 14001,
+    "regime": "mixed",
+    "skew": 1,
+    "degrees": [
+      3,
+      7
+    ],
+    "roles": {
+      "fresh": {
+        "score": 15,
+        "early": 3,
+        "ticks": 360,
+        "end": "censored",
+        "rises": [
+          0.1892488935015133,
+          0.19536444745134807,
+          0.1926113322543861,
+          0.19917463205401642,
+          0.19018247815052303,
+          0.21324236301402988,
+          0.19367603199765382,
+          0.14745590668234532,
+          0.1288038524333952,
+          0.14591261242005316,
+          0.10774718234794967,
+          0.12333863526286248,
+          0.16025147746062185,
+          0.12257412172248316,
+          0.11257178335609308
+        ],
+        "samples": 129,
+        "clips": 0,
+        "updates": 17765,
+        "cycles": 195,
+        "trigger_ms": 233.33,
+        "trace": {
+          "calls": 227,
+          "weighted": 220,
+          "first_tick": 58,
+          "weight": 0.13593,
+          "early_weight": 0.0,
+          "initial_updates": 0,
+          "initial_count": 0,
+          "new_count": 3553,
+          "short_delta": [
+            6.8359,
+            8.0641,
+            5.9668,
+            5.5726,
+            4.4492,
+            4.4201,
+            6.1289
+          ]
+        },
+        "readouts": {
+          "submitted": 77,
+          "completed": 77,
+          "calls": 227,
+          "changed": 0,
+          "first_tick": null,
+          "mean_weight": 0.0,
+          "final_weight": 0.0,
+          "strength": 0.0,
+          "support": 0.0,
+          "position_velocity_alignment": [
+            0.0,
+            0.0
+          ],
+          "mae_ticks": [
+            2.2398,
+            0.40636
+          ],
+          "inverse": {
+            "pairs": 17765,
+            "fresh": 1.535494,
+            "saved": 1.535494,
+            "blend": 1.535494
+          }
+        },
+        "first_change": null
+      },
+      "carry": {
+        "score": 15,
+        "early": 3,
+        "ticks": 360,
+        "end": "censored",
+        "rises": [
+          0.1892488935015133,
+          0.19536444745134807,
+          0.1926113322543861,
+          0.19917463205401642,
+          0.19018247815052303,
+          0.21324236301402988,
+          0.19367603199765382,
+          0.14745590668234532,
+          0.1288038524333952,
+          0.14591261242005316,
+          0.10774718234794967,
+          0.12333863526286248,
+          0.16025147746062185,
+          0.12257412172248316,
+          0.11257178335609308
+        ],
+        "samples": 129,
+        "clips": 0,
+        "updates": 17765,
+        "cycles": 195,
+        "trigger_ms": 233.33,
+        "trace": {
+          "calls": 227,
+          "weighted": 220,
+          "first_tick": 58,
+          "weight": 0.13593,
+          "early_weight": 0.0,
+          "initial_updates": 0,
+          "initial_count": 0,
+          "new_count": 3553,
+          "short_delta": [
+            6.8359,
+            8.0641,
+            5.9668,
+            5.5726,
+            4.4492,
+            4.4201,
+            6.1289
+          ]
+        },
+        "readouts": {
+          "submitted": 77,
+          "completed": 77,
+          "calls": 227,
+          "changed": 0,
+          "first_tick": null,
+          "mean_weight": 1.0,
+          "final_weight": 1.0,
+          "strength": 0.0,
+          "support": 0.0,
+          "position_velocity_alignment": [
+            0.0,
+            0.0
+          ],
+          "mae_ticks": [
+            2.2398,
+            0.40636
+          ],
+          "inverse": {
+            "pairs": 17765,
+            "fresh": 1.535494,
+            "saved": 1.535494,
+            "blend": 1.535494
+          }
+        },
+        "first_change": null
+      },
+      "goal": {
+        "score": 15,
+        "early": 3,
+        "ticks": 360,
+        "end": "censored",
+        "rises": [
+          0.1892488935015133,
+          0.19536444745134807,
+          0.1926113322543861,
+          0.19917463205401642,
+          0.19018247815052303,
+          0.21324236301402988,
+          0.19367603199765382,
+          0.14745590668234532,
+          0.1288038524333952,
+          0.14591261242005316,
+          0.10774718234794967,
+          0.12333863526286248,
+          0.16025147746062185,
+          0.12257412172248316,
+          0.11257178335609308
+        ],
+        "samples": 129,
+        "clips": 0,
+        "updates": 17765,
+        "cycles": 195,
+        "trigger_ms": 233.33,
+        "trace": {
+          "calls": 227,
+          "weighted": 220,
+          "first_tick": 58,
+          "weight": 0.13593,
+          "early_weight": 0.0,
+          "initial_updates": 0,
+          "initial_count": 0,
+          "new_count": 3553,
+          "short_delta": [
+            6.8359,
+            8.0641,
+            5.9668,
+            5.5726,
+            4.4492,
+            4.4201,
+            6.1289
+          ]
+        },
+        "readouts": {
+          "submitted": 77,
+          "completed": 77,
+          "calls": 227,
+          "changed": 0,
+          "first_tick": null,
+          "mean_weight": 0.0,
+          "final_weight": 0.0,
+          "strength": 0.0,
+          "support": 0.0,
+          "position_velocity_alignment": [
+            0.0,
+            0.0
+          ],
+          "mae_ticks": [
+            2.2398,
+            0.40636
+          ],
+          "inverse": {
+            "pairs": 17765,
+            "fresh": 1.535494,
+            "saved": 1.535494,
+            "blend": 1.535494
+          }
+        },
+        "first_change": null
+      },
+      "reverse": {
+        "score": 15,
+        "early": 3,
+        "ticks": 360,
+        "end": "censored",
+        "rises": [
+          0.1892488935015133,
+          0.19536444745134807,
+          0.1926113322543861,
+          0.19917463205401642,
+          0.19018247815052303,
+          0.21324236301402988,
+          0.19367603199765382,
+          0.14745590668234532,
+          0.1288038524333952,
+          0.14591261242005316,
+          0.10774718234794967,
+          0.12333863526286248,
+          0.16025147746062185,
+          0.12257412172248316,
+          0.11257178335609308
+        ],
+        "samples": 129,
+        "clips": 0,
+        "updates": 17765,
+        "cycles": 195,
+        "trigger_ms": 233.33,
+        "trace": {
+          "calls": 227,
+          "weighted": 220,
+          "first_tick": 58,
+          "weight": 0.13593,
+          "early_weight": 0.0,
+          "initial_updates": 0,
+          "initial_count": 0,
+          "new_count": 3553,
+          "short_delta": [
+            6.8359,
+            8.0641,
+            5.9668,
+            5.5726,
+            4.4492,
+            4.4201,
+            6.1289
+          ]
+        },
+        "readouts": {
+          "submitted": 77,
+          "completed": 77,
+          "calls": 227,
+          "changed": 0,
+          "first_tick": null,
+          "mean_weight": 0.0,
+          "final_weight": -0.0,
+          "strength": 0.0,
+          "support": 0.0,
+          "position_velocity_alignment": [
+            0.0,
+            0.0
+          ],
+          "mae_ticks": [
+            2.2398,
+            0.40636
+          ],
+          "inverse": {
+            "pairs": 17765,
+            "fresh": 1.535494,
+            "saved": 1.535494,
+            "blend": 1.535494
+          }
+        },
+        "first_change": null
+      },
+      "frozen": {
+        "score": 8,
+        "early": 3,
+        "ticks": 201,
+        "end": "drop",
+        "rises": [
+          0.1892488935015133,
+          0.19536444745134807,
+          0.1926113322543861,
+          0.19917463205401642,
+          0.17673505730584416,
+          0.15331359706279812,
+          0.14649951749822243,
+          0.12135086989461019
+        ],
+        "samples": 76,
+        "clips": 0,
+        "updates": 0,
+        "cycles": 116,
+        "trigger_ms": 233.33,
+        "first_change": 63
+      },
+      "cold": {
+        "score": 6,
+        "early": 3,
+        "ticks": 154,
+        "end": "Optical stream expired",
+        "rises": [
+          0.1892488935015133,
+          0.22146959348083373,
+          0.14991991904963475,
+          0.0924709700747941,
+          0.09720204632015816,
+          0.08244812830071369
+        ],
+        "samples": 61,
+        "clips": 0,
+        "updates": 6545,
+        "cycles": 92,
+        "trigger_ms": 233.33,
+        "trace": {
+          "calls": 79,
+          "weighted": 38,
+          "first_tick": 60,
+          "weight": 0.11359,
+          "early_weight": 0.0,
+          "initial_updates": 0,
+          "initial_count": 0,
+          "new_count": 1309,
+          "short_delta": [
+            8.2793,
+            0.4259,
+            -1.5281,
+            -0.0501,
+            1.1722,
+            -0.2075,
+            -0.4588
+          ]
+        },
+        "readouts": {
+          "submitted": 24,
+          "completed": 24,
+          "calls": 79,
+          "changed": 0,
+          "first_tick": null,
+          "mean_weight": 0.0,
+          "final_weight": 0.0,
+          "strength": 0.0,
+          "support": 0.0,
+          "position_velocity_alignment": [
+            0.0,
+            0.0
+          ],
+          "mae_ticks": [
+            1.08845,
+            0.92608
+          ],
+          "inverse": {
+            "pairs": 6545,
+            "fresh": 0.756136,
+            "saved": 0.756136,
+            "blend": 0.756136
+          }
+        },
+        "first_change": 27
+      },
+      "cl694": {
+        "score": 1,
+        "early": 1,
+        "ticks": 34,
+        "end": "Camera survey changed",
+        "rises": [
+          0.1892488935015133
+        ],
+        "samples": 20,
+        "clips": 0,
+        "updates": 1265,
+        "cycles": 32,
+        "trigger_ms": 233.33,
+        "first_change": 29
+      }
+    }
+  },
+  {
+    "seed": 14002,
+    "regime": "mixed",
+    "skew": -1,
+    "degrees": [
+      -2,
+      -6
+    ],
+    "roles": {
+      "fresh": {
+        "score": 16,
+        "early": 4,
+        "ticks": 360,
+        "end": "censored",
+        "rises": [
+          0.13658446081393394,
+          0.1507989484865413,
+          0.14010137940589873,
+          0.13620702247033778,
+          0.14966043003288965,
+          0.15913827415971427,
+          0.17906873616748542,
+          0.1792488148529634,
+          0.1960821946491862,
+          0.1724205388848581,
+          0.13218001150367242,
+          0.13367786214223165,
+          0.12490551905383507,
+          0.10400067111027544,
+          0.10482935241055347,
+          0.11787510691897607
+        ],
+        "samples": 129,
+        "clips": 0,
+        "updates": 35860,
+        "cycles": 195,
+        "trigger_ms": 133.33,
+        "trace": {
+          "calls": 199,
+          "weighted": 199,
+          "first_tick": 42,
+          "weight": 0.4075,
+          "early_weight": 0.29363,
+          "initial_updates": 17765,
+          "initial_count": 3553,
+          "new_count": 3619,
+          "short_delta": [
+            12.1406,
+            6.862,
+            3.3743,
+            1.2288,
+            -3.1489,
+            -4.9977,
+            -1.7065
+          ]
+        },
+        "readouts": {
+          "submitted": 62,
+          "completed": 62,
+          "calls": 199,
+          "changed": 0,
+          "first_tick": null,
+          "mean_weight": 0.0,
+          "final_weight": 0.0,
+          "strength": -0.25209,
+          "support": 0.61354,
+          "position_velocity_alignment": [
+            -0.11856,
+            -0.13476
+          ],
+          "mae_ticks": [
+            2.00382,
+            0.33036
+          ],
+          "inverse": {
+            "pairs": 18095,
+            "fresh": 1.234079,
+            "saved": 1.194368,
+            "blend": 1.199407
+          }
+        },
+        "first_change": null
+      },
+      "carry": {
+        "score": 17,
+        "early": 4,
+        "ticks": 360,
+        "end": "censored",
+        "rises": [
+          0.13658446081393394,
+          0.11450516791686471,
+          0.10228046004704794,
+          0.09157333655266897,
+          0.11933134668061562,
+          0.14099960365167985,
+          0.1167706983515151,
+          0.1183599892125391,
+          0.10225628766943373,
+          0.1050405718523979,
+          0.09302801258895554,
+          0.08872079105866026,
+          0.09814059646914663,
+          0.11438614014491977,
+          0.09082171463933819,
+          0.07397107118122359,
+          0.051126720297877126
+        ],
+        "samples": 129,
+        "clips": 0,
+        "updates": 35860,
+        "cycles": 195,
+        "trigger_ms": 133.33,
+        "trace": {
+          "calls": 174,
+          "weighted": 174,
+          "first_tick": 42,
+          "weight": 0.41955,
+          "early_weight": 0.29379,
+          "initial_updates": 17765,
+          "initial_count": 3553,
+          "new_count": 3619,
+          "short_delta": [
+            10.806,
+            3.4557,
+            -0.7435,
+            -3.2885,
+            -7.1756,
+            -5.6459,
+            -2.09
+          ]
+        },
+        "readouts": {
+          "submitted": 43,
+          "completed": 43,
+          "calls": 174,
+          "changed": 174,
+          "first_tick": 42,
+          "mean_weight": 1.0,
+          "final_weight": 1.0,
+          "strength": 0.23199,
+          "support": 0.94032,
+          "position_velocity_alignment": [
+            0.63581,
+            -0.48017
+          ],
+          "mae_ticks": [
+            2.04997,
+            0.43077
+          ],
+          "inverse": {
+            "pairs": 18095,
+            "fresh": 1.114679,
+            "saved": 1.092714,
+            "blend": 1.095402
+          }
+        },
+        "first_change": 21
+      },
+      "goal": {
+        "score": 10,
+        "early": 4,
+        "ticks": 234,
+        "end": "drop",
+        "rises": [
+          0.13658446081393394,
+          0.1507989484865413,
+          0.15324413300324924,
+          0.1424713884594675,
+          0.12007220689527198,
+          0.11417267511911766,
+          0.10481488239574688,
+          0.0820253360466896,
+          0.08505399652150647,
+          0.08539824255690998
+        ],
+        "samples": 87,
+        "clips": 0,
+        "updates": 28930,
+        "cycles": 132,
+        "trigger_ms": 133.33,
+        "trace": {
+          "calls": 125,
+          "weighted": 125,
+          "first_tick": 42,
+          "weight": 0.4092,
+          "early_weight": 0.29363,
+          "initial_updates": 17765,
+          "initial_count": 3553,
+          "new_count": 2233,
+          "short_delta": [
+            8.9175,
+            5.1877,
+            3.664,
+            1.2755,
+            -2.0337,
+            -2.6782,
+            -1.1733
+          ]
+        },
+        "readouts": {
+          "submitted": 34,
+          "completed": 32,
+          "calls": 125,
+          "changed": 18,
+          "first_tick": 62,
+          "mean_weight": 0.01588,
+          "final_weight": 0.0,
+          "strength": -1.10771,
+          "support": 1.41643,
+          "position_velocity_alignment": [
+            -0.71941,
+            -1.34343
+          ],
+          "mae_ticks": [
+            2.63612,
+            0.48607
+          ],
+          "inverse": {
+            "pairs": 11165,
+            "fresh": 1.553678,
+            "saved": 1.49978,
+            "blend": 1.505978
+          }
+        },
+        "first_change": 32
+      },
+      "reverse": {
+        "score": 15,
+        "early": 4,
+        "ticks": 360,
+        "end": "censored",
+        "rises": [
+          0.13658446081393394,
+          0.1507989484865413,
+          0.14010137940589873,
+          0.13620702247033778,
+          0.14966043003288965,
+          0.15913827415971427,
+          0.17906873616748542,
+          0.1792488148529634,
+          0.1960821946491862,
+          0.1755764889504421,
+          0.13875755695455982,
+          0.14862547305531026,
+          0.14757699284685044,
+          0.15072083429608885,
+          0.17753917193548907
+        ],
+        "samples": 129,
+        "clips": 0,
+        "updates": 35860,
+        "cycles": 195,
+        "trigger_ms": 133.33,
+        "trace": {
+          "calls": 202,
+          "weighted": 202,
+          "first_tick": 42,
+          "weight": 0.39962,
+          "early_weight": 0.29363,
+          "initial_updates": 17765,
+          "initial_count": 3553,
+          "new_count": 3619,
+          "short_delta": [
+            13.5605,
+            8.2552,
+            5.0652,
+            3.7815,
+            -0.7376,
+            -1.5185,
+            0.2311
+          ]
+        },
+        "readouts": {
+          "submitted": 64,
+          "completed": 64,
+          "calls": 202,
+          "changed": 111,
+          "first_tick": 196,
+          "mean_weight": 0.14016,
+          "final_weight": 0.39196,
+          "strength": -0.66561,
+          "support": 0.48742,
+          "position_velocity_alignment": [
+            -0.31211,
+            -0.38148
+          ],
+          "mae_ticks": [
+            1.91571,
+            0.33355
+          ],
+          "inverse": {
+            "pairs": 18095,
+            "fresh": 1.217337,
+            "saved": 1.17561,
+            "blend": 1.180729
+          }
+        },
+        "first_change": 110
+      },
+      "frozen": {
+        "score": 16,
+        "early": 4,
+        "ticks": 360,
+        "end": "censored",
+        "rises": [
+          0.13658446081393394,
+          0.1507989484865413,
+          0.14010137940589873,
+          0.13620702247033778,
+          0.14966043003288965,
+          0.15913827415971427,
+          0.17088670101014714,
+          0.17402314283724207,
+          0.17288257654890837,
+          0.13494541045875463,
+          0.14432645247457465,
+          0.17097970494619474,
+          0.15343161536603755,
+          0.12246182578023324,
+          0.1301682474995034,
+          0.13367080074176552
+        ],
+        "samples": 129,
+        "clips": 0,
+        "updates": 0,
+        "cycles": 195,
+        "trigger_ms": 133.33,
+        "first_change": 84
+      },
+      "cold": {
+        "score": 3,
+        "early": 3,
+        "ticks": 82,
+        "end": "Optical stream expired",
+        "rises": [
+          0.13658446081393394,
+          0.15795103974523483,
+          0.14129022528957158
+        ],
+        "samples": 37,
+        "clips": 0,
+        "updates": 9460,
+        "cycles": 56,
+        "trigger_ms": 133.33,
+        "trace": {
+          "calls": 46,
+          "weighted": 34,
+          "first_tick": 42,
+          "weight": 0.26687,
+          "early_weight": 0.1837,
+          "initial_updates": 6545,
+          "initial_count": 1309,
+          "new_count": 583,
+          "short_delta": [
+            5.9137,
+            2.3505,
+            1.7555,
+            1.1438,
+            -0.1682,
+            -0.3554,
+            -0.2852
+          ]
+        },
+        "readouts": {
+          "submitted": 14,
+          "completed": 14,
+          "calls": 46,
+          "changed": 4,
+          "first_tick": 62,
+          "mean_weight": 0.00658,
+          "final_weight": 0.1103,
+          "strength": 0.14348,
+          "support": 0.09049,
+          "position_velocity_alignment": [
+            0.14348,
+            0.0
+          ],
+          "mae_ticks": [
+            2.34929,
+            0.82503
+          ],
+          "inverse": {
+            "pairs": 2915,
+            "fresh": 1.171865,
+            "saved": 1.155335,
+            "blend": 1.157058
+          }
+        },
+        "first_change": 21
+      },
+      "cl694": {
+        "score": 1,
+        "early": 1,
+        "ticks": 34,
+        "end": "Camera survey changed",
+        "rises": [
+          0.13658446081393394
+        ],
+        "samples": 20,
+        "clips": 0,
+        "updates": 2030,
+        "cycles": 32,
+        "trigger_ms": 133.33,
+        "first_change": 29
+      }
+    }
+  },
+  {
+    "seed": 14003,
+    "regime": "mixed",
+    "skew": 1,
+    "degrees": [
+      1,
+      -9
+    ],
+    "roles": {
+      "fresh": {
+        "score": 15,
+        "early": 4,
+        "ticks": 360,
+        "end": "censored",
+        "rises": [
+          0.19460518603758503,
+          0.15319573695220345,
+          0.11640009021706788,
+          0.0909103153299955,
+          0.11746040697091575,
+          0.17093198230734807,
+          0.16196136055017174,
+          0.2013707702204397,
+          0.18813224348258872,
+          0.21057194923118194,
+          0.19522462049578593,
+          0.17381636134169298,
+          0.14448462437855047,
+          0.12942351324953227,
+          0.1587797879157593
+        ],
+        "samples": 129,
+        "clips": 0,
+        "updates": 52525,
+        "cycles": 195,
+        "trigger_ms": 566.67,
+        "trace": {
+          "calls": 207,
+          "weighted": 204,
+          "first_tick": 68,
+          "weight": 0.58646,
+          "early_weight": null,
+          "initial_updates": 35860,
+          "initial_count": 7172,
+          "new_count": 3333,
+          "short_delta": [
+            18.63,
+            12.0671,
+            10.7998,
+            10.1836,
+            6.0711,
+            5.4424,
+            6.4069
+          ]
+        },
+        "readouts": {
+          "submitted": 68,
+          "completed": 68,
+          "calls": 207,
+          "changed": 0,
+          "first_tick": null,
+          "mean_weight": 0.0,
+          "final_weight": 0.0,
+          "strength": -0.8176,
+          "support": 2.39939,
+          "position_velocity_alignment": [
+            -0.10977,
+            -0.92236
+          ],
+          "mae_ticks": [
+            2.02282,
+            0.28984
+          ],
+          "inverse": {
+            "pairs": 16665,
+            "fresh": 1.368676,
+            "saved": 1.295997,
+            "blend": 1.300219
+          }
+        },
+        "first_change": null
+      },
+      "carry": {
+        "score": 11,
+        "early": 3,
+        "ticks": 273,
+        "end": "rim_or_underside",
+        "rises": [
+          0.19460518603758503,
+          0.15853142248371666,
+          0.14963809966171215,
+          0.1911814398251812,
+          0.18895601063737755,
+          0.13929820189523845,
+          0.13561734059912278,
+          0.16235042292108148,
+          0.1974970209593503,
+          0.1881208626852191,
+          0.19360803429471085
+        ],
+        "samples": 100,
+        "clips": 0,
+        "updates": 47795,
+        "cycles": 152,
+        "trigger_ms": 566.67,
+        "trace": {
+          "calls": 155,
+          "weighted": 126,
+          "first_tick": 68,
+          "weight": 0.4116,
+          "early_weight": null,
+          "initial_updates": 35860,
+          "initial_count": 7172,
+          "new_count": 2387,
+          "short_delta": [
+            10.8133,
+            7.4271,
+            4.774,
+            3.2864,
+            0.5968,
+            0.9705,
+            1.982
+          ]
+        },
+        "readouts": {
+          "submitted": 54,
+          "completed": 52,
+          "calls": 155,
+          "changed": 155,
+          "first_tick": 68,
+          "mean_weight": 1.0,
+          "final_weight": 1.0,
+          "strength": -1.61677,
+          "support": 2.26569,
+          "position_velocity_alignment": [
+            -0.45206,
+            -1.31572
+          ],
+          "mae_ticks": [
+            1.51582,
+            0.3618
+          ],
+          "inverse": {
+            "pairs": 11935,
+            "fresh": 1.226059,
+            "saved": 1.195468,
+            "blend": 1.19879
+          }
+        },
+        "first_change": 34
+      },
+      "goal": {
+        "score": 17,
+        "early": 4,
+        "ticks": 360,
+        "end": "censored",
+        "rises": [
+          0.19460518603758503,
+          0.15319573695220345,
+          0.11640009021706788,
+          0.0909103153299955,
+          0.10033226179664245,
+          0.1087840053904352,
+          0.10776497316594091,
+          0.1252324110535461,
+          0.13476954925826035,
+          0.10670909521905858,
+          0.12409941052430562,
+          0.14713325649528053,
+          0.13762470258799864,
+          0.12021527735341464,
+          0.11891435636967218,
+          0.13143203576870155,
+          0.10878084210947359
+        ],
+        "samples": 129,
+        "clips": 0,
+        "updates": 45595,
+        "cycles": 195,
+        "trigger_ms": 566.67,
+        "trace": {
+          "calls": 202,
+          "weighted": 202,
+          "first_tick": 68,
+          "weight": 0.63336,
+          "early_weight": null,
+          "initial_updates": 28930,
+          "initial_count": 5786,
+          "new_count": 3333,
+          "short_delta": [
+            17.9446,
+            10.2898,
+            9.6171,
+            7.6219,
+            2.6632,
+            2.3525,
+            3.2163
+          ]
+        },
+        "readouts": {
+          "submitted": 59,
+          "completed": 59,
+          "calls": 202,
+          "changed": 94,
+          "first_tick": 90,
+          "mean_weight": 0.05597,
+          "final_weight": 0.0,
+          "strength": -0.21333,
+          "support": 3.04233,
+          "position_velocity_alignment": [
+            0.21997,
+            -0.56458
+          ],
+          "mae_ticks": [
+            2.05077,
+            0.36366
+          ],
+          "inverse": {
+            "pairs": 16665,
+            "fresh": 1.421354,
+            "saved": 1.360796,
+            "blend": 1.363709
+          }
+        },
+        "first_change": 56
+      },
+      "reverse": {
+        "score": 15,
+        "early": 4,
+        "ticks": 360,
+        "end": "censored",
+        "rises": [
+          0.19460518603758503,
+          0.15319573695220345,
+          0.11640009021706788,
+          0.0909103153299955,
+          0.11746040697091575,
+          0.17093198230734807,
+          0.16196136055017174,
+          0.2013707702204397,
+          0.18813224348258872,
+          0.21057194923118194,
+          0.19522462049578593,
+          0.17381636134169298,
+          0.14448462437855047,
+          0.14920150965438994,
+          0.12623379037866855
+        ],
+        "samples": 129,
+        "clips": 0,
+        "updates": 52525,
+        "cycles": 195,
+        "trigger_ms": 566.67,
+        "trace": {
+          "calls": 207,
+          "weighted": 207,
+          "first_tick": 68,
+          "weight": 0.63617,
+          "early_weight": null,
+          "initial_updates": 35860,
+          "initial_count": 7172,
+          "new_count": 3333,
+          "short_delta": [
+            17.1792,
+            10.8166,
+            9.8239,
+            9.0354,
+            5.6763,
+            4.9154,
+            6.1147
+          ]
+        },
+        "readouts": {
+          "submitted": 69,
+          "completed": 69,
+          "calls": 207,
+          "changed": 61,
+          "first_tick": 294,
+          "mean_weight": 0.05436,
+          "final_weight": 0.41585,
+          "strength": -1.13986,
+          "support": 3.03107,
+          "position_velocity_alignment": [
+            -0.09608,
+            -1.29003
+          ],
+          "mae_ticks": [
+            1.95122,
+            0.29546
+          ],
+          "inverse": {
+            "pairs": 16665,
+            "fresh": 1.366862,
+            "saved": 1.283633,
+            "blend": 1.288664
+          }
+        },
+        "first_change": 165
+      },
+      "frozen": {
+        "score": 16,
+        "early": 4,
+        "ticks": 360,
+        "end": "censored",
+        "rises": [
+          0.19460518603758503,
+          0.15319573695220345,
+          0.11640009021706788,
+          0.0909103153299955,
+          0.11746040697091575,
+          0.15717891395997907,
+          0.1706535199232908,
+          0.16539320339857388,
+          0.14507224378933858,
+          0.13694784478949407,
+          0.1636656215991541,
+          0.14703470727937362,
+          0.13005851622690945,
+          0.16890410888958773,
+          0.15069093876569672,
+          0.13909319222692762
+        ],
+        "samples": 129,
+        "clips": 0,
+        "updates": 0,
+        "cycles": 195,
+        "trigger_ms": 566.67,
+        "first_change": 72
+      },
+      "cold": {
+        "score": 5,
+        "early": 3,
+        "ticks": 147,
+        "end": "rim_or_underside",
+        "rises": [
+          0.19460518603758503,
+          0.1587910075260195,
+          0.13679412328954355,
+          0.11958666336428925,
+          0.07162201050342887
+        ],
+        "samples": 58,
+        "clips": 0,
+        "updates": 14465,
+        "cycles": 89,
+        "trigger_ms": 566.67,
+        "trace": {
+          "calls": 63,
+          "weighted": 57,
+          "first_tick": 68,
+          "weight": 0.50837,
+          "early_weight": null,
+          "initial_updates": 9460,
+          "initial_count": 1892,
+          "new_count": 1001,
+          "short_delta": [
+            6.72,
+            6.1885,
+            2.3943,
+            -1.1823,
+            -0.3873,
+            -1.2153,
+            -1.7403
+          ]
+        },
+        "readouts": {
+          "submitted": 16,
+          "completed": 16,
+          "calls": 63,
+          "changed": 32,
+          "first_tick": 112,
+          "mean_weight": 0.08234,
+          "final_weight": 0.34963,
+          "strength": 0.93388,
+          "support": 2.79233,
+          "position_velocity_alignment": [
+            0.93388,
+            0.0
+          ],
+          "mae_ticks": [
+            1.09056,
+            0.69668
+          ],
+          "inverse": {
+            "pairs": 5005,
+            "fresh": 0.713403,
+            "saved": 0.694958,
+            "blend": 0.697538
+          }
+        },
+        "first_change": 34
+      },
+      "cl694": {
+        "score": 1,
+        "early": 1,
+        "ticks": 34,
+        "end": "Camera survey changed",
+        "rises": [
+          0.19460518603758503
+        ],
+        "samples": 20,
+        "clips": 0,
+        "updates": 15,
+        "cycles": 32,
+        "trigger_ms": null,
+        "first_change": null
+      }
+    }
+  },
+  {
+    "seed": 14004,
+    "regime": "mixed",
+    "skew": -1,
+    "degrees": [
+      -3,
+      8
+    ],
+    "roles": {
+      "fresh": {
+        "score": 16,
+        "early": 3,
+        "ticks": 360,
+        "end": "censored",
+        "rises": [
+          0.1553235744561383,
+          0.13016711364899947,
+          0.1827764846797737,
+          0.18193657752792824,
+          0.17201180700103902,
+          0.1604380936258769,
+          0.1360475138865418,
+          0.15816411033788547,
+          0.13483547110197813,
+          0.14323177667560305,
+          0.1220347268493529,
+          0.13828012395763012,
+          0.11192962405576035,
+          0.1465178237335636,
+          0.1834760520398082,
+          0.18453140590811778
+        ],
+        "samples": 129,
+        "clips": 0,
+        "updates": 70620,
+        "cycles": 195,
+        "trigger_ms": 133.33,
+        "trace": {
+          "calls": 222,
+          "weighted": 222,
+          "first_tick": 42,
+          "weight": 0.77472,
+          "early_weight": 0.66732,
+          "initial_updates": 52525,
+          "initial_count": 10505,
+          "new_count": 3619,
+          "short_delta": [
+            20.9841,
+            15.5609,
+            13.4844,
+            13.2259,
+            8.4684,
+            6.6732,
+            7.3403
+          ]
+        },
+        "readouts": {
+          "submitted": 73,
+          "completed": 70,
+          "calls": 222,
+          "changed": 0,
+          "first_tick": null,
+          "mean_weight": 0.0,
+          "final_weight": 0.0,
+          "strength": -1.97818,
+          "support": 6.17607,
+          "position_velocity_alignment": [
+            -1.1385,
+            -0.92758
+          ],
+          "mae_ticks": [
+            2.16363,
+            0.30005
+          ],
+          "inverse": {
+            "pairs": 18095,
+            "fresh": 1.320619,
+            "saved": 1.193291,
+            "blend": 1.200888
+          }
+        },
+        "first_change": null
+      },
+      "carry": {
+        "score": 9,
+        "early": 3,
+        "ticks": 295,
+        "end": "rim_or_underside",
+        "rises": [
+          0.16116134019506734,
+          0.17873911297232592,
+          0.19407464293826426,
+          0.17168475312717102,
+          0.163238213261359,
+          0.12217977387851087,
+          0.09872871473998712,
+          0.0782123382959301,
+          0.055772810696508524
+        ],
+        "samples": 107,
+        "clips": 0,
+        "updates": 62370,
+        "cycles": 163,
+        "trigger_ms": 133.33,
+        "trace": {
+          "calls": 121,
+          "weighted": 108,
+          "first_tick": 42,
+          "weight": 0.66237,
+          "early_weight": 0.4751,
+          "initial_updates": 47795,
+          "initial_count": 9559,
+          "new_count": 2915,
+          "short_delta": [
+            9.3838,
+            5.2568,
+            2.341,
+            0.7001,
+            -4.9632,
+            -5.4654,
+            -3.8824
+          ]
+        },
+        "readouts": {
+          "submitted": 33,
+          "completed": 33,
+          "calls": 121,
+          "changed": 121,
+          "first_tick": 42,
+          "mean_weight": 1.0,
+          "final_weight": 1.0,
+          "strength": -1.14725,
+          "support": 2.23904,
+          "position_velocity_alignment": [
+            -0.15737,
+            -1.08909
+          ],
+          "mae_ticks": [
+            1.57699,
+            0.57689
+          ],
+          "inverse": {
+            "pairs": 14575,
+            "fresh": 1.081139,
+            "saved": 1.045366,
+            "blend": 1.049739
+          }
+        },
+        "first_change": 21
+      },
+      "goal": {
+        "score": 16,
+        "early": 3,
+        "ticks": 360,
+        "end": "censored",
+        "rises": [
+          0.1553235744561383,
+          0.13016711364899947,
+          0.1827764846797737,
+          0.18193657752792824,
+          0.17201180700103902,
+          0.1604380936258769,
+          0.1360475138865418,
+          0.15816411033788547,
+          0.13483547110197813,
+          0.14323177667560305,
+          0.1220347268493529,
+          0.13828012395763012,
+          0.11192962405576035,
+          0.1465178237335636,
+          0.1834760520398082,
+          0.18453140590811778
+        ],
+        "samples": 129,
+        "clips": 0,
+        "updates": 63690,
+        "cycles": 195,
+        "trigger_ms": 133.33,
+        "trace": {
+          "calls": 222,
+          "weighted": 222,
+          "first_tick": 42,
+          "weight": 0.75307,
+          "early_weight": 0.63362,
+          "initial_updates": 45595,
+          "initial_count": 9119,
+          "new_count": 3619,
+          "short_delta": [
+            21.9341,
+            16.2324,
+            14.9556,
+            13.6648,
+            8.4511,
+            6.4834,
+            7.0493
+          ]
+        },
+        "readouts": {
+          "submitted": 73,
+          "completed": 70,
+          "calls": 222,
+          "changed": 0,
+          "first_tick": null,
+          "mean_weight": 0.0,
+          "final_weight": 0.0,
+          "strength": -2.28638,
+          "support": 7.36177,
+          "position_velocity_alignment": [
+            -1.41634,
+            -0.96493
+          ],
+          "mae_ticks": [
+            2.16363,
+            0.30005
+          ],
+          "inverse": {
+            "pairs": 18095,
+            "fresh": 1.320619,
+            "saved": 1.220782,
+            "blend": 1.226023
+          }
+        },
+        "first_change": null
+      },
+      "reverse": {
+        "score": 15,
+        "early": 3,
+        "ticks": 352,
+        "end": "Optical stream expired",
+        "rises": [
+          0.1553235744561383,
+          0.13016711364899947,
+          0.20440818321408027,
+          0.18925189214128268,
+          0.2052553440296383,
+          0.20211575134404058,
+          0.16296941145588595,
+          0.14163961428668115,
+          0.18954144994943323,
+          0.1530090466014935,
+          0.12761586680809822,
+          0.14697434780032204,
+          0.13888551844507258,
+          0.10551136400537331,
+          0.14622353230447027
+        ],
+        "samples": 127,
+        "clips": 0,
+        "updates": 70290,
+        "cycles": 191,
+        "trigger_ms": 133.33,
+        "trace": {
+          "calls": 215,
+          "weighted": 215,
+          "first_tick": 42,
+          "weight": 0.804,
+          "early_weight": 0.69624,
+          "initial_updates": 52525,
+          "initial_count": 10505,
+          "new_count": 3553,
+          "short_delta": [
+            18.9665,
+            14.4214,
+            12.0813,
+            10.5115,
+            4.5302,
+            3.3067,
+            4.6583
+          ]
+        },
+        "readouts": {
+          "submitted": 73,
+          "completed": 72,
+          "calls": 215,
+          "changed": 201,
+          "first_tick": 64,
+          "mean_weight": 0.3596,
+          "final_weight": 0.87762,
+          "strength": -3.6298,
+          "support": 9.83416,
+          "position_velocity_alignment": [
+            -2.02158,
+            -2.13948
+          ],
+          "mae_ticks": [
+            1.82704,
+            0.40448
+          ],
+          "inverse": {
+            "pairs": 17765,
+            "fresh": 1.274481,
+            "saved": 1.144305,
+            "blend": 1.152644
+          }
+        },
+        "first_change": 33
+      },
+      "frozen": {
+        "score": 16,
+        "early": 3,
+        "ticks": 360,
+        "end": "censored",
+        "rises": [
+          0.1553235744561383,
+          0.13016711364899947,
+          0.1827764846797737,
+          0.18193657752792824,
+          0.17201180700103902,
+          0.1604380936258769,
+          0.1360475138865418,
+          0.15816411033788547,
+          0.13461546303699778,
+          0.15169524114962907,
+          0.15851847559566679,
+          0.15856403871631697,
+          0.12079573997354398,
+          0.10741562042228225,
+          0.12293040599711214,
+          0.15465387364516814
+        ],
+        "samples": 129,
+        "clips": 0,
+        "updates": 0,
+        "cycles": 195,
+        "trigger_ms": 133.33,
+        "first_change": 102
+      },
+      "cold": {
+        "score": 6,
+        "early": 4,
+        "ticks": 122,
+        "end": "Optical stream expired",
+        "rises": [
+          0.15858924488469683,
+          0.13010407789821898,
+          0.11133721054206669,
+          0.0885096274215631,
+          0.06885520844986837,
+          0.05718141172661606
+        ],
+        "samples": 50,
+        "clips": 0,
+        "updates": 19580,
+        "cycles": 76,
+        "trigger_ms": 133.33,
+        "trace": {
+          "calls": 62,
+          "weighted": 50,
+          "first_tick": 42,
+          "weight": 0.60093,
+          "early_weight": 0.41264,
+          "initial_updates": 14465,
+          "initial_count": 2893,
+          "new_count": 1023,
+          "short_delta": [
+            6.5154,
+            6.3211,
+            2.3231,
+            -0.9002,
+            -0.973,
+            -2.6569,
+            -1.521
+          ]
+        },
+        "readouts": {
+          "submitted": 17,
+          "completed": 17,
+          "calls": 62,
+          "changed": 32,
+          "first_tick": 84,
+          "mean_weight": 0.21024,
+          "final_weight": 0.5977,
+          "strength": 1.76565,
+          "support": 3.81848,
+          "position_velocity_alignment": [
+            1.76565,
+            0.0
+          ],
+          "mae_ticks": [
+            1.12321,
+            0.73812
+          ],
+          "inverse": {
+            "pairs": 5115,
+            "fresh": 0.788689,
+            "saved": 0.756844,
+            "blend": 0.760562
+          }
+        },
+        "first_change": 21
+      },
+      "cl694": {
+        "score": 1,
+        "early": 1,
+        "ticks": 34,
+        "end": "Camera survey changed",
+        "rises": [
+          0.1553235744561383
+        ],
+        "samples": 20,
+        "clips": 0,
+        "updates": 2030,
+        "cycles": 32,
+        "trigger_ms": 133.33,
+        "first_change": 29
+      }
+    }
+  }
+]

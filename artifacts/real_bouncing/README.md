@@ -72,6 +72,7 @@ bounced the physical ball here. Control of a different arm is unverified.
 | [Control 21](control21/README.md) | Randomized steering produced about 9 mm of lateral response over 146 matched observations. Threshold steering scored 95 vs 94 fresh and 96 reversed. | Retain the response measurement. Reject threshold steering. |
 | [Control 22](control22/README.md) | Continuous steering scored 166 vs 110 reversed, 185 fresh and 202 frozen on 14 new simulated drops. | Keep live commands unchanged. Audit early return forecasts during replay. |
 | [Vision 14](vision14/README.md) | With offset camera turns, PIVOT scored 135 vs 111 SWEEP and 118 vs 104. All 36 autosaved attempts reloaded exactly. | Keep PIVOT offline. It missed the recovery criterion and persistence gains depended on the largest win. |
+| [Control 23](control23/README.md) | Weighting saved movement by joint goal error scored 58 rises vs 62 fresh, 60 reversed and 52 full carry. | Stop at development. Keep Ready unchanged. |
 
 Each study has a protocol, results, limitations and reproduction command.
 The panels overlap. Do not sum their wins or treat repeated simulations as

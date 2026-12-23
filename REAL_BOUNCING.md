@@ -8,6 +8,13 @@ browser is a shadow display. The native [Bounce window](Bounce.cmd) and
 the optional terminal tools use the Sandbox controller as a library.
 Physical bouncing is still unverified. Reconnecting never starts motion.
 
+**What Ready runs.** It starts from CL694's table motor memory and applies
+PAN camera correction and measured joint learning. The five joint targets
+update at 30 Hz. The gripper holds. The 12–20 cm band is a score in this
+mode. The extra height and lateral steering experiments are disabled.
+The goal-conditioned browser shadow can therefore propose different moves.
+For the first drop leave both comparison and gradual-turn options unchecked.
+
 ### Repeated drops on Windows
 
 1. Disconnect LeLab's manual preview and free its camera previews. Connect
