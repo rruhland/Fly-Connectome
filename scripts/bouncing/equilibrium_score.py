@@ -61,14 +61,15 @@ def situation(seed,transfer,mode):
 
 
 def panel(first,count,*,transfer=False,mode="loaded",initial=None,roles=None,trim=False,
-          trim_only=False,camera_factories=None):
+          trim_only=False,camera_factories=None,stroke=None,profiles=None):
     if roles is None:
         roles = TRIM_ONLY if trim_only else TRIM if trim else ROLES
     model = CL694()
     arm = build(model,HOME,"reset")[0].motor.__self__.player.arm
     memory = {k:initial for k,role in roles.items() if role=="pan" and k!="fresh"}
     weights = dict.fromkeys(roles,0.)
-    profiles = {**CHANGED,**TRANSFER} if transfer else {**LOADS,**PROFILES}
+    if profiles is None:
+        profiles = {**CHANGED,**TRANSFER} if transfer else {**LOADS,**PROFILES}
     cases,all_rows,switch,tight = {},[],[],[]
     for i,(name,body) in enumerate(profiles.items()):
         begin = first+i*count
@@ -87,6 +88,8 @@ def panel(first,count,*,transfer=False,mode="loaded",initial=None,roles=None,tri
                         cls = Opposite if k=="reverse" else Equilibrium
                         t.equilibrium = cls(translate=not trim_only and k!="trim",
                                              trim=trim_only or (trim and k!="translate"))
+                    if stroke is not None:
+                        stroke(t,k)
                 if camera_factories is not None:
                     plant["camera_factory"] = camera_factories[k]
                 r,t = run(model,arm,seed,body,role,configure=configure,memory=memory.get(k),

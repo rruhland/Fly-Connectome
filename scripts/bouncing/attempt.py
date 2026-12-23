@@ -47,6 +47,8 @@ class Attempt:
         self.frames = Frames(start)
         self.desk = False
         self.pitch_weight = None
+        self.stroke_origin = False
+        self.start_advance = None
         self.lift_range = None
         self.equilibrium = None
         self.samples = []
@@ -75,6 +77,16 @@ class Attempt:
         # Never apply it to an axis with the opposite lifting direction.
         if np.all(self.drop.player.arm.tangent(self.home)[2,1:4]<0.):
             self.lift_range = FixedRange()
+
+    def start_stroke(self,*,origin=True,advance=0.):
+        """Configure the first response before consuming any optical readouts."""
+        from scripts.continual.bounce_stroke import start_earlier
+        if (not self.desk or self.drop.role not in PAN_ROLES or self.drop.reads
+                or self.start_advance is not None):
+            raise ValueError("Expected a fresh desk player")
+        start_earlier(self.drop.player,advance)
+        self.stroke_origin = origin
+        self.start_advance = advance
 
     def reset(self):
         # Session calls reset for a timing gap as well as on exceptions.
@@ -243,10 +255,12 @@ class Attempt:
             if self.drop.reads < 2:
                 # Advance the two empty startup slots on real, held exchanges.
                 self.drop.reads += 1
-                # CL458 rounds its simulated start to an absolute encoder
-                # grid. Discard that rounding step and keep the actual anchor.
                 self.drop.choose(q,reference)
-                self.drop.policy.motor.__self__.sent = reference.copy()
+                # A loaded pose can differ from the physical reference. The
+                # table bus differences two *internal* reference positions.
+                # Older recordings used the physical target instead.
+                origin = self.drop.player.ref if self.stroke_origin else reference
+                self.drop.policy.motor.__self__.sent = origin.copy()
             # A held ball does not accelerate under gravity. Project only
             # once the calibrated drop detector has actually seen descent.
             warm = self.desk or self.local_descent is not None

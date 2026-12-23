@@ -75,6 +75,13 @@ not train the bounce motor. No lift test is needed before **Ready**.
 
 ### Reading the last stroke
 
+Desk Ready now measures the first learned increment from the table motor's
+own starting reference. This keeps a loaded joint's initial sag from being
+issued as part of the stroke. Actual encoder angles and confirmed targets
+still drive learning. New desk records include `stroke` so older drops can
+retain their original behavior on replay. See the
+[initial movement tests](artifacts/real_bouncing/desk10/README.md).
+
 After a desk drop, the window compares target changes and measured
 joint spans for shoulder, elbow and wrist flex in that order. Target
 change is the largest absolute change from the initial goal. Span is

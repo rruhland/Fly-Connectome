@@ -110,6 +110,7 @@ class Ready:
         trial = Attempt(session,rig,self.model,self.role,self.clock(),memory=store.memory)
         note = ""
         if trial.desk and self.role=="pan":
+            trial.start_stroke()
             trial.pitch_weight = self.pitch_weight
             trial.use_follow_through()
             if trial.lift_range is not None:
