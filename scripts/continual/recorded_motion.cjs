@@ -67,9 +67,16 @@ function angles(plant,q0,q1) {
 
 function create(role,polarity) {
   check(["base","lead"].includes(role) && [-1,0,1].includes(polarity),"Invalid study condition");
-  const motor=arm(gain,"curve",false),effect=new Preview(role);
+  const effect=new Preview(role);
   const actor=role==="base"?new ForecastRecovery(effect):new Credit(effect,role);
   const play=policy("clock",effect,undefined,actor);
+  return environment(play,polarity);
+}
+
+// Only the environment sees the disturbance direction and arm configuration.
+function environment(play,polarity,swap=false) {
+  check([-1,0,1].includes(polarity),"Invalid disturbance");
+  const motor=arm(gain,"curve",swap);
   const residual=new Residual(polarity);
   let q=ready,j=0;
   return observation=>{
@@ -89,7 +96,7 @@ function create(role,polarity) {
     return {...cmd,measured,steps,onset:residual.onset};
   };
 }
-module.exports={Residual,wave,create};
+module.exports={Residual,wave,create,environment};
 if(require.main===module) {
   let step;
   createInterface({input:process.stdin}).on("line",line=>{
