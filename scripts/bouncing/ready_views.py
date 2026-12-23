@@ -14,6 +14,7 @@ import numpy as np
 from scripts.continual.bounce_rig import Rig
 from scripts.continual.bounce_desk import red_face
 from scripts.continual.bounce_mount import outline
+from scripts.continual.bounce_scene import Scene
 from scripts.continual.bounce_survey import Lens
 from .appearance import Appearance
 from .checkpoint import atomic
@@ -245,6 +246,7 @@ class Views:
         stamp = 0.
         detector = Appearance(ellipses=True,rescue=True,dim=True)
         orange = LightTrack() if self.desk else OrangeTrack()
+        scene = Scene() if self.desk and index==0 else None
         conn = HTTPConnection(*ADDRESS,timeout=2)
         try:
             while not self.closed.is_set():
@@ -275,9 +277,12 @@ class Views:
                             face,shape = outline(image[:,:,::-1]) or (None,None)
                         if shape is None or np.linalg.eigvalsh(shape)[-1]<45**2:
                             face = None
-                    self.rows[index].append(dict(stamp=stamp,mode=frame["mode"],fast=frame["fast"],
-                                                 light=float(image[::8,::8].mean()),
-                                                 ball=ball,blade=face,shape=shape))
+                    row = dict(stamp=stamp,mode=frame["mode"],fast=frame["fast"],
+                               light=float(image[::8,::8].mean()),ball=ball,blade=face,shape=shape)
+                    if scene is not None:
+                        # Retain raw measurements for survey, lift and stereo.
+                        row["registered"] = scene.observe(image,ball,face,shape)
+                    self.rows[index].append(row)
                     if ball is not None:
                         x,y,r = np.rint(ball).astype(int)
                         cv2.circle(image,(x,y),r,(92,255,142),3)
@@ -287,6 +292,12 @@ class Views:
                     label = f"{frame['fps']:.1f} fps" + ("   •   Ball" if ball is not None else "")
                     if face is not None and index==0:
                         label += "   •   Blade"
+                    if scene is not None:
+                        matrix = row["registered"]["transform"]
+                        if matrix is None:
+                            label += " • Finding view"
+                        elif abs(matrix[0,2])+abs(matrix[1,2])>3:
+                            label += " • Aligned"
                     self.previews[index] = stamp,cv2.imencode(".ppm",small)[1].tobytes(),label
                 except (OSError,HTTPException,RuntimeError,ValueError,cv2.error) as exc:
                     conn.close()

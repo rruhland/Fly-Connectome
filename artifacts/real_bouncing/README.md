@@ -21,6 +21,10 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 05](desk05/README.md) corrects small table camera movements
+without a survey. During simulated turns, the saved learner remained
+active at second contact on 25 of 32 drops versus nine without correction.
+
 [Desk 04](desk04/README.md) added an estimate of visible ball arcs.
 Adjusting the next stroke from apparent rise improved target heights
 on fresh starts but gave mixed results with saved motor memory.

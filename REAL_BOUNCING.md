@@ -88,7 +88,15 @@ The default uses the configured table and wrist views. It assumes an
 upright side view of the drop, an approximately 152 mm blade, a level
 start and enough color contrast to see orange and red. It estimates
 height only. It cannot reconstruct lateral depth, certify rebounds or
-compensate for arbitrary camera roll. A moved camera may interrupt a drop.
+compensate for arbitrary camera roll.
+
+The [table view](artifacts/real_bouncing/desk05/README.md) now uses
+stationary background details to compensate for modest shifts and tilt.
+The preview shows the original view. If the scene changes too far to
+match, Ready discards the old release cue, returns after an active
+stroke and looks for the paddle again. Keep the ball and paddle visible.
+An almost blank wall, strong parallax or a large change of viewpoint
+can still interrupt tracking. No new reference heights are needed.
 The local record contains joint and optical evidence for replay. No
 stereo rise scores or return predictors are fitted from these estimates.
 

@@ -80,7 +80,8 @@ def test_blurred_fall_and_held_control(case):
         assert (rows["dim"]["lead"] is None)==held
 
 
-def test_two_drops_no_survey_replay_and_checkpoint(tmp_path):
+@pytest.mark.parametrize("reset_scene",[False,True])
+def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,reset_scene):
     from scripts.bouncing.desk_score import HOME, CL694, build, fake
     from scripts.bouncing.practice import save, replay
     from scripts.bouncing.ready import Ready
@@ -99,6 +100,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path):
         now = 0.
         drop = None
         stop = False
+        scene = 1
         def wait(self,delay):
             self.now += delay
             assert self.now<10
@@ -117,11 +119,16 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path):
                     self.drop = self.now+.16
         def read(self):
             x = 390+len(files)*40
+            if reset_scene and self.drop is not None and self.now>self.drop+.18:
+                self.scene = 2
             def row(t):
                 elapsed = max(0,t-self.drop) if self.drop is not None else 0
                 y = 154+4905*elapsed**2
-                return dict(stamp=t,mode="auto",fast=True,blade=[x,380],
+                mark = dict(stamp=t,mode="auto",fast=True,blade=[x,380],
                             shape=np.diag([76**2,20**2]),ball=[x,y,20] if y<385 else None)
+                if reset_scene:
+                    mark["registered"] = dict(mark,scene=self.scene,transform=np.eye(2,3))
+                return mark
             rows = [row(self.now-i/30) for i in reversed(range(10))]
             return dict(table=rows,arm=rows)
     feed = Feed()
@@ -137,6 +144,11 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path):
     n = 0
     for i,path in enumerate(files):
         data = json.loads(path.read_bytes())
+        if reset_scene:
+            assert data["survey"]["scene"]==i+1
+            assert len(data["table_transforms"])==len(data["marks"])
+            if i==0:
+                assert data["summary"]["end"]=="Camera reference changed"
         assert data["survey"]["blade"][0]==390+40*i
         assert data["summary"].get("starting_updates",0)==n
         assert data["summary"]["updates"]>n

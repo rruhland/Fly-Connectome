@@ -112,6 +112,12 @@ class Ready:
                     self.reset.clear()
                     reason = "Manual return"
                     return True
+                if trial.desk and rig.changed(data,waiting=trial.active is None):
+                    # Never treat a new image origin as a falling ball. An
+                    # idle attempt can reacquire without a motor exchange.
+                    reason = "Camera reference changed"
+                    self.notify("Finding paddle","Acquiring the new table view")
+                    return trial.active is not None
                 before = trial.active
                 row = trial.cycle(data,deadline)
                 if trial.active is None:

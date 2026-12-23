@@ -157,6 +157,8 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
         if trial.desk:
             trial.motion = motion_report(record,trial.views.arm)
             stats["motion"] = trial.motion
+            if trial.frames.transforms:
+                record["table_transforms"] = trial.frames.transforms
             record["desk_arcs"] = desk_arcs(trial.samples,trial.center,trial.active)
         else:
             trial.outcome = optical_report(record,trial.views.arm)
