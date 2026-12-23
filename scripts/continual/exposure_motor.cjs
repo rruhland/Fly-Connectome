@@ -20,8 +20,8 @@ const home=pose(ready).slice(0,3);
 
 // Centered least squares at the delivered sample times. Acceleration is
 // transferred from the table. Nominal camera age is one frame in either arm.
-function forecast(window) {
-  if(window.length<3) return null;
+function forecast(window, minimum=3) {
+  if(window.length<Math.max(2,minimum)) return null;
   const time=window.map(p=>p.t), T=time.map(t=>t-mean(time));
   const cols=arr(3,k=>window.map(p=>[0,p.y,p.z][k]));
   const slope=cols.map(v=>dot(v,T)/dot(T,T));
@@ -63,7 +63,7 @@ function request() {
   };
 }
 
-function policy(role,effect=null) {
+function policy(role,effect=null,fitWindow=forecast) {
   const recover=new Recover("proportional","original",-optics[0][3]);
   if(role==="fixed") recover.phase="fixed";
   const bank=role==="cold"?ridge().map(g=>scale(g,1/560)):donor.bank;
@@ -83,7 +83,7 @@ function policy(role,effect=null) {
       if(prior && (p.t-prior.t>.085 || p.vz-prior.vz>.65)) recent=[];
       recent.push(p);
       recent=recent.slice(-6);
-      fit=forecast(recent);
+      fit=fitWindow(recent);
     }
     const adjustment=effect?.observe(now,q,allowed?fit:null);
     started ||= allowed;
@@ -108,9 +108,9 @@ function policy(role,effect=null) {
 }
 
 // Physics wrapper. Neither simulated motion nor body settings enter policy().
-function episode(role,effect=null) {
+function episode(role,effect=null,fitWindow=forecast) {
   const motor=arm(read("cl696_desk_response/results.json").gain,"curve",false);
-  const play=policy(role,effect);
+  const play=policy(role,effect,fitWindow);
   let q=ready;
   return observation=>{
     const cmd=play(observation,encoder(q));
