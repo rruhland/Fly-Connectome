@@ -127,7 +127,7 @@ class Exposure(Snapshot):
 
 def evaluate(first,count,*,transfer=False,background=None,roles=None,trackers=None,profiles=None,
              clocks=None,wrist_blur=False,numeric=False,detectors=None,placement=None,
-             adjust=None,outcome=None,initial=None,waiting=None,faces=None):
+             adjust=None,outcome=None,initial=None,waiting=None,faces=None,history=None):
     cv2.setNumThreads(1)
     roles = roles or dict(relative="pan")
     trackers = trackers or {}
@@ -173,7 +173,7 @@ def evaluate(first,count,*,transfer=False,background=None,roles=None,trackers=No
             outcome(t,k,r)
 
     return panel(first,count,transfer=transfer,roles=roles,trim_only=True,profiles=profiles,initial=initial,
-                 camera_factories=cameras,stroke=configure,record=save,acquire=acquire)
+                 camera_factories=cameras,stroke=configure,record=save,acquire=acquire,history=history)
 
 
 def negatives(first,count,background=None,*,previous=LightTrack,candidate=Streak):

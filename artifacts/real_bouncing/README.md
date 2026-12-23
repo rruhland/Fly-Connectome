@@ -21,6 +21,12 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 40](desk40/README.md) isolates the contribution of previous
+drops. Ready and the frozen table inverse both achieved 49 repeat
+returns in 120 rendered trials. Clearing the last lift response
+reduced three-hit returns from 12 to 3. The saved physical inverse
+changed commands but no repeat outcomes on 272 simulated first drops.
+
 [Desk 39](desk39/README.md) checks sudden tracking jumps and uses
 color blur for earlier release on slow arms. False starts dropped
 from 354 to 46 on 400 simulated holds with a lower distractor.

@@ -61,7 +61,8 @@ def situation(seed,transfer,mode):
 
 
 def panel(first,count,*,transfer=False,mode="loaded",initial=None,roles=None,trim=False,
-          trim_only=False,camera_factories=None,stroke=None,profiles=None,record=None,acquire=None):
+          trim_only=False,camera_factories=None,stroke=None,profiles=None,record=None,acquire=None,
+          history=None):
     if roles is None:
         roles = TRIM_ONLY if trim_only else TRIM if trim else ROLES
     model = CL694()
@@ -75,6 +76,9 @@ def panel(first,count,*,transfer=False,mode="loaded",initial=None,roles=None,tri
         begin = first+i*count
         rows = []
         for seed in range(begin,begin+count):
+            if history is not None:
+                # Fork completed experience before any role sees this draw.
+                history(memory,weights)
             offset,counts = situation(seed,transfer,mode)
             plant = mount(body,offset,transfer)
             row = {}

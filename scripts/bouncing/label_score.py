@@ -139,7 +139,7 @@ class Comparison:
             r["feedback"] = exchanges(t.session.log,t.active)
 
 
-def run_cli(description,studies,comparison):
+def run_cli(description,studies,comparison,*,checkpoint_studies=()):
     cli = argparse.ArgumentParser(description=description)
     cli.add_argument("study",choices=studies)
     cli.add_argument("--first",type=int,required=True)
@@ -151,15 +151,29 @@ def run_cli(description,studies,comparison):
     cli.add_argument("--synthetic",action="store_true")
     cli.add_argument("--folder",type=Path,default=Path("runs/ready"))
     cli.add_argument("--out",type=Path,required=True)
+    if checkpoint_studies:
+        cli.add_argument("--checkpoint",type=Path,
+                         help="Read-only learner.npz required for "+", ".join(checkpoint_studies))
     a = cli.parse_args()
     if a.count<1 or (a.background and not a.fps):
         cli.error("Expected a positive count and --fps with a background")
     image = None
     if a.background:
         image = np.ascontiguousarray(np.load(a.background,allow_pickle=False)[0,:,:,::-1])
+    options = {}
+    if checkpoint_studies:
+        if (a.study in checkpoint_studies)!=(a.checkpoint is not None):
+            cli.error("Supply --checkpoint only for "+", ".join(checkpoint_studies))
+        if a.checkpoint is not None:
+            from .checkpoint import read
+            if a.out.exists() and a.checkpoint.exists() and a.out.samefile(a.checkpoint):
+                cli.error("Choose a separate results file")
+            options["stored"] = read(a.checkpoint,a.checkpoint.parent.name)
+            if options["stored"] is None:
+                cli.error("Missing motor checkpoint")
     result = experiment(a.first,a.count,None if a.synthetic else a.folder,study=a.study,
                         transfer=a.transfer,fps=a.fps,reverse=a.reverse,background=image,
-                        comparison=comparison(a.study))
+                        comparison=comparison(a.study,**options))
     a.out.parent.mkdir(parents=True,exist_ok=True)
     a.out.write_text(json.dumps(result,allow_nan=False)+"\n")
 
