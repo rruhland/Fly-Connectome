@@ -55,14 +55,17 @@ class Advance:
     def __call__(self,action,offset,stride,weight):
         proposed = self.project(action,offset,stride,weight)
         self.steps += 1
-        if self.steps==1 and weight==0. and np.any(action):
+        graded = self.mode=="graded"
+        if self.steps==1 and (weight==0. or graded and weight<1.) and np.any(action):
             self.before = offset[PITCH]+stride[PITCH]*proposed[PITCH]
             source = self.mode if self.mode in ("local","rotated","brake") else "carry"
             lift = allowance(self.window,source)
             if self.mode=="fixed":
                 lift[:] = np.deg2rad(.8)
-            if self.mode=="maximum":
+            if self.mode=="maximum" or graded:
                 lift[:] = np.minimum(np.deg2rad(1.75),.8*stride[PITCH])
+                if graded:
+                    lift *= 1.-weight
             if self.ticks is not None:
                 lift[:] = np.minimum(self.ticks*2*np.pi/4095,
                                      np.minimum(np.deg2rad(1.75),.8*stride[PITCH]))

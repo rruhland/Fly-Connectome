@@ -26,7 +26,11 @@ class Desk:
         current = [r for r in rows if r.get("scene")==scene]
         if current and current[-1].get("texture") is False:
             current = current[-4:]
-        return cls(arm,roll,blade_reference(current),fast,scene=scene)
+        try:
+            blade = blade_reference(current)
+        except ValueError as exc:
+            raise ValueError("Keep the whole paddle still in the table view.") from exc
+        return cls(arm,roll,blade,fast,scene=scene)
 
     def changed(self,data,*,waiting=False):
         if not data["table"]:
@@ -82,12 +86,15 @@ class DeskFrames:
                                          replay=replay,checks=checks)
 
     def use_edge(self, *, enabled=True, replay=None, checks=None, edges=None,
-                 grip=False, observations=None):
+                 grip=False, observations=None, reactive=False, gaps=None):
         from scripts.continual.bounce_edge import Edge
         if not self.latest_wrist or self.wrist_times:
             raise ValueError("Expected a fresh desk pause")
         options = dict(timing=self.wrist_times,enabled=enabled,replay=replay,checks=checks,edges=edges)
-        if grip:
+        if reactive:
+            from scripts.continual.bounce_measured import GuardedGap
+            self.carry = self.track = GuardedGap(self.track.blade,observations=observations,gaps=gaps,**options)
+        elif grip:
             from scripts.continual.bounce_grip import Grip
             self.carry = self.track = Grip(self.track.blade,observations=observations,**options)
         else:
@@ -95,6 +102,8 @@ class DeskFrames:
 
     def restore_context(self,record):
         grip = "grip1" in record
+        if "gap_grip" in record and (not grip or not isinstance(record["gap_grip"],list)):
+            raise ValueError("Invalid gap history")
         if grip and ("edge1" not in record or not isinstance(record["grip1"],list)):
             raise ValueError("Invalid grip history")
         if "edge1" in record:
@@ -104,7 +113,8 @@ class DeskFrames:
                     or (not record["edge_enabled"] and record["edge1"])):
                 raise ValueError("Invalid edge history")
             self.use_edge(replay=record["context"],checks=record["separation"],edges=record["edge1"],
-                          enabled=record["edge_enabled"],grip=grip,observations=record.get("grip1"))
+                          enabled=record["edge_enabled"],grip=grip,observations=record.get("grip1"),
+                          reactive="gap_grip" in record,gaps=record.get("gap_grip"))
             self.carry.expected_skips = record["ignored_jumps"]
         elif "separation" in record:
             if not isinstance(record.get("context"),list) or not isinstance(record["separation"],list):
@@ -126,6 +136,8 @@ class DeskFrames:
                 record["ignored_jumps"] = self.carry.skipped
                 if hasattr(self.carry,"observations"):
                     record["grip1"] = self.carry.observations
+                if hasattr(self.carry,"gaps"):
+                    record["gap_grip"] = self.carry.gaps
         if self.profile_comparison is not None:
             result = self.profile_comparison.finish(self.track.released)
             if result is not None:

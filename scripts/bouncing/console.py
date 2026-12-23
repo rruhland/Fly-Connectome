@@ -81,7 +81,8 @@ def motion_text(report):
                     f" ({lo:+d} to {hi:+d})")
     mark = report.get("start_mark")
     if mark is not None:
-        cue = {"edge":"Blur cue","separated":"Separation","table":"Table cue","paired":"Paired cue"}
+        cue = {"edge":"Blur cue","separated":"Separation","table":"Table cue","paired":"Paired cue",
+               "gap":"Wrist descent during table gap"}
         label = cue.get(mark.get("cue"),"Trigger frame")
         details += f"\n{label}   ·   Ball height ≈ {mark['height_mm']} mm   ·   Host age {mark['age_ms']} ms"
     if report.get("peak_axes_mm_s") is not None:
@@ -98,12 +99,18 @@ def motion_text(report):
 
 class Operator:
     """Exactly one motor thread, with no queued starts or reconnect attempts."""
-    def __init__(self,root=Path("runs/ready"),*,strong_wrist=False,fast_stroke=False,
-                 output_300=False,drive_opening=False):
+    def __init__(self,root=Path("runs/ready"),*,strong_wrist=False,stroke_speed=35,
+                 arm_output=150,drive_opening=False,edge_grip=False,predictive=False,direct=False,
+                 continuous=False,reactive=False):
+        self.reactive = reactive
+        self.continuous = continuous
+        self.direct = direct
+        self.predictive = predictive
+        self.edge_grip = edge_grip
         self.drive_opening = drive_opening
-        self.output_300 = output_300
+        self.arm_output = arm_output
         self.strong_wrist = strong_wrist
-        self.fast_stroke = fast_stroke
+        self.stroke_speed = stroke_speed
         self.root = root
         self.jobs,self.events = Queue(),Queue()
         self.stop,self.reset,self.closing = Event(),Event(),Event()
@@ -137,9 +144,26 @@ class Operator:
             self.history(path)
             if trial.desk:
                 title,details = motion_text(trial.motion)
-                if trial.opening_profile=="drive2":
+                if trial.opening_profile in ("drive2","drive3","measured1"):
                     opening = "Lift amplified" if trial.opening_used else "Standard lift"
                     title = f"{opening}    ·    {title}"
+                if trial.reactive:
+                    detail = (f"Measured   ·   Wrist reads {len(trial.relay.used)}"
+                              f"   ·   Gap holds {len(trial.reacquire.holds)}"
+                              f"   ·   Reacquired {len(trial.reacquire.resumed)}")
+                    if trial.rise_drive is not None and trial.rise_drive.events:
+                        _,height,gain = trial.rise_drive.events[-1]
+                        detail = (f"Visible rise ≈ {height:.0f} mm   ·   Return gain {gain:.2f}×"
+                                  f"   ·   Gap holds {len(trial.reacquire.holds)}")
+                    self.events.put(("forecast",detail,None))
+                elif trial.intercept is not None:
+                    forecast = trial.intercept.report()["arrival_ms"]
+                    eta = "unknown" if forecast is None else f"{forecast:+d} ms"
+                    detail = (f"Arrival estimate {eta}   ·   Gap holds {len(trial.reacquire.holds)}"
+                              f"   ·   Reacquired {len(trial.reacquire.resumed)}")
+                    if trial.return_cue is not None:
+                        detail += f"   ·   Return lifts {len(trial.return_cue.used)}"
+                    self.events.put(("forecast",detail,None))
                 self.events.put(("result",title,None))
                 self.events.put(("prediction",details,None))
                 return path
@@ -176,7 +200,7 @@ class Operator:
 
     def prepare_drive(self):
         """Apply the attended output profile at the existing target before timed writes."""
-        if not self.output_300 or self.stop.is_set():
+        if self.arm_output<=150 or self.stop.is_set():
             return
         follower = self.follower
         # LeLab also enforces each servo's original limit. The stream can
@@ -218,7 +242,7 @@ class Operator:
             self.prepare_drive()
             self.notify("Lift test","One small lift and return. Esc requests hold.")
             controller = Ready(self.model,self.follower,self.cart,self.settings,None,self.feed,
-                               self.stop,self.reset,self.notify,fast_stroke=self.fast_stroke)
+                               self.stop,self.reset,self.notify,stroke_speed=self.stroke_speed)
             result = test_lift(controller,arm,root=self.root/"lifts")
             title,details = motion_text(result["motion"])
             self.events.put(("result",title,None))
@@ -254,7 +278,9 @@ class Operator:
         controller = Ready(self.model,self.follower,self.cart,self.settings,rig,self.feed,
                            self.stop,self.reset,self.notify,root=self.root,recorder=self.record,
                            role=role,committed=self.committed,strong_wrist=self.strong_wrist,
-                           fast_stroke=self.fast_stroke,drive_opening=self.drive_opening)
+                           stroke_speed=self.stroke_speed,drive_opening=self.drive_opening,
+                           predictive=self.predictive,continuous=self.continuous and isinstance(rig,Desk),
+                           reactive=self.reactive and isinstance(rig,Desk))
         with controller.checkpoints(q) as store:
             self.impact = store.path.with_name("impact.json")
             self.history()
@@ -282,15 +308,16 @@ class Operator:
     def worker(self):
         try:
             self.port,self.cal,self.cart,settings = profile()
-            self.settings = drive_settings(settings,self.output_300)
+            self.settings = drive_settings(settings,self.arm_output)
             self.settings.validate()
             self.fit = self.root/"survey.json"
-            with Views(orange=True,fast=True,desk=True) as feed:
+            with Views(orange=True,fast=True,desk=True,edge_grip=self.edge_grip,direct=self.direct) as feed:
                 self.feed = feed
                 self.model = CL694()
                 self.notify("Checking light","Selecting the camera exposure")
                 feed.settle()
-                self.notify("Standby",f"{self.port}   ·   Support the paddle level with the red face visible. "
+                face = "black" if self.edge_grip else "red"
+                self.notify("Standby",f"{self.port}   ·   Support the paddle level with the {face} face visible. "
                             "Press Ready. No camera setup needed.")
                 self.idle()
                 while not self.closing.is_set():
@@ -319,9 +346,9 @@ class Operator:
             self.disconnect()
 
 
-def drive_settings(settings,output_300):
-    if output_300:
-        return replace(settings,speed_degrees=35,output_limit=300,
+def drive_settings(settings,arm_output):
+    if arm_output>150:
+        return replace(settings,speed_degrees=35,output_limit=arm_output,
                        gripper_output_limit=min(150,settings.output_for("gripper")))
     return replace(settings,speed_degrees=35)
 
@@ -345,9 +372,17 @@ class Window:
         mode = "STRONG WRIST  ·  1.75° MAX" if owner.strong_wrist else "LOCAL"
         if owner.drive_opening:
             mode = "TWO-VIEW LIFT  ·  3° MAX"
-        mode += "  ·  70°/s" if owner.fast_stroke else "  ·  35°/s"
-        mode += "  ·  OUTPUT 300" if owner.output_300 else "  ·  OUTPUT 150"
+        if owner.predictive:
+            mode = "PREDICTIVE 2  ·  3° MAX" if owner.drive_opening else "PREDICTIVE"
+        if owner.continuous:
+            mode = "PREDICTIVE 3  ·  3° MAX"
+        if owner.reactive:
+            mode = "REACTIVE 3  ·  3° MAX"
+        mode += f"  ·  {owner.stroke_speed}°/s"
+        mode += f"  ·  OUTPUT {owner.arm_output}"
         line(label(f"CL694   /   {mode}  •  ONLINE LEARNING",10,MUTED),0)
+        if owner.predictive or owner.reactive:
+            self.forecast = line(label("Camera feedback appears after a drop",10,MUTED),14)
         self.title = line(label("Loading table memory…",23,MINT),1)
         self.detail = line(label("Camera preview only",11,INK,height=2,wraplength=640,width=65),2)
         self.images,self.captions = [],[]
@@ -445,6 +480,8 @@ class Window:
                 self.result.configure(text=a)
             elif event=="history":
                 self.history.configure(text=a)
+            elif event=="forecast":
+                self.forecast.configure(text=a)
             elif event=="prediction":
                 self.prediction.configure(text=a)
             elif event=="memory":
@@ -489,15 +526,32 @@ def main():
                         help="Try the earlier wrist lift on eligible unsurveyed Ready drops")
     parser.add_argument("--drive-opening",action="store_true",
                         help="Strong wrist plus up to 3 degrees on a two-camera opening lift")
-    parser.add_argument("--fast-stroke",action="store_true",
+    speeds = parser.add_mutually_exclusive_group()
+    speeds.add_argument("--stroke-speed",type=int,choices=(35,70,100),default=35)
+    speeds.add_argument("--fast-stroke",dest="stroke_speed",action="store_const",const=70,
                         help="Request 70 degrees/s for Lift test and drops, 35 for Ready returns")
-    parser.add_argument("--output-300",action="store_true",
+    outputs = parser.add_mutually_exclusive_group()
+    outputs.add_argument("--arm-output",type=int,choices=(150,300,400),default=150)
+    outputs.add_argument("--output-300",dest="arm_output",action="store_const",const=300,
                         help="Request 300 raw arm output at Lift test or Ready until release, gripper 150")
+    parser.add_argument("--edge-grip",action="store_true",help="Black face up and wrist view rotated left")
+    parser.add_argument("--direct-cameras",action="store_true",help="Read both cameras locally without the JPEG monitor")
+    parser.add_argument("--predictive",action="store_true",help="Bridge brief gaps and refine approach timing in desk mode")
+    parser.add_argument("--continuous",action="store_true",help="Use direct cameras and the predictive follow-up controller")
+    parser.add_argument("--reactive",action="store_true",help="Drive desk feedback from camera observations only")
     args = parser.parse_args()
+    if args.reactive:
+        if args.continuous or args.predictive:
+            parser.error("Choose reactive or predictive control")
+        args.continuous = args.direct_cameras = args.drive_opening = True
+    elif args.continuous:
+        args.predictive = args.direct_cameras = args.drive_opening = True
     cv2.setNumThreads(1)
     root = tk.Tk()
-    Window(root,Operator(strong_wrist=args.strong_wrist,fast_stroke=args.fast_stroke,
-                         output_300=args.output_300,drive_opening=args.drive_opening))
+    Window(root,Operator(strong_wrist=args.strong_wrist,stroke_speed=args.stroke_speed,
+                         arm_output=args.arm_output,drive_opening=args.drive_opening,
+                         edge_grip=args.edge_grip,predictive=args.predictive,direct=args.direct_cameras,
+                         continuous=args.continuous,reactive=args.reactive))
     root.mainloop()
 
 

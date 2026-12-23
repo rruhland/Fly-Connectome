@@ -1,5 +1,6 @@
 """Bound Ready's idle window and preserve the last untriggered optical lock."""
 import json
+import time
 
 from .checkpoint import atomic
 
@@ -30,10 +31,17 @@ def save_wait(trial,locks,reason,root):
             for s,m,w in zip(trial.samples,trial.marks,trial.frames.wrist_times)]
     data = dict(profile="wait1",reason=reason,blade=trial.frames.track.blade.tolist(),
                 locks=locks,rows=rows)
+    if getattr(trial.session,"interval_fault",None) is not None:
+        data["interval_fault"] = trial.session.interval_fault
     trial.frames.save_context(data)
     try:
+        encoded = json.dumps(data,allow_nan=False).encode()
         with atomic(root/"waiting"/"latest.json") as handle:
-            handle.write(json.dumps(data,allow_nan=False).encode())
+            handle.write(encoded)
+        if any(not locked for _,locked in locks):
+            # Keep separate numeric traces of missed drops across Ready windows.
+            with atomic(root/"waiting"/"locks"/f"{time.time_ns()}.json") as handle:
+                handle.write(encoded)
     except (OSError,ValueError,TypeError):
         # Missing diagnostics must not interrupt a return or a fresh wait.
         pass

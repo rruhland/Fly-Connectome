@@ -75,8 +75,13 @@ class Encounter:
 
     def read(self, stamp):
         position = self.clock.read(stamp,True)
+        self.accept(position)
+
+    def accept(self,position,*,velocity=None):
         self.packet = None
-        if position is not None and self.previous is not None:
+        if velocity is not None:
+            self.packet = np.r_[position,velocity,0.]
+        elif position is not None and self.previous is not None:
             self.packet = np.r_[position,30*(position-self.previous),0.]
         self.previous = position
         self.reads += 1

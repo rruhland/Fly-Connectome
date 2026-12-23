@@ -120,6 +120,8 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
     stats = dict(demo=demo, role=trial.drop.role, end=reason, cycles=len(log),
                  detected_release=trial.active is not None, clips=trial.clips,
                  updates=trial.drop.player.model.n, captures=len(trial.samples))
+    if getattr(session,"interval_fault",None) is not None:
+        stats["interval_fault"] = session.interval_fault
     if trial.depth is not None:
         stats["range_changes"] = trial.depth.changes
     if trial.pan is not None:
@@ -155,15 +157,21 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
     if trial.pitch_projection is not None:
         from scripts.continual.bounce_ascent import Recent
         from scripts.continual.bounce_leverage import Allocation
+        from scripts.continual.bounce_measured import FeedbackPitch
         from scripts.continual.bounce_rebound import Rebound
         from scripts.continual.bounce_reuse import Reuse
         from scripts.continual.bounce_unwind import Early
         split = trial.pitch_projection
-        if (type(split) not in (Allocation,Early,Rebound,Reuse,Recent)
+        if (type(split) not in (Allocation,Early,Rebound,Reuse,Recent,FeedbackPitch)
                 or (split.mode,split.phase)!=("weak","after")):
             raise ValueError("Cannot save an experimental pitch allocation")
         record["pitch_allocation"] = "leverage1"
         stats["pitch_shares"] = split.mean()
+        if isinstance(split,FeedbackPitch):
+            record["pitch_allocation"] = "feedback1"
+            completed = {round(1000*(r["sampled"]-trial.active)) for r in log
+                         if trial.active is not None and r["sampled"]>=trial.active}
+            stats["recovery_ms"] = [t for t in split.recoveries if t in completed]
         if isinstance(split,Early):
             if (split.gain,split.delay,split.duration,split.fixed)!=(.85,0.,.10,True):
                 raise ValueError("Cannot save experimental pitch timing")
@@ -185,8 +193,17 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
                         stats["ascent_ms"] = [ms for ms in split.supplemental() if ms in completed]
     if trial.opening is not None:
         record["strong_wrist"] = trial.opening_profile
-        if trial.opening_profile=="drive2":
+        if trial.damping is not None:
+            record["damping"] = "feedback1"
+        if trial.rise_drive is not None:
+            record["clearance"] = "rise1"
+            acknowledged = {r["sampled"] for r in log}
+            recorded = {s["stamp"] for s in trial.samples if s["sampled"] in acknowledged}
+            stats["rise_feedback"] = [x for x in trial.rise_drive.events if x[0] in recorded]
+        if trial.opening_profile in ("drive2","drive3","measured1"):
             stats["opening_scaled"] = trial.opening_used
+        if trial.opening_profile=="drive3":
+            stats["return_cues_ms"] = [row for row in trial.return_cue.used if row[0] in completed]
         extra = trial.opening.extra
         stats["opening_wrist_extra_deg"] = float(np.degrees(extra[2])) if extra is not None else 0.
     if getattr(trial,"guide_change",None) is not None:
@@ -215,6 +232,18 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
             sampled = {row["sampled"] for row in log}
             uses = [[t,w] for t,w,*_ in trial.relay.used if t in sampled]
             record["wrist_relay"] = dict(profile="relay1",uses=uses)
+            if trial.intercept is not None or trial.reactive:
+                bridges = [[t,s,k] for t,s,k in trial.relay.bridged if t in sampled]
+                profile = "react1" if trial.reactive else "bridge2" if trial.continuous else "bridge1"
+                record["wrist_relay"].update(profile=profile,bridges=bridges)
+                record["wrist_relay"].update(holds=[t for t in trial.reacquire.holds if t in sampled],
+                    resumed=[t for t in trial.reacquire.resumed if t in sampled])
+                if trial.intercept is not None:
+                    stats["interception"] = trial.intercept.report()
+                if trial.continuous:
+                    times = {round(1000*(t-trial.active)) for t in sampled if trial.active is not None}
+                    stats["flow_ms"] = [t for t in trial.flow.used if t in times]
+                    stats["retained_profiles"] = sum(row.get("retained",False) for row in log)
             stats["wrist_fallback_reads"] = len(uses)
             stats["wrist_scale_pairs"] = trial.relay.pairs
     if trial.pitch_weight is not None:
@@ -308,8 +337,8 @@ class Replay(Attempt):
             raise ValueError("Expected recorded joint exchanges")
         if "pitch" in data and data["version"]!=3:
             raise ValueError("Pitch response requires desk observations")
-        profiles = ("leverage1","unload1","rebound1","reuse1","ascent1")
-        ascent = data.get("pitch_allocation")=="ascent1"
+        profiles = ("leverage1","unload1","rebound1","reuse1","ascent1","feedback1")
+        ascent = data.get("pitch_allocation") in ("ascent1","feedback1")
         if ascent and "onset" not in data:
             raise ValueError("Ascent requires dated wrist observations")
         if "pitch_allocation" in data and (data["pitch_allocation"] not in profiles or
@@ -351,7 +380,7 @@ class Replay(Attempt):
         self.verified_marks = 0
         self.fixed_onset = None
         if "wrist_relay" in data and (not isinstance(data["wrist_relay"],dict)
-                                      or data["wrist_relay"].get("profile")!="relay1"
+                                      or data["wrist_relay"].get("profile") not in ("relay1","bridge1","bridge2","react1")
                                       or not isinstance(data.get("onset"),dict)
                                       or data["onset"].get("profile")!="pause2"):
             raise ValueError("Invalid wrist relay")
@@ -373,7 +402,13 @@ class Replay(Attempt):
                 # last recorded exchange, including any extended quiet hold.
                 self.managed_wait = True
                 if "wrist_relay" in data:
-                    self.use_relay()
+                    profile = data["wrist_relay"]["profile"]
+                    if ((profile=="react1")!=("gap_grip" in onset) or
+                            ("pitch_allocation" in data and
+                            (profile=="react1")!=(data["pitch_allocation"]=="feedback1"))):
+                        raise ValueError("Release and flight profiles disagree")
+                    self.use_relay(predictive=profile in ("bridge1","bridge2"),
+                                   continuous=profile in ("bridge2","react1"),reactive=profile=="react1")
                 elif onset["profile"]=="pause2":
                     self.drop.clock = ExposureClock()
                 for sample,marks,timing in zip(data["samples"],data["marks"],onset["wrist"],strict=True):
@@ -418,7 +453,7 @@ class Replay(Attempt):
                 self.compare_lift()
             if "response_window" in data:
                 self.use_window(penalty)
-            if data.get("pitch_allocation") in ("unload1","rebound1","reuse1","ascent1"):
+            if data.get("pitch_allocation") in ("unload1","rebound1","reuse1","ascent1","feedback1"):
                 self.use_unload(rebound=data["pitch_allocation"]!="unload1",
                                 reuse=data["pitch_allocation"] in ("reuse1","ascent1"),
                                 ascent=data["pitch_allocation"]=="ascent1")
@@ -427,6 +462,14 @@ class Replay(Attempt):
             elif "pitch_allocation" in data:
                 from scripts.continual.bounce_leverage import Allocation
                 self.pitch_projection = Allocation(self.window,self.follow)
+            if "damping" in data:
+                if data["damping"]!="feedback1":
+                    raise ValueError("Invalid pitch damping")
+                self.use_damping()
+            if "clearance" in data:
+                if data["clearance"]!="rise1":
+                    raise ValueError("Invalid clearance profile")
+                self.use_rise_drive()
             for row,marks in zip(data["samples"],data["marks"],strict=True):
                 row["marks"] = marks
         elif data["version"]==2:
@@ -475,6 +518,8 @@ def replay(model,path,*,audit=None):
 
 def replay_record(model,data,*,audit=None):
     """Verify one decoded log. Replay associates marks with its sample rows."""
+    from scripts.continual.bounce_pipeline import idle_interval,validate_retained
+    validate_retained(data["exchanges"])
     trial = Replay(model,data)
     previous = None
     for i,r in enumerate(data["exchanges"]):
@@ -484,7 +529,12 @@ def replay_record(model,data,*,audit=None):
                 raise ValueError(f"Invalid {key} at exchange {i}")
         if not r["start"]<=t<=r["before_write"]<=r["ack"]:
             raise ValueError("Invalid exchange timing")
-        if previous and (previous["late"] or not .016<=t-previous["sampled"]<=.055 or
+        wait = r.get("idle_gap",False)
+        if "idle_gap" in r and (wait is not True or not trial.reactive or trial.active is not None
+                                or not idle_interval(previous,r["ref"],t)
+                                or .016<=t-previous["sampled"]<=.055):
+            raise ValueError("Invalid idle gap")
+        if previous and (previous["late"] or (not wait and not .016<=t-previous["sampled"]<=.055) or
                          not np.allclose(previous["issued"],r["ref"],atol=1.e-8,rtol=0)):
             raise ValueError("Discontinuous command history")
         trial.session.last = t
@@ -501,8 +551,14 @@ def replay_record(model,data,*,audit=None):
             raise ValueError(f"Unexpected target rounding at exchange {i}")
         trial.acknowledge(issued)
         previous = r
-    if data.get("strong_wrist")=="drive2" and data["summary"].get("opening_scaled") is not trial.opening_used:
+    if data.get("strong_wrist") in ("drive2","drive3","measured1") and data["summary"].get("opening_scaled") is not trial.opening_used:
         raise ValueError("Opening lift mismatch")
+    if data.get("clearance")=="rise1" and data["summary"].get("rise_feedback")!=trial.rise_drive.events:
+        raise ValueError("Rise feedback mismatch")
+    if data.get("pitch_allocation")=="feedback1" and data["summary"].get("recovery_ms")!=trial.pitch_projection.recoveries:
+        raise ValueError("Measured recovery mismatch")
+    if data.get("strong_wrist")=="drive3" and data["summary"].get("return_cues_ms")!=trial.return_cue.used:
+        raise ValueError("Return cue mismatch")
     if (data.get("pitch_allocation") in ("rebound1","reuse1","ascent1") and
             trial.pitch_projection.when!=data["summary"].get("rebound_ms")):
         raise ValueError("Rebound recovery timing mismatch")
@@ -517,6 +573,15 @@ def replay_record(model,data,*,audit=None):
         if (trial.contrast is None or
                 trial.contrast.lift_report(data["exchanges"],trial.active)!=motion["lift_proposals"]):
             raise ValueError("Lift proposal summary mismatch")
+    if data.get("wrist_relay",{}).get("profile") in ("bridge1","bridge2","react1"):
+        if trial.continuous and (trial.flow.used!=data["summary"].get("flow_ms") or
+                data["summary"].get("retained_profiles")!=sum(r.get("retained",False) for r in data["exchanges"])):
+            raise ValueError("Continuous response mismatch")
+        if data["wrist_relay"].get("bridges")!=[list(row) for row in trial.relay.bridged]:
+            raise ValueError("Flight bridge timing mismatch")
+        if (data["wrist_relay"].get("holds")!=trial.reacquire.holds or
+                data["wrist_relay"].get("resumed")!=trial.reacquire.resumed):
+            raise ValueError("Reacquisition timing mismatch")
     if "wrist_relay" in data and data["wrist_relay"].get("uses")!=[
             [t,w] for t,w,*_ in trial.relay.used]:
         raise ValueError("Wrist fallback timing mismatch")

@@ -2,6 +2,29 @@
 
 ## Current experiment
 
+Open **[Bounce-Reactive.cmd](Bounce-Reactive.cmd)** for the current black-face grip.
+The window should show **REACTIVE 3**, 100°/s and output 400. The cameras run
+directly in the app, so close any other camera preview first. Keep both options
+unchecked. This is an attended drop experiment. It starts in Standby.
+
+1. Support the black paddle face level in the chosen return pose, fully visible
+   in the table view. Keep the base secured and the path clear.
+2. Press **Ready** to hold the pose and load the local motor memory. Remove
+   the support, clear the paddle path, then hold the ball over the blue cross
+   in both views. Release from still when the ring is green and says **Drop now**.
+3. Allow it to return. **Hold** or **Esc** requests hold. Support the arm
+   before **Release** switches off torque.
+
+No manual survey is required in this mode. The wrist view rotates left for
+this grip. Direct joint control still uses CL694's learned timing. The adapter
+uses measured sightings, pauses on lost tracking, and damps accumulated
+lift using the encoders. A visible rise and descent adjust the next lift
+proposal toward a 16 cm rise. It cannot yet steer from measured lateral ball
+position in this mode. See [Desk 59](artifacts/real_bouncing/desk59/README.md)
+for hardware results, comparison modes, replay and joint charts.
+
+## Previous red-face experiments
+
 **[Bounce-Drive.cmd](Bounce-Drive.cmd)** opens the attended 70°/s,
 300 output profile with a larger two-camera opening. Press **Ready**
 with the paddle level and both options unchecked. The desktop starts

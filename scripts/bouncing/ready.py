@@ -11,6 +11,7 @@ from scripts.continual.bounce_equilibrium import Equilibrium
 from scripts.continual.bounce_guide import guide, suggested_height
 from scripts.continual.bounce_color_guide import ColorGuide, low_hold
 from scripts.continual.bounce_arrival import arrival
+from scripts.continual.bounce_intercept_live import intercept_interval
 from .attempt import Attempt, EndTrial
 from .checkpoint import Checkpoints, identity
 from .profile_comparison import ProfileComparison
@@ -46,13 +47,19 @@ class Ready:
     """One Ready press. Returning, waiting and playing all share the same owner."""
     def __init__(self,model,follower,cart,settings,rig,feed,stop,reset,notify,*,
                  root=Path("runs/ready"),clock=time.perf_counter,recorder=save,role="pan",
-                 committed=None,strong_wrist=False,fast_stroke=False,drive_opening=False):
+                 committed=None,strong_wrist=False,stroke_speed=None,drive_opening=False,
+                 predictive=False,continuous=False,reactive=False):
         if role not in ("pan","sweep"):
             raise ValueError("Unknown Ready tracker")
         self.role,self.committed = role,committed
         self.strong_wrist = strong_wrist or drive_opening
         self.drive_opening = drive_opening
-        self.fast_stroke = fast_stroke
+        self.predictive = predictive
+        self.continuous = continuous
+        self.reactive = reactive
+        if continuous and not (predictive!=reactive and drive_opening and role=="pan"):
+            raise ValueError("Continuous mode needs one desk tracker with drive opening")
+        self.stroke_speed = stroke_speed
         self.model,self.follower,self.cart,self.settings = model,follower,cart,settings
         self.rig,self.feed,self.stop,self.reset,self.notify = rig,feed,stop,reset,notify
         self.root,self.clock,self.recorder = root,clock,recorder
@@ -62,8 +69,8 @@ class Ready:
 
     def session(self,*,returning=False):
         settings = self.settings
-        if self.fast_stroke and not returning:
-            settings = replace(settings,speed_degrees=70)
+        if self.stroke_speed is not None and not returning:
+            settings = replace(settings,speed_degrees=self.stroke_speed)
             settings.validate()
         return Session(self.follower,self.cart,settings,clock=self.clock)
 
@@ -93,7 +100,11 @@ class Ready:
                 # The last read duration estimates the next one, so the
                 # sample-to-sample interval is also the start interval.
                 if not row["wrote"] and row["sampled"]-row["start"]<=.014:
-                    period = arrival(row["sampled"],trial.frames.processing)
+                    if self.predictive:
+                        period = intercept_interval(row["sampled"],trial.frames.processing,
+                                                    trial.frames.wrist_times)
+                    else:
+                        period = arrival(row["sampled"],trial.frames.processing)
                     if period is not None:
                         due = start+period
                         row["idle_interval_ms"] = round(period*1000,3)
@@ -135,7 +146,7 @@ class Ready:
                 try:
                     rig = Desk.acquire(rig.arm,self.home,data,rig.key[1])
                 except ValueError:
-                    self.notify("Finding paddle","Keep the red face in view. Waiting in hold.")
+                    self.notify("Finding paddle","Keep the whole paddle face in view. Waiting in hold.")
                     continue
                 break
             else:
@@ -146,7 +157,9 @@ class Ready:
         note = ""
         if trial.desk and self.role=="pan":
             trial.frames.use_pause()
-            trial.frames.use_edge(enabled=self.pitch_weight==0.,grip=True)
+            trial.frames.use_edge(enabled=self.pitch_weight==0.,grip=True,reactive=self.reactive)
+            session.retain_profiles = self.continuous
+            session.flexible_wait = self.reactive
             if not comparison:
                 # Keep only pre-hold outline measurements for post-hold replay.
                 references = []
@@ -158,7 +171,12 @@ class Ready:
                 trial.frames.profile_comparison = ProfileComparison(
                     trial.frames.track.blade,trial.frames.track.enabled,references=references,
                     grip=True)
-            trial.use_relay()
+            if self.reactive:
+                trial.use_relay(reactive=True,continuous=True)
+            elif self.predictive:
+                trial.use_relay(predictive=True,continuous=self.continuous)
+            else:
+                trial.use_relay()
             trial.start_stroke()
             trial.pitch_weight = self.pitch_weight
             trial.follow_rise()
@@ -169,7 +187,13 @@ class Ready:
                 trial.use_window(None if comparison else self.response_prior)
                 trial.use_unload(rebound=True,reuse=True,ascent=True)
                 if self.strong_wrist:
-                    trial.use_strong_wrist(profile="drive2" if self.drive_opening else "maximum1")
+                    drive = "drive3" if self.predictive else "drive2"
+                    if self.reactive:
+                        drive = "measured1"
+                    trial.use_strong_wrist(profile=drive if self.drive_opening else "maximum1")
+                    if self.reactive:
+                        trial.use_damping()
+                        trial.use_rise_drive()
                 note = lift_note(trial.home,trial.limits)
         learner = trial.drop.learner
         refresh = trial.desk and trial.frames.latest_wrist

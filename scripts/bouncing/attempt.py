@@ -5,6 +5,7 @@ from scripts.continual.bounce_range import Range
 from scripts.continual.bounce_pan import Pan
 from scripts.continual.bounce_sweep import Sweep
 from scripts.continual.bounce_feedback import Feedback
+from scripts.continual.bounce_anchor import WarmFlight
 from scripts.continual.bounce_opening import descending, drive
 from scripts.continual.bounce_release import Descent
 from .encounter import Encounter, RANGE_ROLES, PAN_ROLES, FEEDBACK_ROLES, LAST_ROLES
@@ -52,6 +53,7 @@ class Attempt:
         self.opening = None
         self.opening_profile = None
         self.opening_used = False
+        self.return_cue = None
         self.contrast = None
         self.stroke_origin = False
         self.start_advance = None
@@ -71,6 +73,13 @@ class Attempt:
         self.local_descent = None
         self.drop_cue = None
         self.relay = None
+        self.intercept = None
+        self.continuous = False
+        self.reactive = False
+        self.damping = None
+        self.rise_drive = None
+        self.flow = None
+        self.reacquire = None
         self.last_pair = None
         self.held = []
 
@@ -88,13 +97,30 @@ class Attempt:
         if np.all(self.drop.player.arm.tangent(self.home)[2,1:4]<0.):
             self.lift_range = FixedRange()
 
-    def use_relay(self):
+    def use_relay(self,*,predictive=False,continuous=False,reactive=False):
         """Keep wrist-only estimates out of the optical measurement stream."""
         from scripts.continual.bounce_relay import Relay
         if (not self.desk or not self.frames.latest_wrist or self.drop.reads
                 or self.drop.role!="pan" or self.relay is not None):
             raise ValueError("Expected a fresh desk PAN attempt with paired marks")
-        self.relay = self.drop.clock = Relay()
+        if predictive or reactive:
+            self.reactive = reactive
+            self.continuous = continuous
+            if continuous:
+                from scripts.continual.bounce_flow import Flow
+                self.flow = Flow()
+            from scripts.continual.bounce_flight_bridge import FlightBridge
+            from scripts.continual.bounce_intercept_live import Intercept
+            from scripts.continual.bounce_reacquire import Reacquire
+            if reactive:
+                from scripts.continual.bounce_measured import Measured
+                self.relay = self.drop.clock = Measured()
+            else:
+                self.relay = self.drop.clock = FlightBridge()
+                self.intercept = Intercept()
+            self.reacquire = Reacquire(wrist_times=self.frames.wrist_times if continuous else None)
+        else:
+            self.relay = self.drop.clock = Relay()
 
     def compare_lift(self):
         """Read both inverse proposals before applying the usual desk limits."""
@@ -126,7 +152,7 @@ class Attempt:
             recheck = not refresh_camera(self.pitch_weight)
         if recheck:
             self.drop.learner.recheck()
-        self.follow = Follow(self.drop.player,self.samples,4.)
+        self.follow = Follow(self.drop.player,self.samples,0. if self.reactive else 4.)
 
     def reset(self):
         # Session calls reset for a timing gap as well as on exceptions.
@@ -158,7 +184,10 @@ class Attempt:
         args = self.window,self.follow,self.center,lambda:self.session.last
         if reuse and not rebound:
             raise ValueError("Opening lift reuse requires rebound timing")
-        if ascent:
+        if self.reactive:
+            from scripts.continual.bounce_measured import FeedbackPitch
+            self.pitch_projection = FeedbackPitch(*args,self.marks)
+        elif ascent:
             from scripts.continual.bounce_ascent import Recent
             if not reuse or not self.frames.latest_wrist:
                 raise ValueError("Ascent requires lift reuse and dated desk marks")
@@ -173,12 +202,34 @@ class Attempt:
         """Select a replayable first-step profile for a new desk attempt."""
         from scripts.continual.bounce_advance import Advance
         from scripts.continual.bounce_ascent import Recent
-        if type(self.pitch_projection) is not Recent or self.drop.reads or self.opening is not None:
+        from scripts.continual.bounce_measured import FeedbackPitch
+        if (type(self.pitch_projection) is not (FeedbackPitch if self.reactive else Recent)
+                or self.drop.reads or self.opening is not None):
             raise ValueError("Strong wrist requires a new ascent controller")
-        if profile not in ("maximum1","drive1","drive2"):
+        if (profile not in ("maximum1","drive1","drive2","drive3","measured1")
+                or (profile=="measured1")!=self.reactive):
             raise ValueError("Invalid strong wrist profile")
-        self.opening = Advance(self.pitch_projection,self.window,mode="maximum")
+        if profile=="drive3":
+            from scripts.continual.bounce_return_cue import ReturnCue
+            if self.intercept is None:
+                raise ValueError("Expected predictive tracking for timed returns")
+            self.return_cue = ReturnCue()
+        mode = "graded" if profile in ("drive3","measured1") else "maximum"
+        self.opening = Advance(self.pitch_projection,self.window,mode=mode)
         self.opening_profile = profile
+
+    def use_damping(self):
+        from scripts.continual.bounce_damping import Damping
+        if (self.opening_profile!="measured1" or self.window is None
+                or self.damping is not None or self.drop.reads):
+            raise ValueError("Damping needs a fresh measured stroke")
+        self.damping = Damping()
+
+    def use_rise_drive(self):
+        from scripts.continual.bounce_rise_drive import RiseDrive
+        if self.damping is None or self.rise_drive is not None or self.drop.reads:
+            raise ValueError("Height feedback requires a fresh damped stroke")
+        self.rise_drive = RiseDrive(self.drop.goal.target)
 
     def reconstruct(self,t,blade,pair):
         if self.desk:
@@ -253,6 +304,9 @@ class Attempt:
                     self.active = sampled
                 if self.relay is not None and self.active is not None:
                     blade,_,wrist = self.marks[-1]
+                    if self.rise_drive is not None:
+                        track = self.frames.track
+                        self.rise_drive.observe(t,self.marks[-1],track.radius,track.blade[2])
                     timing = self.frames.wrist_times[-1]
                     self.relay.observe(self.frames.track,self.center,t,point,blade,wrist,
                                        None if timing is None else timing[0])
@@ -340,7 +394,8 @@ class Attempt:
     def choose(self,q,reference):
         if self.active is not None and self.window is not None:
             self.window.observe(q,reference)
-            self.follow.ticks = self.window.lead()
+            if not self.reactive:
+                self.follow.ticks = self.window.lead()
         if self.feedback is not None:
             q = self.feedback.last.copy()
         if self.equilibrium is not None:
@@ -373,14 +428,33 @@ class Attempt:
             self.drop.previous = position
             return np.zeros(5)
         if self.held:
-            from scripts.continual.bounce_anchor import WarmFlight
             player = self.drop.player
             player.flight = WarmFlight(player.flight,self.held)
             self.held = []
-        self.drop.read(self.readout)
+        if self.reacquire is None:
+            self.drop.read(self.readout)
+        else:
+            # The physical feedback loop remains live. Pause optical policy
+            # ticks during loss, never tell the policy it saw a stationary ball.
+            position = self.relay.read(self.readout,True) if self.reacquire.since is None else None
+            if position is None:
+                restored = self.reacquire.regain(self.readout,self.samples,self.marks,
+                                                 self.center,self.frames.track.blade)
+                if restored is None:
+                    raise EndTrial("Optical stream expired")
+                if restored is False:
+                    if self.damping is not None:
+                        self.damping.previous = (reference-self.window.home)[1:4].copy()
+                    return np.zeros(5)
+                self.drop.accept(restored[0],velocity=restored[1])
+            else:
+                self.drop.accept(position)
         action = self.drop.choose(q,reference)
         if self.drop.policy.stop is not None:
             raise EndTrial("Optical stream expired")
+        if self.flow is not None and self.window is not None:
+            action = self.flow.apply(action,self.drop.player,self.drop.learner,q,
+                self.samples,self.center,self.session.last,self.active,self.window.vertical)
         if self.streak and self.drop.role!="reset":
             # Scale the three pitch increments together. The inverse sees
             # actual rounded acknowledgements in the original joint basis.
@@ -390,13 +464,23 @@ class Attempt:
                 from scripts.continual.bounce_pitch import project
                 projection = self.opening or self.pitch_projection or project
                 action = projection(action,reference-self.home,self.stride,self.pitch_weight)
+                if self.rise_drive is not None:
+                    action = self.rise_drive.apply(self.readout,action)
                 action = np.clip(action,-cap,cap)
-                if self.opening_profile in ("drive1","drive2") and self.opening.steps==1:
+                if self.opening_profile in ("drive1","drive2","drive3","measured1") and self.opening.steps==1:
                     if descending(self.marks,self.samples,self.frames.wrist_times,self.session.last,
-                                  relative=self.opening_profile=="drive2"):
+                                  relative=self.opening_profile!="drive1"):
                         lifted = drive(action,self.stride,self.window.vertical)
                         self.opening_used = bool(np.any(lifted!=action))
                         action = lifted
+                if self.intercept is not None and self.window is not None:
+                    action = self.intercept.shape(action,reference-self.home,self.stride,
+                        self.window.vertical,self.samples,self.center,self.active,
+                        self.session.last,self.opening_used)
+                if self.return_cue is not None:
+                    action = self.return_cue.apply(action,self.samples,self.marks,self.center,
+                        self.frames.track.blade,self.session.last,self.active,self.stride,
+                        self.pitch_projection.lift[2])
                 if self.lift_range is not None:
                     from scripts.continual.bounce_lift_range import follow_through
                     room = self.lift_range.observe(q)
@@ -411,6 +495,11 @@ class Attempt:
         high = np.minimum(self.limits[:,1]-reference,radius-offset)
         bounded = np.clip(action,low/self.stride,high/self.stride)
         self.clips += int(np.any(bounded!=action))
+        if self.damping is not None:
+            stride = self.stride[1:4]
+            bounded[1:4] = self.damping.apply(
+                bounded[1:4]*stride,(reference-self.window.home)[1:4],
+                np.radians(self.window.measured),self.window.vertical)/stride
         return bounded
 
     def cycle(self, data, deadline):

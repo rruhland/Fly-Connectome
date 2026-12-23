@@ -10,6 +10,7 @@ import numpy as np
 
 from .bridge import JOINTS, joint_target
 from scripts.continual.bounce_body import vector
+from scripts.continual.bounce_pipeline import idle_interval,retain_profile
 
 
 def drive_profile(session):
@@ -42,8 +43,11 @@ class Session:
         self.settings = settings
         self.clock = clock
         self.idle_readback = idle_readback
+        self.retain_profiles = False
+        self.flexible_wait = False
         self.stopped = False
         self.last = None
+        self.interval_fault = None
         self.log = []
 
     def hold(self):
@@ -73,13 +77,23 @@ class Session:
             ref = f.holding_targets.copy()
             q = np.asarray(self.cart.q_from_raw(actual))
             anchor = np.asarray(self.cart.q_from_raw(ref))
-            if self.last is not None and not .016 <= sampled-self.last <= .055:
+            gap = self.last is not None and not .016 <= sampled-self.last <= .055
+            waiting = (gap and self.flexible_wait and self.idle_readback and learner.active is None
+                       and self.log and idle_interval(self.log[-1],anchor,sampled))
+            if gap and not waiting:
+                # No write or acknowledgement took place on this read.
+                # Preserve the missing interval separately from motor replay.
+                self.interval_fault = dict(previous=self.last,start=start,sampled=sampled,
+                                           interval_ms=1000*(sampled-self.last),
+                                           status_ms=1000*(sampled-start))
                 if self.idle_readback and learner.active is None:
                     raise IdleGap()
                 learner.reset()
             self.last = sampled
             learner.observe(2*len(self.log),q[:5],anchor[:5])
+            sensed = self.clock() if self.retain_profiles else None
             requested = vector(choose(q[:5].copy(),anchor[:5].copy()))
+            chosen = self.clock() if self.retain_profiles else None
             if np.max(abs(requested)) > .8:
                 raise ValueError("Outside the joint action range")
             target = joint_target(anchor,requested,learner.stride,self.cart.context()["joint_limits"])
@@ -96,14 +110,24 @@ class Session:
                     not requested.any() and raw==ref)
             if not idle and before_write >= deadline:
                 raise TimeoutError("Expired before output")
-            if not idle:
+            retained = (self.retain_profiles and not idle and learner.active is not None
+                        and bool(self.log) and retain_profile(f,settings,raw,anchor,self.log[-1],JOINTS))
+            if not idle and not retained:
+                if self.retain_profiles and self.clock()>=deadline:
+                    raise TimeoutError("Expired before output")
                 f.stream_policy_pose(raw,settings,verify=True)
             end = self.clock()
             issued = np.asarray(self.cart.q_from_raw(raw))
             learner.acknowledge(issued[:5])
             row = dict(start=start,sampled=sampled,before_write=before_write,ack=end,
                        q=q.tolist(),ref=anchor.tolist(),request=requested.tolist(),
-                       issued=issued.tolist(),late=not idle and end>deadline,wrote=not idle)
+                       issued=issued.tolist(),late=not idle and end>deadline,wrote=not idle and not retained)
+            if self.retain_profiles:
+                row.update(sensed=sensed,chosen=chosen)
+            if waiting:
+                row["idle_gap"] = True
+            if retained:
+                row["retained"] = True
             if not idle:
                 # LeLab has already verified these limits, including any
                 # reduction to the lowest available cap on the five axes.

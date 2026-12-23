@@ -88,7 +88,10 @@ def test_blurred_fall_and_held_control(case):
     (False,False,"rebound",False),(False,False,"leverage",False),
     (False,False,"follow",False),(False,False,"unload",False),
     (False,False,"previous",False),(False,False,"sluggish",False),(False,False,"reuse",False),
-    (False,False,"edge",False),(False,False,"strong",False),(False,False,"drive",False)])
+    (False,False,"edge",False),(False,False,"strong",False),(False,False,"drive",False),
+    (False,False,"predictive",False),(False,False,"resume",False),
+    (False,False,"continuous",False),(False,False,"reactive",False),
+    (False,False,"reactive_gap",False)])
 def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode,delay,native):
     from scripts.continual.bounce_pitch import strength
     from scripts.bouncing.desk_score import HOME, CL694, build, fake
@@ -130,7 +133,12 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     carrying = delay==.30
     rebound = delay=="rebound" or previous_split or previous_unload or previous_rebound
     following = delay=="follow"
-    drive = delay=="drive"
+    short_gap = delay=="reactive_gap"
+    reactive = delay=="reactive" or short_gap
+    continuous = delay=="continuous" or reactive
+    resume = delay=="resume" or continuous
+    predictive = delay=="predictive" or resume
+    drive = delay=="drive" or predictive
     strong = delay=="strong" or drive
     if rebound or following or sluggish or edge or strong:
         delay = .20
@@ -157,8 +165,13 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         scene = 1
         moved = None
         challenged = False
+        paused = False
         def wait(self,interval):
             self.now += interval
+            if short_gap and self.drop is not None and not self.paused and "Drop now" in events:
+                # A 67 ms idle sample interval during a stationary ball lock.
+                self.now += .067-interval
+                self.paused = True
             if (drive and not files and "Playing" in events and self.drop is not None
                     and self.now>self.drop+.22 and not self.challenged):
                 self.now += .07
@@ -236,12 +249,15 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                 if too_low:
                     shift = 138. if self.moved is None else 138.*np.clip(1.-(t-self.moved)/.25,0.,1.)
                 y = 154+shift+4905*elapsed**2
-                if (rebound or sluggish) and len(files)==1 and elapsed>.20:
+                if (rebound or sluggish or resume) and len(files)==1 and elapsed>.20:
                     # A second flight on the drop with saved pitch response.
                     dt = elapsed-.20
                     y = 350-1550*dt+4905*dt**2
                 mark = dict(stamp=t,mode="auto",fast=self.fast,blade=[x,380],
                             shape=np.diag([76**2,20**2]),ball=[x,y,20] if y<385 else None)
+                if resume and len(files)==1 and .15<elapsed<(.25 if reactive else .28):
+                    # Both cameras lose the ball around the first impact.
+                    mark["ball"] = None
                 if multicolor:
                     hue = -1 if len(files)==1 else 58
                     mark.update(ball=None,spots=[(x,y,20,hue,1.)] if y<385 else [])
@@ -282,8 +298,9 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     def record(trial,reason,*,demo,root):
         files.append(save(trial,reason,demo=True,root=root))
     ready = Ready(model,f,c,s,rig,feed,feed,Event(),feed.message,root=tmp_path,
-                  clock=lambda:feed.now,recorder=record,strong_wrist=strong,fast_stroke=strong,
-                  drive_opening=drive)
+                  clock=lambda:feed.now,recorder=record,strong_wrist=strong,stroke_speed=70 if strong else None,
+                  drive_opening=drive,predictive=predictive and not reactive,continuous=continuous,
+                  reactive=reactive)
     refreshed = set()
     snapshot = ready.snapshot
     def observed(trial,sampled):
@@ -307,11 +324,66 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     weight = 0.
     for i,path in enumerate(files):
         data = json.loads(path.read_bytes())
-        assert (data.get("strong_wrist")==("drive2" if drive else "maximum1"))==strong
+        version = "measured1" if reactive else "drive3" if predictive else "drive2"
+        assert (data.get("strong_wrist")==(version if drive else "maximum1"))==strong
         if drive and not i:
             assert data["summary"]["end"]=="Timing discontinuity"
+            assert data["summary"]["interval_fault"]["interval_ms"]>55.
+        if predictive:
+            assert data["wrist_relay"]["profile"]==("react1" if reactive else "bridge2" if continuous else "bridge1")
+            if continuous:
+                assert "sighting1" not in data["onset"]
+                assert all(r["sampled"]<=r["sensed"]<=r["chosen"]<=r["before_write"]
+                           for r in data["exchanges"])
+                if i:
+                    assert data["summary"]["retained_profiles"]>0
+            if reactive:
+                assert isinstance(data["onset"]["gap_grip"],list)
+                assert data["damping"]=="feedback1"
+                assert data["clearance"]=="rise1"
+                if not i and short_gap:
+                    wait, = [r for r in data["exchanges"] if r.get("idle_gap")]
+                    assert not wait["wrote"] and wait["sampled"]<data["active"]
+                    bad = json.loads(path.read_bytes())
+                    next(r for r in bad["exchanges"] if r.get("idle_gap")).pop("idle_gap")
+                    with pytest.raises(ValueError,match="Discontinuous command history"):
+                        replay_record(model,bad)
+                with pytest.raises(ValueError,match="Rise feedback mismatch"):
+                    bad = json.loads(path.read_bytes())
+                    bad["summary"]["rise_feedback"].append([0.,1.,1.])
+                    replay_record(model,bad)
+                with pytest.raises(ValueError,match="Invalid pitch damping"):
+                    replay_record(model,dict(data,damping="unknown"))
+                assert data["wrist_relay"]["bridges"]==[]
+                assert "interception" not in data["summary"]
+                assert "return_cues_ms" not in data["summary"]
+            else:
+                assert "arrival_ms" in data["summary"]["interception"]
+            if resume and i:
+                resumed, = data["wrist_relay"]["resumed"]
+                holds = data["wrist_relay"]["holds"]
+                assert any(t<resumed for t in holds)
+                assert any(r["wrote"] and r["sampled"]>=resumed for r in data["exchanges"])
+                bad = json.loads(path.read_bytes())
+                bad["wrist_relay"]["resumed"].clear()
+                with pytest.raises(ValueError,match="Reacquisition timing"):
+                    replay_record(model,bad)
+            bad = json.loads(path.read_bytes())
+            bad["wrist_relay"]["bridges"].append([-1,-1,"plane"])
+            with pytest.raises(ValueError,match="Flight bridge timing"):
+                replay_record(model,bad)
         if strong and not i:
-            assert data["summary"]["opening_wrist_extra_deg"]>0
+            if reactive:
+                # No extrapolation. On this trace the learned output begins
+                # one exchange later. A zero proposal must stay zero.
+                active = [r for r in data["exchanges"] if r["sampled"]>=data["active"]]
+                if short_gap:
+                    assert active[0]["issued"][3]<active[0]["ref"][3]
+                else:
+                    assert active[0]["ref"]==active[0]["issued"]
+                    assert all(active[1]["issued"][j]<active[1]["ref"][j] for j in (1,2,3))
+            else:
+                assert data["summary"]["opening_wrist_extra_deg"]>0
             with pytest.raises(ValueError,match="Invalid strong wrist"):
                 replay_record(model,dict(data,strong_wrist="unknown"))
         assert data["table_outlines"]
@@ -337,7 +409,8 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             with pytest.raises(ValueError,match="Optical reconstruction mismatch"):
                 replay_record(model,altered)
         assert data["drive"]["requested_speed_raw"]==(796 if strong else 398)
-        assert all(("output_caps_raw" in r)==r["wrote"] for r in data["exchanges"])
+        assert all(("output_caps_raw" in r)==(r["wrote"] or r.get("retained",False))
+                   for r in data["exchanges"])
         if following:
             from scripts.continual.bounce_detach import separate
             check, = data["onset"]["separation"]
@@ -404,7 +477,8 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         else:
             assert data["lift_readout"]=="contrast1"
             profile = ("leverage1" if previous_split else "unload1" if previous_unload else
-                       "rebound1" if previous_rebound else "reuse1" if previous_reuse else "ascent1")
+                       "rebound1" if previous_rebound else "reuse1" if previous_reuse else
+                       "feedback1" if reactive else "ascent1")
             assert data["pitch_allocation"]==profile
             if profile=="ascent1":
                 assert set(data["summary"]["ascent_ms"])<=set(data["summary"]["lift_reuse_ms"])
@@ -505,7 +579,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             altered.write_text(json.dumps(bad))
             with pytest.raises(ValueError,match="Wrist fallback timing mismatch"):
                 replay(model,altered)
-        elif not legacy_mode:
+        elif not legacy_mode and not predictive:
             legacy = tmp_path/"old_clock.json"
             original = json.loads(path.read_bytes())
             assert original.pop("wrist_relay")["uses"]==[]

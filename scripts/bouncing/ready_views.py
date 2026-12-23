@@ -14,6 +14,8 @@ import numpy as np
 from scripts.continual.bounce_rig import Rig
 from scripts.continual.bounce_desk import red_face  # Legacy latency comparison.
 from scripts.continual.bounce_contest import contest_face
+from scripts.continual.bounce_edge_grip import black_face
+from scripts.continual.bounce_sighting_blur import small_recovery
 from scripts.continual.bounce_guide import preview_ring
 from scripts.continual.bounce_mount import outline
 from scripts.continual.bounce_palette import aligned,match,spots
@@ -284,18 +286,25 @@ class Views:
     # The owner publishes one immutable snapshot to both workers.
     # None skips extra masks, () searches, a pair selects the overlay.
     colors = None
+    edge_grip = False
 
-    def __init__(self,*,orange=False,fast=False,desk=False):
+    def __init__(self,*,orange=False,fast=False,desk=False,edge_grip=False,direct=False):
+        self.edge_grip = edge_grip
         self.orange = orange
         self.fast = fast
         self.desk = desk
         self.cameras = configured_cameras(native=desk and orange)
         self.devices = [[c.index,c.rotation] for c in self.cameras]
+        if edge_grip:
+            self.devices[1][1] = (self.devices[1][1]-90)%360
         self.rows = [deque(maxlen=12),deque(maxlen=12)]
         self.previews = [None,None]
         self.drop_ring = None
         self.closed = Event()
         self.workers = []
+        if direct:
+            self.remote = False
+            return
         try:
             with socket.create_connection(ADDRESS,timeout=.5):
                 self.remote = True
@@ -351,16 +360,20 @@ class Views:
                     image = (frame["image"] if native else
                              cv2.imdecode(np.frombuffer(b64decode(frame["jpeg"]),np.uint8),1))
                     vision = {} if native else frame["vision"]
+                    if index==1 and self.edge_grip:
+                        image = cv2.rotate(image,cv2.ROTATE_90_COUNTERCLOCKWISE)
                     ball = None if native else frame["ball"]
                     if self.orange:
                         ball = orange.locate(stamp,image)
+                        if self.edge_grip and self.desk and index==0 and ball is None:
+                            ball = small_recovery(orange,stamp,image)
                     elif vision.get("detector")!="vision11":
                         # Older monitor. Apply the current detector to its preview.
                         ball = detector.locate(image)
                     face = vision.get("blade")
                     shape = vision.get("shape")
                     if self.desk and index==0:
-                        face,shape = contest_face(image)
+                        face,shape = black_face(image) if self.edge_grip else contest_face(image)
                     elif self.orange and index==0:
                         # With the paddle clipped, small red objects on the desk
                         # can otherwise drive a spurious camera rotation.
@@ -408,7 +421,11 @@ class Views:
                         cv2.drawMarker(image,tuple(np.rint(face).astype(int)),(255,217,59),0,24,3)
                     if scene is not None:
                         draw_ring(image,self.drop_ring,row["registered"])
-                    small = cv2.resize(image,(320,240),interpolation=cv2.INTER_AREA)
+                    if index==1 and self.edge_grip:
+                        portrait = cv2.resize(image,(180,240),interpolation=cv2.INTER_AREA)
+                        small = cv2.copyMakeBorder(portrait,0,0,70,70,cv2.BORDER_CONSTANT)
+                    else:
+                        small = cv2.resize(image,(320,240),interpolation=cv2.INTER_AREA)
                     label = f"{frame['fps']:.0f} fps"
                     if scene is not None:
                         label += f" {(row['processed']-stamp)*1000:.0f} ms"

@@ -12,26 +12,26 @@ from scripts.bouncing.sandbox_demo import SANDBOX, fake
 from scripts.experimental.tt1065_rotary_transfer import Arm
 
 
-@pytest.mark.parametrize("fast_stroke,boost",[(False,False),(True,False),(True,True)])
+@pytest.mark.parametrize("speed,cap",[(35,150),(70,150),(70,300),(100,400)])
 @pytest.mark.parametrize("cancel,tight",[(None,False),(START+4,False),(None,True)])
-def test_lift_and_hold(tmp_path,cancel,tight,fast_stroke,boost):
+def test_lift_and_hold(tmp_path,cancel,tight,speed,cap):
     if not (SANDBOX/"tests/bridge_fake.py").is_file():
         pytest.skip("Requires the sibling Sandbox fixture")
     f,c,s = fake()
     c.align(f.holding_targets,HOME.tolist()+[0.],[1]*6,verified=True)
     original = f.holding_targets.copy()
-    if boost:
+    if cap>150:
         from scripts.bouncing.console import drive_settings, Operator
-        owner = Operator(tmp_path,fast_stroke=True,output_300=True)
+        owner = Operator(tmp_path,stroke_speed=speed,arm_output=cap)
         owner.follower = f
-        owner.settings = s = drive_settings(s,True)
+        owner.settings = s = drive_settings(s,cap)
         owner.stop.set()
         owner.prepare_drive()
         assert list(f.applied_output_caps.values())==[150]*6
         owner.stop.clear()
         owner.prepare_drive()
         assert f.holding_targets==original
-        assert [f.applied_output_caps[j] for j in JOINTS]==[300]*5+[150]
+        assert [f.applied_output_caps[j] for j in JOINTS]==[cap]*5+[150]
         f.bus.motion_log.clear()
     if tight:
         c.calibration["shoulder_lift"]["range_min"] = original["shoulder_lift"]-11
@@ -48,16 +48,15 @@ def test_lift_and_hold(tmp_path,cancel,tight,fast_stroke,boost):
             mark = dict(mode="auto",fast=True,stamp=self.now,blade=[400,360])
             return dict(table=[mark],arm=[mark])
     feed = Feed()
-    ctl = Ready(None,f,c,s,None,feed,feed,Event(),None,clock=lambda:feed.now,fast_stroke=fast_stroke)
+    ctl = Ready(None,f,c,s,None,feed,feed,Event(),None,clock=lambda:feed.now,stroke_speed=speed)
     assert ctl.session(returning=True).settings.speed_degrees==35
     report = run_lift(ctl,Arm(),root=tmp_path)
     assert json.loads(next(tmp_path.glob("*.json")).read_bytes())==report
     assert report["complete"]==(cancel is None)
     assert report["drive"]["joints"]==list(JOINTS)
-    assert report["drive"]["requested_speed_raw"]==(796 if fast_stroke else 398)
-    assert report["speed_deg_s"]==(70 if fast_stroke else 35)
+    assert report["drive"]["requested_speed_raw"]==round(speed*4095/360)
+    assert report["speed_deg_s"]==speed
     assert report["acceleration_raw"]==100
-    cap = 300 if boost else 150
     assert report["drive"]["requested_caps_raw"]==[cap]*5+[150]
     assert report["caps"]==[cap]*5+[150]
     assert all(row["output_caps_raw"]==report["caps"] for row in report["exchanges"])

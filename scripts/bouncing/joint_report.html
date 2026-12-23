@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SO-101 • Joint traces</title>
+<style>
+body{max-width:1040px;margin:4vh auto;padding:0 3%;background:#f5f6f3;color:#152924;font:16px/1.5 system-ui}h1{font-size:clamp(25px,4vw,40px);margin:6px 0}h2{font-size:19px;margin-bottom:5px}
+small,p,label{color:#455d57}small{font-weight:600;letter-spacing:.08em}a{color:#03685d;float:right}
+select{border:1px solid #a6b6b5;border-radius:5px;background:white;padding:8px;margin-left:7px;font:inherit}label{display:inline-block;margin:4px 16px 8px 0}
+section{background:white;border:1px solid #d6dfda;border-radius:8px;padding:13px 20px}
+svg{width:100%;display:block}svg text{font:14px system-ui;fill:#496358}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;white-space:nowrap}
+td,th{text-align:right;border-bottom:1px solid #d4deda;padding:6px 10px}th{font-size:13px}tr:hover{background:#e1eee8}
+b{margin-right:18px}b:nth-child(1){color:#ac5a05}b:nth-child(2){color:#2759b0}b:nth-child(3){color:#027656}
+#info{font-size:14px}div{overflow:auto}p{margin:9px 0 17px}footer{padding:20px 0;color:#53695c;font-size:14px}
+</style>
+<a href="joints.csv">All traces • CSV</a><small>SO-101 &nbsp; / &nbsp; CL694 &nbsp; / &nbsp; REAL DROPS</small>
+<h1>Joint commands and measured motion</h1>
+<p>Time starts when software detects release. Negative wrist flex lifts this paddle. The two changes use separate starting values so the arm’s resting sag stays out of the motion trace.</p>
+<label>Drop<select id="drop"></select></label><label>Joint<select id="joint"></select></label>
+<section><b>● Requested</b><b>━ Accepted goal</b><b>● Encoder</b>
+<p id="info"></p><svg viewBox="0 0 930 325" role="img" aria-label="Degrees of change after detection, by time in milliseconds"></svg>
+</section>
+<h2>Exchange log</h2>
+<p>Compare each encoder sample with the prior goal. A retained goal was checked without rewriting it. The final feedback sample has no request. Angles are in degrees.</p>
+<div><table><thead><tr><th>Read ms</th><th>Encoder</th><th>Motion Δ</th><th>Prior goal</th><th>Step</th><th>Requested</th><th>Accepted</th><th>Goal Δ</th><th>Ack ms</th><th>Bus</th></tr></thead><tbody id="exchange"></tbody></table></div>
+<h2>Controller timing in milliseconds</h2>
+<p>The sensor read includes bus checks. The three processing stages were timed separately starting with Predictive 3. Camera exposure and USB delivery happen before the recorded camera timestamp.</p>
+<div><table><thead><tr><th>Read at</th><th>Read duration</th><th>Observe</th><th>Choose</th><th>Convert</th><th>Bus + verification</th></tr></thead><tbody id="timing"></tbody></table></div>
+<footer id="file"></footer>
+<script>
+const runs=/*DROPS*/[], el=id=>document.getElementById(id), drop=el('drop'),joint=el('joint');
+runs.forEach((r,i)=>drop.add(new Option('#'+(i+1)+'  •  '+r.time+'  •  '+r.mode,i)));
+for(let j of new Set(runs[0].rows.map(r=>r.joint)))joint.add(new Option(j.replaceAll('_',' '),j));
+joint.value='wrist_flex';
+drop.value=runs.length-1;
+const fmt=x=>x==null?'—':x.toFixed(2);
+function draw(){
+ const run=runs[drop.value],rows=run.rows.filter(r=>r.joint===joint.value), writes=rows.filter(r=>r.ack_ms!=null);
+ const span=Math.max(1,...rows.flatMap(r=>[Math.abs(r.motion_deg),Math.abs(r.goal_change_deg),Math.abs(r.requested_change_deg)]));
+ const maxT=Math.ceil(Math.max(...rows.flatMap(r=>[r.sample_ms,r.ack_ms]),50)/50)*50;
+ const low=Math.min(0,...rows.flatMap(r=>[r.motion_deg,r.goal_change_deg,r.requested_change_deg])),high=Math.max(0,...rows.flatMap(r=>[r.motion_deg,r.goal_change_deg,r.requested_change_deg]));
+ const min=low-.09*span, max=high+.09*span, x=t=>73+825*t/maxT,y=v=>269-242*(v-min)/(max-min);
+ const line=(a,b,c,d,color,width=1)=>'<line x1="'+a+'" x2="'+c+'" y1="'+b+'" y2="'+d+'" stroke="'+color+'" stroke-width="'+width+'"/>';
+ const label=(a,b,t,anchor='middle')=>'<text x="'+a+'" y="'+b+'" text-anchor="'+anchor+'">'+t+'</text>';
+ const dot=(a,b,color,t)=>'<circle cx="'+a+'" cy="'+b+'" r="4" fill="'+color+'"><title>'+t+'</title></circle>';
+ let svg=label(73,16,'Change (°)','start')+label(480,319,'Time from detection (ms)');
+ for(let k=0;k<=5;k++){let t=maxT*k/5,v=min+(max-min)*k/5;svg+=line(73,y(v),898,y(v),'#dde5e1')+label(65,y(v)+5,fmt(v),'end')+label(x(t),294,t)}
+ svg+=line(73,y(0),898,y(0),'#9daea4');
+ if(run.arrival!=null && run.arrival>0 && run.arrival<=maxT)svg+=line(x(run.arrival),25,x(run.arrival),269,'#a94c6b',2);
+ let a=x(0),b=y(0);
+ for(const r of writes){const c=x(r.ack_ms),d=y(r.goal_change_deg);svg+=line(a,b,c,b,'#2759b0',2.6)+line(c,b,c,d,'#2759b0',2.6);a=c;b=d}
+ svg+=line(a,b,x(maxT),b,'#2759b0',2.6);
+ for(const r of writes)svg+=dot(x(r.request_ms),y(r.requested_change_deg),'#c66b0d',fmt(r.request_ms)+' ms • '+fmt(r.requested_change_deg)+'°');
+ let last;
+ for(const r of rows){if(last)svg+=line(x(last.sample_ms),y(last.motion_deg),x(r.sample_ms),y(r.motion_deg),'#027656',2.5);
+ svg+=dot(x(r.sample_ms),y(r.motion_deg),'#027656',fmt(r.sample_ms)+' ms • '+fmt(r.motion_deg)+'°');last=r}
+ document.querySelector('svg').innerHTML=svg;
+ el('info').textContent=run.speed+'°/s setting   •   '+run.outcome+(run.arrival==null?'':'   •   Estimated arrival '+run.arrival+' ms'+(run.arrival>0?' (pink line)':' (before detection)'));
+ el('file').textContent=run.file+'   •   Replayed against recorded observations. Gripper goal stays fixed. Return to home runs separately.';
+ const cells=values=>values.map(v=>'<td>'+fmt(v)+'</td>').join('');
+ el('exchange').innerHTML=rows.map(r=>'<tr>'+cells([r.sample_ms,r.encoder_deg,r.motion_deg,r.previous_goal_deg,r.request_step_deg,r.request_deg,r.goal_deg,r.goal_change_deg,r.ack_ms])+'<td>'+r.operation+'</td></tr>').join('');
+ el('timing').innerHTML=writes.map(r=>'<tr>'+cells([r.sample_ms,r.read_duration_ms,r.observe_ms,r.choose_ms,r.convert_ms,r.bus_ms])+'</tr>').join('');
+}
+drop.onchange=joint.onchange=draw;draw();
+</script></html>
