@@ -138,6 +138,8 @@ class FeedbackPitch(Allocation):
         self.center,self.clock,self.marks = center,clock,marks
         self.recoveries = []
         self.start = None
+        self.short_rise = False
+        self.last_rise = None
 
     def __call__(self,action,offset,stride,weight):
         base = super().__call__(action,offset,stride,weight)
@@ -170,6 +172,14 @@ class FeedbackPitch(Allocation):
         # deliberate downward and lateral corrections from the joint learner.
         room = np.maximum(0.,-offset[PITCH])
         release = np.minimum(.40*room,np.deg2rad(.85))/stride[PITCH]
+        if self.short_rise and clearance<3.8*ball1[2]:
+            # A small separation leaves little time to reverse a loaded arm.
+            # Don't undo an upward proposal or reuse a single camera rise.
+            if self.last_rise==b["stamp"]:
+                return base
+            self.last_rise = b["stamp"]
+            room = np.where(base[PITCH]<0.,0.,room)
+            release *= .4
         out = base.copy()
         out[PITCH] = np.where(room>0.,np.maximum(base[PITCH],release),base[PITCH])
         if np.any(out!=base):

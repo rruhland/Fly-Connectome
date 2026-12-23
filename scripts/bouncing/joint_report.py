@@ -77,11 +77,21 @@ def report(paths,output,*,speed=None):
             reactive = "Reactive 4"
         if data.get("strong_wrist")=="measured2":
             reactive = "Reactive 5"
+        if data.get("damping")=="glide1":
+            reactive = "Reactive 6"
+        alternative = {}
+        if reactive=="Reactive 5" and data.get("damping")=="feedback1":
+            from .glide_audit import proposal
+            alternate,_ = proposal(model,data,"combined")
+            if len(alternate):
+                goals = alternate.cumsum(axis=0).round(5)
+                alternative = {joint:goals[:,i].tolist() for i,joint in enumerate(data["drive"]["joints"][:5])}
         names = {"react1":reactive,"bridge2":"Predictive 3",
                  "bridge1":"Predictive 2" if data.get("strong_wrist")=="drive3" else "Predictive 1"}
         runs.append(dict(file=path.name,time=datetime.fromtimestamp(int(path.stem)/1e9).strftime("%H:%M:%S"),
             mode=names.get(profile,"Drive"),speed=data["speed_deg_s"],
             outcome=s["end"],arrival=s.get("interception",{}).get("arrival_ms"),
+            alternative=alternative,
             rows=rows))
     if not runs:
         raise ValueError("No live drops with acknowledged exchanges")

@@ -31,6 +31,28 @@ class IdleGap(Exception):
     """Discard stale pre-release observations while the same target is held."""
 
 
+def verified_interval(previous,row):
+    """One suppressed status and a separate, fresh read of the unchanged goal."""
+    gap = row["verified_gap"]
+    if (not isinstance(gap,dict)
+            or set(gap)!={"joint","outcome","checks","ref","output_caps_raw","start","sampled","deadline"}
+            or any(type(gap[k]) not in (float,int) for k in ("start","sampled","deadline"))):
+        return False
+    return (previous is not None and not previous["late"]
+            and (previous["wrote"] or previous.get("retained"))
+            and previous["ack"]<=gap["start"]<gap["sampled"]<gap["deadline"]
+            and gap["deadline"]<=gap["start"]+.050000001
+            and .035<=gap["sampled"]-gap["start"]<.050
+            and .055<gap["sampled"]-previous["sampled"]<=.075
+            and .016<=row["sampled"]-gap["sampled"]<=.040
+            and gap["sampled"]<=row["start"]<=row["sampled"]<=row["start"]+.016
+            and previous["issued"]==gap["ref"]==row["ref"]
+            and previous.get("output_caps_raw")==gap["output_caps_raw"]==row.get("output_caps_raw")
+            and not row.get("temperature_verification")
+            and gap["joint"] in JOINTS and gap["outcome"]=="verified_outlier"
+            and type(gap["checks"]) is int and gap["checks"]==3)
+
+
 def verification_counts(follower):
     """Summarize completed owner checks. No extra serial reads or retries."""
     health = getattr(follower,"last_health",None)
@@ -62,6 +84,8 @@ class Session:
         self.stopped = False
         self.last = None
         self.interval_fault = None
+        self.pending_verified = None
+        self.interrupted = None
         self.log = []
 
     def hold(self):
@@ -93,6 +117,20 @@ class Session:
             anchor = np.asarray(self.cart.q_from_raw(ref))
             gap = self.last is not None and not .016 <= sampled-self.last <= .055
             checks = verification_counts(f) if sampled-start>.030 else None
+            pending = self.pending_verified
+            resume = None
+            if pending is not None:
+                if self.interrupted():
+                    return None
+                resume = dict(start=start,sampled=sampled,ref=anchor.tolist(),q=q.tolist(),
+                              output_caps_raw=[f.applied_output_caps[j] for j in JOINTS],
+                              verified_gap=pending)
+                if (f.last_health.get("phase")!="validated" or f.last_health.get("temperature_verification")
+                        or not verified_interval(self.log[-1],resume) or self.clock()>=deadline):
+                    raise RuntimeError("Fresh feedback failed after verified gap")
+                learner.resume_verified(resume)
+                self.pending_verified = None
+                gap = False
             waiting = (gap and self.flexible_wait and self.idle_readback and learner.active is None
                        and self.log and idle_interval(self.log[-1],anchor,sampled))
             if gap and not waiting:
@@ -105,6 +143,17 @@ class Session:
                     self.interval_fault["temperature_verification"] = checks
                 if self.idle_readback and learner.active is None:
                     raise IdleGap()
+                if (self.interrupted is not None and self.retain_profiles and self.log
+                        and learner.can_resume_verified() and checks and len(checks)==1
+                        and len(f.last_health["temperature_verification"])==1
+                        and checks[0]["outcome"]=="verified_outlier" and checks[0]["checks"]==3
+                        and .035<=sampled-start<.050 and .055<sampled-self.last<=.075
+                        and anchor.tolist()==self.log[-1]["issued"]
+                        and self.log[-1].get("output_caps_raw")==[f.applied_output_caps[j] for j in JOINTS]
+                        and not self.interrupted() and self.clock()<deadline):
+                    self.pending_verified = dict(start=start,sampled=sampled,deadline=deadline,
+                        ref=anchor.tolist(),output_caps_raw=self.log[-1]["output_caps_raw"],**checks[0])
+                    return None
                 learner.reset()
             self.last = sampled
             learner.observe(2*len(self.log),q[:5],anchor[:5])
@@ -129,6 +178,8 @@ class Session:
                 raise TimeoutError("Expired before output")
             retained = (self.retain_profiles and not idle and learner.active is not None
                         and bool(self.log) and retain_profile(f,settings,raw,anchor,self.log[-1],JOINTS))
+            if resume is not None and not retained:
+                raise RuntimeError("Expected unchanged verified profile after gap")
             if not idle and not retained:
                 if self.retain_profiles and self.clock()>=deadline:
                     raise TimeoutError("Expired before output")
@@ -147,6 +198,9 @@ class Session:
                 row["temperature_verification"] = checks
             if retained:
                 row["retained"] = True
+            if resume is not None:
+                row["verified_gap"] = pending
+                self.interval_fault = None
             if not idle:
                 # LeLab has already verified these limits, including any
                 # reduction to the lowest available cap on the five axes.

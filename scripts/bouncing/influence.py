@@ -38,6 +38,8 @@ def compare(model,data,mode):
     for i,row in enumerate(data["exchanges"]):
         q,ref = np.asarray(row["q"][:5]),np.asarray(row["ref"][:5])
         trial.session.last = row["sampled"]
+        if "verified_gap" in row:
+            trial.resume_verified(row)
         trial.observe(2*i,q,ref)
         proposal = trial.choose(q,ref)
         trial.acknowledge(np.asarray(row["issued"][:5]))

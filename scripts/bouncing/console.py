@@ -159,6 +159,14 @@ class Operator:
                                   f"   ·   Gap holds {len(trial.reacquire.holds)}")
                     if trial.unstick is not None and trial.unstick.changes:
                         detail += "   ·   Unloaded"
+                    if getattr(trial.damping,"profile",None)=="glide1":
+                        detail = (f"Follow-through {len(trial.damping.extensions)}"
+                                  f"   ·   Softened reversals {len(trial.damping.reversals)}"
+                                  f"   ·   Gap holds {len(trial.reacquire.holds)}")
+                        if trial.verified_restart is not None:
+                            detail += "   ·   Feedback refreshed"
+                        elif trial.rise_drive.events:
+                            detail += f"   ·   Rise ≈ {trial.rise_drive.events[-1][1]:.0f} mm"
                     self.events.put(("forecast",detail,None))
                 elif trial.intercept is not None:
                     forecast = trial.intercept.report()["arrival_ms"]
@@ -381,7 +389,7 @@ class Window:
         if owner.continuous:
             mode = "PREDICTIVE 3  ·  3° MAX"
         if owner.reactive:
-            mode = "REACTIVE 5  ·  3° MAX"
+            mode = "REACTIVE 6  ·  3° MAX"
         mode += f"  ·  {owner.stroke_speed}°/s"
         mode += f"  ·  OUTPUT {owner.arm_output}"
         line(label(f"CL694   /   {mode}  •  ONLINE LEARNING",10,MUTED),0)

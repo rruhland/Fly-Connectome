@@ -3,7 +3,7 @@
 ## Current experiment
 
 Open **[Bounce-Reactive.cmd](Bounce-Reactive.cmd)** for the current black-face grip.
-The window should show **REACTIVE 5**, 100°/s and output 400. The cameras run
+The window should show **REACTIVE 6**, 100°/s and output 400. The cameras run
 directly in the app, so close any other camera preview first. Keep both options
 unchecked. This is an attended drop experiment. It starts in Standby.
 
@@ -24,9 +24,16 @@ position in this mode. After each return the app waits for fresh paddle
 images. **Wrist first · amplified** means the wrist saw a descent one
 frame before the table confirmed it. That can increase the first lift to
 3° per pitch axis, including on a false release. It does not start a
-stroke on wrist motion alone. See [Desk 60](artifacts/real_bouncing/desk60/README.md)
-for timing, the physical Reactive 4 results and the Reactive 5 replay.
-See [Desk 59](artifacts/real_bouncing/desk59/README.md) for earlier trials.
+stroke on wrist motion alone.
+
+Reactive 6 allows a short follow-through on measured descent, softens abrupt
+reversals, and limits repeated lowering during a small rebound. It can move
+farther during the first 100 ms. Use the same supported level pose and
+clearance as before. [Desk 61](artifacts/real_bouncing/desk61/README.md)
+compares the nine Reactive 5 attempts with Reactive 6 proposals and describes
+the verified sensor recovery. For earlier trials see
+[Desk 60](artifacts/real_bouncing/desk60/README.md) and
+[Desk 59](artifacts/real_bouncing/desk59/README.md).
 
 ## Previous red-face experiments
 

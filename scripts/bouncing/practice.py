@@ -37,6 +37,14 @@ ROLES = {"PASSIVE":"hold","DROP":"compete","FROZEN":"frozen","CL694":"reset",
          "PAN":"pan","PAN-FROZEN":"pan_frozen","PAN-COLD":"pan_cold","SWEEP":"sweep"}
 
 
+def initial_response(rows,active):
+    """Never pair an opening command with feedback after a verified gap."""
+    for i,row in enumerate(rows):
+        if "verified_gap" in row:
+            return response(rows[:i],active)
+    return response(rows,active)
+
+
 def check(data, now, *, fast=False):
     for name in ("table","arm"):
         rows = data.get(name) if data else None
@@ -139,6 +147,10 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
     terminal = trial.last_feedback
     if terminal and log and terminal["sampled"] == log[-1]["sampled"]:
         terminal = None
+    # An aborted recheck contributes no completed inverse interval. Keep
+    # its optical samples uncommitted, just like any aborted first read.
+    if terminal and terminal["sampled"]==getattr(trial,"verified_restart",None):
+        terminal = None
     record = dict(version=3 if trial.desk else 2,summary=stats,start=trial.start,active=trial.active,
                   terminal_feedback=terminal,
                   lenses=lenses,marks=trial.marks,
@@ -194,7 +206,11 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
     if trial.opening is not None:
         record["strong_wrist"] = trial.opening_profile
         if trial.damping is not None:
-            record["damping"] = "feedback1"
+            record["damping"] = getattr(trial.damping,"profile","feedback1")
+            if record["damping"]=="glide1":
+                completed_rows = {row["sampled"] for row in log}
+                for k in ("reversals","extensions"):
+                    stats[k] = [t for t in getattr(trial.damping,k) if t in completed_rows]
         if trial.rise_drive is not None:
             record["clearance"] = "rise1"
             acknowledged = {r["sampled"] for r in log}
@@ -254,7 +270,7 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
     if trial.pitch_weight is not None:
         profile = "pitch2" if trial.lift_range is not None else "pitch1"
         record["pitch"] = dict(profile=profile,weight=trial.pitch_weight,
-                               travel_deg=response(log,trial.active))
+                               travel_deg=initial_response(log,trial.active))
     if trial.contrast is not None:
         record["lift_readout"] = "contrast1"
     if trial.equilibrium is not None:
@@ -468,9 +484,9 @@ class Replay(Attempt):
                 from scripts.continual.bounce_leverage import Allocation
                 self.pitch_projection = Allocation(self.window,self.follow)
             if "damping" in data:
-                if data["damping"]!="feedback1":
+                if data["damping"] not in ("feedback1","glide1"):
                     raise ValueError("Invalid pitch damping")
-                self.use_damping()
+                self.use_damping(smooth=data["damping"]=="glide1")
             if "clearance" in data:
                 if data["clearance"] not in ("rise1","rise2"):
                     raise ValueError("Invalid clearance profile")
@@ -524,6 +540,7 @@ def replay(model,path,*,audit=None):
 def replay_record(model,data,*,audit=None):
     """Verify one decoded log. Replay associates marks with its sample rows."""
     from scripts.continual.bounce_pipeline import idle_interval,validate_retained
+    from .sandbox_stream import verified_interval
     validate_retained(data["exchanges"])
     trial = Replay(model,data)
     previous = None
@@ -539,10 +556,16 @@ def replay_record(model,data,*,audit=None):
                                 or not idle_interval(previous,r["ref"],t)
                                 or .016<=t-previous["sampled"]<=.055):
             raise ValueError("Invalid idle gap")
-        if previous and (previous["late"] or (not wait and not .016<=t-previous["sampled"]<=.055) or
+        restart = "verified_gap" in r
+        if restart and (wait or not r.get("retained") or any(r["request"])
+                        or not verified_interval(previous,r)):
+            raise ValueError("Invalid verified gap")
+        if previous and (previous["late"] or (not wait and not restart and not .016<=t-previous["sampled"]<=.055) or
                          not np.allclose(previous["issued"],r["ref"],atol=1.e-8,rtol=0)):
             raise ValueError("Discontinuous command history")
         trial.session.last = t
+        if restart:
+            trial.resume_verified(r)
         q,ref = np.array(r["q"][:5]),np.array(r["ref"][:5])
         trial.observe(2*i,q,ref)
         if audit is not None:
@@ -560,6 +583,10 @@ def replay_record(model,data,*,audit=None):
         raise ValueError("Opening lift mismatch")
     if data.get("strong_wrist")=="measured2" and data["summary"].get("staggered") is not trial.staggered:
         raise ValueError("Staggered opening mismatch")
+    if data.get("damping")=="glide1":
+        for k in ("reversals","extensions"):
+            if getattr(trial.damping,k)!=data["summary"].get(k):
+                raise ValueError("Smooth motion history mismatch")
     if data.get("clearance")=="rise2" and data["summary"].get("unwind")!=trial.unstick.changes:
         raise ValueError("Unwind mismatch")
     if data.get("clearance") in ("rise1","rise2") and data["summary"].get("rise_feedback")!=trial.rise_drive.events:
@@ -598,7 +625,7 @@ def replay_record(model,data,*,audit=None):
     if "equilibrium" in data and data["equilibrium"].get("offset")!=trial.equilibrium.offset.tolist():
         raise ValueError("Hold estimate mismatch")
     if "pitch" in data:
-        observed = response(data["exchanges"],trial.active)
+        observed = initial_response(data["exchanges"],trial.active)
         if data["pitch"]["travel_deg"]!=observed:
             raise ValueError("Pitch response mismatch")
     times = {r["sampled"] for r in data["exchanges"]}

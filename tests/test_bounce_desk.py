@@ -339,7 +339,11 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                     assert data["summary"]["retained_profiles"]>0
             if reactive:
                 assert isinstance(data["onset"]["gap_grip"],list)
-                assert data["damping"]=="feedback1"
+                assert data["damping"]=="glide1"
+                with pytest.raises(ValueError,match="Smooth motion history mismatch"):
+                    bad = json.loads(path.read_bytes())
+                    bad["summary"]["extensions"].append(0.)
+                    replay_record(model,bad)
                 assert data["clearance"]=="rise2"
                 assert isinstance(data["summary"]["unwind"],list)
                 with pytest.raises(ValueError,match="Staggered opening mismatch"):

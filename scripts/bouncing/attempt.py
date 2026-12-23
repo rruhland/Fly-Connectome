@@ -83,6 +83,7 @@ class Attempt:
         self.unstick = None
         self.flow = None
         self.reacquire = None
+        self.verified_restart = None
         self.last_pair = None
         self.held = []
 
@@ -162,6 +163,38 @@ class Attempt:
         self.ended = True
         self.drop.learner.reset()
 
+    def can_resume_verified(self):
+        return (self.reactive and self.continuous and self.active is not None
+                and getattr(self.damping,"profile",None)=="glide1"
+                and self.verified_restart is None and self.reacquire.since is None
+                and self.window.samples>=3 and self.opening.steps>=2
+                and self.unstick is not None and not self.unstick.engaged)
+
+    def resume_verified(self,row):
+        """Drop pending temporal labels, never the completed inverse fits.
+
+        The first fresh read retains the current goal. Resume optical control
+        only after the existing reacquisition path sees fresh measured motion.
+        """
+        if "verified_gap" not in row:
+            return
+        if not self.can_resume_verified():
+            raise ValueError("Unexpected verified restart")
+        self.verified_restart = self.reacquire.since = row["sampled"]
+        self.drop.learner.reset()
+        self.drop.previous = None
+        self.frames.after = max(self.frames.after,row["verified_gap"]["sampled"])
+        self.relay.samples.clear()
+        self.relay.pending = self.relay.table = None
+        self.rise_drive.clear()
+        self.unstick.near = None
+        w = self.window
+        # Rebase the bank on measured travel with the same physical origin.
+        # No simulated steps or velocity estimates bridge this gap.
+        w.q[:] = np.degrees((np.asarray(row["q"][:5])-w.origin)[1:4])
+        w.velocity.fill(0.)
+        w.queue[:] = np.degrees((np.asarray(row["ref"][:5])-w.home)[1:4])
+
     def acknowledge(self, issued):
         if self.active is not None:
             self.drop.learner.acknowledge(issued)
@@ -221,12 +254,16 @@ class Attempt:
         self.opening = Advance(self.pitch_projection,self.window,mode=mode)
         self.opening_profile = profile
 
-    def use_damping(self):
+    def use_damping(self,*,smooth=False):
         from scripts.continual.bounce_damping import Damping
+        from scripts.continual.bounce_glide import Glide
         if (self.opening_profile not in ("measured1","measured2") or self.window is None
                 or self.damping is not None or self.drop.reads):
             raise ValueError("Damping needs a fresh measured stroke")
-        self.damping = Damping()
+        if smooth and self.opening_profile!="measured2":
+            raise ValueError("Smooth motion requires reactive two-view confirmation")
+        self.damping = Glide() if smooth else Damping()
+        self.pitch_projection.short_rise = smooth
 
     def use_rise_drive(self,*,unload=False):
         from scripts.continual.bounce_rise_drive import RiseDrive,Unload
@@ -512,6 +549,12 @@ class Attempt:
                 bounded = np.clip(np.clip(unwind,low,high)/self.stride,-.8,.8)
         if self.damping is not None:
             stride = self.stride[1:4]
+            if getattr(self.damping,"profile",None)=="glide1":
+                pitch = self.damping.shape(
+                    bounded[1:4]*stride,(reference-self.window.home)[1:4],
+                    self.window.vertical,self.samples,self.marks,self.frames.track.blade[2],
+                    self.session.last,self.active)
+                bounded[1:4] = np.clip(np.clip(pitch,low[1:4],high[1:4])/stride,-.8,.8)
             bounded[1:4] = self.damping.apply(
                 bounded[1:4]*stride,(reference-self.window.home)[1:4],
                 np.radians(self.window.measured),self.window.vertical)/stride

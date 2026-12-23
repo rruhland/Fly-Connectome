@@ -39,6 +39,8 @@ def shadow(trial,data,*,flow,freeze=False,check=True):
     cold = 0
     for i,row in enumerate(data["exchanges"]):
         now = trial.session.last = row["sampled"]
+        if "verified_gap" in row:
+            trial.resume_verified(row)
         q = np.asarray(row["q"][:5])
         ref = np.asarray(row["ref"][:5])
         trial.observe(2*i,q,ref)
@@ -94,7 +96,8 @@ def compare(model,data,*,controls=False):
             summary[label] = dict(**cadence(delta[keep]),changed=int(altered.sum()),
                                   first_ms=next((round((r["sampled"]-active)*1000)
                                                  for r,c in zip(rows,altered) if c),None))
-        if trial.reactive and trial.window is not None:
+        # The height ablation removes Unload, a prerequisite of restart.
+        if trial.reactive and trial.window is not None and not any("verified_gap" in r for r in rows):
             # Same measured feedback, motor memory, damping and clipping in
             # both arms. A changed request cannot establish a higher rebound.
             matched = []
@@ -183,6 +186,8 @@ def audit(folder,detail=False,controls=False):
         if result is None:
             continue
         key = f'{data["speed_deg_s"]}/{data["wrist_relay"]["profile"]}/{data.get("strong_wrist")}'
+        if data.get("damping")=="glide1":
+            key += "/glide1"
         group = groups.setdefault(key,dict(drops=0,exchanges=0,holds=0,expired=0,rounded_away=0,
                                            repeats_off=0,repeats_on=0,changed=0))
         group["drops"] += 1

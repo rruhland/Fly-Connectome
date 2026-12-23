@@ -5,7 +5,7 @@ import time
 
 import numpy as np
 
-from scripts.continual.bounce_pitch import response, strength
+from scripts.continual.bounce_pitch import strength
 from scripts.continual.bounce_motion import lift_note
 from scripts.continual.bounce_equilibrium import Equilibrium
 from scripts.continual.bounce_guide import guide, suggested_height
@@ -17,7 +17,7 @@ from .checkpoint import Checkpoints, identity
 from .profile_comparison import ProfileComparison
 from .desk import Desk
 from .encounter import Encounter, Observer
-from .practice import check, save
+from .practice import check, initial_response, save
 from .sandbox_stream import IdleGap, Session
 from .waiting import save_wait, renew
 
@@ -95,6 +95,8 @@ class Ready:
             # Motor output and return keep the original 30 Hz schedule.
             due = max(due+1/30,start+.030)
             yield data,start+.050
+            if trial is not None and getattr(trial.session,"pending_verified",None) is not None:
+                due = max(due,trial.session.pending_verified["sampled"]+.009)
             if trial is not None and trial.active is None and trial.session.log:
                 row = trial.session.log[-1]
                 # Only reschedule after an idle feedback read with no output.
@@ -164,6 +166,8 @@ class Ready:
             trial.frames.use_edge(enabled=self.pitch_weight==0.,grip=True,reactive=self.reactive)
             session.retain_profiles = self.continuous
             session.flexible_wait = self.reactive
+            if self.reactive:
+                session.interrupted = lambda: self.stop.is_set() or self.reset.is_set()
             if not comparison:
                 # Keep only pre-hold outline measurements for post-hold replay.
                 references = []
@@ -198,7 +202,7 @@ class Ready:
                         drive = "measured2"
                     trial.use_strong_wrist(profile=drive if self.drive_opening else "maximum1")
                     if self.reactive:
-                        trial.use_damping()
+                        trial.use_damping(smooth=True)
                         trial.use_rise_drive(unload=True)
                 note = lift_note(trial.home,trial.limits)
         learner = trial.drop.learner
@@ -230,6 +234,8 @@ class Ready:
                     return trial.active is not None
                 before = trial.active
                 row = trial.cycle(latest if refresh else data,deadline)
+                if row is None:  # A suppressed status is not a command exchange.
+                    continue
                 if refresh:
                     pair = trial.frames.palette.pair if trial.frames.palette else None
                     searching = trial.active is None and not trial.frames.locked(row["sampled"])
@@ -320,7 +326,7 @@ class Ready:
                     if not comparison and trial.window is not None and trial.window.samples:
                         self.response_prior = trial.window.export()
                     if trial.pitch_weight is not None:
-                        weight = strength(response(session.log,trial.active))
+                        weight = strength(initial_response(session.log,trial.active))
                         if weight is not None:
                             self.pitch_weight = weight
                     folder = store.path.parent if comparison else self.root
