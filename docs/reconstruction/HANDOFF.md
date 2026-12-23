@@ -1,6 +1,10 @@
 # M1B research handoff
 
-## Current checkpoint · December 23 · CL697
+## Current checkpoint · December 23 · CL698
+
+[CL698](../../artifacts/cl698_action_identity/README.md) rebuilt both priors and reproduced all 4,650 issued commands on the 24 reset, joint-frozen and cold records from CL692/694. Keep the original flight results. The simulation trains on internal proposals, including 597 odd pitch changes with no write. Rotating joint labels preserved 7/8 first changes from frozen. On fixed histories the correct proposal labels beat frozen but lost to rotated, delayed and zero labels on both panels. Issued labels recovered issued increments better on 8/8. The real branch already trains separately on acknowledged actions. Compare those memory semantics, keep the reference path separate as CL458 warned, and test flight outcomes under native physics. V8 analysis only. Native simulation and Node loaders still await the cloud machine.
+
+## Previous checkpoint · December 23 · CL697
 
 [CL697](../../artifacts/cl697_desk_forecast/README.md) forecast pitch travel over two reads on eight R8 logs. Use the current measured angle plus predicted change as the benchmark (0.150° vs curve alone 0.219°). Stop the online residual (0.138° vs 0.140° frozen, worse than frozen in both paired videos). These forecasts describe the observed controller only. CL696's changed-action limitations remain. Continue the CL694 action-association audit, then native policy tests when available.
 
