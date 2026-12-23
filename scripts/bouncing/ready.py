@@ -66,6 +66,7 @@ class Ready:
         self.number = 0
         self.pitch_weight = 0.
         self.response_prior = None
+        self.returned_at = None
 
     def session(self,*,returning=False):
         settings = self.settings
@@ -116,6 +117,7 @@ class Ready:
         for _,deadline in self.windows():
             row = session.cycle(back,back.choose,deadline=deadline)
             if back.arrived(row):
+                self.returned_at = row["ack"]
                 return True
             if len(session.log)>=60:
                 error = np.rad2deg(np.abs(np.array(row["q"][:5])-self.home))
@@ -142,12 +144,14 @@ class Ready:
         rig = self.rig
         if isinstance(rig,Desk):
             # Reacquire after each return, never carry a stale pixel origin.
+            since = self.returned_at if self.reactive else None
             for data,_ in self.windows():
                 try:
-                    rig = Desk.acquire(rig.arm,self.home,data,rig.key[1])
+                    rig = Desk.acquire(rig.arm,self.home,data,rig.key[1],since=since)
                 except ValueError:
                     self.notify("Finding paddle","Keep the whole paddle face in view. Waiting in hold.")
                     continue
+                self.returned_at = None
                 break
             else:
                 return False
@@ -165,6 +169,8 @@ class Ready:
                 references = []
                 if isinstance(rig,Desk):
                     for row in data["table"][-10:]:
+                        if since is not None and row["stamp"]<=since:
+                            continue
                         marks = row.get("registered",row)
                         if marks.get("scene")==rig.scene:
                             references.append(dict(blade=marks.get("blade"),shape=marks.get("shape")))
@@ -189,7 +195,7 @@ class Ready:
                 if self.strong_wrist:
                     drive = "drive3" if self.predictive else "drive2"
                     if self.reactive:
-                        drive = "measured1"
+                        drive = "measured2"
                     trial.use_strong_wrist(profile=drive if self.drive_opening else "maximum1")
                     if self.reactive:
                         trial.use_damping()
@@ -301,7 +307,7 @@ class Ready:
             if ring is not None:
                 self.feed.drop_ring = None
             if refresh and trial.active is None and not comparison:
-                if locks:
+                if locks or self.reactive:
                     save_wait(trial,locks,reason,self.root)
                 if trial.frames.profile_comparison is not None:
                     trial.frames.profile_comparison.clear()

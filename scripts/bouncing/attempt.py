@@ -7,6 +7,7 @@ from scripts.continual.bounce_sweep import Sweep
 from scripts.continual.bounce_feedback import Feedback
 from scripts.continual.bounce_anchor import WarmFlight
 from scripts.continual.bounce_opening import descending, drive
+from scripts.continual.bounce_staggered import staggered
 from scripts.continual.bounce_release import Descent
 from .encounter import Encounter, RANGE_ROLES, PAN_ROLES, FEEDBACK_ROLES, LAST_ROLES
 from .feed import Frames
@@ -53,6 +54,7 @@ class Attempt:
         self.opening = None
         self.opening_profile = None
         self.opening_used = False
+        self.staggered = False
         self.return_cue = None
         self.contrast = None
         self.stroke_origin = False
@@ -207,21 +209,21 @@ class Attempt:
         if (type(self.pitch_projection) is not (FeedbackPitch if self.reactive else Recent)
                 or self.drop.reads or self.opening is not None):
             raise ValueError("Strong wrist requires a new ascent controller")
-        if (profile not in ("maximum1","drive1","drive2","drive3","measured1")
-                or (profile=="measured1")!=self.reactive):
+        if (profile not in ("maximum1","drive1","drive2","drive3","measured1","measured2")
+                or (profile in ("measured1","measured2"))!=self.reactive):
             raise ValueError("Invalid strong wrist profile")
         if profile=="drive3":
             from scripts.continual.bounce_return_cue import ReturnCue
             if self.intercept is None:
                 raise ValueError("Expected predictive tracking for timed returns")
             self.return_cue = ReturnCue()
-        mode = "graded" if profile in ("drive3","measured1") else "maximum"
+        mode = "graded" if profile in ("drive3","measured1","measured2") else "maximum"
         self.opening = Advance(self.pitch_projection,self.window,mode=mode)
         self.opening_profile = profile
 
     def use_damping(self):
         from scripts.continual.bounce_damping import Damping
-        if (self.opening_profile!="measured1" or self.window is None
+        if (self.opening_profile not in ("measured1","measured2") or self.window is None
                 or self.damping is not None or self.drop.reads):
             raise ValueError("Damping needs a fresh measured stroke")
         self.damping = Damping()
@@ -472,9 +474,12 @@ class Attempt:
                 if self.rise_drive is not None:
                     action = self.rise_drive.apply(self.readout,action)
                 action = np.clip(action,-cap,cap)
-                if self.opening_profile in ("drive1","drive2","drive3","measured1") and self.opening.steps==1:
-                    if descending(self.marks,self.samples,self.frames.wrist_times,self.session.last,
-                                  relative=self.opening_profile!="drive1"):
+                if self.opening_profile in ("drive1","drive2","drive3","measured1","measured2") and self.opening.steps==1:
+                    args = self.marks,self.samples,self.frames.wrist_times,self.session.last
+                    paired = descending(*args,relative=self.opening_profile!="drive1")
+                    if not paired and self.opening_profile=="measured2" and self.session.last==self.active:
+                        self.staggered = staggered(*args)
+                    if paired or self.staggered:
                         lifted = drive(action,self.stride,self.window.vertical)
                         self.opening_used = bool(np.any(lifted!=action))
                         action = lifted

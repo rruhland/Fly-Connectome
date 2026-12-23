@@ -18,9 +18,28 @@ def renew(trial,sampled):
                 (anchor is not None and sampled-anchor[0]<.25))
 
 
+def visible_fall(samples,marks):
+    """Broad diagnostic for an unlocked wait. Never used to control the arm."""
+    previous = None
+    for s,(blade,mark,_) in zip(samples,marks):
+        if blade is None or mark is None:
+            continue
+        t = s["stamp"]
+        x,y,r = mark
+        if previous is not None:
+            when,u,v,a = previous
+            if (0<t-when<.16 and .55*a<r<1.6*a and abs(x-u)<2.*a
+                    and y-v>.75*a and abs(x-blade[0])<5*r and y<blade[1]+r):
+                return True
+        previous = t,x,y,r
+    return False
+
+
 def save_wait(trial,locks,reason,root):
     """Best effort after idle exit. Never feed a suspected miss to the inverse."""
-    if trial.active is not None or not locks or any(r["wrote"] for r in trial.session.log):
+    if trial.active is not None or any(r["wrote"] for r in trial.session.log):
+        return
+    if not locks and not visible_fall(trial.samples,trial.marks):
         return
     # Stopping at a fresh green prompt should not replace a previous
     # loss of lock. Keep an interrupted hold if a camera mark disappeared.
@@ -36,7 +55,9 @@ def save_wait(trial,locks,reason,root):
     trial.frames.save_context(data)
     try:
         encoded = json.dumps(data,allow_nan=False).encode()
-        with atomic(root/"waiting"/"latest.json") as handle:
+        # One rolling file for sighted motion before lock. It may be a hand.
+        name = "latest.json" if locks else "unlocked.json"
+        with atomic(root/"waiting"/name) as handle:
             handle.write(encoded)
         if any(not locked for _,locked in locks):
             # Keep separate numeric traces of missed drops across Ready windows.

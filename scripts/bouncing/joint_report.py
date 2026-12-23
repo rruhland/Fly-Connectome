@@ -75,6 +75,8 @@ def report(paths,output,*,speed=None):
         reactive = "Reactive 3" if data.get("clearance") else "Reactive 2" if data.get("damping") else "Reactive"
         if data.get("clearance")=="rise2":
             reactive = "Reactive 4"
+        if data.get("strong_wrist")=="measured2":
+            reactive = "Reactive 5"
         names = {"react1":reactive,"bridge2":"Predictive 3",
                  "bridge1":"Predictive 2" if data.get("strong_wrist")=="drive3" else "Predictive 1"}
         runs.append(dict(file=path.name,time=datetime.fromtimestamp(int(path.stem)/1e9).strftime("%H:%M:%S"),

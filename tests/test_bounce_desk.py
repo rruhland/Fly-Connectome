@@ -324,7 +324,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     weight = 0.
     for i,path in enumerate(files):
         data = json.loads(path.read_bytes())
-        version = "measured1" if reactive else "drive3" if predictive else "drive2"
+        version = "measured2" if reactive else "drive3" if predictive else "drive2"
         assert (data.get("strong_wrist")==(version if drive else "maximum1"))==strong
         if drive and not i:
             assert data["summary"]["end"]=="Timing discontinuity"
@@ -342,6 +342,10 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                 assert data["damping"]=="feedback1"
                 assert data["clearance"]=="rise2"
                 assert isinstance(data["summary"]["unwind"],list)
+                with pytest.raises(ValueError,match="Staggered opening mismatch"):
+                    bad = json.loads(path.read_bytes())
+                    bad["summary"]["staggered"] = not bad["summary"]["staggered"]
+                    replay_record(model,bad)
                 if not i and short_gap:
                     wait, = [r for r in data["exchanges"] if r.get("idle_gap")]
                     assert not wait["wrote"] and wait["sampled"]<data["active"]

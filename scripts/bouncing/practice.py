@@ -203,8 +203,10 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
             if trial.unstick is not None:
                 record["clearance"] = "rise2"
                 stats["unwind"] = [t for t in trial.unstick.changes if t in acknowledged]
-        if trial.opening_profile in ("drive2","drive3","measured1"):
+        if trial.opening_profile in ("drive2","drive3","measured1","measured2"):
             stats["opening_scaled"] = trial.opening_used
+        if trial.opening_profile=="measured2":
+            stats["staggered"] = trial.staggered
         if trial.opening_profile=="drive3":
             stats["return_cues_ms"] = [row for row in trial.return_cue.used if row[0] in completed]
         extra = trial.opening.extra
@@ -554,8 +556,10 @@ def replay_record(model,data,*,audit=None):
             raise ValueError(f"Unexpected target rounding at exchange {i}")
         trial.acknowledge(issued)
         previous = r
-    if data.get("strong_wrist") in ("drive2","drive3","measured1") and data["summary"].get("opening_scaled") is not trial.opening_used:
+    if data.get("strong_wrist") in ("drive2","drive3","measured1","measured2") and data["summary"].get("opening_scaled") is not trial.opening_used:
         raise ValueError("Opening lift mismatch")
+    if data.get("strong_wrist")=="measured2" and data["summary"].get("staggered") is not trial.staggered:
+        raise ValueError("Staggered opening mismatch")
     if data.get("clearance")=="rise2" and data["summary"].get("unwind")!=trial.unstick.changes:
         raise ValueError("Unwind mismatch")
     if data.get("clearance") in ("rise1","rise2") and data["summary"].get("rise_feedback")!=trial.rise_drive.events:

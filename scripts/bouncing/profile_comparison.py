@@ -20,6 +20,9 @@ class ProfileComparison:
         self.references = references
         self.recent = deque(maxlen=18)
         self.locked = ()
+        self.anchors = deque(maxlen=self.recent.maxlen)
+        self.locked_anchors = ()
+        self.witnesses = []
 
     def append(self,frame,color,other,clock,blade,pair,rest):
         # References to already processed buffers. No image analysis here.
@@ -28,20 +31,31 @@ class ProfileComparison:
             self.clear()
             return
         self.recent.append((frame,color,other,clock,blade,pair))
+        self.anchors.append(rest)
         if rest is not None:
             self.locked = tuple(self.recent)
+            self.locked_anchors = tuple(self.anchors)
 
     def clear(self):
         self.recent.clear()
         self.locked = ()
+        self.anchors.clear()
+        self.locked_anchors = ()
 
     def finish(self,released):
         """Only emit numeric timing and counts. Free the frames even on failed fits."""
+        self.witnesses = []
         try:
             if not self.locked or not any(row[2] is not None for row in self.locked):
                 return None
             if released and self.locked[-1] is not self.recent[-1]:
                 return None
+            if self.grip:
+                from scripts.continual.bounce_early_optical import witnesses
+                try:
+                    self.witnesses = witnesses(self.locked,self.locked_anchors)
+                except (ValueError,TypeError,IndexError,cv2.error,np.linalg.LinAlgError):
+                    pass
             result = compare(self.locked,self.blade,self.enabled,released,grip=self.grip)
             if result is not None and self.references:
                 try:

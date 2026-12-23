@@ -15,13 +15,20 @@ class Desk:
             self.quality["scene"] = scene
 
     @classmethod
-    def acquire(cls,arm,q,data,fast):
+    def acquire(cls,arm,q,data,fast,*,since=None):
         # Treat the user's natural drop pose as level. Never change encoder zeros.
+        table = data["table"]
+        if since is not None:
+            # A rolling preview can still be dominated by the previous lift.
+            # Use distinct new exposures, including on a textured background.
+            table = list({r["stamp"]:r for r in table if r["stamp"]>since}.values())[-4:]
+            if len(table)<3:
+                raise ValueError("Waiting for the returned paddle.")
         angles = np.arange(-90.,91.)
         qs = np.tile(np.asarray(q,float),(len(angles),1))
         qs[:,4] += np.deg2rad(angles)
         roll = float(angles[np.argmax(arm.pose(qs)[:,5])])
-        rows = [r.get("registered",r) for r in data["table"]]
+        rows = [r.get("registered",r) for r in table]
         scene = rows[-1].get("scene") if rows else None
         current = [r for r in rows if r.get("scene")==scene]
         if current and current[-1].get("texture") is False:
@@ -140,6 +147,8 @@ class DeskFrames:
                     record["gap_grip"] = self.carry.gaps
         if self.profile_comparison is not None:
             result = self.profile_comparison.finish(self.track.released)
+            if self.profile_comparison.witnesses:
+                record["wrist_witnesses"] = self.profile_comparison.witnesses
             if result is not None:
                 record["profile_comparison"] = result
 

@@ -62,6 +62,22 @@ def test_replay_untriggered_window_offline(tmp_path,case):
     assert json.loads(path.read_bytes())==raw
 
 
+def test_unlocked_fall_is_separate_from_a_missed_green_prompt(tmp_path):
+    t = window("quiet")
+    t.frames.track.rest = None
+    save_wait(t,[],"Hold",tmp_path)
+    path = tmp_path/"waiting/unlocked.json"
+    assert not path.exists()
+    t.marks[-1][1] = [400,212,24]
+    save_wait(t,[],"Hold",tmp_path)
+    raw = json.loads(path.read_bytes())
+    assert raw["locks"]==[] and len(raw["rows"])==9
+    assert not (tmp_path/"waiting/latest.json").exists()
+    t.session.log[-1] = dict(wrote=True)
+    save_wait(t,[],"wrote",tmp_path)
+    assert json.loads(path.read_bytes())==raw
+
+
 def test_wait_rollover_preserves_recent_hold_only():
     t = window("quiet")
     assert not renew(t,.456)

@@ -31,6 +31,20 @@ class IdleGap(Exception):
     """Discard stale pre-release observations while the same target is held."""
 
 
+def verification_counts(follower):
+    """Summarize completed owner checks. No extra serial reads or retries."""
+    health = getattr(follower,"last_health",None)
+    if not isinstance(health,dict) or health.get("phase")!="validated":
+        return []
+    checks = health.get("temperature_verification")
+    if not isinstance(checks,dict):
+        return []
+    return [dict(joint=joint,outcome=detail["outcome"],checks=len(detail["confirmations_c"]))
+            for joint,detail in checks.items() if joint in JOINTS and isinstance(detail,dict)
+            and isinstance(detail.get("outcome"),str)
+            and isinstance(detail.get("confirmations_c"),list)]
+
+
 class Session:
     """An already-held PreviewFollower with the LeLab CartesianPath profile."""
 
@@ -78,6 +92,7 @@ class Session:
             q = np.asarray(self.cart.q_from_raw(actual))
             anchor = np.asarray(self.cart.q_from_raw(ref))
             gap = self.last is not None and not .016 <= sampled-self.last <= .055
+            checks = verification_counts(f) if sampled-start>.030 else None
             waiting = (gap and self.flexible_wait and self.idle_readback and learner.active is None
                        and self.log and idle_interval(self.log[-1],anchor,sampled))
             if gap and not waiting:
@@ -86,6 +101,8 @@ class Session:
                 self.interval_fault = dict(previous=self.last,start=start,sampled=sampled,
                                            interval_ms=1000*(sampled-self.last),
                                            status_ms=1000*(sampled-start))
+                if checks:
+                    self.interval_fault["temperature_verification"] = checks
                 if self.idle_readback and learner.active is None:
                     raise IdleGap()
                 learner.reset()
@@ -126,6 +143,8 @@ class Session:
                 row.update(sensed=sensed,chosen=chosen)
             if waiting:
                 row["idle_gap"] = True
+            if checks:
+                row["temperature_verification"] = checks
             if retained:
                 row["retained"] = True
             if not idle:

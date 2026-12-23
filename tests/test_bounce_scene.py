@@ -69,6 +69,23 @@ def test_featureless_camera_shift_reacquires_only_while_waiting():
     assert not new.changed(data,waiting=True) and new.blade[1]==370
 
 
+def test_new_drop_cannot_inherit_the_raised_blade_from_the_previous_stroke():
+    from scripts.experimental.tt1065_rotary_transfer import Arm
+    from scripts.bouncing.desk_score import HOME
+    def row(i,y):
+        return dict(stamp=i*.05,registered=dict(scene=1,texture=True,blade=[385,y],
+                                               shape=np.diag([56**2,18**2])))
+    rows = [row(i,333.5) for i in range(10)]
+    rows.extend([row(10,352.7),row(11,352.7),row(11,352.7)])
+    data = dict(table=rows)
+    assert Desk.acquire(Arm(),HOME,data,False).blade[1]==333.5
+    with pytest.raises(ValueError):
+        Desk.acquire(Arm(),HOME,data,False,since=.45)
+    rows.append(row(12,352.7))
+    fresh = Desk.acquire(Arm(),HOME,data,False,since=.45)
+    np.testing.assert_allclose(fresh.blade,[385,352.7,56])
+
+
 def test_registered_and_raw_coordinates_stay_separate():
     from scripts.experimental.tt1065_rotary_transfer import Arm
     from scripts.bouncing.desk_score import HOME

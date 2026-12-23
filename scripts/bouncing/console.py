@@ -144,8 +144,10 @@ class Operator:
             self.history(path)
             if trial.desk:
                 title,details = motion_text(trial.motion)
-                if trial.opening_profile in ("drive2","drive3","measured1"):
+                if trial.opening_profile in ("drive2","drive3","measured1","measured2"):
                     opening = "Lift amplified" if trial.opening_used else "Standard lift"
+                    if trial.opening_used and trial.staggered:
+                        opening = "Wrist first · amplified"
                     title = f"{opening}    ·    {title}"
                 if trial.reactive:
                     detail = (f"Measured   ·   Wrist reads {len(trial.relay.used)}"
@@ -379,7 +381,7 @@ class Window:
         if owner.continuous:
             mode = "PREDICTIVE 3  ·  3° MAX"
         if owner.reactive:
-            mode = "REACTIVE 4  ·  3° MAX"
+            mode = "REACTIVE 5  ·  3° MAX"
         mode += f"  ·  {owner.stroke_speed}°/s"
         mode += f"  ·  OUTPUT {owner.arm_output}"
         line(label(f"CL694   /   {mode}  •  ONLINE LEARNING",10,MUTED),0)

@@ -3,7 +3,7 @@
 ## Current experiment
 
 Open **[Bounce-Reactive.cmd](Bounce-Reactive.cmd)** for the current black-face grip.
-The window should show **REACTIVE 4**, 100°/s and output 400. The cameras run
+The window should show **REACTIVE 5**, 100°/s and output 400. The cameras run
 directly in the app, so close any other camera preview first. Keep both options
 unchecked. This is an attended drop experiment. It starts in Standby.
 
@@ -20,8 +20,13 @@ this grip. Direct joint control still uses CL694's learned timing. The adapter
 uses measured sightings, pauses on lost tracking, and damps accumulated
 lift using the encoders. A visible rise and descent adjust the next lift
 proposal toward a 16 cm rise. It cannot yet steer from measured lateral ball
-position in this mode. See [Desk 59](artifacts/real_bouncing/desk59/README.md)
-for hardware results, comparison modes, replay and joint charts.
+position in this mode. After each return the app waits for fresh paddle
+images. **Wrist first · amplified** means the wrist saw a descent one
+frame before the table confirmed it. That can increase the first lift to
+3° per pitch axis, including on a false release. It does not start a
+stroke on wrist motion alone. See [Desk 60](artifacts/real_bouncing/desk60/README.md)
+for timing, the physical Reactive 4 results and the Reactive 5 replay.
+See [Desk 59](artifacts/real_bouncing/desk59/README.md) for earlier trials.
 
 ## Previous red-face experiments
 
