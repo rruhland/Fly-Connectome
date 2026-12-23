@@ -1,0 +1,90 @@
+{
+  "nominal_pitch_onset_ms": 32,
+  "unit": "reads with a conditional pitch request",
+  "groups": {
+    "online": {
+      "all": {
+        "reads": 427,
+        "above_ceiling": 325,
+        "clipped": 312,
+        "eight_count": 302,
+        "reversed": 158,
+        "new_disturbance": 14
+      },
+      "forecast_before_onset": {
+        "reads": 56,
+        "above_ceiling": 56,
+        "clipped": 55,
+        "eight_count": 55,
+        "reversed": 28,
+        "new_disturbance": 0
+      },
+      "impact_before_onset": {
+        "reads": 51,
+        "above_ceiling": 51,
+        "clipped": 50,
+        "eight_count": 50,
+        "reversed": 21,
+        "new_disturbance": 0
+      }
+    },
+    "frozen": {
+      "all": {
+        "reads": 437,
+        "above_ceiling": 347,
+        "clipped": 209,
+        "eight_count": 215,
+        "reversed": 85,
+        "new_disturbance": 14
+      },
+      "forecast_before_onset": {
+        "reads": 66,
+        "above_ceiling": 64,
+        "clipped": 22,
+        "eight_count": 21,
+        "reversed": 3,
+        "new_disturbance": 0
+      },
+      "impact_before_onset": {
+        "reads": 56,
+        "above_ceiling": 54,
+        "clipped": 30,
+        "eight_count": 30,
+        "reversed": 12,
+        "new_disturbance": 0
+      }
+    },
+    "broken": {
+      "all": {
+        "reads": 398,
+        "above_ceiling": 333,
+        "clipped": 317,
+        "eight_count": 310,
+        "reversed": 196,
+        "new_disturbance": 14
+      },
+      "forecast_before_onset": {
+        "reads": 62,
+        "above_ceiling": 62,
+        "clipped": 62,
+        "eight_count": 62,
+        "reversed": 52,
+        "new_disturbance": 0
+      },
+      "impact_before_onset": {
+        "reads": 54,
+        "above_ceiling": 54,
+        "clipped": 54,
+        "eight_count": 51,
+        "reversed": 40,
+        "new_disturbance": 0
+      }
+    }
+  },
+  "hashes": {
+    "artifacts/cl739_joint_moments/part-0.json.gz": "ebf2bd878d1ba1ad77c2f3c6983696e2f5cb057b74f7aa1c9ec82fbf20cdc948",
+    "artifacts/cl739_joint_moments/part-1.json.gz": "225d45d4fde1c86c13863338802e38cf51b855cc96ca3b1b83e0a77f519d0712",
+    "artifacts/cl739_joint_moments/part-2.json.gz": "168134fe2030e49e7a4787ab54dd03b2fbae9fd791fb4d0b9051f3c924f33f38",
+    "artifacts/cl739_joint_moments/part-3.json.gz": "c7f2fffed98623b6f5a6deb8f9100f541bd508627e2b4fb2b6e937c13095afbd"
+  }
+}
