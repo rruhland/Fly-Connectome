@@ -81,6 +81,15 @@ the checkbox to resume the main learner. [Control 16](artifacts/real_bouncing/co
 found both gains and regressions from carrying state. A growing update
 count measures experience. Score performance separately.
 
+**Recent camera rises** shows up to five completed drops, oldest first.
+Zero means the cameras detected no complete rise. A question mark means
+the estimate was unavailable. Ready reloads the history for this arm and
+prior. Main practice uses `progress.json` beside the checkpoint and fresh
+starts use `comparison/progress.json`. Both files record starting and
+final update counts and the number of rises in the target band. The motor
+never reads these summaries. [Vision 14](artifacts/real_bouncing/vision14/README.md)
+checks continuous checkpointing during simulated camera motion.
+
 **Last-drop readout.** After hold, the window estimates how many times
 the cameras saw the ball rise from the paddle, the median height and
 how many estimates fell in the 12–20 cm target band. Missed views or a

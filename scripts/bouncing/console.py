@@ -17,6 +17,7 @@ from .identify import profile
 from .impact_memory import remember
 from .learner import CL694
 from .practice import check, save
+from . import progress
 from .ready import Ready
 from .ready_views import Views, load_fit, save_fit, survey
 from .return_memory import remember as remember_return
@@ -56,10 +57,25 @@ class Operator:
         tag = "Comparison saved separately" if self.comparison else "Saved locally"
         self.events.put(("memory",f"{tag}    ·    {count:,} motor updates",None))
 
+    def history(self,record=None):
+        # This display is independent of the motor save and can be unavailable.
+        folder = self.impact.parent
+        if self.comparison:
+            folder = folder/"comparison"
+        path = folder/"progress.json"
+        try:
+            rows = progress.recent(path) if record is None else progress.append(path,record)
+            text = progress.describe(rows,self.comparison)
+        except Exception:
+            traceback.print_exc()
+            text = "Recent camera estimates unavailable"
+        self.events.put(("history",text,None))
+
     def record(self,trial,reason,*,demo,root):
         path = save(trial,reason,demo=demo,root=root)
         self.events.put(("result",outcome_text(trial.outcome),None))
         if not demo:
+            self.history(path)
             lines = []
             for name,fit,store in (("Rise height",remember,self.impact),
                                    ("Return position",remember_return,self.impact.with_name("return.json"))):
@@ -127,6 +143,7 @@ class Operator:
                            role=role,committed=self.committed)
         with controller.checkpoints(q) as store:
             self.impact = store.path.with_name("impact.json")
+            self.history()
             count = store.memory.updates if store.memory else 0
             status = f"Restored {count:,} motor updates" if count else "Starting from CL694"
             if self.comparison:
@@ -217,11 +234,12 @@ class Window:
             self.images.append(img)
             self.captions.append(caption)
         bar = tk.Frame(root,bg=BG)
-        self.result = line(label("Camera estimate    ·    Waiting for a completed drop",11,MINT,pady=6),5)
+        self.result = line(label("Camera estimate    ·    Waiting for a completed drop",11,MINT,pady=2),5)
         self.prediction = line(label("Rise height and return position    ·    Evaluated after each drop",
-                                     10,MUTED,height=2),6)
-        self.memory = line(label("Motor memory    ·    Ready restores saved learning and turns on autosave",10,MUTED),7)
-        line(bar,8)
+                                     10,MUTED,height=2),7)
+        self.history = line(label("Recent camera rises    ·    Ready loads previous results",10,MUTED),6)
+        self.memory = line(label("Motor memory    ·    Ready restores saved learning and turns on autosave",10,MUTED),8)
+        line(bar,9)
         def button(name,command,color="#33434e",fg=INK):
             b = tk.Button(bar,text=name,command=command,bg=color,fg=fg,relief="flat",
                           font=("Segoe UI",11,"bold"),padx=14,pady=9,state="disabled")
@@ -232,16 +250,16 @@ class Window:
         self.reset = button("Return",owner.reset.set)
         self.hold = button("Hold  ·  Esc",self.cancel,"#ffac83",BG)
         self.release = button("Release",self.supported)
-        line(label("Ready enables torque and repeated drops. Keep the path clear and the base clamped.",10,MUTED),9)
-        line(label("Use one bus owner. Disconnect LeLab preview first. Closing requests hold.",10,MUTED),10)
+        line(label("Ready enables torque and repeated drops. Keep the path clear and the base clamped.",10,MUTED),10)
+        line(label("Use one bus owner. Disconnect LeLab preview first. Closing requests hold.",10,MUTED),11)
         self.compare = tk.BooleanVar(value=False)
         self.option = line(tk.Checkbutton(root,text="Compare fresh starts each drop   ·   Save separately",
                            variable=self.compare,anchor="w",bg=BG,fg=MUTED,selectcolor=BG,
-                           activebackground=BG,activeforeground=MINT,font=("Segoe UI",10)),11)
+                           activebackground=BG,activeforeground=MINT,font=("Segoe UI",10)),12)
         self.sweep = tk.BooleanVar(value=False)
         self.tracker = line(tk.Checkbutton(root,text="Follow gradual table camera turns   ·   Experimental",
                             variable=self.sweep,anchor="w",bg=BG,fg=MUTED,selectcolor=BG,
-                            activebackground=BG,activeforeground=MINT,font=("Segoe UI",10)),12)
+                            activebackground=BG,activeforeground=MINT,font=("Segoe UI",10)),13)
         root.bind("<Escape>",lambda event:self.cancel())
         root.protocol("WM_DELETE_WINDOW",self.close)
         self.thread = Thread(target=owner.worker)
@@ -297,6 +315,8 @@ class Window:
                 break
             if event=="result":
                 self.result.configure(text=a)
+            elif event=="history":
+                self.history.configure(text=a)
             elif event=="prediction":
                 self.prediction.configure(text=a)
             elif event=="memory":
