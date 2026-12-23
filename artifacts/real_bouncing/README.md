@@ -69,6 +69,8 @@ bounced the physical ball here. Control of a different arm is unverified.
 | [Vision 13](vision13/README.md) | Gradual camera turns yielded 259 SWEEP rises vs 218 PAN on 24 drops. On 12 paired next drops, disk restore scored 136 vs 163 fresh. | Offer SWEEP as an experiment. It lost under mixed physics in both series. |
 | [Control 20](control20/README.md) | Saved memory reduced inverse error on all 11 resumed frozen trajectories. Recall scored 154 vs 149 fresh, falling to 57 vs 77 on switches. | Audit real practice logs. Keep recall experimental. |
 | [Body 13](body13/README.md) | On 48 new simulated attempts, remembering lateral returns cut mean error from 11.13 to 10.28 mm. Delayed commands achieved 10.27 mm. | Save and score return predictions after hold. Keep them separate from steering. |
+| [Control 21](control21/README.md) | Randomized steering produced about 9 mm of lateral response over 146 matched observations. Threshold steering scored 95 vs 94 fresh and 96 reversed. | Retain the response measurement. Reject threshold steering. |
+| [Control 22](control22/README.md) | Continuous steering scored 166 vs 110 reversed, 185 fresh and 202 frozen on 14 new simulated drops. | Keep live commands unchanged. Audit early return forecasts during replay. |
 
 Each study has a protocol, results, limitations and reproduction command.
 The panels overlap. Do not sum their wins or treat repeated simulations as

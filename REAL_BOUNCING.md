@@ -205,6 +205,13 @@ An attended session starts with `& $python -m scripts.bouncing.practice --attend
    and prints errors in encoder counts for fresh, saved and blended fits.
    Each uses the same actual commands. Smaller errors mean a closer fit.
    The first drop starts with no saved experience, so all three agree.
+   To check [earlier return predictions](artifacts/real_bouncing/control22/README.md)
+   on the same PAN or SWEEP log, use
+   `& $python -m scripts.bouncing.steering_report <file>`.
+   It replays the original controller with zero added steering, verifies
+   the recorded commands and reports distances to visible returns in mm.
+   The opposite count flags a prediction on the wrong side of center
+   along the actual offset. Each file starts with the simulation fit.
 
 After hold, practice prints [optical estimates](artifacts/real_bouncing/vision09/README.md).
 Version 2 replay also computes them. Each candidate lists the time from
