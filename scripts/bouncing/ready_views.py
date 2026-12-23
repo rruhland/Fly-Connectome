@@ -381,6 +381,9 @@ class Views:
                         # The color strip shares the same 12-frame buffer.
                         if native:
                             row["edge_color"] = image
+                    elif native and index==1:
+                        # Only the post-hold comparison reads this unannotated view.
+                        row["wrist_color"] = image
                     colors = self.colors
                     if colors is not None:
                         row["spots"] = spots(image)

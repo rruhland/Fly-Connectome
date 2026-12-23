@@ -59,6 +59,7 @@ class DeskFrames:
         self.palette = None
         self.preview = None
         self.carry = None
+        self.profile_comparison = None
 
     def use_pause(self):
         """Acquire the supported drop pose before accepting an early cue."""
@@ -115,6 +116,10 @@ class DeskFrames:
                 record["edge1"] = self.carry.edges
                 record["edge_enabled"] = self.carry.enabled
                 record["ignored_jumps"] = self.carry.skipped
+        if self.profile_comparison is not None:
+            result = self.profile_comparison.finish(self.track.released)
+            if result is not None:
+                record["profile_comparison"] = result
 
     def locked(self,sampled):
         anchor = self.track.rest if self.latest_wrist else self.track.anchor
@@ -161,6 +166,12 @@ class DeskFrames:
                 self.carry.frame = t,row.get("gray"),marks.get("transform")
                 if hasattr(self.carry,"color"):
                     self.carry.color = row.get("edge_color")
+                if hasattr(self.carry,"wrist_color"):
+                    self.carry.wrist_color = wrist.get("wrist_color") if valid else None
+                if self.profile_comparison is not None:
+                    self.profile_comparison.append(
+                        self.carry.frame,row.get("edge_color"),wrist.get("wrist_color") if valid else None,
+                        self.wrist_times[-1],marks["blade"],pair,self.track.rest)
             yield t,key,marks["blade"],None,pair
 
     def point(self,t,blade,pair,center):

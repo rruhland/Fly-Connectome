@@ -12,6 +12,7 @@ from scripts.continual.bounce_color_guide import ColorGuide, low_hold
 from scripts.continual.bounce_arrival import arrival
 from .attempt import Attempt, EndTrial
 from .checkpoint import Checkpoints, identity
+from .profile_comparison import ProfileComparison
 from .desk import Desk
 from .encounter import Encounter, Observer
 from .practice import check, save
@@ -138,6 +139,9 @@ class Ready:
         if trial.desk and self.role=="pan":
             trial.frames.use_pause()
             trial.frames.use_edge(enabled=self.pitch_weight==0.)
+            if not comparison:
+                trial.frames.profile_comparison = ProfileComparison(
+                    trial.frames.track.blade,trial.frames.track.enabled)
             trial.use_relay()
             trial.start_stroke()
             trial.pitch_weight = self.pitch_weight
@@ -253,8 +257,11 @@ class Ready:
                 self.feed.colors = None
             if ring is not None:
                 self.feed.drop_ring = None
-            if refresh and locks and trial.active is None and not comparison:
-                save_wait(trial,locks,reason,self.root)
+            if refresh and trial.active is None and not comparison:
+                if locks:
+                    save_wait(trial,locks,reason,self.root)
+                if trial.frames.profile_comparison is not None:
+                    trial.frames.profile_comparison.clear()
             if trial.active is not None:
                 # On a stop, request hold before doing any blocking I/O.
                 try:

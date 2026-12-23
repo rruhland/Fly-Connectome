@@ -529,6 +529,16 @@ the falling line when a clear rebound is visible. With no descent,
 `reference` is `image` and only image-relative motion can be estimated.
 These optional diagnostics run after hold and require no setup movements.
 
+On native desk camera runs, [Desk 46](artifacts/real_bouncing/desk46/README.md)
+compares Ready's release time with a second rule that checks motion blur
+and whether the fingers followed the ball. It runs after the hold request
+or when an idle wait ends. Look for `onset.profile_comparison` in a drop
+or `profile_comparison` in `waiting/latest.json`. Positive `early_ms`
+means the second rule fired on an earlier camera frame. A null candidate
+means it had no cue by the end of the saved interval. The comparison
+is omitted without usable views or if replay disagrees with Ready.
+No video is saved. The comparison has no control over the arm.
+
 ### Single-drop practice
 
 Use the project root. The four demo commands use simulated cameras and

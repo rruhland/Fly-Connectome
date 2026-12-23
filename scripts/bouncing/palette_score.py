@@ -60,6 +60,8 @@ def instrument(rig,tone,enabled,extra=0.):
             image = wrist_frame(template,cam.color,centers,27,light,tint,
                                 np.roll(noise,round(t/DT)*23,axis=0))
             row["ball"] = tracker.locate(row["stamp"],image)
+            if getattr(rig,"wrist_color",False):
+                row["wrist_color"] = image
             # Charge for tracking raw wrist pixels even on the orange control.
             row["processed"] += .001
             if enabled:

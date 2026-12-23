@@ -49,13 +49,33 @@ def run(seed,case,patches,background,*,detectors=None):
         candidate = Carry(cam.reference)
     else:
         prior,candidate = (f(cam.reference) for f in detectors)
+    actuated = [None,None]
+    for t,frame,mark,wrist,blade in exposures(cam,rng,seed,case,patches):
+        candidate.frame = t,cv2.cvtColor(frame,cv2.COLOR_BGR2GRAY),IDENTITY
+        if hasattr(candidate,"color"):
+            candidate.color = frame
+        if detectors is not None:
+            prior.frame = candidate.frame
+        for j,detector in enumerate((prior,candidate)):
+            if not detector.released:
+                detector.observe(t,mark,wrist,blade)
+                if detector.released:
+                    actuated[j] = round(t*1000)
+        if candidate.released and prior.released:
+            break
+    if hasattr(candidate,"edges"):
+        return actuated,candidate.edges,candidate.cue
+    return actuated,candidate.events if detectors is None else candidate.checks
+
+
+def exposures(cam,rng,seed,case,patches):
+    """Stream the same synthetic hand and ball through different release detectors."""
     patch = patches[(seed//2)%len(patches)] if patches else fingers(seed)
     tracker = PersistentStreak()
     fps = cam.body.fps
     phase = rng.uniform(0.,1/fps)
     roll = rng.uniform(-14.,14.)
     clock = np.linspace(-cam.shutter,0.,9)
-    actuated = [None,None]
     for i in range(-round(.44*fps),round(.36*fps)):
         t = i/fps+phase
         if case in ("fall","follow","open","alone") and t>.205:
@@ -81,21 +101,7 @@ def run(seed,case,patches,background,*,detectors=None):
         cam.background = bg
         blade = rim_face(frame)[0]
         mark = tracker.locate(t,frame)
-        candidate.frame = t,cv2.cvtColor(frame,cv2.COLOR_BGR2GRAY),IDENTITY
-        if hasattr(candidate,"color"):
-            candidate.color = frame
-        if detectors is not None:
-            prior.frame = candidate.frame
-        for j,detector in enumerate((prior,candidate)):
-            if not detector.released:
-                detector.observe(t,mark,wrist,blade)
-                if detector.released:
-                    actuated[j] = round(t*1000)
-        if candidate.released and prior.released:
-            break
-    if hasattr(candidate,"edges"):
-        return actuated,candidate.edges,candidate.cue
-    return actuated,candidate.events if detectors is None else candidate.checks
+        yield t,frame,mark,wrist,blade
 
 
 def main():

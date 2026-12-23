@@ -21,6 +21,13 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 46](desk46/README.md) compared two-camera blur and hand motion
+against Ready. False starts fell from 42 to 24 in 432 rendered
+non-release challenges. On 192 fresh simulated drops with matched
+processing delay, both got 64 repeat returns. Both missed five of
+24 first releases after a camera turn. Ready keeps its current trigger
+and compares the new rule after hold without recording video.
+
 [Desk 45](desk45/README.md) tested the relationship between measured
 joint movement and visible paddle rotation on archived hand-guided
 movements. On 432 new simulated drops, the revised pose adjustment

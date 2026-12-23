@@ -243,7 +243,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                     mark.update(processed=t+.005,native=True)
                 if edge and x<=430 and elapsed<.05:
                     color,gray = images[x,elapsed>.01]
-                    mark.update(edge_color=color,gray=gray,transform=np.eye(2,3))
+                    mark.update(edge_color=color,wrist_color=color,gray=gray,transform=np.eye(2,3))
                 if carrying or following:
                     offset = 0 if self.challenged else round(y-154)
                     if following:
@@ -314,6 +314,9 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             early, = data["onset"]["edge1"]
             assert early["stamp"]==pytest.approx(data["active"])
             assert "edge_color" not in path.read_text()
+            assert "wrist_color" not in path.read_text()
+            audit = data["onset"]["profile_comparison"]
+            assert audit["ready"]==early["stamp"] and audit["frames"]<=18
             altered = json.loads(path.read_bytes())
             altered["onset"]["edge1"][0]["width"] = 0.
             with pytest.raises(ValueError,match="Optical reconstruction mismatch"):

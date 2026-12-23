@@ -1,0 +1,71 @@
+"""Post-hold release comparison. Never part of the tracking or motor decision."""
+from collections import deque
+
+import cv2
+import numpy as np
+
+from scripts.continual.bounce_edge import Edge
+from scripts.continual.bounce_smear import Smear
+
+
+class ProfileComparison:
+    """Keep a short prefix around the last lock, never an entire waiting period."""
+    def __init__(self,blade,enabled):
+        self.blade = blade
+        self.enabled = enabled
+        self.recent = deque(maxlen=18)
+        self.locked = ()
+
+    def append(self,frame,color,other,clock,blade,pair,rest):
+        # References to already processed buffers. No image analysis here.
+        if color is None:
+            # Never replay a different set of table samples across a gap.
+            self.clear()
+            return
+        self.recent.append((frame,color,other,clock,blade,pair))
+        if rest is not None:
+            self.locked = tuple(self.recent)
+
+    def clear(self):
+        self.recent.clear()
+        self.locked = ()
+
+    def finish(self,released):
+        """Only emit numeric timing and counts. Free the frames even on failed fits."""
+        try:
+            if not self.locked or not any(row[2] is not None for row in self.locked):
+                return None
+            if released and self.locked[-1] is not self.recent[-1]:
+                return None
+            return compare(self.locked,self.blade,self.enabled,released)
+        except (ValueError,TypeError,IndexError,cv2.error,np.linalg.LinAlgError):
+            return None
+        finally:
+            self.clear()
+
+
+def compare(window,blade,enabled,released):
+    timing = []
+    prior = Edge(blade,timing=timing,enabled=enabled)
+    candidate = Smear(blade,timing,"check",enabled=enabled)
+    times = {"ready":None,"candidate":None}
+    for frame,color,other,clock,center,pair in window:
+        timing.append(clock)
+        for k,detector in (("ready",prior),("candidate",candidate)):
+            if detector.released:
+                continue
+            detector.frame = frame
+            detector.color = color
+            if detector is candidate:
+                detector.wrist_color = other
+            detector.observe(frame[0],*pair,center)
+            if detector.released:
+                times[k] = frame[0]
+    # A cropped prefix may omit an earlier hold. Reject mismatched replays.
+    if times["ready"]!=(window[-1][0][0] if released else None):
+        return None
+    return dict(method="smear1",frames=len(window),ready=times["ready"],
+                candidate=times["candidate"],cue=candidate.cue,
+                early_ms=(round(1000*(times["ready"]-times["candidate"]),2)
+                          if all(t is not None for t in times.values()) else None),
+                blocked=len(candidate.blocked),profiles=len(candidate.probes))
