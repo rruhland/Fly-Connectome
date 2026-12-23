@@ -1,0 +1,659 @@
+{
+  "axes": [
+    "shoulder",
+    "elbow",
+    "wrist"
+  ],
+  "step_deg": 0.087890625,
+  "public": "aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91:artifacts/real_bouncing/desk65/readings.csv",
+  "gain_sha256": "24d8431939328ddbec2afea8e8a56fe27a6f21c9f71decd7338c6752e77fbc51",
+  "r8": {
+    "envelope": {
+      "traces": 8,
+      "reads": 205,
+      "subsequent_intervals": 197,
+      "read_gap_ms_p50_p95": [
+        33.32000000000005,
+        33.99000000000001
+      ],
+      "first_deg": {
+        "low": [
+          -0.7,
+          -1.49,
+          -1.23
+        ],
+        "high": [
+          -0.44,
+          -0.88,
+          -0.7
+        ]
+      },
+      "first_counts": {
+        "low": [
+          -8,
+          -17,
+          -14
+        ],
+        "high": [
+          -5,
+          -10,
+          -8
+        ]
+      },
+      "targets_deg": {
+        "low": [
+          -2.2,
+          -3.34,
+          -2.55
+        ],
+        "high": [
+          0.62,
+          0.0,
+          0.53
+        ]
+      },
+      "targets_counts": {
+        "low": [
+          -25,
+          -38,
+          -29
+        ],
+        "high": [
+          7,
+          0,
+          6
+        ]
+      },
+      "encoder_deg": {
+        "low": [
+          -1.58,
+          -3.34,
+          -2.37
+        ],
+        "high": [
+          0.53,
+          0.0,
+          0.35
+        ]
+      },
+      "later_step_counts": {
+        "low": [
+          -4,
+          -4,
+          -4
+        ],
+        "high": [
+          7,
+          8,
+          8
+        ]
+      },
+      "later_target_deg_s": {
+        "low": [
+          -10.827302125038498,
+          -10.827302125038498,
+          -10.827302125038498
+        ],
+        "high": [
+          18.53673922868331,
+          21.31327675053046,
+          21.31327675053046
+        ]
+      },
+      "sampled_encoder_deg_s": {
+        "low": [
+          -18.620268620268625,
+          -29.059316956261227,
+          -18.79927228623408
+        ],
+        "high": [
+          15.975422427035353,
+          26.458208057727003,
+          15.353418308227123
+        ]
+      },
+      "any_negative_over_four": 0,
+      "any_negative_eight": 0,
+      "any_eight": 7,
+      "mixed_sign": 6
+    },
+    "writes": 161,
+    "read_to_ack_ms_p50_p95": [
+      7.678000000000001,
+      8.282
+    ],
+    "timing": {
+      "shoulder": {
+        "onset_ms": {
+          "n": 7,
+          "median": 200.13
+        },
+        "unwind_deg": {
+          "n": 7,
+          "median": 0.0
+        },
+        "continued_negative": 2
+      },
+      "elbow": {
+        "onset_ms": {
+          "n": 8,
+          "median": 66.925
+        },
+        "unwind_deg": {
+          "n": 7,
+          "median": -0.3500000000000001
+        },
+        "continued_negative": 4
+      },
+      "wrist": {
+        "onset_ms": {
+          "n": 8,
+          "median": 133.195
+        },
+        "unwind_deg": {
+          "n": 7,
+          "median": 0.0
+        },
+        "continued_negative": 3
+      }
+    },
+    "hold56": {
+      "duration_ms": 366.9,
+      "path_deg": 1.1300000000000001,
+      "late_deg": 0.79,
+      "reversals": 2
+    }
+  },
+  "replay": {
+    "timing": {
+      "shoulder": {
+        "onset_ms": {
+          "n": 8,
+          "median": 133.495
+        },
+        "unwind_deg": {
+          "n": 7,
+          "median": -0.087890625
+        },
+        "continued_negative": 4
+      },
+      "elbow": {
+        "onset_ms": {
+          "n": 8,
+          "median": 66.675
+        },
+        "unwind_deg": {
+          "n": 7,
+          "median": -0.17578125
+        },
+        "continued_negative": 4
+      },
+      "wrist": {
+        "onset_ms": {
+          "n": 8,
+          "median": 100.105
+        },
+        "unwind_deg": {
+          "n": 7,
+          "median": -0.263671875
+        },
+        "continued_negative": 5
+      }
+    },
+    "hold56": {
+      "duration_ms": 366.9,
+      "path_deg": 0.52734375,
+      "late_deg": 0.17578125,
+      "reversals": 0
+    }
+  },
+  "cl736": {
+    "checked_unperturbed": 48,
+    "hashes": {
+      "artifacts/cl736_first_repeat/part-0.json.gz": "2a4948fc303ae0ef5230475cd52730844747c13e4b2b6539c9e0ce2e4901fa84",
+      "artifacts/cl736_first_repeat/part-1.json.gz": "519d3c1029a22d5e74f70eb9d5339a8c789b5ae2e3950bdec744d3a0293e7494",
+      "artifacts/cl736_first_repeat/part-2.json.gz": "ccc389b9dc3767e2fd5b6524b7507b51a63d0b72bf59d6f0c8df2ed2c76fe126",
+      "artifacts/cl736_first_repeat/part-3.json.gz": "a2b41e467f034e121460bcfb99c339bce69dc7e3197fcc8f619083b8c20a683e"
+    },
+    "roles": {
+      "lead": {
+        "envelope": {
+          "traces": 48,
+          "reads": 1722,
+          "subsequent_intervals": 1674,
+          "read_gap_ms_p50_p95": [
+            33.33333333333334,
+            33.33333333333337
+          ],
+          "first_deg": {
+            "low": [
+              -0.263671875,
+              -0.263671875,
+              -0.263671875
+            ],
+            "high": [
+              0.087890625,
+              0.087890625,
+              0.087890625
+            ]
+          },
+          "first_counts": {
+            "low": [
+              -3,
+              -3,
+              -3
+            ],
+            "high": [
+              1,
+              1,
+              1
+            ]
+          },
+          "targets_deg": {
+            "low": [
+              -2.63671875,
+              -2.98828125,
+              -2.900390625
+            ],
+            "high": [
+              1.58203125,
+              1.23046875,
+              1.494140625
+            ]
+          },
+          "targets_counts": {
+            "low": [
+              -30,
+              -34,
+              -33
+            ],
+            "high": [
+              18,
+              14,
+              17
+            ]
+          },
+          "encoder_deg": {
+            "low": [
+              -2.28515625,
+              -2.8125,
+              -2.28515625
+            ],
+            "high": [
+              1.669921875,
+              1.0546875,
+              1.318359375
+            ]
+          },
+          "later_step_counts": {
+            "low": [
+              -8,
+              -8,
+              -8
+            ],
+            "high": [
+              8,
+              8,
+              8
+            ]
+          },
+          "later_target_deg_s": {
+            "low": [
+              -21.09375000000005,
+              -21.09375000000005,
+              -21.09375000000005
+            ],
+            "high": [
+              21.09375000000005,
+              21.09375000000005,
+              21.09375000000005
+            ]
+          },
+          "sampled_encoder_deg_s": {
+            "low": [
+              -23.73046874999997,
+              -23.73046874999997,
+              -15.820312500000036
+            ],
+            "high": [
+              23.730468750000014,
+              23.730468750000053,
+              21.093749999999975
+            ]
+          },
+          "any_negative_over_four": 510,
+          "any_negative_eight": 396,
+          "any_eight": 621,
+          "mixed_sign": 335
+        },
+        "timing": {
+          "shoulder": {
+            "onset_ms": {
+              "n": 48,
+              "median": 100.0
+            },
+            "unwind_deg": {
+              "n": 48,
+              "median": -0.3955078125
+            },
+            "continued_negative": 48
+          },
+          "elbow": {
+            "onset_ms": {
+              "n": 48,
+              "median": 100.0
+            },
+            "unwind_deg": {
+              "n": 48,
+              "median": -0.439453125
+            },
+            "continued_negative": 48
+          },
+          "wrist": {
+            "onset_ms": {
+              "n": 48,
+              "median": 100.0
+            },
+            "unwind_deg": {
+              "n": 48,
+              "median": -0.6591796875
+            },
+            "continued_negative": 48
+          }
+        }
+      },
+      "early": {
+        "envelope": {
+          "traces": 48,
+          "reads": 1842,
+          "subsequent_intervals": 1794,
+          "read_gap_ms_p50_p95": [
+            33.333333333333336,
+            33.333333333333485
+          ],
+          "first_deg": {
+            "low": [
+              -0.263671875,
+              -0.263671875,
+              -0.17578125
+            ],
+            "high": [
+              0.087890625,
+              0.17578125,
+              0.087890625
+            ]
+          },
+          "first_counts": {
+            "low": [
+              -3,
+              -3,
+              -2
+            ],
+            "high": [
+              1,
+              2,
+              1
+            ]
+          },
+          "targets_deg": {
+            "low": [
+              -2.8125,
+              -2.98828125,
+              -2.724609375
+            ],
+            "high": [
+              1.494140625,
+              1.494140625,
+              1.58203125
+            ]
+          },
+          "targets_counts": {
+            "low": [
+              -32,
+              -34,
+              -31
+            ],
+            "high": [
+              17,
+              17,
+              18
+            ]
+          },
+          "encoder_deg": {
+            "low": [
+              -2.197265625,
+              -2.724609375,
+              -2.109375
+            ],
+            "high": [
+              1.58203125,
+              1.142578125,
+              1.142578125
+            ]
+          },
+          "later_step_counts": {
+            "low": [
+              -8,
+              -8,
+              -8
+            ],
+            "high": [
+              8,
+              8,
+              8
+            ]
+          },
+          "later_target_deg_s": {
+            "low": [
+              -21.09375000000005,
+              -21.09375000000005,
+              -21.09375000000005
+            ],
+            "high": [
+              21.09375000000005,
+              21.09375000000005,
+              21.09375000000005
+            ]
+          },
+          "sampled_encoder_deg_s": {
+            "low": [
+              -23.73046874999997,
+              -21.09375000000005,
+              -18.457031250000043
+            ],
+            "high": [
+              23.730468750000053,
+              23.730468750000053,
+              18.457031250000043
+            ]
+          },
+          "any_negative_over_four": 548,
+          "any_negative_eight": 434,
+          "any_eight": 665,
+          "mixed_sign": 363
+        },
+        "timing": {
+          "shoulder": {
+            "onset_ms": {
+              "n": 48,
+              "median": 100.00000000000003
+            },
+            "unwind_deg": {
+              "n": 48,
+              "median": -0.52734375
+            },
+            "continued_negative": 48
+          },
+          "elbow": {
+            "onset_ms": {
+              "n": 48,
+              "median": 100.0
+            },
+            "unwind_deg": {
+              "n": 48,
+              "median": -0.52734375
+            },
+            "continued_negative": 48
+          },
+          "wrist": {
+            "onset_ms": {
+              "n": 48,
+              "median": 100.0
+            },
+            "unwind_deg": {
+              "n": 48,
+              "median": -0.6591796875
+            },
+            "continued_negative": 48
+          }
+        }
+      },
+      "locked": {
+        "envelope": {
+          "traces": 48,
+          "reads": 1842,
+          "subsequent_intervals": 1794,
+          "read_gap_ms_p50_p95": [
+            33.333333333333336,
+            33.333333333333485
+          ],
+          "first_deg": {
+            "low": [
+              -0.263671875,
+              -0.263671875,
+              -0.17578125
+            ],
+            "high": [
+              0.087890625,
+              0.17578125,
+              0.087890625
+            ]
+          },
+          "first_counts": {
+            "low": [
+              -3,
+              -3,
+              -2
+            ],
+            "high": [
+              1,
+              2,
+              1
+            ]
+          },
+          "targets_deg": {
+            "low": [
+              -2.900390625,
+              -2.8125,
+              -2.4609375
+            ],
+            "high": [
+              1.318359375,
+              1.494140625,
+              1.494140625
+            ]
+          },
+          "targets_counts": {
+            "low": [
+              -33,
+              -32,
+              -28
+            ],
+            "high": [
+              15,
+              17,
+              17
+            ]
+          },
+          "encoder_deg": {
+            "low": [
+              -2.109375,
+              -2.373046875,
+              -1.845703125
+            ],
+            "high": [
+              1.318359375,
+              0.791015625,
+              1.318359375
+            ]
+          },
+          "later_step_counts": {
+            "low": [
+              -8,
+              -8,
+              -8
+            ],
+            "high": [
+              8,
+              8,
+              8
+            ]
+          },
+          "later_target_deg_s": {
+            "low": [
+              -21.09375000000005,
+              -21.09375000000005,
+              -21.09375000000005
+            ],
+            "high": [
+              21.09375000000005,
+              21.09375000000005,
+              21.09375000000005
+            ]
+          },
+          "sampled_encoder_deg_s": {
+            "low": [
+              -21.09375000000005,
+              -23.730468749999893,
+              -18.457031250000043
+            ],
+            "high": [
+              23.730468750000014,
+              23.730468750000053,
+              21.09375000000005
+            ]
+          },
+          "any_negative_over_four": 407,
+          "any_negative_eight": 279,
+          "any_eight": 440,
+          "mixed_sign": 43
+        },
+        "timing": {
+          "shoulder": {
+            "onset_ms": {
+              "n": 46,
+              "median": 100.0
+            },
+            "unwind_deg": {
+              "n": 48,
+              "median": -0.439453125
+            },
+            "continued_negative": 48
+          },
+          "elbow": {
+            "onset_ms": {
+              "n": 48,
+              "median": 99.99999999999999
+            },
+            "unwind_deg": {
+              "n": 48,
+              "median": -0.439453125
+            },
+            "continued_negative": 48
+          },
+          "wrist": {
+            "onset_ms": {
+              "n": 48,
+              "median": 100.0
+            },
+            "unwind_deg": {
+              "n": 48,
+              "median": -0.615234375
+            },
+            "continued_negative": 48
+          }
+        }
+      }
+    }
+  }
+}
