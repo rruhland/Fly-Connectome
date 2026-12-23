@@ -266,6 +266,8 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         assert data["summary"]["updates"]>n
         assert data["lenses"]==[] and data["optical"] is None
         assert data["summary"]["motion"]["samples"]>=2
+        # The fake table blade is stationary even as the encoders move.
+        assert data["summary"]["motion"]["image_sync"] is None
         assert len(data["summary"]["motion"]["response_ms"])==5
         assert max(data["summary"]["target_span_deg"])>0
         audit = replay(model,path)

@@ -205,6 +205,21 @@ estimates use the last two heights or the fall from the held height
 to project arrival in milliseconds from activation. They can be late
 by a full frame or more. They are diagnostics only.
 
+After a drop, **Image lag** estimates how far the table image trails
+measured paddle motion. Ready compares the moving red face to the
+height inferred from the encoders. It needs a visible change of direction.
+If the motion is too small or the timing is ambiguous, the usual
+observation duration stays on screen. No calibration movement is needed.
+This estimate includes camera exposure and transport relative to joint
+readback. It is separate from the displayed host age.
+
+The [alignment report](artifacts/real_bouncing/desk27/README.md) is
+saved in `summary.motion.image_sync`. When both estimates exist,
+`summary.approach.aligned_fall_ms` subtracts that delay from `fall_ms`.
+This retrospectively estimates time from activation until the ball
+would reach the starting paddle plane. A negative value suggests a late
+trigger. This estimate cannot establish contact or change motor timing.
+
 The camera line shows the latest **estimated arcs** in centimeters.
 The desk looks for a descent, a reversal near the initial paddle plane,
 an upward flight and a visible apex. A missing arc means the video

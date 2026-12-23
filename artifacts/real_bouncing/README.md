@@ -21,6 +21,15 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 27](desk27/README.md) estimates camera lag after a drop from
+registered blade motion and measured joints. In 354 simulated
+activations the estimator returned 99 fits, all within 20 ms of the
+modeled delay. Reusing that estimate for the next stroke did no
+better than a frame-rate adjustment. In a separate 192-draw experiment,
+halving added drive lag raised repeats with recovery from 82 to 96.
+Doubling speed and acceleration together reduced them to 74. No motor
+setting or timing rule changed.
+
 [Desk 26](desk26/README.md) matches ball colors across both cameras
 during the normal Ready hold. With four simulated alternatives to orange
 on a saved room background, it detected 69 of 96 drops and scored 28

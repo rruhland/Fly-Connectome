@@ -76,6 +76,8 @@ def experiment(first,count,folder,*,study="pilot",transfer=False,fps=None,backgr
         profiles = {k:b for k,b in profiles.items() if b.fps==fps}
     if reverse:
         profiles = dict(reversed(list(profiles.items())))
+    if comparison is not None and hasattr(comparison,"profiles"):
+        profiles = comparison.profiles(profiles)
     roles = dict(prior="pan",relative="pan")
     if comparison is not None:
         roles = comparison.roles

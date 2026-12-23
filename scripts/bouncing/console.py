@@ -56,6 +56,9 @@ def motion_text(report):
     speed = report["estimated_up_mm_s"]
     rate = "" if speed is None else f"    ·    {speed} mm/s peak up"
     title = f"Estimated lift {report['estimated_lift_mm']:.1f} mm{rate}    ·    {report['span_ms']} ms observed"
+    sync = report.get("image_sync")
+    if sync:
+        title = f"Lift ≈ {report['estimated_lift_mm']:.1f} mm{rate}    ·    Image lag ≈ {sync['delay_ms']} ms"
     details = (f"Shoulder / elbow / wrist flex    ·    Target change {angles('target_deg')}\n"
                f"Measured span {angles('travel_deg')}    ·    Response {delays}")
     mark = report.get("start_mark")
