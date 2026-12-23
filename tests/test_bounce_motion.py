@@ -54,6 +54,13 @@ def test_no_motion_over_a_sustained_change_is_visible_after_hold():
     from scripts.bouncing.console import motion_text
     data = record([0,0,.1,.4,.8,1.3,1.5])
     report = motion_report(data,Arm())
+    assert "Output cap" not in motion_text(report)[1]
+    for row in data["exchanges"]:
+        row.update(wrote=True,output_caps_raw=[160,150,150,150,160,80])
+    data["exchanges"][-1]["output_caps_raw"][2] = 110
+    measured = motion_report(data,Arm())
+    assert measured["pitch_cap_range_raw"]==[110,150]
+    assert "Output cap 110–150 raw" in motion_text(measured)[1]
     assert report["flat_feedback_ms"]==[None,None,200,None,None]
     assert "flat 200 ms" in motion_text(report)[1]
     data["terminal_feedback"]["q"][2] = np.deg2rad(.18)

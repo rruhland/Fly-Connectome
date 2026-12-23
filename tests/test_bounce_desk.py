@@ -86,7 +86,8 @@ def test_blurred_fall_and_held_control(case):
     (False,False,.21,False),(False,False,10.3,False),(False,False,.27,False),
     (False,False,.24,False),(False,False,.25,False),(False,False,.30,False),
     (False,False,"rebound",False),(False,False,"leverage",False),
-    (False,False,"follow",False),(False,False,"unload",False)])
+    (False,False,"follow",False),(False,False,"unload",False),
+    (False,False,"previous",False),(False,False,"sluggish",False)])
 def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode,delay,native):
     from scripts.continual.bounce_pitch import strength
     from scripts.bouncing.desk_score import HOME, CL694, build, fake
@@ -101,14 +102,18 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     previous_split = delay=="leverage"
     if previous_split:
         from scripts.continual.bounce_leverage import Allocation
-        def leverage_only(t,*,rebound):
+        def leverage_only(t,*,rebound,reuse):
             t.pitch_projection = Allocation(t.window,t.follow)
         monkeypatch.setattr("scripts.bouncing.attempt.Attempt.use_unload",leverage_only)
     previous_unload = delay=="unload"
-    if previous_unload:
+    previous_rebound = delay=="previous"
+    sluggish = delay=="sluggish"
+    if previous_unload or previous_rebound:
         from scripts.bouncing.attempt import Attempt
         prior_unload = Attempt.use_unload
-        monkeypatch.setattr(Attempt,"use_unload",lambda t,*,rebound:prior_unload(t))
+        def previous_controller(t,*,rebound,reuse):
+            prior_unload(t,rebound=previous_rebound)
+        monkeypatch.setattr(Attempt,"use_unload",previous_controller)
     model = CL694()
     arm = build(model,HOME,"reset")[0].motor.__self__.player.arm
     f,c,s = fake()
@@ -120,9 +125,9 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     idle_gap = delay==.27
     too_low = delay==.25
     carrying = delay==.30
-    rebound = delay=="rebound" or previous_split or previous_unload
+    rebound = delay=="rebound" or previous_split or previous_unload or previous_rebound
     following = delay=="follow"
-    if rebound or following:
+    if rebound or following or sluggish:
         delay = .20
     if carrying or following:
         texture = np.random.default_rng(101).integers(0,255,(480,640),dtype=np.uint8)
@@ -143,7 +148,14 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                 self.now += .07
             assert self.now<10+2*delay
             target = f.bus.values["Goal_Position"].copy()
-            if delay==.20:
+            if sluggish and self.drop is not None:
+                # A near-stationary shoulder and elbow with a slow wrist.
+                target = self.measured.copy()
+                wrist = "wrist_flex"
+                change = f.bus.values["Goal_Position"][wrist]-target[wrist]
+                target[wrist] += max(-2,min(2,change))
+                self.measured = target.copy()
+            elif delay==.20:
                 # 12 counts per 30 Hz exchange is about 32 degrees/s.
                 # Instantaneous tracking of three maximum steps can exceed
                 # the 5 degree response estimator's validity window.
@@ -205,7 +217,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                 if too_low:
                     shift = 138. if self.moved is None else 138.*np.clip(1.-(t-self.moved)/.25,0.,1.)
                 y = 154+shift+4905*elapsed**2
-                if rebound and len(files)==1 and elapsed>.20:
+                if (rebound or sluggish) and len(files)==1 and elapsed>.20:
                     # A second flight on the drop with saved pitch response.
                     dt = elapsed-.20
                     y = 350-1550*dt+4905*dt**2
@@ -272,6 +284,8 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     weight = 0.
     for i,path in enumerate(files):
         data = json.loads(path.read_bytes())
+        assert data["drive"]["requested_speed_raw"]==398
+        assert all(("output_caps_raw" in r)==r["wrote"] for r in data["exchanges"])
         if following:
             from scripts.continual.bounce_detach import separate
             check, = data["onset"]["separation"]
@@ -334,9 +348,18 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             assert "response_window" not in data
         else:
             assert data["lift_readout"]=="contrast1"
-            profile = "leverage1" if previous_split else "unload1" if previous_unload else "rebound1"
+            profile = ("leverage1" if previous_split else "unload1" if previous_unload else
+                       "rebound1" if previous_rebound else "reuse1")
             assert data["pitch_allocation"]==profile
-            if profile=="rebound1":
+            if profile=="reuse1":
+                assert "lift_reuse_ms" in data["summary"]
+                if sluggish and i:
+                    assert data["summary"]["lift_reuse_ms"]
+                    altered = json.loads(path.read_bytes())
+                    altered["summary"]["lift_reuse_ms"] = []
+                    with pytest.raises(ValueError,match="Lift reuse timing"):
+                        replay_record(model,altered)
+            if profile in ("rebound1","reuse1"):
                 assert "rebound_ms" in data["summary"]
                 if rebound and i:
                     assert data["summary"]["rebound_ms"]
@@ -447,7 +470,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         elif not reset_scene and not native:
             # An early cue can start a small backswing, then reverse well
             # before the 100 ms response reading. Cover both transfer modes.
-            if delay==.16 and not legacy_mode:
+            if (delay==.16 and not legacy_mode) or sluggish:
                 assert data["pitch"]["weight"]==0.
             elif too_low:
                 assert data["pitch"]["weight"]==1.

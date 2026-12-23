@@ -8,6 +8,7 @@ import numpy as np
 from scripts.continual.bounce_motion import motion_report
 from .bridge import JOINTS
 from .encounter import Observer
+from .sandbox_stream import drive_profile
 
 START,RETURN,END = 9,24,42
 
@@ -45,7 +46,7 @@ def test_lift(controller,arm,*,root=Path("runs/ready/lifts")):
     rows,loads = [],[]
     record = dict(version=1,home=home.tolist(),active=None,exchanges=session.log,
                   return_at=None,table=rows,loads=loads,acceleration_raw=session.settings.acceleration,
-                  speed_deg_s=session.settings.speed_degrees,complete=False)
+                  drive=drive_profile(session),speed_deg_s=session.settings.speed_degrees,complete=False)
     try:
         for i,(data,deadline) in enumerate(controller.windows()):
             for mark in data["table"]:

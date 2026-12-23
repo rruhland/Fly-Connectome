@@ -144,14 +144,21 @@ class Attempt:
         tangent = self.drop.player.arm.tangent(self.home)
         self.window = Window(self.home,self.limits,tangent,prior)
 
-    def use_unload(self,*,rebound=False):
+    def use_unload(self,*,rebound=False,reuse=False):
         """Recover after release and optionally on subsequent visible descents."""
         from scripts.continual.bounce_rebound import Rebound
+        from scripts.continual.bounce_reuse import Reuse
         from scripts.continual.bounce_unwind import Early
         if self.pitch_projection is not None or self.drop.reads or self.window is None:
             raise ValueError("Expected a new desk response window")
         args = self.window,self.follow,self.center,lambda:self.session.last
-        self.pitch_projection = Rebound(*args) if rebound else Early(*args,fixed=True)
+        if reuse and not rebound:
+            raise ValueError("Opening lift reuse requires rebound timing")
+        if rebound:
+            projection = Reuse if reuse else Rebound
+            self.pitch_projection = projection(*args)
+        else:
+            self.pitch_projection = Early(*args,fixed=True)
 
     def reconstruct(self,t,blade,pair):
         if self.desk:

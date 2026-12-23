@@ -86,6 +86,11 @@ def motion_text(report):
         values = "   /   ".join(f"{v:+.0f}" for v in report["peak_axes_mm_s"][1:4])
         details += (f"   ·   At peak (mm/s)   {values}" if mark is not None else
                     f"\nEstimated lift at peak (mm/s)    {values}")
+    if report.get("pitch_cap_range_raw"):
+        lo,hi = report["pitch_cap_range_raw"]
+        caps = str(lo) if lo==hi else f"{lo}–{hi}"
+        separator = "   ·   " if details.count("\n")>=2 else "\n"
+        details += f"{separator}Output cap {caps} raw"
     return title,details
 
 

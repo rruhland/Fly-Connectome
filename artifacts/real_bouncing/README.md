@@ -21,6 +21,13 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 38](desk38/README.md) reuses the opening lift after a visible
+rise on slow arms. In 624 simulated attempts, two assisted hits and
+a settled return rose from 237 to 265. Only three extra successes
+came from the 224 rendered attempts. Rotating the learner's action
+labels tied or beat it on aggregate in the separate wrist comparison.
+The next hardware logs will distinguish requested and applied output caps.
+
 [Desk 37](desk37/README.md) recovers travel on later descents after
 measured upward motion. In 672 simulated attempts, three assisted
 hits with a settled return rose from 45 to 56 and two-hit returns

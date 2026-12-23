@@ -12,6 +12,20 @@ from .bridge import JOINTS, joint_target
 from scripts.continual.bounce_body import vector
 
 
+def drive_profile(session):
+    """Copy available numeric Sandbox diagnostics without another bus read."""
+    cached = getattr(session.follower,"motor_configuration",{})
+    registers = {}
+    for key in ("P_Coefficient","I_Coefficient","D_Coefficient","Minimum_Startup_Force",
+                "CW_Dead_Zone","CCW_Dead_Zone","Velocity_Unit_Factor","Maximum_Velocity_Limit",
+                "Maximum_Acceleration","Acceleration_Multiplier","Max_Torque_Limit"):
+        row = cached.get(key)
+        if isinstance(row,dict) and all(isinstance(row.get(j),(int,np.integer)) for j in JOINTS):
+            registers[key] = [int(row[j]) for j in JOINTS]
+    return dict(joints=list(JOINTS),requested_caps_raw=[session.settings.output_for(j) for j in JOINTS],
+                requested_speed_raw=session.settings.speed_raw,connection_registers=registers)
+
+
 class IdleGap(Exception):
     """Discard stale pre-release observations while the same target is held."""
 
@@ -90,6 +104,10 @@ class Session:
             row = dict(start=start,sampled=sampled,before_write=before_write,ack=end,
                        q=q.tolist(),ref=anchor.tolist(),request=requested.tolist(),
                        issued=issued.tolist(),late=not idle and end>deadline,wrote=not idle)
+            if not idle:
+                # LeLab has already verified these limits, including any
+                # reduction to the lowest available cap on the five axes.
+                row["output_caps_raw"] = [int(f.applied_output_caps[j]) for j in JOINTS]
             self.log.append(row)
             if row["late"]:
                 raise TimeoutError("Command acknowledged late")

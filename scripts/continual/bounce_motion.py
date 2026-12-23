@@ -100,10 +100,15 @@ def motion_report(record,arm):
     if len(speed) and speed.max()>0:
         i = np.flatnonzero(valid)[np.argmax(speed)]
         contributions = peak_contributions(arm,q[i],q[i+2],t[i+2]-t[i]).round(1).tolist()
-    return dict(samples=len(t),span_ms=round(1000*(t[-1]-t[0])),
+    result = dict(samples=len(t),span_ms=round(1000*(t[-1]-t[0])),
                 peak_axes_mm_s=contributions,
                 flat_feedback_ms=flat_feedback(t,q,goals),
                 target_deg=np.max(abs(goals),axis=0).round(2).tolist(),
                 travel_deg=np.rad2deg(np.ptp(q,axis=0)).round(2).tolist(),
                 response_ms=delay,estimated_lift_mm=round(float(1000*np.max(z-z[0])),1),
                 estimated_up_mm_s=round(max(0.,float(speed.max()))*1000) if len(speed) else None)
+    written = [row for row in rows if row.get("wrote")]
+    if written and all("output_caps_raw" in row for row in written):
+        caps = np.array([row["output_caps_raw"][1:4] for row in written])
+        result["pitch_cap_range_raw"] = [int(caps.min()),int(caps.max())]
+    return result

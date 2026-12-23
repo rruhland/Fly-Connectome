@@ -38,6 +38,11 @@ def test_lift_and_hold(tmp_path,cancel,tight):
     report = run_lift(ctl,Arm(),root=tmp_path)
     assert json.loads(next(tmp_path.glob("*.json")).read_bytes())==report
     assert report["complete"]==(cancel is None)
+    assert report["drive"]["joints"]==list(JOINTS)
+    assert report["drive"]["requested_speed_raw"]==398
+    assert report["drive"]["requested_caps_raw"]==[150]*6
+    assert all(row["output_caps_raw"]==report["caps"] for row in report["exchanges"])
+    assert report["motion"]["pitch_cap_range_raw"]==[150,150]
     assert f.owned==set(JOINTS)
     assert f.bus.values["Goal_Position"]==f.bus.values["Present_Position"]
     assert len(report["loads"])==len(report["table"])==(cancel or END)

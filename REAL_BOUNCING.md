@@ -231,9 +231,10 @@ After a visible rise, Ready also estimates how much each lift joint
 contributes to upward speed. It assigns a larger share of the face
 tilt correction to joints expected to contribute less. This requires
 measured pitch response from a previous drop in the session.
-The current `pitch_allocation` profile is `rebound1`. Older `unload1`
-logs retain only the first timed recovery and `leverage1` retains the
-original split rule without timed recovery.
+The current `pitch_allocation` profile is `reuse1`. Older `rebound1`
+logs retain both timed recoveries without lift reuse. Older `unload1`
+logs retain only the first recovery and `leverage1` retains the original
+split rule without timed recovery.
 The summary's `pitch_shares` gives the average requested fractions for
 shoulder, elbow and wrist before clipping, or null when unused.
 [Desk 34](artifacts/real_bouncing/desk34/README.md) reports simulation
@@ -248,6 +249,14 @@ This can reverse an increment. The log lists eligible exchange times
 in `summary.rebound_ms` relative to activation. They do not establish
 actual contact. See [Desk 37](artifacts/real_bouncing/desk37/README.md).
 
+After the ball rises, a slow arm can get a second lift request based on
+the strongest upward step accepted for each pitch joint in this drop's
+opening. This can reverse a lowering command. It requires a weak or
+initial response estimate and fades out at 120 mm/s. No step is carried
+into another drop. `summary.lift_reuse_ms` lists the affected exchanges
+before final limits, in milliseconds since activation. See
+[Desk 38](artifacts/real_bouncing/desk38/README.md) for offline results.
+
 Desk Ready now measures the first learned increment from the table motor's
 own starting reference. This keeps a loaded joint's initial sag from being
 issued as part of the stroke. Actual encoder angles and confirmed targets
@@ -261,6 +270,12 @@ change is the largest absolute change from the initial goal. Span is
 the encoder range during the active exchange, including the final
 readback if available. A large target with little span means that the
 issued motion did not show up in that window.
+
+**Output cap** shows the range of raw Sandbox limits applied across the
+three pitch joints during active writes. This measures neither torque nor
+speed. New lift and practice logs include the requested limits and
+available connection diagnostics under `drive`, plus `output_caps_raw`
+on individual writes. Older records lack this information.
 
 Response measures time from the sample preceding a 0.25° target change
 to the first of two readings at least 0.25° in that direction. A dash

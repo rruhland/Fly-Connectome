@@ -92,10 +92,17 @@ def test_no_repeat_writes_before_release():
     motor.active = None
     def cycle():
         return session.cycle(motor,lambda q,ref:np.zeros(5),deadline=now[0]+.05)
-    assert not cycle()["wrote"]
+    idle = cycle()
+    assert not idle["wrote"] and "output_caps_raw" not in idle
     now[0] = .033
     motor.active = now[0]
-    assert cycle()["wrote"]
+    f.bus.values["Torque_Limit"]["elbow_flex"] = 110
+    first = cycle()
+    assert first["wrote"]
+    assert first["output_caps_raw"]==[110]*5+[150]
+    assert f.bus.values["Torque_Limit"]["wrist_flex"]==110
+    f.applied_output_caps["wrist_flex"] = 140
+    assert first["output_caps_raw"][3]==110
     motor.active = None
     now[0] = .123
     with pytest.raises(IdleGap):
