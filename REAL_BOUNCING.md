@@ -2,6 +2,13 @@
 
 ## Current experiment
 
+Ready now estimates how quickly the pitch joints can lift the paddle.
+It learns from ordinary joint feedback and uses the estimate to time
+later strokes once it sees a rise. No test move or calibration is
+required. [Desk 22](artifacts/real_bouncing/desk22/README.md) reports
+50 vs 45 repeats with recovery on 144 rendered attempts. Repeated
+physical bounces remain unverified.
+
 After a detected release, Ready now uses the wrist camera to bridge
 brief gaps in table tracking. It estimates the height scale from
 overlapping observations on each attempt. There is no new setup step.
@@ -134,8 +141,12 @@ predict a physical bounce for the alternatives. See
 [Desk 11](artifacts/real_bouncing/desk11/README.md).
 
 After the cameras see the ball rise, Ready advances the table player's
-arrival estimate for later strokes by up to 67 ms. This changes timing
-within the existing joint limits. The first drop uses the saved motor
+arrival estimate for later strokes by up to 133 ms in a known lift pose.
+It simulates a small lift in the response model and uses the estimated
+time to peak upward speed. The previous 67 ms lead remains the fallback
+for an unresolved response. The estimate resets on each Ready press.
+New logs include the initial response weights as penalties under
+`response_window` so replay can reconstruct the timing. The first drop uses the saved motor
 fit with its accumulated confidence. After a responsive stroke, Ready
 keeps the fit and checks its predictions against the original table
 learner on the new drop before trusting them again. A slow response
@@ -168,6 +179,13 @@ opposed the lift. The total includes base and roll, so the three displayed
 values can differ from it. See [Desk 08](artifacts/real_bouncing/desk08/README.md).
 The numeric report is saved under `summary.motion` after hold. It does
 not change the commands or trigger stops.
+
+The trigger frame readout shows the last estimated ball height above
+the starting paddle and the time since the frame reached the host.
+It excludes shutter and USB delays. The separate `summary.approach`
+estimates use the last two heights or the fall from the held height
+to project arrival in milliseconds from activation. They can be late
+by a full frame or more. They are diagnostics only.
 
 The camera line shows the latest **estimated arcs** in centimeters.
 The desk looks for a descent, a reversal near the initial paddle plane,

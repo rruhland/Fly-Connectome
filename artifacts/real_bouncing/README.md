@@ -21,6 +21,12 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 22](desk22/README.md) estimates time to peak lift from the motor
+response bank and retimes strokes after a visible rise. Ready achieved
+78 vs 69 repeats with recovery on 192 simulated attempts and 50 vs 45
+on 144 rendered attempts. A frozen inverse with the same timing scored
+79 and 47. The first contact remains difficult at 20 FPS.
+
 [Desk 21](desk21/README.md) separates motor prediction from bounce
 performance. In 192 simulated attempts current Ready achieved 79
 repeats with recovery versus 62 frozen and 78 with only the endpoint

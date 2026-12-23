@@ -51,6 +51,7 @@ class Attempt:
         self.stroke_origin = False
         self.start_advance = None
         self.follow = None
+        self.window = None
         self.lift_range = None
         self.equilibrium = None
         self.samples = []
@@ -129,6 +130,17 @@ class Attempt:
     def acknowledge(self, issued):
         if self.active is not None:
             self.drop.learner.acknowledge(issued)
+            if self.window is not None:
+                self.window.acknowledge(issued)
+
+    def use_window(self,prior=None):
+        """Estimate follow-up lead on a fresh attempt with known lift direction."""
+        from scripts.continual.bounce_window import Window
+        if (self.follow is None or self.lift_range is None or self.window is not None
+                or self.drop.reads or not self.desk):
+            raise ValueError("Expected a new desk follow-up clock")
+        tangent = self.drop.player.arm.tangent(self.home)
+        self.window = Window(self.home,self.limits,tangent,prior)
 
     def reconstruct(self,t,blade,pair):
         if self.desk:
@@ -288,6 +300,9 @@ class Attempt:
             self.active = self.session.last
 
     def choose(self,q,reference):
+        if self.active is not None and self.window is not None:
+            self.window.observe(q,reference)
+            self.follow.ticks = self.window.lead()
         if self.feedback is not None:
             q = self.feedback.last.copy()
         if self.equilibrium is not None:

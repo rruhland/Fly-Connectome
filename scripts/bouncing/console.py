@@ -55,9 +55,13 @@ def motion_text(report):
     title = f"Estimated lift {report['estimated_lift_mm']:.1f} mm{rate}    ·    {report['span_ms']} ms observed"
     details = (f"Shoulder / elbow / wrist flex    ·    Target change {angles('target_deg')}\n"
                f"Measured span {angles('travel_deg')}    ·    Response {delays}")
+    mark = report.get("start_mark")
+    if mark is not None:
+        details += f"\nTrigger frame   ·   Ball height ≈ {mark['height_mm']} mm   ·   Host age {mark['age_ms']} ms"
     if report.get("peak_axes_mm_s") is not None:
         values = "   /   ".join(f"{v:+.0f}" for v in report["peak_axes_mm_s"][1:4])
-        details += f"\nEstimated lift at peak (mm/s)    {values}"
+        details += (f"   ·   At peak (mm/s)   {values}" if mark is not None else
+                    f"\nEstimated lift at peak (mm/s)    {values}")
     return title,details
 
 

@@ -139,9 +139,9 @@ class Comparison:
             r["feedback"] = exchanges(t.session.log,t.active)
 
 
-def main():
-    cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("study",choices=("pilot","check","pair","render","response","verify"))
+def run_cli(description,studies,comparison):
+    cli = argparse.ArgumentParser(description=description)
+    cli.add_argument("study",choices=studies)
     cli.add_argument("--first",type=int,required=True)
     cli.add_argument("--count",type=int,default=6)
     cli.add_argument("--transfer",action="store_true")
@@ -159,9 +159,13 @@ def main():
         image = np.ascontiguousarray(np.load(a.background,allow_pickle=False)[0,:,:,::-1])
     result = experiment(a.first,a.count,None if a.synthetic else a.folder,study=a.study,
                         transfer=a.transfer,fps=a.fps,reverse=a.reverse,background=image,
-                        comparison=Comparison(a.study))
+                        comparison=comparison(a.study))
     a.out.parent.mkdir(parents=True,exist_ok=True)
     a.out.write_text(json.dumps(result,allow_nan=False)+"\n")
+
+
+def main():
+    run_cli(__doc__,("pilot","check","pair","render","response","verify"),Comparison)
 
 
 if __name__=="__main__":

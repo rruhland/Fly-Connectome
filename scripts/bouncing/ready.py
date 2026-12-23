@@ -51,6 +51,7 @@ class Ready:
         self.root,self.clock,self.recorder = root,clock,recorder
         self.number = 0
         self.pitch_weight = 0.
+        self.response_prior = None
 
     def session(self):
         return Session(self.follower,self.cart,self.settings,clock=self.clock)
@@ -142,6 +143,7 @@ class Ready:
             if trial.lift_range is not None:
                 trial.equilibrium = Equilibrium(translate=False,trim=True)
                 trial.compare_lift()
+                trial.use_window(None if comparison else self.response_prior)
                 note = lift_note(trial.home,trial.limits)
         learner = trial.drop.learner
         refresh = trial.desk and trial.frames.latest_wrist
@@ -214,6 +216,8 @@ class Ready:
                     session.hold()
                 finally:
                     store.update(learner,self.clock(),final=True)
+                    if not comparison and trial.window is not None and trial.window.samples:
+                        self.response_prior = trial.window.export()
                     if trial.pitch_weight is not None:
                         weight = strength(response(session.log,trial.active))
                         if weight is not None:
@@ -225,6 +229,7 @@ class Ready:
         # A new Ready pose can have different loading. Relearn its early
         # response from normal drops, independently of the persistent inverse.
         self.pitch_weight = 0.
+        self.response_prior = None
         self.home = np.asarray(home,float).copy()
         if self.home.shape!=(5,) or not np.isfinite(self.home).all():
             raise ValueError("Invalid drop pose")

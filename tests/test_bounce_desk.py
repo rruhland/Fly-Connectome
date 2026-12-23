@@ -202,8 +202,18 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         if legacy_mode:
             assert "equilibrium" not in data
             assert "lift_readout" not in data
+            assert "response_window" not in data
         else:
             assert data["lift_readout"]=="contrast1"
+            window = data["response_window"]
+            assert window["profile"]=="peak1"
+            penalty = np.array(window["penalty"])
+            assert penalty.shape==(60,3)
+            assert (penalty.min(axis=0)==0.).all() and penalty.max()<=1.6
+            if not i:
+                assert not penalty.any()
+            elif not reset_scene:
+                assert penalty.any()
             assert data["equilibrium"]==dict(profile="hold1",translate=False,trim=True,
                                              offset=[0.]*5)
         assert data["pitch"]["weight"]==weight
@@ -226,6 +236,12 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         assert len(data["summary"]["motion"]["response_ms"])==5
         assert max(data["summary"]["target_span_deg"])>0
         audit = replay(model,path)
+        if not legacy_mode:
+            from scripts.bouncing.practice import replay_record
+            bad = json.loads(path.read_bytes())
+            bad["response_window"]["penalty"][0][0] = 2.
+            with pytest.raises(ValueError,match="Invalid response penalty"):
+                replay_record(model,bad)
         if native:
             bad = json.loads(path.read_bytes())
             bad["wrist_relay"]["uses"][0][1] += .01

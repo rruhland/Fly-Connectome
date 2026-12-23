@@ -148,6 +148,8 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
                                 advance=trial.start_advance)
     if trial.follow is not None:
         record["follow"] = "follow1" if trial.drop.learner.baseline is not None else "carry1"
+    if trial.window is not None:
+        record["response_window"] = dict(profile="peak1",penalty=trial.window.penalty.tolist())
     if trial.desk and trial.frames.latest_wrist:
         profile = "pause2" if isinstance(trial.drop.clock,ExposureClock) else "pause1"
         record["onset"] = dict(profile=profile,wrist=trial.frames.wrist_times[:len(trial.marks)])
@@ -184,7 +186,11 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
     trial.motion = None
     try:
         if trial.desk:
+            from scripts.continual.bounce_fall import approach
+            stats["approach"] = approach(trial.samples,trial.center,trial.active)
             trial.motion = motion_report(record,trial.views.arm)
+            if trial.motion is not None and stats["approach"] is not None:
+                trial.motion["start_mark"] = {k:stats["approach"][k] for k in ("height_mm","age_ms")}
             stats["motion"] = trial.motion
             if trial.frames.transforms:
                 record["table_transforms"] = trial.frames.transforms
@@ -228,6 +234,15 @@ class Replay(Attempt):
             raise ValueError("Expected recorded joint exchanges")
         if "pitch" in data and data["version"]!=3:
             raise ValueError("Pitch response requires desk observations")
+        if "response_window" in data:
+            window = data["response_window"]
+            if (not isinstance(window,dict) or window.get("profile")!="peak1"
+                    or "follow" not in data or "lift_readout" not in data):
+                raise ValueError("Invalid response window")
+            penalty = np.asarray(window.get("penalty"),dtype=float)
+            if (penalty.shape!=(60,3) or not np.isfinite(penalty).all()
+                    or (penalty.min(axis=0)!=0.).any() or penalty.max()>1.6):
+                raise ValueError("Invalid response penalty")
         if "lift_readout" in data and (data["version"]!=3 or data["lift_readout"]!="contrast1"
                                         or "pitch" not in data):
             raise ValueError("Invalid lift readout")
@@ -311,6 +326,8 @@ class Replay(Attempt):
                         raise ValueError("Incompatible pitch direction")
             if "lift_readout" in data:
                 self.compare_lift()
+            if "response_window" in data:
+                self.use_window(penalty)
             for row,marks in zip(data["samples"],data["marks"],strict=True):
                 row["marks"] = marks
         elif data["version"]==2:
