@@ -84,6 +84,7 @@ class Attempt:
         self.flow = None
         self.reacquire = None
         self.lateral = None
+        self.stroke8 = None
         self.verified_restart = None
         self.last_pair = None
         self.held = []
@@ -188,6 +189,8 @@ class Attempt:
         self.relay.samples.clear()
         self.relay.pending = self.relay.table = None
         self.rise_drive.clear()
+        if self.stroke8 is not None:
+            self.stroke8.pause()
         self.unstick.near = None
         w = self.window
         # Rebase the bank on measured travel with the same physical origin.
@@ -288,6 +291,14 @@ class Attempt:
         if self.damping is not None:
             self.damping = Coordinated()
 
+    def use_reactive8(self):
+        """Keep the same release, gap and side observation paths as Reactive 7."""
+        from scripts.continual.bounce_stroke8 import Stroke8
+        if (self.lateral is None or self.damping is None or self.drop.reads
+                or self.stroke8 is not None):
+            raise ValueError("Expected a fresh coordinated lift")
+        self.damping = self.stroke8 = Stroke8()
+
     def reconstruct(self,t,blade,pair):
         if self.desk:
             return self.frames.point(t,blade,pair,self.center)
@@ -367,6 +378,9 @@ class Attempt:
                         if self.unstick is not None:
                             self.unstick.observe(t,self.marks[-1],track.radius,track.blade[2])
                     timing = self.frames.wrist_times[-1]
+                    if self.stroke8 is not None:
+                        self.stroke8.rebound.observe(t,self.marks[-1],track.radius,
+                                                     track.blade[2],point,timing)
                     self.relay.observe(self.frames.track,self.center,t,point,blade,wrist,
                                        None if timing is None else timing[0])
                 if point is not None:
@@ -502,6 +516,8 @@ class Attempt:
                 if restored is None:
                     raise EndTrial("Optical stream expired")
                 if restored is False:
+                    if self.stroke8 is not None:
+                        self.stroke8.pause()
                     if self.damping is not None:
                         self.damping.previous = (reference-self.window.home)[1:4].copy()
                     return np.zeros(5)
@@ -564,6 +580,8 @@ class Attempt:
         if self.unstick is not None:
             unwind = self.unstick.apply(self.readout,self.active,offset,
                                         np.radians(self.window.measured),self.window.vertical)
+            if self.stroke8 is not None:
+                self.stroke8.unloading = unwind is not None
             if unwind is not None:
                 bounded = np.clip(np.clip(unwind,low,high)/self.stride,-.8,.8)
         if self.damping is not None:

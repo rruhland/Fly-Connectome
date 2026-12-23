@@ -81,6 +81,8 @@ def report(paths,output,*,speed=None):
             reactive = "Reactive 6"
         if "lateral7" in data:
             reactive = "Reactive 7"
+        if "stroke8" in data:
+            reactive = "Reactive 8"
         alternative = {}
         if reactive=="Reactive 5" and data.get("damping")=="feedback1":
             from .glide_audit import proposal

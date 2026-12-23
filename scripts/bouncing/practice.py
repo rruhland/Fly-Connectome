@@ -251,6 +251,9 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
             completed_rows = {row["sampled"] for row in log}
             record["lateral7"] = dict(tip=trial.lateral.tip,
                                      events=[e for e in trial.lateral.events if e[0] in completed_rows])
+            if trial.stroke8 is not None:
+                record["stroke8"] = dict(profile="reactive8",phases=[
+                    p for p in trial.stroke8.phases if p[0] in completed_rows])
         if trial.relay is not None:
             if trial.relay.mode!="fit":
                 raise ValueError("Cannot save an experimental wrist estimator")
@@ -499,6 +502,10 @@ class Replay(Attempt):
                 raise ValueError("Reactive 7 profile mismatch")
             if self.frames.grip7:
                 self.use_reactive7(data["lateral7"]["tip"])
+            if "stroke8" in data:
+                if not isinstance(data["stroke8"],dict) or data["stroke8"].get("profile")!="reactive8":
+                    raise ValueError("Invalid reactive stroke profile")
+                self.use_reactive8()
             for row,marks in zip(data["samples"],data["marks"],strict=True):
                 row["marks"] = marks
         elif data["version"]==2:
@@ -593,6 +600,8 @@ def replay_record(model,data,*,audit=None):
         raise ValueError("Staggered opening mismatch")
     if "lateral7" in data and data["lateral7"].get("events")!=trial.lateral.events:
         raise ValueError("Lateral observations differ from replay")
+    if "stroke8" in data and (trial.stroke8 is None or data["stroke8"].get("phases")!=trial.stroke8.phases):
+        raise ValueError("Reactive 8 phases differ from replay")
     if data.get("damping")=="glide1":
         for k in ("reversals","extensions"):
             if getattr(trial.damping,k)!=data["summary"].get(k):

@@ -33,6 +33,7 @@ button:disabled{opacity:.45;cursor:default}
 #chart{width:100%;display:block;cursor:crosshair;touch-action:pan-y}
 #goal{color:var(--gold)}
 #feedback{color:var(--mint)}
+#model8{color:#b4baff}
 #marks{font-size:14px;color:var(--soft)}
 footer{margin-top:11px}
 @media(max-width:680px){main{padding:9px}section{padding:9px}button,select{padding:5px;font-size:13px}header{gap:5px}h1{font-size:21px}#views{gap:5px}}
@@ -65,9 +66,10 @@ footer{margin-top:11px}
 <div class="row"><select id="quantity" aria-label="Motion to plot">
 <option value="1">Estimated paddle lift (mm)</option><option value="2">Shoulder (°)</option>
 <option value="3">Elbow (°)</option><option value="4">Wrist flex (°)</option></select>
-<div class="tools"><strong id="goal"></strong><strong id="feedback"></strong></div></div>
+<div class="tools"><strong id="goal"></strong><strong id="feedback"></strong><strong id="model8"></strong></div></div>
 <svg id="chart" viewBox="0 0 960 161" role="img" aria-label="Acknowledged target and measured motion over time"></svg>
 <div class="muted" id="caption"></div>
+<div id="comparison" hidden></div>
 </section>
 <footer>Use ← and → to step by table frame. Space plays or pauses. Zero is the software trigger. Camera times are host timestamps, so exposure and transport can shift the apparent contact time. Each view shows its latest available frame. Marks are the last detections read by the controller. Blank camera panels indicate missing footage. Motion ends with the recorded attempt and excludes the subsequent reset.</footer>
 </main>
@@ -79,7 +81,7 @@ let d,t,start,stop,frames,x,handle=0,prev
 clips.forEach((c,i)=>$("picker").add(new Option("Attempt "+(i+1)+"  ·  "+c.id,i)))
 function pause(){cancelAnimationFrame(handle);handle=0;$("play").textContent="Play"}
 function plot(){
-  const k=+$("quantity").value, vals=[...d.goal,...d.feedback].map(r=>r[k])
+  const k=+$("quantity").value, vals=[...d.goal,...d.feedback,...(d.model8||[])].map(r=>r[k])
   const lo=Math.floor(Math.min(...vals)),hi=Math.max(lo+1,Math.ceil(Math.max(...vals)))
   x=v=>52+(v-start)*886/(stop-start)
   const y=v=>127-(v-lo)*113/(hi-lo)
@@ -103,8 +105,16 @@ function plot(){
     s+='<path fill="none" stroke="'+color+'" stroke-width="2.2" d="'+path+'"/>'
   }
   line(d.goal,"#ffc27c",true);line(d.feedback,"#77e6ba",false)
+  if(d.model8)line(d.model8,"#b4baff",false)
   $("chart").innerHTML=s+'<path id="cursor" stroke="white" stroke-width="1.7" d="M0 4V130"/>'
   $("caption").textContent="Milliseconds from trigger. Each series starts at its own zero. Gold steps show acknowledged commands. Green dots show encoder readings."+(k===1?" Lift is estimated from joint angles with the arm model.":"")
+  $("comparison").hidden=!d.model8
+  if(d.model8){
+    $("caption").textContent+=" Video, targets and encoders are Reactive 7. Purple shows modeled Reactive 8 motion with the same ball flight."
+    const pair=key=>[d.speeds.fitted[key],d.speeds.proposed[key]].map(v=>v==null?"?":(v>0?"+":"")+v).join(" → ")
+    $("comparison").textContent="Modeled upward velocity, R7 → R8    ·    First arrival "+pair("first_mm_s")+" mm/s"+
+        (d.speeds.proposed.return_mm_s!=null?"    ·    Return "+pair("return_mm_s")+" mm/s":"")
+  }
 }
 function show(value){
   t=Math.min(stop,Math.max(start,value))
@@ -128,6 +138,9 @@ function show(value){
     const row=last(d[key],t)
     $(key).textContent=(key==="goal"?"Target  ":"Encoder  ")+(!row||t>d.stop?"—":row[k].toFixed(k===1?1:2)+(k===1?" mm":"°"))
   }
+  const sim=d.model8&&last(d.model8,t),phase=d.phases8&&last(d.phases8,t)
+  $("model8").textContent=sim&&t<=d.model8.at(-1)[0]?"R8 model  "+sim[k].toFixed(k===1?1:2)+(k===1?" mm":"°")+
+    (phase&&t-phase[0]<34?"  ·  "+phase[1]:""):""
   $("cursor").setAttribute("transform","translate("+x(t)+" 0)")
 }
 function select(){

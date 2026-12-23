@@ -91,7 +91,8 @@ def test_blurred_fall_and_held_control(case):
     (False,False,"edge",False),(False,False,"strong",False),(False,False,"drive",False),
     (False,False,"predictive",False),(False,False,"resume",False),
     (False,False,"continuous",False),(False,False,"reactive",False),
-    (False,False,"reactive_gap",False),(False,False,"reactive7",False)])
+    (False,False,"reactive_gap",False),(False,False,"reactive7",False),
+    (False,False,"reactive8",False)])
 def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode,delay,native):
     from scripts.continual.bounce_pitch import strength
     from scripts.bouncing.desk_score import HOME, CL694, build, fake
@@ -134,7 +135,8 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     rebound = delay=="rebound" or previous_split or previous_unload or previous_rebound
     following = delay=="follow"
     short_gap = delay=="reactive_gap"
-    reactive7 = delay=="reactive7"
+    reactive8 = delay=="reactive8"
+    reactive7 = delay=="reactive7" or reactive8
     reactive = delay=="reactive" or short_gap or reactive7
     continuous = delay=="continuous" or reactive
     resume = delay=="resume" or continuous
@@ -307,7 +309,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     ready = Ready(model,f,c,s,rig,feed,feed,Event(),feed.message,root=tmp_path,
                   clock=lambda:feed.now,recorder=record,strong_wrist=strong,stroke_speed=70 if strong else None,
                   drive_opening=drive,predictive=predictive and not reactive,continuous=continuous,
-                  reactive=reactive,reactive7=reactive7)
+                  reactive=reactive,reactive7=reactive7 and not reactive8,reactive8=reactive8)
     refreshed = set()
     snapshot = ready.snapshot
     def observed(trial,sampled):
@@ -348,6 +350,12 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                 assert isinstance(data["onset"]["gap_grip"],list)
                 if reactive7:
                     assert data["onset"]["grip7"] and data["lateral7"]["tip"]==1
+                    assert ("stroke8" in data)==reactive8
+                    if reactive8:
+                        bad = json.loads(path.read_bytes())
+                        bad["stroke8"]["phases"].append([0.,"rise"])
+                        with pytest.raises(ValueError,match="Reactive 8 phases"):
+                            replay_record(model,bad)
                     if i:
                         assert data["lateral7"]["events"]
                         bad = json.loads(path.read_bytes())
@@ -452,7 +460,13 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             assert "gray" not in path.read_text()
         if drive and not i:
             assert data["summary"]["motion"]["crossing"] is None
-            assert max(data["summary"]["motion"]["target_deg"][1:4])>2.
+            pitch = data["summary"]["motion"]["target_deg"][1:4]
+            if reactive8:
+                # The first active read is idle. The next lift should
+                # still use all axes with a full, shared opening.
+                assert min(pitch)>.5 and 3.2<sum(pitch)<4.5
+            else:
+                assert max(pitch)>2.
         elif delay==.20 and not native:
             prediction = data["summary"]["motion"]["crossing"]
             assert 0<=prediction["crossing_ms"]<=200
@@ -562,7 +576,10 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         assert data["onset"]["profile"]==("pause1" if legacy_mode else "pause2")
         assert len(data["onset"]["wrist"])==len(data["marks"])
         measured = strength(data["pitch"]["travel_deg"])
-        if measured is not None:
+        if reactive8:
+            from scripts.continual.bounce_response8 import update
+            weight = update(weight,data["exchanges"],data["active"])
+        elif measured is not None:
             weight = measured
         if reset_scene:
             assert data["survey"]["scene"]==i+1
@@ -634,7 +651,8 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         elif not reset_scene and not native:
             # An early cue can start a small backswing, then reverse well
             # before the 100 ms response reading. Cover both transfer modes.
-            if (delay==.16 and not legacy_mode) or sluggish or edge:
+            # Reactive 8 skips credit when the trigger read had no lift.
+            if (delay==.16 and not legacy_mode) or sluggish or edge or reactive8:
                 assert data["pitch"]["weight"]==0.
             elif too_low:
                 assert data["pitch"]["weight"]==1.

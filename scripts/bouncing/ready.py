@@ -48,7 +48,7 @@ class Ready:
     def __init__(self,model,follower,cart,settings,rig,feed,stop,reset,notify,*,
                  root=Path("runs/ready"),clock=time.perf_counter,recorder=save,role="pan",
                  committed=None,strong_wrist=False,stroke_speed=None,drive_opening=False,
-                 predictive=False,continuous=False,reactive=False,reactive7=False):
+                 predictive=False,continuous=False,reactive=False,reactive7=False,reactive8=False):
         if role not in ("pan","sweep"):
             raise ValueError("Unknown Ready tracker")
         self.role,self.committed = role,committed
@@ -57,8 +57,9 @@ class Ready:
         self.predictive = predictive
         self.continuous = continuous
         self.reactive = reactive
-        self.reactive7 = reactive7
-        if reactive7 and not (reactive and continuous):
+        self.reactive7 = reactive7 or reactive8
+        self.reactive8 = reactive8
+        if self.reactive7 and not (reactive and continuous):
             raise ValueError("Reactive 7 needs the continuous desk profile")
         if continuous and not (predictive!=reactive and drive_opening and role=="pan"):
             raise ValueError("Continuous mode needs one desk tracker with drive opening")
@@ -213,6 +214,8 @@ class Ready:
                 from scripts.continual.bounce_lateral7 import handle_direction
                 tip = handle_direction([r for r in data["table"] if since is None or r["stamp"]>since])
                 trial.use_reactive7(tip)
+                if self.reactive8 and trial.lift_range is not None:
+                    trial.use_reactive8()
                 note += ("  Tip right" if tip==1 else "  Tip left" if tip==-1 else "  No side cue")
         learner = trial.drop.learner
         refresh = trial.desk and trial.frames.latest_wrist
@@ -337,7 +340,10 @@ class Ready:
                     store.update(learner,self.clock(),final=True)
                     if not comparison and trial.window is not None and trial.window.samples:
                         self.response_prior = trial.window.export()
-                    if trial.pitch_weight is not None:
+                    if trial.stroke8 is not None:
+                        from scripts.continual.bounce_response8 import update
+                        self.pitch_weight = update(self.pitch_weight,session.log,trial.active)
+                    elif trial.pitch_weight is not None:
                         weight = strength(initial_response(session.log,trial.active))
                         if weight is not None:
                             self.pitch_weight = weight

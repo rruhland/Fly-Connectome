@@ -101,8 +101,9 @@ class Operator:
     """Exactly one motor thread, with no queued starts or reconnect attempts."""
     def __init__(self,root=Path("runs/ready"),*,strong_wrist=False,stroke_speed=35,
                  arm_output=150,drive_opening=False,edge_grip=False,predictive=False,direct=False,
-                 continuous=False,reactive=False,record_drops=0,reactive7=False):
-        self.reactive7 = reactive7
+                 continuous=False,reactive=False,record_drops=0,reactive7=False,reactive8=False):
+        self.reactive7 = reactive7 or reactive8
+        self.reactive8 = reactive8
         self.clips = None
         if record_drops:
             from .drop_clips import DropClips
@@ -151,7 +152,13 @@ class Operator:
             self.history(path)
             if trial.desk:
                 title,details = motion_text(trial.motion)
-                if trial.opening_profile in ("drive2","drive3","measured1","measured2"):
+                crossing = (trial.motion or {}).get("crossing")
+                if trial.stroke8 is not None and crossing and "range_mm_s" in crossing:
+                    speed = crossing["speed_mm_s"]
+                    lo,hi = crossing["range_mm_s"]
+                    title = (f"First arrival ≈ {speed:+d} mm/s   ·   Timing range {lo:+d} to {hi:+d}"
+                             f"   ·   Peak lift {trial.motion['estimated_lift_mm']:.1f} mm")
+                elif trial.opening_profile in ("drive2","drive3","measured1","measured2"):
                     opening = "Lift amplified" if trial.opening_used else "Standard lift"
                     if trial.opening_used and trial.staggered:
                         opening = "Wrist first · amplified"
@@ -182,6 +189,11 @@ class Operator:
                             side += f"  ·  Last offset {cues[-1][2]:+.0f} mm"
                         detail = (f"Reacquired {len(trial.reacquire.resumed)}  ·  "
                                   f"Gap holds {len(trial.reacquire.holds)}  ·  {side}")
+                        if trial.stroke8 is not None:
+                            phases = {p for _,p in trial.stroke8.phases}
+                            cue = ("Ball returning" if "return" in phases else "Slowing rise" if "apex" in phases
+                                   else "Rise" if "rise" in phases else "No clear rise")
+                            detail = f"{cue}  ·  Gap holds {len(trial.reacquire.holds)}  ·  {side}"
                     self.events.put(("forecast",detail,None))
                 elif trial.intercept is not None:
                     forecast = trial.intercept.report()["arrival_ms"]
@@ -308,7 +320,8 @@ class Operator:
                            stroke_speed=self.stroke_speed,drive_opening=self.drive_opening,
                            predictive=self.predictive,continuous=self.continuous and isinstance(rig,Desk),
                            reactive=self.reactive and isinstance(rig,Desk),
-                           reactive7=self.reactive7 and isinstance(rig,Desk))
+                           reactive7=self.reactive7 and isinstance(rig,Desk),
+                           reactive8=self.reactive8 and isinstance(rig,Desk))
         with controller.checkpoints(q) as store:
             self.impact = store.path.with_name("impact.json")
             self.history()
@@ -415,7 +428,8 @@ class Window:
         if owner.continuous:
             mode = "PREDICTIVE 3  ·  3° MAX"
         if owner.reactive:
-            mode = ("REACTIVE 7" if owner.reactive7 else "REACTIVE 6")+"  ·  3° MAX"
+            version = 8 if owner.reactive8 else 7 if owner.reactive7 else 6
+            mode = f"REACTIVE {version}  ·  3° MAX"
         self.record_count = owner.clips.remaining if owner.clips else None
         if self.record_count:
             mode += f"  ·  REC {self.record_count}"
@@ -585,13 +599,15 @@ def main():
     parser.add_argument("--predictive",action="store_true",help="Bridge brief gaps and refine approach timing in desk mode")
     parser.add_argument("--continuous",action="store_true",help="Use direct cameras and the predictive follow-up controller")
     parser.add_argument("--reactive",action="store_true",help="Drive desk feedback from camera observations only")
-    parser.add_argument("--reactive-7",action="store_true",help="Use coordinated reactive strokes with lateral feedback")
+    versions = parser.add_mutually_exclusive_group()
+    versions.add_argument("--reactive-7",action="store_true",help="Use coordinated reactive strokes with lateral feedback")
+    versions.add_argument("--reactive-8",action="store_true",help="Recover lift from encoders and reload on visible rebounds")
     parser.add_argument("--record-drops",type=int,choices=(1,2),default=0,
                         help="Save both native camera views locally for the next one or two Ready drops")
     args = parser.parse_args()
-    if args.reactive_7:
+    if args.reactive_7 or args.reactive_8:
         if not args.edge_grip:
-            parser.error("Reactive 7 requires the black face and rotated wrist camera (--edge-grip)")
+            parser.error("Reactive 7 and 8 require the black face and rotated wrist camera (--edge-grip)")
         args.reactive = True
     if args.record_drops and not args.reactive:
         parser.error("Drop recording requires --reactive")
@@ -607,7 +623,7 @@ def main():
                          arm_output=args.arm_output,drive_opening=args.drive_opening,
                          edge_grip=args.edge_grip,predictive=args.predictive,direct=args.direct_cameras,
                          continuous=args.continuous,reactive=args.reactive,record_drops=args.record_drops,
-                         reactive7=args.reactive_7))
+                         reactive7=args.reactive_7,reactive8=args.reactive_8))
     root.mainloop()
 
 

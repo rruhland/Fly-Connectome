@@ -3,7 +3,7 @@
 ## Current experiment
 
 Open **[Bounce-Reactive.cmd](Bounce-Reactive.cmd)** for the current black-face grip.
-The window should show **REACTIVE 7**, 100°/s and output 400. The cameras run
+The window should show **REACTIVE 8**, 100°/s and output 400. The cameras run
 directly in the app, so close any other camera preview first. Keep both options
 unchecked. This is an attended drop experiment. It starts in Standby.
 
@@ -25,7 +25,19 @@ frame before the table confirmed it. That can increase the first lift to
 3° per pitch axis, including on a false release. It does not start a
 stroke on wrist motion alone.
 
-Reactive 7 shares concentrated lifts across shoulder, elbow and wrist flex.
+Reactive 8 shares the opening across shoulder, elbow and wrist flex. It
+filters early travel relative to the size of the acknowledged lift. The
+encoders can start recovery while the arm is rising. Visible separation,
+slowing and return let the controller load another lift before the next
+contact. This is a reactive correction with the same position and speed
+limits. First arrival in the display is an estimate from the camera timing
+and encoder log. Positive speed means up. A range crossing zero leaves
+the direction uncertain. [Desk 64](artifacts/real_bouncing/desk64/README.md)
+describes the recording replay, tradeoffs and live test.
+
+For the previous build use
+`.\Bounce.cmd --reactive-7 --edge-grip --stroke-speed 100 --arm-output 400`.
+Reactive 8 retains the Reactive 7 release and lateral tracking.
 It uses the two views to check hand motion and recover a measured return after
 brief blur. **Tip right** or **Tip left** identifies the tip in the table view.
 The tip must agree with the image. Use **Hold** if it points the wrong way.
@@ -53,7 +65,7 @@ attempts with the motor log. One triggered while the ball was still held.
 The other lost tracking across the first rebound. Keep the space above
 the paddle clear even while positioning the ball.
 
-Recording is off by default. For an attended Reactive 7 session with clips,
+Recording is off by default. For an attended Reactive 8 session with clips,
 launch `.\Bounce-Reactive.cmd --record-drops 2`.
 Use ordinary **Ready** with both options unchecked. **REC 2** counts remaining
 triggers, including false starts. Use `1` for a single trigger. **REC OFF**
