@@ -172,8 +172,7 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
     if trial.desk and trial.frames.latest_wrist:
         profile = "pause2" if isinstance(trial.drop.clock,ExposureClock) else "pause1"
         record["onset"] = dict(profile=profile,wrist=trial.frames.wrist_times[:len(trial.marks)])
-        if trial.frames.carry is not None:
-            record["onset"]["context"] = trial.frames.carry.events
+        trial.frames.save_context(record["onset"])
         if trial.relay is not None:
             if trial.relay.mode!="fit":
                 raise ValueError("Cannot save an experimental wrist estimator")
@@ -318,10 +317,7 @@ class Replay(Attempt):
                         or not isinstance(onset.get("wrist"),list)):
                     raise ValueError("Invalid pause profile")
                 self.frames.use_pause()
-                if "context" in onset:
-                    if not isinstance(onset["context"],list):
-                        raise ValueError("Invalid context history")
-                    self.frames.use_carry(replay=onset["context"])
+                self.frames.restore_context(onset)
                 # Repeating Ready owns its wait limit. Replay ends at the
                 # last recorded exchange, including any extended quiet hold.
                 self.managed_wait = True
@@ -330,7 +326,7 @@ class Replay(Attempt):
                 elif onset["profile"]=="pause2":
                     self.drop.clock = ExposureClock()
                 for sample,marks,timing in zip(data["samples"],data["marks"],onset["wrist"],strict=True):
-                    if self.relay is not None:
+                    if self.relay is not None or "separation" in onset:
                         sample["wrist_time"] = timing
                     if timing is None and marks[2] is None:
                         continue
@@ -402,7 +398,7 @@ class Replay(Attempt):
             saved = None if r["point"] is None else np.array(r["point"])
             if "marks" in r:
                 self.marks.append(r["marks"])
-                if self.relay is not None:
+                if "wrist_time" in r:
                     self.frames.wrist_times.append(r["wrist_time"])
                 blade,a,b = r["marks"]
                 actual = self.reconstruct(r["stamp"],blade,(a,b))

@@ -85,7 +85,8 @@ def test_blurred_fall_and_held_control(case):
     (False,True,.16,False),(False,False,.20,True),(False,False,.23,False),
     (False,False,.21,False),(False,False,10.3,False),(False,False,.27,False),
     (False,False,.24,False),(False,False,.25,False),(False,False,.30,False),
-    (False,False,"rebound",False),(False,False,"leverage",False)])
+    (False,False,"rebound",False),(False,False,"leverage",False),
+    (False,False,"follow",False)])
 def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode,delay,native):
     from scripts.continual.bounce_pitch import strength
     from scripts.bouncing.desk_score import HOME, CL694, build, fake
@@ -115,9 +116,10 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     too_low = delay==.25
     carrying = delay==.30
     rebound = delay=="rebound" or previous_split
-    if rebound:
+    following = delay=="follow"
+    if rebound or following:
         delay = .20
-    if carrying:
+    if carrying or following:
         texture = np.random.default_rng(101).integers(0,255,(480,640),dtype=np.uint8)
 
     class Feed:
@@ -209,8 +211,10 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                     mark.update(ball=None,spots=[(x,y,20,hue,1.)] if y<385 else [])
                 if native:
                     mark.update(processed=t+.005,native=True)
-                if carrying:
+                if carrying or following:
                     offset = 0 if self.challenged else round(y-154)
+                    if following:
+                        offset = min(offset,22)
                     mark.update(gray=np.roll(texture,offset,axis=0) if offset else texture,
                                 transform=np.eye(2,3))
                 if reset_scene:
@@ -263,6 +267,11 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     weight = 0.
     for i,path in enumerate(files):
         data = json.loads(path.read_bytes())
+        if following:
+            from scripts.continual.bounce_detach import separate
+            check, = data["onset"]["separation"]
+            assert separate(check)
+            assert all(not r["wrote"] for r in data["exchanges"] if r["sampled"]<data["active"])
         if carrying:
             from scripts.continual.bounce_carry import coupled
             assert feed.challenged and events.count("Drop now")==4

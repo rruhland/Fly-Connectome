@@ -72,6 +72,29 @@ class DeskFrames:
             raise ValueError("Expected a fresh desk pause")
         self.carry = self.track = Carry(self.track.blade, replay=replay)
 
+    def use_detach(self, *, replay=None, checks=None):
+        from scripts.continual.bounce_detach import Detach
+        if not self.latest_wrist or self.wrist_times:
+            raise ValueError("Expected a fresh desk pause")
+        self.carry = self.track = Detach(self.track.blade,timing=self.wrist_times,
+                                         replay=replay,checks=checks)
+
+    def restore_context(self,record):
+        if "separation" in record:
+            if not isinstance(record.get("context"),list) or not isinstance(record["separation"],list):
+                raise ValueError("Invalid separation history")
+            self.use_detach(replay=record["context"],checks=record["separation"])
+        elif "context" in record:
+            if not isinstance(record["context"],list):
+                raise ValueError("Invalid context history")
+            self.use_carry(replay=record["context"])
+
+    def save_context(self,record):
+        if self.carry is not None:
+            record["context"] = self.carry.events
+            if hasattr(self.carry,"checks"):
+                record["separation"] = self.carry.checks
+
     def locked(self,sampled):
         anchor = self.track.rest if self.latest_wrist else self.track.anchor
         return anchor is not None and sampled-anchor[0]<(.215 if self.latest_wrist else .22)

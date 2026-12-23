@@ -26,6 +26,12 @@ def displacement(case,t):
         return .055*a*a*(3.-2.*a)
     if case=="lurch":
         return .055*min(1.,t/.16)**2
+    if case=="plunge":
+        return .11*min(1.,t/.17)**2
+    if case=="dash":
+        return .55*min(.18,t)
+    if case=="brake":
+        return .06*min(1.,t/.09)
     if case=="tremor":
         return .003*np.sin(8*np.pi*t)
     if case in ("slow","fast"):
@@ -33,13 +39,16 @@ def displacement(case,t):
     return 0. if case=="hold" else 4.905*t*t
 
 
-def run(seed,case,patches,background):
+def run(seed,case,patches,background,*,detectors=None):
     rng = np.random.default_rng(seed)
     cam = Exposure(BODIES["bright" if seed%2 else "room"],rng,background=background,face=rim_face)
     if cam.reference is None:
         return None
-    prior = Pause(cam.reference,firm=True)
-    candidate = Carry(cam.reference)
+    if detectors is None:
+        prior = Pause(cam.reference,firm=True)
+        candidate = Carry(cam.reference)
+    else:
+        prior,candidate = (f(cam.reference) for f in detectors)
     patch = patches[(seed//2)%len(patches)] if patches else fingers(seed)
     tracker = PersistentStreak()
     fps = cam.body.fps
@@ -73,19 +82,22 @@ def run(seed,case,patches,background):
         blade = rim_face(frame)[0]
         mark = tracker.locate(t,frame)
         candidate.frame = t,cv2.cvtColor(frame,cv2.COLOR_BGR2GRAY),IDENTITY
+        if detectors is not None:
+            prior.frame = candidate.frame
         for j,detector in enumerate((prior,candidate)):
             if not detector.released:
                 detector.observe(t,mark,wrist,blade)
                 if detector.released:
                     actuated[j] = round(t*1000)
-        if candidate.released:
+        if candidate.released and prior.released:
             break
-    return actuated,candidate.events
+    return actuated,candidate.events if detectors is None else candidate.checks
 
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("cases",nargs="+",choices=CASES)
+    cli.add_argument("cases",nargs="+",choices=CASES+("plunge","brake","dash"))
+    cli.add_argument("--detach",action="store_true",help="Compare Carry and Detach on identical images")
     cli.add_argument("--background",type=Path)
     cli.add_argument("--folder",type=Path)
     cli.add_argument("--first",type=int,default=159000)
@@ -97,14 +109,19 @@ def main():
     print("Local patches",len(patches),flush=True)
     bg = None if a.background is None else np.ascontiguousarray(np.load(a.background,allow_pickle=False)[0,:,:,::-1])
     scores = {}
+    detectors = None
+    if a.detach:
+        from scripts.continual.bounce_detach import Detach, separate
+        detectors = Carry,Detach
     for case in a.cases:
-        rows = [run(i,case,patches,bg) for i in range(a.first,a.first+a.count)]
+        rows = [run(i,case,patches,bg,detectors=detectors) for i in range(a.first,a.first+a.count)]
         scores[case] = rows
         trials = [x for x in rows if x is not None]
         events = [row for _,records in trials for row in records]
+        counts = (dict(checked=len(events),separated=sum(map(separate,events))) if a.detach else
+                  dict(observed=len(events),rejected=sum(map(coupled,events))))
         print(case,dict(acquired=len(trials),prior=sum(t[0] is not None for t,_ in trials),
-                        candidate=sum(t[1] is not None for t,_ in trials),observed=len(events),
-                        rejected=sum(coupled(row) for row in events)),flush=True)
+                        candidate=sum(t[1] is not None for t,_ in trials),**counts),flush=True)
     if a.out:
         a.out.parent.mkdir(parents=True,exist_ok=True)
         a.out.write_text(json.dumps(scores,allow_nan=False)+"\n")

@@ -138,6 +138,8 @@ applies to fresh comparisons, which restart the motor model each drop.
    a starting point. The ring turns green when the controller recognizes
    a steady hold. It is only a suggestion. Allow about 0.3 seconds
    for a steady reading. Wait for **Drop now**, then let go cleanly.
+   If the image above the ball appears to move with it, Ready checks
+   the next table frame for separation and looks for a fresh wrist view.
    If it goes back to **Show ball**, pause again. The controller estimates local
    height relative to the visible blade and reacquires the blade on
    return. No held reference heights or hand-guided sweeps are needed.

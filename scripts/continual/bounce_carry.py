@@ -74,6 +74,8 @@ def replay_events(rows):
 
 class Carry(Pause):
     """Only challenge an existing departure. On coupled motion reacquire the hold."""
+    challenge = staticmethod(coupled)
+
     def __init__(self, blade, *, replay=None):
         super().__init__(blade, firm=True)
         self.frame = self.held = None
@@ -100,7 +102,7 @@ class Carry(Pause):
                 row = evidence(self.held, frame, mark)
             if row is not None:
                 self.events.append(row)
-                if coupled(row):
+                if self.challenge(row):
                     super().__init__(self.blade, firm=True)
                     self.held = None
                     return None

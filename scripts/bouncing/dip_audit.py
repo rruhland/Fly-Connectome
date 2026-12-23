@@ -71,10 +71,8 @@ def waiting(path):
     frames = DeskFrames(data["blade"],0.)
     frames.use_pause()
     states = dict(prior=frames.track,gap=Dip(data["blade"],frames.wrist_times,"gap"))
-    if "context" in data:
-        if not isinstance(data["context"],list):
-            raise ValueError("Invalid context history")
-        frames.use_carry(replay=data["context"])
+    frames.restore_context(data)
+    if frames.carry is not None:
         states["ready"] = frames.carry
     result = dict.fromkeys(states)
     for row in data["rows"]:

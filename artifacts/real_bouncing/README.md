@@ -21,6 +21,12 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 36](desk36/README.md) checks one more camera frame when the
+fingers appear to descend with the ball. In 960 rendered quick
+lowerings, false starts fell from 305 to 229. In 360 simulated
+drops, detected releases rose from 304 to 307. Both controllers
+scored 139 attempts with two assisted hits and a settled return.
+
 [Desk 35](desk35/README.md) adds a short return toward the starting
 pitch targets after release. On 240 fresh offline drops, three
 assisted hits with a settled return rose from 13 to 25. Two-hit
