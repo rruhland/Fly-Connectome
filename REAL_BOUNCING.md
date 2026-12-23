@@ -21,7 +21,8 @@ For the first drop leave both comparison and gradual-turn options unchecked.
    the SO-101 USB and power, clamp the base and light the red paddle and
    ball. Double-click **Bounce.cmd**. Check the two labeled views. The
    window uses the local monitor if available or opens the configured
-   cameras directly. Leave the monitor on Auto and normal exposure.
+   cameras directly. Keep browser capture stopped during practice, or use
+   Auto and match the window's exposure setting in the monitor.
    Opening the window loads the CL694 prior without opening the motor port.
 2. **Setup** is needed the first time. Support the arm with torque off.
    Move the paddle by hand sideways, up and down, and toward and away
@@ -36,7 +37,8 @@ For the first drop leave both comparison and gradual-turn options unchecked.
    energizes the joints at the measured pose and remembers that target
    for this session. Remove the support from the path. At **Drop now**
    release a 40 mm ball over the center, about 15–20 cm above the blade.
-   The learner needs consecutive descending sightings in both views.
+   The standard detector needs consecutive descending sightings in both
+   views. The local orange profile below uses a steady start instead.
    While playing, the window shows changes to the five joint targets in
    degrees. The gripper holds. The requested profile uses acceleration
    100 raw, speed 35°/s and a local range up to ±8° within calibrated travel.
@@ -56,6 +58,43 @@ indices, rotations and arm alignment. PAN can track modest table-camera
 turns from blade bearings. Repeat Setup for a changed wrist mount, grip,
 camera translation, zoom or swapped cameras. A saved index cannot identify
 physical camera swaps. Keep the scene bright enough for the blade cross.
+
+### Orange ball and fast exposure on this desk
+
+The local `runs/ready/orange.flag` and `runs/ready/fast.flag` files enable
+the orange detector and short exposure independently at launch. The
+captions identify both settings. Keep the phone light or equivalent
+lighting on the ball and paddle. With automatic exposure both cameras
+delivered about 20 distinct frames/s. With fast exposure and the phone
+light we received 1,713 table and 1,701 wrist frames in about 57 seconds
+(30.08 and 29.74 fps). Without extra lighting the fast images were dark
+and the wrist stream sometimes slowed to about 1 fps.
+
+The saved local survey includes an `orange-contact` registration based
+on a supported level pose and ball-center observation. Ordinary Setup
+replaces that survey and does not recreate the contact registration.
+The 15 cm check reconstructed roughly 12–13 cm. The registration,
+recordings, flags and autosaved motor memory stay local.
+
+With this survey and the orange detector, hold the ball still over
+center for a second at 20–25 cm, with both green circles visible, then
+let go. The release detector uses a recent centered stereo observation
+and downward table-image motion. A short orange streak can extend a
+recent circle. The initial height change uses its held diameter. The
+controller uses the latest bracketed camera marks, primes flight
+estimation from up to two prior readouts and multiplies the learner's
+three pitch increments by 2.5, capped at 1.75° per exchange. The same
+joint travel, speed, acceleration and Sandbox output limits apply.
+The motor inverse learns from acknowledged targets and encoder readings.
+The log records this variant as `streak1` for replay.
+
+**Hardware result.** The first two fast trials restored motor memory
+from 2,330 to 2,605 to 2,635 updates. Both ended on optical loss.
+The first requested a 7.03° elbow span with no measurable elbow span
+during active exchanges. Wrist flex moved 2.02°. The second return
+missed the drop-pose tolerance. No complete optical rise was confirmed.
+The effect of output limit, load and actuator delay remains unresolved.
+These results do not establish a benefit from learning over a fresh start.
 
 Select **Follow gradual table camera turns** before Ready to try
 [SWEEP](artifacts/real_bouncing/vision13/README.md). It subtracts the

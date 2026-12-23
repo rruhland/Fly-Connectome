@@ -12,10 +12,14 @@ from .bridge import JOINTS, joint_target
 from scripts.continual.bounce_body import vector
 
 
+class IdleGap(Exception):
+    """Discard stale pre-release observations while the same target is held."""
+
+
 class Session:
     """An already-held PreviewFollower with the LeLab CartesianPath profile."""
 
-    def __init__(self, follower, cartesian, settings, *, clock=time.perf_counter):
+    def __init__(self, follower, cartesian, settings, *, clock=time.perf_counter, idle_readback=False):
         if not cartesian.profile or not cartesian.profile.get("verified"):
             raise ValueError("Use the owner's verified encoder alignment")
         self.follower = follower
@@ -23,6 +27,7 @@ class Session:
         self.profile = cartesian.profile["id"]
         self.settings = settings
         self.clock = clock
+        self.idle_readback = idle_readback
         self.stopped = False
         self.last = None
         self.log = []
@@ -55,6 +60,8 @@ class Session:
             q = np.asarray(self.cart.q_from_raw(actual))
             anchor = np.asarray(self.cart.q_from_raw(ref))
             if self.last is not None and not .016 <= sampled-self.last <= .055:
+                if self.idle_readback and learner.active is None:
+                    raise IdleGap()
                 learner.reset()
             self.last = sampled
             learner.observe(2*len(self.log),q[:5],anchor[:5])
@@ -69,19 +76,27 @@ class Session:
                 output_limit=min(self.settings.output_limit,*(caps[j] for j in JOINTS[:5])),
                 gripper_output_limit=min(self.settings.output_for("gripper"),caps["gripper"]))
             before_write = self.clock()
-            if before_write >= deadline:
+            # holding_status just verified the six device goals. Waiting for
+            # a drop needs no repeated profile write or second verification.
+            idle = (self.idle_readback and learner.active is None and
+                    not requested.any() and raw==ref)
+            if not idle and before_write >= deadline:
                 raise TimeoutError("Expired before output")
-            f.stream_policy_pose(raw,settings,verify=True)
+            if not idle:
+                f.stream_policy_pose(raw,settings,verify=True)
             end = self.clock()
             issued = np.asarray(self.cart.q_from_raw(raw))
             learner.acknowledge(issued[:5])
             row = dict(start=start,sampled=sampled,before_write=before_write,ack=end,
                        q=q.tolist(),ref=anchor.tolist(),request=requested.tolist(),
-                       issued=issued.tolist(),late=end>deadline)
+                       issued=issued.tolist(),late=not idle and end>deadline,wrote=not idle)
             self.log.append(row)
             if row["late"]:
                 raise TimeoutError("Command acknowledged late")
             return row
+        except IdleGap:
+            self.stopped = True
+            raise
         except BaseException:
             learner.reset()
             self.hold()

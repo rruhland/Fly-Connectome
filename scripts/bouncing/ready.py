@@ -8,7 +8,7 @@ from .attempt import Attempt, EndTrial
 from .checkpoint import Checkpoints, identity
 from .encounter import Encounter, Observer
 from .practice import check, save
-from .sandbox_stream import Session
+from .sandbox_stream import IdleGap, Session
 
 
 class Return(Observer):
@@ -50,13 +50,25 @@ class Ready:
 
     def windows(self):
         due = self.clock()
-        while not self.stop.wait(max(0.,due-self.clock())):
-            data = self.feed.read()
-            check(data,self.clock())
+        while not self.stop.is_set():
+            delay = max(0.,due-self.clock())
+            if self.clock is time.perf_counter:
+                # Python's Windows sleep uses a high-resolution waitable timer.
+                if delay:
+                    time.sleep(delay)
+            else:
+                self.stop.wait(delay)
             if self.stop.is_set():
                 return
-            due += 1/30
-            yield data,due
+            data = self.feed.read()
+            check(data,self.clock(),fast=getattr(self.feed,"fast",False))
+            if self.stop.is_set():
+                return
+            start = self.clock()
+            # Keep 30 Hz cadence separate from the maximum age of a command.
+            # A late wakeup must never compress the following exchange.
+            due = max(due+1/30,start+.030)
+            yield data,start+.050
 
     def return_home(self):
         self.notify("Returning","Wait for the level pose")
@@ -72,6 +84,7 @@ class Ready:
 
     def play(self,store,*,comparison=False):
         session = self.session()
+        session.idle_readback = True
         # Don't interpolate a new exposure against feedback from the last drop.
         self.rig.encoders.clear()
         trial = Attempt(session,self.rig,self.model,self.role,self.clock(),memory=store.memory)
@@ -101,6 +114,9 @@ class Ready:
                     values = "   ".join(f"{v:+.1f}" for v in delta)
                     self.notify("Playing",f"Attempt {self.number}   ·   {learner.model.n:,} motor updates\n"
                                 f"Joint targets from home (°)    {values}")
+            return False
+        except IdleGap:
+            # No action was taken or pending. Reopen the observation window.
             return False
         except EndTrial as exc:
             reason = str(exc)

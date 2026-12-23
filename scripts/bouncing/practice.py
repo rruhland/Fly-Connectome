@@ -30,13 +30,13 @@ ROLES = {"PASSIVE":"hold","DROP":"compete","FROZEN":"frozen","CL694":"reset",
          "PAN":"pan","PAN-FROZEN":"pan_frozen","PAN-COLD":"pan_cold","SWEEP":"sweep"}
 
 
-def check(data, now):
+def check(data, now, *, fast=False):
     for name in ("table","arm"):
         rows = data.get(name) if data else None
         if not rows or not 0 <= now-rows[-1]["stamp"] < .2:
             raise ValueError("Start both cameras in the monitor")
-        if rows[-1]["mode"] != "auto" or rows[-1]["fast"]:
-            raise ValueError("Select Auto with normal exposure")
+        if rows[-1]["mode"] != "auto" or rows[-1]["fast"]!=fast:
+            raise ValueError("Select Auto with fast exposure" if fast else "Select Auto with normal exposure")
 
 
 def visibility(data):
@@ -188,6 +188,7 @@ class Replay(Attempt):
             # can independently rotate its face normal for the inverse.
             policy,_ = build(model,self.home,"reset")
             self.views = LiveRig(policy.motor.__self__.player.arm,self.start)
+            self.views.quality = data.get("survey",{})
             self.views.fit = Rig(*(Lens(np.array(d["center"]),np.array(d["rotation"]),
                                          np.array(d["origin"]),float(d["focal"]))
                                    for d in data["lenses"]))

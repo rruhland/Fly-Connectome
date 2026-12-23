@@ -113,7 +113,7 @@ class Operator:
             self.disconnect()
             self.notify("Released","Torque off. Support and level the paddle before Ready.")
             return
-        check(self.feed.read(),time.perf_counter())
+        check(self.feed.read(),time.perf_counter(),fast=self.feed.fast)
         if self.stop.is_set():
             self.notify("Cancelled","No new session started.")
             return
@@ -138,6 +138,12 @@ class Operator:
         role = "sweep" if job.endswith("_sweep") else "pan"
         self.comparison = job.startswith("compare")
         rig = load_fit(self.fit,arm,self.feed.devices,profile_id)
+        if self.feed.orange and rig.quality.get("profile")=="orange-contact":
+            # Same optics, resolution and rotation. Exposure alone changes.
+            rig.quality = dict(rig.quality,motion_profile="streak1",fast=self.feed.fast)
+            rig.key = ("auto",self.feed.fast)
+        elif rig.key!=("auto",self.feed.fast):
+            raise ValueError("Match the saved exposure or repeat Setup")
         controller = Ready(self.model,self.follower,self.cart,self.settings,rig,self.feed,
                            self.stop,self.reset,self.notify,root=self.root,recorder=self.record,
                            role=role,committed=self.committed)
@@ -150,7 +156,7 @@ class Operator:
                 status = f"Fresh comparison    ·    {count:,} main updates kept separately"
             self.events.put(("memory",f"{role.upper()}    ·    {status}",None))
             data = self.feed.read()
-            check(data,time.perf_counter())
+            check(data,time.perf_counter(),fast=self.feed.fast)
             if not any(r["blade"] is not None for r in data["table"][-5:]):
                 raise ValueError("No blade in table view. Check lighting and paddle visibility.")
             if self.stop.is_set():
@@ -170,7 +176,8 @@ class Operator:
             self.settings = replace(settings,speed_degrees=35)
             self.settings.validate()
             self.fit = self.root/"survey.json"
-            with Views() as feed:
+            with Views(orange=(self.root/"orange.flag").is_file(),
+                       fast=(self.root/"fast.flag").is_file()) as feed:
                 self.feed = feed
                 self.model = CL694()
                 if self.fit.exists():
@@ -343,6 +350,10 @@ class Window:
                 elif ppm:
                     label = "Feed stale"
                 name = ("Table","Wrist")[i]
+                if self.owner.feed.orange:
+                    name += " · Orange"
+                if self.owner.feed.fast:
+                    name += " · Fast"
                 self.captions[i].configure(text=f"{name}    {label[:36]}")
         self.root.after(90,self.tick)
 

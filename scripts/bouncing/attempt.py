@@ -5,6 +5,7 @@ from scripts.continual.bounce_range import Range
 from scripts.continual.bounce_pan import Pan
 from scripts.continual.bounce_sweep import Sweep
 from scripts.continual.bounce_feedback import Feedback
+from scripts.continual.bounce_release import Descent
 from .encounter import Encounter, RANGE_ROLES, PAN_ROLES, FEEDBACK_ROLES, LAST_ROLES
 from .feed import Frames
 
@@ -18,8 +19,8 @@ class Attempt:
     def __init__(self, session, views, model, role, start, *, memory=None):
         if role not in ("hold","reset","frozen","compete","issued","cold",*RANGE_ROLES):
             raise ValueError("Unknown trial role")
-        if views.moved or views.fit is None or views.key != ("auto",False):
-            raise ValueError("Use a fitted Auto survey at normal exposure")
+        if views.moved or views.fit is None or views.key not in (("auto",False),("auto",True)):
+            raise ValueError("Use a fitted Auto survey")
         self.session, self.views = session, views
         cart = session.cart
         q = np.array(cart.q_from_raw(session.follower.holding_targets)[:5])
@@ -48,6 +49,10 @@ class Attempt:
         self.prior = None
         self.ended = False
         self.clips = 0
+        self.local_descent = None
+        self.drop_cue = None
+        self.last_pair = None
+        self.held = []
 
     def reset(self):
         # Session calls reset for a timing gap as well as on exceptions.
@@ -110,7 +115,11 @@ class Attempt:
             if self.feedback.mask.any():
                 self.substitutions.append(dict(sampled=sampled,axes=np.flatnonzero(self.feedback.mask).tolist(),
                                                estimates=q[self.feedback.mask].tolist()))
-        self.readout = sampled-.05
+        # With the fast desk profile consume every available bracketed
+        # exposure now. Frames.take still requires both camera clocks.
+        self.streak = (self.drop.role in PAN_ROLES and hasattr(self,"views")
+                       and self.views.quality.get("motion_profile")=="streak1")
+        self.readout = sampled if self.streak else sampled-.05
         for t,stereo,point in self.measure(sampled,q):
             stereo = stereo and not self.wrist_only
             self.samples.append(dict(stamp=t,sampled=sampled,stereo=stereo,
@@ -123,8 +132,39 @@ class Attempt:
                     self.depth.lens = self.pan.current
                 marks = self.marks[-1][1:]
                 point = self.depth.observe(t,point,(None,marks[1]) if self.wrist_only else marks)
-            if self.active is None and self.drop.reads >= 2:
+            if self.active is None and self.drop.reads >= 2 and not self.streak:
                 self.release(t,point if stereo else None)
+            if (self.pan is not None and self.views.quality.get("profile")=="orange-contact"
+                    and self.drop.reads>=2):
+                if self.local_descent is None:
+                    self.local_descent = Descent(self.pan.current,self.center)
+                if self.streak and self.active is None:
+                    from scripts.continual.bounce_anchor import DropCue
+                    if self.drop_cue is None:
+                        self.drop_cue = DropCue(self.center)
+                    start = self.drop_cue.observe(t,None if self.wrist_only else marks[0],
+                                                  point if stereo else None)
+                    if start is not None:
+                        point = start
+                        self.active = sampled
+                cue = self.local_descent
+                cue.lens = self.pan.current
+                falling = cue.observe(t,None if self.wrist_only else marks[0])
+                if stereo and point is not None and np.linalg.norm((point-self.center)[:2])<.085:
+                    self.last_pair = t,point.copy()
+                if (not self.streak and self.active is None and falling and self.last_pair is not None
+                        and 0<t-self.last_pair[0]<=.075 and marks[1] is None):
+                    # The falling table mark arrived after a confirmed stereo
+                    # sighting, but the second wrist sample blurred. Preserve
+                    # lateral position for this one interval only.
+                    prior = self.last_pair[1]
+                    height = self.center[2]+cue.last[2][2]
+                    if abs(prior[2]-height)<.15:
+                        point = np.r_[prior[:2],height]
+                        self.active = sampled
+                if self.active is not None and point is None and sampled-self.active<.09:
+                    # Retain Clock's short extrapolation through one blank frame.
+                    continue
             self.drop.capture(t,point)
         if self.active is not None:
             if self.drop.policy.tick>=359 or sampled-self.active >= 6:
@@ -170,12 +210,31 @@ class Attempt:
                 # grid. Discard that rounding step and keep the actual anchor.
                 self.drop.choose(q,reference)
                 self.drop.policy.motor.__self__.sent = reference.copy()
-            self.drop.previous = self.drop.clock.read(self.readout,True)
+            # A held ball does not accelerate under gravity. Project only
+            # once the calibrated drop detector has actually seen descent.
+            position = self.drop.clock.read(self.readout,self.local_descent is None)
+            if self.local_descent is not None:
+                if position is None or self.drop.previous is None:
+                    self.held.clear()
+                else:
+                    self.held.append(np.r_[position,30*(position-self.drop.previous),0.])
+                    self.held = self.held[-2:]
+            self.drop.previous = position
             return np.zeros(5)
+        if self.held:
+            from scripts.continual.bounce_anchor import WarmFlight
+            player = self.drop.player
+            player.flight = WarmFlight(player.flight,self.held)
+            self.held = []
         self.drop.read(self.readout)
         action = self.drop.choose(q,reference)
         if self.drop.policy.stop is not None:
             raise EndTrial("Optical stream expired")
+        if self.streak:
+            # Scale the three pitch increments together. The inverse sees
+            # actual rounded acknowledgements in the original joint basis.
+            cap = np.minimum(.8,np.deg2rad(1.75)/self.stride)
+            action = np.clip(action*[1.,2.5,2.5,2.5,1.],-cap,cap)
         # Bound the local trial relative to its initial target, preserving
         # continuous direct increments and the unchanged gripper.
         offset = reference-self.home

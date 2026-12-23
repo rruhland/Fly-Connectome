@@ -12,6 +12,7 @@ import cv2
 import numpy as np
 
 from scripts.continual.bounce_rig import Rig
+from scripts.continual.bounce_mount import outline
 from scripts.continual.bounce_survey import Lens
 from .appearance import Appearance
 from .checkpoint import atomic
@@ -23,12 +24,12 @@ from .server import configured_cameras
 
 
 def save_fit(path,rig,devices,profile):
-    if rig.fit is None or rig.moved or rig.key!=("auto",False):
+    if rig.fit is None or rig.moved or rig.key not in (("auto",False),("auto",True)):
         raise ValueError("Need a current two-camera survey")
     lenses = [{k:np.asarray(v).tolist() for k,v in asdict(lens).items()}
               for lens in (rig.fit.fixed,rig.fit.wrist)]
     data = dict(version=1,devices=devices,profile=profile,roll=rig.roll,
-                quality=rig.quality,lenses=lenses)
+                quality=rig.quality,lenses=lenses,fast=rig.key[1])
     with atomic(path) as file:
         file.write(json.dumps(data,allow_nan=False).encode())
 
@@ -38,7 +39,7 @@ def load_fit(path,arm,devices,profile):
     if data["version"]!=1 or data["devices"]!=devices or data["profile"]!=profile:
         raise ValueError("Camera or alignment changed. Run Setup again.")
     rig = LiveRig(arm,time.perf_counter())
-    rig.key = ("auto",False)
+    rig.key = ("auto",data.get("fast",False))
     rig.roll = float(data["roll"])
     rig.quality = data["quality"]
     rig.fit = Rig(*(Lens(np.array(d["center"]),np.array(d["rotation"]),
@@ -60,7 +61,7 @@ def survey(arm,follower,cart,feed,stop,notify):
         q = np.array(cart.q_from_raw(follower.holding_status())[:5])
         now = time.perf_counter()
         data = feed.read()
-        check(data,time.perf_counter())
+        check(data,time.perf_counter(),fast=feed.fast)
         status = collect(rig,frames,data,now,q)
         if i%6==0:
             hint = ("Move the supported paddle sideways, up and in depth" if i<300 else
@@ -71,9 +72,9 @@ def survey(arm,follower,cart,feed,stop,notify):
     return rig
 
 
-def remote(conn,index,stamp):
+def remote(conn,index,stamp,fast=False):
     conn.request("POST",f"/frame/{index}",
-                 body=json.dumps(dict(mode="auto",fast=False,after=stamp)),
+                 body=json.dumps(dict(mode="auto",fast=fast,after=stamp)),
                  headers={"Content-Type":"application/json","Origin":ORIGIN})
     response = conn.getresponse()
     data = json.loads(response.read())
@@ -82,9 +83,68 @@ def remote(conn,index,stamp):
     return data
 
 
+def orange_ball(image):
+    """Local 40 mm orange ball profile for a bright monitor behind a red blade."""
+    mask = cv2.inRange(cv2.cvtColor(image,cv2.COLOR_BGR2HSV),(8,158,136),(32,255,255))
+    mask = cv2.morphologyEx(mask,cv2.MORPH_CLOSE,np.ones((5,5),np.uint8))
+    for contour in sorted(cv2.findContours(mask,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE)[0],
+                          key=cv2.contourArea,reverse=True):
+        area = cv2.contourArea(contour)
+        if area < 300:
+            break
+        if len(contour)<10:
+            continue
+        x,y,w,h = cv2.boundingRect(contour)
+        if min(x,y,image.shape[1]-x-w,image.shape[0]-y-h)<=1:
+            continue
+        (u,v),(a,b),_ = cv2.fitEllipse(contour)
+        if 19<a<=b<105 and a>.57*b and .77<4*area/(np.pi*a*b)<1.09:
+            return (u,v,float(np.sqrt(a*b)/2))
+    return None
+
+
+class OrangeTrack:
+    """Extend an acquired circle through a short vertical exposure streak."""
+    def __init__(self):
+        self.last = None
+
+    def locate(self,stamp,image):
+        ball = orange_ball(image)
+        if ball is not None:
+            self.last = stamp,ball
+            return ball
+        if self.last is None or not 0 < stamp-self.last[0] <= .16:
+            return None
+        x,y,r = self.last[1]
+        # The screen mixes blue into the moving orange ball. Only relax
+        # saturation near a recent circle, never to acquire a new object.
+        hsv = cv2.cvtColor(image,cv2.COLOR_BGR2HSV)
+        mask = cv2.inRange(hsv,(6,85,85),(32,255,255))
+        mask = cv2.morphologyEx(mask,cv2.MORPH_CLOSE,np.ones((5,5),np.uint8))
+        options = []
+        for contour in cv2.findContours(mask,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_SIMPLE)[0]:
+            u,v,w,h = cv2.boundingRect(contour)
+            if not (1.1*r<w<2.7*r and 2.4*r<h<6.5*r and h>1.35*w):
+                continue
+            if min(u,v,image.shape[1]-u-w,image.shape[0]-v-h)<=1:
+                continue
+            dx,dy = u+w/2-x,v+h/2-y
+            area = cv2.contourArea(contour)
+            if (abs(dx)<1.4*r and .35*r<abs(dy)<8*r and
+                    area>max(1.8*r*r,.28*w*h)):
+                options.append((abs(dx)+.18*abs(dy),u+w/2,v+h/2))
+        if options:
+            _,u,v = min(options)
+            # Blur changes the long axis, not the sphere's apparent size.
+            return u,v,r
+        return None
+
+
 class Views:
     """Use the monitor if present. Otherwise open the LeLab cameras locally."""
-    def __init__(self):
+    def __init__(self,*,orange=False,fast=False):
+        self.orange = orange
+        self.fast = fast
         self.cameras = configured_cameras()
         self.devices = [[c.index,c.rotation] for c in self.cameras]
         self.rows = [deque(maxlen=12),deque(maxlen=12)]
@@ -119,12 +179,13 @@ class Views:
         camera = self.cameras[index]
         stamp = 0.
         detector = Appearance(ellipses=True,rescue=True,dim=True)
+        orange = OrangeTrack()
         conn = HTTPConnection(*ADDRESS,timeout=2)
         try:
             while not self.closed.is_set():
                 try:
-                    frame = (remote(conn,index,stamp) if self.remote else
-                             camera.frame("auto",stamp,False))
+                    frame = (remote(conn,index,stamp,self.fast) if self.remote else
+                             camera.frame("auto",stamp,self.fast))
                     if not frame or frame["stamp"]<=stamp:
                         self.closed.wait(.003)
                         continue
@@ -132,12 +193,23 @@ class Views:
                     image = cv2.imdecode(np.frombuffer(b64decode(frame["jpeg"]),np.uint8),1)
                     vision = frame["vision"]
                     ball = frame["ball"]
-                    if vision.get("detector")!="vision11":
+                    if self.orange:
+                        ball = orange.locate(stamp,image)
+                    elif vision.get("detector")!="vision11":
                         # Older monitor. Apply the current detector to its preview.
                         ball = detector.locate(image)
                     face = vision.get("blade")
+                    shape = vision.get("shape")
+                    if self.orange and index==0:
+                        # With the paddle clipped, small red objects on the desk
+                        # can otherwise drive a spurious camera rotation.
+                        if self.fast:
+                            # Use the shadow-lifted image for the red blade too.
+                            face,shape = outline(image[:,:,::-1]) or (None,None)
+                        if shape is None or np.linalg.eigvalsh(shape)[-1]<45**2:
+                            face = None
                     self.rows[index].append(dict(stamp=stamp,mode=frame["mode"],fast=frame["fast"],
-                                                 ball=ball,blade=face,shape=vision.get("shape")))
+                                                 ball=ball,blade=face,shape=shape))
                     if ball is not None:
                         x,y,r = np.rint(ball).astype(int)
                         cv2.circle(image,(x,y),r,(92,255,142),3)
