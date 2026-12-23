@@ -151,6 +151,14 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
     if trial.desk and trial.frames.latest_wrist:
         profile = "pause2" if isinstance(trial.drop.clock,ExposureClock) else "pause1"
         record["onset"] = dict(profile=profile,wrist=trial.frames.wrist_times[:len(trial.marks)])
+        if trial.relay is not None:
+            if trial.relay.mode!="fit":
+                raise ValueError("Cannot save an experimental wrist estimator")
+            sampled = {row["sampled"] for row in log}
+            uses = [[t,w] for t,w,*_ in trial.relay.used if t in sampled]
+            record["wrist_relay"] = dict(profile="relay1",uses=uses)
+            stats["wrist_fallback_reads"] = len(uses)
+            stats["wrist_scale_pairs"] = trial.relay.pairs
     if trial.pitch_weight is not None:
         profile = "pitch2" if trial.lift_range is not None else "pitch1"
         record["pitch"] = dict(profile=profile,weight=trial.pitch_weight,
@@ -244,6 +252,11 @@ class Replay(Attempt):
         self.frames_by_read = {}
         self.verified_marks = 0
         self.fixed_onset = None
+        if "wrist_relay" in data and (not isinstance(data["wrist_relay"],dict)
+                                      or data["wrist_relay"].get("profile")!="relay1"
+                                      or not isinstance(data.get("onset"),dict)
+                                      or data["onset"].get("profile")!="pause2"):
+            raise ValueError("Invalid wrist relay")
         if data["version"]==3:
             if data["survey"].get("profile")!="desk1":
                 raise ValueError("Unknown desk observation model")
@@ -254,9 +267,13 @@ class Replay(Attempt):
                         or not isinstance(onset.get("wrist"),list)):
                     raise ValueError("Invalid pause profile")
                 self.frames.use_pause()
-                if onset["profile"]=="pause2":
+                if "wrist_relay" in data:
+                    self.use_relay()
+                elif onset["profile"]=="pause2":
                     self.drop.clock = ExposureClock()
                 for sample,marks,timing in zip(data["samples"],data["marks"],onset["wrist"],strict=True):
+                    if self.relay is not None:
+                        sample["wrist_time"] = timing
                     if timing is None and marks[2] is None:
                         continue
                     if (marks[2] is None or not isinstance(timing,list) or len(timing)!=2
@@ -320,6 +337,8 @@ class Replay(Attempt):
             saved = None if r["point"] is None else np.array(r["point"])
             if "marks" in r:
                 self.marks.append(r["marks"])
+                if self.relay is not None:
+                    self.frames.wrist_times.append(r["wrist_time"])
                 blade,a,b = r["marks"]
                 actual = self.reconstruct(r["stamp"],blade,(a,b))
                 if ((not self.desk and a is not None and b is not None and not self.wrist_only)!=r["stereo"]
@@ -366,6 +385,9 @@ def replay_record(model,data,*,audit=None):
             raise ValueError(f"Unexpected target rounding at exchange {i}")
         trial.acknowledge(issued)
         previous = r
+    if "wrist_relay" in data and data["wrist_relay"].get("uses")!=[
+            [t,w] for t,w,*_ in trial.relay.used]:
+        raise ValueError("Wrist fallback timing mismatch")
     terminal = data.get("terminal_feedback")
     if "equilibrium" in data and data["equilibrium"].get("offset")!=trial.equilibrium.offset.tolist():
         raise ValueError("Hold estimate mismatch")

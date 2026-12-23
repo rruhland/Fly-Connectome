@@ -2,6 +2,12 @@
 
 ## Current experiment
 
+After a detected release, Ready now uses the wrist camera to bridge
+brief gaps in table tracking. It estimates the height scale from
+overlapping observations on each attempt. There is no new setup step.
+[Desk 20](artifacts/real_bouncing/desk20/README.md) covers the gain in
+second-contact tracking and the remaining misses at 20 FPS.
+
 While waiting for a drop, Ready now times idle joint reads to the
 table camera when local frames arrive regularly. It automatically
 falls back to the original schedule on irregular feeds. Active joint
@@ -209,6 +215,14 @@ use the measured position. New `pause2` logs replay this timing.
 [Rendered tests](artifacts/real_bouncing/desk14/README.md) improved
 repeat counts but still missed releases. This timing estimate has not
 been validated during a physical bounce.
+
+If the table clock can no longer supply a position, Ready can use
+a wrist mark less than 68 ms old paired with a visible blade. It
+expires when the last valid table position reaches 175 ms of age.
+The fallback cannot start a stroke. The log records which wrist
+timestamps were used in `wrist_relay.uses`, plus
+`summary.wrist_fallback_reads` and `summary.wrist_scale_pairs`.
+The measured table history stays separate from these estimates.
 
 The default uses the configured table and wrist views. It assumes an
 upright side view of the drop, an approximately 152 mm blade, a level

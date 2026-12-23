@@ -21,6 +21,12 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 20](desk20/README.md) learns a local wrist height scale after
+release. On 180 rendered trials, active control at second contact
+rose from 84 to 104 and repeat with recovery from 31 to 37. A
+comparison using the wrist only to confirm visibility tied at 37.
+The new behavior does not change the release detector.
+
 [Desk 19](desk19/README.md) times idle feedback reads to predictable
 table frame arrivals. In 192 rendered trials with saved camera clocks,
 activation advanced by 5.9 ms on average and repeats with recovery

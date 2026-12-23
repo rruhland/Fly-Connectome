@@ -93,8 +93,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         pytest.skip("Requires the sibling Sandbox fixture")
     if legacy_mode:
         monkeypatch.setattr("scripts.bouncing.attempt.Attempt.use_follow_through",lambda t:None)
-        from scripts.continual.bounce_time import Clock
-        monkeypatch.setattr("scripts.bouncing.ready.ExposureClock",Clock)
+        monkeypatch.setattr("scripts.bouncing.attempt.Attempt.use_relay",lambda t:None)
     model = CL694()
     arm = build(model,HOME,"reset")[0].motor.__self__.player.arm
     f,c,s = fake()
@@ -157,6 +156,10 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             if native:
                 tick = int(np.floor((self.now-.005)/.048))
                 rows = [row((tick-i)*.048) for i in reversed(range(10))]
+                if self.drop is not None:
+                    masked = [dict(r,ball=None) if .106<r["stamp"]-self.drop<.22 else r
+                              for r in rows]
+                    return dict(table=masked,arm=rows)
             else:
                 rows = [row(self.now-i/30) for i in reversed(range(10))]
             return dict(table=rows,arm=rows)
@@ -188,6 +191,8 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             stats = data["summary"]
             assert stats["scheduled_idle_reads"]==len(idle)
             assert stats["release_frame_age_ms"]==pytest.approx(5+stats["release_after_processing_ms"])
+            assert stats["wrist_fallback_reads"]>0
+            assert data["wrist_relay"]["uses"][0][0]>data["active"]
             writes = [r["sampled"] for r in data["exchanges"] if r["wrote"]]
             assert len(writes)>2
             np.testing.assert_allclose(np.diff(writes),1/30)
@@ -221,6 +226,19 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         assert len(data["summary"]["motion"]["response_ms"])==5
         assert max(data["summary"]["target_span_deg"])>0
         audit = replay(model,path)
+        if native:
+            bad = json.loads(path.read_bytes())
+            bad["wrist_relay"]["uses"][0][1] += .01
+            altered = tmp_path/"altered.json"
+            altered.write_text(json.dumps(bad))
+            with pytest.raises(ValueError,match="Wrist fallback timing mismatch"):
+                replay(model,altered)
+        elif not legacy_mode:
+            legacy = tmp_path/"old_clock.json"
+            original = json.loads(path.read_bytes())
+            assert original.pop("wrist_relay")["uses"]==[]
+            legacy.write_text(json.dumps(original))
+            assert replay(model,legacy)["verified_marks"]==audit["verified_marks"]
         if i==0:
             legacy = tmp_path/"legacy.json"
             legacy.write_text(json.dumps(dict(data,lift_readout="unknown")))

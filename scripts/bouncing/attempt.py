@@ -63,6 +63,7 @@ class Attempt:
         self.clips = 0
         self.local_descent = None
         self.drop_cue = None
+        self.relay = None
         self.last_pair = None
         self.held = []
 
@@ -79,6 +80,14 @@ class Attempt:
         # Never apply it to an axis with the opposite lifting direction.
         if np.all(self.drop.player.arm.tangent(self.home)[2,1:4]<0.):
             self.lift_range = FixedRange()
+
+    def use_relay(self):
+        """Keep wrist-only estimates out of the optical measurement stream."""
+        from scripts.continual.bounce_relay import Relay
+        if (not self.desk or not self.frames.latest_wrist or self.drop.reads
+                or self.drop.role!="pan" or self.relay is not None):
+            raise ValueError("Expected a fresh desk PAN attempt with paired marks")
+        self.relay = self.drop.clock = Relay()
 
     def compare_lift(self):
         """Read both inverse proposals before applying the usual desk limits."""
@@ -192,6 +201,11 @@ class Attempt:
             if self.desk:
                 if self.active is None and self.drop.reads>=2 and self.frames.track.released:
                     self.active = sampled
+                if self.relay is not None and self.active is not None:
+                    blade,_,wrist = self.marks[-1]
+                    timing = self.frames.wrist_times[-1]
+                    self.relay.observe(self.frames.track,self.center,t,point,blade,wrist,
+                                       None if timing is None else timing[0])
                 if point is not None:
                     self.drop.capture(t,point)
                 continue
