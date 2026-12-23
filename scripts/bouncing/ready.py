@@ -147,7 +147,7 @@ class Ready:
                 trial.equilibrium = Equilibrium(translate=False,trim=True)
                 trial.compare_lift()
                 trial.use_window(None if comparison else self.response_prior)
-                trial.use_unload(rebound=True,reuse=True)
+                trial.use_unload(rebound=True,reuse=True,ascent=True)
                 note = lift_note(trial.home,trial.limits)
         learner = trial.drop.learner
         refresh = trial.desk and trial.frames.latest_wrist

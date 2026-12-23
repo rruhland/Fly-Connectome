@@ -144,7 +144,7 @@ class Attempt:
         tangent = self.drop.player.arm.tangent(self.home)
         self.window = Window(self.home,self.limits,tangent,prior)
 
-    def use_unload(self,*,rebound=False,reuse=False):
+    def use_unload(self,*,rebound=False,reuse=False,ascent=False):
         """Recover after release and optionally on subsequent visible descents."""
         from scripts.continual.bounce_rebound import Rebound
         from scripts.continual.bounce_reuse import Reuse
@@ -154,7 +154,12 @@ class Attempt:
         args = self.window,self.follow,self.center,lambda:self.session.last
         if reuse and not rebound:
             raise ValueError("Opening lift reuse requires rebound timing")
-        if rebound:
+        if ascent:
+            from scripts.continual.bounce_ascent import Recent
+            if not reuse or not self.frames.latest_wrist:
+                raise ValueError("Ascent requires lift reuse and dated desk marks")
+            self.pitch_projection = Recent(*args,self.marks,self.frames.wrist_times)
+        elif rebound:
             projection = Reuse if reuse else Rebound
             self.pitch_projection = projection(*args)
         else:

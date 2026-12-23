@@ -231,7 +231,8 @@ After a visible rise, Ready also estimates how much each lift joint
 contributes to upward speed. It assigns a larger share of the face
 tilt correction to joints expected to contribute less. This requires
 measured pitch response from a previous drop in the session.
-The current `pitch_allocation` profile is `reuse1`. Older `rebound1`
+The current `pitch_allocation` profile is `ascent1`. Older `reuse1`
+logs use the table player's rise cue alone. Older `rebound1`
 logs retain both timed recoveries without lift reuse. Older `unload1`
 logs retain only the first recovery and `leverage1` retains the original
 split rule without timed recovery.
@@ -256,6 +257,14 @@ initial response estimate and fades out at 120 mm/s. No step is carried
 into another drop. `summary.lift_reuse_ms` lists the affected exchanges
 before final limits, in milliseconds since activation. See
 [Desk 38](artifacts/real_bouncing/desk38/README.md) for offline results.
+
+During this second lift window, Ready also checks for a rising ball in
+either camera before the table player has recognized a rise. A cue
+lasts up to 150 ms within the original 185–440 ms window. It cannot
+start a drop. `summary.ascent_ms` lists the subset of lift reuse times
+that depended on this extra cue. A requested lift does not confirm
+contact or actual joint motion. [Desk 41](artifacts/real_bouncing/desk41/README.md)
+includes slow-wrist and low-rebound tests.
 
 Desk Ready now measures the first learned increment from the table motor's
 own starting reference. This keeps a loaded joint's initial sag from being

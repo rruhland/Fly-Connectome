@@ -21,6 +21,12 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 41](desk41/README.md) uses a recent rise in either camera to
+cue the second lift. The current version improved repeat returns
+from 177 to 183 on 480 simulated drops. In the 48 low-rebound wrist
+trials the best rise after a second hit measured only 29.2 mm.
+None met the 45 mm repeat criterion.
+
 [Desk 40](desk40/README.md) isolates the contribution of previous
 drops. Ready and the frozen table inverse both achieved 49 repeat
 returns in 120 rendered trials. Clearing the last lift response

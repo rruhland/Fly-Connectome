@@ -18,6 +18,9 @@ class Reuse(Rebound):
         self.previous = None
         self.reused = []
 
+    def ascent(self):
+        return self.follow.seen
+
     def __call__(self,action,offset,stride,weight):
         base = super().__call__(action,offset,stride,weight)
         now = self.clock()
@@ -29,7 +32,7 @@ class Reuse(Rebound):
             self.lift = np.minimum(self.lift,change)
         self.previous = offset[PITCH].copy() if elapsed<.085 else None
         if ((self.conditional and weight>0.) or not .185<=elapsed<=.44
-                or not self.follow.seen or self.peak>=.12
+                or not self.ascent() or self.peak>=.12
                 or (self.cross is not None and self.cross<=now)):
             return base
         fraction = float(np.clip((.12-self.peak)/.06,0.,1.))

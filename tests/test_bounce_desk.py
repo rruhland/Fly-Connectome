@@ -87,7 +87,7 @@ def test_blurred_fall_and_held_control(case):
     (False,False,.24,False),(False,False,.25,False),(False,False,.30,False),
     (False,False,"rebound",False),(False,False,"leverage",False),
     (False,False,"follow",False),(False,False,"unload",False),
-    (False,False,"previous",False),(False,False,"sluggish",False),
+    (False,False,"previous",False),(False,False,"sluggish",False),(False,False,"reuse",False),
     (False,False,"edge",False)])
 def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode,delay,native):
     from scripts.continual.bounce_pitch import strength
@@ -103,18 +103,19 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     previous_split = delay=="leverage"
     if previous_split:
         from scripts.continual.bounce_leverage import Allocation
-        def leverage_only(t,*,rebound,reuse):
+        def leverage_only(t,*,rebound,reuse,ascent):
             t.pitch_projection = Allocation(t.window,t.follow)
         monkeypatch.setattr("scripts.bouncing.attempt.Attempt.use_unload",leverage_only)
     previous_unload = delay=="unload"
     previous_rebound = delay=="previous"
-    sluggish = delay=="sluggish"
+    previous_reuse = delay=="reuse"
+    sluggish = delay=="sluggish" or previous_reuse
     edge = delay=="edge"
-    if previous_unload or previous_rebound:
+    if previous_unload or previous_rebound or previous_reuse:
         from scripts.bouncing.attempt import Attempt
         prior_unload = Attempt.use_unload
-        def previous_controller(t,*,rebound,reuse):
-            prior_unload(t,rebound=previous_rebound)
+        def previous_controller(t,*,rebound,reuse,ascent):
+            prior_unload(t,rebound=previous_rebound or previous_reuse,reuse=previous_reuse)
         monkeypatch.setattr(Attempt,"use_unload",previous_controller)
     model = CL694()
     arm = build(model,HOME,"reset")[0].motor.__self__.player.arm
@@ -374,9 +375,16 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         else:
             assert data["lift_readout"]=="contrast1"
             profile = ("leverage1" if previous_split else "unload1" if previous_unload else
-                       "rebound1" if previous_rebound else "reuse1")
+                       "rebound1" if previous_rebound else "reuse1" if previous_reuse else "ascent1")
             assert data["pitch_allocation"]==profile
-            if profile=="reuse1":
+            if profile=="ascent1":
+                assert set(data["summary"]["ascent_ms"])<=set(data["summary"]["lift_reuse_ms"])
+                if sluggish and i:
+                    altered = json.loads(path.read_bytes())
+                    altered["summary"]["ascent_ms"].append(-1)
+                    with pytest.raises(ValueError,match="Ascent timing"):
+                        replay_record(model,altered)
+            if profile in ("reuse1","ascent1"):
                 assert "lift_reuse_ms" in data["summary"]
                 if sluggish and i:
                     assert data["summary"]["lift_reuse_ms"]
@@ -384,7 +392,7 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                     altered["summary"]["lift_reuse_ms"] = []
                     with pytest.raises(ValueError,match="Lift reuse timing"):
                         replay_record(model,altered)
-            if profile in ("rebound1","reuse1"):
+            if profile in ("rebound1","reuse1","ascent1"):
                 assert "rebound_ms" in data["summary"]
                 if rebound and i:
                     assert data["summary"]["rebound_ms"]
