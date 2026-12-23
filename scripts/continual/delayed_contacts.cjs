@@ -60,12 +60,14 @@ function localize({outside,hand,enc}) {
 function arm(gain,family,swap) {
   const plant=new Plant(gain,family,swap);
   let angles=zeros(5);
-  return issued=>{
+  const motor=issued=>{
     plant.advance(issued.slice(1,4));
     angles=[angles[0]+.65*(issued[0]-angles[0]),...plant.q,
       angles[4]+.65*(issued[4]-angles[4])];
     return add(ready,angles,1/degrees);
   };
+  motor.plant=plant;
+  return motor;
 }
 
 function offer(seed) {
@@ -84,14 +86,16 @@ function relative(p,face) {
   const depth=dot(r,n);
   return {n,r,gap:depth-.026,radius:norm(add(r,n,-depth))};
 }
-function advance(world,q0,q1,t) {
-  const a=pose(q0),b=pose(q1),h=dt/20;
-  let previous=a;
-  for (let j=1;j<=20 && !world.end;j++) {
-    const face=add(a,minus(b,a),j/20);
+function advance(world,q0,q1,t,path=null) {
+  const a=pose(q0),b=pose(q1);
+  let previous=a,elapsed=0;
+  for (let j=1;j<=(path?path.length:20) && !world.end;j++) {
+    const fraction=path?path[j-1].fraction:j/20;
+    const h=path?(fraction-elapsed)*dt:dt/20;
+    const face=path?path[j-1].pose:add(a,minus(b,a),fraction);
     face.splice(3,3,...unit(face.slice(3)));
     const before=relative(world.p,previous);
-    world.v[2]-=9.81*h;
+    if (!path || path[j-1].gravity) world.v[2]-=9.81*(dt/20);
     world.p=add(world.p,world.v,h);
     const near=relative(world.p,face),contacts=world.contacts,last=contacts.at(-1);
     if (last) last.height=Math.max(last.height,world.p[2]-last.z);
@@ -107,13 +111,14 @@ function advance(world,q0,q1,t) {
       world.p=add(world.p,near.n,-near.gap+1e-8);
       if (inward<0) {
         world.v=add(world.v,near.n,-(1+world.elasticity)*inward);
-        contacts.push({ms:1000*(t+j/20)*dt,radius:near.radius,speed,z:world.p[2],
+        contacts.push({ms:1000*(t+fraction)*dt,radius:near.radius,speed,z:world.p[2],
           outgoing:world.v.slice(),height:0});
         if (last && contacts.at(-1).ms-last.ms<45) world.end="settled";
       }
     }
     if (world.p[2]<origin[2]-.08) world.end="below";
     previous=face;
+    elapsed=fraction;
   }
 }
 
@@ -215,7 +220,7 @@ function episode(table,optics,gain,family,swap,seed,role,kind="drop",options=nul
     outputs.push(issued);
     const after=motor(issued);
     if (motion==null && maxAbs(minus(encoder(after),ready))*degrees>=.17) motion=i+1;
-    if (kind==="drop" && i>=0 && !world.end) advance(world,q,after,i);
+    if (kind==="drop" && i>=0 && !world.end) advance(world,q,after,i,options?.path?.(motor.plant,q,after));
     lastQ=q;
     q=after;
   }
@@ -330,7 +335,7 @@ function main(read,write) {
   write(JSON.stringify(result,(_,v)=>typeof v==="number"?+v.toFixed(6):v)+"\n");
 }
 
-module.exports={episode,ready,dt,degrees,external,wrist,capture,localize,offer,summarize,bodies};
+module.exports={episode,ready,dt,degrees,external,wrist,capture,localize,offer,summarize,bodies,arm,advance,pose};
 if (require.main===module) {
   const {readFileSync}=require("node:fs");
   const {gunzipSync}=require("node:zlib");

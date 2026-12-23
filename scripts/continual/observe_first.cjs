@@ -186,6 +186,7 @@ function main(read,write) {
   write(JSON.stringify(result,(_,v)=>typeof v==="number"?+v.toFixed(6):v)+"\n");
 }
 
+module.exports={Adapter,stimulus};
 if (require.main===module) {
   const {readFileSync}=require("node:fs");
   const {gunzipSync}=require("node:zlib");

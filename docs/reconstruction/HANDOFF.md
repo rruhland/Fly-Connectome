@@ -1,6 +1,12 @@
 # M1B research handoff
 
-## Current checkpoint · December 23 · CL702
+## Current checkpoint · December 23 · CL703
+
+**Use [CL703](../../artifacts/cl703_causal_impact/README.md) for corrected timing.** CL701–702 spread a command's influence backward within a 33 ms exchange. Corrected CL702 pairs 13/16 vs 12 fixed and 6 swapped. On 32 fresh offers from eight releases, learned per-axis timing got 26 active pairs and 21 triples vs fixed 21/13, swapped 13/13, no advance 0/0 and cold inverse with timing 2/0. Freezing the table inverse with timing learning matched all 26 pairs and reached 20 triples. Within-drop timing learning passed. Incremental inverse benefit failed. This is simplified, registered, two-view simulation with a visible hand landmark, supplied geometry and no autonomous reset. No physical result.
+
+**Next.** Verify a clean table-tennis branch, sync GitHub changes and run the CL695–703 Node wrappers when the cloud machine starts. Use CL703's causal path for all new simulated evidence. All 32 online runs drifted off and average rise decayed from 146 to 53 mm by contact four. Prioritize learning how joint motion influences visible face and ball direction and energy. Challenge self-registration, loss of the hand cue, changing grip and camera latency without revealing the condition. Keep separate timing, motor and history controls, early trials and retention. Compare native table and bounce behavior as soon as possible. Do not tune on these releases. Preserve the [active objective](PLUG_AND_PLAY.md), historical records and all hardware boundaries.
+
+## Previous checkpoint · December 23 · CL702
 
 [CL702](../../artifacts/cl702_observe_first/README.md) retained pre-release optical history and used measured per-joint delay to advance the existing table readout and expiry. First two active on 15/16 vs fixed advance 10, swapped axes 4 and no advance 0, first three on 14 vs 9. Four seeds on four synthetic bodies. A supplied projected fingertip removed 12 false starts in 20 simple waits. No reliable real finger tracking. Fifteen lost the ball off face, zero settled reset. Next challenge exchange interpolation, thresholds, centered starts and interaction with the table memory before any promotion. Keep fixed, swapped, frozen and cold comparisons. Native and hardware unverified.
 
