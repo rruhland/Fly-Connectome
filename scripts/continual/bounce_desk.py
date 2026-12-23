@@ -32,6 +32,11 @@ def red_face(image):
 
 
 def blade_contour(mask):
+    return next(blade_candidates(mask),(None,None))
+
+
+def blade_candidates(mask):
+    """Yield eligible whole contours in descending area order."""
     mask = cv2.morphologyEx(mask,cv2.MORPH_CLOSE,np.ones((7,7),np.uint8))
     for c in sorted(cv2.findContours(mask,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE)[0],
                     key=cv2.contourArea,reverse=True):
@@ -48,8 +53,7 @@ def blade_contour(mask):
             continue
         t = np.deg2rad(theta)
         axes = np.array([[np.cos(t),-np.sin(t)],[np.sin(t),np.cos(t)]])
-        return np.array(center),axes@np.diag([(a/2)**2,(b/2)**2])@axes.T
-    return None,None
+        yield np.array(center),axes@np.diag([(a/2)**2,(b/2)**2])@axes.T
 
 
 def blade_reference(rows):

@@ -539,6 +539,13 @@ means it had no cue by the end of the saved interval. The comparison
 is omitted without usable views or if replay disagrees with Ready.
 No video is saved. The comparison has no control over the arm.
 
+[Desk 47](artifacts/real_bouncing/desk47/README.md) checks for a
+more complete paddle rim when the largest red region fits poorly.
+This runs automatically in the table view. A second red object can
+still distract it. If the cross is on the wrong object, keep the
+ball out of view until the cross is back on the blade. Lowering a
+held ball quickly can trigger a stroke.
+
 ### Single-drop practice
 
 Use the project root. The four demo commands use simulated cameras and

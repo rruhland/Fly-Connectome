@@ -21,6 +21,13 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 47](desk47/README.md) corrected large paddle-position errors
+when an irregular red object was larger than the visible blade.
+Ready now checks competing rims. On two fresh sets of 192 simulated
+drops, repeat returns rose from 75 to 80 at matched delay and from
+72 to 75 on a second background. A larger red decoy can still win.
+The local search for a missing ball added false starts and stays offline.
+
 [Desk 46](desk46/README.md) compared two-camera blur and hand motion
 against Ready. False starts fell from 42 to 24 in 432 rendered
 non-release challenges. On 192 fresh simulated drops with matched

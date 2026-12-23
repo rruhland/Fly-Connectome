@@ -18,8 +18,9 @@ from .plate_score import BODIES
 from .ready_views import LightTrack
 
 RULES = ("dual","fast","single","flank","veto","guard","check","screen")
+LOCAL = ("gap","wide","free","strict")
 
-def run(seed,case,patches,background):
+def run(seed,case,patches,background,*,local=False,mask=False,static=False):
     rng = np.random.default_rng(seed)
     cam = Exposure(BODIES["bright" if seed%2 else "room"],rng,background=background,face=rim_face)
     if cam.reference is None:
@@ -27,7 +28,11 @@ def run(seed,case,patches,background):
     wrist = LightTrack()
     timing = []
     trials = {"prior":Edge(cam.reference,timing=timing)}
-    trials.update({k:Smear(cam.reference,timing,k) for k in RULES})
+    if local:
+        from scripts.continual.bounce_crescent import Fall
+        trials.update({k:Fall(cam.reference,timing,k) for k in LOCAL})
+    else:
+        trials.update({k:Smear(cam.reference,timing,k) for k in RULES})
     sensor = np.random.default_rng(seed+542)
     bg = np.full((480,640,3),(62,69,75),np.uint8)
     delta = sensor.uniform(-.036,.003)
@@ -35,7 +40,10 @@ def run(seed,case,patches,background):
     tint = sensor.uniform(.9,1.1,3)
     gain = sensor.uniform(.55,1.1)
     results = {}
-    for i,(t,frame,ball,_,blade) in enumerate(exposures(cam,rng,seed,case,patches)):
+    table_case = "hold" if static else case
+    for i,(t,frame,ball,_,blade) in enumerate(exposures(cam,rng,seed,table_case,patches)):
+        if mask and t>=.045:
+            ball = None
         stamp = t+delta
         offsets = np.array([displacement(case,stamp+dt) for dt in clock])
         origin = np.array([320.,106.])+sensor.normal(0.,1.2,2)
@@ -50,7 +58,7 @@ def run(seed,case,patches,background):
                 continue
             detector.frame = t,gray,IDENTITY
             detector.color = frame
-            if k!="prior":
+            if hasattr(detector,"wrist_color"):
                 detector.wrist_color = image
             detector.observe(t,ball,other,blade)
             if detector.released:
@@ -60,16 +68,19 @@ def run(seed,case,patches,background):
     return results
 
 
-def score(seed,count,case,patches,bg):
-    rows = [run(i,case,patches,bg) for i in range(seed,seed+count)]
+def score(seed,count,case,patches,bg,*,local=False,mask=False,static=False):
+    rows = [run(i,case,patches,bg,local=local,mask=mask,static=static)
+            for i in range(seed,seed+count)]
     samples = [r for r in rows if r is not None]
-    for key in ("prior",*RULES):
+    cue = "local" if local else "smear"
+    for key in ("prior",*(LOCAL if local else RULES)):
         found = [r[key] for r in samples if key in r]
         yield dict(case=case,method=key,n=count,acquired=len(samples),started=len(found),
                    added=sum(key in r and "prior" not in r for r in samples),
                    lost=sum(key not in r and "prior" in r for r in samples),
                    earlier=sum(key in r and "prior" in r and r[key][0]<r["prior"][0] for r in samples),
-                   smear=sum(c=="smear" for t,c in found),premature=sum(t<0 for t,c in found))
+                   **{cue:sum(c==cue for t,c in found)},
+                   premature=sum(t<0 for t,c in found))
 
 
 def main():
@@ -78,6 +89,9 @@ def main():
     parser.add_argument("--count",type=int,default=32)
     parser.add_argument("--background",type=Path)
     parser.add_argument("--hands",type=Path)
+    parser.add_argument("--local",action="store_true",help="Compare local color displacement rules")
+    parser.add_argument("--mask",action="store_true",help="Hide table marks after 45 ms, retain pixels")
+    parser.add_argument("--static",action="store_true",help="Move the wrist image only")
     parser.add_argument("--out",type=Path,required=True)
     parser.add_argument("cases",nargs="+")
     a = parser.parse_args()
@@ -87,7 +101,7 @@ def main():
         np.load(a.background,allow_pickle=False)[0,:,:,::-1])
     rows = []
     for name in a.cases:
-        for r in score(a.first,a.count,name,patches,bg):
+        for r in score(a.first,a.count,name,patches,bg,local=a.local,mask=a.mask,static=a.static):
             rows.append(r)
             print(*r.values(),flush=True)
     with a.out.open("w",encoding="utf8",newline="") as f:
