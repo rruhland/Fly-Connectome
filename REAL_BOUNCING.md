@@ -27,6 +27,17 @@ For a comparison without camera timing, use **Test hold**, clear the
 support and hands, then press **Lift test**. Compare the files under
 `runs/ready/lifts` at the same pose.
 
+For the higher output comparison use
+`.\Bounce.cmd --strong-wrist --fast-stroke --output-300`.
+Check **70°/s** and **OUTPUT 300** in the header. **Test hold** uses
+the normal Sandbox holding limits. **Lift test** or **Ready** requests
+300 raw on the five arm axes at the existing target before the timed
+motion. The gripper limit stays at or below 150. LeLab applies the
+original device limits if lower. Check **Output cap** after the test
+for the applied lift limits. **Hold** keeps the active limits.
+Support the arm before **Release**. Reopen without the flags to go
+back to the default profile.
+
 [Desk 57](artifacts/real_bouncing/desk57/README.md) adds a check for
 fingers moving down with the ball in dim light. If the green ring
 clears, hold still and wait for a new **Drop now**. Let go without

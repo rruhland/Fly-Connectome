@@ -12,14 +12,27 @@ from scripts.bouncing.sandbox_demo import SANDBOX, fake
 from scripts.experimental.tt1065_rotary_transfer import Arm
 
 
-@pytest.mark.parametrize("fast_stroke",[False,True])
+@pytest.mark.parametrize("fast_stroke,boost",[(False,False),(True,False),(True,True)])
 @pytest.mark.parametrize("cancel,tight",[(None,False),(START+4,False),(None,True)])
-def test_lift_and_hold(tmp_path,cancel,tight,fast_stroke):
+def test_lift_and_hold(tmp_path,cancel,tight,fast_stroke,boost):
     if not (SANDBOX/"tests/bridge_fake.py").is_file():
         pytest.skip("Requires the sibling Sandbox fixture")
     f,c,s = fake()
     c.align(f.holding_targets,HOME.tolist()+[0.],[1]*6,verified=True)
     original = f.holding_targets.copy()
+    if boost:
+        from scripts.bouncing.console import drive_settings, Operator
+        owner = Operator(tmp_path,fast_stroke=True,output_300=True)
+        owner.follower = f
+        owner.settings = s = drive_settings(s,True)
+        owner.stop.set()
+        owner.prepare_drive()
+        assert list(f.applied_output_caps.values())==[150]*6
+        owner.stop.clear()
+        owner.prepare_drive()
+        assert f.holding_targets==original
+        assert [f.applied_output_caps[j] for j in JOINTS]==[300]*5+[150]
+        f.bus.motion_log.clear()
     if tight:
         c.calibration["shoulder_lift"]["range_min"] = original["shoulder_lift"]-11
 
@@ -44,9 +57,11 @@ def test_lift_and_hold(tmp_path,cancel,tight,fast_stroke):
     assert report["drive"]["requested_speed_raw"]==(796 if fast_stroke else 398)
     assert report["speed_deg_s"]==(70 if fast_stroke else 35)
     assert report["acceleration_raw"]==100
-    assert report["drive"]["requested_caps_raw"]==[150]*6
+    cap = 300 if boost else 150
+    assert report["drive"]["requested_caps_raw"]==[cap]*5+[150]
+    assert report["caps"]==[cap]*5+[150]
     assert all(row["output_caps_raw"]==report["caps"] for row in report["exchanges"])
-    assert report["motion"]["pitch_cap_range_raw"]==[150,150]
+    assert report["motion"]["pitch_cap_range_raw"]==[cap,cap]
     assert f.owned==set(JOINTS)
     assert f.bus.values["Goal_Position"]==f.bus.values["Present_Position"]
     assert len(report["loads"])==len(report["table"])==(cancel or END)

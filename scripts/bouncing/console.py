@@ -98,7 +98,9 @@ def motion_text(report):
 
 class Operator:
     """Exactly one motor thread, with no queued starts or reconnect attempts."""
-    def __init__(self,root=Path("runs/ready"),*,strong_wrist=False,fast_stroke=False):
+    def __init__(self,root=Path("runs/ready"),*,strong_wrist=False,fast_stroke=False,
+                 output_300=False):
+        self.output_300 = output_300
         self.strong_wrist = strong_wrist
         self.fast_stroke = fast_stroke
         self.root = root
@@ -168,6 +170,18 @@ class Operator:
         if bus is not None:
             bus.disconnect(disable_torque=False)
 
+    def prepare_drive(self):
+        """Apply the attended output profile at the existing target before timed writes."""
+        if not self.output_300 or self.stop.is_set():
+            return
+        follower = self.follower
+        # LeLab also enforces each servo's original limit. The stream can
+        # only maintain or lower caps, so verify this transition first.
+        follower.holding_status()
+        if self.stop.is_set():
+            return
+        follower.stream_policy_pose(follower.holding_targets.copy(),self.settings,verify=True)
+
     def handle(self,job):
         if job=="release":
             self.follower.release()
@@ -197,6 +211,7 @@ class Operator:
             return
         if job=="lift":
             from .lift import test_lift
+            self.prepare_drive()
             self.notify("Lift test","One small lift and return. Esc requests hold.")
             controller = Ready(self.model,self.follower,self.cart,self.settings,None,self.feed,
                                self.stop,self.reset,self.notify,fast_stroke=self.fast_stroke)
@@ -256,13 +271,14 @@ class Operator:
             if not self.follower.owned:
                 self.follower.arm(JOINTS)
                 self.home = np.array(self.cart.q_from_raw(self.follower.holding_targets)[:5])
+            self.prepare_drive()
             controller.run(self.home,store,comparison=self.comparison)
         self.notify("Holding","Ready returns to the original drop pose. Support before releasing.")
 
     def worker(self):
         try:
             self.port,self.cal,self.cart,settings = profile()
-            self.settings = replace(settings,speed_degrees=35)
+            self.settings = drive_settings(settings,self.output_300)
             self.settings.validate()
             self.fit = self.root/"survey.json"
             with Views(orange=True,fast=True,desk=True) as feed:
@@ -299,6 +315,13 @@ class Operator:
             self.disconnect()
 
 
+def drive_settings(settings,output_300):
+    if output_300:
+        return replace(settings,speed_degrees=35,output_limit=300,
+                       gripper_output_limit=min(150,settings.output_for("gripper")))
+    return replace(settings,speed_degrees=35)
+
+
 BG,INK,MUTED,MINT = "#11181e","#eff5f9","#afbecb","#68e4b6"
 
 
@@ -317,7 +340,8 @@ class Window:
             return widget
         mode = "STRONG WRIST  ·  1.75° MAX" if owner.strong_wrist else "LOCAL"
         mode += "  ·  70°/s" if owner.fast_stroke else "  ·  35°/s"
-        line(label(f"SO-101     /     CL694                     {mode}  •  ONLINE LEARNING",10,MUTED),0)
+        mode += "  ·  OUTPUT 300" if owner.output_300 else "  ·  OUTPUT 150"
+        line(label(f"CL694   /   {mode}  •  ONLINE LEARNING",10,MUTED),0)
         self.title = line(label("Loading table memory…",23,MINT),1)
         self.detail = line(label("Camera preview only",11,INK,height=2,wraplength=640,width=65),2)
         self.images,self.captions = [],[]
@@ -459,10 +483,13 @@ def main():
                         help="Try the earlier wrist lift on eligible unsurveyed Ready drops")
     parser.add_argument("--fast-stroke",action="store_true",
                         help="Request 70 degrees/s for Lift test and drops, 35 for Ready returns")
+    parser.add_argument("--output-300",action="store_true",
+                        help="Request 300 raw arm output at Lift test or Ready until release, gripper 150")
     args = parser.parse_args()
     cv2.setNumThreads(1)
     root = tk.Tk()
-    Window(root,Operator(strong_wrist=args.strong_wrist,fast_stroke=args.fast_stroke))
+    Window(root,Operator(strong_wrist=args.strong_wrist,fast_stroke=args.fast_stroke,
+                         output_300=args.output_300))
     root.mainloop()
 
 
