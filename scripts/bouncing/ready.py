@@ -6,6 +6,7 @@ import numpy as np
 
 from .attempt import Attempt, EndTrial
 from .checkpoint import Checkpoints, identity
+from .desk import Desk
 from .encounter import Encounter, Observer
 from .practice import check, save
 from .sandbox_stream import IdleGap, Session
@@ -79,15 +80,30 @@ class Ready:
             if back.arrived(row):
                 return True
             if len(session.log)>=60:
-                raise RuntimeError("Drop pose not reached. Check support and load.")
+                error = np.rad2deg(np.abs(np.array(row["q"][:5])-self.home))
+                raise RuntimeError(f"Return missed by {max(error):.1f}° on axis {1+int(np.argmax(error))}. "
+                                   "Holding. Clear the path and press Ready to retry.")
         return False
 
     def play(self,store,*,comparison=False):
         session = self.session()
         session.idle_readback = True
         # Don't interpolate a new exposure against feedback from the last drop.
-        self.rig.encoders.clear()
-        trial = Attempt(session,self.rig,self.model,self.role,self.clock(),memory=store.memory)
+        rig = self.rig
+        if isinstance(rig,Desk):
+            # Reacquire after each return, never carry a stale pixel origin.
+            for data,_ in self.windows():
+                try:
+                    rig = Desk.acquire(rig.arm,self.home,data,rig.key[1])
+                except ValueError:
+                    self.notify("Finding paddle","Keep the red face in view. Waiting in hold.")
+                    continue
+                break
+            else:
+                return False
+        else:
+            rig.encoders.clear()
+        trial = Attempt(session,rig,self.model,self.role,self.clock(),memory=store.memory)
         learner = trial.drop.learner
         reason = "Hold"
         try:
@@ -99,7 +115,17 @@ class Ready:
                 before = trial.active
                 row = trial.cycle(data,deadline)
                 if trial.active is None:
-                    if len(session.log)==5:
+                    if trial.desk:
+                        cue = trial.frames.track
+                        locked = cue.anchor is not None and row["sampled"]-cue.anchor[0]<.22
+                        if len(session.log)==5 or (len(session.log)>5 and locked!=last_lock):
+                            if locked:
+                                self.notify("Drop now",f"Attempt {self.number+1}   ·   Release over center")
+                            else:
+                                self.notify("Show ball","Pause the orange ball about 20 cm above center. "
+                                            "Wait for Drop now.")
+                        last_lock = locked
+                    elif len(session.log)==5:
                         progress = "Fresh table start" if comparison else f"{learner.model.n:,} saved motor updates"
                         self.notify("Drop now",f"Attempt {self.number+1}   ·   {progress}")
                     # Bound idle memory. Use only new frames in the next window.

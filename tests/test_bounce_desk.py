@@ -1,0 +1,128 @@
+import json
+from threading import Event
+
+import cv2
+import numpy as np
+import pytest
+
+from scripts.continual.bounce_desk import Vertical, blade_reference, red_face
+from scripts.bouncing.desk import Desk, DeskFrames
+from scripts.bouncing.ready_views import fast_usable
+
+
+@pytest.mark.parametrize("level",[.27,.6,1.])
+def test_dim_blade_with_round_red_clutter_and_glare(level):
+    frame = np.zeros((480,640,3),np.uint8)
+    cv2.ellipse(frame,(340,350),(91,23),16,0,360,(22,31,198),-1)
+    cv2.circle(frame,(480,122),32,(22,32,224),-1)
+    cv2.circle(frame,(225,104),30,(255,255,255),-1)
+    mark,shape = red_face(np.uint8(frame*level))
+    ref = blade_reference([dict(blade=mark,shape=shape)]*4)
+    np.testing.assert_allclose(ref,[340,350,91],atol=3)
+    with pytest.raises(ValueError):
+        blade_reference([dict(blade=mark,shape=shape)]*2)
+
+
+def test_no_stale_lock_or_trigger_on_waving_and_no_wrist():
+    for missing in (True,False):
+        v = Vertical([400,380,85])
+        for i,h in enumerate([160,160,161,163,168,175,182,188,194]):
+            v.observe(i*.04,[410,h,22],None if missing else [321,102,23],None)
+        assert not v.released
+        v.observe(.91,[411,251,22],None,None)
+        assert not v.released
+    v = Vertical([400,380,85])
+    for i,h in enumerate([155,155,155,197]):
+        v.observe(i*.033,[410,h,22],None,None)
+    assert not v.released
+
+
+def test_release_does_not_wait_for_wrist_or_use_future_sighting():
+    f = DeskFrames([400,380,85],0)
+    def row(t,y):
+        return dict(stamp=t,mode="auto",fast=True,blade=[400,380],ball=[406,y,22])
+    data = dict(table=[row(.04,151),row(.08,152),row(.12,158),row(.16,193)],
+                arm=[row(.03,121),row(.07,122),row(.17,185)])
+    rows = list(f.take(data,.16))
+    assert len(rows)==4 and rows[-1][-1][1] is None
+    assert not list(f.take(data,.22))
+    for t,_,blade,_,pair in rows:
+        point = f.point(t,blade,pair,np.zeros(3))
+    assert f.track.released and .13<point[2]<.16
+
+
+def test_exposure_fallback_in_dim_or_stalled_view():
+    def stream(rate,light):
+        return [dict(stamp=i/rate,light=light,fast=True) for i in range(10)]
+    data = dict(table=stream(30,62),arm=stream(30,67))
+    assert fast_usable(data)
+    for poor in (stream(1,70),stream(30,26),[]):
+        assert not fast_usable(dict(data,arm=poor))
+
+
+def test_two_drops_no_survey_replay_and_checkpoint(tmp_path):
+    from scripts.bouncing.desk_score import HOME, CL694, build, fake
+    from scripts.bouncing.practice import save, replay
+    from scripts.bouncing.ready import Ready
+    from scripts.bouncing.sandbox_demo import SANDBOX
+    if not (SANDBOX/"tests/bridge_fake.py").is_file():
+        pytest.skip("Requires the sibling Sandbox fixture")
+    model = CL694()
+    arm = build(model,HOME,"reset")[0].motor.__self__.player.arm
+    f,c,s = fake()
+    c.align(f.holding_targets,HOME.tolist()+[0.],[1]*6,verified=True)
+    goals = f.holding_targets.copy()
+    events,files = [],[]
+
+    class Feed:
+        fast = True
+        now = 0.
+        drop = None
+        stop = False
+        def wait(self,delay):
+            self.now += delay
+            assert self.now<10
+            f.bus.values["Present_Position"] = f.bus.values["Goal_Position"].copy()
+        def is_set(self):
+            return self.stop
+        def message(self,title,detail):
+            events.append(title)
+            if title=="Returning":
+                self.drop = None
+            if title=="Drop now":
+                assert f.bus.values["Goal_Position"]==goals
+                if len(files)==2:
+                    self.stop = True
+                else:
+                    self.drop = self.now+.16
+        def read(self):
+            x = 390+len(files)*40
+            def row(t):
+                elapsed = max(0,t-self.drop) if self.drop is not None else 0
+                y = 154+4905*elapsed**2
+                return dict(stamp=t,mode="auto",fast=True,blade=[x,380],
+                            shape=np.diag([76**2,20**2]),ball=[x,y,20] if y<385 else None)
+            rows = [row(self.now-i/30) for i in reversed(range(10))]
+            return dict(table=rows,arm=rows)
+    feed = Feed()
+    rig = Desk.acquire(arm,HOME,feed.read(),True)
+    def record(trial,reason,*,demo,root):
+        files.append(save(trial,reason,demo=True,root=root))
+    ready = Ready(model,f,c,s,rig,feed,feed,Event(),feed.message,root=tmp_path,
+                  clock=lambda:feed.now,recorder=record)
+    with ready.checkpoints(HOME) as store:
+        ready.run(HOME,store)
+    assert len(files)==2 and events.count("Returning")==3
+    assert not (tmp_path/"survey.json").exists()
+    n = 0
+    for i,path in enumerate(files):
+        data = json.loads(path.read_bytes())
+        assert data["survey"]["blade"][0]==390+40*i
+        assert data["summary"].get("starting_updates",0)==n
+        assert data["summary"]["updates"]>n
+        assert data["lenses"]==[] and data["optical"] is None
+        assert max(data["summary"]["target_span_deg"])>0
+        assert replay(model,path)["verified_marks"]>5
+        n = data["summary"]["updates"]
+    assert store.memory.updates==n
+    assert f.bus.values["Goal_Position"]==goals

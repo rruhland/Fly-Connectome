@@ -125,12 +125,12 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
     if log:
         stats["target_span_deg"] = np.rad2deg(
             np.ptp([r["issued"][:5] for r in log],axis=0)).round(2).tolist()
-    lenses = [{k:np.asarray(v).tolist() for k,v in asdict(lens).items()}
+    lenses = [] if trial.desk else [{k:np.asarray(v).tolist() for k,v in asdict(lens).items()}
               for lens in (trial.views.fit.fixed,trial.views.fit.wrist)]
     terminal = trial.last_feedback
     if terminal and log and terminal["sampled"] == log[-1]["sampled"]:
         terminal = None
-    record = dict(version=2,summary=stats,start=trial.start,active=trial.active,
+    record = dict(version=3 if trial.desk else 2,summary=stats,start=trial.start,active=trial.active,
                   terminal_feedback=terminal,
                   lenses=lenses,marks=trial.marks,
                   acceleration_raw=session.settings.acceleration,
@@ -151,7 +151,8 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
         stats["estimated_axes"] = sum(len(x["axes"]) for x in changes)
     trial.outcome = None
     try:
-        trial.outcome = optical_report(record,trial.views.arm)
+        if not trial.desk:
+            trial.outcome = optical_report(record,trial.views.arm)
     except (ValueError,np.linalg.LinAlgError) as exc:
         print("No optical estimate",exc)
     record["optical"] = trial.outcome
@@ -169,7 +170,7 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
 class Replay(Attempt):
     """Check decisions conditioned on recorded optical points. No motor owner."""
     def __init__(self,model,data):
-        if data["version"] not in (1,2) or not data["exchanges"]:
+        if data["version"] not in (1,2,3) or not data["exchanges"]:
             raise ValueError("Expected recorded joint exchanges")
         if data["version"]==1 and data["summary"]["role"] in RANGE_ROLES:
             raise ValueError("Range correction requires paired marks")
@@ -183,7 +184,13 @@ class Replay(Attempt):
         self.frames_by_read = {}
         self.verified_marks = 0
         self.fixed_onset = None
-        if data["version"]==2:
+        if data["version"]==3:
+            if data["survey"].get("profile")!="desk1":
+                raise ValueError("Unknown desk observation model")
+            self.use_desk(data["survey"]["blade"],data["survey"]["fast"])
+            for row,marks in zip(data["samples"],data["marks"],strict=True):
+                row["marks"] = marks
+        elif data["version"]==2:
             # A fitted wrist is relative to the original arm frame. Goal
             # can independently rotate its face normal for the inverse.
             policy,_ = build(model,self.home,"reset")
@@ -209,12 +216,12 @@ class Replay(Attempt):
                 self.marks.append(r["marks"])
                 blade,a,b = r["marks"]
                 actual = self.reconstruct(r["stamp"],blade,(a,b))
-                if ((a is not None and b is not None and not self.wrist_only)!=r["stereo"]
+                if ((not self.desk and a is not None and b is not None and not self.wrist_only)!=r["stereo"]
                         or (actual is None)!=(saved is None)
                         or (saved is not None and not np.allclose(actual,saved,atol=1.e-8,rtol=0.))):
                     raise ValueError("Optical reconstruction mismatch")
                 self.verified_marks += 1
-                if (self.drop.reads>=2 and self.active is None and self.fixed_onset is None
+                if (not self.desk and self.drop.reads>=2 and self.active is None and self.fixed_onset is None
                         and self.onset.observe(r["stamp"],a)):
                     self.fixed_onset = sampled
             yield r["stamp"],r["stereo"],saved

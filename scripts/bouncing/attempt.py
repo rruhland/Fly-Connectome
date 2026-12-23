@@ -8,6 +8,7 @@ from scripts.continual.bounce_feedback import Feedback
 from scripts.continual.bounce_release import Descent
 from .encounter import Encounter, RANGE_ROLES, PAN_ROLES, FEEDBACK_ROLES, LAST_ROLES
 from .feed import Frames
+from .desk import Desk, DeskFrames
 
 
 class EndTrial(Exception):
@@ -19,7 +20,8 @@ class Attempt:
     def __init__(self, session, views, model, role, start, *, memory=None):
         if role not in ("hold","reset","frozen","compete","issued","cold",*RANGE_ROLES):
             raise ValueError("Unknown trial role")
-        if views.moved or views.fit is None or views.key not in (("auto",False),("auto",True)):
+        if not isinstance(views,Desk) and (views.moved or views.fit is None or
+                                           views.key not in (("auto",False),("auto",True))):
             raise ValueError("Use a fitted Auto survey")
         self.session, self.views = session, views
         cart = session.cart
@@ -27,6 +29,8 @@ class Attempt:
         limits = np.asarray(cart.context()["joint_limits"][:5])
         self.setup(model,q,role,start,limits,views.roll,views.arm.pose(q)[0,:3]+[0.,0.,.026],
                    memory=memory)
+        if isinstance(views,Desk):
+            self.use_desk(views.blade,views.key[1])
 
     def setup(self, model, q, role, start, limits, roll, center, *, memory=None):
         self.limits = limits
@@ -41,6 +45,7 @@ class Attempt:
         self.stride = self.drop.learner.stride
         self.home = q
         self.frames = Frames(start)
+        self.desk = False
         self.samples = []
         self.marks = []
         self.last_feedback = None
@@ -54,6 +59,13 @@ class Attempt:
         self.last_pair = None
         self.held = []
 
+    def use_desk(self,blade,fast):
+        from scripts.continual.bounce_desk import advance_contact
+        self.desk = True
+        self.frames = DeskFrames(blade,self.start)
+        if self.drop.role in PAN_ROLES:
+            advance_contact(self.drop.player,3 if fast else 4)
+
     def reset(self):
         # Session calls reset for a timing gap as well as on exceptions.
         self.ended = True
@@ -64,6 +76,8 @@ class Attempt:
             self.drop.learner.acknowledge(issued)
 
     def reconstruct(self,t,blade,pair):
+        if self.desk:
+            return self.frames.point(t,blade,pair,self.center)
         fixed = None
         self.wrist_only = False
         if self.drop.role in PAN_ROLES:
@@ -94,16 +108,18 @@ class Attempt:
 
     def measure(self, sampled, q):
         views = self.views
-        views.observe(sampled,q)
+        if not self.desk:
+            views.observe(sampled,q)
         for t,key,blade,_,pair in self.frames.take(self.data,self.readout):
             if key != views.key:
-                views.moved = True
+                if not self.desk:
+                    views.moved = True
                 raise EndTrial("Camera settings changed")
-            if views.position(t) is None:
+            if not self.desk and views.position(t) is None:
                 continue
             point = self.reconstruct(t,blade,pair)
             self.marks.append([None if x is None else np.asarray(x).tolist() for x in (blade,*pair)])
-            yield t, all(x is not None for x in pair), point
+            yield t, not self.desk and all(x is not None for x in pair), point
 
     def observe(self, tick, q, reference):
         if self.ended:
@@ -117,13 +133,19 @@ class Attempt:
                                                estimates=q[self.feedback.mask].tolist()))
         # With the fast desk profile consume every available bracketed
         # exposure now. Frames.take still requires both camera clocks.
-        self.streak = (self.drop.role in PAN_ROLES and hasattr(self,"views")
-                       and self.views.quality.get("motion_profile")=="streak1")
+        self.streak = self.desk or (self.drop.role in PAN_ROLES and hasattr(self,"views")
+                                    and self.views.quality.get("motion_profile")=="streak1")
         self.readout = sampled if self.streak else sampled-.05
         for t,stereo,point in self.measure(sampled,q):
             stereo = stereo and not self.wrist_only
             self.samples.append(dict(stamp=t,sampled=sampled,stereo=stereo,
                                      point=None if point is None else point.tolist()))
+            if self.desk:
+                if self.active is None and self.drop.reads>=2 and self.frames.track.released:
+                    self.active = sampled
+                if point is not None:
+                    self.drop.capture(t,point)
+                continue
             # Preserve raw triangulation for independent post-trial review.
             if self.drop.role in RANGE_ROLES:
                 if self.depth is None:
@@ -212,8 +234,14 @@ class Attempt:
                 self.drop.policy.motor.__self__.sent = reference.copy()
             # A held ball does not accelerate under gravity. Project only
             # once the calibrated drop detector has actually seen descent.
-            position = self.drop.clock.read(self.readout,self.local_descent is None)
-            if self.local_descent is not None:
+            warm = self.desk or self.local_descent is not None
+            position = self.drop.clock.read(self.readout,not warm)
+            if self.desk and position is None and self.frames.track.anchor is not None:
+                # Keep the last stationary packet through a brief occlusion.
+                # No synthetic camera mark or free-fall estimate enters the log.
+                if self.readout-self.frames.track.anchor[0]<.18:
+                    return np.zeros(5)
+            if warm:
                 if position is None or self.drop.previous is None:
                     self.held.clear()
                 else:
@@ -230,7 +258,7 @@ class Attempt:
         action = self.drop.choose(q,reference)
         if self.drop.policy.stop is not None:
             raise EndTrial("Optical stream expired")
-        if self.streak:
+        if self.streak and self.drop.role!="reset":
             # Scale the three pitch increments together. The inverse sees
             # actual rounded acknowledgements in the original joint basis.
             cap = np.minimum(.8,np.deg2rad(1.75)/self.stride)

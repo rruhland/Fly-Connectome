@@ -8,40 +8,29 @@ browser is a shadow display. The native [Bounce window](Bounce.cmd) and
 the optional terminal tools use the Sandbox controller as a library.
 Physical bouncing is still unverified. Reconnecting never starts motion.
 
-**What Ready runs.** It starts from CL694's table motor memory and applies
-PAN camera correction and measured joint learning. The five joint targets
-update at 30 Hz. The gripper holds. The 12–20 cm band is a score in this
-mode. The extra height and lateral steering experiments are disabled.
-The goal-conditioned browser shadow can therefore propose different moves.
-For the first drop leave both comparison and gradual-turn options unchecked.
+**Ready now uses [local vertical tracking](artifacts/real_bouncing/desk01/README.md).**
+There is no operator camera calibration. The existing LeLab robot profile
+and verified servo alignment are still required. The controller starts
+with CL694 table motor memory, restores online joint learning and updates
+five joint targets at 30 Hz. The gripper holds. The browser shadow uses
+a different observation model and can propose different movements.
 
 ### Repeated drops on Windows
 
-1. Disconnect LeLab's manual preview and free its camera previews. Connect
-   the SO-101 USB and power, clamp the base and light the red paddle and
-   ball. Double-click **Bounce.cmd**. Check the two labeled views. The
-   window uses the local monitor if available or opens the configured
-   cameras directly. Keep browser capture stopped during practice, or use
-   Auto and match the window's exposure setting in the monitor.
-   Opening the window loads the CL694 prior without opening the motor port.
-2. **Setup** is needed the first time. Support the arm with torque off.
-   Move the paddle by hand sideways, up and down, and toward and away
-   from the table camera for ten seconds. Vary its angle. Then show the
-   ball at different positions and distances in both views for ten seconds.
-   Look for the blue blade cross and green ball circles. The fit needs
-   at least 16 distinct blade poses and 16 paired ball observations, with
-   every fifth observation held out for evaluation. Repeat Setup if the
-   fit fails. The old vertical drop line does not identify both lenses.
-3. Support the paddle level at a comfortable drop position with room
-   on both sides of the joint limits. Clear the paddle path. **Ready**
-   energizes the joints at the measured pose and remembers that target
-   for this session. Remove the support from the path. At **Drop now**
-   release a 40 mm ball over the center, about 15–20 cm above the blade.
-   The standard detector needs consecutive descending sightings in both
-   views. The local orange profile below uses a steady start instead.
-   While playing, the window shows changes to the five joint targets in
-   degrees. The gripper holds. The requested profile uses acceleration
-   100 raw, speed 35°/s and a local range up to ±8° within calibrated travel.
+1. Close any old practice window after supporting and releasing the arm.
+   Disconnect LeLab manual preview, stop browser capture, connect the
+   clamped arm and cameras and open **Bounce.cmd**. Leave both options
+   unchecked. The desk selects exposure before opening the motor port.
+2. Support the paddle level in your drop pose with the whole red face
+   visible in the table view and the blue cross near its center. Clear
+   the path and press **Ready**. It energizes at the measured pose.
+   Remove the support once the arm holds.
+3. At **Show ball**, pause the orange 40 mm ball about 20 cm above
+   center. At **Drop now**, let go. The controller estimates local
+   height relative to the visible blade and reacquires the blade on
+   return. No held reference heights or hand-guided sweeps are needed.
+   The requested profile remains acceleration 100 raw, speed 35°/s,
+   Sandbox starter output and ±8° local travel within the joint limits.
 4. After loss of the ball, six seconds of play, or **Return**, wait for
    **Drop now** again. A separate return controller steps toward the same
    target by up to 0.8° per exchange and checks five consecutive encoder
@@ -53,40 +42,27 @@ For the first drop leave both comparison and gradual-turn options unchecked.
    Ready. Closing the window requests hold and disconnects without
    disabling torque. A disconnected bus cannot confirm a hold.
 
-The local fit in `runs/ready/survey.json` is reused with matching camera
-indices, rotations and arm alignment. PAN can track modest table-camera
-turns from blade bearings. Repeat Setup for a changed wrist mount, grip,
-camera translation, zoom or swapped cameras. A saved index cannot identify
-physical camera swaps. Keep the scene bright enough for the blade cross.
+### Camera and setup assumptions
 
-### Orange ball and fast exposure on this desk
+The default uses the configured table and wrist views. It assumes an
+upright side view of the drop, an approximately 152 mm blade, a level
+start and enough color contrast to see orange and red. It estimates
+height only. It cannot reconstruct lateral depth, certify rebounds or
+compensate for arbitrary camera roll. A moved camera may interrupt a drop.
+The local record contains joint and optical evidence for replay. No
+stereo rise scores or return predictors are fitted from these estimates.
 
-The local `runs/ready/orange.flag` and `runs/ready/fast.flag` files enable
-the orange detector and short exposure independently at launch. The
-captions identify both settings. Keep the phone light or equivalent
-lighting on the ball and paddle. With automatic exposure both cameras
-delivered about 20 distinct frames/s. With fast exposure and the phone
-light we received 1,713 table and 1,701 wrist frames in about 57 seconds
-(30.08 and 29.74 fps). Without extra lighting the fast images were dark
-and the wrist stream sometimes slowed to about 1 fps.
+The window tries short exposure, then switches to automatic exposure
+if either preview is dim or slow. The old local flag files are ignored.
+With automatic exposure we measured about 20 distinct frames/s per camera.
+With fast exposure and a phone light we received 1,713 table and 1,701
+wrist frames in about 57 seconds (30.08 and 29.74 fps). In dim light the
+fast wrist stream sometimes slowed to about 1 fps.
 
-The saved local survey includes an `orange-contact` registration based
-on a supported level pose and ball-center observation. Ordinary Setup
-replaces that survey and does not recreate the contact registration.
-The 15 cm check reconstructed roughly 12–13 cm. The registration,
-recordings, flags and autosaved motor memory stay local.
+### Prior attended stereo tests
 
-With this survey and the orange detector, hold the ball still over
-center for a second at 20–25 cm, with both green circles visible, then
-let go. The release detector uses a recent centered stereo observation
-and downward table-image motion. A short orange streak can extend a
-recent circle. The initial height change uses its held diameter. The
-controller uses the latest bracketed camera marks, primes flight
-estimation from up to two prior readouts and multiplies the learner's
-three pitch increments by 2.5, capped at 1.75° per exchange. The same
-joint travel, speed, acceleration and Sandbox output limits apply.
-The motor inverse learns from acknowledged targets and encoder readings.
-The log records this variant as `streak1` for replay.
+These used a saved contact registration and a different tracker
+(`streak1`). The 15 cm check reconstructed roughly 12–13 cm.
 
 **Hardware result.** The first two fast trials restored motor memory
 from 2,330 to 2,605 to 2,635 updates. Both ended on optical loss.
@@ -96,13 +72,11 @@ missed the drop-pose tolerance. No complete optical rise was confirmed.
 The effect of output limit, load and actuator delay remains unresolved.
 These results do not establish a benefit from learning over a fresh start.
 
-Select **Follow gradual table camera turns** before Ready to try
-[SWEEP](artifacts/real_bouncing/vision13/README.md). It subtracts the
-blade motion predicted from encoders and follows a change in the remaining
-image motion. PAN remains the default. Both modes share the same motor
-learning. Each drop starts from the saved camera survey and estimates
-changes from new observations. Keep the table camera still for the first
-hardware trial to establish a baseline.
+For the older [SWEEP](artifacts/real_bouncing/vision13/README.md)
+experiment only, select **Use saved stereo survey and follow camera turns**.
+It requires a matching `runs/ready/survey.json`. **Survey • optional**
+replaces that file with a 20-second two-view survey. The default Ready
+path neither reads nor overwrites that file.
 
 **Learning across attempts.** During play the control loop copies completed
 motor fits about every quarter second when there is new evidence. A worker

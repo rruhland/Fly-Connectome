@@ -13,6 +13,7 @@ import numpy as np
 
 from .bridge import JOINTS
 from .control_score import build
+from .desk import Desk
 from .identify import profile
 from .impact_memory import remember
 from .learner import CL694
@@ -76,6 +77,15 @@ class Operator:
         self.events.put(("result",outcome_text(trial.outcome),None))
         if not demo:
             self.history(path)
+            if trial.desk:
+                rows = [r for r in trial.session.log if r["sampled"]>=trial.active]
+                if rows:
+                    goal = np.rad2deg(np.max(np.abs(np.array([r["issued"][:5] for r in rows])-trial.home)))
+                    motion = np.rad2deg(np.max(np.ptp([r["q"][:5] for r in rows],axis=0)))
+                    text = f"Peak target offset {goal:.1f}°    ·    Largest measured joint span {motion:.1f}°"
+                    self.events.put(("result",text,None))
+                self.events.put(("prediction","Local height only    ·    Stereo rise scoring unavailable",None))
+                return path
             lines = []
             for name,fit,store in (("Rise height",remember,self.impact),
                                    ("Return position",remember_return,self.impact.with_name("return.json"))):
@@ -137,7 +147,10 @@ class Operator:
             raise ValueError("Unknown operator command")
         role = "sweep" if job.endswith("_sweep") else "pan"
         self.comparison = job.startswith("compare")
-        rig = load_fit(self.fit,arm,self.feed.devices,profile_id)
+        if role=="pan":
+            rig = Desk.acquire(arm,q,self.feed.read(),self.feed.fast)
+        else:
+            rig = load_fit(self.fit,arm,self.feed.devices,profile_id)
         if self.feed.orange and rig.quality.get("profile")=="orange-contact":
             # Same optics, resolution and rotation. Exposure alone changes.
             rig.quality = dict(rig.quality,motion_profile="streak1",fast=self.feed.fast)
@@ -176,14 +189,13 @@ class Operator:
             self.settings = replace(settings,speed_degrees=35)
             self.settings.validate()
             self.fit = self.root/"survey.json"
-            with Views(orange=(self.root/"orange.flag").is_file(),
-                       fast=(self.root/"fast.flag").is_file()) as feed:
+            with Views(orange=True,fast=True,desk=True) as feed:
                 self.feed = feed
                 self.model = CL694()
-                if self.fit.exists():
-                    self.notify("Standby",f"{self.port}   ·   Level the paddle where you want to drop the ball, then press Ready.")
-                else:
-                    self.notify("First setup","Connect USB and power. Support the arm with torque off. Press Setup, move the paddle, then show the ball in both views.")
+                self.notify("Checking light","Selecting the camera exposure")
+                feed.settle()
+                self.notify("Standby",f"{self.port}   ·   Support the paddle level with the red face visible. "
+                            "Press Ready. No camera setup needed.")
                 self.idle()
                 while not self.closing.is_set():
                     job = self.jobs.get()
@@ -252,7 +264,7 @@ class Window:
                           font=("Segoe UI",11,"bold"),padx=14,pady=9,state="disabled")
             b.pack(side="left",padx=3,pady=14,fill="x",expand=True)
             return b
-        self.setup = button("Setup • 20 s",lambda:self.start("setup"))
+        self.setup = button("Survey • optional",lambda:self.start("setup"))
         self.ready = button("Ready",lambda:self.start("ready"),MINT,BG)
         self.reset = button("Return",owner.reset.set)
         self.hold = button("Hold  ·  Esc",self.cancel,"#ffac83",BG)
@@ -264,7 +276,7 @@ class Window:
                            variable=self.compare,anchor="w",bg=BG,fg=MUTED,selectcolor=BG,
                            activebackground=BG,activeforeground=MINT,font=("Segoe UI",10)),12)
         self.sweep = tk.BooleanVar(value=False)
-        self.tracker = line(tk.Checkbutton(root,text="Follow gradual table camera turns   ·   Experimental",
+        self.tracker = line(tk.Checkbutton(root,text="Use saved stereo survey and follow camera turns   ·   Experimental",
                             variable=self.sweep,anchor="w",bg=BG,fg=MUTED,selectcolor=BG,
                             activebackground=BG,activeforeground=MINT,font=("Segoe UI",10)),13)
         root.bind("<Escape>",lambda event:self.cancel())
@@ -334,8 +346,8 @@ class Window:
             else:
                 self.busy,self.fitted,self.owned = False,a,b
                 self.option.configure(state="normal")
-                self.tracker.configure(state="normal")
-                for button,enabled in ((self.setup,not b),(self.ready,a),(self.release,b),
+                self.tracker.configure(state="normal" if a else "disabled")
+                for button,enabled in ((self.setup,not b),(self.ready,True),(self.release,b),
                                        (self.hold,False),(self.reset,False)):
                     button.configure(state="normal" if enabled else "disabled")
         if self.owner.feed:

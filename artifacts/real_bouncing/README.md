@@ -21,6 +21,11 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 01](desk01/README.md) starts from a visible blade and ball without
+a camera survey. Earlier response improved upward timing in the vertical
+simulator. The shifted online motor tied unshifted on in-band rises and
+lost to original CL694. Physical bouncing remains unverified.
+
 | Study | Main result | Decision |
 | --- | --- | --- |
 | [Body 01](body01/README.md) | Early absolute encoder forecasts improved. First command effect failed. | Test longer effects. |

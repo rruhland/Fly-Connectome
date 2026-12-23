@@ -12,6 +12,7 @@ import cv2
 import numpy as np
 
 from scripts.continual.bounce_rig import Rig
+from scripts.continual.bounce_desk import red_face
 from scripts.continual.bounce_mount import outline
 from scripts.continual.bounce_survey import Lens
 from .appearance import Appearance
@@ -142,9 +143,10 @@ class OrangeTrack:
 
 class Views:
     """Use the monitor if present. Otherwise open the LeLab cameras locally."""
-    def __init__(self,*,orange=False,fast=False):
+    def __init__(self,*,orange=False,fast=False,desk=False):
         self.orange = orange
         self.fast = fast
+        self.desk = desk
         self.cameras = configured_cameras()
         self.devices = [[c.index,c.rotation] for c in self.cameras]
         self.rows = [deque(maxlen=12),deque(maxlen=12)]
@@ -175,6 +177,17 @@ class Views:
     def read(self):
         return dict(table=list(self.rows[0]),arm=list(self.rows[1]))
 
+    def settle(self):
+        """Try short exposure first. Settle on auto in a dim room or at low FPS."""
+        until = time.perf_counter()+4.
+        while time.perf_counter()<until and not self.closed.is_set():
+            if all(len(r)>=10 for r in self.rows):
+                break
+            self.closed.wait(.05)
+        if not fast_usable(self.read()):
+            self.fast = False
+            self.closed.wait(.5)
+
     def poll(self,index):
         camera = self.cameras[index]
         stamp = 0.
@@ -200,7 +213,9 @@ class Views:
                         ball = detector.locate(image)
                     face = vision.get("blade")
                     shape = vision.get("shape")
-                    if self.orange and index==0:
+                    if self.desk and index==0:
+                        face,shape = red_face(image)
+                    elif self.orange and index==0:
                         # With the paddle clipped, small red objects on the desk
                         # can otherwise drive a spurious camera rotation.
                         if self.fast:
@@ -209,6 +224,7 @@ class Views:
                         if shape is None or np.linalg.eigvalsh(shape)[-1]<45**2:
                             face = None
                     self.rows[index].append(dict(stamp=stamp,mode=frame["mode"],fast=frame["fast"],
+                                                 light=float(image[::8,::8].mean()),
                                                  ball=ball,blade=face,shape=shape))
                     if ball is not None:
                         x,y,r = np.rint(ball).astype(int)
@@ -226,3 +242,13 @@ class Views:
                     self.closed.wait(.5)
         finally:
             conn.close()
+
+
+def fast_usable(data):
+    for rows in data.values():
+        rows = rows[-10:]
+        if (len(rows)<10 or not all(r["fast"] for r in rows)
+                or rows[-1]["stamp"]-rows[0]["stamp"]>9/24
+                or np.median([r["light"] for r in rows])<42):
+            return False
+    return True
