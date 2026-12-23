@@ -1,6 +1,10 @@
 # M1B research handoff
 
-## Current checkpoint · December 23 · CL704
+## Current checkpoint · December 23 · CL705
+
+[CL705](../../artifacts/cl705_recovery/README.md) simple proportional recovery on idle joint requests raised active four-hit openings from 9 to 21 of 32. Querying the table inverse for a stop scored 4. Twenty-two of 24 off-face trials ended near the initial pose. No real reset claim. Keep the proportional reference baseline as a fixed execution rule. Test whether continual timing adaptation survives a silent body change and return. Reduce radial drift and energy decay under mixed-sign releases. Preserve CL703's causal impact path.
+
+## Previous checkpoint · December 23 · CL704
 
 [CL704](../../artifacts/cl704_optical_effect/README.md) found 29 vs 22 pairs for a stronger request but only 4 vs 10 four-hit openings. Online fitting from optical result conflated actuation with the object. Stop the scalar fit. A position cue reduced radial error at the cost of triples. Next test direct equilibrium feedback while the previous action is still arriving. Use CL703 causal motion and independent release seeds. No hardware or native claims.
 
