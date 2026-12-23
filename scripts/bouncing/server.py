@@ -15,7 +15,7 @@ FILES = {"/": ("index.html", "text/html"), "/app.js": ("app.js", "text/javascrip
          "/style.css": ("style.css", "text/css")}
 
 
-def configured_cameras():
+def configured_cameras(*,native=False):
     try:
         robot = request("/robots/SO-101-Arm")["robot"]
     except (OSError, RuntimeError):
@@ -29,7 +29,7 @@ def configured_cameras():
         c = matches[0]
         if c["rotation"] not in (0, 180) or (c["width"], c["height"]) != (640, 480):
             raise ValueError("Expected landscape 640 × 480 profiles")
-        cameras.append(Camera(c["camera_index"], c["rotation"]))
+        cameras.append(Camera(c["camera_index"], c["rotation"],native=native))
     if cameras[0].index == cameras[1].index:
         raise ValueError("Choose distinct cameras in LeLab")
     return cameras

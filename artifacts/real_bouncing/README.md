@@ -21,6 +21,12 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 09](desk09/README.md) removes duplicate detection and JPEG conversion
+from local Ready. In archived replay, median table processing took about
+9 ms. In 96 simulated drops with those timing budgets, upward first
+contacts rose from 22 to 42. Repeats with return rose from 12 to 17 with
+table memory and from 14 to 15 with saved motor memory.
+
 [Desk 08](desk08/README.md) models the offset between held and commanded
 poses. Ready uses it to shorten the backswing under load. In 96 new
 simulation drops, repeats with return moved from 18 to 19. The wider

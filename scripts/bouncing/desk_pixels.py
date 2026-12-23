@@ -25,7 +25,7 @@ def scene(rng):
     return image
 
 
-def sequence(seed,case,background=None,*,negative=False):
+def sequence(seed,case,background=None,*,negative=False,compress=True):
     rng = np.random.default_rng(seed)
     image = scene(rng) if background is None else background.copy()
     x,y = int(rng.uniform(300,472)),int(rng.uniform(350,408))
@@ -58,8 +58,11 @@ def sequence(seed,case,background=None,*,negative=False):
             light = .49
         frame *= light*sun
         frame += rng.normal(0,3,frame.shape[:2]).astype(np.float32)[:,:,None]
-        _,jpg = cv2.imencode(".jpg",np.uint8(frame.clip(0,255)),[cv2.IMWRITE_JPEG_QUALITY,83])
-        yield t,cv2.imdecode(jpg,1),((x,np.mean(centers),r) if held else None),np.sqrt(z/4.905)
+        pixels = np.uint8(frame.clip(0,255))
+        if compress:
+            _,jpg = cv2.imencode(".jpg",pixels,[cv2.IMWRITE_JPEG_QUALITY,83])
+            pixels = cv2.imdecode(jpg,1)
+        yield t,pixels,((x,np.mean(centers),r) if held else None),np.sqrt(z/4.905)
 
 
 def evaluate(frames,trackers):
@@ -99,7 +102,7 @@ def evaluate(frames,trackers):
     return rows
 
 
-def panel(start,count,backgrounds=(None,),factories=None):
+def panel(start,count,backgrounds=(None,),factories=None,*,compress=True):
     factories = factories or {"orange":OrangeTrack,"light":LightTrack}
     result = {}
     for case in ("fast","auto","dim","change"):
@@ -107,7 +110,7 @@ def panel(start,count,backgrounds=(None,),factories=None):
         for seed in range(start,start+count):
             for negative in (False,True):
                 frame = backgrounds[(seed-start)%len(backgrounds)]
-                data = evaluate(sequence(seed,case,frame,negative=negative),
+                data = evaluate(sequence(seed,case,frame,negative=negative,compress=compress),
                                 {k:cls() for k,cls in factories.items()})
                 collected.append(data)
         scores = {}

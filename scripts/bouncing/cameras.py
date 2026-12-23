@@ -98,9 +98,44 @@ def detect(frame, color, previous=None, *, dim=False):
     return max(candidates)[1] if candidates else None
 
 
+LIFT = np.clip(255*(np.arange(256)/48)**.62, 0, 255).astype(np.uint8)
+
+
+def preview(frame,fast):
+    dim = fast and frame[::12, ::12].mean() < 24
+    return (cv2.LUT(frame,LIFT) if dim else frame),dim
+
+
+def monitor(frame,fast,now,fps,mode,track,previous):
+    image, dim = preview(frame,fast)
+    if dim:
+        smooth = cv2.GaussianBlur(frame, (7, 7), 1.65)
+        source = cv2.convertScaleAbs(smooth, alpha=4) if mode in ("orange","auto") else image
+    else:
+        source = frame
+    if mode == "auto":
+        previous = track.appearance.locate(source)
+    else:
+        previous = detect(source, mode, previous, dim=dim) if mode != "preview" else None
+    face = outline(source[:,:,::-1]) if mode != "preview" else None
+    center = (face[0] if face is not None else
+              blade(source[:,:,::-1]) if mode != "preview" else None)
+    vision = track.sample(now, previous, center)
+    vision["detector"] = "vision11" if mode == "auto" else mode
+    vision["blade"] = None if center is None else center.round(2).tolist()
+    vision["shape"] = None if face is None else face[1].round(3).tolist()
+    ok, jpeg = cv2.imencode(".jpg", image, [cv2.IMWRITE_JPEG_QUALITY, 83])
+    if not ok:
+        raise RuntimeError("Camera encoding failed")
+    meta = dict(stamp=now, fps=round(fps, 1), mode=mode, ball=previous, fast=fast,
+                vision=vision, jpeg=b64encode(jpeg).decode("ascii"))
+    return meta
+
+
 class Camera:
     """One acquisition loop per device. Consumers get the latest frame, never a FIFO."""
-    def __init__(self, index, rotation=0):
+    def __init__(self, index, rotation=0, *, native=False):
+        self.native = native
         self.index, self.rotation = index, rotation
         self.lock = threading.Condition()
         self.thread = None
@@ -131,11 +166,17 @@ class Camera:
                 self.error = self.latest = None
                 self.thread = threading.Thread(target=self._run, daemon=True)
                 self.thread.start()
-            self.lock.wait_for(lambda: self.error or (
-                self.latest and self.latest[0]["stamp"] > after and self.latest[0]["mode"] == mode
-            ), timeout=.7)
+            def fresh():
+                if not self.latest:
+                    return False
+                row = self.latest[0]
+                return (row["stamp"] > after and row["mode"] == mode
+                        and (not self.native or row["fast"] == fast))
+            self.lock.wait_for(lambda: self.error or fresh() or not self.until, timeout=.7)
             if self.error:
                 raise RuntimeError(self.error)
+            if self.native and not fresh():
+                return None
             if self.latest and self.latest[0]["mode"] == mode and time.perf_counter() - self.latest[0]["stamp"] < .5:
                 return self.latest[0]
             return None
@@ -153,9 +194,6 @@ class Camera:
             stream.set(cv2.CAP_PROP_FPS, 30)
             original = stream.get(cv2.CAP_PROP_EXPOSURE)
             fast = None
-            # Lift the preview shadows separately from the detector. Strong gains
-            # on the orange channel would clip the ball and change its hue.
-            lift = np.clip(255*(np.arange(256)/48)**.62, 0, 255).astype(np.uint8)
             times = deque(maxlen=45)
             previous = last_mode = None
             while time.monotonic() < self.until:
@@ -180,39 +218,26 @@ class Camera:
                 mode = self.mode
                 if mode != last_mode or (times and now-times[-1] > .15):
                     previous = None
-                    track = Track()
+                    if not self.native:
+                        track = Track()
                 times.append(now)
-                dim = fast and frame[::12, ::12].mean() < 24
-                image = frame
-                if dim:
-                    smooth = cv2.GaussianBlur(frame, (7, 7), 1.65)
-                    image = cv2.LUT(frame, lift)
-                    source = cv2.convertScaleAbs(smooth, alpha=4) if mode in ("orange","auto") else image
-                else:
-                    source = frame
-                if mode == "auto":
-                    previous = track.appearance.locate(source)
-                else:
-                    previous = detect(source, mode, previous, dim=dim) if mode != "preview" else None
-                face = outline(source[:,:,::-1]) if mode != "preview" else None
-                center = (face[0] if face is not None else
-                          blade(source[:,:,::-1]) if mode != "preview" else None)
-                vision = track.sample(now, previous, center)
-                vision["detector"] = "vision11" if mode == "auto" else mode
-                vision["blade"] = None if center is None else center.round(2).tolist()
-                vision["shape"] = None if face is None else face[1].round(3).tolist()
                 last_mode = mode
                 fps = (len(times)-1)/(now-times[0]) if len(times)>1 else 0
-                ok, jpeg = cv2.imencode(".jpg", image, [cv2.IMWRITE_JPEG_QUALITY, 83])
-                if not ok:
-                    raise RuntimeError("Camera encoding failed")
-                meta = dict(stamp=now, fps=round(fps, 1), mode=mode, ball=previous, fast=fast,
-                            vision=vision, jpeg=b64encode(jpeg).decode("ascii"))
+                if self.native:
+                    # Only Ready consumes this image. Publish before detection
+                    # so capture can continue even when inference falls behind.
+                    image, _ = preview(frame,fast)
+                    meta = dict(stamp=now, fps=round(fps,1), mode=mode, fast=fast, image=image)
+                else:
+                    meta = monitor(frame,fast,now,fps,mode,track,previous)
+                    previous = meta["ball"]
                 with self.lock:
                     if time.monotonic() < self.until:
                         self.latest = meta, frame
-                        self.track_log.append(dict(stamp=now, mode=mode, fast=fast, ball=previous, **vision))
-                        self.samples.append((now, mode, fast, previous))
+                        if not self.native:
+                            self.track_log.append(dict(stamp=now, mode=mode, fast=fast, ball=previous,
+                                                       **meta["vision"]))
+                            self.samples.append((now, mode, fast, previous))
                         self.lock.notify_all()
         except Exception as exc:
             with self.lock:

@@ -105,6 +105,18 @@ They do not select any motor command in Ready.
 
 ### Camera and setup assumptions
 
+For the lowest processing delay, start Bounce with the separate browser
+monitor server stopped. Ready then takes frames directly from the configured
+cameras. With a monitor server running it automatically shares that server's
+JPEG stream. Both paths keep the same exposure selection and camera settings.
+
+The table caption shows milliseconds from camera read completion to the
+tracked, aligned observation. This excludes exposure, USB buffering and the
+subsequent wait for a motor cycle. Each saved desk drop with timing samples
+includes `table_processing` rows of capture time, processed time and a direct
+camera flag, plus `summary.table_processing_ms_p50_p95`. See the
+[offline comparison](artifacts/real_bouncing/desk09/README.md).
+
 The default uses the configured table and wrist views. It assumes an
 upright side view of the drop, an approximately 152 mm blade, a level
 start and enough color contrast to see orange and red. It estimates

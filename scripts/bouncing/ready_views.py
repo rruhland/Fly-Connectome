@@ -200,7 +200,7 @@ class Views:
         self.orange = orange
         self.fast = fast
         self.desk = desk
-        self.cameras = configured_cameras()
+        self.cameras = configured_cameras(native=desk and orange)
         self.devices = [[c.index,c.rotation] for c in self.cameras]
         self.rows = [deque(maxlen=12),deque(maxlen=12)]
         self.previews = [None,None]
@@ -257,9 +257,11 @@ class Views:
                         self.closed.wait(.003)
                         continue
                     stamp = frame["stamp"]
-                    image = cv2.imdecode(np.frombuffer(b64decode(frame["jpeg"]),np.uint8),1)
-                    vision = frame["vision"]
-                    ball = frame["ball"]
+                    native = self.desk and self.orange and not self.remote
+                    image = (frame["image"] if native else
+                             cv2.imdecode(np.frombuffer(b64decode(frame["jpeg"]),np.uint8),1))
+                    vision = {} if native else frame["vision"]
+                    ball = None if native else frame["ball"]
                     if self.orange:
                         ball = orange.locate(stamp,image)
                     elif vision.get("detector")!="vision11":
@@ -282,20 +284,28 @@ class Views:
                     if scene is not None:
                         # Retain raw measurements for survey, lift and stereo.
                         row["registered"] = scene.observe(image,ball,face,shape)
+                        row["processed"] = time.perf_counter()
+                        row["native"] = native
                     self.rows[index].append(row)
+                    if native:
+                        image = image.copy()  # Preview marks never enter a shared frame.
                     if ball is not None:
                         x,y,r = np.rint(ball).astype(int)
                         cv2.circle(image,(x,y),r,(92,255,142),3)
                     if face is not None and index==0:
                         cv2.drawMarker(image,tuple(np.rint(face).astype(int)),(255,217,59),0,24,3)
                     small = cv2.resize(image,(320,240),interpolation=cv2.INTER_AREA)
-                    label = f"{frame['fps']:.1f} fps" + ("   •   Ball" if ball is not None else "")
+                    label = f"{frame['fps']:.0f} fps"
+                    if scene is not None:
+                        label += f" {(row['processed']-stamp)*1000:.0f} ms"
+                    if ball is not None:
+                        label += " Ball"
                     if face is not None and index==0:
-                        label += "   •   Blade"
+                        label += " Blade"
                     if scene is not None:
                         matrix = row["registered"]["transform"]
                         if matrix is None:
-                            label += " • Finding view"
+                            label += " • Finding"
                         elif abs(matrix[0,2])+abs(matrix[1,2])>3:
                             label += " • Aligned"
                     self.previews[index] = stamp,cv2.imencode(".ppm",small)[1].tobytes(),label

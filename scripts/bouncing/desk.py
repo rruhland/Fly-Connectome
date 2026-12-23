@@ -52,6 +52,7 @@ class DeskFrames:
         self.track = Vertical(blade)
         self.after = start
         self.transforms = []
+        self.processing = []
 
     def take(self,data,through):
         for row in data["table"]:
@@ -59,6 +60,8 @@ class DeskFrames:
             if not self.after<t<=through:
                 continue
             self.after = t
+            if "processed" in row:
+                self.processing.append([t,row["processed"],row["native"]])
             key = row["mode"],row["fast"]
             wrist = next((r for r in reversed(data["arm"]) if r["stamp"]<=t),None)
             b = None
