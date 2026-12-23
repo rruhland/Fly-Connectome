@@ -84,11 +84,12 @@ def test_blurred_fall_and_held_control(case):
     (False,False,.16,False),(False,False,.20,False),(True,False,.16,False),
     (False,True,.16,False),(False,False,.20,True),(False,False,.23,False),
     (False,False,.21,False),(False,False,10.3,False),(False,False,.27,False),
-    (False,False,.24,False),(False,False,.25,False),(False,False,.30,False)])
+    (False,False,.24,False),(False,False,.25,False),(False,False,.30,False),
+    (False,False,"rebound",False)])
 def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_scene,legacy_mode,delay,native):
     from scripts.continual.bounce_pitch import strength
     from scripts.bouncing.desk_score import HOME, CL694, build, fake
-    from scripts.bouncing.practice import save, replay
+    from scripts.bouncing.practice import save, replay, replay_record
     from scripts.bouncing.ready import Ready
     from scripts.bouncing.sandbox_demo import SANDBOX
     if not (SANDBOX/"tests/bridge_fake.py").is_file():
@@ -107,6 +108,9 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
     idle_gap = delay==.27
     too_low = delay==.25
     carrying = delay==.30
+    rebound = delay=="rebound"
+    if rebound:
+        delay = .20
     if carrying:
         texture = np.random.default_rng(101).integers(0,255,(480,640),dtype=np.uint8)
 
@@ -188,6 +192,10 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
                 if too_low:
                     shift = 138. if self.moved is None else 138.*np.clip(1.-(t-self.moved)/.25,0.,1.)
                 y = 154+shift+4905*elapsed**2
+                if rebound and len(files)==1 and elapsed>.20:
+                    # A second flight on the drop with saved pitch response.
+                    dt = elapsed-.20
+                    y = 350-1550*dt+4905*dt**2
                 mark = dict(stamp=t,mode="auto",fast=self.fast,blade=[x,380],
                             shape=np.diag([76**2,20**2]),ball=[x,y,20] if y<385 else None)
                 if multicolor:
@@ -295,10 +303,19 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         assert data["pitch"]["profile"]==("pitch1" if legacy_mode else "pitch2")
         if legacy_mode:
             assert "equilibrium" not in data
+            assert "pitch_allocation" not in data
             assert "lift_readout" not in data
             assert "response_window" not in data
         else:
             assert data["lift_readout"]=="contrast1"
+            assert data["pitch_allocation"]=="leverage1"
+            if rebound and i:
+                assert sum(data["summary"]["pitch_shares"])==pytest.approx(1.,abs=.0002)
+                old = json.loads(path.read_bytes())
+                del old["pitch_allocation"]
+                old["summary"].pop("pitch_shares")
+                with pytest.raises(ValueError,match="Proposal mismatch"):
+                    replay_record(model,old)
             assert "lift_proposals" in data["summary"]["motion"]
             window = data["response_window"]
             assert window["profile"]=="peak1"
@@ -334,7 +351,6 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
         assert max(data["summary"]["target_span_deg"])>0
         audit = replay(model,path)
         if not legacy_mode:
-            from scripts.bouncing.practice import replay_record
             if i==0 and not reset_scene:
                 bad = json.loads(path.read_bytes())
                 counts = bad["summary"]["motion"]["lift_proposals"]
@@ -346,6 +362,15 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             bad["response_window"]["penalty"][0][0] = 2.
             with pytest.raises(ValueError,match="Invalid response penalty"):
                 replay_record(model,bad)
+            bad = json.loads(path.read_bytes())
+            bad["pitch_allocation"] = "unrecognized"
+            with pytest.raises(ValueError,match="Invalid pitch allocation"):
+                replay_record(model,bad)
+            if data["pitch"]["weight"]==0.:
+                old = json.loads(path.read_bytes())
+                del old["pitch_allocation"]
+                old["summary"].pop("pitch_shares")
+                replay_record(model,old)
         if native:
             bad = json.loads(path.read_bytes())
             bad["wrist_relay"]["uses"][0][1] += .01

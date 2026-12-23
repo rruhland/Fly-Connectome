@@ -21,6 +21,11 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 34](desk34/README.md) uses joint feedback to split tilt corrections
+after the ball rises. Ready gained five repeat-and-return successes
+without displacing any on 240 rendered attempts. The fixed alternative
+was close on the shared tests. No physical bounce was verified.
+
 [Desk 33](desk33/README.md) compares motion above the ball with
 the apparent descent. False starts during simulated quick lowering
 fell from 59 to 16 in 64 trials using four grip images. Free drops

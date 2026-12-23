@@ -24,18 +24,20 @@ class Window(Retained):
             speeds.append(np.radians(v)*self.vertical)
         self.speeds = np.array(speeds)
 
+    def response_weights(self,mode="carry"):
+        """Estimate model probabilities independently for each pitch axis."""
+        if mode=="local":
+            return self.weights()
+        if mode not in ("carry","rotated"):
+            raise ValueError("Unknown window weights")
+        cost = self.preference(rotate=mode=="rotated")
+        weights = np.exp(-(cost-cost.min(axis=0))/.32)
+        return weights/weights.sum(axis=0)
+
     def curve(self,mode="carry"):
         if mode=="fixed":
             return self.speeds.mean(axis=1).sum(axis=1)
-        if mode=="local":
-            weights = self.weights()
-        elif mode in ("carry","rotated"):
-            cost = self.preference(rotate=mode=="rotated")
-            weights = np.exp(-(cost-cost.min(axis=0))/.32)
-            weights /= weights.sum(axis=0)
-        else:
-            raise ValueError("Unknown window weights")
-        return (self.speeds*weights).sum(axis=(1,2))
+        return (self.speeds*self.response_weights(mode)).sum(axis=(1,2))
 
     def peak(self,mode="carry"):
         """Center of the near-peak band in 60 Hz table ticks."""

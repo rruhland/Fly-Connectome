@@ -150,6 +150,12 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
         record["follow"] = "follow1" if trial.drop.learner.baseline is not None else "carry1"
     if trial.window is not None:
         record["response_window"] = dict(profile="peak1",penalty=trial.window.penalty.tolist())
+    if trial.pitch_projection is not None:
+        split = trial.pitch_projection
+        if (split.mode,split.phase)!=("weak","after"):
+            raise ValueError("Cannot save an experimental pitch allocation")
+        record["pitch_allocation"] = "leverage1"
+        stats["pitch_shares"] = split.mean()
     if getattr(trial,"guide_change",None) is not None:
         stats["guide_change"] = trial.guide_change
     if trial.desk and trial.frames.palette is not None and trial.frames.palette.pair:
@@ -253,6 +259,9 @@ class Replay(Attempt):
             raise ValueError("Expected recorded joint exchanges")
         if "pitch" in data and data["version"]!=3:
             raise ValueError("Pitch response requires desk observations")
+        if "pitch_allocation" in data and (data["pitch_allocation"]!="leverage1" or
+                                           "response_window" not in data):
+            raise ValueError("Invalid pitch allocation")
         if "response_window" in data:
             window = data["response_window"]
             if (not isinstance(window,dict) or window.get("profile")!="peak1"
@@ -354,6 +363,9 @@ class Replay(Attempt):
                 self.compare_lift()
             if "response_window" in data:
                 self.use_window(penalty)
+            if "pitch_allocation" in data:
+                from scripts.continual.bounce_leverage import Allocation
+                self.pitch_projection = Allocation(self.window,self.follow)
             for row,marks in zip(data["samples"],data["marks"],strict=True):
                 row["marks"] = marks
         elif data["version"]==2:

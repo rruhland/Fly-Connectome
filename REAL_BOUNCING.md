@@ -214,6 +214,17 @@ learner on the new drop before trusting them again. A slow response
 keeps the accumulated confidence. The saved log records these modes as
 `follow1` and `carry1`, respectively. Both keep learning.
 
+After a visible rise, Ready also estimates how much each lift joint
+contributes to upward speed. It assigns a larger share of the face
+tilt correction to joints expected to contribute less. This requires
+measured pitch response from a previous drop in the session. The first
+drop and the existing speed, step and position limits are unchanged.
+New logs identify this rule as `pitch_allocation: leverage1`.
+The summary's `pitch_shares` gives the average requested fractions for
+shoulder, elbow and wrist before clipping, or null when unused.
+[Desk 34](artifacts/real_bouncing/desk34/README.md) reports simulation
+results. Physical repeats remain unverified.
+
 Desk Ready now measures the first learned increment from the table motor's
 own starting reference. This keeps a loaded joint's initial sag from being
 issued as part of the stroke. Actual encoder angles and confirmed targets

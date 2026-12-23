@@ -47,6 +47,7 @@ class Attempt:
         self.frames = Frames(start)
         self.desk = False
         self.pitch_weight = None
+        self.pitch_projection = None
         self.contrast = None
         self.stroke_origin = False
         self.start_advance = None
@@ -351,7 +352,8 @@ class Attempt:
             action = np.clip(action*[1.,2.5,2.5,2.5,1.],-cap,cap)
             if self.desk and self.pitch_weight is not None and self.drop.role in PAN_ROLES:
                 from scripts.continual.bounce_pitch import project
-                action = project(action,reference-self.home,self.stride,self.pitch_weight)
+                projection = self.pitch_projection or project
+                action = projection(action,reference-self.home,self.stride,self.pitch_weight)
                 action = np.clip(action,-cap,cap)
                 if self.lift_range is not None:
                     from scripts.continual.bounce_lift_range import follow_through

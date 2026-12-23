@@ -19,6 +19,9 @@ class Comparison(Rim):
         self.faces = dict.fromkeys(self.roles, rim_face)
         self.style = {}
 
+    def context_enabled(self,k):
+        return k!="prior"
+
     def placement(self, camera, k):
         seed = int(camera.times[0]*1.e9)
         style = self.style[k] = ("still","withdraw","follow")[seed%3]
@@ -54,7 +57,7 @@ class Comparison(Rim):
             capture(t,world)
             if stream and stream[-1] is not old and "registered" in stream[-1]:
                 stream[-1]["processed"] += .0005
-                if k!="prior":
+                if self.context_enabled(k):
                     stream[-1]["gray"] = cv2.cvtColor(rig.frame,cv2.COLOR_BGR2GRAY)
                     if self.study!="equal":
                         stream[-1]["processed"] += .0003
@@ -62,7 +65,7 @@ class Comparison(Rim):
         guide(camera,k,offsets={},heights={k:.23 if camera.body.fps==20 else .20},spread=.0325)
 
     def waiting(self,t,k):
-        if k!="prior":
+        if self.context_enabled(k):
             t.frames.use_carry()
         super().waiting(t,k)
 
