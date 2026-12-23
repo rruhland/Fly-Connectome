@@ -1,6 +1,12 @@
 # M1B research handoff
 
-## Current checkpoint · December 23 · CL706
+## Current checkpoint · December 23 · CL707
+
+[CL707](../../artifacts/cl707_recall_repeat/README.md) recognized the earlier arm 16/16 but the archive gave only 15 vs 14 four-hit openings on 32 repeats and lost on return A 6 vs 8. Exact identity gave 16/32. Stop archive tuning. Keep fresh timing per offer as a control. On 64 new offers that reached 59 pairs, 48 triples and 28 four-hit openings. Fixed timing got 52/39/23. Near-rest ending on 46/50 off-face losses. Proportional recovery improved aggregate four-hit results but slipped by one on the limited family. No camera transfer, raw visual or physical verification.
+
+**Next.** Test an unseen camera change with the CL703 causal motion and CL705 execution. Use matched perfect registration for diagnosis, stale registration and inference only from available cues. Measure false starts and abstentions. Keep body and optical knowledge separate. No setup label, prior bounce practice or manual calibration. Continue native table and bounce retention as soon as the executor works. Only table-tennis may be edited. Preserve all [goal constraints](PLUG_AND_PLAY.md).
+
+## Previous checkpoint · December 23 · CL706
 
 [CL706](../../artifacts/cl706_timing_recall/README.md) matched the earlier body memory after six labels on 8/8 A returns. Four active on 10/16 repeats vs reset 8 and pooled 7, but only +1 over reset in all 32 offers. Proportional recovery repeated, +10 four-hit openings vs holding. Within-drop timing vs fixed missed the margin. Independently test the behavioral recall effect and the cost of switching. Regression statistics only persist, no visual or table retention result.
 
