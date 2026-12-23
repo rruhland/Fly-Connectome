@@ -270,8 +270,12 @@ start and enough color contrast to see orange and red. It estimates
 height only. It cannot reconstruct lateral depth, certify rebounds or
 compensate for arbitrary camera roll.
 
-The [table view](artifacts/real_bouncing/desk05/README.md) now uses
+The [table view](artifacts/real_bouncing/desk05/README.md) uses
 stationary background details to compensate for modest shifts and tilt.
+Ready also [estimates perspective and brightness changes](artifacts/real_bouncing/desk25/README.md)
+from the upper part of the image. Keep some fixed detail visible there.
+The drop ring follows the current view. No lens calibration is required.
+Depending on the fit, numeric table transforms are 2×3 or 3×3 matrices.
 The preview shows the original view. If the scene changes too far to
 match, Ready discards the old release cue, returns after an active
 stroke and looks for the paddle again. Keep the ball and paddle visible.

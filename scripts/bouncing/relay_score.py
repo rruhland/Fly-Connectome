@@ -115,6 +115,8 @@ def experiment(first,count,folder,*,study="pilot",transfer=False,fps=None,backgr
 
     def waiting(t,k):
         t.idle_interval = lambda now:delay("regular",now,t.frames.processing)
+        if comparison is not None and hasattr(comparison,"waiting"):
+            comparison.waiting(t,k)
         if k!="prior" or comparison is not None:
             mode = k if comparison is None and k in ("flat","size","short","fit","fixed","still") else method
             t.drop.clock = t.relay = Relay(mode)

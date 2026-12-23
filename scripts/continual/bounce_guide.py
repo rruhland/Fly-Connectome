@@ -29,13 +29,24 @@ def preview_ring(ring,marks,shape):
     if transform is None:
         return None
     matrix = np.asarray(transform)
-    linear = matrix[:,:2]
-    scale = np.linalg.norm(linear[0])
-    if not .78<=scale<=1.26 or abs(np.linalg.det(linear))<.5:
-        return None
     x,y,r = ring[1]
-    u,v = np.linalg.solve(linear,[x,y]-matrix[:,2])
-    radius = r/scale
+    if matrix.shape==(3,3):
+        from .bounce_scene import local_map
+        try:
+            (u,v),j = local_map(np.linalg.inv(matrix),(x,y))
+        except (ValueError,np.linalg.LinAlgError):
+            return None
+        scale = np.sqrt(abs(np.linalg.det(j)))
+        if not .6<scale<1.6:
+            return None
+        radius = r*scale
+    else:
+        linear = matrix[:,:2]
+        scale = np.linalg.norm(linear[0])
+        if not .78<=scale<=1.26 or abs(np.linalg.det(linear))<.5:
+            return None
+        u,v = np.linalg.solve(linear,[x,y]-matrix[:,2])
+        radius = r/scale
     if not (radius<u<shape[1]-radius and radius<v<shape[0]-radius):
         return None
     return round(u),round(v),round(radius)

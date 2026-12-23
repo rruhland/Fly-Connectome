@@ -15,7 +15,8 @@ from scripts.continual.bounce_rig import Rig
 from scripts.continual.bounce_desk import red_face
 from scripts.continual.bounce_guide import preview_ring
 from scripts.continual.bounce_mount import outline
-from scripts.continual.bounce_scene import Scene
+from scripts.continual.bounce_perspective import Relight
+from scripts.continual.bounce_scene import Scene  # Original latency benchmark imports this name.
 from scripts.continual.bounce_survey import Lens
 from .appearance import Appearance
 from .checkpoint import atomic
@@ -329,7 +330,7 @@ class Views:
         stamp = 0.
         detector = Appearance(ellipses=True,rescue=True,dim=True)
         orange = (PersistentStreak() if index==0 else LightTrack()) if self.desk else OrangeTrack()
-        scene = Scene() if self.desk and index==0 else None
+        scene = Relight() if self.desk and index==0 else None
         conn = HTTPConnection(*ADDRESS,timeout=2)
         try:
             while not self.closed.is_set():

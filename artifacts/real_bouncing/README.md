@@ -21,6 +21,13 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 25](desk25/README.md) updates table camera registration for
+simultaneous tilt and exposure changes. With a saved room image and
+a simulated camera turn, repeats with recovery rose from 65 to 71 on
+216 drops. Reference changes ended 12 attempts previously and zero
+with the update. Stationary comparisons tied at 22 of 72. The motor
+still needs a visible blade, a steady hold and a detectable release.
+
 [Desk 24](desk24/README.md) found one sustained elbow target change
 with flat feedback in four earlier arm logs. The practice window now
 reports such intervals after a stroke. Reducing outstanding lift after

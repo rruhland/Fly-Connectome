@@ -6,8 +6,25 @@ import numpy as np
 IDENTITY = np.eye(2,3)
 
 
+def local_map(matrix,point):
+    """Project a point and return the local image Jacobian."""
+    mapped = matrix@np.array([*point,1.])
+    if not np.isfinite(mapped).all() or abs(mapped[2])<1.e-6:
+        raise ValueError("Unresolved table projection")
+    xy = mapped[:2]/mapped[2]
+    return xy,(matrix[:2,:2]-np.outer(xy,matrix[2,:2]))/mapped[2]
+
+
 def normalize(transform,ball,blade,shape):
     """Map raw observations to the keyframe. Keep preview pixels untouched."""
+    if transform.shape==(3,3):
+        if ball is not None:
+            xy,j = local_map(transform,ball[:2])
+            ball = (*xy,float(ball[2]*np.sqrt(abs(np.linalg.det(j)))))
+        if blade is None:
+            return ball,None,None
+        blade,j = local_map(transform,blade)
+        return ball,blade,None if shape is None else j@shape@j.T
     linear = transform[:,:2]
     shift = transform[:,2]
     if ball is not None:
@@ -37,6 +54,9 @@ class Scene:
     def _features(self,gray):
         kp,desc = self.orb.detectAndCompute(gray,None)
         return np.array([k.pt for k in kp],np.float32),desc
+
+    def _tracking_image(self,gray):
+        return gray
 
     def _set(self,gray):
         pts = cv2.goodFeaturesToTrack(gray,110,.009,9,blockSize=5)
@@ -83,7 +103,7 @@ class Scene:
             self.corners = np.array([[0,w,0,w],[0,0,h,h],[1,1,1,1]])
             return self._set(gray)
         # Discard high-residual tracks before robust geometric fitting.
-        moved,status,error = cv2.calcOpticalFlowPyrLK(self.key,gray,self.points,None,
+        moved,status,error = cv2.calcOpticalFlowPyrLK(self.key,self._tracking_image(gray),self.points,None,
                                                        winSize=(19,19),maxLevel=3)
         good = (status.ravel()==1)&(error.ravel()<24.)
         mat = self._fit(moved[good,0],self.points[good,0])
