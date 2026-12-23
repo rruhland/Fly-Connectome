@@ -282,6 +282,9 @@ class Ready:
                         return False
                     continue
                 if before is None:
+                    clips = getattr(self.feed,"clips",None)
+                    if clips is not None:
+                        clips.triggered(trial.active)
                     if ring is not None:
                         self.feed.drop_ring = None
                     self.number += 1

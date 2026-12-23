@@ -101,7 +101,11 @@ class Operator:
     """Exactly one motor thread, with no queued starts or reconnect attempts."""
     def __init__(self,root=Path("runs/ready"),*,strong_wrist=False,stroke_speed=35,
                  arm_output=150,drive_opening=False,edge_grip=False,predictive=False,direct=False,
-                 continuous=False,reactive=False):
+                 continuous=False,reactive=False,record_drops=0):
+        self.clips = None
+        if record_drops:
+            from .drop_clips import DropClips
+            self.clips = DropClips(record_drops)
         self.reactive = reactive
         self.continuous = continuous
         self.direct = direct
@@ -139,6 +143,8 @@ class Operator:
 
     def record(self,trial,reason,*,demo,root):
         path = save(trial,reason,demo=demo,root=root)
+        if self.clips is not None and not demo:
+            self.clips.save(path,trial.active)
         self.events.put(("result",outcome_text(trial.outcome),None))
         if not demo:
             self.history(path)
@@ -314,7 +320,15 @@ class Operator:
                 self.follower.arm(JOINTS)
                 self.home = np.array(self.cart.q_from_raw(self.follower.holding_targets)[:5])
             self.prepare_drive()
-            controller.run(self.home,store,comparison=self.comparison)
+            if self.clips is not None and self.clips.remaining and job=="ready":
+                self.clips.start()
+                self.feed.clips = self.clips
+            try:
+                controller.run(self.home,store,comparison=self.comparison)
+            finally:
+                if self.clips is not None:
+                    self.feed.clips = None
+                    self.clips.stop()
         self.notify("Holding","Ready returns to the original drop pose. Support before releasing.")
 
     def worker(self):
@@ -355,6 +369,8 @@ class Operator:
             traceback.print_exc()
             self.notify("Startup failed",str(exc))
         finally:
+            if self.clips is not None:
+                self.clips.close()
             self.disconnect()
 
 
@@ -390,9 +406,12 @@ class Window:
             mode = "PREDICTIVE 3  ·  3° MAX"
         if owner.reactive:
             mode = "REACTIVE 6  ·  3° MAX"
+        self.record_count = owner.clips.remaining if owner.clips else None
+        if self.record_count:
+            mode += f"  ·  REC {self.record_count}"
         mode += f"  ·  {owner.stroke_speed}°/s"
         mode += f"  ·  OUTPUT {owner.arm_output}"
-        line(label(f"CL694   /   {mode}  •  ONLINE LEARNING",10,MUTED),0)
+        self.header = line(label(f"CL694   /   {mode}  •  ONLINE LEARNING",10,MUTED),0)
         if owner.predictive or owner.reactive:
             self.forecast = line(label("Camera feedback appears after a drop",10,MUTED),14)
         self.title = line(label("Loading table memory…",23,MINT),1)
@@ -483,6 +502,11 @@ class Window:
     def tick(self):
         if self.owner.closing.is_set():
             return
+        if self.record_count and self.owner.clips.remaining!=self.record_count:
+            count = self.owner.clips.remaining
+            self.header.configure(text=self.header["text"].replace(f"REC {self.record_count}",
+                                  f"REC {count}" if count else "REC OFF"))
+            self.record_count = count
         while True:
             try:
                 event,a,b = self.owner.events.get_nowait()
@@ -551,7 +575,11 @@ def main():
     parser.add_argument("--predictive",action="store_true",help="Bridge brief gaps and refine approach timing in desk mode")
     parser.add_argument("--continuous",action="store_true",help="Use direct cameras and the predictive follow-up controller")
     parser.add_argument("--reactive",action="store_true",help="Drive desk feedback from camera observations only")
+    parser.add_argument("--record-drops",type=int,choices=(1,2),default=0,
+                        help="Save both native camera views locally for the next one or two Ready drops")
     args = parser.parse_args()
+    if args.record_drops and not args.reactive:
+        parser.error("Drop recording requires --reactive")
     if args.reactive:
         if args.continuous or args.predictive:
             parser.error("Choose reactive or predictive control")
@@ -563,7 +591,7 @@ def main():
     Window(root,Operator(strong_wrist=args.strong_wrist,stroke_speed=args.stroke_speed,
                          arm_output=args.arm_output,drive_opening=args.drive_opening,
                          edge_grip=args.edge_grip,predictive=args.predictive,direct=args.direct_cameras,
-                         continuous=args.continuous,reactive=args.reactive))
+                         continuous=args.continuous,reactive=args.reactive,record_drops=args.record_drops))
     root.mainloop()
 
 

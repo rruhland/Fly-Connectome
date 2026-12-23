@@ -287,6 +287,7 @@ class Views:
     # None skips extra masks, () searches, a pair selects the overlay.
     colors = None
     edge_grip = False
+    clips = None
 
     def __init__(self,*,orange=False,fast=False,desk=False,edge_grip=False,direct=False):
         self.edge_grip = edge_grip
@@ -405,6 +406,9 @@ class Views:
                         row["native"] = native
                     self.rows[index].append(row)
                     if native:
+                        clips = self.clips
+                        if clips is not None:
+                            clips.frame(index,stamp,image)
                         image = image.copy()  # Preview marks never enter a shared frame.
                     if colors:
                         if scene is None:

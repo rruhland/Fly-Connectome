@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Drop review · SO-101</title>
+<style>
+:root{color-scheme:dark;--mint:#77e6ba;--gold:#ffc27c;--line:#364852;--soft:#acbec8}
+*{box-sizing:border-box}
+body{background:#0d141a;color:#eff8fc;font:15px/1.4 "Segoe UI",sans-serif;margin:0;font-variant-numeric:tabular-nums}
+main{max-width:1040px;margin:auto;padding:16px 22px 28px}
+h1{font-size:24px;margin:0;letter-spacing:-.5px}
+header,.row,figcaption,.tools{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header,.row,figcaption{justify-content:space-between}
+header{margin-bottom:12px}
+small,.muted,figcaption,footer{color:var(--soft);font-size:13px}
+small{letter-spacing:1.6px;font-weight:600;color:var(--mint)}
+figure{margin:0}
+#views{display:grid;grid-template-columns:16fr 9fr;gap:10px;max-width:min(100%,97vh);margin:auto}
+.frame{position:relative;display:grid;place-items:center;background:#050a0e;border-radius:7px;overflow:hidden;aspect-ratio:4/3;color:var(--soft)}
+#wFrame{aspect-ratio:3/4}
+img{position:absolute;width:100%;height:100%;object-fit:contain}
+figcaption{padding:3px 1px}
+section{background:#142029;border:1px solid #293945;padding:11px 15px;border-radius:10px;margin-top:9px}
+button,select{background:#21313b;color:#e4f1f6;border:1px solid #405560;border-radius:6px;padding:6px 10px;font:inherit;cursor:pointer}
+button:hover,select:hover{border-color:var(--mint)}
+button:disabled{opacity:.45;cursor:default}
+#play{background:var(--mint);color:#0c2119;min-width:82px;font-weight:700}
+#clock{font:600 20px monospace;color:#fff}
+#status{color:var(--mint)}
+#status.stale{color:var(--gold)}
+#range{width:100%;accent-color:var(--mint);margin:9px 0 5px;cursor:pointer}
+#chart{width:100%;display:block;cursor:crosshair;touch-action:pan-y}
+#goal{color:var(--gold)}
+#feedback{color:var(--mint)}
+#marks{font-size:14px;color:var(--soft)}
+footer{margin-top:11px}
+@media(max-width:680px){main{padding:9px}section{padding:9px}button,select{padding:5px;font-size:13px}header{gap:5px}h1{font-size:21px}#views{gap:5px}}
+</style>
+<main>
+<header>
+<div><small>SO-101 &nbsp; / &nbsp; CL694 &nbsp; · &nbsp; LOCAL REPLAY</small><h1>Drop review</h1></div>
+<div class="tools"><select id="picker" aria-label="Recorded attempt"></select><span id="speed" class="muted"></span></div>
+</header>
+<div id="views">
+<figure><div class="frame"><span>Outside clip</span><img id="table" alt="Table camera"></div>
+<figcaption>Table <span id="tableTime"></span></figcaption></figure>
+<figure><div class="frame" id="wFrame"><span>Outside clip</span><img id="wrist" alt="Wrist camera"></div>
+<figcaption>Wrist <span id="wristTime"></span></figcaption></figure>
+</div>
+<section>
+<div class="row">
+<div class="tools">
+<button id="play">Play</button><button id="back" aria-label="Previous table frame">◀</button>
+<button id="next" aria-label="Next table frame">▶</button>
+<select id="rate" aria-label="Playback speed"><option value=".125">⅛ speed</option><option selected value=".25">¼ speed</option><option value=".5">½ speed</option><option value="1">Real time</option></select>
+</div>
+<div class="tools"><button id="trigger">Trigger</button><button id="gap">First hold</button><button id="end">Log end</button></div>
+<output id="clock"></output>
+</div>
+<input id="range" type="range" step="any" aria-label="Time from trigger">
+<div class="row"><strong id="status"></strong><span id="marks"></span></div>
+</section>
+<section>
+<div class="row"><select id="quantity" aria-label="Motion to plot">
+<option value="1">Estimated paddle lift (mm)</option><option value="2">Shoulder (°)</option>
+<option value="3">Elbow (°)</option><option value="4">Wrist flex (°)</option></select>
+<div class="tools"><strong id="goal"></strong><strong id="feedback"></strong></div></div>
+<svg id="chart" viewBox="0 0 960 161" role="img" aria-label="Acknowledged target and measured motion over time"></svg>
+<div class="muted" id="caption"></div>
+</section>
+<footer>Use ← and → to step by table frame. Space plays or pauses. Zero is the software trigger. Camera times are host timestamps, so exposure and transport can shift the apparent contact time. Each view shows its latest available frame. Marks are the last detections read by the controller. Blank camera panels indicate missing footage. Motion ends with the recorded attempt and excludes the subsequent reset.</footer>
+</main>
+<script>
+const clips=/*CLIPS*/[], $=id=>document.getElementById(id)
+const last=(rows,t)=>rows.findLast(r=>r[0]<=t)
+const time=t=>(Math.round(t)>0?"+":"")+Math.round(t)+" ms"
+let d,t,start,stop,frames,x,handle=0,prev
+clips.forEach((c,i)=>$("picker").add(new Option("Attempt "+(i+1)+"  ·  "+c.id,i)))
+function pause(){cancelAnimationFrame(handle);handle=0;$("play").textContent="Play"}
+function plot(){
+  const k=+$("quantity").value, vals=[...d.goal,...d.feedback].map(r=>r[k])
+  const lo=Math.floor(Math.min(...vals)),hi=Math.max(lo+1,Math.ceil(Math.max(...vals)))
+  x=v=>52+(v-start)*886/(stop-start)
+  const y=v=>127-(v-lo)*113/(hi-lo)
+  let s='<g font-size="13" fill="#a9bdc9">'
+  for(let i=0;i<5;i++){
+    const v=lo+(hi-lo)*i/4
+    s+='<path stroke="#30414d" d="M52 '+y(v)+'H938"/><text text-anchor="end" x="45" y="'+(y(v)+4)+'">'+(+v.toFixed(2))+'</text>'
+  }
+  const step=[100,200,250,500,1000,2000].find(v=>(stop-start)/v<12)||2500
+  for(let i=Math.ceil(start/step)*step;i<=stop;i+=step){
+    s+='<text text-anchor="middle" x="'+x(i)+'" y="150">'+i+'</text>'
+  }
+  s+='</g><path stroke="#8ca9b9" stroke-dasharray="4 4" d="M'+x(0)+' 7V130 M'+x(d.stop)+' 7V130"/>'
+  const line=(rows,color,goal)=>{
+    let path="M"+x(rows[0][0])+" "+y(rows[0][k])
+    for(const [i,row] of rows.entries()){
+      if(i)path+=goal?"H"+x(row[0])+"V"+y(row[k]):" L"+x(row[0])+" "+y(row[k])
+      if(!goal||i)s+='<circle cx="'+x(row[0])+'" cy="'+y(row[k])+'" fill="'+color+'" r="3"/>'
+    }
+    if(goal)path+="H"+x(d.stop)
+    s+='<path fill="none" stroke="'+color+'" stroke-width="2.2" d="'+path+'"/>'
+  }
+  line(d.goal,"#ffc27c",true);line(d.feedback,"#77e6ba",false)
+  $("chart").innerHTML=s+'<path id="cursor" stroke="white" stroke-width="1.7" d="M0 4V130"/>'
+  $("caption").textContent="Milliseconds from trigger. Each series starts at its own zero. Gold steps show acknowledged commands. Green dots show encoder readings."+(k===1?" Lift is estimated from joint angles with the arm model.":"")
+}
+function show(value){
+  t=Math.min(stop,Math.max(start,value))
+  $("range").value=t;$("clock").textContent=time(t)
+  for(const key of ["table","wrist"]){
+    const row=last(d[key],t),im=$(key)
+    im.hidden=!row||t-row[0]>100
+    if(!im.hidden&&im.dataset.frame!==d.id+":"+row[0]){
+      im.src="data:image/jpeg;base64,"+row[1];im.dataset.frame=d.id+":"+row[0]
+    }
+    $(key+"Time").textContent=im.hidden?"—":time(row[0])
+  }
+  const ev=last(d.events,t),ended=t>=d.stop
+  $("status").textContent=ended?"Log ended · "+d.end:t<0?"Before trigger":ev?ev[1]:"Active stroke"
+  $("status").className=ended||ev?.[1]==="Holding target"?"stale":""
+  const m=last(d.marks,t)
+  $("marks").textContent=ended||!m?"No active tracking data":
+    "Read at "+time(m[0])+"  ·  "+["Table ball","Wrist ball","Blade"].map((s,i)=>s+(m[i+2]?" ✓":" —")).join("   ")
+  const k=+$("quantity").value
+  for(const key of ["goal","feedback"]){
+    const row=last(d[key],t)
+    $(key).textContent=(key==="goal"?"Target  ":"Encoder  ")+(!row||t>d.stop?"—":row[k].toFixed(k===1?1:2)+(k===1?" mm":"°"))
+  }
+  $("cursor").setAttribute("transform","translate("+x(t)+" 0)")
+}
+function select(){
+  pause();d=clips[+$("picker").value];frames=d.table.length?d.table:d.wrist
+  start=Math.min(0,...[...d.table,...d.wrist].map(r=>r[0]))
+  stop=Math.max(d.stop,...[...d.table,...d.wrist].map(r=>r[0]),1)
+  $("range").min=start;$("range").max=stop;$("gap").disabled=!d.events.length
+  $("speed").textContent=d.speed+"°/s  ·  "+d.goal.slice(1).length+" writes"
+  plot();show(start+Math.min(50,-start))
+}
+function advance(now){
+  const v=t+(now-prev)*Number($("rate").value);prev=now;show(v)
+  if(t>=stop)pause();else handle=requestAnimationFrame(advance)
+}
+function play(){
+  if(handle)return pause()
+  if(t>=stop)show(start)
+  prev=performance.now();handle=requestAnimationFrame(advance);$("play").textContent="Pause"
+}
+function jump(v){pause();show(v)}
+$("back").onclick=()=>jump(frames.findLast(r=>r[0]<t-.001)?.[0]??start)
+$("next").onclick=()=>jump(frames.find(r=>r[0]>t+.001)?.[0]??stop)
+$("picker").onchange=select;$("play").onclick=play
+$("range").oninput=e=>jump(+e.target.value)
+$("trigger").onclick=()=>jump(0);$("gap").onclick=()=>jump(d.events[0][0]);$("end").onclick=()=>jump(d.stop)
+$("chart").onclick=e=>{const b=$("chart").getBoundingClientRect();jump(start+((e.clientX-b.left)/b.width*960-52)*(stop-start)/886)}
+$("quantity").onchange=()=>{plot();show(t)}
+document.addEventListener("keydown",e=>{
+  if(e.target.tagName==="SELECT"||e.target.tagName==="INPUT")return
+  const key={ArrowLeft:"back",ArrowRight:"next"," ":"play"}[e.key]
+  if(key){e.preventDefault();$(key).click()}
+})
+$("picker").value=clips.length-1;select()
+</script>
+</html>

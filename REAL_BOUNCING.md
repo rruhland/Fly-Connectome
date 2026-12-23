@@ -35,6 +35,28 @@ the verified sensor recovery. For earlier trials see
 [Desk 60](artifacts/real_bouncing/desk60/README.md) and
 [Desk 59](artifacts/real_bouncing/desk59/README.md).
 
+## Local drop review
+
+[Desk 62](artifacts/real_bouncing/desk62/README.md) lines up two recorded
+attempts with the motor log. One triggered while the ball was still held.
+The other lost tracking across the first rebound. Keep the space above
+the paddle clear even while positioning the ball.
+
+Recording is off by default. For an attended session with the same profile,
+launch `.\Bounce.cmd --reactive --edge-grip --stroke-speed 100 --arm-output 400 --record-drops 2`.
+Use ordinary **Ready** with both options unchecked. **REC 2** counts remaining
+triggers, including false starts. Use `1` for a single trigger. **REC OFF**
+means no more triggers will be recorded in that window. The two views
+remain local in `runs/ready/clips` and have the same file stem as the
+numeric record under `runs/ready/drops`.
+
+For offline review use `.venv\Scripts\python -m scripts.bouncing.clip_review`
+and open `runs/ready/clips/review.html`. This uses the two most recent ZIPs.
+Pass explicit ZIP paths to select other attempts. The replay contains the
+camera images, so treat it as private along with the recordings. It never
+connects to the arm. Use the arrow keys to step by table frame. Compare
+the lift estimate or individual joint angles with the acknowledged goals.
+
 ## Previous red-face experiments
 
 **[Bounce-Drive.cmd](Bounce-Drive.cmd)** opens the attended 70°/s,
