@@ -21,6 +21,13 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 12](desk12/README.md) learned to predict pending pitch travel
+separately for the shoulder, elbow and wrist. Changing reversals based
+on those forecasts cost six repeats with return in 160 fresh slow-drive
+simulations. Keep Ready unchanged. In 57 of 81 missed upward first hits
+on the general set, detection left less time than the simulated drive
+delay. Test earlier optical acquisition next.
+
 [Desk 11](desk11/README.md) compares actual motor proposals with frozen
 readouts. Learning changed one of 50 active proposals by at least one
 encoder count in the older four physical logs. Advancing the predicted
