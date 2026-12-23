@@ -21,6 +21,12 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 53](desk53/README.md) checks several regions around the ball
+for fingers moving with it. On two new rendered panels this cut false
+starts from 133 to 22 in 864 non-drops, with 13 fewer detections in
+384 drops. It lost one repeat return in 80 new attempts with independent
+learning histories. Only post-hold replay uses this check in Ready.
+
 [Desk 52](desk52/README.md) models a person aiming at the ring in
 both image dimensions. On 80 fresh draws with 13° camera roll,
 correcting both the ring and tracker increased simulated repeat

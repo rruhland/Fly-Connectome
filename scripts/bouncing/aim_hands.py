@@ -23,12 +23,12 @@ DROPS = ("fall","open","follow","alone")
 CARRIED = ("hold","tremor","slow","fast","ease","lurch","plunge","dash","brake")
 
 
-def run(seed,case,patches,background):
+def run(seed,case,patches,background,*,comparison=None,roll=13.):
     rng = np.random.default_rng(seed)
     cam = Exposure(BODIES["bright" if seed%2 else "room"],rng,background=background)
     cam.roll = rng.uniform(-2.,2.)
     render = cam.render
-    angle = -13. if seed%4<2 else 13.
+    angle = -roll if seed%4<2 else roll
     matrix = cv2.getRotationMatrix2D(tuple(cam.origin),angle,1.)
     def rotated(*args):
         return cv2.warpAffine(render(*args),matrix,(640,480),borderMode=cv2.BORDER_REPLICATE)
@@ -43,8 +43,11 @@ def run(seed,case,patches,background):
         return None
     change = axes(ref,inclination(ref,frames))
     timing = []
-    trials = dict(prior=Edge(ref,timing=timing),aligned=Edge(ref,timing=timing),
-                  guarded=Boundary(ref,timing,"guarded"))
+    if comparison is None:
+        trials = dict(prior=Edge(ref,timing=timing),aligned=Edge(ref,timing=timing),
+                      guarded=Boundary(ref,timing,"guarded"))
+    else:
+        trials = comparison(ref,timing)
     sensor = np.random.default_rng(seed+542)
     bg = np.full((480,640,3),(62,69,75),np.uint8)
     delta = sensor.uniform(-.036,.003)
@@ -71,7 +74,7 @@ def run(seed,case,patches,background):
             marks = raw if k=="prior" else adjusted
             detector.frame = t,gray,marks["transform"]
             detector.color = frame
-            if k=="guarded":
+            if hasattr(detector,"wrist_color"):
                 detector.wrist_color = image
             detector.observe(t,marks["ball"],other,marks["blade"])
             if detector.released:

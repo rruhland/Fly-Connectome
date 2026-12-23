@@ -6,6 +6,7 @@ import numpy as np
 
 from scripts.continual.bounce_aim import axes, inclination, reframe
 from scripts.continual.bounce_cadence import Boundary
+from scripts.continual.bounce_coupling import Coupling
 from scripts.continual.bounce_edge import Edge
 from scripts.continual.bounce_smear import Smear
 
@@ -64,8 +65,9 @@ def aligned(window,blade,enabled,references):
     timing = []
     edge = Edge(blade,timing=timing,enabled=enabled)
     guarded = Boundary(blade,timing,"guarded")
-    guarded.enabled = enabled
-    detectors = dict(edge=edge,guarded=guarded)
+    local = Coupling(blade,timing,"contour")
+    local.enabled = guarded.enabled = enabled
+    detectors = dict(edge=edge,guarded=guarded,local=local)
     times = dict.fromkeys(detectors)
     for (stamp,gray,transform),color,other,clock,center,(ball,wrist) in window:
         timing.append(clock)
@@ -75,12 +77,19 @@ def aligned(window,blade,enabled,references):
                 continue
             detector.frame = stamp,gray,row["transform"]
             detector.color = color
-            if detector is guarded:
+            if detector is not edge:
                 detector.wrist_color = other
             detector.observe(stamp,row["ball"],wrist,row["blade"])
             if detector.released:
                 times[k] = stamp
-    return dict(method="direction1",slope=round(slope,5),**times)
+    candidate = times.pop("local")
+    result = dict(method="direction1",slope=round(slope,5),**times)
+    if times["guarded"] is not None:
+        result["coupling"] = dict(method="contour1",candidate=candidate,
+            vetoes=[dict(stamp=t,ball=round(float(down),4),
+                         support=None if step is None else round(float(step),4))
+                    for t,down,step in local.challenges])
+    return result
 
 
 def compare(window,blade,enabled,released):

@@ -549,6 +549,15 @@ for no trigger in the replay window. The marks come from the actual
 attempt. The replay cannot tell where the ball would have landed
 if the operator had aimed elsewhere. Ready's ring and motion are unchanged.
 
+[Desk 53](artifacts/real_bouncing/desk53/README.md) checks whether
+nearby fingers appear to travel with the ball. When the aligned
+guarded replay finds a cue, `direction.coupling` contains a second
+candidate timestamp and any vetoes. A null candidate means this
+second rule found no release before the replay ended. The ball
+and support displacements are in apparent ball radii. A null
+support value means there was no local displacement estimate.
+This diagnostic runs after hold and cannot certify hand clearance.
+
 [Desk 47](artifacts/real_bouncing/desk47/README.md) checks for a
 more complete paddle rim when the largest red region fits poorly.
 This runs automatically in the table view. A second red object can

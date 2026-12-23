@@ -87,6 +87,11 @@ class Comparison(Current):
             return reframe(observe(*args),matrix)
         scene.observe = oriented
 
+    def guidance(self,k):
+        orient = self.group in ("aligned","standard") or self.group.startswith("controls")
+        return (orient and k not in ("prior","hint","straight"),
+                k not in ("prior","raised","track","straight"))
+
     def placement(self,cam,k):
         # Reproduce the three pre-hold images used by the setup. Use
         # recorded past cadence only, without profile labels in the hint.
@@ -103,11 +108,11 @@ class Comparison(Current):
             for i in range(3):
                 center,shape = cam.face(cam.render(None,[],cam.light,i))
                 marks.append(dict(blade=center,shape=shape))
-            orient = self.group in ("aligned","standard") or self.group.startswith("controls")
-            if orient and k not in ("prior","hint","straight"):
+            orient,shifted = self.guidance(k)
+            if orient:
                 self.axes[k] = axes(blade,inclination(blade,marks))
-            ring = (guide(blade,height) if k in ("prior","raised","track","straight") else
-                    aim(blade,height,marks,gain=.5 if k=="half" else 1.,parallel=k=="axis"))
+            ring = (aim(blade,height,marks,gain=.5 if k=="half" else 1.,parallel=k=="axis")
+                    if shifted else guide(blade,height))
             if ring is not None:
                 shift = float(ring[0]-blade[0])
                 target = placement(setup.origin,setup.rotation,setup.focal,ring)
