@@ -141,7 +141,7 @@ function updateIssued(mem,recent,q,ref,role) {
   return now;
 }
 
-function controller(table,optics,role) {
+function controller(table,optics,role,adapter=null) {
   const mem=role==="cold"?ridge().map(g=>scale(g,1/560)):table.map(g=>g.slice());
   const action=drive(ready,{q:ready,visible:[0]},optics);
   const recent=[],issuedHistory=[];
@@ -151,18 +151,21 @@ function controller(table,optics,role) {
   // release, contact or terminal conditions is passed to this function.
   return (tick,sample,q)=>{
     const pos=sample?localize(sample):null;
+    const allowed=adapter?adapter.allowed(pos,sample):true;
     let packet=null;
     if (pos) {
       if (previous && lastSeen===tick-1) {
         const v=scale(minus(pos,previous),30);
         packet=[...pos,...v,0];
-        if (v[2]<-.28 && pos[2]>origin[2]+.045) active=true;
+        if (allowed && v[2]<-.28 && pos[2]>origin[2]+.045) active=true;
       }
       previous=pos;
       lastSeen=tick;
     }
     if (active && tick-lastSeen>3) stopped=true;
+    if (!active && adapter) adapter.wait(2*tick,packet);
     if (!active || stopped || role==="hold") return {issued:old,active,stopped};
+    if (adapter) adapter.before(action,q);
     const start=add(ready,old,1/degrees);
     let evidence;
     if (role!=="frozen" && role!=="internal")
@@ -171,28 +174,30 @@ function controller(table,optics,role) {
       const s=state(recent.at(-1),j%2?lastQ:q,ref);
       if (role==="internal") observe(mem,recent,s);
       const response=action(j,j%2?null:packet);
-      s.u=proposal(mem,s,response);
+      s.u=adapter?adapter.read(mem,s,response):proposal(mem,s,response);
       ref=goal(ref,s.u);
       recent.push(s);
     }
     lastQ=q;
     const next=limitWrite(scale(minus(ref,ready),degrees),old);
     if (evidence) evidence.u=scale(minus(next,old),1/(stride*degrees));
+    if (adapter) adapter.receipt(next);
     old=next;
     return {issued:old,active,stopped};
   };
 }
 
 const wait=15,duration=75;
-function episode(table,optics,gain,family,swap,seed,role,kind="drop") {
+function episode(table,optics,gain,family,swap,seed,role,kind="drop",options=null) {
   const caseData=offer(seed),start=add(origin,caseData.offset);
   const world={p:start,v:caseData.velocity,elasticity:caseData.elasticity,contacts:[]};
-  const motor=arm(gain,family,swap),policy=controller(table,optics,role),draw=random(seed+4411);
+  const motor=arm(gain,family,swap),policy=controller(table,optics,role,options?.adapter),draw=random(seed+4411);
   let q=ready,delayed=null,lastQ=ready,seen=0,trigger=null,write=null,motion=null,expired=null;
   const outputs=[];
   for (let i=-wait;i<duration;i++) {
     const tick=i+wait,current=encoder(q);
-    if (kind!=="drop" && i>=0) {
+    if (options?.carry && kind!=="drop" && i>=0) world.p=options.carry(start,caseData,i);
+    else if (kind!=="drop" && i>=0) {
       const speed=({hold:0,lower:.09,carry:.65})[kind];
       world.p=add(start,up,-Math.min(caseData.offset[2]-.07,speed*i*dt));
     }
@@ -200,6 +205,7 @@ function episode(table,optics,gain,family,swap,seed,role,kind="drop") {
       outside:capture(external,world.p,[draw()-.5,draw()-.5]),
       hand:capture(wrist(q),world.p,[draw()-.5,draw()-.5]),enc:current
     };
+    if (options?.mark && nextView) options.mark(nextView,q,i,start,world.p);
     if (delayed && localize(delayed)) seen++;
     const {active,issued,stopped}=policy(tick,delayed,current);
     delayed=nextView;
@@ -324,6 +330,7 @@ function main(read,write) {
   write(JSON.stringify(result,(_,v)=>typeof v==="number"?+v.toFixed(6):v)+"\n");
 }
 
+module.exports={episode,ready,dt,degrees,external,wrist,capture,localize,offer,summarize,bodies};
 if (require.main===module) {
   const {readFileSync}=require("node:fs");
   const {gunzipSync}=require("node:zlib");

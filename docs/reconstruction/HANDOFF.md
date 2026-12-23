@@ -1,6 +1,10 @@
 # M1B research handoff
 
-## Current checkpoint · December 23 · CL701
+## Current checkpoint · December 23 · CL702
+
+[CL702](../../artifacts/cl702_observe_first/README.md) retained pre-release optical history and used measured per-joint delay to advance the existing table readout and expiry. First two active on 15/16 vs fixed advance 10, swapped axes 4 and no advance 0, first three on 14 vs 9. Four seeds on four synthetic bodies. A supplied projected fingertip removed 12 false starts in 20 simple waits. No reliable real finger tracking. Fifteen lost the ball off face, zero settled reset. Next challenge exchange interpolation, thresholds, centered starts and interaction with the table memory before any promotion. Keep fixed, swapped, frozen and cold comparisons. Native and hardware unverified.
+
+## Previous checkpoint · December 23 · CL701
 
 [CL701](../../artifacts/cl701_delayed_contacts/README.md) ran public CL694 with two registered projected views and simplified delayed arm and ball dynamics. All 24 first changes from internal or frozen updates were after first contact. Eight active first, zero pairs. All 24 second contacts met a descending face. Four of four fast carries fired. No promotion. First writes averaged 183 ms, arrival 212 and a 0.17° measured response 261. Retain observation history while waiting, test a hand-separation cue and separate a shift in reaction time from stronger motion. Keep the synthetic geometry, latency assumptions and no-reset limitation explicit. Still no native or hardware result.
 
