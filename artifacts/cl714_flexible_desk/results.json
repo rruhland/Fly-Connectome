@@ -1,0 +1,432 @@
+{
+  "rigid": {
+    "scores": {
+      "direct": {
+        "first": 0,
+        "two": 0,
+        "three": 0,
+        "settled": 3,
+        "false": 1,
+        "false_offers": 2,
+        "early": 0,
+        "missed": 0,
+        "trigger_ms": [
+          133.3,
+          133.3,
+          133.3,
+          166.7
+        ],
+        "write_ms": [
+          133.3,
+          133.3,
+          133.3,
+          400.0
+        ],
+        "motion_ms": [
+          233.3,
+          233.3,
+          233.3,
+          600.0
+        ],
+        "contact_mm_s": [
+          [
+            9.36,
+            47.65,
+            -32.29
+          ],
+          [
+            34.51,
+            3.42,
+            29.73
+          ],
+          [
+            9.49,
+            -6.91,
+            -19.97
+          ],
+          [
+            0.0,
+            33.66,
+            21.39
+          ]
+        ],
+        "first_ms": [
+          191.7,
+          205.0,
+          193.3,
+          211.7
+        ],
+        "total_contacts": 30,
+        "active_contacts": 0,
+        "locked": 4,
+        "table_detections": 224,
+        "table_frames": 235,
+        "peak_flex_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "jerk_per_speed": 658.1546418096394,
+        "reversals": 4.5
+      },
+      "mean": {
+        "first": 0,
+        "two": 0,
+        "three": 0,
+        "settled": 4,
+        "false": 1,
+        "false_offers": 2,
+        "early": 0,
+        "missed": 0,
+        "trigger_ms": [
+          133.3,
+          133.3,
+          133.3,
+          166.7
+        ],
+        "write_ms": [
+          166.7,
+          166.7,
+          166.7,
+          433.3
+        ],
+        "motion_ms": [
+          266.7,
+          266.7,
+          300.0,
+          600.0
+        ],
+        "contact_mm_s": [
+          [
+            0.0,
+            18.87,
+            -47.8
+          ],
+          [
+            25.27,
+            -11.96,
+            -24.81
+          ],
+          [
+            0.0,
+            -12.71,
+            -0.97
+          ],
+          [
+            0.0,
+            18.81,
+            -7.77
+          ]
+        ],
+        "first_ms": [
+          191.7,
+          205.0,
+          193.3,
+          211.7
+        ],
+        "total_contacts": 31,
+        "active_contacts": 0,
+        "locked": 4,
+        "table_detections": 221,
+        "table_frames": 235,
+        "peak_flex_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "jerk_per_speed": 569.5308982644061,
+        "reversals": 3.5
+      },
+      "hold": {
+        "first": 0,
+        "two": 0,
+        "three": 0,
+        "settled": 4,
+        "false": 0,
+        "false_offers": 0,
+        "early": 0,
+        "missed": 4,
+        "trigger_ms": [
+          133.3,
+          133.3,
+          133.3,
+          166.7
+        ],
+        "write_ms": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "motion_ms": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "contact_mm_s": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "first_ms": [
+          191.7,
+          205.0,
+          193.3,
+          211.7
+        ],
+        "total_contacts": 33,
+        "active_contacts": 0,
+        "locked": 4,
+        "table_detections": 228,
+        "table_frames": 235,
+        "peak_flex_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "jerk_per_speed": null,
+        "reversals": 0.0
+      }
+    },
+    "retain": false
+  },
+  "flexible": {
+    "scores": {
+      "direct": {
+        "first": 0,
+        "two": 0,
+        "three": 0,
+        "settled": 4,
+        "false": 1,
+        "false_offers": 2,
+        "early": 0,
+        "missed": 0,
+        "trigger_ms": [
+          133.3,
+          133.3,
+          133.3,
+          166.7
+        ],
+        "write_ms": [
+          133.3,
+          133.3,
+          133.3,
+          400.0
+        ],
+        "motion_ms": [
+          233.3,
+          233.3,
+          233.3,
+          600.0
+        ],
+        "contact_mm_s": [
+          [
+            5.23,
+            -12.3,
+            -106.45
+          ],
+          [
+            16.55,
+            -25.91,
+            -34.91
+          ],
+          [
+            5.52,
+            -31.79,
+            8.73
+          ],
+          [
+            0.0,
+            10.84,
+            -55.78
+          ]
+        ],
+        "first_ms": [
+          191.7,
+          205.0,
+          193.3,
+          211.7
+        ],
+        "total_contacts": 30,
+        "active_contacts": 0,
+        "locked": 4,
+        "table_detections": 217,
+        "table_frames": 235,
+        "peak_flex_mm": [
+          4.306,
+          2.172,
+          1.769,
+          2.816
+        ],
+        "jerk_per_speed": 640.363422400683,
+        "reversals": 4.0
+      },
+      "mean": {
+        "first": 0,
+        "two": 0,
+        "three": 0,
+        "settled": 4,
+        "false": 1,
+        "false_offers": 2,
+        "early": 0,
+        "missed": 0,
+        "trigger_ms": [
+          133.3,
+          133.3,
+          133.3,
+          166.7
+        ],
+        "write_ms": [
+          166.7,
+          166.7,
+          166.7,
+          433.3
+        ],
+        "motion_ms": [
+          266.7,
+          266.7,
+          300.0,
+          600.0
+        ],
+        "contact_mm_s": [
+          [
+            0.0,
+            -36.15,
+            -61.1
+          ],
+          [
+            9.93,
+            -51.4,
+            -5.55
+          ],
+          [
+            0.0,
+            -33.01,
+            27.61
+          ],
+          [
+            0.0,
+            5.04,
+            -51.73
+          ]
+        ],
+        "first_ms": [
+          191.7,
+          205.0,
+          193.3,
+          211.7
+        ],
+        "total_contacts": 30,
+        "active_contacts": 0,
+        "locked": 4,
+        "table_detections": 218,
+        "table_frames": 235,
+        "peak_flex_mm": [
+          4.0,
+          2.169,
+          1.836,
+          2.657
+        ],
+        "jerk_per_speed": 574.2603640966831,
+        "reversals": 2.5
+      },
+      "hold": {
+        "first": 0,
+        "two": 0,
+        "three": 0,
+        "settled": 4,
+        "false": 0,
+        "false_offers": 0,
+        "early": 0,
+        "missed": 4,
+        "trigger_ms": [
+          133.3,
+          133.3,
+          133.3,
+          166.7
+        ],
+        "write_ms": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "motion_ms": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "contact_mm_s": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "first_ms": [
+          191.7,
+          205.0,
+          193.3,
+          211.7
+        ],
+        "total_contacts": 33,
+        "active_contacts": 0,
+        "locked": 4,
+        "table_detections": 228,
+        "table_frames": 235,
+        "peak_flex_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "jerk_per_speed": null,
+        "reversals": 0.0
+      }
+    },
+    "retain": false
+  },
+  "digests": {
+    "artifacts/cl714_flexible_desk/case-0.json": "cbd8cbd5c8772a0217d88b044187ab2d4efc51fb6bd0aca3991c40b56f2a8d6f",
+    "artifacts/cl714_flexible_desk/case-1.json": "d32053051337928ab5eea953a4d38c69cd00a6ca14380a22b68fd64b63e344aa",
+    "artifacts/cl714_flexible_desk/case-2.json": "43440c1b3d48dbdbb38360b3f22539a248a5886d976b33810539f2f0046734ca",
+    "artifacts/cl714_flexible_desk/case-3.json": "afe9122d299d5294052832215a3e80b0287e77b117a08b5b535d58186ce844b8"
+  }
+}
