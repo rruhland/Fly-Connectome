@@ -4,6 +4,7 @@ from scripts.continual.bounce_ascent import Ascent, Recent, upswing
 from scripts.continual.bounce_rim import rim_face
 from .donor_score import Comparison as Current
 from .label_score import run_cli
+from .relay_score import initialize_world
 from .sluggish_score import wrist_drives
 
 
@@ -54,13 +55,10 @@ class Comparison(Current):
         if self.study!="short":
             return super().vary_world(camera,k)
         import numpy as np
-        original = camera.capture
         rng = np.random.default_rng(int(camera.times[1]*1.e9)+410)
-        def lower(t,world):
-            camera.capture = original
+        def lower(world):
             world.bounce = rng.uniform(.45,.60)
-            original(t,world)
-        camera.capture = lower
+        initialize_world(camera,lower)
 
     def configure(self,t,k):
         super().configure(t,k)

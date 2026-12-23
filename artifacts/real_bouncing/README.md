@@ -21,9 +21,17 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 42](desk42/README.md) found that even the best sampled wrist
+speeds produced at most 33.3 mm of rise at the same second impacts in
+48 low-rebound simulations. A revised lift schedule improved repeat
+returns from 115 to 126 on 452 new simulated drops. It had no effect
+on the wrist fits and three-hit returns fell from 22 to 20 overall.
+It stays offline.
+
 [Desk 41](desk41/README.md) uses a recent rise in either camera to
 cue the second lift. The current version improved repeat returns
-from 177 to 183 on 480 simulated drops. In the 48 low-rebound wrist
+from 178 to 183 on 480 simulated drops after the Desk 42 replay
+correction. In the 48 low-rebound wrist
 trials the best rise after a second hit measured only 29.2 mm.
 None met the 45 mm repeat criterion.
 

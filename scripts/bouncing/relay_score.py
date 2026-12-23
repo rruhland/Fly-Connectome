@@ -17,6 +17,24 @@ from .ready_views import PersistentStreak
 from .travel_score import initial_timing
 
 
+def initialize_world(camera,setup):
+    """Run setup inside the guide placement, retaining all outer camera layers."""
+    capture = camera.capture
+    pending = True
+    def start(t,world):
+        nonlocal pending
+        if pending:
+            if t!=0.:
+                raise ValueError("Expected world setup on the initial frame")
+            setup(world)
+            pending = False
+            # Only unwrap ourselves if no renderer has wrapped us since.
+            if camera.capture is start:
+                camera.capture = capture
+        return capture(t,world)
+    camera.capture = start
+
+
 def independent(t):
     """Offline alternative that reads wrist updates between table frames."""
     take = t.frames.take

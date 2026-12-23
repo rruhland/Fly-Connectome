@@ -9,6 +9,7 @@ from scripts.continual.bounce_unwind import Early, Unwind
 from .capacity_score import Comparison as Drives
 from .label_score import run_cli
 from .leverage_score import Comparison as Previous
+from .relay_score import initialize_world
 
 
 class Comparison(Previous):
@@ -41,16 +42,13 @@ class Comparison(Previous):
     def vary_world(self,camera,k):
         if self.variant!="physics":
             return
-        original = camera.capture
         rng = np.random.default_rng(int(camera.times[1]*1.e9)+351)
-        def vary(t,world):
-            camera.capture = original
+        def vary(world):
             world.ball[2] = .026+rng.uniform(.135,.292)
             world.g = rng.uniform(7.,13.)
             world.bounce = rng.uniform(.55,.9)
             world.friction = rng.uniform(.05,.4)
-            original(t,world)
-        camera.capture = vary
+        initialize_world(camera,vary)
 
     def placement(self,camera,k):
         super().placement(camera,k)

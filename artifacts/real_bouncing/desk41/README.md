@@ -2,11 +2,17 @@
 
 **Offline only.** Ready can now recognize a rising ball directly from
 recent table or wrist marks during its second lift window. In 480
-matched simulations the new version gained 10 repeat returns and
+matched simulations the new version gained 9 repeat returns and
 displaced 4. Most of the net gain came from slow wrists. In the
 low-rebound wrist panel **all 48 attempts failed** the repeat criterion.
 The physical learner, servo settings and arming procedure were untouched.
 Repeated real bounces remain unverified.
+
+**Correction from [Desk 42](../desk42/README.md).** The short and
+varied-physics fixtures originally bypassed parts of camera processing
+after their initial exposure. We reran all six affected blocks with
+both camera pipelines intact and updated the figures and CSV below.
+The net repeat gain fell from six to five.
 
 ## Which change helped?
 
@@ -82,26 +88,25 @@ allowed. All attempted drops count, including acquisition failures.
 | Rendered wrist with low rebound and changed grip | 48 | 0 | 0 | 0 |
 | Fresh mixed numeric controls | 144 | 75 | 75 | 16 |
 | Fresh rendered camera turns | 48 | 13 | 14 | 4 |
-| Fresh rendered varied physics and changed grip | 48 | 11 | 11 | 0 |
-| Total | 480 | 177 | 183 | 29 |
+| Fresh rendered varied physics and changed grip | 48 | 12 | 11 | 1 |
+| Total | 480 | 178 | 183 | 30 |
 
-The final 240 draws alone gave 100 versus 99 repeats, three gains
-and two displaced successes. Removing the best drive group erases
-that net gain. They gave 20 versus 18 three-hit returns. With the
-same cue, frozen CL694 achieved 97 repeats and returning to the table
-inverse and clearing the response bank each drop gave 94. Across
+The final 240 draws alone gave 100 repeats on each side, two gains
+and two displaced successes. They gave 21 versus 19 three-hit returns.
+With the same cue, frozen CL694 achieved 98 repeats and returning to
+the table inverse and clearing the response bank each drop gave 95. Across
 the 144 numeric controls the online inverse scored 75 against 73
 with rotated action labels, 73 frozen, 72 fresh, 1 cold, 4 original
 table resets and 0 passive. These comparisons do not establish an
 advantage from learning the correct joint associations.
 
 Across all 480 draws, first-two-per-drive repeats went from 61 to 60
-and transfer repeats from 84 to 85. Both controllers acquired 477,
-triggered on 440 and settled on 431. First upward contacts went from
-278 to 285. A second-lift change can affect future first strokes through
+and transfer repeats stayed at 85. Both controllers acquired 477,
+triggered on 436 and settled on 426. First upward contacts went from
+275 to 279. A second-lift change can affect future first strokes through
 each controller's separate history. On the 192 rendered draws, repeats
-went from 36 to 42 and three-hit returns stayed at five. In 164 of
-480 drops the new cue contributed at least one proposed lift. All 409
+went from 37 to 42 and three-hit returns stayed at six. In 161 of
+480 drops the new cue contributed at least one proposed lift. All 390
 such exchanges followed first contact in simulation. This does not
 guarantee correct timing with real frames.
 
@@ -109,7 +114,7 @@ guarantee correct timing with real frames.
 alternatives from [Desk 38](../desk38/README.md) model 10.5–11°/s
 and immobile shoulder lift and elbow. In the low-rebound stress panel,
 restitution was 0.45–0.60. The paddle was rising faster than 10 mm/s
-on 26 second contacts. Median rise after the second hit was 15.1 mm
+on 25 second contacts. Median rise after the second hit was 14.35 mm
 and the maximum was 29.2 mm. In the ordinary wrist panel the median
 was 58.7 mm. The draws and grip conditions also differ. The actual
 coefficient of restitution and actuator limits remain unknown.
@@ -122,7 +127,7 @@ Desk 40 draws. Either view gave 81 repeats versus 66 previously.
 Ignoring the rise test altogether gave 82. It lacks visual evidence
 for initiating another lift. On the next 552 trials the latest-pair
 rule gave 217 versus 203 repeats, including 114 versus 106 on rendered
-images. Rendered three-hit returns fell from 15 to 14. These development
+images. Rendered three-hit returns stayed at 15. These development
 results are separate from the 480 trials of the current rule.
 
 Use the [evaluator](../../../scripts/bouncing/gain_score.py) with
