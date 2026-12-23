@@ -21,6 +21,13 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 49](desk49/README.md) tested changing the starting angle for
+the next lift. On 144 matched rendered drops, the encoder adjustment
+reduced along-arm error from 45 to 42 mm on common third approaches.
+It also cost six upward second hits and three repeat returns. In the
+clearest of four archived physical attempts the wrist moved while
+shoulder and elbow showed no travel. Ready remains unchanged.
+
 [Desk 48](desk48/README.md) restored Ready's lift response history
 to the comparison. On the same 384 rendered attempts as Desk 47,
 the new paddle selector got 151 repeat returns versus 146 for the
