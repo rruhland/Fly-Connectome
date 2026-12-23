@@ -185,11 +185,11 @@ function flight(plane,optics) {
     if (disc<=0) return;
     const end=Math.sqrt(disc),dt=v[2]<0?2*gap/(end-v[2]):g<0?(-end-v[2])/g:-1;
     if (dt<=0 || dt>14/30) return;
-    return [tick-2+60*dt,add(v,acc,dt)];
+    return [tick-2+60*dt,add(v,acc,dt),add(add(pos,v,dt),acc,.5*dt*dt)];
   };
 }
 
-function drive(rest,survey,optics) {
+function drive(rest,survey,optics,correction=null) {
   // Archived CL166 success fits from gravity_axis and table_reflex,
   // followed by the two CL549 impulse coefficients for roll bias.
   const effect=[-0.052296059954611056,-0.5011272646126272];
@@ -208,19 +208,23 @@ function drive(rest,survey,optics) {
   bias=scale(bias,1/norm(bias));
   bias=scale(bias,dot(bias,delta(survey.visible[0])));
   const observe=flight(pose[2]+.026,optics);
-  let deadline,first,turn;
+  let deadline,first,turn,effort;
   return (tick,x)=>{
     const packet=observe(tick,x);
     if (packet) {
       let v;
       [deadline,v]=packet;
       if (first==null) first=v[2];
-      let lateral=add(add(v,axis,-dot(v,axis)),bias,biasScale*Math.max(.25,-dot(v,axis)));
+      effort=effect[0]*first;
+      const cue=correction?correction.fit(tick,deadline,v,packet[2],pose.slice(0,3),effort):null;
+      const input=cue?cue.input:v;
+      if (cue) effort=cue.effort;
+      let lateral=add(add(input,axis,-dot(input,axis)),bias,biasScale*Math.max(.25,-dot(v,axis)));
       lateral=add(lateral,axis,-dot(lateral,axis));
       turn=cross.map(r=>effect[1]*dot(r,lateral)/Math.max(.25,norm(v)));
     }
     if (deadline!=null && tick<deadline+2)
-      return [add(rest,turn),scale(axial,effect[0]*first/60),deadline-tick];
+      return [add(rest,turn),scale(axial,effort/60),deadline-tick];
   };
 }
 

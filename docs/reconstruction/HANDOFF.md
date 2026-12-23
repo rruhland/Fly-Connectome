@@ -1,6 +1,10 @@
 # M1B research handoff
 
-## Current checkpoint · December 23 · CL703
+## Current checkpoint · December 23 · CL704
+
+[CL704](../../artifacts/cl704_optical_effect/README.md) found 29 vs 22 pairs for a stronger request but only 4 vs 10 four-hit openings. Online fitting from optical result conflated actuation with the object. Stop the scalar fit. A position cue reduced radial error at the cost of triples. Next test direct equilibrium feedback while the previous action is still arriving. Use CL703 causal motion and independent release seeds. No hardware or native claims.
+
+## Previous checkpoint · December 23 · CL703
 
 **Use [CL703](../../artifacts/cl703_causal_impact/README.md) for corrected timing.** CL701–702 spread a command's influence backward within a 33 ms exchange. Corrected CL702 pairs 13/16 vs 12 fixed and 6 swapped. On 32 fresh offers from eight releases, learned per-axis timing got 26 active pairs and 21 triples vs fixed 21/13, swapped 13/13, no advance 0/0 and cold inverse with timing 2/0. Freezing the table inverse with timing learning matched all 26 pairs and reached 20 triples. Within-drop timing learning passed. Incremental inverse benefit failed. This is simplified, registered, two-view simulation with a visible hand landmark, supplied geometry and no autonomous reset. No physical result.
 

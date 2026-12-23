@@ -113,6 +113,7 @@ function advance(world,q0,q1,t,path=null) {
         world.v=add(world.v,near.n,-(1+world.elasticity)*inward);
         contacts.push({ms:1000*(t+fraction)*dt,radius:near.radius,speed,z:world.p[2],
           outgoing:world.v.slice(),height:0});
+        if (world.logNormals) world.logNormals.push(near.n.slice());
         if (last && contacts.at(-1).ms-last.ms<45) world.end="settled";
       }
     }
@@ -148,7 +149,7 @@ function updateIssued(mem,recent,q,ref,role) {
 
 function controller(table,optics,role,adapter=null) {
   const mem=role==="cold"?ridge().map(g=>scale(g,1/560)):table.map(g=>g.slice());
-  const action=drive(ready,{q:ready,visible:[0]},optics);
+  const action=drive(ready,{q:ready,visible:[0]},optics,adapter?.correction);
   const recent=[],issuedHistory=[];
   let previous=null,lastSeen=-Infinity,ref=ready,old=zeros(5),active=false,stopped=false;
   let lastQ=ready;
@@ -196,6 +197,7 @@ const wait=15,duration=75;
 function episode(table,optics,gain,family,swap,seed,role,kind="drop",options=null) {
   const caseData=offer(seed),start=add(origin,caseData.offset);
   const world={p:start,v:caseData.velocity,elasticity:caseData.elasticity,contacts:[]};
+  if (options?.logNormals) world.logNormals=options.logNormals;
   const motor=arm(gain,family,swap),policy=controller(table,optics,role,options?.adapter),draw=random(seed+4411);
   let q=ready,delayed=null,lastQ=ready,seen=0,trigger=null,write=null,motion=null,expired=null;
   const outputs=[];
