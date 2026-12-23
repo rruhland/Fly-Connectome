@@ -21,6 +21,13 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 51](desk51/README.md) tested predicting long camera gaps during
+idle readback. Repeat returns stayed at 34/96 with independent histories.
+Changing a rendered background also shifted the drop guide. A new replay
+fixes the original heights to separate that effect. At 20 FPS the new
+guide heights increased starts from 32 to 44 of 48 but reduced repeat
+returns from 14 to seven. Ready is unchanged.
+
 [Desk 50](desk50/README.md) separated recorded frame cadence from
 shutter duration, delivery and modeled wrist delay. On the same 128
 draws, shorter exposure and delivery at 20 FPS raised repeat returns

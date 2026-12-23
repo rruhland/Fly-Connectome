@@ -18,6 +18,9 @@ from .travel_score import initial_timing
 
 
 def delay(mode,now,history):
+    if mode=="paced":
+        from scripts.continual.bounce_slot import slot
+        return slot(now,history,method=mode) or 1/30
     if mode=="prior":
         return 1/30
     if mode=="sync":
