@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 20 · CL694
+## Current checkpoint · December 23 · CL695
+
+**Primary direction.** [Plug in, choose Ready and drop](PLUG_AND_PLAY.md) is the new active research objective. Develop on table-tennis. Use [real-bouncing at aa3cc1be](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) for read-only hardware evidence. Its embedded branch instruction is superseded. Preserve CL694, R8, private setup files and the live launcher. Work offline without connecting to hardware.
+
+**Second contact.** [CL695](../../artifacts/cl695_desk_timing/README.md) found 136 and 222 ms between reading the first observed separation and the next visually low frame, only 36 and 89 ms after a nominal descent signal. Keep descent-only and early recovery comparisons. Test whether a new center can retain an old radius and separate confidence in each. Real trajectories have substantial actuator lag and can drift toward the paddle tip. These are diagnostics on two known failures.
+
+**Resume.** Verify the checkout and sync a clean table-tennis branch. The cloud machine failed to start, so the public trace analysis ran in V8 via GitHub. Verify its Node wrapper. Reproduce the public CL694 motor on reference code in isolation. Reconstruct both CL692 and CL694 with causal controls from the previous checkpoint and [Desk 21](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/artifacts/real_bouncing/desk21/README.md). In parallel validate desk actuation and observation models before comparing closed-loop play. Keep the zero-practice transfer, active table retention and unannounced shifts in the same research program. No evidence of sustained active physical bouncing yet.
+
+## Previous checkpoint · December 20 · CL694
 
 **Keep learning during the drop.** [CL692](../../artifacts/cl692_second_encounter/README.md) and [CL694](../../artifacts/cl694_encounter_repeat/README.md) found 32 vs 23 then 38 vs 31 qualified flights with motor updates vs the same motor frozen. Both sides continued learning visually. First releases after two distinct eight-game table histories. Four releases per panel, two registered camera setups, no outgoing targeting. Six gains, two ties, zero losses. Gains survived removing the largest improvement on each panel. In all six gains the first changed command came after first contact. No replicated advantage to carrying an earlier drop over returning to table memory. The second panel's worst motor p99 was 29.17 ms with concurrent simulation. No physical timing, safety or real-arm claim. See [CL691](../../artifacts/cl691_donor_precision/README.md) for separate initial controller and learning geometry interventions.
 
