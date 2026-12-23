@@ -21,6 +21,11 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 56](desk56/README.md) measures simulated paddle travel when
+the ball moves down in a hand. The experimental contour check cut
+false starts from 58 to 13 in 288 non-drops. It still missed the
+largest movement. The live profile remains unchanged.
+
 [Desk 55](desk55/README.md) tests an opening wrist adjustment learned
 from archived motor response and the previous second-step proposal.
 It gained three repeats and lost none in 176 simulated drops versus

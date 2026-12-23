@@ -46,7 +46,7 @@ class Comparison(Rim):
             finally:
                 camera.background = bg
 
-        camera.render = hand
+        camera.render = getattr(camera,"grip_render",hand)
         rig = self.rigs[k] = CameraTurn(camera,new=True,when=.235 if self.study=="turn" else 10.)
         instrument(rig,"orange",True)
         capture = camera.capture
