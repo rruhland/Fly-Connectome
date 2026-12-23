@@ -155,6 +155,8 @@ class Operator:
                         _,height,gain = trial.rise_drive.events[-1]
                         detail = (f"Visible rise ≈ {height:.0f} mm   ·   Return gain {gain:.2f}×"
                                   f"   ·   Gap holds {len(trial.reacquire.holds)}")
+                    if trial.unstick is not None and trial.unstick.changes:
+                        detail += "   ·   Unloaded"
                     self.events.put(("forecast",detail,None))
                 elif trial.intercept is not None:
                     forecast = trial.intercept.report()["arrival_ms"]
@@ -377,7 +379,7 @@ class Window:
         if owner.continuous:
             mode = "PREDICTIVE 3  ·  3° MAX"
         if owner.reactive:
-            mode = "REACTIVE 3  ·  3° MAX"
+            mode = "REACTIVE 4  ·  3° MAX"
         mode += f"  ·  {owner.stroke_speed}°/s"
         mode += f"  ·  OUTPUT {owner.arm_output}"
         line(label(f"CL694   /   {mode}  •  ONLINE LEARNING",10,MUTED),0)

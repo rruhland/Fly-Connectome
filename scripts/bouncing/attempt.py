@@ -78,6 +78,7 @@ class Attempt:
         self.reactive = False
         self.damping = None
         self.rise_drive = None
+        self.unstick = None
         self.flow = None
         self.reacquire = None
         self.last_pair = None
@@ -225,11 +226,13 @@ class Attempt:
             raise ValueError("Damping needs a fresh measured stroke")
         self.damping = Damping()
 
-    def use_rise_drive(self):
-        from scripts.continual.bounce_rise_drive import RiseDrive
+    def use_rise_drive(self,*,unload=False):
+        from scripts.continual.bounce_rise_drive import RiseDrive,Unload
         if self.damping is None or self.rise_drive is not None or self.drop.reads:
             raise ValueError("Height feedback requires a fresh damped stroke")
         self.rise_drive = RiseDrive(self.drop.goal.target)
+        if unload:
+            self.unstick = Unload()
 
     def reconstruct(self,t,blade,pair):
         if self.desk:
@@ -307,6 +310,8 @@ class Attempt:
                     if self.rise_drive is not None:
                         track = self.frames.track
                         self.rise_drive.observe(t,self.marks[-1],track.radius,track.blade[2])
+                        if self.unstick is not None:
+                            self.unstick.observe(t,self.marks[-1],track.radius,track.blade[2])
                     timing = self.frames.wrist_times[-1]
                     self.relay.observe(self.frames.track,self.center,t,point,blade,wrist,
                                        None if timing is None else timing[0])
@@ -495,6 +500,11 @@ class Attempt:
         high = np.minimum(self.limits[:,1]-reference,radius-offset)
         bounded = np.clip(action,low/self.stride,high/self.stride)
         self.clips += int(np.any(bounded!=action))
+        if self.unstick is not None:
+            unwind = self.unstick.apply(self.readout,self.active,offset,
+                                        np.radians(self.window.measured),self.window.vertical)
+            if unwind is not None:
+                bounded = np.clip(np.clip(unwind,low,high)/self.stride,-.8,.8)
         if self.damping is not None:
             stride = self.stride[1:4]
             bounded[1:4] = self.damping.apply(

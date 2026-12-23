@@ -193,7 +193,7 @@ class Ready:
                     trial.use_strong_wrist(profile=drive if self.drive_opening else "maximum1")
                     if self.reactive:
                         trial.use_damping()
-                        trial.use_rise_drive()
+                        trial.use_rise_drive(unload=True)
                 note = lift_note(trial.home,trial.limits)
         learner = trial.drop.learner
         refresh = trial.desk and trial.frames.latest_wrist

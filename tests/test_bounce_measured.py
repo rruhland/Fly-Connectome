@@ -3,7 +3,7 @@ import pytest
 
 from scripts.continual.bounce_measured import GuardedGap, Measured
 from scripts.continual.bounce_damping import Damping
-from scripts.continual.bounce_rise_drive import RiseDrive
+from scripts.continual.bounce_rise_drive import RiseDrive, Unload
 from scripts.bouncing.joint_report import trace
 
 
@@ -125,3 +125,39 @@ def test_rising_paddle_and_missing_blade_cannot_teach_short_bounce():
                                     (None,161),(200,158),(200,180)]):
         drive.observe(i*.05,([100,face] if face else None,[100,ball,12],None),12,50)
     assert not drive.events
+
+
+def test_unload_only_after_two_near_frames_and_a_measured_lift():
+    feedback = Unload()
+    offset = np.radians([.4,-.3,-4.,-1.5,-2.])
+    vertical = np.array([-.32,-.30,-.13])
+    def apply(t,travel=1.):
+        return feedback.apply(t,0.,offset,travel*offset[1:4],vertical)
+    def mark(t,y,by=300):
+        feedback.observe(t,([100,by],[100,y,13],None),13,58)
+    mark(.25,282)
+    assert apply(.27) is None
+    assert apply(.28) is None
+    feedback.observe(.30,(None,None,None),13,58)
+    mark(.35,280)
+    assert apply(.36) is None
+    mark(.40,271,290)
+    assert apply(.41,0.) is None
+    change = apply(.42)
+    assert feedback.changes==[.42]
+    assert np.all(abs(change)<=np.radians(.68))
+    assert np.all(abs(change+offset)<abs(offset))
+    assert np.all(change*offset<0)
+    # A clear new flight releases the correction on the same readout.
+    mark(.45,240,290)
+    assert apply(.46) is None
+
+
+def test_unload_ignores_a_free_fall_and_a_sighting_off_the_blade():
+    feedback = Unload()
+    offset = np.radians([0.,-1.,-4.,-1.,0.])
+    for i,(x,y) in enumerate(((100,214),(100,254),(100,281),(100,259),(170,281),(170,283))):
+        now = .2+i*.05
+        feedback.observe(now,([100,300],[x,y,13],None),13,58)
+        assert feedback.apply(now,0.,offset,offset[1:4],np.array([-.32,-.3,-.1])) is None
+    assert not feedback.changes

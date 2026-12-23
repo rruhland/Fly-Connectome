@@ -6,7 +6,7 @@ stay in the local `runs/ready` directory. No training job is required.
 
 ## Run and compare
 
-Use [Reactive 3](../../../Bounce-Reactive.cmd) with ordinary Ready, black
+Use [Reactive 4](../../../Bounce-Reactive.cmd) with ordinary Ready, black
 face level, full table view and the wrist camera rotated left by the app.
 The ball must be visible from both cameras during the pause. This grip
 uses the observed paddle center, apparent ball size and a stationary
@@ -188,6 +188,36 @@ contact. The recovery rule depended on separation and the added height
 gain could only adjust an existing proposal. The wrist also rolled 7.3°
 late in the attempt despite a fixed lateral coordinate in the desk input.
 
+## Reactive 4 recovery from a stalled lift
+
+The controller can now relax a raised target even when the ball fails
+to separate. It requires two distinct, recent observations near the
+moving face with little change in separation. The encoders must show
+more than 8 mm of estimated lift and the reference more than 10 mm.
+This branch uses proportional joint corrections toward the original
+reference, up to 0.68° per exchange. A new observed clearance over 23 mm
+returns control to the regular proposals. Optical holds still take
+precedence. An unload changes the policy output and is logged separately.
+It cannot supply a new upward strike by itself.
+
+On fixed tapes the correction preserved all 11 Reactive openings. It
+engaged on five traces, including the three latest long holds. The fourth
+Reactive 3 attempt in this table is the last successful trigger after
+the missed release.
+
+| Reactive 3 stroke | Correction onset | Last original goal height | Last revised goal height |
+|---|---:|---:|---:|
+| 17 | 466 ms | 29.1 mm | 1.6 mm |
+| 18 | 467 ms | 36.9 mm | 0.0 mm |
+| 19 | No correction | 19.8 mm | 19.8 mm |
+| 20 | 400 ms | 37.3 mm | 0.0 mm |
+
+This comparison keeps the original joint measurements and detections,
+then integrates the alternate rounded goals. Stroke 18 and 20 peak
+goals also fell by roughly 10 mm. How that affects ball energy and
+later release timing requires a physical test. Earlier responses to the
+initial fall, physical roll stability and depth tracking remain open.
+
 ## Reproduce locally
 
 Run from the repository root with the local environment and recordings.
@@ -202,6 +232,7 @@ $env:MUJOCO_GL = 'glfw'
 .venv\Scripts\python -m scripts.bouncing.joint_report --speed 100
 .venv\Scripts\python -m scripts.bouncing.pipeline_audit --speed 100
 .venv\Scripts\python -m scripts.bouncing.lift_audit
+.venv\Scripts\python -m scripts.bouncing.lift_audit --unload
 .venv\Scripts\python -m scripts.bouncing.flow_audit --controls --detail
 .venv\Scripts\python -m scripts.bouncing.clearance_audit --summary
 .venv\Scripts\python -m scripts.bouncing.flight_bridge_audit

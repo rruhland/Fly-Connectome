@@ -64,3 +64,46 @@ class RiseDrive:
         out = action.copy()
         out[1:4] += (self.gain-1.)*np.minimum(action[1:4],0.)
         return out
+
+
+class Unload:
+    """Relax a raised reference when the ball travels with the paddle.
+
+    Use two actual paired observations, each on a different exposure.
+    An ordinary free-flight descent and a single near miss are insufficient.
+    Keep the optical hold in charge if both views lose the ball.
+    """
+    def __init__(self):
+        self.near = None
+        self.engaged = False
+        self.changes = []
+
+    def observe(self,t,marks,radius,width):
+        face,ball,_ = marks
+        if (face is None or ball is None or radius is None
+                or abs(ball[0]-face[0])>.75*width or not .66*radius<ball[2]<1.42*radius):
+            self.near = None
+            return
+        gap = (face[1]-ball[1])*.020/radius-.026
+        if gap>.023:
+            self.engaged = False
+        previous = self.near
+        self.near = None
+        if -.012<=gap<=.015:
+            count = 1
+            if previous and .015<t-previous[0]<.085 and abs(previous[1]-gap)<.011:
+                count = previous[2]+1
+            self.near = t,gap,count
+
+    def apply(self,now,active,offset,measured,vertical):
+        if (not self.engaged and self.near and self.near[2]>=2 and
+                0<=now-self.near[0]<.065 and now-active>.14 and
+                measured@vertical>.008 and offset[1:4]@vertical>.010):
+            self.engaged = True
+            self.changes.append(now)
+        if not self.engaged:
+            return None
+        # Unwind pitch and any accumulated pan/roll drift together. Each
+        # correction is toward the starting target, with no timed backswing.
+        correction = np.where(abs(offset)<np.deg2rad(.16),-offset,-.32*offset)
+        return np.clip(correction,-np.deg2rad(.68),np.deg2rad(.68))

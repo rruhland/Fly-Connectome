@@ -200,6 +200,9 @@ def save(trial, reason, *, demo, root=Path("runs/practice")):
             acknowledged = {r["sampled"] for r in log}
             recorded = {s["stamp"] for s in trial.samples if s["sampled"] in acknowledged}
             stats["rise_feedback"] = [x for x in trial.rise_drive.events if x[0] in recorded]
+            if trial.unstick is not None:
+                record["clearance"] = "rise2"
+                stats["unwind"] = [t for t in trial.unstick.changes if t in acknowledged]
         if trial.opening_profile in ("drive2","drive3","measured1"):
             stats["opening_scaled"] = trial.opening_used
         if trial.opening_profile=="drive3":
@@ -467,9 +470,9 @@ class Replay(Attempt):
                     raise ValueError("Invalid pitch damping")
                 self.use_damping()
             if "clearance" in data:
-                if data["clearance"]!="rise1":
+                if data["clearance"] not in ("rise1","rise2"):
                     raise ValueError("Invalid clearance profile")
-                self.use_rise_drive()
+                self.use_rise_drive(unload=data["clearance"]=="rise2")
             for row,marks in zip(data["samples"],data["marks"],strict=True):
                 row["marks"] = marks
         elif data["version"]==2:
@@ -553,7 +556,9 @@ def replay_record(model,data,*,audit=None):
         previous = r
     if data.get("strong_wrist") in ("drive2","drive3","measured1") and data["summary"].get("opening_scaled") is not trial.opening_used:
         raise ValueError("Opening lift mismatch")
-    if data.get("clearance")=="rise1" and data["summary"].get("rise_feedback")!=trial.rise_drive.events:
+    if data.get("clearance")=="rise2" and data["summary"].get("unwind")!=trial.unstick.changes:
+        raise ValueError("Unwind mismatch")
+    if data.get("clearance") in ("rise1","rise2") and data["summary"].get("rise_feedback")!=trial.rise_drive.events:
         raise ValueError("Rise feedback mismatch")
     if data.get("pitch_allocation")=="feedback1" and data["summary"].get("recovery_ms")!=trial.pitch_projection.recoveries:
         raise ValueError("Measured recovery mismatch")

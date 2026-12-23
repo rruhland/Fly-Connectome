@@ -103,6 +103,7 @@ def compare(model,data,*,controls=False):
                 if other.damping is None:
                     other.use_damping()
                 other.rise_drive = None
+                other.unstick = None
                 if enable:
                     other.use_rise_drive()
                 tape,_ = shadow(other,data,flow=True)

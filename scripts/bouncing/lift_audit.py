@@ -93,13 +93,70 @@ def compare(data,arm,vertical,damping):
                 encoders=describe(arm,actual[0],actual,feedback_times))
 
 
-def audit(folder):
+def unload_comparison(model,data):
+    """Apply only the recovery correction to the original acknowledged tape.
+
+    Keep the optical tape and encoder evidence fixed, round new references
+    to counts and integrate them separately. No simulated ball state.
+    """
+    from .practice import replay_record
+    from scripts.continual.bounce_rise_drive import Unload
+    recovery = Unload()
+    active = data["active"]
+    holds = set(data["wrist_relay"]["holds"])
+    rows = {r["sampled"]:r for r in data["exchanges"] if r["sampled"]>=active}
+    if not rows:
+        return None
+    original,filtered = [],[]
+    previous = 0
+    baseline = None
+    offset = np.zeros(5)
+    def collect(trial):
+        nonlocal previous,baseline,offset
+        now = trial.session.last
+        begin,previous = previous,len(trial.samples)
+        if now not in rows:
+            return
+        arm = trial.drop.player.arm
+        if baseline is None:
+            baseline = arm.pose(trial.home)[0,2]
+        track = trial.frames.track
+        for s,marks in zip(trial.samples[begin:],trial.marks[begin:],strict=True):
+            recovery.observe(s["stamp"],marks,track.radius,track.blade[2])
+        row = rows[now]
+        issued = np.asarray(row["issued"][:5])
+        if now not in holds:
+            # replay_record calls audit before the response window observes q.
+            origin = next(iter(rows.values()))["q"]
+            measured = np.subtract(row["q"][1:4],origin[1:4])
+            unwind = recovery.apply(now,active,offset,measured,trial.window.vertical)
+            step = issued-row["ref"][:5] if unwind is None else unwind
+            bounds = trial.limits-trial.home[:,None]
+            limit = np.radians(8.)
+            offset = UNIT*np.rint(np.clip(offset+step,np.maximum(-limit,bounds[:,0]),
+                                          np.minimum(limit,bounds[:,1]))/UNIT)
+        original.append(1000*(arm.pose(issued)[0,2]-baseline))
+        filtered.append(1000*(arm.pose(trial.home+offset)[0,2]-baseline))
+    replay_record(model,data,audit=collect)
+    return dict(unload_ms=[round(1000*(t-active)) for t in recovery.changes],
+                opening_unchanged=bool(abs(original[0]-filtered[0])<1.e-6),
+                end_mm=[round(float(v[-1]),1) for v in (original,filtered)],
+                peak_mm=[round(float(max(v)),1) for v in (original,filtered)])
+
+
+def audit(folder,*,unload=False):
     from .practice import CL694,Replay
     from scripts.continual.bounce_damping import Damping
     model = CL694()
     results = {}
     for path in sorted(folder.glob("*.json")):
         data = json.loads(path.read_bytes())
+        if unload:
+            if (data.get("wrist_relay",{}).get("profile")=="react1"
+                    and data.get("clearance")!="rise2" and data.get("active") is not None
+                    and not data["summary"].get("demo") and data.get("response_window")):
+                results[path.name] = unload_comparison(model,data)
+            continue
         if ("damping" in data or data.get("speed_deg_s")!=100 or data.get("active") is None or
                 data["summary"].get("demo") or not data.get("response_window")):
             continue
@@ -112,6 +169,7 @@ def audit(folder):
 
 if __name__=="__main__":
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--unload",action="store_true",help="Apply raised-paddle feedback to prior Reactive logs")
     parser.add_argument("--folder",type=Path,default=Path("runs/ready/drops"))
     args = parser.parse_args()
-    print(json.dumps(audit(args.folder),indent=2,allow_nan=False))
+    print(json.dumps(audit(args.folder,unload=args.unload),indent=2,allow_nan=False))

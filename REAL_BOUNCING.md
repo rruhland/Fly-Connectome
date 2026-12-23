@@ -3,7 +3,7 @@
 ## Current experiment
 
 Open **[Bounce-Reactive.cmd](Bounce-Reactive.cmd)** for the current black-face grip.
-The window should show **REACTIVE 3**, 100°/s and output 400. The cameras run
+The window should show **REACTIVE 4**, 100°/s and output 400. The cameras run
 directly in the app, so close any other camera preview first. Keep both options
 unchecked. This is an attended drop experiment. It starts in Standby.
 

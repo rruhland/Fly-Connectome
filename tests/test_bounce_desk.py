@@ -340,7 +340,8 @@ def test_two_drops_no_survey_replay_and_checkpoint(tmp_path,monkeypatch,reset_sc
             if reactive:
                 assert isinstance(data["onset"]["gap_grip"],list)
                 assert data["damping"]=="feedback1"
-                assert data["clearance"]=="rise1"
+                assert data["clearance"]=="rise2"
+                assert isinstance(data["summary"]["unwind"],list)
                 if not i and short_gap:
                     wait, = [r for r in data["exchanges"] if r.get("idle_gap")]
                     assert not wait["wrote"] and wait["sampled"]<data["active"]

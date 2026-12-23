@@ -105,7 +105,7 @@ def audit(folder,speed=100):
         if "damping" in data:
             name += " damped"
         if "clearance" in data:
-            name += " height"
+            name += " "+data["clearance"]
         if data.get("wrist_relay",{}).get("profile")=="bridge2":
             name += " continuous"
         group = groups.setdefault(name,dict(drops=0,counts=defaultdict(int),ms=defaultdict(list)))
