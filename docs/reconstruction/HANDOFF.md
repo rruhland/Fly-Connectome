@@ -1,6 +1,10 @@
 # M1B research handoff
 
-## Current checkpoint · December 23 · CL696
+## Current checkpoint · December 23 · CL697
+
+[CL697](../../artifacts/cl697_desk_forecast/README.md) forecast pitch travel over two reads on eight R8 logs. Use the current measured angle plus predicted change as the benchmark (0.150° vs curve alone 0.219°). Stop the online residual (0.138° vs 0.140° frozen, worse than frozen in both paired videos). These forecasts describe the observed controller only. CL696's changed-action limitations remain. Continue the CL694 action-association audit, then native policy tests when available.
+
+## Previous checkpoint · December 23 · CL696
 
 [CL696](../../artifacts/cl696_desk_response/README.md) refit a delayed actuator curve on 10 public Reactive 7 traces. It passed the screen on eight R8 activations, predicting 108/117 post-reversal directions, but predicted just 0.083° of a 0.88° wrist difference two reads after the only matching R8 pair split. Keep the timing baseline. Do not rank policies with it. Next compare forecasting with current encoder innovations against frozen and simple controls. The native simulator is still offline. Verify the Node wrappers and resume CL694 work as below.
 
