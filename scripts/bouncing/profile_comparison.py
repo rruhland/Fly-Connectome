@@ -4,6 +4,7 @@ from collections import deque
 import cv2
 import numpy as np
 
+from scripts.continual.bounce_cadence import Boundary
 from scripts.continual.bounce_edge import Edge
 from scripts.continual.bounce_smear import Smear
 
@@ -48,15 +49,18 @@ def compare(window,blade,enabled,released):
     timing = []
     prior = Edge(blade,timing=timing,enabled=enabled)
     candidate = Smear(blade,timing,"check",enabled=enabled)
-    times = {"ready":None,"candidate":None}
+    guarded = Boundary(blade,timing,"guarded")
+    guarded.enabled = enabled
+    detectors = dict(ready=prior,candidate=candidate,boundary=guarded)
+    times = dict.fromkeys(detectors)
     for frame,color,other,clock,center,pair in window:
         timing.append(clock)
-        for k,detector in (("ready",prior),("candidate",candidate)):
+        for k,detector in detectors.items():
             if detector.released:
                 continue
             detector.frame = frame
             detector.color = color
-            if detector is candidate:
+            if detector is not prior:
                 detector.wrist_color = other
             detector.observe(frame[0],*pair,center)
             if detector.released:
@@ -64,8 +68,14 @@ def compare(window,blade,enabled,released):
     # A cropped prefix may omit an earlier hold. Reject mismatched replays.
     if times["ready"]!=(window[-1][0][0] if released else None):
         return None
+    def advance(key):
+        if times["ready"] is None or times[key] is None:
+            return None
+        return round(1000*(times["ready"]-times[key]),2)
+
     return dict(method="smear1",frames=len(window),ready=times["ready"],
                 candidate=times["candidate"],cue=candidate.cue,
-                early_ms=(round(1000*(times["ready"]-times["candidate"]),2)
-                          if all(t is not None for t in times.values()) else None),
+                early_ms=advance("candidate"),
+                boundary=dict(method="guarded1",candidate=times["boundary"],cue=guarded.cue,
+                              early_ms=advance("boundary"),blocked=len(guarded.blocked)),
                 blocked=len(candidate.blocked),profiles=len(candidate.probes))

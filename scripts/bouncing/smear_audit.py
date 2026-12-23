@@ -19,8 +19,9 @@ from .ready_views import LightTrack
 
 RULES = ("dual","fast","single","flank","veto","guard","check","screen")
 LOCAL = ("gap","wide","free","strict")
+BOUNDARY = ("paired","separate","loose","guarded")
 
-def run(seed,case,patches,background,*,local=False,mask=False,static=False):
+def run(seed,case,patches,background,*,local=False,mask=False,static=False,boundary=False):
     rng = np.random.default_rng(seed)
     cam = Exposure(BODIES["bright" if seed%2 else "room"],rng,background=background,face=rim_face)
     if cam.reference is None:
@@ -28,7 +29,10 @@ def run(seed,case,patches,background,*,local=False,mask=False,static=False):
     wrist = LightTrack()
     timing = []
     trials = {"prior":Edge(cam.reference,timing=timing)}
-    if local:
+    if boundary:
+        from scripts.continual.bounce_cadence import Boundary
+        trials.update({k:Boundary(cam.reference,timing,k) for k in BOUNDARY})
+    elif local:
         from scripts.continual.bounce_crescent import Fall
         trials.update({k:Fall(cam.reference,timing,k) for k in LOCAL})
     else:
@@ -68,12 +72,12 @@ def run(seed,case,patches,background,*,local=False,mask=False,static=False):
     return results
 
 
-def score(seed,count,case,patches,bg,*,local=False,mask=False,static=False):
-    rows = [run(i,case,patches,bg,local=local,mask=mask,static=static)
+def score(seed,count,case,patches,bg,*,local=False,mask=False,static=False,boundary=False):
+    rows = [run(i,case,patches,bg,local=local,mask=mask,static=static,boundary=boundary)
             for i in range(seed,seed+count)]
     samples = [r for r in rows if r is not None]
-    cue = "local" if local else "smear"
-    for key in ("prior",*(LOCAL if local else RULES)):
+    cue = "boundary" if boundary else "local" if local else "smear"
+    for key in ("prior",*(BOUNDARY if boundary else LOCAL if local else RULES)):
         found = [r[key] for r in samples if key in r]
         yield dict(case=case,method=key,n=count,acquired=len(samples),started=len(found),
                    added=sum(key in r and "prior" not in r for r in samples),
@@ -89,7 +93,9 @@ def main():
     parser.add_argument("--count",type=int,default=32)
     parser.add_argument("--background",type=Path)
     parser.add_argument("--hands",type=Path)
-    parser.add_argument("--local",action="store_true",help="Compare local color displacement rules")
+    rules = parser.add_mutually_exclusive_group()
+    rules.add_argument("--local",action="store_true",help="Compare local color displacement rules")
+    rules.add_argument("--boundary",action="store_true",help="Compare paired lower boundary motion")
     parser.add_argument("--mask",action="store_true",help="Hide table marks after 45 ms, retain pixels")
     parser.add_argument("--static",action="store_true",help="Move the wrist image only")
     parser.add_argument("--out",type=Path,required=True)
@@ -101,7 +107,8 @@ def main():
         np.load(a.background,allow_pickle=False)[0,:,:,::-1])
     rows = []
     for name in a.cases:
-        for r in score(a.first,a.count,name,patches,bg,local=a.local,mask=a.mask,static=a.static):
+        for r in score(a.first,a.count,name,patches,bg,local=a.local,mask=a.mask,static=a.static,
+                       boundary=a.boundary):
             rows.append(r)
             print(*r.values(),flush=True)
     with a.out.open("w",encoding="utf8",newline="") as f:

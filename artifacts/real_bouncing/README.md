@@ -21,6 +21,13 @@ bounced the physical ball here. Control of a different arm is unverified.
 
 ## Evidence and decisions
 
+[Desk 50](desk50/README.md) separated recorded frame cadence from
+shutter duration, delivery and modeled wrist delay. On the same 128
+draws, shorter exposure and delivery at 20 FPS raised repeat returns
+from 19 to 41. A paired release cue improved repeats on 96 new draws
+but still fired on some carried balls. Ready compares it after hold
+only. Physical camera delay and repeated bouncing remain unverified.
+
 [Desk 49](desk49/README.md) tested changing the starting angle for
 the next lift. On 144 matched rendered drops, the encoder adjustment
 reduced along-arm error from 45 to 42 mm on common third approaches.

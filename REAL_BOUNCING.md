@@ -554,6 +554,15 @@ sideways speed and a hypothetical wrist-roll target relative to home.
 A null value indicates insufficient evidence. This estimate never
 commands the arm or changes the learner.
 
+[Desk 50](artifacts/real_bouncing/desk50/README.md) adds a second
+post-hold comparison under `profile_comparison.boundary`. It looks
+for the lower edge of the ball moving and widening in both cameras,
+and checks whether nearby fingers moved with the ball. Positive
+`early_ms` means this rule saw a cue before Ready. A null `candidate`
+means it found none in the available frames. The `blocked` count
+records apparent hand movements rejected during replay. These are
+diagnostic estimates only. They cannot confirm a release or start motion.
+
 ### Single-drop practice
 
 Use the project root. The four demo commands use simulated cameras and

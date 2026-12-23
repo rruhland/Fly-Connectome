@@ -53,6 +53,8 @@ def test_post_hold_uses_frame_times_and_drops_incomplete_windows():
     result = audit.finish(True)
     assert result["cue"]=="smear" and result["early_ms"]==50.
     assert result["candidate"]==.55 and result["ready"]==.60
+    assert result["boundary"]==dict(method="guarded1",candidate=.55,cue="boundary",
+                                    early_ms=50.,blocked=0)
     audit.append(frame,image,image,[t,t],BLADE[:2],(mark,mark),True)
     audit.append(frame,None,image,[t,t],BLADE[:2],(mark,mark),True)
     assert not audit.recent and not audit.locked
@@ -98,4 +100,6 @@ def test_bounded_shadow_discards_mismatched_replay(released):
         assert result is None
     else:
         assert result["frames"]==18 and result["candidate"] is None
+        assert result["boundary"]["early_ms"] is None
+        assert result["boundary"]["candidate"] is None
     assert not audit.recent and not audit.locked
