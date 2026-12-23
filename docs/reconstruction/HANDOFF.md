@@ -1,6 +1,10 @@
 # M1B research handoff
 
-## Current checkpoint · December 23 · CL705
+## Current checkpoint · December 23 · CL706
+
+[CL706](../../artifacts/cl706_timing_recall/README.md) matched the earlier body memory after six labels on 8/8 A returns. Four active on 10/16 repeats vs reset 8 and pooled 7, but only +1 over reset in all 32 offers. Proportional recovery repeated, +10 four-hit openings vs holding. Within-drop timing vs fixed missed the margin. Independently test the behavioral recall effect and the cost of switching. Regression statistics only persist, no visual or table retention result.
+
+## Previous checkpoint · December 23 · CL705
 
 [CL705](../../artifacts/cl705_recovery/README.md) simple proportional recovery on idle joint requests raised active four-hit openings from 9 to 21 of 32. Querying the table inverse for a stop scored 4. Twenty-two of 24 off-face trials ended near the initial pose. No real reset claim. Keep the proportional reference baseline as a fixed execution rule. Test whether continual timing adaptation survives a silent body change and return. Reduce radial drift and energy decay under mixed-sign releases. Preserve CL703's causal impact path.
 
