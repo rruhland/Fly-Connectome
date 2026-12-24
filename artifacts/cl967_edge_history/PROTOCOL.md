@@ -1,0 +1,5 @@
+# CL967 · Remember support appearance through an uninterrupted stationary lock
+
+A new stationary estimate can replace a good two-edge reference with an unusable one. In a shadow observer alone, retain the last fully valid pair during an uninterrupted sequence of stationary locks if the updated pair is invalid, centers and radii stay within .18 reference radii, and the pair is at most 400 ms old. Require both edges on the actual release frames with all original tests. Never fill in a missing delivery or use stored position as evidence of separation. Keep the original two-camera identity guard and separately report its CL816 continued-fall veto.
+
+Replay the CL965 player up to the original permission or 300 ms from nominal release. Require at least two additional pre-contact grants, no delay on any original grant and all four held controls quiet. Before considering play, require no new grants on 80 CL872 negatives or premature decisions on 32 positives. Report exact twins separately. Stop if false activations grow. This is an offline stress check only. Even passing would leave known false positives and require fresh validation.
