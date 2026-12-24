@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 24 · CL922
+## Current checkpoint · December 24 · CL927
+
+**Eleven cycles of warning for a likely joint movement. No new full-game score.** Keep the [open objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve CL694, Reactive 8, standard players and historical studies. [Real reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical tests require explicit authorization and attendance.
+
+- [CL927](../../artifacts/cl927_early_motion/README.md) predicted 92/93 resolved pan directions using the first inward optical packet. Continued updates cut five-axis error by 5% against frozen and 25% against restart. The target includes actions that failed. Last fresh table median three. Run a matched native experiment before drawing conclusions about improved play. Consider starting preparation gently and correcting at the cue. Measure losses of existing wins, legal exits, command smoothness and whether the later stroke actually uses the extra travel. Check weak pan predictions too. Use new launches for confirmation.
+- [CL923](../../artifacts/cl923_reverse_reach/README.md) lost 19 wins to save two with mixed posture. [CL925](../../artifacts/cl925_early_reach/README.md) found no new early fits beyond the old range, but freeing starting joints opened 28 model fits. [CL926](../../artifacts/cl926_preparation_time/README.md) gave the arm the later flight estimate early. Starting at first inward reading added 12 fits on previously lost shots, waiting for intermediate evidence added three. These are diagnostics with imperfect body models. Do not train from the historical opponent witnesses.
+- [CL924](../../artifacts/cl924_delay_play/README.md) learned joint delays online in simulated bouncing. 23 active strikes vs 16 frozen and 23 with existing single model. Lower jerk per speed, one less triple against existing. No replacement. Table initialization did worse. Real stopping uncertainty remains. No hardware changes. 82 targeted tests passed.
+
+## Previous checkpoint · December 24 · CL922
 
 **At the cue, a learned warning flagged 14 of 24 failures with one false alarm. No new full-game score.** Keep the [open objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve CL694, Reactive 8, standard players and historical studies. [Real reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical tests require explicit authorization and attendance.
 
