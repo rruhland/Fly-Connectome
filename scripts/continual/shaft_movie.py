@@ -23,18 +23,18 @@ def font(size,bold=False):
     return ImageFont.truetype(path+('-Bold' if bold else '')+'.ttf',size)
 
 
-def panel(frames,now,hits,trace,edge):
+def panel(frames,now,hits,trace,end,caption):
     screen=Image.new('RGB',(WIDTH,HEIGHT),BG)
     d=ImageDraw.Draw(screen)
     def label(x,y,s,sz=18,color=INK,bold=False,anchor='lm'):
         d.text((x,y),s,font=font(sz,bold),fill=color,anchor=anchor)
     label(32,37,'SO-101    /    Ball bouncing',26,INK,True)
-    label(32,71,'SIMULATION     •     Rigid paddle     •     Release 75109',16,MUTED)
+    label(32,71,caption,16,MUTED)
     label(731,34,'Active hits',17,MUTED)
     label(731,70,'Speed > 50 mm/s and rise ≥ 45 mm',15,MUTED)
     label(880,31,str(sum(map(active,hits))),32,GREEN,True,'rm')
     label(1245,33,f'{now:+.2f} s' if now<0 else f'{now:.2f} s',24,INK,True,'rm')
-    label(1245,70,'Off edge' if edge else 'Time from drop',16,MUTED,False,'rm')
+    label(1245,70,{'edge':'Off edge','settled':'Settled'}.get(end,'Time from drop'),16,MUTED,False,'rm')
     for k,x,w,title in [(0,32,640,'Side camera'),(1,704,360,'Gripper camera')]:
         if k in frames:
             im=Image.fromarray(frames[k][...,::-1])
@@ -43,7 +43,7 @@ def panel(frames,now,hits,trace,edge):
             screen.paste(im,(x,106))
         label(x,609,title,17,INK,True)
     label(1092,130,'Last full rise',17,MUTED)
-    complete=hits if edge else hits[:-1]
+    complete=hits if end else hits[:-1]
     rise=f"{complete[-1]['rise']*100:.1f} cm" if complete else '—'
     label(1092,166,rise,24,GREEN,True)
     label(1092,210,'Target 16 cm',16,MUTED)
@@ -81,6 +81,11 @@ def render(path=OUT):
     old=study.old
     begin=next(r for r in study.pending() if r['seed']==75109 and r['role']=='center')
     row=study.base.join(begin,old.play.read(study.ROOT/'75109-center.json.gz'))
+    render_record(row,path,'shaft_control',48,'SIMULATION     •     Rigid paddle     •     Release 75109')
+
+
+def render_record(row,path,script,total,caption):
+    old=study.old
     rig,sensor=old.prior.rig_for(row['mode'],row['flex'])
     world=old.play.desk.World(rig,row['seed'],'drop')
     world.flex.omega*=1.27 if row['swap'] else 1.
@@ -94,7 +99,7 @@ def render(path=OUT):
          '-threads','2','-crf','21','-pix_fmt','yuv420p','-movflags','+faststart',str(path)]
     history=[]
     marks=iter(row['detections'])
-    with old.play.engine('shaft_control') as engine,subprocess.Popen(cmd,stdin=subprocess.PIPE) as proc:
+    with old.play.engine(script) as engine,subprocess.Popen(cmd,stdin=subprocess.PIPE) as proc:
         step=old.prior.exchange(engine,row['sign'],row['swap'])
         for t in row['trace']:
             now=t['i']/30
@@ -108,13 +113,13 @@ def render(path=OUT):
             assert all(t[k]==v for k,v in out.items())
             history.append((now,out['measured']))
             if len(frames)==2:
-                im=panel(frames,now,world.hits,history,world.end=='edge')
+                im=panel(frames,now,world.hits,history,world.end,caption)
                 proc.stdin.write(im.tobytes())
             world.advance(t['i'],steps)
             if out['stopped']:
                 break
         assert next(marks,None) is None and world.hits==row['contacts'] and world.end==row['end']
-        assert sum(map(active,world.hits))==48
+        assert sum(map(active,world.hits))==total
         proc.stdin.close()
         assert proc.wait()==0
     print(path)
