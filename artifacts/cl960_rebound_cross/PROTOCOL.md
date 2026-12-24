@@ -1,0 +1,5 @@
+# CL960 · Matched rebound at fixed camera, arm, blade and release
+
+Change only ball restitution between .74 and .83 for each of the 16 CL957 releases. Keep the same four held controls, release check, simulated optics, calibration, motor, settling, grip, blade, perturbation, start and eight-second horizon. Use the online CL956 steering learner from zero on each start with the corrected CL952 body fit. The CL957 reset recordings supply one half. No labels to the learner. Check prefixes through the passive collision and no early or held motion.
+
+Compare active strike totals and their paired differences, median longest runs, through-fourth, early contact speed, rise, time to next contact, edge and settle failures and censoring. Attribute a gap to ball properties on these starts only if active gain survives removing any one room and if both blade groups favor the higher restitution. Inspect the first contact where the low ball no longer qualifies relative to the other setting. Distinguish missed activation, exit over edge, low lift, downward motion and missing optical information.
