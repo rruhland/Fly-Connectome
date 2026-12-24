@@ -1,0 +1,1341 @@
+{
+  "source": "aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91:artifacts/real_bouncing/desk65/readings.csv",
+  "gainFile": "artifacts/cl696_desk_response/results.json",
+  "csv_sha256": "51d398bea6233bae466690045d460c6696e69ab07e6838a22b85e893bf622720",
+  "gain_sha256": "24d8431939328ddbec2afea8e8a56fe27a6f21c9f71decd7338c6752e77fbc51",
+  "step": 0.087890625,
+  "names": [
+    "observed",
+    "quiet",
+    "single+",
+    "single-",
+    "repeat+",
+    "repeat-"
+  ],
+  "splits": {
+    "all": {
+      "n": 504,
+      "observed": {
+        "path": 763,
+        "absoluteError": 0,
+        "material": 156,
+        "misses": 0,
+        "opposite": 0,
+        "falseAlarms": 0,
+        "reversalsInHold": 1
+      },
+      "quiet": {
+        "path": 803,
+        "absoluteError": 558,
+        "material": 200,
+        "misses": 23,
+        "opposite": 1,
+        "falseAlarms": 67,
+        "reversalsInHold": 0
+      },
+      "single+": {
+        "path": 855,
+        "absoluteError": 600,
+        "material": 224,
+        "misses": 21,
+        "opposite": 3,
+        "falseAlarms": 89,
+        "reversalsInHold": 0
+      },
+      "single-": {
+        "path": 821,
+        "absoluteError": 596,
+        "material": 201,
+        "misses": 32,
+        "opposite": 0,
+        "falseAlarms": 77,
+        "reversalsInHold": 0
+      },
+      "repeat+": {
+        "path": 878,
+        "absoluteError": 613,
+        "material": 234,
+        "misses": 18,
+        "opposite": 3,
+        "falseAlarms": 96,
+        "reversalsInHold": 1
+      },
+      "repeat-": {
+        "path": 837,
+        "absoluteError": 608,
+        "material": 205,
+        "misses": 31,
+        "opposite": 0,
+        "falseAlarms": 80,
+        "reversalsInHold": 1
+      }
+    },
+    "changed": {
+      "n": 324,
+      "observed": {
+        "path": 614,
+        "absoluteError": 0,
+        "material": 128,
+        "misses": 0,
+        "opposite": 0,
+        "falseAlarms": 0,
+        "reversalsInHold": 0
+      },
+      "quiet": {
+        "path": 647,
+        "absoluteError": 427,
+        "material": 165,
+        "misses": 18,
+        "opposite": 0,
+        "falseAlarms": 55,
+        "reversalsInHold": 0
+      },
+      "single+": {
+        "path": 680,
+        "absoluteError": 450,
+        "material": 182,
+        "misses": 15,
+        "opposite": 1,
+        "falseAlarms": 69,
+        "reversalsInHold": 0
+      },
+      "single-": {
+        "path": 647,
+        "absoluteError": 451,
+        "material": 168,
+        "misses": 23,
+        "opposite": 0,
+        "falseAlarms": 63,
+        "reversalsInHold": 0
+      },
+      "repeat+": {
+        "path": 674,
+        "absoluteError": 446,
+        "material": 181,
+        "misses": 13,
+        "opposite": 1,
+        "falseAlarms": 66,
+        "reversalsInHold": 0
+      },
+      "repeat-": {
+        "path": 656,
+        "absoluteError": 456,
+        "material": 170,
+        "misses": 22,
+        "opposite": 0,
+        "falseAlarms": 64,
+        "reversalsInHold": 0
+      }
+    },
+    "held": {
+      "n": 180,
+      "observed": {
+        "path": 149,
+        "absoluteError": 0,
+        "material": 28,
+        "misses": 0,
+        "opposite": 0,
+        "falseAlarms": 0,
+        "reversalsInHold": 1
+      },
+      "quiet": {
+        "path": 156,
+        "absoluteError": 131,
+        "material": 35,
+        "misses": 5,
+        "opposite": 1,
+        "falseAlarms": 12,
+        "reversalsInHold": 0
+      },
+      "single+": {
+        "path": 175,
+        "absoluteError": 150,
+        "material": 42,
+        "misses": 6,
+        "opposite": 2,
+        "falseAlarms": 20,
+        "reversalsInHold": 0
+      },
+      "single-": {
+        "path": 174,
+        "absoluteError": 145,
+        "material": 33,
+        "misses": 9,
+        "opposite": 0,
+        "falseAlarms": 14,
+        "reversalsInHold": 0
+      },
+      "repeat+": {
+        "path": 204,
+        "absoluteError": 167,
+        "material": 53,
+        "misses": 5,
+        "opposite": 2,
+        "falseAlarms": 30,
+        "reversalsInHold": 1
+      },
+      "repeat-": {
+        "path": 181,
+        "absoluteError": 152,
+        "material": 35,
+        "misses": 9,
+        "opposite": 0,
+        "falseAlarms": 16,
+        "reversalsInHold": 1
+      }
+    },
+    "early": {
+      "n": 105,
+      "observed": {
+        "path": 130,
+        "absoluteError": 0,
+        "material": 28,
+        "misses": 0,
+        "opposite": 0,
+        "falseAlarms": 0,
+        "reversalsInHold": 1
+      },
+      "quiet": {
+        "path": 146,
+        "absoluteError": 108,
+        "material": 35,
+        "misses": 5,
+        "opposite": 1,
+        "falseAlarms": 12,
+        "reversalsInHold": 0
+      },
+      "single+": {
+        "path": 159,
+        "absoluteError": 123,
+        "material": 42,
+        "misses": 6,
+        "opposite": 2,
+        "falseAlarms": 20,
+        "reversalsInHold": 0
+      },
+      "single-": {
+        "path": 153,
+        "absoluteError": 111,
+        "material": 31,
+        "misses": 9,
+        "opposite": 0,
+        "falseAlarms": 12,
+        "reversalsInHold": 0
+      },
+      "repeat+": {
+        "path": 176,
+        "absoluteError": 136,
+        "material": 48,
+        "misses": 5,
+        "opposite": 2,
+        "falseAlarms": 25,
+        "reversalsInHold": 0
+      },
+      "repeat-": {
+        "path": 151,
+        "absoluteError": 109,
+        "material": 30,
+        "misses": 9,
+        "opposite": 0,
+        "falseAlarms": 11,
+        "reversalsInHold": 0
+      }
+    },
+    "late": {
+      "n": 75,
+      "observed": {
+        "path": 19,
+        "absoluteError": 0,
+        "material": 0,
+        "misses": 0,
+        "opposite": 0,
+        "falseAlarms": 0,
+        "reversalsInHold": 0
+      },
+      "quiet": {
+        "path": 10,
+        "absoluteError": 23,
+        "material": 0,
+        "misses": 0,
+        "opposite": 0,
+        "falseAlarms": 0,
+        "reversalsInHold": 0
+      },
+      "single+": {
+        "path": 16,
+        "absoluteError": 27,
+        "material": 0,
+        "misses": 0,
+        "opposite": 0,
+        "falseAlarms": 0,
+        "reversalsInHold": 0
+      },
+      "single-": {
+        "path": 21,
+        "absoluteError": 34,
+        "material": 2,
+        "misses": 0,
+        "opposite": 0,
+        "falseAlarms": 2,
+        "reversalsInHold": 0
+      },
+      "repeat+": {
+        "path": 28,
+        "absoluteError": 31,
+        "material": 5,
+        "misses": 0,
+        "opposite": 0,
+        "falseAlarms": 5,
+        "reversalsInHold": 1
+      },
+      "repeat-": {
+        "path": 30,
+        "absoluteError": 43,
+        "material": 5,
+        "misses": 0,
+        "opposite": 0,
+        "falseAlarms": 5,
+        "reversalsInHold": 1
+      }
+    },
+    "noWrite": {
+      "n": 78,
+      "observed": {
+        "path": 100,
+        "absoluteError": 0,
+        "material": 19,
+        "misses": 0,
+        "opposite": 0,
+        "falseAlarms": 0,
+        "reversalsInHold": 0
+      },
+      "quiet": {
+        "path": 99,
+        "absoluteError": 67,
+        "material": 26,
+        "misses": 1,
+        "opposite": 1,
+        "falseAlarms": 8,
+        "reversalsInHold": 0
+      },
+      "single+": {
+        "path": 97,
+        "absoluteError": 81,
+        "material": 27,
+        "misses": 3,
+        "opposite": 1,
+        "falseAlarms": 11,
+        "reversalsInHold": 0
+      },
+      "single-": {
+        "path": 104,
+        "absoluteError": 66,
+        "material": 22,
+        "misses": 3,
+        "opposite": 0,
+        "falseAlarms": 6,
+        "reversalsInHold": 0
+      },
+      "repeat+": {
+        "path": 109,
+        "absoluteError": 95,
+        "material": 32,
+        "misses": 5,
+        "opposite": 1,
+        "falseAlarms": 18,
+        "reversalsInHold": 1
+      },
+      "repeat-": {
+        "path": 112,
+        "absoluteError": 66,
+        "material": 24,
+        "misses": 3,
+        "opposite": 0,
+        "falseAlarms": 8,
+        "reversalsInHold": 1
+      }
+    },
+    "tail": {
+      "n": 69,
+      "observed": {
+        "path": 43,
+        "absoluteError": 0,
+        "material": 10,
+        "misses": 0,
+        "opposite": 0,
+        "falseAlarms": 0,
+        "reversalsInHold": 0
+      },
+      "quiet": {
+        "path": 54,
+        "absoluteError": 45,
+        "material": 14,
+        "misses": 2,
+        "opposite": 0,
+        "falseAlarms": 6,
+        "reversalsInHold": 0
+      },
+      "single+": {
+        "path": 54,
+        "absoluteError": 45,
+        "material": 14,
+        "misses": 2,
+        "opposite": 0,
+        "falseAlarms": 6,
+        "reversalsInHold": 0
+      },
+      "single-": {
+        "path": 54,
+        "absoluteError": 45,
+        "material": 14,
+        "misses": 2,
+        "opposite": 0,
+        "falseAlarms": 6,
+        "reversalsInHold": 0
+      },
+      "repeat+": {
+        "path": 73,
+        "absoluteError": 62,
+        "material": 22,
+        "misses": 3,
+        "opposite": 0,
+        "falseAlarms": 15,
+        "reversalsInHold": 1
+      },
+      "repeat-": {
+        "path": 65,
+        "absoluteError": 50,
+        "material": 16,
+        "misses": 2,
+        "opposite": 0,
+        "falseAlarms": 8,
+        "reversalsInHold": 1
+      }
+    }
+  },
+  "attempts": [
+    {
+      "id": 51,
+      "nReads": 29,
+      "lastWrite": 799.93,
+      "held": 39,
+      "heldPath": {
+        "observed": 33,
+        "quiet": 30,
+        "single+": 40,
+        "single-": 36,
+        "repeat+": 49,
+        "repeat-": 35
+      },
+      "tail": 12,
+      "tailPath": {
+        "observed": 3,
+        "quiet": 4,
+        "single+": 4,
+        "single-": 4,
+        "repeat+": 11,
+        "repeat-": 7
+      },
+      "windows": {
+        "n": 81,
+        "material": 39,
+        "exactNet": 21,
+        "materialExactNet": 7,
+        "differentNet": 60,
+        "small": 14,
+        "same": 1,
+        "later": 2,
+        "earlier": 3,
+        "other": 1
+      }
+    },
+    {
+      "id": 52,
+      "nReads": 24,
+      "lastWrite": 633.35,
+      "held": 42,
+      "heldPath": {
+        "observed": 12,
+        "quiet": 6,
+        "single+": 12,
+        "single-": 13,
+        "repeat+": 12,
+        "repeat-": 13
+      },
+      "tail": 12,
+      "tailPath": {
+        "observed": 0,
+        "quiet": 0,
+        "single+": 0,
+        "single-": 0,
+        "repeat+": 0,
+        "repeat-": 0
+      },
+      "windows": {
+        "n": 66,
+        "material": 18,
+        "exactNet": 26,
+        "materialExactNet": 2,
+        "differentNet": 40,
+        "small": 24,
+        "same": 1,
+        "later": 0,
+        "earlier": 1,
+        "other": 0
+      }
+    },
+    {
+      "id": 53,
+      "nReads": 30,
+      "lastWrite": 833,
+      "held": 27,
+      "heldPath": {
+        "observed": 21,
+        "quiet": 33,
+        "single+": 28,
+        "single-": 36,
+        "repeat+": 29,
+        "repeat-": 40
+      },
+      "tail": 12,
+      "tailPath": {
+        "observed": 11,
+        "quiet": 19,
+        "single+": 19,
+        "single-": 19,
+        "repeat+": 20,
+        "repeat-": 23
+      },
+      "windows": {
+        "n": 84,
+        "material": 37,
+        "exactNet": 19,
+        "materialExactNet": 7,
+        "differentNet": 65,
+        "small": 12,
+        "same": 2,
+        "later": 2,
+        "earlier": 2,
+        "other": 1
+      }
+    },
+    {
+      "id": 54,
+      "nReads": 27,
+      "lastWrite": 733.27,
+      "held": 27,
+      "heldPath": {
+        "observed": 15,
+        "quiet": 17,
+        "single+": 17,
+        "single-": 18,
+        "repeat+": 29,
+        "repeat-": 23
+      },
+      "tail": 12,
+      "tailPath": {
+        "observed": 2,
+        "quiet": 1,
+        "single+": 1,
+        "single-": 1,
+        "repeat+": 4,
+        "repeat-": 5
+      },
+      "windows": {
+        "n": 75,
+        "material": 31,
+        "exactNet": 17,
+        "materialExactNet": 5,
+        "differentNet": 58,
+        "small": 12,
+        "same": 2,
+        "later": 1,
+        "earlier": 2,
+        "other": 0
+      }
+    },
+    {
+      "id": 55,
+      "nReads": 18,
+      "lastWrite": 566.59,
+      "held": 6,
+      "heldPath": {
+        "observed": 17,
+        "quiet": 15,
+        "single+": 16,
+        "single-": 17,
+        "repeat+": 16,
+        "repeat-": 17
+      },
+      "tail": 0,
+      "tailPath": {
+        "observed": 0,
+        "quiet": 0,
+        "single+": 0,
+        "single-": 0,
+        "repeat+": 0,
+        "repeat-": 0
+      },
+      "windows": {
+        "n": 48,
+        "material": 26,
+        "exactNet": 1,
+        "materialExactNet": 1,
+        "differentNet": 47,
+        "small": 0,
+        "same": 1,
+        "later": 0,
+        "earlier": 0,
+        "other": 0
+      }
+    },
+    {
+      "id": 57,
+      "nReads": 24,
+      "lastWrite": 631.96,
+      "held": 12,
+      "heldPath": {
+        "observed": 23,
+        "quiet": 21,
+        "single+": 17,
+        "single-": 24,
+        "repeat+": 25,
+        "repeat-": 20
+      },
+      "tail": 12,
+      "tailPath": {
+        "observed": 13,
+        "quiet": 14,
+        "single+": 14,
+        "single-": 14,
+        "repeat+": 23,
+        "repeat-": 11
+      },
+      "windows": {
+        "n": 66,
+        "material": 40,
+        "exactNet": 5,
+        "materialExactNet": 3,
+        "differentNet": 61,
+        "small": 2,
+        "same": 0,
+        "later": 1,
+        "earlier": 2,
+        "other": 0
+      }
+    },
+    {
+      "id": 58,
+      "nReads": 23,
+      "lastWrite": 632.75,
+      "held": 27,
+      "heldPath": {
+        "observed": 28,
+        "quiet": 34,
+        "single+": 45,
+        "single-": 30,
+        "repeat+": 44,
+        "repeat-": 33
+      },
+      "tail": 9,
+      "tailPath": {
+        "observed": 14,
+        "quiet": 16,
+        "single+": 16,
+        "single-": 16,
+        "repeat+": 15,
+        "repeat-": 19
+      },
+      "windows": {
+        "n": 63,
+        "material": 22,
+        "exactNet": 25,
+        "materialExactNet": 9,
+        "differentNet": 38,
+        "small": 16,
+        "same": 2,
+        "later": 3,
+        "earlier": 4,
+        "other": 0
+      }
+    }
+  ],
+  "triggers": [
+    {
+      "id": 51,
+      "event": 1,
+      "read_ms": 166.86,
+      "direction": -1,
+      "gap": -17,
+      "incoming": -4,
+      "alreadyMoving": true
+    },
+    {
+      "id": 51,
+      "event": 2,
+      "read_ms": 700.2,
+      "direction": 1,
+      "gap": 7,
+      "incoming": 2,
+      "alreadyMoving": true
+    },
+    {
+      "id": 52,
+      "event": 1,
+      "read_ms": 166.64,
+      "direction": -1,
+      "gap": -19,
+      "incoming": -2,
+      "alreadyMoving": true
+    },
+    {
+      "id": 53,
+      "event": 1,
+      "read_ms": 133.52,
+      "direction": -1,
+      "gap": -19,
+      "incoming": 0,
+      "alreadyMoving": false
+    },
+    {
+      "id": 53,
+      "event": 2,
+      "read_ms": 866.85,
+      "direction": 1,
+      "gap": 4,
+      "incoming": 0,
+      "alreadyMoving": false
+    },
+    {
+      "id": 54,
+      "event": 1,
+      "read_ms": 66.61,
+      "direction": -1,
+      "gap": -9,
+      "incoming": 0,
+      "alreadyMoving": false
+    },
+    {
+      "id": 54,
+      "event": 2,
+      "read_ms": 500.45,
+      "direction": -1,
+      "gap": -12,
+      "incoming": 0,
+      "alreadyMoving": false
+    },
+    {
+      "id": 55,
+      "event": 1,
+      "read_ms": 133.47,
+      "direction": -1,
+      "gap": -19,
+      "incoming": 1,
+      "alreadyMoving": false
+    },
+    {
+      "id": 57,
+      "event": 1,
+      "read_ms": 99.72,
+      "direction": -1,
+      "gap": -15,
+      "incoming": 1,
+      "alreadyMoving": false
+    },
+    {
+      "id": 57,
+      "event": 2,
+      "read_ms": 598.56,
+      "direction": 1,
+      "gap": 2,
+      "incoming": 6,
+      "alreadyMoving": true
+    },
+    {
+      "id": 58,
+      "event": 1,
+      "read_ms": 66.09,
+      "direction": -1,
+      "gap": -9,
+      "incoming": 0,
+      "alreadyMoving": false
+    },
+    {
+      "id": 58,
+      "event": 2,
+      "read_ms": 666.21,
+      "direction": 1,
+      "gap": 5,
+      "incoming": 2,
+      "alreadyMoving": true
+    }
+  ],
+  "turns": [
+    {
+      "id": 51,
+      "axis": "shoulder",
+      "t": 266.69,
+      "end": 300.1,
+      "age": 66.58,
+      "reversed": [
+        "observed"
+      ],
+      "previous": [-4,-2,-3,-1,-3,-1],
+      "current": [2,-1,-3,0,-3,0]
+    },
+    {
+      "id": 51,
+      "axis": "shoulder",
+      "t": 900.46,
+      "end": 933.72,
+      "age": 167.27,
+      "reversed": [
+        "repeat+"
+      ],
+      "previous": [0,1,1,1,0,2],
+      "current": [0,0,0,0,-2,1]
+    },
+    {
+      "id": 53,
+      "axis": "elbow",
+      "t": 933.5,
+      "end": 966.25,
+      "age": 100.5,
+      "reversed": [
+        "repeat-"
+      ],
+      "previous": [-1,0,0,0,-1,1],
+      "current": [1,1,1,1,2,-2]
+    }
+  ],
+  "pairsByModel": {
+    "all": {
+      "quiet": {
+        "n": 483,
+        "material": 213,
+        "exactNet": 114,
+        "materialExactNet": 34,
+        "differentNet": 369,
+        "small": 80,
+        "same": 9,
+        "later": 9,
+        "earlier": 14,
+        "other": 2
+      },
+      "single+": {
+        "n": 483,
+        "material": 213,
+        "exactNet": 98,
+        "materialExactNet": 31,
+        "differentNet": 385,
+        "small": 67,
+        "same": 5,
+        "later": 8,
+        "earlier": 16,
+        "other": 2
+      },
+      "single-": {
+        "n": 483,
+        "material": 213,
+        "exactNet": 107,
+        "materialExactNet": 38,
+        "differentNet": 376,
+        "small": 69,
+        "same": 8,
+        "later": 11,
+        "earlier": 16,
+        "other": 3
+      },
+      "repeat+": {
+        "n": 483,
+        "material": 213,
+        "exactNet": 91,
+        "materialExactNet": 29,
+        "differentNet": 392,
+        "small": 62,
+        "same": 6,
+        "later": 7,
+        "earlier": 14,
+        "other": 2
+      },
+      "repeat-": {
+        "n": 483,
+        "material": 213,
+        "exactNet": 100,
+        "materialExactNet": 32,
+        "differentNet": 383,
+        "small": 68,
+        "same": 8,
+        "later": 11,
+        "earlier": 11,
+        "other": 2
+      }
+    },
+    "secondHeld": {
+      "quiet": {
+        "n": 180,
+        "material": 47,
+        "exactNet": 67,
+        "materialExactNet": 12,
+        "differentNet": 113,
+        "small": 55,
+        "same": 3,
+        "later": 3,
+        "earlier": 5,
+        "other": 1
+      },
+      "single+": {
+        "n": 180,
+        "material": 47,
+        "exactNet": 57,
+        "materialExactNet": 10,
+        "differentNet": 123,
+        "small": 47,
+        "same": 2,
+        "later": 2,
+        "earlier": 5,
+        "other": 1
+      },
+      "single-": {
+        "n": 180,
+        "material": 47,
+        "exactNet": 58,
+        "materialExactNet": 13,
+        "differentNet": 122,
+        "small": 45,
+        "same": 3,
+        "later": 2,
+        "earlier": 7,
+        "other": 1
+      },
+      "repeat+": {
+        "n": 180,
+        "material": 47,
+        "exactNet": 49,
+        "materialExactNet": 7,
+        "differentNet": 131,
+        "small": 42,
+        "same": 2,
+        "later": 1,
+        "earlier": 3,
+        "other": 1
+      },
+      "repeat-": {
+        "n": 180,
+        "material": 47,
+        "exactNet": 51,
+        "materialExactNet": 7,
+        "differentNet": 129,
+        "small": 44,
+        "same": 3,
+        "later": 1,
+        "earlier": 3,
+        "other": 0
+      }
+    },
+    "bothHeld": {
+      "quiet": {
+        "n": 120,
+        "material": 14,
+        "exactNet": 53,
+        "materialExactNet": 5,
+        "differentNet": 67,
+        "small": 48,
+        "same": 1,
+        "later": 1,
+        "earlier": 3,
+        "other": 0
+      },
+      "single+": {
+        "n": 120,
+        "material": 14,
+        "exactNet": 45,
+        "materialExactNet": 4,
+        "differentNet": 75,
+        "small": 41,
+        "same": 0,
+        "later": 1,
+        "earlier": 3,
+        "other": 0
+      },
+      "single-": {
+        "n": 120,
+        "material": 14,
+        "exactNet": 44,
+        "materialExactNet": 4,
+        "differentNet": 76,
+        "small": 40,
+        "same": 0,
+        "later": 1,
+        "earlier": 3,
+        "other": 0
+      },
+      "repeat+": {
+        "n": 120,
+        "material": 14,
+        "exactNet": 41,
+        "materialExactNet": 4,
+        "differentNet": 79,
+        "small": 37,
+        "same": 0,
+        "later": 1,
+        "earlier": 2,
+        "other": 1
+      },
+      "repeat-": {
+        "n": 120,
+        "material": 14,
+        "exactNet": 42,
+        "materialExactNet": 2,
+        "differentNet": 78,
+        "small": 40,
+        "same": 0,
+        "later": 1,
+        "earlier": 1,
+        "other": 0
+      }
+    }
+  },
+  "quietMaterialExactNet": [
+    {
+      "id": 51,
+      "axis": "wrist",
+      "times": [200.11,233.43,266.69],
+      "held": [false,true],
+      "wrote": [1,1],
+      "observed": [-3,-1],
+      "quiet": [-3,-1],
+      "timing": "same"
+    },
+    {
+      "id": 51,
+      "axis": "elbow",
+      "times": [500.42,533.7,566.94],
+      "held": [false,false],
+      "wrote": [1,1],
+      "observed": [0,9],
+      "quiet": [4,5],
+      "timing": "later"
+    },
+    {
+      "id": 51,
+      "axis": "wrist",
+      "times": [533.7,566.94,599.94],
+      "held": [false,false],
+      "wrote": [1,1],
+      "observed": [2,5],
+      "quiet": [3,4],
+      "timing": "later"
+    },
+    {
+      "id": 51,
+      "axis": "elbow",
+      "times": [566.94,599.94,632.98],
+      "held": [false,false],
+      "wrote": [1,1],
+      "observed": [7,3],
+      "quiet": [5,5],
+      "timing": "earlier"
+    },
+    {
+      "id": 51,
+      "axis": "shoulder",
+      "times": [599.94,632.98,667.05],
+      "held": [false,false],
+      "wrote": [1,1],
+      "observed": [5,1],
+      "quiet": [3,3],
+      "timing": "earlier"
+    },
+    {
+      "id": 51,
+      "axis": "wrist",
+      "times": [632.98,667.05,700.2],
+      "held": [false,false],
+      "wrote": [1,1],
+      "observed": [5,2],
+      "quiet": [4,3],
+      "timing": "earlier"
+    },
+    {
+      "id": 51,
+      "axis": "elbow",
+      "times": [733.19,766.93,799.93],
+      "held": [false,true],
+      "wrote": [1,1],
+      "observed": [-1,3],
+      "quiet": [1,1],
+      "timing": "other"
+    },
+    {
+      "id": 52,
+      "axis": "elbow",
+      "times": [100.12,133.12,166.64],
+      "held": [false,false],
+      "wrote": [1,1],
+      "observed": [-5,-5],
+      "quiet": [-5,-5],
+      "timing": "same"
+    },
+    {
+      "id": 52,
+      "axis": "elbow",
+      "times": [166.64,199.8,233.15],
+      "held": [false,false],
+      "wrote": [1,1],
+      "observed": [-5,-1],
+      "quiet": [-4,-2],
+      "timing": "earlier"
+    },
+    {
+      "id": 53,
+      "axis": "elbow",
+      "times": [133.52,166.87,200.14],
+      "held": [true,false],
+      "wrote": [0,1],
+      "observed": [-5,-3],
+      "quiet": [-5,-3],
+      "timing": "same"
+    },
+    {
+      "id": 53,
+      "axis": "elbow",
+      "times": [166.87,200.14,232.8],
+      "held": [false,false],
+      "wrote": [1,1],
+      "observed": [-3,-2],
+      "quiet": [-3,-2],
+      "timing": "same"
+    },
+    {
+      "id": 53,
+      "axis": "wrist",
+      "times": [699.61,732.46,766.98],
+      "held": [false,false],
+      "wrote": [1,1],
+      "observed": [2,6],
+      "quiet": [3,5],
+      "timing": "later"
+    },
+    {
+      "id": 53,
+      "axis": "shoulder",
+      "times": [732.46,766.98,799.87],
+      "held": [false,false],
+      "wrote": [1,1],
+      "observed": [-2,6],
+      "quiet": [1,3],
+      "timing": "other"
+    },
+    {
+      "id": 53,
+      "axis": "elbow",
+      "times": [799.87,833,866.85],
+      "held": [false,false],
+      "wrote": [1,1],
+      "observed": [4,1],
+      "quiet": [3,2],
+      "timing": "earlier"
+    },
+    {
+      "id": 53,
+      "axis": "shoulder",
+      "times": [833,866.85,899.86],
+      "held": [false,true],
+      "wrote": [1,0],
+      "observed": [0,4],
+      "quiet": [2,2],
+      "timing": "later"
+    },
+    {
+      "id": 53,
+      "axis": "shoulder",
+      "times": [866.85,899.86,933.5],
+      "held": [true,true],
+      "wrote": [0,0],
+      "observed": [4,0],
+      "quiet": [2,2],
+      "timing": "earlier"
+    },
+    {
+      "id": 54,
+      "axis": "shoulder",
+      "times": [100.35,133.16,166.64],
+      "held": [true,false],
+      "wrote": [1,1],
+      "observed": [0,-2],
+      "quiet": [0,-2],
+      "timing": "same"
+    },
+    {
+      "id": 54,
+      "axis": "shoulder",
+      "times": [199.67,233.01,266.52],
+      "held": [false,false],
+      "wrote": [1,1],
+      "observed": [-2,0],
+      "quiet": [-2,0],
+      "timing": "same"
+    },
+    {
+      "id": 54,
+      "axis": "elbow",
+      "times": [199.67,233.01,266.52],
+      "held": [false,false],
+      "wrote": [1,1],
+      "observed": [-2,-3],
+      "quiet": [-3,-2],
+      "timing": "later"
+    },
+    {
+      "id": 54,
+      "axis": "wrist",
+      "times": [566.74,600.32,633.12],
+      "held": [false,true],
+      "wrote": [1,1],
+      "observed": [-5,-2],
+      "quiet": [-4,-3],
+      "timing": "earlier"
+    },
+    {
+      "id": 54,
+      "axis": "shoulder",
+      "times": [633.12,666.59,699.76],
+      "held": [true,true],
+      "wrote": [1,1],
+      "observed": [-2,0],
+      "quiet": [-1,-1],
+      "timing": "earlier"
+    },
+    {
+      "id": 55,
+      "axis": "wrist",
+      "times": [166.88,200.13,232.62],
+      "held": [true,false],
+      "wrote": [0,1],
+      "observed": [-4,-2],
+      "quiet": [-4,-2],
+      "timing": "same"
+    },
+    {
+      "id": 57,
+      "axis": "wrist",
+      "times": [133.23,166.33,199.09],
+      "held": [false,false],
+      "wrote": [1,1],
+      "observed": [-5,-2],
+      "quiet": [-4,-3],
+      "timing": "earlier"
+    },
+    {
+      "id": 57,
+      "axis": "shoulder",
+      "times": [598.56,631.96,666.09],
+      "held": [false,false],
+      "wrote": [1,1],
+      "observed": [1,2],
+      "quiet": [2,1],
+      "timing": "later"
+    },
+    {
+      "id": 57,
+      "axis": "elbow",
+      "times": [598.56,631.96,666.09],
+      "held": [false,false],
+      "wrote": [1,1],
+      "observed": [6,2],
+      "quiet": [5,3],
+      "timing": "earlier"
+    },
+    {
+      "id": 58,
+      "axis": "shoulder",
+      "times": [99.57,133.26,165.97],
+      "held": [true,true],
+      "wrote": [1,0],
+      "observed": [0,-2],
+      "quiet": [0,-2],
+      "timing": "same"
+    },
+    {
+      "id": 58,
+      "axis": "elbow",
+      "times": [233.18,265.94,299.68],
+      "held": [false,true],
+      "wrote": [1,1],
+      "observed": [0,3],
+      "quiet": [1,2],
+      "timing": "later"
+    },
+    {
+      "id": 58,
+      "axis": "elbow",
+      "times": [265.94,299.68,333.11],
+      "held": [true,false],
+      "wrote": [1,1],
+      "observed": [3,0],
+      "quiet": [2,1],
+      "timing": "earlier"
+    },
+    {
+      "id": 58,
+      "axis": "elbow",
+      "times": [399.44,433.11,466.6],
+      "held": [true,true],
+      "wrote": [0,0],
+      "observed": [-5,0],
+      "quiet": [-3,-2],
+      "timing": "earlier"
+    },
+    {
+      "id": 58,
+      "axis": "wrist",
+      "times": [399.44,433.11,466.6],
+      "held": [true,true],
+      "wrote": [0,0],
+      "observed": [0,-2],
+      "quiet": [-1,-1],
+      "timing": "later"
+    },
+    {
+      "id": 58,
+      "axis": "wrist",
+      "times": [433.11,466.6,499.35],
+      "held": [true,false],
+      "wrote": [0,1],
+      "observed": [-2,0],
+      "quiet": [-1,-1],
+      "timing": "earlier"
+    },
+    {
+      "id": 58,
+      "axis": "shoulder",
+      "times": [599.44,632.75,666.21],
+      "held": [false,false],
+      "wrote": [1,1],
+      "observed": [0,2],
+      "quiet": [1,1],
+      "timing": "later"
+    },
+    {
+      "id": 58,
+      "axis": "shoulder",
+      "times": [632.75,666.21,699.46],
+      "held": [false,true],
+      "wrote": [1,0],
+      "observed": [2,2],
+      "quiet": [1,3],
+      "timing": "earlier"
+    },
+    {
+      "id": 58,
+      "axis": "wrist",
+      "times": [632.75,666.21,699.46],
+      "held": [false,true],
+      "wrote": [1,0],
+      "observed": [3,3],
+      "quiet": [3,3],
+      "timing": "same"
+    }
+  ]
+}
