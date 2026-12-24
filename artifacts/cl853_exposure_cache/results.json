@@ -1,0 +1,180 @@
+{
+  "seed": 84502,
+  "measurements": {
+    "fresh": {
+      "records": [
+        {
+          "role": "carry",
+          "python_cpu": 2.333667797,
+          "wall": 3.140215329000057,
+          "sha256": "b07c22e7407acdb8335ba2f15ad1a72912b56f9feefa1724f56e4e5509df81a3",
+          "frames": 50,
+          "hits": 0
+        },
+        {
+          "role": "frozen",
+          "python_cpu": 2.8017059169999996,
+          "wall": 2.9005786320012703,
+          "sha256": "3431643a464b9a4cc6b828dc08a0ec07fee3827a69237b0483beab261fde57f7",
+          "frames": 50,
+          "hits": 0
+        },
+        {
+          "role": "rotate",
+          "python_cpu": 2.5463693430000003,
+          "wall": 2.7589882079992094,
+          "sha256": "5ac9300053d580ba15716a45f17eed49ae89ab0f3f6b3901b7ed4bcbd9f95f74",
+          "frames": 52,
+          "hits": 0
+        },
+        {
+          "role": "fixed",
+          "python_cpu": 2.359527637000001,
+          "wall": 2.5092819040000904,
+          "sha256": "ac1023886a9dff64d0248e432b515f499b8c196ccc88546403425f5f20f19141",
+          "frames": 54,
+          "hits": 0
+        },
+        {
+          "role": "confidence",
+          "python_cpu": 2.565469428,
+          "wall": 2.7322030480027024,
+          "sha256": "2ef9d4c3861dc12d840095f791b159d0e63d9dd48ff03ccae1e5a4f0c25d784a",
+          "frames": 54,
+          "hits": 0
+        },
+        {
+          "role": "body",
+          "python_cpu": 2.4333262629999997,
+          "wall": 2.5376761379993695,
+          "sha256": "8035f537382f033ad13520eafe98aebeda619905dd21faa246b5bd435590e251",
+          "frames": 52,
+          "hits": 0
+        },
+        {
+          "role": "constant",
+          "python_cpu": 2.7398175060000014,
+          "wall": 2.8288095360003354,
+          "sha256": "32defd58f252db03d971ee24bef6d3f47ee2423935eb411f1665d4c50ba1fcb3",
+          "frames": 66,
+          "hits": 0
+        },
+        {
+          "role": "local",
+          "python_cpu": 2.0151796510000004,
+          "wall": 2.1387671640004555,
+          "sha256": "ff03873829ba6719777a66c46a65a8a06ef6ec31c8784b83df5c15d73647350f",
+          "frames": 48,
+          "hits": 0
+        },
+        {
+          "role": "carry",
+          "python_cpu": 2.085901487000001,
+          "wall": 2.1844384799987893,
+          "sha256": "b07c22e7407acdb8335ba2f15ad1a72912b56f9feefa1724f56e4e5509df81a3",
+          "frames": 50,
+          "hits": 0
+        }
+      ],
+      "stats": null,
+      "python_cpu": 21.880965029000002,
+      "wall": 23.73095843900228
+    },
+    "shared": {
+      "records": [
+        {
+          "role": "carry",
+          "python_cpu": 2.7353282730000004,
+          "wall": 2.810701115999109,
+          "sha256": "b07c22e7407acdb8335ba2f15ad1a72912b56f9feefa1724f56e4e5509df81a3",
+          "frames": 50,
+          "hits": 0
+        },
+        {
+          "role": "frozen",
+          "python_cpu": 1.8259344740000003,
+          "wall": 1.9269544140006474,
+          "sha256": "3431643a464b9a4cc6b828dc08a0ec07fee3827a69237b0483beab261fde57f7",
+          "frames": 50,
+          "hits": 48
+        },
+        {
+          "role": "rotate",
+          "python_cpu": 2.058085849000001,
+          "wall": 2.2869224970017967,
+          "sha256": "5ac9300053d580ba15716a45f17eed49ae89ab0f3f6b3901b7ed4bcbd9f95f74",
+          "frames": 52,
+          "hits": 48
+        },
+        {
+          "role": "fixed",
+          "python_cpu": 2.7620557580000025,
+          "wall": 2.981878914000845,
+          "sha256": "ac1023886a9dff64d0248e432b515f499b8c196ccc88546403425f5f20f19141",
+          "frames": 54,
+          "hits": 44
+        },
+        {
+          "role": "confidence",
+          "python_cpu": 2.633912420999998,
+          "wall": 2.8206897399977606,
+          "sha256": "2ef9d4c3861dc12d840095f791b159d0e63d9dd48ff03ccae1e5a4f0c25d784a",
+          "frames": 54,
+          "hits": 46
+        },
+        {
+          "role": "body",
+          "python_cpu": 1.8186160630000003,
+          "wall": 1.8957387390000804,
+          "sha256": "8035f537382f033ad13520eafe98aebeda619905dd21faa246b5bd435590e251",
+          "frames": 52,
+          "hits": 50
+        },
+        {
+          "role": "constant",
+          "python_cpu": 2.0529301460000013,
+          "wall": 2.127670688998478,
+          "sha256": "32defd58f252db03d971ee24bef6d3f47ee2423935eb411f1665d4c50ba1fcb3",
+          "frames": 66,
+          "hits": 44
+        },
+        {
+          "role": "local",
+          "python_cpu": 1.367696653000003,
+          "wall": 1.4293493599980138,
+          "sha256": "ff03873829ba6719777a66c46a65a8a06ef6ec31c8784b83df5c15d73647350f",
+          "frames": 48,
+          "hits": 46
+        },
+        {
+          "role": "carry",
+          "python_cpu": 0.7537674760000002,
+          "wall": 0.8286550330012687,
+          "sha256": "b07c22e7407acdb8335ba2f15ad1a72912b56f9feefa1724f56e4e5509df81a3",
+          "frames": 50,
+          "hits": 100
+        }
+      ],
+      "stats": {
+        "hits": 426,
+        "rendered": 524,
+        "stored": 105,
+        "payload_bytes": 100365237
+      },
+      "python_cpu": 18.008327113000007,
+      "wall": 19.108560501998
+    }
+  },
+  "hashes": {
+    "artifacts/cl845_clock_replication/history.json.gz": "be21f0010ed39fd140ae89e04b37c57b9f6d50ccf5bbfe90d89355f00e51f2db",
+    "artifacts/cl845_clock_replication/part-0.json.gz": "dd924de4d76a9df85ce90b1e883de58d517bab2737f671438be2bd1c44dc9e13",
+    "artifacts/cl851_response_controls/part-0.json.gz": "f968af0a892dd322f53a7abac4bb782a8cec66f3fe8ec5263be7c7449861c60b",
+    "artifacts/cl851_response_controls/donor.json": "95e074ac6d34c3d8009d41ad0814e235c277abe6335ce5a9a9b8e348a6f82df2",
+    "artifacts/cl853_exposure_cache/PROTOCOL.md": "01b693288e2e6ee50e9e838d8d02ec2ca7d02db290f847f025468d9784ff6814",
+    "scripts/continual/exposure_cache_bench.py": "c80a4ad2396788ed5abb23579355827ea1f9fd5ce89701c97f3084133fa22a61",
+    "scripts/continual/exposure_cache.py": "428a20bd23a310f8e6a04c9a024a978f149ff36a78d1d38f95b5fcfc6f2f7554"
+  },
+  "python_cpu": 40.552854778,
+  "child_cpu": 5.509091000000001,
+  "cv2": "4.12.0"
+}
