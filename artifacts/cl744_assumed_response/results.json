@@ -1,0 +1,1460 @@
+{
+  "verified_original": 48,
+  "verified_opening": 48,
+  "inputs": {
+    "artifacts/cl736_first_repeat/part-0.json.gz": "2a4948fc303ae0ef5230475cd52730844747c13e4b2b6539c9e0ce2e4901fa84",
+    "artifacts/cl737_crossing_room/part-0.json.gz": "40425daae2891f556364269eeab2656d2e8175a8062b1f3fd3752e673f6ef693",
+    "artifacts/cl736_first_repeat/part-1.json.gz": "519d3c1029a22d5e74f70eb9d5339a8c789b5ae2e3950bdec744d3a0293e7494",
+    "artifacts/cl737_crossing_room/part-1.json.gz": "8154b912f51310f1ec763c666424e3228170e9b14c2a53bb945bc18bc1324baf",
+    "artifacts/cl736_first_repeat/part-2.json.gz": "ccc389b9dc3767e2fd5b6524b7507b51a63d0b72bf59d6f0c8df2ed2c76fe126",
+    "artifacts/cl737_crossing_room/part-2.json.gz": "edba8d800ffba7210f8a8a25c0ad75c4d2622e14e6662a36280ceccdc45fd3bb",
+    "artifacts/cl736_first_repeat/part-3.json.gz": "a2b41e467f034e121460bcfb99c339bce69dc7e3197fcc8f619083b8c20a683e",
+    "artifacts/cl737_crossing_room/part-3.json.gz": "f778a66590a989e1b6f25022f1129db7ff2e6dc75076b60198c37439912bb1fc"
+  },
+  "vs_matched": {
+    "early": {
+      "second": {
+        "count": 48,
+        "wins": 0,
+        "losses": 0,
+        "by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": 0
+      },
+      "pair": {
+        "count": 23,
+        "wins": 0,
+        "losses": 17,
+        "by_seed": [
+          -3,
+          -2,
+          -5,
+          -2,
+          0,
+          -2,
+          0,
+          -3
+        ],
+        "trimmed": -17
+      },
+      "triple": {
+        "count": 3,
+        "wins": 0,
+        "losses": 28,
+        "by_seed": [
+          -3,
+          -6,
+          -1,
+          0,
+          -3,
+          -3,
+          -6,
+          -6
+        ],
+        "trimmed": -28
+      },
+      "flexible": [
+        24,
+        7,
+        0
+      ],
+      "ready": 20,
+      "actual": {
+        "reversals": 12.0,
+        "speed": 13.524584939841084,
+        "jerk_per_speed": 659.1455454783979
+      },
+      "target": {
+        "reversals": 16.0,
+        "speed": 25.348246310936055,
+        "jerk_per_speed": 1241.327988083447
+      },
+      "triple_changes": [
+        [
+          73601,
+          0,
+          0,
+          0
+        ],
+        [
+          73601,
+          0,
+          1,
+          0
+        ],
+        [
+          73601,
+          0,
+          -1,
+          0
+        ],
+        [
+          73605,
+          1,
+          0,
+          0
+        ],
+        [
+          73605,
+          1,
+          1,
+          0
+        ],
+        [
+          73605,
+          1,
+          -1,
+          0
+        ],
+        [
+          73602,
+          0,
+          0,
+          0
+        ],
+        [
+          73602,
+          0,
+          1,
+          0
+        ],
+        [
+          73602,
+          0,
+          -1,
+          0
+        ],
+        [
+          73602,
+          1,
+          0,
+          0
+        ],
+        [
+          73602,
+          1,
+          1,
+          0
+        ],
+        [
+          73602,
+          1,
+          -1,
+          0
+        ],
+        [
+          73606,
+          0,
+          0,
+          0
+        ],
+        [
+          73606,
+          0,
+          1,
+          0
+        ],
+        [
+          73606,
+          0,
+          -1,
+          0
+        ],
+        [
+          73603,
+          1,
+          0,
+          0
+        ],
+        [
+          73607,
+          0,
+          0,
+          0
+        ],
+        [
+          73607,
+          0,
+          1,
+          0
+        ],
+        [
+          73607,
+          0,
+          -1,
+          0
+        ],
+        [
+          73607,
+          1,
+          0,
+          0
+        ],
+        [
+          73607,
+          1,
+          1,
+          0
+        ],
+        [
+          73607,
+          1,
+          -1,
+          0
+        ],
+        [
+          73608,
+          0,
+          0,
+          0
+        ],
+        [
+          73608,
+          0,
+          1,
+          0
+        ],
+        [
+          73608,
+          0,
+          -1,
+          0
+        ],
+        [
+          73608,
+          1,
+          0,
+          0
+        ],
+        [
+          73608,
+          1,
+          1,
+          0
+        ],
+        [
+          73608,
+          1,
+          -1,
+          0
+        ]
+      ]
+    },
+    "matched": {
+      "second": {
+        "count": 48,
+        "wins": 0,
+        "losses": 0,
+        "by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": 0
+      },
+      "pair": {
+        "count": 40,
+        "wins": 0,
+        "losses": 0,
+        "by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": 0
+      },
+      "triple": {
+        "count": 31,
+        "wins": 0,
+        "losses": 0,
+        "by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": 0
+      },
+      "flexible": [
+        24,
+        17,
+        13
+      ],
+      "ready": 19,
+      "actual": {
+        "reversals": 15.0,
+        "speed": 17.025195412381404,
+        "jerk_per_speed": 532.8677987682895
+      },
+      "target": {
+        "reversals": 19.0,
+        "speed": 31.302359768197885,
+        "jerk_per_speed": 1146.1553433657036
+      },
+      "triple_changes": []
+    },
+    "flip": {
+      "second": {
+        "count": 48,
+        "wins": 0,
+        "losses": 0,
+        "by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": 0
+      },
+      "pair": {
+        "count": 37,
+        "wins": 1,
+        "losses": 4,
+        "by_seed": [
+          -2,
+          0,
+          1,
+          -1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        "trimmed": -4
+      },
+      "triple": {
+        "count": 28,
+        "wins": 1,
+        "losses": 4,
+        "by_seed": [
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "trimmed": -3
+      },
+      "flexible": [
+        24,
+        15,
+        12
+      ],
+      "ready": 18,
+      "actual": {
+        "reversals": 15.0,
+        "speed": 16.72306654648829,
+        "jerk_per_speed": 513.2618401144131
+      },
+      "target": {
+        "reversals": 18.5,
+        "speed": 31.17215745358837,
+        "jerk_per_speed": 1066.6329813096213
+      },
+      "triple_changes": [
+        [
+          73601,
+          0,
+          1,
+          0
+        ],
+        [
+          73605,
+          1,
+          1,
+          0
+        ],
+        [
+          73606,
+          0,
+          1,
+          0
+        ],
+        [
+          73603,
+          1,
+          0,
+          0
+        ],
+        [
+          73603,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "flip_first": {
+      "second": {
+        "count": 48,
+        "wins": 0,
+        "losses": 0,
+        "by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": 0
+      },
+      "pair": {
+        "count": 40,
+        "wins": 3,
+        "losses": 3,
+        "by_seed": [
+          -1,
+          0,
+          1,
+          -1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "trimmed": -1
+      },
+      "triple": {
+        "count": 30,
+        "wins": 0,
+        "losses": 1,
+        "by_seed": [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": -1
+      },
+      "flexible": [
+        24,
+        18,
+        13
+      ],
+      "ready": 19,
+      "actual": {
+        "reversals": 15.0,
+        "speed": 16.942275133017727,
+        "jerk_per_speed": 512.298049063261
+      },
+      "target": {
+        "reversals": 19.0,
+        "speed": 31.01792231597534,
+        "jerk_per_speed": 1077.0199137383934
+      },
+      "triple_changes": [
+        [
+          73601,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    "mean": {
+      "second": {
+        "count": 48,
+        "wins": 0,
+        "losses": 0,
+        "by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": 0
+      },
+      "pair": {
+        "count": 36,
+        "wins": 0,
+        "losses": 4,
+        "by_seed": [
+          -2,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": -4
+      },
+      "triple": {
+        "count": 31,
+        "wins": 1,
+        "losses": 1,
+        "by_seed": [
+          -1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": -1
+      },
+      "flexible": [
+        24,
+        15,
+        13
+      ],
+      "ready": 17,
+      "actual": {
+        "reversals": 15.0,
+        "speed": 16.499183620354014,
+        "jerk_per_speed": 522.6723320778106
+      },
+      "target": {
+        "reversals": 21.0,
+        "speed": 31.210256288314053,
+        "jerk_per_speed": 1139.377675193044
+      },
+      "triple_changes": [
+        [
+          73601,
+          0,
+          1,
+          0
+        ],
+        [
+          73603,
+          0,
+          -1,
+          1
+        ]
+      ]
+    },
+    "fixed_frequency": {
+      "second": {
+        "count": 48,
+        "wins": 0,
+        "losses": 0,
+        "by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": 0
+      },
+      "pair": {
+        "count": 35,
+        "wins": 0,
+        "losses": 5,
+        "by_seed": [
+          -2,
+          0,
+          -1,
+          -2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": -5
+      },
+      "triple": {
+        "count": 29,
+        "wins": 0,
+        "losses": 2,
+        "by_seed": [
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": -2
+      },
+      "flexible": [
+        24,
+        15,
+        12
+      ],
+      "ready": 21,
+      "actual": {
+        "reversals": 15.0,
+        "speed": 16.499183620354014,
+        "jerk_per_speed": 526.3301180907922
+      },
+      "target": {
+        "reversals": 20.5,
+        "speed": 31.4158374791429,
+        "jerk_per_speed": 1155.4307780335662
+      },
+      "triple_changes": [
+        [
+          73601,
+          0,
+          1,
+          0
+        ],
+        [
+          73603,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "common": {
+      "second": {
+        "count": 48,
+        "wins": 0,
+        "losses": 0,
+        "by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": 0
+      },
+      "pair": {
+        "count": 31,
+        "wins": 0,
+        "losses": 9,
+        "by_seed": [
+          -2,
+          0,
+          -5,
+          -2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": -9
+      },
+      "triple": {
+        "count": 28,
+        "wins": 0,
+        "losses": 3,
+        "by_seed": [
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          0
+        ],
+        "trimmed": -3
+      },
+      "flexible": [
+        24,
+        13,
+        11
+      ],
+      "ready": 19,
+      "actual": {
+        "reversals": 16.0,
+        "speed": 16.671255664197083,
+        "jerk_per_speed": 575.9855114302693
+      },
+      "target": {
+        "reversals": 21.0,
+        "speed": 31.465096150759866,
+        "jerk_per_speed": 1259.36483449335
+      },
+      "triple_changes": [
+        [
+          73601,
+          0,
+          1,
+          0
+        ],
+        [
+          73603,
+          1,
+          0,
+          0
+        ],
+        [
+          73607,
+          1,
+          -1,
+          0
+        ]
+      ]
+    },
+    "opening_time": {
+      "second": {
+        "count": 44,
+        "wins": 0,
+        "losses": 4,
+        "by_seed": [
+          0,
+          0,
+          0,
+          -3,
+          0,
+          -1,
+          0,
+          0
+        ],
+        "trimmed": -4
+      },
+      "pair": {
+        "count": 32,
+        "wins": 0,
+        "losses": 8,
+        "by_seed": [
+          -2,
+          0,
+          -3,
+          -2,
+          0,
+          -1,
+          0,
+          0
+        ],
+        "trimmed": -8
+      },
+      "triple": {
+        "count": 29,
+        "wins": 1,
+        "losses": 3,
+        "by_seed": [
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        "trimmed": -2
+      },
+      "flexible": [
+        20,
+        13,
+        11
+      ],
+      "ready": 22,
+      "actual": {
+        "reversals": 14.0,
+        "speed": 17.03953207458543,
+        "jerk_per_speed": 531.8302932953893
+      },
+      "target": {
+        "reversals": 19.0,
+        "speed": 30.807817665718243,
+        "jerk_per_speed": 1148.8446865551468
+      },
+      "triple_changes": [
+        [
+          73601,
+          0,
+          1,
+          0
+        ],
+        [
+          73605,
+          1,
+          1,
+          0
+        ],
+        [
+          73603,
+          0,
+          1,
+          1
+        ],
+        [
+          73603,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "omit_position": {
+      "second": {
+        "count": 48,
+        "wins": 0,
+        "losses": 0,
+        "by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": 0
+      },
+      "pair": {
+        "count": 39,
+        "wins": 1,
+        "losses": 2,
+        "by_seed": [
+          0,
+          0,
+          0,
+          -2,
+          0,
+          1,
+          0,
+          0
+        ],
+        "trimmed": -2
+      },
+      "triple": {
+        "count": 26,
+        "wins": 0,
+        "losses": 5,
+        "by_seed": [
+          0,
+          -4,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": -5
+      },
+      "flexible": [
+        24,
+        18,
+        9
+      ],
+      "ready": 19,
+      "actual": {
+        "reversals": 16.0,
+        "speed": 17.016291995822883,
+        "jerk_per_speed": 520.0357689530582
+      },
+      "target": {
+        "reversals": 19.0,
+        "speed": 31.02280546300957,
+        "jerk_per_speed": 1102.8437453035494
+      },
+      "triple_changes": [
+        [
+          73602,
+          0,
+          1,
+          0
+        ],
+        [
+          73602,
+          1,
+          0,
+          0
+        ],
+        [
+          73602,
+          1,
+          1,
+          0
+        ],
+        [
+          73602,
+          1,
+          -1,
+          0
+        ],
+        [
+          73603,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "level": {
+      "second": {
+        "count": 48,
+        "wins": 0,
+        "losses": 0,
+        "by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": 0
+      },
+      "pair": {
+        "count": 41,
+        "wins": 3,
+        "losses": 2,
+        "by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "trimmed": 0
+      },
+      "triple": {
+        "count": 23,
+        "wins": 0,
+        "losses": 8,
+        "by_seed": [
+          -1,
+          -6,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": -8
+      },
+      "flexible": [
+        24,
+        19,
+        9
+      ],
+      "ready": 18,
+      "actual": {
+        "reversals": 15.5,
+        "speed": 17.200522612523415,
+        "jerk_per_speed": 532.860405047644
+      },
+      "target": {
+        "reversals": 19.0,
+        "speed": 30.8565242413112,
+        "jerk_per_speed": 1074.4148461975649
+      },
+      "triple_changes": [
+        [
+          73601,
+          0,
+          1,
+          0
+        ],
+        [
+          73602,
+          0,
+          0,
+          0
+        ],
+        [
+          73602,
+          0,
+          1,
+          0
+        ],
+        [
+          73602,
+          0,
+          -1,
+          0
+        ],
+        [
+          73602,
+          1,
+          0,
+          0
+        ],
+        [
+          73602,
+          1,
+          1,
+          0
+        ],
+        [
+          73602,
+          1,
+          -1,
+          0
+        ],
+        [
+          73603,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "elasticity": {
+      "second": {
+        "count": 48,
+        "wins": 0,
+        "losses": 0,
+        "by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": 0
+      },
+      "pair": {
+        "count": 39,
+        "wins": 1,
+        "losses": 2,
+        "by_seed": [
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": -1
+      },
+      "triple": {
+        "count": 33,
+        "wins": 2,
+        "losses": 0,
+        "by_seed": [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": 0
+      },
+      "flexible": [
+        24,
+        18,
+        14
+      ],
+      "ready": 19,
+      "actual": {
+        "reversals": 15.0,
+        "speed": 16.790022964157338,
+        "jerk_per_speed": 528.6403800417248
+      },
+      "target": {
+        "reversals": 19.0,
+        "speed": 31.05750921637233,
+        "jerk_per_speed": 1059.884220899109
+      },
+      "triple_changes": [
+        [
+          73603,
+          0,
+          1,
+          1
+        ],
+        [
+          73603,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "rigid": {
+      "second": {
+        "count": 48,
+        "wins": 0,
+        "losses": 0,
+        "by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": 0
+      },
+      "pair": {
+        "count": 38,
+        "wins": 1,
+        "losses": 3,
+        "by_seed": [
+          -2,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        "trimmed": -3
+      },
+      "triple": {
+        "count": 30,
+        "wins": 1,
+        "losses": 2,
+        "by_seed": [
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        "trimmed": -1
+      },
+      "flexible": [
+        24,
+        15,
+        12
+      ],
+      "ready": 18,
+      "actual": {
+        "reversals": 15.5,
+        "speed": 17.029359678418377,
+        "jerk_per_speed": 532.8677987682895
+      },
+      "target": {
+        "reversals": 20.0,
+        "speed": 31.516162766184507,
+        "jerk_per_speed": 1218.034498803459
+      },
+      "triple_changes": [
+        [
+          73605,
+          1,
+          1,
+          0
+        ],
+        [
+          73603,
+          1,
+          0,
+          0
+        ],
+        [
+          73603,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "flexible": {
+      "second": {
+        "count": 48,
+        "wins": 0,
+        "losses": 0,
+        "by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": 0
+      },
+      "pair": {
+        "count": 39,
+        "wins": 0,
+        "losses": 1,
+        "by_seed": [
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": -1
+      },
+      "triple": {
+        "count": 29,
+        "wins": 0,
+        "losses": 2,
+        "by_seed": [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        "trimmed": -2
+      },
+      "flexible": [
+        24,
+        17,
+        13
+      ],
+      "ready": 19,
+      "actual": {
+        "reversals": 15.0,
+        "speed": 16.605474861359074,
+        "jerk_per_speed": 513.7849306329045
+      },
+      "target": {
+        "reversals": 18.0,
+        "speed": 30.70518087415038,
+        "jerk_per_speed": 1014.5956476143062
+      },
+      "triple_changes": [
+        [
+          73601,
+          0,
+          1,
+          0
+        ],
+        [
+          73606,
+          0,
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "incremental": {
+    "fixed_frequency": {
+      "second": {
+        "count": 48,
+        "wins": 0,
+        "losses": 0,
+        "by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": 0
+      },
+      "pair": {
+        "count": 35,
+        "wins": 0,
+        "losses": 1,
+        "by_seed": [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": -1
+      },
+      "triple": {
+        "count": 29,
+        "wins": 0,
+        "losses": 2,
+        "by_seed": [
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": -2
+      },
+      "flexible": [
+        24,
+        15,
+        12
+      ],
+      "ready": 21,
+      "actual": {
+        "reversals": 15.0,
+        "speed": 16.499183620354014,
+        "jerk_per_speed": 526.3301180907922
+      },
+      "target": {
+        "reversals": 20.5,
+        "speed": 31.4158374791429,
+        "jerk_per_speed": 1155.4307780335662
+      },
+      "triple_changes": [
+        [
+          73603,
+          0,
+          -1,
+          0
+        ],
+        [
+          73603,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "common": {
+      "second": {
+        "count": 48,
+        "wins": 0,
+        "losses": 0,
+        "by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": 0
+      },
+      "pair": {
+        "count": 31,
+        "wins": 0,
+        "losses": 4,
+        "by_seed": [
+          0,
+          0,
+          -4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "trimmed": -4
+      },
+      "triple": {
+        "count": 28,
+        "wins": 0,
+        "losses": 1,
+        "by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0
+        ],
+        "trimmed": -1
+      },
+      "flexible": [
+        24,
+        13,
+        11
+      ],
+      "ready": 19,
+      "actual": {
+        "reversals": 16.0,
+        "speed": 16.671255664197083,
+        "jerk_per_speed": 575.9855114302693
+      },
+      "target": {
+        "reversals": 21.0,
+        "speed": 31.465096150759866,
+        "jerk_per_speed": 1259.36483449335
+      },
+      "triple_changes": [
+        [
+          73607,
+          1,
+          -1,
+          0
+        ]
+      ]
+    }
+  },
+  "trajectory_hashes": {
+    "early": "3f2861316fe06192a8bb1f9af0bc9aba05ab49b5fdcb8de9f2a0b15a8e9d0594",
+    "matched": "b719b4c975e1220cdc458a23cba3ca6e7c312ef1283333299b10796c561bb457",
+    "flip": "f59ddf9197ee02379a7c149803c2a781d914677beebbfc96a7a82f5cea2d4fcb",
+    "flip_first": "c5d182c7735d605abf3e006347968f6796bffdbefc4710698413fba166c06c41",
+    "mean": "a24e9f857e1fe722a750071194a4f8454e743d6516e6b071aa5b10d1bb855e26",
+    "fixed_frequency": "83e6f28b7450444e09eb6db3eef7a6f9e01cf1f783362c2964df880325b2086a",
+    "common": "065eed0c92c75a9ea96c8c9bc6fea3ea8d184af2b418b21772b349b6b267f637",
+    "opening_time": "0b94f816ed5c34dccc29ee7351928f5f7f98b3bc4d96bdcf7815c5ee65547dd5",
+    "omit_position": "439e9d04ce14244d5d55a667e4913fe5f6e8611d8c872896c413c9c7f7301079",
+    "level": "da675283761e9f956703257446243c6f4a384cc88d6cfa248e7e8e4da24053b4",
+    "elasticity": "d00aac6e7374da212e4665651ae2e9b518e446a78e35fdfa01c4ea201455ad5a",
+    "rigid": "a6b35610956f45a97f421f8f2a757732f7031cde23d98c375545fb392c34ecca",
+    "flexible": "1e2f4049ee76c0bea9472a9101add1923d52b75604ca993d243d9f55e95df60e"
+  }
+}
