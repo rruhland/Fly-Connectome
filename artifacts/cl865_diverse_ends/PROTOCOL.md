@@ -1,0 +1,3 @@
+# CL865 · Complete the CL864 tails
+
+Six releases across role and seed were still live at eight seconds. Extend only these runs with exactly the initial priors, new camera histories and delivery rules from CL864. Stop at 30 seconds. Require identical actions, measurements, camera observations and contacts over the original window, allowing an unfinished rise to resolve. Verify all new exposures by replaying the policy on delivered public observations and reconstructing contacts. Report active and in-band hits per offered release, longest, number still open, displaced wins and the broad vs narrow interaction with updates. Retain original decision windows for early movement and report additional expiries separately. This follow-up cannot substitute for fresh replication.
