@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 24 · CL916
+## Current checkpoint · December 24 · CL922
+
+**At the cue, a learned warning flagged 14 of 24 failures with one false alarm. No new full-game score.** Keep the [open objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve CL694, Reactive 8, standard players and historical studies. [Real reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical tests require explicit authorization and attendance.
+
+- [CL917](../../artifacts/cl917_stroke_attribution/README.md) captured and verified all 320 native decisions from CL909 and CL914 carry. Reuse stroke_states.cases for matched interventions. Of 41 long-history failures, access to later vision at cue time saved three, and twelve single-coordinate changes offered five possible rescues. Short-history optical revision is valuable. Keep it. No change to the last fresh median three.
+- [CL919](../../artifacts/cl919_landing_freedom/README.md) predicted a transverse miss over 55 mm on 66 strokes, including 38 of those 41 failures. Allowing a broad legal target lost four net and one opening. [CL920](../../artifacts/cl920_movement_recall/README.md) tried an earlier motor and command blends. Together they offered just one fragile rescue.
+- [CL921](../../artifacts/cl921_stroke_risk/README.md) learned the probability of failure from that proposed movement distance using prior wins and losses. On 113 CL914 follow-ups after CL909 practice, Brier error .084 vs frozen .088, cold .100 and arrival similarity .126. Frozen tied the 14 true and one false warning. [CL922](../../artifacts/cl922_inward_evidence/README.md) improved earlier prediction but only six warnings came at least four cycles ahead of a failure. These are retrospective diagnostics on two inspected panels. No controller changes or qualification.
+- [CL918](../../artifacts/cl918_pending_travel/README.md) found that after three held exchanges the table delay predictor got 156/185 simulated and only 36/69 recorded directions right. Real MAE .154° vs .114° predicting no travel. Reject for control. No new hardware tests. 76 targeted tests passed.
+- **Open questions.** The failure warning can prioritize practice. What new, genuinely distinct whole-arm movements can save these approaches from the same cue? Test actual transfers before making a selector. Check the lost wins among the 28 successful flagged shots and insist on fresh launches before asserting improvement. For bouncing, use matched motion effects and real-direction errors to challenge simulation assumptions before adopting another delay model.
+
+## Previous checkpoint · December 24 · CL916
 
 **Median three on a fresh roster. Memory extended five games. Slower recovery reduced jerk but lost returns.** Keep the [open objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve CL694, Reactive 8, standard players and historical studies. [Real reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical tests require explicit authorization and attendance.
 
