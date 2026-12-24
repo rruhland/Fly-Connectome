@@ -1,0 +1,5 @@
+# CL922 · Is usable evidence already present between the first reading and the cue?
+
+CL921 could not project most first packets. Observed public inward speed often changed severalfold during the first four cycles. Commit to a single intermediate reading. Starting at the first inward packet after a public legal credit, wait four control intervals, then take the first inward packet within .55 m of the center line on the opponent side. If the assisted cue has already fired, use the cue as a fallback and count no lead. Use the packet's projection and previous projection-to-cue pairs to anticipate the likely movement and risk using CL921. Count every shot and all defaults.
+
+Compare with CL921 first reading on all CL914 follow-ups after CL909 practice. Report the full distribution of effective lead and accuracy on strictly early cases separately. Require correctly warning at least 12 of 24 terminal faults four or more cycles ahead with fewer false alarms in those cases before early action. Keep the CL921 risk comparisons. Never look ahead to decide how long to wait.
