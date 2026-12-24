@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 24 · CL895
+## Current checkpoint · December 24 · CL900
+
+**A six-second calibration movement helped the first simulated drop. Hidden support still caused false starts.** Keep the [open objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve CL694, Reactive 8, standard players and historical studies. [Real reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical tests require explicit authorization and attendance.
+
+- [CL896](../../artifacts/cl896_empty_translation/README.md) found errors even with ideal silhouettes after moving in one direction. [CL897](../../artifacts/cl897_disk_practice/README.md) learned from synthetic disk projections. Two directions together gave 33/36 within one degree on rendered setups.
+- [CL898](../../artifacts/cl898_active_ready/README.md) combined the movements into a programmed calibration sequence before direct play. On 12 first drops the broad estimator gained four active pairs over zero correction. Within-drop pitch updates gained two runs through fourth over frozen on flexible blades. Simple geometry tied the broad estimator, narrow practice beat it by one fourth and the broad player reversed direction too often. Median active run one. No pure table transfer or retention result.
+- [CL899](../../artifacts/cl899_support_history/README.md) traced a false start to a forgotten sign of hand motion. [CL900](../../artifacts/cl900_support_relock/README.md) kept that warning until both cameras saw a new stationary lock. Zero visible-support mistakes on 24 fresh holds, two mistakes on 12 hidden holds. All 12 CL898 release trajectories reproduced exactly and all four held descents stayed at the prepared targets. Keep simulation only.
+- **Next direction.** Explain why all five players missed the same three releases in room 1 (89805–07). Distinguish lost observations from conservative identity checks and late decisions. Seek independent evidence of release and abstain under unresolved ambiguity. Remember CL824's identical histories. Avoid tuning permissions on development drops. Return to learning useful movement across setups and skills with smoothness and restored table performance measured alongside bounce counts. Keep direct geometry, frozen updates and cold learning as controls.
+
+## Previous checkpoint · December 24 · CL895
 
 **Optical impact memory helped full table play under hidden grip changes. A simple correction explained every choice.** Continue the [open objective](PLUG_AND_PLAY.md) on table-tennis. Preserve CL694, Reactive 8, standard players and historical studies. [Real reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private logs, launcher or setting changes. Physical tests require explicit authorization and attendance.
 
