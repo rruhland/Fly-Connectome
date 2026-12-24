@@ -1,0 +1,5 @@
+# CL945 · Preserve the estimated phase advance with a smaller rush
+
+Reuse the CL944 carried decisions in the switching streams. Replace the cubic eight-cycle clock catch-up by a plateau of extra joint speed with short ramps, distributing the displaced reference up to the start of impact motion. Use the public cue forecast for its duration. The first six controls match. Compare unchanged, CL944 and the new rates on each identical launch and drive. Preserve the guards. Check nominal awards, ±1 mm stability, displacement of wins, commanded variation and measured peak jerk, jerk per speed and reversals during the shared approach. Reconstruct both old outcomes and check the six-control prefix before scoring.
+
+Look for total and stable counts above the strongest CL944 constant and at most one displaced stock win. Require mean command variation at most 110% of unchanged and mean measured jerk per speed at most 110% of unchanged and lower than cubic. The comparison to constants uses their existing cubic clock, so any favorable result still needs smooth constant controls. This is a development check on already evaluated decisions. No live games.
