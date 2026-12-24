@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 24 · CL913
+## Current checkpoint · December 24 · CL916
+
+**Median three on a fresh roster. Memory extended five games. Slower recovery reduced jerk but lost returns.** Keep the [open objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve CL694, Reactive 8, standard players and historical studies. [Real reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical tests require explicit authorization and attendance.
+
+- [CL914](../../artifacts/cl914_stroke_replication/README.md) replicated the CL909 player on 24 new complete starts. All four variants had median three and zero immediate failures. Cold carry 113, reset 95, practiced fixed 105, practiced continuing 111. Carry beat reset by 12 after removing the largest gain. No robust advantage over the calibrated fixed gain. The earlier median five did not replicate. Native replays and command reissues covered all 96 games. Carry received 113/113 reactive replies. Only 12 of 137 approaches changed commands from optical learning. Ten of the 11 short games never revised a command.
+- [CL915](../../artifacts/cl915_mount_clearance/README.md) found no teacher fit meeting all margins on seven earlier camera-foot impacts under three postures, even with earlier forecasts. This finite diagnostic cannot establish impossibility. [CL916](../../artifacts/cl916_smooth_recovery/README.md) cut first recovery median peak jerk by 26.6% and full-game reversals by 30%. Paired interventions on CL914 starting memories made 96 vs 113, missing the 90% gate. Keep the original reference. Worst cue error rose. All 24 interventions reissued and replayed. 49 targeted tests passed. No new bounce or physical tests.
+- **Open questions.** What useful correction can be learned from ordinary long observation histories, which accounted for 21 of 24 final failures? Compare the causes of bad forecasts and bad motion on matched approaches before another large run. Only four of 24 low descending follow-ups were legal across CL909 and CL914 carry. Separate this set from high misses. Look for feedback that transfers to bounce and can reduce reversals without losing later rallies. Keep checking the camera loop under realistic delays.
+
+## Previous checkpoint · December 24 · CL913
 
 **Fresh native table median five, 159 returns, zero immediate failures, best 19 in 24 complete starts with online memory.** Keep the [open objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve CL694, Reactive 8, standard players and historical studies. [Real reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical tests require explicit authorization and attendance.
 
