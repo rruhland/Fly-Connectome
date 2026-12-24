@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 24 · CL893
+## Current checkpoint · December 24 · CL895
+
+**Optical impact memory helped full table play under hidden grip changes. A simple correction explained every choice.** Continue the [open objective](PLUG_AND_PLAY.md) on table-tennis. Preserve CL694, Reactive 8, standard players and historical studies. [Real reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private logs, launcher or setting changes. Physical tests require explicit authorization and attendance.
+
+- [CL894](../../artifacts/cl894_hidden_grip/README.md) learned action effects by practice session. On 48 matched openings reused with both orders of the changes, updating from the chosen legal bit won 67/96 vs frozen 63, cold 62 and reversed 58. Correct family information gave 86. All four first shots on reversal failed.
+- [CL895](../../artifacts/cl895_grip_play/README.md) applied a memory of readable impacts in full direct-control games. With changed grip the arm made 42 returns vs 13 frozen and had five immediate failures vs 15. Over the full 48 development games per player the median rose from one to two. First games after restoration lost one opening and five returns. Later restored counts matched. Fail the prespecified retention test. No deployment, qualification, real trial or transfer to a new skill.
+- **Separate the information from the learning mechanism.** Nearest cancellation of the visible angle agreed with all 149 choices. Keep this control. Do not claim that action learning beat geometry. Previous CL071 addressed a fixed camera view of the grip. Seek pre-contact evidence that remains useful when viewpoints change. Consider learning to distinguish visually similar changes with different effects, such as tool mounting versus camera movement or contact material. Test whether a table-derived observation can improve a first bounce against simple geometry and cold learning, and recheck the table skill. Avoid further tuning on CL488/523 or repeated CL869 drops.
+
+## Previous checkpoint · December 24 · CL893
 
 **A better deadline changed six drops and won no new strikes. Stop timing adjustments.** Keep the [short objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve pinned studies, CL694, Reactive 8 and standard players. Use [the real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware access, motor settings, private data or live launchers. Physical tests require explicit authorization and attendance.
 
