@@ -1,0 +1,5 @@
+# CL937 · What stops high returns?
+
+Replay all 96 learned-prefix feedback proposals for each of the 19 CL936 faults, reconstructing from already recorded costs. Verify the entire issued tape, contact and award arrays and nominal teacher costs. Use the instrumented native pre-step state and blade normal to measure the distance between the projected ball center and the center of the racket face at first touch. Compare to 76 mm face radius. Distinguish true face opportunities from rim contacts and separate successful exits from contacts. Count positive forward speeds above 1 m/s at separation. Pool by case before interpreting repeated attempts.
+
+Compare the seven high forecasts with the twelve lower ones. Favor a different way to reach the ball if at least four high cases never touch with the projected ball inside the face. Favor changing the strike or its timing if four can touch inside but fail to produce a legal departure there. Record the actual approach coordinates, velocities, contact and separation to enable later comparisons. This is a diagnosis of a particular search. Do not declare any shot physically impossible.
