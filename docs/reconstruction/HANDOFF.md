@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 24 · CL979
+## Current checkpoint · December 24 · CL983
+
+**A wrist view can retrieve a useful lesson from a previous grip, including a failed drop. The earliest compatible lesson captured almost all the improvement.** Keep the [open objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve CL694, Reactive 8, standard players and historical studies. [Real reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical tests require explicit authorization and attendance.
+
+- [CL980](../../artifacts/cl980_mount_recall/README.md) used five empty wrist frames and earlier optical drift to recognize a returning setup. [CL981](../../artifacts/cl981_mount_play/README.md) changed wrist and external cameras independently. On 24 simulated revisits, active pairs 15 vs six fixed, seven pooled and 15 first compatible. Matched rapid turns rose 32%. Five missed activations across 32 drops. No improvement over fixed on first encounters.
+- [CL982](../../artifacts/cl982_grip_pivot/README.md) learned relative changes from paired appearances including lens translations. [CL983](../../artifacts/cl983_pivot_play/README.md) tested fresh optical changes from grip pivot and placement, keeping motor geometry fixed. On 16 revisits, 158 active hits vs 68 fixed and 157 first match. Matched rapid turns decreased, full runs still show more. The .83 ball drove the gain. Only three pairs on eight new setups. A failure on 98310 supplied the only matching correction for 98311, 22 hits vs zero fixed. Single post hoc case. Both panels use supplied preparation, passive opening and CL956 within-drop learning. No hardware readiness claim. Last table qualification attempt CL930.
+- **Next test.** Quantify how much is learned from unsuccessful play. Contrast all usable optical lessons against learning from successes alone, keeping the earliest match and fixed controls. Separate a missed activation, a poor strike with visible flight and an unseen flight. Use public observations for updates. Check the very next attempt and later returns on unfamiliar setups. For first exposure seek an additional observable cue. For further updates force a case where an earlier estimate actually becomes stale. Keep weak-ball play and rapid turns visible.
+
+## Previous checkpoint · December 24 · CL979
 
 **Predicting which corrections will be undone improved movement on fixed tapes but cost hits in play. Recognizing changes from ongoing joint commands helped retrieve earlier knowledge on replay.** Keep the [open objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve CL694, Reactive 8, standard players and historical studies. [Real reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical tests require explicit authorization and attendance.
 
