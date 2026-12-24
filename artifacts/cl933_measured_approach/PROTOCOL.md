@@ -1,0 +1,5 @@
+# CL933 · Does the smoother command reach the simulated body?
+
+CL930's completed games contain different shots after the first change. CL932 found 23 paired first divergences against original with matching incoming bounce and identical immediate legal outcomes. Compare measured joint travel over the same interval on those pairs. Include three preceding encoder samples through the last sample before either first contact. For no contact, stop at the earlier termination or 46 cycles beyond the ordinary cue, whichever comes first. Report joint path length, peak speed, peak jerk, normalized jerk, reversals, variation and squared second differences in issued commands. Report paired changes and counts improved. No assertion about motion on hardware.
+
+Also report coverage and legal outcomes by the previously used low descending and high forecast groups on each live history. These are descriptive summaries after seeing the results. Keep served openings separate. No new player, tuning or qualification.
