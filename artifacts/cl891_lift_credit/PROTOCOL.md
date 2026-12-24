@@ -1,0 +1,7 @@
+# CL891 · Does extra lift help if used only before the first optical update?
+
+On CL869 higher drive made the second hit faster but sent many balls over the edge. CL871 only scaled the plain action before confirmation. Isolate the effect of bounded response conditioning (CL869 power) before and after the first public belief update. This changes preparation across all pitch joints and respects the same write and magnitude limits. Keep camera cues, learning and other controls. No hidden impact signal, planning or retained ball memory.
+
+For CL869 openings, second drops, and waits in each room, cross the two direct responses before and after the first optical confirmation. Reuse plain and power as the corner controls. Early uses power only while the optical count is zero, late only after the update. Measure gains and losses at second, paired and fourth strikes, active hits, height near target, edge exits, movement and settling. Verify common prefixes until the actor changes response and replay commands and contact. Compare weak and strong settings for diagnosis only.
+
+Do not expand early unless it gains at least one fourth over plain, preserves pairs and exceeds late in fourths or pairs with no additional edge exits vs plain. Require positive active gain removing best offer, no permission loss, and report reversals, jerk per speed and movement after expiry. This assigns credit by optical stage. An intervention limited by that stage alone cannot show a gain from learning which ball is present.
