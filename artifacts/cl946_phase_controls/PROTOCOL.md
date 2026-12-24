@@ -1,0 +1,5 @@
+# CL946 · Matched timing controls for the smoother response
+
+Give all four timing shifts the same CL945 plateau decoder on all CL944 inputs and settings. Validate unchanged and selected nominal and stable outcomes against CL945. Use the recorded CL944 decisions without refitting or changing a choice. Grade over both separate and rotated settings. Compare current-only, history only, raw command, CL942 reward and constant controls. For every comparison use the common recorded motion prefix across all four branches. Include reversals and peak jerk. Repeated native timing diagnostic only.
+
+Retain the timing hypothesis if carried legal exceeds all constants, stable beats the best legal constant, original stock losses are at most one, and normalized jerk and variation are within 10% of unchanged. Require two additional returns over the current-only prefix, no stable regression and a positive gain after removing the strongest launch to support memory. Assess command-only, reversals and the other controls separately before recommending further work.
