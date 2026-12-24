@@ -1,0 +1,5 @@
+# CL904 · Does the timing of table movement smooth first drops under changed lag?
+
+CL886 suggested a narrow benefit from table movement timing without transferring joint preferences. That used eight development drops and a different controller. Transfer the existing CL886 lag correlations between table joint increments, averaged over the three pitch joints, to CL902 cold updating. Keep all body updates, optical calibration, direct commands and limits. Compare to CL902 cold and an exponential correlation with exactly the same adjacent correlation. The latter retains one learned scalar and discards the reversal timing at longer lags.
+
+Repeat all 16 CL902 offers. Count all losses. Require at least 10% lower median actual reversals per moving second vs cold without higher jerk per speed, without losing aggregate pairs, through-fourths, total active contacts or in-band strikes, at most one displaced pair, no early or held starts and no new missed starts. Compare both lag settings. Require an advantage over the exponential approximation to credit longer timing structure. Same development starts, simulated only. No causal claim about stopping after expiry.
