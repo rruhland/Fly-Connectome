@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 24 · CL863
+## Current checkpoint · December 24 · CL865
+
+Follow the [short active goal](PLUG_AND_PLAY.md). Prioritize general adaptation and retained skills. Keep the personal setup test separate. Work only on table-tennis, preserve pinned records and standard players, and use [the hardware reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No access to hardware, private data, motor settings or live launchers. Physical trials require explicit authorization and attendance.
+
+- [CL864](../../artifacts/cl864_body_diversity/README.md) matched 4,187 movement intervals across eight synthetic response models or one. A broad prior with updates cut joint displacement prediction error to .058° from .087° on identical actions. A cold updater reached .053°. All six methods made five active pairs on eight fresh development drops. Varied training gained a fourth but worsened movement and settling. Four waits per role. New camera bearing and clustered losses, assisted preparation and bounce controls.
+- [CL865](../../artifacts/cl865_diverse_ends/README.md) extended six trials. Broad, narrow, generic and wrong updates all reached at least 92 consecutive active hits on 86402 and were still live at 30 s. Removing it left 20 broad online vs 39 broad frozen. No general gain. Keep 86406 and 86410 as displaced wins. No new table or physical qualification.
+
+An open question is whether learning the effect of motion on ball flight can improve early hits where learning joint displacement alone failed. Test behavior on changed conditions and restoration. Preserve independent comparisons, smooth movement and time to settle.
+
+## Previous checkpoint · December 24 · CL863
 
 **The wrist feedback pilot nearly doubled active hits, but the simulated camera stayed visible much longer than the real camera and the arm moved farther after expiry.** Continue on table-tennis under the [active objective](PLUG_AND_PLAY.md) with [the real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. Preserve historical studies, standard players, CL694 and Reactive 8. No hardware, motor settings, private data or live launchers. Physical tests need explicit approval and attendance.
 
