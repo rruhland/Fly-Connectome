@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 24 · CL878
+## Current checkpoint · December 24 · CL882
+
+**One observed impact distinguished two simulated paddle responses on 24 of 24 paired openings. Choosing a compensating movement remains unsolved.** Keep the [short objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve pinned studies, CL694, Reactive 8 and standard players. Use [the real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware access, motor settings, private data or live launchers. Physical tests require explicit authorization and attendance.
+
+- [CL879](../../artifacts/cl879_flight_lessons/README.md) identified 13 of 14 own-half faults from full flight vs zero correctly with a 50-tick cutoff. Learning which movement to use gave 138 legal vs 140 rolling and 138 with binary credit on 188 matched decisions. The recorded default alone supplies later memories. Stop.
+- [CL880](../../artifacts/cl880_racket_drive/README.md) applied TT6 medium paddle damping (135 vs 25) as a strong stress test. Same 88 contacts in 93. Legal 69 to one. A requested normal speed increase of .4 m/s gave five legal and still one stable. [CL881](../../artifacts/cl881_joint_practice/README.md) covered 33 movement choices on 24 medium openings. Only one launch had any stable win. Stop simple variations.
+- [CL882](../../artifacts/cl882_impact_recall/README.md) compared the public velocity jump relative to closing speed. Optical histories matched before contact. Stock 21/24 vs medium 0/24, giving just three pairs where both failed. Repeat after a failure MAE .319 m/s vs 1.578 fixed. Latest missed the repeat median vs last speed and suffered when switching or restoring. Retain the diagnostic. No new streaks, motor promotion, physical or qualification claim. 32 focused tests passed.
+- **Open direction.** A useful learner needs practice where the best movement changes with the physics and enough alternatives work reliably. Determine what new kind of movement achieves greater departure speed without moving contact off the face. Use a simulator-only teacher if useful. Distinguish assisted reachability from learning. Compare actual online correction after a different launch with fixed, last outcome and crossed lessons. Check relevance to bouncing where useful displacement and smooth recovery matter more than maximum speed. Avoid more tuning of the same stroke or the same latest-only estimator.
+
+## Previous checkpoint · December 24 · CL878
 
 **The CL874 gain disappeared without one streak. The applied command experiment identified a cause of simulated shoulder and elbow oscillation.** Keep the [short objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve pinned studies, CL694, Reactive 8 and standard players. Use [the real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware access, motor settings, private data or live launchers. Physical tests require explicit authorization and attendance.
 
