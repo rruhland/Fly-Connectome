@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 24 · CL983
+## Current checkpoint · December 24 · CL986
+
+**Failed attempts with one active hit taught useful corrections for the next drop. A learned roll readout improved short runs but rapid pitch reversals remain.** Keep the [open objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve CL694, Reactive 8, standard players and historical studies. [Real reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical tests require explicit authorization and attendance.
+
+- [CL984](../../artifacts/cl984_failure_transfer/README.md) 24 independent histories, two seconds per attempt, grip, external view, compliance, vibration and ball response changed between drops. First attempts 12 successes (active contacts two and three). On identical second offers, 17 vs ten fixed. After unsuccessful attempts eight vs five. Gains came after one active hit. Two missed activations supplied no correction. Zero-hit sample with feedback too small. Matched reversals up 10.24%. Two simulated cameras, supplied preparation and passive opening. Last qualification attempt for table play CL930.
+- [CL985](../../artifacts/cl985_roll_gap/README.md) applied CL867 roll adaptation during those same second drops. Retaining the target through optical gaps scored 19 successes, 16 through fourth, 76 hits vs 17, 14, 71 under CL984 recall. Rapid roll turns 22 to five, but whole-arm 110 to 108 over equal durations. Decay matched all but one hit. No frozen roll control yet. [CL986](../../artifacts/cl986_joint_balance/README.md) redistributed nearly equivalent pitch commands. Higher measured reversal rate and no robust gains. Reject it.
+- **Next test.** Seek evidence of continuing adaptation beyond one correction. Let the wrist mounting stay familiar while changing the relationship between apparent blade angle and flight, then restore it. Compare retaining first lesson, current evidence only and updating memory on every useful contact. Include shorter and failed attempts and measure cost after returning. Check the CL985 roll result with and without updates on longer play. Keep first attempts and weak ball outcomes separate. The weak ball had no active hits near 16 cm on these second attempts. First-exposure transfer and unassisted readiness remain open.
+
+## Previous checkpoint · December 24 · CL983
 
 **A wrist view can retrieve a useful lesson from a previous grip, including a failed drop. The earliest compatible lesson captured almost all the improvement.** Keep the [open objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve CL694, Reactive 8, standard players and historical studies. [Real reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical tests require explicit authorization and attendance.
 
