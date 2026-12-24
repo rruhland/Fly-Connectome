@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 24 · CL860
+## Current checkpoint · December 24 · CL863
+
+**The wrist feedback pilot nearly doubled active hits, but the simulated camera stayed visible much longer than the real camera and the arm moved farther after expiry.** Continue on table-tennis under the [active objective](PLUG_AND_PLAY.md) with [the real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. Preserve historical studies, standard players, CL694 and Reactive 8. No hardware, motor settings, private data or live launchers. Physical tests need explicit approval and attendance.
+
+- [CL861](../../artifacts/cl861_wrist_return/README.md) saw 56 → 107 active hits over 12 development drops. Median run 2 → 2.5. Four wins, one displaced, two missed drops each. First-descent line lost to the simple midpoint on total hits. One midpoint run reached 86 and remained open. Post-expiry excursion worsened.
+- [CL862](../../artifacts/cl862_wrist_evidence/README.md) measured 30/67 missing real marks vs 0/90 simulated 450–750 ms after activation. A modest lens bearing shift broke the midpoint sign. [CL863](../../artifacts/cl863_motor_credit/README.md) found no gain from sharing pitch prediction errors across tasks.
+- **Next.** Use fresh histories, optical bearing changes and clustered wrist losses at the real observed times. Compare relative and midpoint wrist cues against stale, absent and reversed feedback. Isolate the simulated roll response and its camera motion, include uncertain lag and correlated rebound. Require matched movement after stopping and preserve the original release negatives. Keep active table retention separate. No physical or qualification claim. 18 targeted checks passed.
+
+## Previous checkpoint · December 24 · CL860
 
 **Returning desk experience to the table increased shoulder and elbow reversals from 11 to 114 on the same eight opening windows. Removing information predictable from commands cut them to 35 but did not protect smooth motion. The wrist also sees lateral drift before most sustained bounces fail.** Continue only on table-tennis under [the active objective](PLUG_AND_PLAY.md). Keep [the real handoff and Desk 65](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. Preserve pinned studies, CL694, Reactive 8 and standard players. No hardware access, live launcher, motor settings or private data changes. Any physical trial needs explicit authorization and attendance.
 
