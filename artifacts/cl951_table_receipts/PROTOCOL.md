@@ -1,0 +1,3 @@
+# CL951 · Audit the table practice clock
+
+CL819 stores the eight most recent changes at the first 60 Hz slot followed by eight at the second. CL864 and CL886 used the first two columns as simultaneous early and late changes. Compare to columns 0 and 8 and to the interval difference of public joint references. Preserve the old studies. Recompute CL864 body fits with the corrected mean and quantify the change. Replace the CL886 timing prior with corrected sums and repeat CL904 table and short comparisons exactly, including the same independent dense readout check and thresholds. No new tuning. Record the discrepancy regardless of whether it changes the conclusion.
