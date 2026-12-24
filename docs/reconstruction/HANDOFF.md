@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 24 · CL754
+## Current checkpoint · December 24 · CL759
+
+**Under the same commands, bending explains much more of the third-hit losses than timing alone.** Continue only on table-tennis under [the active objective](PLUG_AND_PLAY.md), without access to hardware or changes to launchers, motor settings, standard players or pinned records. Keep CL749 drift and center. No promotion. See CL754 below for the longer videos.
+
+- [CL755](../../artifacts/cl755_lift_interval/README.md) conditioned the learned direct joint action on two velocity deadlines. It and the midpoint scored 10 pairs vs six center and nine corrected drift on eight releases repeated on both blades. No advantage over both controls. [CL756](../../artifacts/cl756_bounded_response/README.md) incorporated command bounds inside the moment calculation. Eight pairs, tied by a broken response association. [CL757](../../artifacts/cl757_flex_intervention/README.md) crossed rigid and flexible commands on all 12 earlier CL753 pair losses. With either command history, all 12 third hits had enough upward speed on rigid and none on flex. This selection diagnoses losses only.
+- [CL758](../../artifacts/cl758_table_tool/README.md) learned visual response filters on 32 table action histories reissued with four simulated tools, no ball. Extra simulation training, no bounce awards. A mixture lowered impact-speed error from 87 to 60 mm/s but mismatching memories also gave 60. [CL759](../../artifacts/cl759_tool_prior/README.md) tried the simpler average on 12 new releases on both blades. Second hits rose from 13 to 19, paired second and third from 11 to 15 with no displaced pair. All gains on the slow clock. Frozen prior 15, broken updates 16. Active through fourth six online vs six drift. Prior activation helped motion start but cost reset readiness. No new evidence for continued visual learning or memory across attempts.
+
+**Next direction.** Test whether the requested paddle lift is attainable given the flight predictions, action limits, delayed blade response and commands already underway. Keep stress after repeated reversals. Avoid narrow timing, mean-prior or posterior temperature sweeps.
+
+## Previous checkpoint · December 24 · CL754
 
 **[63 active hits with a single disturbance](../../artifacts/cl754_finish_flex/single-63.mp4) and [five with repeated disturbances](../../artifacts/cl754_finish_flex/repeated-5.mp4) on the same simulated drop.** [CL754](../../artifacts/cl754_finish_flex/README.md) completed all CL753 outcomes. The flexible run on release 75121 had 55/63 rises within 20 mm of 160 mm and failed off the edge, far from Ready. Median longest runs still one flexible and two rigid. Removing this release reverses the total flexible comparison from +55 to −3. It is a sensitive case for diagnosis, with assumed geometry and within-drop updates only. No evidence of physical readiness or a benefit from continued memory across offers.
 

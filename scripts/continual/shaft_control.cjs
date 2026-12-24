@@ -9,7 +9,7 @@ const {environment}=require("./recorded_motion.cjs");
 const gravity=-require("../../artifacts/cl666_motion_frame/results.json").symmetric[0][3];
 const jump=2*Math.sqrt(2*gravity*.16);
 
-function policy(role) {
+function policy(role,readout=direct,adaptation="online") {
   check(["original","drift","center"].includes(role),"Unknown arm");
   let view;
   function adjust(weights,history,angle,h,pitch,speed) {
@@ -19,9 +19,9 @@ function policy(role) {
       const lateral=view.vy+(role==="center"?projected/.36:0);
       aim=clamp(-degrees*lateral/jump,-4,4);
     }
-    return {...direct(weights,history,angle,h,aim,speed),aim};
+    return {...readout(weights,history,angle,h,aim,speed),aim};
   }
-  const act=actor("online",adjust);
+  const act=actor(adaptation,adjust);
   return (obs,q)=>{
     view=obs.shaft;
     return act(obs,q);

@@ -1,0 +1,732 @@
+{
+  "scores": {
+    "n": 12,
+    "median_delta_ms": -13.333333333333364,
+    "local_mm_s": {
+      "rr": {
+        "median": 147.25016003047025,
+        "above_50": 12,
+        "active": 12,
+        "pair": 12
+      },
+      "rf": {
+        "median": -34.87683241932101,
+        "above_50": 0,
+        "active": 0,
+        "pair": 0
+      },
+      "fr": {
+        "median": 145.59027745139147,
+        "above_50": 12,
+        "active": 11,
+        "pair": 10
+      },
+      "ff": {
+        "median": -45.93345533835099,
+        "above_50": 0,
+        "active": 0,
+        "pair": 0
+      }
+    },
+    "translation_mm_s": {
+      "original": {
+        "median": 143.0045678181208,
+        "above_50": 12
+      },
+      "commands": {
+        "median": 145.01749791016138,
+        "above_50": 12
+      },
+      "earlier": {
+        "median": 129.75097850402187,
+        "above_50": 10
+      },
+      "bent": {
+        "median": -55.36052548669356,
+        "above_50": 0
+      },
+      "bent_later": {
+        "median": 2.20212079966815,
+        "above_50": 1
+      }
+    },
+    "effect_mm_s": {
+      "commands": {
+        "mean": -2.6628214816588716,
+        "median": -0.645452078592939
+      },
+      "earlier": {
+        "mean": -37.451991909800896,
+        "median": -0.1476892475625391
+      },
+      "bending": {
+        "mean": -187.26312181614975,
+        "median": -189.83984698214496
+      },
+      "angular": {
+        "mean": -3.2693806779077668,
+        "median": -1.2429534450974273
+      },
+      "total": {
+        "mean": -230.6473158855173,
+        "median": -214.21595068791444
+      },
+      "bending_first": {
+        "mean": -157.74275405545043,
+        "median": -141.5084962007018
+      },
+      "earlier_after_bending": {
+        "mean": -66.97235967050024,
+        "median": -43.8260116868678
+      }
+    }
+  },
+  "hashes": {
+    "artifacts/cl751_shaft_repeat/part-0.json.gz": "f31e2ce276dd883959e86ba8f7fbcdac2a988dbfe04a8aee96daaf80ecf856b0",
+    "artifacts/cl751_shaft_repeat/part-1.json.gz": "e2b20376e0ac9f6a5874f1cf9ddb0cec9b7ab93b175acb5e660e6860fb4ba669",
+    "artifacts/cl751_shaft_repeat/part-2.json.gz": "3176d4289424580c335be0771a45a1109e07eddd66617c7e3c5bc57ff53bb373",
+    "artifacts/cl751_shaft_repeat/part-3.json.gz": "b96320866afab446c48eef5e83bc04deb33a2f0697accffe66dcd5a250a89958",
+    "artifacts/cl753_repeat_settling/part-0.json.gz": "1af9ec2a7abc6b269768238feb3cc300cd79590def3d9798fa9993248b270352",
+    "artifacts/cl753_repeat_settling/part-1.json.gz": "8b18289b0d6f6851b66b62b708797c897977b8aff49d955f63134e852fcc2034",
+    "artifacts/cl753_repeat_settling/part-2.json.gz": "f09bdbad0bca40a8e71573c6a7f23a8575396cde6ef3219835140f42999d22d7",
+    "artifacts/cl753_repeat_settling/part-3.json.gz": "31e234abb02b6bcbc9680c94d76ea144b854b621c729a92117a07e9385362d18"
+  },
+  "records": [
+    {
+      "seed": 75101,
+      "sign": 0,
+      "swap": false,
+      "mode": "roll",
+      "hits": {
+        "rr": {
+          "time_s": 0.7466666666666666,
+          "local_mm_s": 190.28380696745145,
+          "rise_mm": 90.12711564374499,
+          "active": true,
+          "pair": true
+        },
+        "rf": {
+          "time_s": 0.7383333333333333,
+          "local_mm_s": -19.21608301563113,
+          "rise_mm": 43.83801657947953,
+          "active": false,
+          "pair": false
+        },
+        "fr": {
+          "time_s": 0.7466666666666666,
+          "local_mm_s": 190.28380696745145,
+          "rise_mm": 90.12711564374499,
+          "active": true,
+          "pair": true
+        },
+        "ff": {
+          "time_s": 0.7383333333333333,
+          "local_mm_s": -19.21608301563113,
+          "rise_mm": 43.83801657947953,
+          "active": false,
+          "pair": false
+        }
+      },
+      "delta_ms": -8.333333333333304,
+      "translation_mm_s": {
+        "original": 164.59312163960738,
+        "commands": 164.59312163960738,
+        "earlier": 164.44875381088096,
+        "bent": -43.42951053899085,
+        "bent_later": -9.68214660242611
+      },
+      "effect_mm_s": {
+        "commands": 0.0,
+        "earlier": -0.1443678287264163,
+        "bending": -207.8782643498718,
+        "angular": -1.477257804484367,
+        "total": -209.4998899830826,
+        "bending_first": -174.2752682420335,
+        "earlier_after_bending": -33.74736393656474
+      }
+    },
+    {
+      "seed": 75103,
+      "sign": 0,
+      "swap": false,
+      "mode": "slow",
+      "hits": {
+        "rr": {
+          "time_s": 0.8166666666666667,
+          "local_mm_s": 173.7655461624467,
+          "rise_mm": 109.13062437077546,
+          "active": true,
+          "pair": true
+        },
+        "rf": {
+          "time_s": 0.8066666666666666,
+          "local_mm_s": -41.562545704831024,
+          "rise_mm": 55.20763358832529,
+          "active": false,
+          "pair": false
+        },
+        "fr": {
+          "time_s": 0.8166666666666667,
+          "local_mm_s": 171.231637431137,
+          "rise_mm": 108.46022686746721,
+          "active": true,
+          "pair": true
+        },
+        "ff": {
+          "time_s": 0.8066666666666666,
+          "local_mm_s": -45.1664652302996,
+          "rise_mm": 54.5281661461232,
+          "active": false,
+          "pair": false
+        }
+      },
+      "delta_ms": -10.000000000000009,
+      "translation_mm_s": {
+        "original": 156.4128610782432,
+        "commands": 154.28001726903082,
+        "earlier": 153.8638193847322,
+        "bent": -60.10483807527,
+        "bent_later": -11.976710890246505
+      },
+      "effect_mm_s": {
+        "commands": -2.1328438092123747,
+        "earlier": -0.4161978842986116,
+        "bending": -213.96865746000222,
+        "angular": -2.414312239233084,
+        "total": -218.9320113927463,
+        "bending_first": -166.25672815927732,
+        "earlier_after_bending": -48.1281271850235
+      }
+    },
+    {
+      "seed": 75104,
+      "sign": 0,
+      "swap": false,
+      "mode": "slow",
+      "hits": {
+        "rr": {
+          "time_s": 0.785,
+          "local_mm_s": 161.39809891229447,
+          "rise_mm": 118.23149906959921,
+          "active": true,
+          "pair": true
+        },
+        "rf": {
+          "time_s": 0.7766666666666667,
+          "local_mm_s": 7.051168046140157,
+          "rise_mm": 73.77787610928388,
+          "active": false,
+          "pair": false
+        },
+        "fr": {
+          "time_s": 0.7866666666666667,
+          "local_mm_s": 163.22767482944013,
+          "rise_mm": 120.90656668438875,
+          "active": true,
+          "pair": true
+        },
+        "ff": {
+          "time_s": 0.7783333333333333,
+          "local_mm_s": 7.509653100156252,
+          "rise_mm": 75.57798940216729,
+          "active": false,
+          "pair": false
+        }
+      },
+      "delta_ms": -6.66666666666671,
+      "translation_mm_s": {
+        "original": 142.28751885952516,
+        "commands": 143.30531796049112,
+        "earlier": 143.2309992639063,
+        "bent": -10.848616604324087,
+        "bent_later": 17.917759444749034
+      },
+      "effect_mm_s": {
+        "commands": 1.0177991009659593,
+        "earlier": -0.07431869658481105,
+        "bending": -154.0796158682304,
+        "angular": -0.7523103482889724,
+        "total": -153.88844581213823,
+        "bending_first": -125.38755851574209,
+        "earlier_after_bending": -28.766376049073124
+      }
+    },
+    {
+      "seed": 75106,
+      "sign": 0,
+      "swap": true,
+      "mode": "roll",
+      "hits": {
+        "rr": {
+          "time_s": 0.7083333333333334,
+          "local_mm_s": 188.1397044604456,
+          "rise_mm": 57.54263515086686,
+          "active": true,
+          "pair": true
+        },
+        "rf": {
+          "time_s": 0.7,
+          "local_mm_s": -2.4946168212596564,
+          "rise_mm": 26.10353055235986,
+          "active": false,
+          "pair": false
+        },
+        "fr": {
+          "time_s": 0.7083333333333334,
+          "local_mm_s": 188.1397044604456,
+          "rise_mm": 57.54263515086686,
+          "active": true,
+          "pair": true
+        },
+        "ff": {
+          "time_s": 0.7,
+          "local_mm_s": -2.4946168212596564,
+          "rise_mm": 26.10353055235986,
+          "active": false,
+          "pair": false
+        }
+      },
+      "delta_ms": -8.333333333333414,
+      "translation_mm_s": {
+        "original": 186.97923644013613,
+        "commands": 186.97923644013613,
+        "earlier": 186.87664139602958,
+        "bent": -2.6464357558586573,
+        "bent_later": 32.071092832033045
+      },
+      "effect_mm_s": {
+        "commands": 0.0,
+        "earlier": -0.1025950441065504,
+        "bending": -189.52307715188823,
+        "angular": -1.0086490857104877,
+        "total": -190.63432128170527,
+        "bending_first": -154.9081436081031,
+        "earlier_after_bending": -34.7175285878917
+      }
+    },
+    {
+      "seed": 75108,
+      "sign": 0,
+      "swap": true,
+      "mode": "slow",
+      "hits": {
+        "rr": {
+          "time_s": 0.7383333333333333,
+          "local_mm_s": 85.6824117846417,
+          "rise_mm": 50.36371562690836,
+          "active": true,
+          "pair": true
+        },
+        "rf": {
+          "time_s": 0.735,
+          "local_mm_s": -150.46258774946176,
+          "rise_mm": 16.474208312555945,
+          "active": false,
+          "pair": false
+        },
+        "fr": {
+          "time_s": 0.7383333333333333,
+          "local_mm_s": 85.6824117846417,
+          "rise_mm": 50.36371562690836,
+          "active": true,
+          "pair": true
+        },
+        "ff": {
+          "time_s": 0.735,
+          "local_mm_s": -150.46258774946176,
+          "rise_mm": 16.474208312555945,
+          "active": false,
+          "pair": false
+        }
+      },
+      "delta_ms": -3.3333333333332993,
+      "translation_mm_s": {
+        "original": 78.91496884134345,
+        "commands": 78.91496884134345,
+        "earlier": 78.91028478270167,
+        "bent": -157.03308723340476,
+        "bent_later": -143.23283193627879
+      },
+      "effect_mm_s": {
+        "commands": 0.0,
+        "earlier": -0.004684058641785782,
+        "bending": -235.94337201610642,
+        "angular": -0.1969434593552819,
+        "total": -236.14499953410348,
+        "bending_first": -222.14780077762225,
+        "earlier_after_bending": -13.800255297125972
+      }
+    },
+    {
+      "seed": 75111,
+      "sign": 1,
+      "swap": false,
+      "mode": "slow",
+      "hits": {
+        "rr": {
+          "time_s": 0.7516666666666667,
+          "local_mm_s": 127.03869977325313,
+          "rise_mm": 62.66792347376238,
+          "active": true,
+          "pair": true
+        },
+        "rf": {
+          "time_s": 0.7216666666666666,
+          "local_mm_s": -240.6438952728466,
+          "rise_mm": 6.4424679780954275,
+          "active": false,
+          "pair": false
+        },
+        "fr": {
+          "time_s": 0.7516666666666667,
+          "local_mm_s": 120.88259668269195,
+          "rise_mm": 61.4482205201832,
+          "active": true,
+          "pair": true
+        },
+        "ff": {
+          "time_s": 0.7216666666666666,
+          "local_mm_s": -247.14464941561647,
+          "rise_mm": 6.0399787596135885,
+          "active": false,
+          "pair": false
+        }
+      },
+      "delta_ms": -30.00000000000014,
+      "translation_mm_s": {
+        "original": 118.36451446248915,
+        "commands": 112.7238912852966,
+        "earlier": -51.51322018698556,
+        "bent": -243.77548660698747,
+        "bent_later": -127.11800166323727
+      },
+      "effect_mm_s": {
+        "commands": -5.640623177192552,
+        "earlier": -164.23711147228215,
+        "bending": -192.2622664200019,
+        "angular": -12.043348119392988,
+        "total": -374.1833491888696,
+        "bending_first": -239.84189294853388,
+        "earlier_after_bending": -116.6574849437502
+      }
+    },
+    {
+      "seed": 75112,
+      "sign": 1,
+      "swap": false,
+      "mode": "slow",
+      "hits": {
+        "rr": {
+          "time_s": 0.7916666666666666,
+          "local_mm_s": 127.1097657636425,
+          "rise_mm": 67.42584759762383,
+          "active": true,
+          "pair": true
+        },
+        "rf": {
+          "time_s": 0.7616666666666667,
+          "local_mm_s": -234.12772955190297,
+          "rise_mm": 8.763916502791968,
+          "active": false,
+          "pair": false
+        },
+        "fr": {
+          "time_s": 0.7916666666666666,
+          "local_mm_s": 123.26931849636989,
+          "rise_mm": 66.63369405369596,
+          "active": true,
+          "pair": true
+        },
+        "ff": {
+          "time_s": 0.7616666666666667,
+          "local_mm_s": -236.7050434432356,
+          "rise_mm": 8.571696401202509,
+          "active": false,
+          "pair": false
+        }
+      },
+      "delta_ms": -29.999999999999915,
+      "translation_mm_s": {
+        "original": 118.69868912166858,
+        "commands": 117.4077849644827,
+        "earlier": -45.03148537558394,
+        "bent": -235.18810218798563,
+        "bent_later": -94.26571701017453
+      },
+      "effect_mm_s": {
+        "commands": -1.290904157185878,
+        "earlier": -162.43927034006663,
+        "bending": -190.1566168124017,
+        "angular": -9.928017897223924,
+        "total": -363.8148092068781,
+        "bending_first": -211.67350197465723,
+        "earlier_after_bending": -140.92238517781112
+      }
+    },
+    {
+      "seed": 75113,
+      "sign": 1,
+      "swap": true,
+      "mode": "roll",
+      "hits": {
+        "rr": {
+          "time_s": 0.6616666666666667,
+          "local_mm_s": 114.64703927400964,
+          "rise_mm": 45.21890655618646,
+          "active": true,
+          "pair": true
+        },
+        "rf": {
+          "time_s": 0.6383333333333333,
+          "local_mm_s": -72.69524767698243,
+          "rise_mm": 14.079284255901353,
+          "active": false,
+          "pair": false
+        },
+        "fr": {
+          "time_s": 0.6616666666666667,
+          "local_mm_s": 108.38456650771967,
+          "rise_mm": 44.181713544197756,
+          "active": false,
+          "pair": false
+        },
+        "ff": {
+          "time_s": 0.64,
+          "local_mm_s": -76.95270986671794,
+          "rise_mm": 14.297699042908302,
+          "active": false,
+          "pair": false
+        }
+      },
+      "delta_ms": -21.66666666666672,
+      "translation_mm_s": {
+        "original": 104.7319468987744,
+        "commands": 99.30493936023747,
+        "earlier": 99.55938751286608,
+        "bent": -87.45406045343051,
+        "bent_later": -16.719369423070287
+      },
+      "effect_mm_s": {
+        "commands": -5.427007538536927,
+        "earlier": 0.254448152628612,
+        "bending": -187.0134479662966,
+        "angular": 0.5862582114773431,
+        "total": -191.59974914072757,
+        "bending_first": -116.02430878330776,
+        "earlier_after_bending": -70.73469103036022
+      }
+    },
+    {
+      "seed": 75116,
+      "sign": 1,
+      "swap": true,
+      "mode": "slow",
+      "hits": {
+        "rr": {
+          "time_s": 0.7549999999999999,
+          "local_mm_s": 138.27210397771643,
+          "rise_mm": 77.94166613484536,
+          "active": true,
+          "pair": true
+        },
+        "rf": {
+          "time_s": 0.7366666666666667,
+          "local_mm_s": -92.16220936628856,
+          "rise_mm": 29.603315313197715,
+          "active": false,
+          "pair": false
+        },
+        "fr": {
+          "time_s": 0.7566666666666666,
+          "local_mm_s": 127.9528800733428,
+          "rise_mm": 77.1464327032868,
+          "active": true,
+          "pair": true
+        },
+        "ff": {
+          "time_s": 0.7366666666666667,
+          "local_mm_s": -106.71774279969999,
+          "rise_mm": 27.587467202731652,
+          "active": false,
+          "pair": false
+        }
+      },
+      "delta_ms": -18.3333333333332,
+      "translation_mm_s": {
+        "original": 138.04873539098244,
+        "commands": 129.07150715985244,
+        "earlier": 116.2709577441374,
+        "bent": -104.59891111677061,
+        "bent_later": 14.08638820176241
+      },
+      "effect_mm_s": {
+        "commands": -8.977228231129999,
+        "earlier": -12.80054941571504,
+        "bending": -220.869868860908,
+        "angular": -2.3422002696633513,
+        "total": -244.9898467774164,
+        "bending_first": -114.98511895809003,
+        "earlier_after_bending": -118.68529931853303
+      }
+    },
+    {
+      "seed": 75117,
+      "sign": -1,
+      "swap": false,
+      "mode": "roll",
+      "hits": {
+        "rr": {
+          "time_s": 0.7283333333333334,
+          "local_mm_s": 122.09777914742007,
+          "rise_mm": 69.6020553740162,
+          "active": true,
+          "pair": true
+        },
+        "rf": {
+          "time_s": 0.7116666666666667,
+          "local_mm_s": -28.191119133810997,
+          "rise_mm": 35.10452475411132,
+          "active": false,
+          "pair": false
+        },
+        "fr": {
+          "time_s": 0.7283333333333334,
+          "local_mm_s": 127.15044692517408,
+          "rise_mm": 70.70394932488635,
+          "active": true,
+          "pair": true
+        },
+        "ff": {
+          "time_s": 0.7116666666666667,
+          "local_mm_s": -24.923149843879195,
+          "rise_mm": 35.60327931230003,
+          "active": false,
+          "pair": false
+        }
+      },
+      "delta_ms": -16.666666666666718,
+      "translation_mm_s": {
+        "original": 143.7216167767164,
+        "commands": 146.72967785983164,
+        "earlier": 146.57866719343298,
+        "bent": -4.638633478741286,
+        "bent_later": 34.885262709970824
+      },
+      "effect_mm_s": {
+        "commands": 3.008061083115251,
+        "earlier": -0.1510106663986619,
+        "bending": -151.21730067217428,
+        "angular": 1.3393212641584284,
+        "total": -147.02092899129926,
+        "bending_first": -111.84441514986082,
+        "earlier_after_bending": -39.52389618871211
+      }
+    },
+    {
+      "seed": 75118,
+      "sign": -1,
+      "swap": false,
+      "mode": "roll",
+      "hits": {
+        "rr": {
+          "time_s": 0.83,
+          "local_mm_s": 156.22821608322408,
+          "rise_mm": 96.59964235158658,
+          "active": true,
+          "pair": true
+        },
+        "rf": {
+          "time_s": 0.8233333333333333,
+          "local_mm_s": 1.741985559806124,
+          "rise_mm": 58.888127086610076,
+          "active": false,
+          "pair": false
+        },
+        "fr": {
+          "time_s": 0.83,
+          "local_mm_s": 166.54015997234023,
+          "rise_mm": 99.22760440710084,
+          "active": true,
+          "pair": true
+        },
+        "ff": {
+          "time_s": 0.8233333333333333,
+          "local_mm_s": 14.75719649938901,
+          "rise_mm": 61.49796139229116,
+          "active": false,
+          "pair": false
+        }
+      },
+      "delta_ms": -6.66666666666671,
+      "translation_mm_s": {
+        "original": 155.66482682755637,
+        "commands": 165.29690507877365,
+        "earlier": 165.17377900665593,
+        "bent": 14.477014783081389,
+        "bent_later": 37.837442323897015
+      },
+      "effect_mm_s": {
+        "commands": 9.63207825121728,
+        "earlier": -0.12312607211771365,
+        "bending": -150.69676422357455,
+        "angular": -0.2832075393600917,
+        "total": -141.47101958383507,
+        "bending_first": -127.45946275487663,
+        "earlier_after_bending": -23.36042754081563
+      }
+    },
+    {
+      "seed": 75119,
+      "sign": -1,
+      "swap": false,
+      "mode": "slow",
+      "hits": {
+        "rr": {
+          "time_s": 0.855,
+          "local_mm_s": 248.88797428700323,
+          "rise_mm": 140.70734003718368,
+          "active": true,
+          "pair": true
+        },
+        "rf": {
+          "time_s": 0.8283333333333334,
+          "local_mm_s": 27.399886094843563,
+          "rise_mm": 69.8050366994953,
+          "active": false,
+          "pair": false
+        },
+        "fr": {
+          "time_s": 0.8466666666666666,
+          "local_mm_s": 221.30468138189644,
+          "rise_mm": 129.0831356436649,
+          "active": true,
+          "pair": false
+        },
+        "ff": {
+          "time_s": 0.8316666666666667,
+          "local_mm_s": -46.70044544640238,
+          "rise_mm": 57.03921096862412,
+          "active": false,
+          "pair": false
+        }
+      },
+      "delta_ms": -23.333333333333318,
+      "translation_mm_s": {
+        "original": 234.26030598747207,
+        "commands": 212.11711668552485,
+        "earlier": 102.9319970942239,
+        "bent": -50.616212898117126,
+        "bent_later": 84.00826789222432
+      },
+      "effect_mm_s": {
+        "commands": -22.143189301947217,
+        "earlier": -109.18511959130095,
+        "bending": -153.54820999234101,
+        "angular": -10.711900847816423,
+        "total": -295.5884197334056,
+        "bending_first": -128.10884879330052,
+        "earlier_after_bending": -134.62448079034147
+      }
+    }
+  ]
+}
