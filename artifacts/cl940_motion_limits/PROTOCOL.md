@@ -1,0 +1,5 @@
+# CL940 · Did the arm even reach the planned time?
+
+Replay the 448 nominal CL939 movements unchanged. Record the native terminal event category and its time without changing the guard or dynamics. Match every contact and award. Measure actual tracking of shoulder lift and all five joints using the last whole pre-command observation no later than the teacher target, relative to the previous applied reference. If the simulation ends earlier, report it separately, including speed and clearance exits. Also inspect the seven best-cost attempts in each region. Recheck successful high CL914 follow-ups with the original motor as a reference for ordinary tracking near first contact.
+
+If the majority of early attempts exit before the intended contact, diagnose the first terminating condition. Otherwise compare tracking to reference and ordinary wins. A median shoulder shortfall over .10 rad and three times the typical absolute shoulder error on high wins would motivate learning how much motion the arm can realize under sustained command. Preserve measured traces separately from hidden grading signals. Do not change movement, controls, scoring or hardware.
