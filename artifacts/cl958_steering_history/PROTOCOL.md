@@ -1,0 +1,3 @@
+# CL958 · Separate earlier experience from updates on this release
+
+The CL957 carried and frozen arms diverged on 95714 before the first new steering lesson. Cross all four fourth releases with two additional treatments. Use the same pooled prior and adapt within the fourth drop only, or keep the policy learned through the previous three drops and lock it during the fourth. Reconstruct the other corners from CL957. Cross-check the first pre-update divergence, then compare full active counts including the earlier edge loss. No retuning. Identify the largest change to policy weight among earlier lessons, how it relates to the observed velocity and position, and any command saturation at divergence. Treat as a selected diagnostic within the same four rooms.
