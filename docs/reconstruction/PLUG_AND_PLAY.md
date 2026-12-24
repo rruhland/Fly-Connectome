@@ -2,25 +2,21 @@
 
 ## Active research objective
 
-Build one continual learner that acts usefully on unfamiliar robots from the start, improves during motion and retains earlier skills. Make rapid SO-101 table tennis the main demonstration. The operator plugs in the arm, chooses Ready and drops a ball. It should sustain active bounces from the first drop, adapt over the next few attempts, then resume table tennis without losing skill.
+Build a general-purpose continual learner that can use what it already knows to act in unfamiliar environments, adapt in real time and acquire new skills without losing old ones. It should control its body through smooth, continuous joint movements from public observations, without backpropagation.
 
-Prioritize general adaptation. Train across diverse simulated worlds, including both skills for the near-term environment-transfer test. Preserve a table-only lineage for the harder skill-transfer test, with no prior bouncing data, practice or tuned bounce policy. Change skills by public goal. Report these two paths separately, including all supplied priors, automatic probes and assistance.
+Demonstrate it through varied SO-101 table tennis and ball bouncing. Aim for the user to plug in their arm, choose Ready and drop a ball, with useful play from the first attempt and rapid improvement. Show how much transfers to a new setup and how much transfers to a new skill, then verify that earlier skills still work. Let evidence guide the approach.
 
-Learn which relationships travel across tasks and which depend on the camera, body, tool, object, physics or goal. Use successes, errors and ordinary unrewarded motion. Predict through missing observations using learned physical regularities and motion already underway. Track uncertainty, correct predictions when evidence returns, and learn when to reuse, revise, protect and recall experience. Keep architecture open. Use shared memory semantics and continuously revisable direct joint actions across tasks. No backpropagation, deployed planner, scripted strokes, privileged state, hidden setup IDs or future data. Use only available timestamped camera and body observations, issued commands, references, public goals and outcomes. Teachers may support training and diagnosis.
+## Existing constraints and benchmarks
 
-Prove adaptation on independent histories and unseen combinations. Vary cameras, viewpoint, count, modality, latency, dropouts, blur, lighting, body, grip, load, actuation, ball and physics. Change several without warning during play, restore earlier conditions, and extend to other bodies, games and goals. Compare equal-experience broad vs narrow training, frozen, cold, reset, broken associations, confidence-only and simple controls. Measure first exposure, within-flight and across-attempt gains, restart persistence, displaced wins and active retention. Require replicated behavioral gains robust to outliers.
-
-Keep a separate sealed test of the user's setup grounded in real logs, first gripper and external cameras, then wrist alone. Reserve fresh cases before tuning. No manual scene calibration, per-grip tuning or required sweep. Score every drop and wait, missed releases, false starts, timing, active vs passive hits, second and third strikes, centering, height near 16 cm, sustained runs and recovery. Require smooth coordinated whole-arm motion, measured settling after commands stop, safe abstention and real deadlines. Model jitter, overshoot and camera or paddle rebound. Separate simulation, replay and physical evidence.
+Use public, available observations only. Keep deployed actions free of scripted strokes, planning teachers, hidden setup labels and simulator state. Keep training or diagnostic assistance explicit. Report manual calibration and automatic probing separately.
 
 Qualify online table play under native physics with a continuously varied reactive opponent covering rapidly changing reachable shots. Target ≥99% legal replies and audit coverage and fallbacks. Require median ≥30 and ≤1 immediate failure in 24 fresh complete starts carrying memory, larger confirmation and independently verified 100+ streak. Opponent misses preserve streak, serves add zero, only arm failure ends it.
 
-Work and push only on rruhland/Fly-Connectome table-tennis. Follow the current handoff and PLUG_AND_PLAY.md. Preserve pinned studies, CL694, Reactive 8 and standard players. Use real-bouncing@aa3cc1bef6b0 read-only. No hardware access, live launcher, private data or motor-setting changes. Retain device calibration, independent stop and limits. Physical trials require explicit authorization and attendance.
+Work and push only on rruhland/Fly-Connectome table-tennis. Check the current handoff. Preserve pinned studies, CL694, Reactive 8 and standard players. Use real-bouncing@aa3cc1bef6b0 read-only. No hardware access, live launcher, private data or motor-setting changes. Retain device calibration, independent stop and limits. Physical trials require explicit authorization and attendance.
 
-Use short preregistered pilots, independent challenges, papers and code. Stop weak directions early. Push reproducible evidence and handoffs. Finish only with verified general adaptation, both transfer paths, retention, table qualification and safe deployment readiness. Require synchronized attended evidence for physical success.
+## Evaluation reference
 
-## Evidence for completion
-
-Keep three independent scorecards. An improvement on one cannot substitute for another.
+Separate these claims when evaluating a candidate. The experiments and architecture can change as evidence accumulates.
 
 | Test | Training allowed | What to verify |
 |---|---|---|
