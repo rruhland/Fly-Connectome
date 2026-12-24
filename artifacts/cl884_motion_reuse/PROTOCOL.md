@@ -1,0 +1,7 @@
+# CL884 · Is the effect of an adjustment specific to the launch?
+
+CL883 missed its criterion for training a policy. Before more search or distillation, check whether motion changes have a common effect at all. Apply each selected change, including failed searches, relative to every original opening. Use the recipient's forecast time and applied references. Compare stock and medium on identical commands at 0, ±1 and ±0.5 mm, including nominal losses. Verify controllers against the tape engine. No selection of a policy here.
+
+- Separate the same-opening diagonal from the 23 other adjustments. Report contact, nominal and all-five legal rates, openings with any solution and largest coverage by a single adjustment, and the median change in forward speed where both exits exist. Check the displaced stock returns.
+- For nominally legal medium diagonals report perturbed losses, contact clock changes, departure speed differences and contact loss. Count the six previously stable selections that still win at both intermediate heights.
+- If fewer than eight medium openings have ANY all-five solution from another opening, stop treating these displacements as reusable choices. If speed benefits generalize without legality, investigate the missing contact constraints or whether the changed demand is feasible at all. All data are assisted simulation diagnostics. Rechecking development openings cannot establish learning or generalization.
