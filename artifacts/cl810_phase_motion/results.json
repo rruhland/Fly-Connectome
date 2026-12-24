@@ -1,0 +1,879 @@
+{
+  "history": {
+    "all": {
+      "n": 504,
+      "observed": {
+        "path": 763,
+        "absoluteError": 0,
+        "material": 156,
+        "misses": 0,
+        "opposite": 0,
+        "falseAlarms": 0,
+        "reversalsInHold": 1
+      },
+      "quiet": {
+        "path": 803,
+        "absoluteError": 558,
+        "material": 200,
+        "misses": 23,
+        "opposite": 1,
+        "falseAlarms": 67,
+        "reversalsInHold": 0
+      },
+      "phase+": {
+        "path": 821,
+        "absoluteError": 602,
+        "material": 201,
+        "misses": 31,
+        "opposite": 1,
+        "falseAlarms": 76,
+        "reversalsInHold": 2
+      },
+      "phase-": {
+        "path": 823,
+        "absoluteError": 636,
+        "material": 196,
+        "misses": 32,
+        "opposite": 1,
+        "falseAlarms": 72,
+        "reversalsInHold": 0
+      }
+    },
+    "hold": {
+      "n": 180,
+      "observed": {
+        "path": 149,
+        "absoluteError": 0,
+        "material": 28,
+        "misses": 0,
+        "opposite": 0,
+        "falseAlarms": 0,
+        "reversalsInHold": 1
+      },
+      "quiet": {
+        "path": 156,
+        "absoluteError": 131,
+        "material": 35,
+        "misses": 5,
+        "opposite": 1,
+        "falseAlarms": 12,
+        "reversalsInHold": 0
+      },
+      "phase+": {
+        "path": 159,
+        "absoluteError": 164,
+        "material": 38,
+        "misses": 11,
+        "opposite": 1,
+        "falseAlarms": 21,
+        "reversalsInHold": 2
+      },
+      "phase-": {
+        "path": 184,
+        "absoluteError": 181,
+        "material": 37,
+        "misses": 8,
+        "opposite": 1,
+        "falseAlarms": 17,
+        "reversalsInHold": 0
+      }
+    },
+    "late": {
+      "n": 75,
+      "observed": {
+        "path": 19,
+        "absoluteError": 0,
+        "material": 0,
+        "misses": 0,
+        "opposite": 0,
+        "falseAlarms": 0,
+        "reversalsInHold": 0
+      },
+      "quiet": {
+        "path": 10,
+        "absoluteError": 23,
+        "material": 0,
+        "misses": 0,
+        "opposite": 0,
+        "falseAlarms": 0,
+        "reversalsInHold": 0
+      },
+      "phase+": {
+        "path": 10,
+        "absoluteError": 23,
+        "material": 0,
+        "misses": 0,
+        "opposite": 0,
+        "falseAlarms": 0,
+        "reversalsInHold": 0
+      },
+      "phase-": {
+        "path": 10,
+        "absoluteError": 23,
+        "material": 0,
+        "misses": 0,
+        "opposite": 0,
+        "falseAlarms": 0,
+        "reversalsInHold": 0
+      }
+    },
+    "adjacent": 120,
+    "material": 14,
+    "matched": [
+      {
+        "model": "observed",
+        "both": 120,
+        "material": 14
+      },
+      {
+        "model": "quiet",
+        "both": 45,
+        "material": 1
+      },
+      {
+        "model": "phase+",
+        "both": 45,
+        "material": 3
+      },
+      {
+        "model": "phase-",
+        "both": 42,
+        "material": 1
+      }
+    ],
+    "cases": [
+      {
+        "id": 51,
+        "axis": "shoulder",
+        "times": [
+          233.43,
+          266.69,
+          300.1
+        ],
+        "paths": [
+          [
+            -4,
+            2
+          ],
+          [
+            -2,
+            -1
+          ],
+          [
+            0,
+            -3
+          ],
+          [
+            -3,
+            0
+          ]
+        ]
+      },
+      {
+        "id": 51,
+        "axis": "shoulder",
+        "times": [
+          266.69,
+          300.1,
+          333.44
+        ],
+        "paths": [
+          [
+            2,
+            1
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            0,
+            -1
+          ]
+        ]
+      },
+      {
+        "id": 51,
+        "axis": "elbow",
+        "times": [
+          766.93,
+          799.93,
+          833.95
+        ],
+        "paths": [
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            -1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "id": 53,
+        "axis": "shoulder",
+        "times": [
+          866.85,
+          899.86,
+          933.5
+        ],
+        "paths": [
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            4,
+            0
+          ]
+        ]
+      },
+      {
+        "id": 54,
+        "axis": "shoulder",
+        "times": [
+          600.32,
+          633.12,
+          666.59
+        ],
+        "paths": [
+          [
+            -3,
+            -2
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            -2
+          ],
+          [
+            -3,
+            1
+          ]
+        ]
+      },
+      {
+        "id": 54,
+        "axis": "wrist",
+        "times": [
+          600.32,
+          633.12,
+          666.59
+        ],
+        "paths": [
+          [
+            -2,
+            0
+          ],
+          [
+            -3,
+            -1
+          ],
+          [
+            -1,
+            -3
+          ],
+          [
+            -5,
+            1
+          ]
+        ]
+      },
+      {
+        "id": 54,
+        "axis": "shoulder",
+        "times": [
+          633.12,
+          666.59,
+          699.76
+        ],
+        "paths": [
+          [
+            -2,
+            0
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            -2,
+            -1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      {
+        "id": 58,
+        "axis": "shoulder",
+        "times": [
+          99.57,
+          133.26,
+          165.97
+        ],
+        "paths": [
+          [
+            0,
+            -2
+          ],
+          [
+            0,
+            -2
+          ],
+          [
+            0,
+            -2
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      },
+      {
+        "id": 58,
+        "axis": "wrist",
+        "times": [
+          99.57,
+          133.26,
+          165.97
+        ],
+        "paths": [
+          [
+            -2,
+            0
+          ],
+          [
+            -3,
+            -2
+          ],
+          [
+            -1,
+            -4
+          ],
+          [
+            -5,
+            0
+          ]
+        ]
+      },
+      {
+        "id": 58,
+        "axis": "shoulder",
+        "times": [
+          133.26,
+          165.97,
+          199.09
+        ],
+        "paths": [
+          [
+            -2,
+            0
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            -2,
+            -2
+          ],
+          [
+            -1,
+            -2
+          ]
+        ]
+      },
+      {
+        "id": 58,
+        "axis": "elbow",
+        "times": [
+          399.44,
+          433.11,
+          466.6
+        ],
+        "paths": [
+          [
+            -5,
+            0
+          ],
+          [
+            -3,
+            -2
+          ],
+          [
+            -5,
+            0
+          ],
+          [
+            -1,
+            -4
+          ]
+        ]
+      },
+      {
+        "id": 58,
+        "axis": "wrist",
+        "times": [
+          399.44,
+          433.11,
+          466.6
+        ],
+        "paths": [
+          [
+            0,
+            -2
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            -2
+          ],
+          [
+            -2,
+            0
+          ]
+        ]
+      },
+      {
+        "id": 58,
+        "axis": "shoulder",
+        "times": [
+          666.21,
+          699.46,
+          732.46
+        ],
+        "paths": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            0
+          ]
+        ]
+      },
+      {
+        "id": 58,
+        "axis": "wrist",
+        "times": [
+          666.21,
+          699.46,
+          732.46
+        ],
+        "paths": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            5,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "seed": 80501,
+      "wait": false,
+      "events": 1,
+      "changed": 1,
+      "peakCounts": 1.9419141340860986,
+      "peakBaseMm": 1.1627577630524275
+    },
+    {
+      "seed": 80502,
+      "wait": false,
+      "events": 1,
+      "changed": 1,
+      "peakCounts": 1.8440344498950973,
+      "peakBaseMm": 0.6698288316778046
+    },
+    {
+      "seed": 80503,
+      "wait": false,
+      "events": 1,
+      "changed": 1,
+      "peakCounts": 1.8440344498950973,
+      "peakBaseMm": 0.6713178077798022
+    },
+    {
+      "seed": 80504,
+      "wait": false,
+      "events": 2,
+      "changed": 2,
+      "peakCounts": 1.9448907581149821,
+      "peakBaseMm": 0.5190660848823772
+    },
+    {
+      "seed": 80505,
+      "wait": false,
+      "events": 1,
+      "changed": 1,
+      "peakCounts": 1.9999999999999931,
+      "peakBaseMm": 0.4843549439408962
+    },
+    {
+      "seed": 80506,
+      "wait": false,
+      "events": 2,
+      "changed": 2,
+      "peakCounts": 1.999999999999995,
+      "peakBaseMm": 0.722113694872665
+    },
+    {
+      "seed": 80541,
+      "wait": true,
+      "events": 1,
+      "changed": 1,
+      "peakCounts": 0.9567707303146221,
+      "peakBaseMm": 0.12270108308514309
+    },
+    {
+      "seed": 80507,
+      "wait": false,
+      "events": 3,
+      "changed": 3,
+      "peakCounts": 2.000000000000029,
+      "peakBaseMm": 1.652872963805844
+    },
+    {
+      "seed": 80508,
+      "wait": false,
+      "events": 1,
+      "changed": 1,
+      "peakCounts": 1.8440344498950973,
+      "peakBaseMm": 0.6698288316778046
+    },
+    {
+      "seed": 80509,
+      "wait": false,
+      "events": 1,
+      "changed": 1,
+      "peakCounts": 1.9262247992515142,
+      "peakBaseMm": 0.22611182430062357
+    },
+    {
+      "seed": 80510,
+      "wait": false,
+      "events": 1,
+      "changed": 1,
+      "peakCounts": 1.8440344498950973,
+      "peakBaseMm": 0.6546387989511969
+    },
+    {
+      "seed": 80511,
+      "wait": false,
+      "events": 0,
+      "changed": 0,
+      "peakCounts": 0,
+      "peakBaseMm": 0
+    },
+    {
+      "seed": 80512,
+      "wait": false,
+      "events": 1,
+      "changed": 1,
+      "peakCounts": 1.9999999999999931,
+      "peakBaseMm": 0.7773431502253425
+    },
+    {
+      "seed": 80513,
+      "wait": false,
+      "events": 1,
+      "changed": 1,
+      "peakCounts": 0.8519753402120164,
+      "peakBaseMm": 0.4478208113016795
+    },
+    {
+      "seed": 80514,
+      "wait": false,
+      "events": 2,
+      "changed": 2,
+      "peakCounts": 1.9262247992515136,
+      "peakBaseMm": 1.0287865916373766
+    },
+    {
+      "seed": 80515,
+      "wait": false,
+      "events": 1,
+      "changed": 1,
+      "peakCounts": 1.9999999999999925,
+      "peakBaseMm": 1.1972285456682255
+    },
+    {
+      "seed": 80516,
+      "wait": false,
+      "events": 2,
+      "changed": 2,
+      "peakCounts": 2.0000000000000657,
+      "peakBaseMm": 1.4919891081704122
+    },
+    {
+      "seed": 80542,
+      "wait": true,
+      "events": 1,
+      "changed": 1,
+      "peakCounts": 1.8440344498950973,
+      "peakBaseMm": 0.6695382307288377
+    },
+    {
+      "seed": 80517,
+      "wait": false,
+      "events": 3,
+      "changed": 3,
+      "peakCounts": 1.9999999999999933,
+      "peakBaseMm": 1.595881143829736
+    },
+    {
+      "seed": 80518,
+      "wait": false,
+      "events": 1,
+      "changed": 1,
+      "peakCounts": 0.4259876701060082,
+      "peakBaseMm": 0.22379171641280607
+    },
+    {
+      "seed": 80519,
+      "wait": false,
+      "events": 1,
+      "changed": 1,
+      "peakCounts": 1.8440344498950973,
+      "peakBaseMm": 0.6820948153953961
+    },
+    {
+      "seed": 80520,
+      "wait": false,
+      "events": 2,
+      "changed": 2,
+      "peakCounts": 1.999999999999995,
+      "peakBaseMm": 1.3286945956797995
+    },
+    {
+      "seed": 80521,
+      "wait": false,
+      "events": 1,
+      "changed": 1,
+      "peakCounts": 1.9999999999999925,
+      "peakBaseMm": 0.5412499482872891
+    },
+    {
+      "seed": 80522,
+      "wait": false,
+      "events": 2,
+      "changed": 2,
+      "peakCounts": 1.3827584004206663,
+      "peakBaseMm": 0.22276431170907365
+    },
+    {
+      "seed": 80523,
+      "wait": false,
+      "events": 2,
+      "changed": 2,
+      "peakCounts": 1.9999999999999925,
+      "peakBaseMm": 2.6016766431665586
+    },
+    {
+      "seed": 80524,
+      "wait": false,
+      "events": 2,
+      "changed": 2,
+      "peakCounts": 1.791580679017825,
+      "peakBaseMm": 0.5582734165852694
+    },
+    {
+      "seed": 80525,
+      "wait": false,
+      "events": 0,
+      "changed": 0,
+      "peakCounts": 0,
+      "peakBaseMm": 0
+    },
+    {
+      "seed": 80526,
+      "wait": false,
+      "events": 2,
+      "changed": 2,
+      "peakCounts": 1.999999999999995,
+      "peakBaseMm": 1.0105976032337542
+    },
+    {
+      "seed": 80543,
+      "wait": true,
+      "events": 1,
+      "changed": 1,
+      "peakCounts": 1.7915806790178244,
+      "peakBaseMm": 0.5570025071609366
+    },
+    {
+      "seed": 80527,
+      "wait": false,
+      "events": 2,
+      "changed": 2,
+      "peakCounts": 1.9999999999999931,
+      "peakBaseMm": 1.0950056470608591
+    },
+    {
+      "seed": 80528,
+      "wait": false,
+      "events": 2,
+      "changed": 2,
+      "peakCounts": 1.9966674754663936,
+      "peakBaseMm": 0.9269335020822347
+    },
+    {
+      "seed": 80529,
+      "wait": false,
+      "events": 2,
+      "changed": 2,
+      "peakCounts": 1.3473034611111718,
+      "peakBaseMm": 0.23511291330113837
+    },
+    {
+      "seed": 80530,
+      "wait": false,
+      "events": 2,
+      "changed": 2,
+      "peakCounts": 2.000000000000029,
+      "peakBaseMm": 0.5075397306469047
+    },
+    {
+      "seed": 80531,
+      "wait": false,
+      "events": 1,
+      "changed": 1,
+      "peakCounts": 1.9999999999999938,
+      "peakBaseMm": 1.0818892780360332
+    },
+    {
+      "seed": 80532,
+      "wait": false,
+      "events": 1,
+      "changed": 1,
+      "peakCounts": 1.9999999999999571,
+      "peakBaseMm": 0.9440201602635042
+    },
+    {
+      "seed": 80533,
+      "wait": false,
+      "events": 2,
+      "changed": 2,
+      "peakCounts": 1.9999999999999931,
+      "peakBaseMm": 1.2063382681781991
+    },
+    {
+      "seed": 80534,
+      "wait": false,
+      "events": 2,
+      "changed": 2,
+      "peakCounts": 1.9999999999999938,
+      "peakBaseMm": 1.1058441967307522
+    },
+    {
+      "seed": 80535,
+      "wait": false,
+      "events": 0,
+      "changed": 0,
+      "peakCounts": 0,
+      "peakBaseMm": 0
+    },
+    {
+      "seed": 80536,
+      "wait": false,
+      "events": 2,
+      "changed": 2,
+      "peakCounts": 2.0000000000000293,
+      "peakBaseMm": 0.9720514022062813
+    },
+    {
+      "seed": 80544,
+      "wait": true,
+      "events": 0,
+      "changed": 0,
+      "peakCounts": 0,
+      "peakBaseMm": 0
+    },
+    {
+      "seed": 80537,
+      "wait": false,
+      "events": 2,
+      "changed": 2,
+      "peakCounts": 1.9999999999999938,
+      "peakBaseMm": 0.9449312441878548
+    },
+    {
+      "seed": 80538,
+      "wait": false,
+      "events": 2,
+      "changed": 2,
+      "peakCounts": 1.999999999999995,
+      "peakBaseMm": 0.6813402898904043
+    },
+    {
+      "seed": 80539,
+      "wait": false,
+      "events": 3,
+      "changed": 3,
+      "peakCounts": 2.0000000000000657,
+      "peakBaseMm": 1.1011885255609495
+    },
+    {
+      "seed": 80540,
+      "wait": false,
+      "events": 2,
+      "changed": 2,
+      "peakCounts": 1.9999999999999931,
+      "peakBaseMm": 0.9524145128810763
+    }
+  ]
+}
