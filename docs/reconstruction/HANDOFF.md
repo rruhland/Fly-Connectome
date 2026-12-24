@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 24 · CL885
+## Current checkpoint · December 24 · CL888
+
+**Remembering past drops improved simulated stopping forecasts. The advantage over a generic learner disappeared on public arm recordings.** Keep the [short objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve pinned studies, CL694, Reactive 8 and standard players. Use [the real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware access, motor settings, private data or live launchers. Physical tests require explicit authorization and attendance.
+
+- [CL886](../../artifacts/cl886_motion_prior/README.md) transferred joint changes and timing from 24 table games to eight simulated development drops. Full correlations gained two pairs over frozen in one room but only one near-target hit vs eight plain. Timing alone matched 19 active and eight near-target with 13.24 vs 17.14 measured turns/s. Greater stop excursion. Keep baseline.
+- [CL887](../../artifacts/cl887_stop_forecast/README.md) interrupted play before individual writes in 1,198 branches. Later peak displacement error .102° carry vs .121° reset but .103° with generic carry. Timing alone reduced reversals after a stop while increasing displacement. [CL888](../../artifacts/cl888_recorded_holds/README.md) found .145° on later real holds vs .033° quiet simulation. No behavior change justified. 36 focused tests passed. No fresh physical, retention or qualification claim.
+- **Open direction.** The simulator sometimes moves in the opposite direction to the recorded arm. Separate starting position and velocity errors at the beginning of a hold from incorrect subsequent response. Look at public Desk 65 activations 56 and 57, use all comparisons and account for the previous CL727 and CL809 results. A model conditioned on the current measured position and velocity may explain different behavior under the same commands. Keep this short. Return to closed-loop skill and transfer with matched controls. Avoid more covariance or damping sweeps.
+
+## Previous checkpoint · December 24 · CL885
 
 **Ten of 16 optimized returns on the high damping challenge disappeared when only the physics step around contact changed.** Keep the [short objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve the native engine, pinned studies, CL694, Reactive 8 and standard players. Use [the real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware access, motor settings, private data or live launchers. Physical tests require explicit authorization and attendance.
 
