@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 24 · CL865
+## Current checkpoint · December 24 · CL868
+
+**Simple position feedback prolonged two flexible-paddle runs from 6 and 7 active bounces to 40 and 83+. Median still 2.5.** Keep the [short objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve pinned studies, CL694, Reactive 8 and standard players. Use [the real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware access, motor settings, private data or live launchers. Physical tests require explicit authorization and attendance.
+
+- [CL866](../../artifacts/cl866_flight_error/README.md) compared centering along the shaft with learning from the next flight's velocity error. Eight reused CL864 drops and four waits per arm. At four seconds each single correction gave 38 active hits vs 31 unchanged. Combining them lost three near target. [CL868](../../artifacts/cl868_flight_ends/README.md) resolved open trials up to 30 s. Position 220 active, 134 near target vs learned error 121/62 and original 112/21. Position still +32 active without its best win. Two open. Use as a supplied comparator only. Reject that error rule.
+- [CL867](../../artifacts/cl867_roll_feedback/README.md) cut mean absolute roll error from .534° to .091° at 48 common contacts. Following the angle directly gave .078°. Each lost a fourth on 86409. Online reduced distance to center from 70 to 36 mm and lost upward speed, giving more passive collisions. Reject. Movement after expiry still matters.
+- **Next question.** Can public experience of which actions sustain lift change the short runs? The five unchanged seeds contributed just seven hits. Prioritize learning that carries across different drops, early hits, continued adaptation after changes and retention. Compare with the stronger position reference on fresh paired settings. Distinguish improved behavior from matching a desired wrist angle or predicting a joint. Keep setup assistance explicit. No real or table milestone in these studies.
+
+## Previous checkpoint · December 24 · CL865
 
 Follow the [short active goal](PLUG_AND_PLAY.md). Prioritize general adaptation and retained skills. Keep the personal setup test separate. Work only on table-tennis, preserve pinned records and standard players, and use [the hardware reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No access to hardware, private data, motor settings or live launchers. Physical trials require explicit authorization and attendance.
 
