@@ -1,0 +1,3 @@
+# CL991 · Does the veto actually keep the simulated arm still?
+
+Reissue the failed CL989 held descent (98924) on its exact preparation with the CL990 veto and CL816 continued upper envelope together. Reject the remainder of this attempt on a veto. Require the same detections up to the earlier decision, no start and no change from the prepared reference over the entire held trial. Check prediction, gate and issued trajectory under the simulated response. Measure movement even with a constant reference. Check every other CL989 grant for changes on the original prefix. Do not enable on hardware or alter historical results. No safety claim from this known case.
