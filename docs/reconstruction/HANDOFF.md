@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 24 · CL871
+## Current checkpoint · December 24 · CL874
+
+**A simpler online update gave 29 legal returns vs 19 ordinary online and 20 frozen across eight starts. Its median was three.** Keep the [short objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve pinned studies, CL694, Reactive 8 and standard players. Use [the real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware access, motor settings, private data or live launchers. Physical tests require explicit authorization and attendance.
+
+- [CL872](../../artifacts/cl872_local_contrast/README.md) learned camera contrast from stationary grip patches. Timely release recognition rose from 11 to 19 of 32. False starts rose from 15 to 21 of 80 including five additional substitutions. Reject. Stationary simulation only.
+- [CL873](../../artifacts/cl873_equal_action/README.md) replayed 28 prior bounce commands on six response variants. Penalizing changes to the inferred command under those conditions cost three total returns on eight complete table starts. Preserving the initial inverse and changing subsequent learning gained six with one loss.
+- [CL874](../../artifacts/cl874_precision_return/README.md) tried eight different openings with identical initial predictions. The specific pattern of variation gave 24 returns but 35 measured opening turns vs 29 original. Giving the four body features equal weight kept 29 turns and made 29 returns. That simpler control still used the total amount of variation per horizon. This was exploratory. Native replay passed on all 64 new games across CL873–874. Assisted and reused development setups. 43 focused tests passed.
+- **Open question.** Does the benefit survive on different starts with no bouncing information at all? A fixed half unit per feature approximates the CL873 trace divided by four. Compare identical initial coefficients and update vs freeze. Check whether the very short horizons identified in CL859 are dominating changes to commands. The inverse is learning its own actions, with no preference update from how the shot turned out. Avoid another parameter sweep. No live or qualification result.
+
+## Previous checkpoint · December 24 · CL871
 
 **The latest ball estimate helped on repeat drops and lost its advantage at switches. A delayed optical observation can measure small changes in flight time.** Keep the [short objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve pinned studies, CL694, Reactive 8 and standard players. Use [the real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware access, motor settings, private data or live launchers. Physical tests require explicit authorization and attendance.
 
