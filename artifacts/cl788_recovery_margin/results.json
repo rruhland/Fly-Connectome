@@ -1,0 +1,2886 @@
+{
+  "groups": {
+    "plain": [
+      {
+        "seed": 78501,
+        "flex": false,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": -20.768468824924806,
+        "needed": 119.09463782945758,
+        "rise": 24.525015662505695,
+        "previous_rise": 59.51530267434537,
+        "gap": 218.33333333333326,
+        "next": {
+          "lead": 216.66666666666669,
+          "best": 193.28686514782896,
+          "bound": 98.85897738478705,
+          "within": false,
+          "free": true,
+          "counts": [
+            0.0,
+            14.0,
+            25.0
+          ],
+          "saturated": 1,
+          "error": null
+        },
+        "request": {
+          "lead": 183.33333333333323,
+          "best": 183.34065569237487,
+          "bound": 61.24043406662399,
+          "within": false,
+          "free": true,
+          "counts": [
+            8.0,
+            19.0,
+            27.0
+          ],
+          "saturated": 0,
+          "error": 18.301061493025905
+        },
+        "revision": {
+          "lead": 49.999999999999936,
+          "best": -20.76846882492482,
+          "bound": -20.76846882492482,
+          "within": false,
+          "free": false,
+          "counts": [
+            10.0,
+            40.0,
+            45.0
+          ],
+          "saturated": 0,
+          "error": -0.6942342981536287
+        }
+      },
+      {
+        "seed": 78502,
+        "flex": false,
+        "level": 0.84,
+        "end": "edge",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": -17.317817065947853,
+        "needed": 50.000099999999996,
+        "rise": 59.61396074116686,
+        "previous_rise": 86.68712259826484,
+        "gap": 270.0,
+        "next": {
+          "lead": 268.3333333333334,
+          "best": 262.9718599823902,
+          "bound": 227.21269147372072,
+          "within": true,
+          "free": true,
+          "counts": [
+            15.0,
+            8.0,
+            8.0
+          ],
+          "saturated": 0,
+          "error": -251.1130486348816
+        },
+        "request": {
+          "lead": 201.66666666666666,
+          "best": 188.3549440358568,
+          "bound": 89.12864732922978,
+          "within": true,
+          "free": true,
+          "counts": [
+            14.0,
+            8.0,
+            17.0
+          ],
+          "saturated": 0,
+          "error": -5.351819743827813
+        },
+        "revision": {
+          "lead": 101.66666666666669,
+          "best": 113.19180750902689,
+          "bound": 77.46535006019475,
+          "within": true,
+          "free": true,
+          "counts": [
+            24.0,
+            32.0,
+            41.0
+          ],
+          "saturated": 0,
+          "error": 9.451680157756881
+        }
+      },
+      {
+        "seed": 78503,
+        "flex": true,
+        "level": 0.7,
+        "end": null,
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 78504,
+        "flex": true,
+        "level": 0.84,
+        "end": "edge",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 78505,
+        "flex": false,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": 33.283169023769126,
+        "needed": 50.000099999999996,
+        "rise": 49.25687964007791,
+        "previous_rise": 86.42744087522053,
+        "gap": 270.0,
+        "next": {
+          "lead": 261.66666666666663,
+          "best": 255.6105530237483,
+          "bound": 139.67552256424815,
+          "within": true,
+          "free": true,
+          "counts": [
+            5.0,
+            11.0,
+            35.0
+          ],
+          "saturated": 0,
+          "error": null
+        },
+        "request": {
+          "lead": 228.3333333333333,
+          "best": 247.96534167382967,
+          "bound": 101.45166676375642,
+          "within": true,
+          "free": true,
+          "counts": [
+            12.0,
+            17.0,
+            35.0
+          ],
+          "saturated": 0,
+          "error": 35.717074534721284
+        },
+        "revision": {
+          "lead": 94.99999999999997,
+          "best": 33.283169023769126,
+          "bound": 33.283169023769126,
+          "within": false,
+          "free": false,
+          "counts": [
+            28.0,
+            45.0,
+            65.0
+          ],
+          "saturated": 0,
+          "error": -12.2006386418394
+        }
+      },
+      {
+        "seed": 78506,
+        "flex": false,
+        "level": 0.84,
+        "end": null,
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 78507,
+        "flex": false,
+        "level": 0.84,
+        "end": null,
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 78508,
+        "flex": false,
+        "level": 0.7,
+        "end": "edge",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": 79.22170856095576,
+        "needed": 180.5622333817062,
+        "rise": 29.373986279211902,
+        "previous_rise": 51.455532300282435,
+        "gap": 195.00000000000006,
+        "next": {
+          "lead": 178.33333333333346,
+          "best": 246.34613604188004,
+          "bound": 162.64894602946188,
+          "within": false,
+          "free": true,
+          "counts": [
+            17.0,
+            0.0,
+            36.0
+          ],
+          "saturated": 1,
+          "error": -172.7570618830313
+        },
+        "request": {
+          "lead": 145.00000000000014,
+          "best": 231.83287120010314,
+          "bound": 161.3491272606827,
+          "within": false,
+          "free": true,
+          "counts": [
+            25.0,
+            6.0,
+            44.0
+          ],
+          "saturated": 0,
+          "error": 60.45942185143427
+        },
+        "revision": {
+          "lead": 11.666666666666714,
+          "best": 79.22170856095576,
+          "bound": 79.22170856095576,
+          "within": false,
+          "free": false,
+          "counts": [
+            25.0,
+            0.0,
+            48.0
+          ],
+          "saturated": 1,
+          "error": 32.07448134422863
+        }
+      },
+      {
+        "seed": 78509,
+        "flex": true,
+        "level": 0.84,
+        "end": null,
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 78510,
+        "flex": true,
+        "level": 0.7,
+        "end": "edge",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": -113.6083855388344,
+        "needed": 164.03552040775955,
+        "rise": 10.762092251978439,
+        "previous_rise": 54.816130887371905,
+        "gap": 203.33333333333337,
+        "next": {
+          "lead": 198.33333333333337,
+          "best": 76.65366484898077,
+          "bound": -54.47417377671634,
+          "within": false,
+          "free": false,
+          "counts": [
+            65.0,
+            0.0,
+            30.0
+          ],
+          "saturated": 1,
+          "error": -196.51599128281816
+        },
+        "request": {
+          "lead": 165.00000000000003,
+          "best": 14.655120238634051,
+          "bound": -54.47417377671632,
+          "within": false,
+          "free": false,
+          "counts": [
+            68.0,
+            8.0,
+            38.0
+          ],
+          "saturated": 0,
+          "error": 63.67929211227485
+        },
+        "revision": {
+          "lead": 31.666666666666732,
+          "best": -113.6083855388344,
+          "bound": -113.6083855388344,
+          "within": false,
+          "free": false,
+          "counts": [
+            44.0,
+            3.0,
+            35.0
+          ],
+          "saturated": 0,
+          "error": 8.989167614788629
+        }
+      },
+      {
+        "seed": 78511,
+        "flex": false,
+        "level": 0.84,
+        "end": null,
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 78512,
+        "flex": false,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 3,
+        "reason": "inactive",
+        "actual": 72.1359694152893,
+        "needed": 73.86486099093293,
+        "rise": 43.94116564199661,
+        "previous_rise": 77.55175197843981,
+        "gap": 245.0,
+        "next": {
+          "lead": 229.99999999999997,
+          "best": 247.05088252258236,
+          "bound": 167.99564390761876,
+          "within": true,
+          "free": true,
+          "counts": [
+            21.0,
+            22.0,
+            21.0
+          ],
+          "saturated": 0,
+          "error": null
+        },
+        "request": {
+          "lead": 196.66666666666666,
+          "best": 238.79940688228842,
+          "bound": 135.12507108729264,
+          "within": true,
+          "free": true,
+          "counts": [
+            24.0,
+            25.0,
+            24.0
+          ],
+          "saturated": 0,
+          "error": 11.290101436240985
+        },
+        "revision": {
+          "lead": 63.33333333333335,
+          "best": 72.1359694152893,
+          "bound": 72.1359694152893,
+          "within": false,
+          "free": false,
+          "counts": [
+            39.0,
+            12.0,
+            35.0
+          ],
+          "saturated": 0,
+          "error": 12.878063552608342
+        }
+      },
+      {
+        "seed": 78513,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 3,
+        "reason": "inactive",
+        "actual": 33.29875565513476,
+        "needed": 50.000099999999996,
+        "rise": 49.646763924550335,
+        "previous_rise": 97.34499520334941,
+        "gap": 278.3333333333332,
+        "next": {
+          "lead": 246.6666666666666,
+          "best": 272.2107101592507,
+          "bound": 168.95987433147747,
+          "within": true,
+          "free": true,
+          "counts": [
+            33.0,
+            19.0,
+            33.0
+          ],
+          "saturated": 0,
+          "error": null
+        },
+        "request": {
+          "lead": 213.33333333333326,
+          "best": 248.2576529142159,
+          "bound": 110.7316786546374,
+          "within": true,
+          "free": true,
+          "counts": [
+            33.0,
+            23.0,
+            33.0
+          ],
+          "saturated": 0,
+          "error": 53.315914107988746
+        },
+        "revision": {
+          "lead": 113.33333333333329,
+          "best": 54.58449985249386,
+          "bound": 54.58449985249386,
+          "within": true,
+          "free": true,
+          "counts": [
+            35.0,
+            40.0,
+            48.0
+          ],
+          "saturated": 0,
+          "error": 7.7786413357630035
+        }
+      },
+      {
+        "seed": 78514,
+        "flex": true,
+        "level": 0.84,
+        "end": null,
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 78515,
+        "flex": false,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 3,
+        "reason": "inactive",
+        "actual": 54.5253856577847,
+        "needed": 71.00196049424366,
+        "rise": 41.600058546820655,
+        "previous_rise": 74.47972607148608,
+        "gap": 243.3333333333333,
+        "next": {
+          "lead": 223.3333333333333,
+          "best": 242.11140678798856,
+          "bound": 164.11868716982354,
+          "within": true,
+          "free": true,
+          "counts": [
+            17.0,
+            21.0,
+            35.0
+          ],
+          "saturated": 0,
+          "error": null
+        },
+        "request": {
+          "lead": 189.99999999999994,
+          "best": 232.7678128203023,
+          "bound": 128.40871057101623,
+          "within": true,
+          "free": true,
+          "counts": [
+            21.0,
+            24.0,
+            35.0
+          ],
+          "saturated": 0,
+          "error": 15.573337879157823
+        },
+        "revision": {
+          "lead": 56.66666666666664,
+          "best": 54.5253856577847,
+          "bound": 54.5253856577847,
+          "within": false,
+          "free": false,
+          "counts": [
+            42.0,
+            0.0,
+            51.0
+          ],
+          "saturated": 1,
+          "error": 8.361104196568881
+        }
+      },
+      {
+        "seed": 78516,
+        "flex": false,
+        "level": 0.84,
+        "end": "edge",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 78517,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 3,
+        "reason": "inactive",
+        "actual": -108.0523782298569,
+        "needed": 50.000099999999996,
+        "rise": 29.4018055828384,
+        "previous_rise": 94.46929826500718,
+        "gap": 278.3333333333333,
+        "next": {
+          "lead": 260.0,
+          "best": 209.74186677850824,
+          "bound": 11.563946464778569,
+          "within": false,
+          "free": true,
+          "counts": [
+            16.0,
+            9.0,
+            25.0
+          ],
+          "saturated": 0,
+          "error": null
+        },
+        "request": {
+          "lead": 226.66666666666669,
+          "best": 189.0469681102888,
+          "bound": -41.10938093817307,
+          "within": false,
+          "free": true,
+          "counts": [
+            21.0,
+            15.0,
+            27.0
+          ],
+          "saturated": 0,
+          "error": 40.794902408604614
+        },
+        "revision": {
+          "lead": 93.33333333333339,
+          "best": -108.05237822985691,
+          "bound": -108.05237822985691,
+          "within": false,
+          "free": false,
+          "counts": [
+            25.0,
+            44.0,
+            55.0
+          ],
+          "saturated": 0,
+          "error": 5.412548435663189
+        }
+      },
+      {
+        "seed": 78518,
+        "flex": true,
+        "level": 0.84,
+        "end": "settled",
+        "failed": 2,
+        "reason": "second"
+      },
+      {
+        "seed": 78519,
+        "flex": true,
+        "level": 0.84,
+        "end": null,
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 78520,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 3,
+        "reason": "inactive",
+        "actual": 63.89651817327122,
+        "needed": 80.55643372520326,
+        "rise": 41.57191965518388,
+        "previous_rise": 77.40279845892492,
+        "gap": 243.3333333333334,
+        "next": {
+          "lead": 226.66666666666669,
+          "best": 210.37044259560247,
+          "bound": 128.09700072466845,
+          "within": true,
+          "free": true,
+          "counts": [
+            17.0,
+            25.0,
+            37.0
+          ],
+          "saturated": 0,
+          "error": -17.68217954324458
+        },
+        "request": {
+          "lead": 226.66666666666669,
+          "best": 210.37044259560247,
+          "bound": 128.09700072466845,
+          "within": true,
+          "free": true,
+          "counts": [
+            17.0,
+            25.0,
+            37.0
+          ],
+          "saturated": 0,
+          "error": -17.68217954324458
+        },
+        "revision": {
+          "lead": 60.00000000000006,
+          "best": 63.89651817327122,
+          "bound": 63.89651817327122,
+          "within": false,
+          "free": false,
+          "counts": [
+            26.0,
+            0.0,
+            45.0
+          ],
+          "saturated": 1,
+          "error": -12.597279266533533
+        }
+      },
+      {
+        "seed": 78521,
+        "flex": false,
+        "level": 0.84,
+        "end": null,
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 78522,
+        "flex": false,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": 0.11439797046504692,
+        "needed": 50.000099999999996,
+        "rise": 39.202029504933456,
+        "previous_rise": 81.20589323310507,
+        "gap": 258.3333333333333,
+        "next": {
+          "lead": 256.6666666666666,
+          "best": 251.00945879898944,
+          "bound": 174.3669569311302,
+          "within": true,
+          "free": true,
+          "counts": [
+            13.0,
+            2.0,
+            25.0
+          ],
+          "saturated": 0,
+          "error": -256.0946822873148
+        },
+        "request": {
+          "lead": 223.3333333333333,
+          "best": 204.15763785235058,
+          "bound": 74.37746409225952,
+          "within": true,
+          "free": true,
+          "counts": [
+            8.0,
+            5.0,
+            24.0
+          ],
+          "saturated": 0,
+          "error": 49.30726718447098
+        },
+        "revision": {
+          "lead": 56.66666666666664,
+          "best": 0.11439797046502997,
+          "bound": 0.11439797046502997,
+          "within": false,
+          "free": false,
+          "counts": [
+            10.0,
+            29.0,
+            59.0
+          ],
+          "saturated": 0,
+          "error": 3.0646648183152436
+        }
+      },
+      {
+        "seed": 78523,
+        "flex": true,
+        "level": 0.84,
+        "end": "edge",
+        "failed": 2,
+        "reason": "second"
+      },
+      {
+        "seed": 78524,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": -17.606478293410984,
+        "needed": 75.20446012794858,
+        "rise": 30.50792499681334,
+        "previous_rise": 73.76487035280554,
+        "gap": 241.66666666666669,
+        "next": {
+          "lead": 209.99999999999997,
+          "best": 193.82947545928735,
+          "bound": 64.86720929372729,
+          "within": false,
+          "free": true,
+          "counts": [
+            21.0,
+            17.0,
+            28.0
+          ],
+          "saturated": 0,
+          "error": -8.285935114169085
+        },
+        "request": {
+          "lead": 209.99999999999997,
+          "best": 193.82947545928735,
+          "bound": 64.86720929372729,
+          "within": false,
+          "free": true,
+          "counts": [
+            21.0,
+            17.0,
+            28.0
+          ],
+          "saturated": 0,
+          "error": -8.285935114169085
+        },
+        "revision": {
+          "lead": 76.66666666666666,
+          "best": -17.606478293410984,
+          "bound": -17.606478293410984,
+          "within": false,
+          "free": false,
+          "counts": [
+            45.0,
+            0.0,
+            46.0
+          ],
+          "saturated": 1,
+          "error": -8.845198053791137
+        }
+      }
+    ],
+    "teacher": [
+      {
+        "seed": 77501,
+        "flex": false,
+        "level": 0.7,
+        "end": "edge",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77501,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": -216.76618038297065,
+        "needed": 144.29256759602717,
+        "rise": 5.143487264932446,
+        "previous_rise": 70.10040941672513,
+        "gap": 221.6666666666668,
+        "next": {
+          "lead": 210.00000000000009,
+          "best": 45.03703158179126,
+          "bound": -147.43100487018052,
+          "within": false,
+          "free": false,
+          "counts": [
+            0.0,
+            19.0,
+            22.0
+          ],
+          "saturated": 1,
+          "error": -2.118922012994462
+        },
+        "request": {
+          "lead": 210.00000000000009,
+          "best": 45.03703158179126,
+          "bound": -147.43100487018052,
+          "within": false,
+          "free": false,
+          "counts": [
+            0.0,
+            19.0,
+            22.0
+          ],
+          "saturated": 1,
+          "error": -2.118922012994462
+        },
+        "revision": {
+          "lead": 43.33333333333344,
+          "best": -216.76618038297065,
+          "bound": -216.76618038297065,
+          "within": false,
+          "free": false,
+          "counts": [
+            0.0,
+            41.0,
+            38.0
+          ],
+          "saturated": 1,
+          "error": -0.7292896095032475
+        }
+      },
+      {
+        "seed": 77505,
+        "flex": false,
+        "level": 0.7,
+        "end": null,
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77505,
+        "flex": true,
+        "level": 0.7,
+        "end": null,
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77502,
+        "flex": false,
+        "level": 0.7,
+        "end": "settled",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77502,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": -128.86940687484855,
+        "needed": 50.000099999999996,
+        "rise": 29.950273354376094,
+        "previous_rise": 99.36112537773909,
+        "gap": 288.3333333333334,
+        "next": {
+          "lead": 270.0,
+          "best": 226.54348956539022,
+          "bound": 12.73572929819873,
+          "within": false,
+          "free": true,
+          "counts": [
+            1.0,
+            21.0,
+            23.0
+          ],
+          "saturated": 0,
+          "error": null
+        },
+        "request": {
+          "lead": 236.66666666666669,
+          "best": 200.96683072985186,
+          "bound": -45.409873039414016,
+          "within": false,
+          "free": true,
+          "counts": [
+            9.0,
+            24.0,
+            26.0
+          ],
+          "saturated": 0,
+          "error": 55.90891589193547
+        },
+        "revision": {
+          "lead": 70.00000000000006,
+          "best": -128.86940687484855,
+          "bound": -128.86940687484855,
+          "within": false,
+          "free": false,
+          "counts": [
+            19.0,
+            56.0,
+            59.0
+          ],
+          "saturated": 0,
+          "error": 4.670434006922131
+        }
+      },
+      {
+        "seed": 77506,
+        "flex": false,
+        "level": 0.7,
+        "end": "edge",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77506,
+        "flex": true,
+        "level": 0.7,
+        "end": null,
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77503,
+        "flex": false,
+        "level": 0.7,
+        "end": "edge",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77503,
+        "flex": true,
+        "level": 0.7,
+        "end": "edge",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77507,
+        "flex": false,
+        "level": 0.7,
+        "end": "settled",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77507,
+        "flex": true,
+        "level": 0.7,
+        "end": null,
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77504,
+        "flex": false,
+        "level": 0.7,
+        "end": "edge",
+        "failed": 4,
+        "reason": "absent"
+      },
+      {
+        "seed": 77504,
+        "flex": true,
+        "level": 0.7,
+        "end": "edge",
+        "failed": 3,
+        "reason": "inactive",
+        "actual": 48.45764459401281,
+        "needed": 50.000099999999996,
+        "rise": 45.974968349749204,
+        "previous_rise": 83.28333676085332,
+        "gap": 258.33333333333337,
+        "next": {
+          "lead": 248.3333333333333,
+          "best": 293.11405556727215,
+          "bound": 185.32400541585093,
+          "within": true,
+          "free": true,
+          "counts": [
+            29.0,
+            10.0,
+            22.0
+          ],
+          "saturated": 0,
+          "error": null
+        },
+        "request": {
+          "lead": 214.99999999999997,
+          "best": 266.4390150334381,
+          "bound": 112.89338252553888,
+          "within": true,
+          "free": true,
+          "counts": [
+            30.0,
+            16.0,
+            25.0
+          ],
+          "saturated": 0,
+          "error": 22.08749348476513
+        },
+        "revision": {
+          "lead": 81.66666666666667,
+          "best": 48.45764459401281,
+          "bound": 48.45764459401281,
+          "within": false,
+          "free": false,
+          "counts": [
+            50.0,
+            4.0,
+            47.0
+          ],
+          "saturated": 0,
+          "error": 2.629831556917761
+        }
+      },
+      {
+        "seed": 77508,
+        "flex": false,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": -44.78573407638669,
+        "needed": 120.74073182160477,
+        "rise": 21.537930870654247,
+        "previous_rise": 59.744507449411884,
+        "gap": 218.33333333333326,
+        "next": {
+          "lead": 216.66666666666657,
+          "best": 233.84147115882453,
+          "bound": 149.31944434100618,
+          "within": true,
+          "free": true,
+          "counts": [
+            28.0,
+            0.0,
+            31.0
+          ],
+          "saturated": 1,
+          "error": -202.32046944432125
+        },
+        "request": {
+          "lead": 149.99999999999991,
+          "best": 202.90189713430777,
+          "bound": 43.37297138814348,
+          "within": false,
+          "free": true,
+          "counts": [
+            24.0,
+            15.0,
+            38.0
+          ],
+          "saturated": 0,
+          "error": 78.85577323341953
+        },
+        "revision": {
+          "lead": 49.999999999999936,
+          "best": -44.785734076386696,
+          "bound": -44.785734076386696,
+          "within": false,
+          "free": false,
+          "counts": [
+            48.0,
+            5.0,
+            61.0
+          ],
+          "saturated": 0,
+          "error": 14.245005477690697
+        }
+      },
+      {
+        "seed": 77508,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": null,
+        "reason": "through"
+      }
+    ],
+    "aim": [
+      {
+        "seed": 77501,
+        "flex": false,
+        "level": 0.7,
+        "end": "edge",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77501,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": -229.42542192727916,
+        "needed": 160.45702293231616,
+        "rise": 3.678499918787111,
+        "previous_rise": 68.9585168446104,
+        "gap": 216.66666666666657,
+        "next": {
+          "lead": 201.66666666666654,
+          "best": 45.63766017270042,
+          "bound": -153.51827358013077,
+          "within": false,
+          "free": false,
+          "counts": [
+            0.0,
+            18.0,
+            22.0
+          ],
+          "saturated": 1,
+          "error": 2.8769412341649314
+        },
+        "request": {
+          "lead": 201.66666666666654,
+          "best": 45.63766017270042,
+          "bound": -153.51827358013077,
+          "within": false,
+          "free": false,
+          "counts": [
+            0.0,
+            18.0,
+            22.0
+          ],
+          "saturated": 1,
+          "error": 2.8769412341649314
+        },
+        "revision": {
+          "lead": 34.99999999999992,
+          "best": -229.4254219272792,
+          "bound": -229.4254219272792,
+          "within": false,
+          "free": false,
+          "counts": [
+            1.0,
+            42.0,
+            39.0
+          ],
+          "saturated": 0,
+          "error": 1.9483524202354996
+        }
+      },
+      {
+        "seed": 77505,
+        "flex": false,
+        "level": 0.7,
+        "end": "settled",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77505,
+        "flex": true,
+        "level": 0.7,
+        "end": null,
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77502,
+        "flex": false,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": 37.48037677080833,
+        "needed": 70.08041969998763,
+        "rise": 39.1132018613677,
+        "previous_rise": 69.87230409555298,
+        "gap": 240.0,
+        "next": {
+          "lead": 233.3333333333333,
+          "best": 299.92847788132735,
+          "bound": 241.09391604883487,
+          "within": true,
+          "free": true,
+          "counts": [
+            10.0,
+            19.0,
+            30.0
+          ],
+          "saturated": 0,
+          "error": -221.91607748729137
+        },
+        "request": {
+          "lead": 199.99999999999994,
+          "best": 252.19845515472582,
+          "bound": 132.81065606409382,
+          "within": true,
+          "free": true,
+          "counts": [
+            12.0,
+            11.0,
+            30.0
+          ],
+          "saturated": 0,
+          "error": 79.12291601624521
+        },
+        "revision": {
+          "lead": 66.66666666666666,
+          "best": 41.80356366529812,
+          "bound": 41.80356366529812,
+          "within": false,
+          "free": false,
+          "counts": [
+            26.0,
+            43.0,
+            62.0
+          ],
+          "saturated": 0,
+          "error": 12.372122453644385
+        }
+      },
+      {
+        "seed": 77502,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": -273.54588456370544,
+        "needed": 53.863105037958384,
+        "rise": 7.169495464279967,
+        "previous_rise": 83.11775732307278,
+        "gap": 255.0,
+        "next": {
+          "lead": 233.3333333333334,
+          "best": 103.37246884232972,
+          "bound": -145.92563775407524,
+          "within": false,
+          "free": true,
+          "counts": [
+            8.0,
+            14.0,
+            23.0
+          ],
+          "saturated": 0,
+          "error": null
+        },
+        "request": {
+          "lead": 200.00000000000006,
+          "best": 85.92690825525284,
+          "bound": -192.75636058707607,
+          "within": false,
+          "free": true,
+          "counts": [
+            15.0,
+            19.0,
+            26.0
+          ],
+          "saturated": 0,
+          "error": 82.93541007490468
+        },
+        "revision": {
+          "lead": 33.333333333333435,
+          "best": -273.54588456370544,
+          "bound": -273.54588456370544,
+          "within": false,
+          "free": false,
+          "counts": [
+            23.0,
+            45.0,
+            51.0
+          ],
+          "saturated": 0,
+          "error": 12.697772416744968
+        }
+      },
+      {
+        "seed": 77506,
+        "flex": false,
+        "level": 0.7,
+        "end": "edge",
+        "failed": 4,
+        "reason": "absent"
+      },
+      {
+        "seed": 77506,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77503,
+        "flex": false,
+        "level": 0.7,
+        "end": "edge",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77503,
+        "flex": true,
+        "level": 0.7,
+        "end": "edge",
+        "failed": 4,
+        "reason": "absent"
+      },
+      {
+        "seed": 77507,
+        "flex": false,
+        "level": 0.7,
+        "end": "settled",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77507,
+        "flex": true,
+        "level": 0.7,
+        "end": null,
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77504,
+        "flex": false,
+        "level": 0.7,
+        "end": "edge",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": -22.10119684278126,
+        "needed": 105.61015352675693,
+        "rise": 26.00753527490471,
+        "previous_rise": 63.226560648468656,
+        "gap": 224.99999999999997,
+        "next": {
+          "lead": 200.00000000000006,
+          "best": 190.83807426489145,
+          "bound": 115.0264630850586,
+          "within": true,
+          "free": true,
+          "counts": [
+            28.0,
+            0.0,
+            24.0
+          ],
+          "saturated": 1,
+          "error": null
+        },
+        "request": {
+          "lead": 166.66666666666663,
+          "best": 182.20748342600146,
+          "bound": 86.94692211228988,
+          "within": false,
+          "free": true,
+          "counts": [
+            30.0,
+            8.0,
+            27.0
+          ],
+          "saturated": 0,
+          "error": 32.40044034768841
+        },
+        "revision": {
+          "lead": 33.33333333333333,
+          "best": -22.101196842781263,
+          "bound": -22.101196842781263,
+          "within": false,
+          "free": false,
+          "counts": [
+            60.0,
+            0.0,
+            43.0
+          ],
+          "saturated": 1,
+          "error": 16.626916975706397
+        }
+      },
+      {
+        "seed": 77504,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": -349.6775690645232,
+        "needed": 179.9341811250803,
+        "rise": 0.04955136599430615,
+        "previous_rise": 57.81182933820374,
+        "gap": 201.66666666666666,
+        "next": {
+          "lead": 186.66666666666677,
+          "best": 46.18546124497699,
+          "bound": -191.0764952226084,
+          "within": false,
+          "free": false,
+          "counts": [
+            27.0,
+            0.0,
+            23.0
+          ],
+          "saturated": 1,
+          "error": null
+        },
+        "request": {
+          "lead": 153.33333333333331,
+          "best": 31.981716958508795,
+          "bound": -242.08984071347564,
+          "within": false,
+          "free": false,
+          "counts": [
+            29.0,
+            8.0,
+            26.0
+          ],
+          "saturated": 0,
+          "error": 49.43338863178914
+        },
+        "revision": {
+          "lead": 20.000000000000018,
+          "best": -349.6775690645232,
+          "bound": -349.6775690645232,
+          "within": false,
+          "free": false,
+          "counts": [
+            61.0,
+            0.0,
+            42.0
+          ],
+          "saturated": 1,
+          "error": 16.8176962037494
+        }
+      },
+      {
+        "seed": 77508,
+        "flex": false,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": 6.1663445434747555,
+        "needed": 126.65146365565072,
+        "rise": 26.908380556719784,
+        "previous_rise": 57.869538322221345,
+        "gap": 214.99999999999997,
+        "next": {
+          "lead": 204.99999999999986,
+          "best": 198.9585198048925,
+          "bound": 136.171509957366,
+          "within": true,
+          "free": true,
+          "counts": [
+            27.0,
+            3.0,
+            36.0
+          ],
+          "saturated": 0,
+          "error": -199.36277759369025
+        },
+        "request": {
+          "lead": 171.66666666666652,
+          "best": 183.54140580956064,
+          "bound": 94.15841582401852,
+          "within": false,
+          "free": true,
+          "counts": [
+            19.0,
+            11.0,
+            43.0
+          ],
+          "saturated": 0,
+          "error": 42.319433200333044
+        },
+        "revision": {
+          "lead": 38.33333333333322,
+          "best": 6.1663445434747555,
+          "bound": 6.1663445434747555,
+          "within": false,
+          "free": false,
+          "counts": [
+            39.0,
+            0.0,
+            61.0
+          ],
+          "saturated": 1,
+          "error": 14.313244456449326
+        }
+      },
+      {
+        "seed": 77508,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": -136.23037772304153,
+        "needed": 77.16211667751355,
+        "rise": 16.484178551165364,
+        "previous_rise": 72.2186530821839,
+        "gap": 240.0000000000001,
+        "next": {
+          "lead": 211.66666666666666,
+          "best": 162.92851201977803,
+          "bound": 16.43190296481452,
+          "within": false,
+          "free": true,
+          "counts": [
+            22.0,
+            8.0,
+            47.0
+          ],
+          "saturated": 0,
+          "error": null
+        },
+        "request": {
+          "lead": 178.33333333333334,
+          "best": 148.47365311685317,
+          "bound": -51.39305626148926,
+          "within": false,
+          "free": true,
+          "counts": [
+            25.0,
+            15.0,
+            44.0
+          ],
+          "saturated": 0,
+          "error": 35.02766883690289
+        },
+        "revision": {
+          "lead": 78.33333333333337,
+          "best": -136.23037772304153,
+          "bound": -136.23037772304153,
+          "within": false,
+          "free": false,
+          "counts": [
+            49.0,
+            0.0,
+            67.0
+          ],
+          "saturated": 1,
+          "error": 2.8560361572051995
+        }
+      }
+    ],
+    "response": [
+      {
+        "seed": 77501,
+        "flex": false,
+        "level": 0.7,
+        "end": "edge",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77501,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 3,
+        "reason": "inactive",
+        "actual": 46.36986116462777,
+        "needed": 50.000099999999996,
+        "rise": 55.508955202540115,
+        "previous_rise": 99.54057112824243,
+        "gap": 284.99999999999994,
+        "next": {
+          "lead": 278.3333333333333,
+          "best": 246.62994821863532,
+          "bound": 143.29866114932088,
+          "within": true,
+          "free": true,
+          "counts": [
+            16.0,
+            14.0,
+            18.0
+          ],
+          "saturated": 0,
+          "error": null
+        },
+        "request": {
+          "lead": 245.0,
+          "best": 218.95144285176983,
+          "bound": 101.71954896534797,
+          "within": true,
+          "free": true,
+          "counts": [
+            21.0,
+            19.0,
+            22.0
+          ],
+          "saturated": 0,
+          "error": -9.618043571133828
+        },
+        "revision": {
+          "lead": 111.66666666666669,
+          "best": 47.37366797184592,
+          "bound": 47.37366797184592,
+          "within": false,
+          "free": false,
+          "counts": [
+            16.0,
+            44.0,
+            51.0
+          ],
+          "saturated": 0,
+          "error": -19.052976386950803
+        }
+      },
+      {
+        "seed": 77505,
+        "flex": false,
+        "level": 0.7,
+        "end": "settled",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77505,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77502,
+        "flex": false,
+        "level": 0.7,
+        "end": "settled",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77502,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": -257.0230167535267,
+        "needed": 50.000099999999996,
+        "rise": 10.573988919557141,
+        "previous_rise": 84.25210917517437,
+        "gap": 263.33333333333354,
+        "next": {
+          "lead": 245.0000000000001,
+          "best": 132.49980950234564,
+          "bound": -127.4355522442799,
+          "within": false,
+          "free": true,
+          "counts": [
+            0.0,
+            23.0,
+            20.0
+          ],
+          "saturated": 1,
+          "error": null
+        },
+        "request": {
+          "lead": 211.66666666666677,
+          "best": 109.61543665992885,
+          "bound": -181.67975241643614,
+          "within": false,
+          "free": true,
+          "counts": [
+            8.0,
+            26.0,
+            24.0
+          ],
+          "saturated": 0,
+          "error": 73.9262955784985
+        },
+        "revision": {
+          "lead": 45.00000000000015,
+          "best": -257.0230167535267,
+          "bound": -257.0230167535267,
+          "within": false,
+          "free": false,
+          "counts": [
+            18.0,
+            53.0,
+            53.0
+          ],
+          "saturated": 0,
+          "error": 9.818996699126004
+        }
+      },
+      {
+        "seed": 77506,
+        "flex": false,
+        "level": 0.7,
+        "end": "edge",
+        "failed": 3,
+        "reason": "inactive",
+        "actual": 47.835219352234496,
+        "needed": 50.000099999999996,
+        "rise": 87.30205271640423,
+        "previous_rise": 160.61901011926145,
+        "gap": 361.6666666666666,
+        "next": {
+          "lead": 331.6666666666667,
+          "best": 284.342869251897,
+          "bound": 248.88774316454078,
+          "within": true,
+          "free": true,
+          "counts": [
+            16.0,
+            15.0,
+            20.0
+          ],
+          "saturated": 0,
+          "error": null
+        },
+        "request": {
+          "lead": 298.3333333333333,
+          "best": 273.85188005125644,
+          "bound": 241.51618780403143,
+          "within": true,
+          "free": true,
+          "counts": [
+            21.0,
+            20.0,
+            24.0
+          ],
+          "saturated": 0,
+          "error": 39.08031660177835
+        },
+        "revision": {
+          "lead": 164.99999999999991,
+          "best": 209.15820992788161,
+          "bound": 138.82810461311766,
+          "within": true,
+          "free": true,
+          "counts": [
+            29.0,
+            34.0,
+            35.0
+          ],
+          "saturated": 0,
+          "error": 11.589782728899767
+        }
+      },
+      {
+        "seed": 77506,
+        "flex": true,
+        "level": 0.7,
+        "end": "edge",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": 19.72289263523435,
+        "needed": 50.000099999999996,
+        "rise": 55.01548173922824,
+        "previous_rise": 107.86709574239734,
+        "gap": 296.66666666666663,
+        "next": {
+          "lead": 273.3333333333333,
+          "best": 261.1081940795475,
+          "bound": 162.38470598653316,
+          "within": true,
+          "free": true,
+          "counts": [
+            5.0,
+            17.0,
+            28.0
+          ],
+          "saturated": 0,
+          "error": null
+        },
+        "request": {
+          "lead": 240.0,
+          "best": 233.75277533524945,
+          "bound": 116.58599922442153,
+          "within": true,
+          "free": true,
+          "counts": [
+            12.0,
+            21.0,
+            30.0
+          ],
+          "saturated": 0,
+          "error": 85.59213510266473
+        },
+        "revision": {
+          "lead": 106.66666666666669,
+          "best": 47.26995885759147,
+          "bound": 47.26995885759147,
+          "within": false,
+          "free": false,
+          "counts": [
+            20.0,
+            44.0,
+            47.0
+          ],
+          "saturated": 0,
+          "error": 13.08578561488316
+        }
+      },
+      {
+        "seed": 77503,
+        "flex": false,
+        "level": 0.7,
+        "end": "edge",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77503,
+        "flex": true,
+        "level": 0.7,
+        "end": "edge",
+        "failed": 4,
+        "reason": "absent"
+      },
+      {
+        "seed": 77507,
+        "flex": false,
+        "level": 0.7,
+        "end": "settled",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77507,
+        "flex": true,
+        "level": 0.7,
+        "end": null,
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77504,
+        "flex": false,
+        "level": 0.7,
+        "end": "edge",
+        "failed": 3,
+        "reason": "inactive",
+        "actual": 11.087096973556763,
+        "needed": 92.02406691401262,
+        "rise": 32.12071290533515,
+        "previous_rise": 75.24772811098954,
+        "gap": 238.33333333333334,
+        "next": {
+          "lead": 226.66666666666669,
+          "best": 221.16595909211097,
+          "bound": 121.94565811485032,
+          "within": true,
+          "free": true,
+          "counts": [
+            16.0,
+            14.0,
+            19.0
+          ],
+          "saturated": 0,
+          "error": null
+        },
+        "request": {
+          "lead": 193.33333333333337,
+          "best": 211.2356367366486,
+          "bound": 87.0391113535277,
+          "within": false,
+          "free": true,
+          "counts": [
+            21.0,
+            19.0,
+            23.0
+          ],
+          "saturated": 0,
+          "error": 37.97782892799917
+        },
+        "revision": {
+          "lead": 60.00000000000006,
+          "best": 11.087096973556768,
+          "bound": 11.087096973556768,
+          "within": false,
+          "free": false,
+          "counts": [
+            44.0,
+            2.0,
+            44.0
+          ],
+          "saturated": 0,
+          "error": 14.03218852068855
+        }
+      },
+      {
+        "seed": 77504,
+        "flex": true,
+        "level": 0.7,
+        "end": "edge",
+        "failed": 3,
+        "reason": "inactive",
+        "actual": -53.78274196106505,
+        "needed": 83.10153405024165,
+        "rise": 24.888007978085476,
+        "previous_rise": 76.6048464737242,
+        "gap": 241.66666666666663,
+        "next": {
+          "lead": 233.3333333333333,
+          "best": 208.65796381204746,
+          "bound": 69.59710593039043,
+          "within": false,
+          "free": true,
+          "counts": [
+            16.0,
+            14.0,
+            19.0
+          ],
+          "saturated": 0,
+          "error": null
+        },
+        "request": {
+          "lead": 199.99999999999994,
+          "best": 187.65324398086375,
+          "bound": 21.6995326399851,
+          "within": false,
+          "free": true,
+          "counts": [
+            21.0,
+            19.0,
+            23.0
+          ],
+          "saturated": 0,
+          "error": 31.31116226133257
+        },
+        "revision": {
+          "lead": 66.66666666666666,
+          "best": -53.78274196106506,
+          "bound": -53.78274196106506,
+          "within": false,
+          "free": false,
+          "counts": [
+            45.0,
+            2.0,
+            45.0
+          ],
+          "saturated": 0,
+          "error": 6.3501998714374785
+        }
+      },
+      {
+        "seed": 77508,
+        "flex": false,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": -118.82211482997249,
+        "needed": 209.16142982682882,
+        "rise": 7.1314185948294435,
+        "previous_rise": 46.9318587617928,
+        "gap": 183.33333333333334,
+        "next": {
+          "lead": 168.33333333333334,
+          "best": 118.78718732116559,
+          "bound": 63.887445378280766,
+          "within": false,
+          "free": false,
+          "counts": [
+            21.0,
+            0.0,
+            34.0
+          ],
+          "saturated": 1,
+          "error": -164.10992138165537
+        },
+        "request": {
+          "lead": 135.0,
+          "best": 96.36546587213398,
+          "bound": 4.212334345051596,
+          "within": false,
+          "free": false,
+          "counts": [
+            13.0,
+            0.0,
+            40.0
+          ],
+          "saturated": 1,
+          "error": 64.53841302426689
+        },
+        "revision": {
+          "lead": 1.6666666666667052,
+          "best": -118.82211482997249,
+          "bound": -118.82211482997249,
+          "within": false,
+          "free": false,
+          "counts": [
+            29.0,
+            0.0,
+            56.0
+          ],
+          "saturated": 1,
+          "error": 32.66474913578621
+        }
+      },
+      {
+        "seed": 77508,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": -203.2272653465798,
+        "needed": 68.72095640046727,
+        "rise": 11.216532458062014,
+        "previous_rise": 73.82217058361832,
+        "gap": 243.3333333333333,
+        "next": {
+          "lead": 223.33333333333317,
+          "best": 153.86108133361424,
+          "bound": -62.67360047213742,
+          "within": false,
+          "free": true,
+          "counts": [
+            15.0,
+            0.0,
+            29.0
+          ],
+          "saturated": 1,
+          "error": null
+        },
+        "request": {
+          "lead": 189.99999999999983,
+          "best": 135.81599406932625,
+          "bound": -119.29185783176955,
+          "within": false,
+          "free": true,
+          "counts": [
+            20.0,
+            8.0,
+            30.0
+          ],
+          "saturated": 0,
+          "error": 47.80409004338515
+        },
+        "revision": {
+          "lead": 56.66666666666653,
+          "best": -203.2272653465798,
+          "bound": -203.2272653465798,
+          "within": false,
+          "free": false,
+          "counts": [
+            45.0,
+            0.0,
+            59.0
+          ],
+          "saturated": 1,
+          "error": 10.170278453334847
+        }
+      }
+    ],
+    "public": [
+      {
+        "seed": 77501,
+        "flex": false,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": 95.25279845674478,
+        "needed": 91.17418428858252,
+        "rise": 44.87893025644364,
+        "previous_rise": 68.48518583060734,
+        "gap": 233.3333333333333,
+        "next": {
+          "lead": 216.66666666666657,
+          "best": 215.55225478835243,
+          "bound": 155.4080868193005,
+          "within": true,
+          "free": true,
+          "counts": [
+            3.0,
+            16.0,
+            39.0
+          ],
+          "saturated": 0,
+          "error": -26.310319681681847
+        },
+        "request": {
+          "lead": 216.66666666666657,
+          "best": 215.55225478835243,
+          "bound": 155.4080868193005,
+          "within": true,
+          "free": true,
+          "counts": [
+            3.0,
+            16.0,
+            39.0
+          ],
+          "saturated": 0,
+          "error": -26.310319681681847
+        },
+        "revision": {
+          "lead": 49.999999999999936,
+          "best": 95.25279845674478,
+          "bound": 95.25279845674478,
+          "within": true,
+          "free": true,
+          "counts": [
+            0.0,
+            30.0,
+            51.0
+          ],
+          "saturated": 1,
+          "error": -4.111530260128449
+        }
+      },
+      {
+        "seed": 77501,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 3,
+        "reason": "inactive",
+        "actual": -12.301897232268587,
+        "needed": 61.946234386823036,
+        "rise": 34.131578326993,
+        "previous_rise": 77.91037091271711,
+        "gap": 247.0,
+        "next": {
+          "lead": 240.3333333333334,
+          "best": 215.29922920617977,
+          "bound": 103.3026838278553,
+          "within": true,
+          "free": true,
+          "counts": [
+            25.0,
+            24.0,
+            24.0
+          ],
+          "saturated": 0,
+          "error": null
+        },
+        "request": {
+          "lead": 207.00000000000009,
+          "best": 192.9295397259847,
+          "bound": 53.245011428443235,
+          "within": false,
+          "free": true,
+          "counts": [
+            27.0,
+            27.0,
+            27.0
+          ],
+          "saturated": 0,
+          "error": -4.842773183499349
+        },
+        "revision": {
+          "lead": 73.66666666666677,
+          "best": -12.3018972322686,
+          "bound": -12.3018972322686,
+          "within": false,
+          "free": false,
+          "counts": [
+            5.0,
+            40.0,
+            46.0
+          ],
+          "saturated": 0,
+          "error": -12.252745082246497
+        }
+      },
+      {
+        "seed": 77505,
+        "flex": false,
+        "level": 0.7,
+        "end": "settled",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77505,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77502,
+        "flex": false,
+        "level": 0.7,
+        "end": "edge",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": 52.89365135540053,
+        "needed": 50.75907166687855,
+        "rise": 44.5650328752801,
+        "previous_rise": 72.02386770433306,
+        "gap": 246.6666666666668,
+        "next": {
+          "lead": 236.66666666666669,
+          "best": 294.343244972071,
+          "bound": 205.63033532678557,
+          "within": true,
+          "free": true,
+          "counts": [
+            3.0,
+            21.0,
+            25.0
+          ],
+          "saturated": 0,
+          "error": -226.53677986636345
+        },
+        "request": {
+          "lead": 203.33333333333337,
+          "best": 263.4668936156829,
+          "bound": 141.90526411182836,
+          "within": true,
+          "free": true,
+          "counts": [
+            11.0,
+            13.0,
+            33.0
+          ],
+          "saturated": 0,
+          "error": 73.4771498821809
+        },
+        "revision": {
+          "lead": 70.00000000000006,
+          "best": 58.29763497351276,
+          "bound": 58.29763497351276,
+          "within": true,
+          "free": true,
+          "counts": [
+            24.0,
+            45.0,
+            63.0
+          ],
+          "saturated": 0,
+          "error": 12.72914962378735
+        }
+      },
+      {
+        "seed": 77502,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": -230.5644721875787,
+        "needed": 96.03865168092408,
+        "rise": 7.215346681261916,
+        "previous_rise": 73.79286214511949,
+        "gap": 236.6666666666668,
+        "next": {
+          "lead": 206.66666666666677,
+          "best": 100.99766996371443,
+          "bound": -108.81548424526979,
+          "within": false,
+          "free": true,
+          "counts": [
+            13.0,
+            15.0,
+            34.0
+          ],
+          "saturated": 0,
+          "error": null
+        },
+        "request": {
+          "lead": 173.33333333333346,
+          "best": 87.54005259728562,
+          "bound": -157.1784323482024,
+          "within": false,
+          "free": false,
+          "counts": [
+            18.0,
+            20.0,
+            34.0
+          ],
+          "saturated": 0,
+          "error": 90.59626936015941
+        },
+        "revision": {
+          "lead": 73.33333333333347,
+          "best": -228.65780800583536,
+          "bound": -228.65780800583536,
+          "within": false,
+          "free": false,
+          "counts": [
+            27.0,
+            44.0,
+            58.0
+          ],
+          "saturated": 0,
+          "error": 17.164426527381373
+        }
+      },
+      {
+        "seed": 77506,
+        "flex": false,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": -50.34609201094306,
+        "needed": 50.000099999999996,
+        "rise": 38.52725628567546,
+        "previous_rise": 92.38540730718127,
+        "gap": 278.3333333333333,
+        "next": {
+          "lead": 259.9999999999999,
+          "best": 196.09013471387766,
+          "bound": 95.07918791940484,
+          "within": true,
+          "free": true,
+          "counts": [
+            0.0,
+            13.0,
+            15.0
+          ],
+          "saturated": 1,
+          "error": -251.7887627323151
+        },
+        "request": {
+          "lead": 226.66666666666657,
+          "best": 166.60923134710976,
+          "bound": 15.458160765964658,
+          "within": false,
+          "free": true,
+          "counts": [
+            8.0,
+            13.0,
+            13.0
+          ],
+          "saturated": 0,
+          "error": 66.31965337807743
+        },
+        "revision": {
+          "lead": 93.33333333333327,
+          "best": -34.00001038517314,
+          "bound": -34.00001038517314,
+          "within": false,
+          "free": false,
+          "counts": [
+            29.0,
+            45.0,
+            45.0
+          ],
+          "saturated": 0,
+          "error": 16.53252810496575
+        }
+      },
+      {
+        "seed": 77506,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": -296.18753282560175,
+        "needed": 50.000099999999996,
+        "rise": 9.084558846348095,
+        "previous_rise": 89.12334688962936,
+        "gap": 271.66666666666663,
+        "next": {
+          "lead": 261.66666666666663,
+          "best": 118.02314807207762,
+          "bound": -121.28087136861643,
+          "within": false,
+          "free": true,
+          "counts": [
+            0.0,
+            16.0,
+            18.0
+          ],
+          "saturated": 1,
+          "error": -251.11842936406015
+        },
+        "request": {
+          "lead": 228.3333333333333,
+          "best": 71.19692044755077,
+          "bound": -225.56983722007308,
+          "within": false,
+          "free": true,
+          "counts": [
+            8.0,
+            18.0,
+            14.0
+          ],
+          "saturated": 0,
+          "error": 58.49310056302315
+        },
+        "revision": {
+          "lead": 61.666666666666536,
+          "best": -295.21910458815904,
+          "bound": -295.21910458815904,
+          "within": false,
+          "free": false,
+          "counts": [
+            19.0,
+            47.0,
+            54.0
+          ],
+          "saturated": 0,
+          "error": 13.493238793549578
+        }
+      },
+      {
+        "seed": 77503,
+        "flex": false,
+        "level": 0.7,
+        "end": "edge",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77503,
+        "flex": true,
+        "level": 0.7,
+        "end": "edge",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77507,
+        "flex": false,
+        "level": 0.7,
+        "end": "settled",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77507,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": null,
+        "reason": "through"
+      },
+      {
+        "seed": 77504,
+        "flex": false,
+        "level": 0.7,
+        "end": "edge",
+        "failed": 4,
+        "reason": "inactive",
+        "actual": -63.828294458561615,
+        "needed": 145.6827904653979,
+        "rise": 16.870162775204047,
+        "previous_rise": 52.547681313727495,
+        "gap": 204.99999999999997,
+        "next": {
+          "lead": 173.33333333333334,
+          "best": 168.19331984777762,
+          "bound": 86.81646592855559,
+          "within": false,
+          "free": true,
+          "counts": [
+            25.0,
+            0.0,
+            38.0
+          ],
+          "saturated": 1,
+          "error": null
+        },
+        "request": {
+          "lead": 139.99999999999991,
+          "best": 158.7285258747066,
+          "bound": 42.271174812180874,
+          "within": false,
+          "free": true,
+          "counts": [
+            27.0,
+            8.0,
+            37.0
+          ],
+          "saturated": 0,
+          "error": 35.24188268121553
+        },
+        "revision": {
+          "lead": 6.666666666666599,
+          "best": -63.828294458561615,
+          "bound": -63.828294458561615,
+          "within": false,
+          "free": false,
+          "counts": [
+            43.0,
+            0.0,
+            48.0
+          ],
+          "saturated": 1,
+          "error": 18.918871380739553
+        }
+      },
+      {
+        "seed": 77504,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 3,
+        "reason": "inactive",
+        "actual": -71.62704893049498,
+        "needed": 52.09621992865824,
+        "rise": 26.50756270835359,
+        "previous_rise": 81.49579010659762,
+        "gap": 253.33333333333334,
+        "next": {
+          "lead": 241.66666666666669,
+          "best": 218.65757789002495,
+          "bound": 48.816590703231086,
+          "within": false,
+          "free": true,
+          "counts": [
+            12.0,
+            10.0,
+            14.0
+          ],
+          "saturated": 0,
+          "error": null
+        },
+        "request": {
+          "lead": 208.33333333333337,
+          "best": 201.99813732366368,
+          "bound": 14.1602829767353,
+          "within": false,
+          "free": true,
+          "counts": [
+            18.0,
+            16.0,
+            19.0
+          ],
+          "saturated": 0,
+          "error": 32.02019325870709
+        },
+        "revision": {
+          "lead": 75.00000000000007,
+          "best": -71.62704893049496,
+          "bound": -71.62704893049496,
+          "within": false,
+          "free": false,
+          "counts": [
+            50.0,
+            3.0,
+            47.0
+          ],
+          "saturated": 0,
+          "error": 7.427726026739578
+        }
+      },
+      {
+        "seed": 77508,
+        "flex": false,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 3,
+        "reason": "inactive",
+        "actual": 55.29049824954608,
+        "needed": 59.28623372748905,
+        "rise": 43.575233563639095,
+        "previous_rise": 78.87439477486232,
+        "gap": 250.0,
+        "next": {
+          "lead": 245.0,
+          "best": 287.35819501725024,
+          "bound": 235.1085086783516,
+          "within": true,
+          "free": true,
+          "counts": [
+            23.0,
+            22.0,
+            21.0
+          ],
+          "saturated": 0,
+          "error": -237.04200249134365
+        },
+        "request": {
+          "lead": 211.66666666666666,
+          "best": 236.6822992805692,
+          "bound": 135.08150603469466,
+          "within": true,
+          "free": true,
+          "counts": [
+            19.0,
+            18.0,
+            20.0
+          ],
+          "saturated": 0,
+          "error": 39.418094755855115
+        },
+        "revision": {
+          "lead": 45.00000000000004,
+          "best": 55.29049824954608,
+          "bound": 55.29049824954608,
+          "within": false,
+          "free": false,
+          "counts": [
+            46.0,
+            8.0,
+            43.0
+          ],
+          "saturated": 0,
+          "error": 13.44135769287369
+        }
+      },
+      {
+        "seed": 77508,
+        "flex": true,
+        "level": 0.7,
+        "end": "settled",
+        "failed": 3,
+        "reason": "inactive",
+        "actual": -66.26634129992179,
+        "needed": 50.000099999999996,
+        "rise": 27.949481938069354,
+        "previous_rise": 81.04702478057939,
+        "gap": 255.0000000000001,
+        "next": {
+          "lead": 253.3333333333334,
+          "best": 315.4310137417913,
+          "bound": 190.01164938548382,
+          "within": true,
+          "free": true,
+          "counts": [
+            23.0,
+            22.0,
+            21.0
+          ],
+          "saturated": 0,
+          "error": -245.37533582467708
+        },
+        "request": {
+          "lead": 220.00000000000009,
+          "best": 239.12270274256971,
+          "bound": 15.864912067249735,
+          "within": false,
+          "free": true,
+          "counts": [
+            19.0,
+            18.0,
+            20.0
+          ],
+          "saturated": 0,
+          "error": 31.0847614225217
+        },
+        "revision": {
+          "lead": 53.33333333333346,
+          "best": -66.26634129992179,
+          "bound": -66.26634129992179,
+          "within": false,
+          "free": false,
+          "counts": [
+            46.0,
+            8.0,
+            44.0
+          ],
+          "saturated": 0,
+          "error": 6.858664072952325
+        }
+      }
+    ]
+  },
+  "scores": {
+    "plain": {
+      "n": 24,
+      "reasons": {
+        "inactive": 12,
+        "through": 10,
+        "second": 2
+      },
+      "third": 5,
+      "fourth": 7,
+      "actual": 16.698783497117088,
+      "needed": 72.4334107425883,
+      "previous_rise": 77.47727521868237,
+      "gap": 244.16666666666669,
+      "next": {
+        "n": 12,
+        "within": 7,
+        "free": 11,
+        "saturated": 3,
+        "counts": 58.5,
+        "blocked": 3,
+        "lead": 228.33333333333331,
+        "bound": 151.16223429685502,
+        "error": 184.63652658292472
+      },
+      "request": {
+        "n": 12,
+        "within": 7,
+        "free": 11,
+        "saturated": 0,
+        "counts": 69.5,
+        "blocked": 0,
+        "lead": 205.83333333333331,
+        "bound": 95.2901570464931,
+        "error": 27.009068013873595
+      },
+      "revision": {
+        "n": 12,
+        "within": 2,
+        "free": 2,
+        "saturated": 4,
+        "counts": 94.0,
+        "blocked": 4,
+        "lead": 61.6666666666667,
+        "bound": 43.904277340776915,
+        "error": 8.917182834289882
+      }
+    },
+    "teacher": {
+      "n": 16,
+      "reasons": {
+        "through": 11,
+        "inactive": 4,
+        "absent": 1
+      },
+      "third": 1,
+      "fourth": 3,
+      "actual": -86.82757047561762,
+      "needed": 85.37041591080238,
+      "previous_rise": 76.69187308878922,
+      "gap": 240.00000000000009,
+      "next": {
+        "n": 4,
+        "within": 2,
+        "free": 3,
+        "saturated": 2,
+        "counts": 52.0,
+        "blocked": 2,
+        "lead": 232.49999999999994,
+        "bound": 81.02758681960245,
+        "error": 102.21969572865785
+      },
+      "request": {
+        "n": 4,
+        "within": 1,
+        "free": 3,
+        "saturated": 1,
+        "counts": 65.0,
+        "blocked": 1,
+        "lead": 212.50000000000003,
+        "bound": -1.0184508256352665,
+        "error": 38.9982046883503
+      },
+      "revision": {
+        "n": 4,
+        "within": 0,
+        "free": 0,
+        "saturated": 1,
+        "counts": 107.5,
+        "blocked": 1,
+        "lead": 60.0,
+        "bound": -86.82757047561762,
+        "error": 3.650132781919946
+      }
+    },
+    "aim": {
+      "n": 16,
+      "reasons": {
+        "through": 7,
+        "inactive": 7,
+        "absent": 2
+      },
+      "third": 0,
+      "fourth": 7,
+      "actual": -136.23037772304153,
+      "needed": 105.61015352675693,
+      "previous_rise": 68.9585168446104,
+      "gap": 224.99999999999997,
+      "next": {
+        "n": 7,
+        "within": 3,
+        "free": 5,
+        "saturated": 3,
+        "counts": 52.0,
+        "blocked": 3,
+        "lead": 204.99999999999986,
+        "bound": 16.43190296481452,
+        "error": 199.36277759369025
+      },
+      "request": {
+        "n": 7,
+        "within": 1,
+        "free": 5,
+        "saturated": 1,
+        "counts": 63.0,
+        "blocked": 1,
+        "lead": 178.33333333333334,
+        "bound": -51.39305626148926,
+        "error": 42.319433200333044
+      },
+      "revision": {
+        "n": 7,
+        "within": 0,
+        "free": 0,
+        "saturated": 4,
+        "counts": 103.0,
+        "blocked": 4,
+        "lead": 34.99999999999992,
+        "bound": -136.23037772304153,
+        "error": 12.697772416744968
+      }
+    },
+    "response": {
+      "n": 16,
+      "reasons": {
+        "through": 7,
+        "inactive": 8,
+        "absent": 1
+      },
+      "third": 4,
+      "fourth": 4,
+      "actual": -21.347822493754144,
+      "needed": 59.36052820023363,
+      "previous_rise": 80.42847782444929,
+      "gap": 253.33333333333343,
+      "next": {
+        "n": 8,
+        "within": 4,
+        "free": 7,
+        "saturated": 3,
+        "counts": 49.0,
+        "blocked": 3,
+        "lead": 239.16666666666669,
+        "bound": 95.77138202262037,
+        "error": 164.10992138165537
+      },
+      "request": {
+        "n": 8,
+        "within": 3,
+        "free": 7,
+        "saturated": 1,
+        "counts": 62.5,
+        "blocked": 1,
+        "lead": 205.83333333333337,
+        "bound": 54.3693219967564,
+        "error": 43.44220332258175
+      },
+      "revision": {
+        "n": 8,
+        "within": 1,
+        "free": 1,
+        "saturated": 2,
+        "counts": 101.0,
+        "blocked": 2,
+        "lead": 63.33333333333336,
+        "bound": -21.347822493754144,
+        "error": 12.337784171891464
+      }
+    },
+    "public": {
+      "n": 16,
+      "reasons": {
+        "inactive": 10,
+        "through": 6
+      },
+      "third": 4,
+      "fourth": 6,
+      "actual": -57.087193234752334,
+      "needed": 55.691226828073646,
+      "previous_rise": 78.39238284378972,
+      "gap": 248.5,
+      "next": {
+        "n": 10,
+        "within": 6,
+        "free": 10,
+        "saturated": 3,
+        "counts": 60.0,
+        "blocked": 3,
+        "lead": 241.00000000000006,
+        "bound": 99.19093587363008,
+        "error": 241.20866915801037
+      },
+      "request": {
+        "n": 10,
+        "within": 3,
+        "free": 9,
+        "saturated": 0,
+        "counts": 57.0,
+        "blocked": 0,
+        "lead": 210.0,
+        "bound": 29.068043439715304,
+        "error": 37.32998871853532
+      },
+      "revision": {
+        "n": 10,
+        "within": 2,
+        "free": 2,
+        "saturated": 2,
+        "counts": 99.0,
+        "blocked": 2,
+        "lead": 65.8333333333333,
+        "bound": -48.91415242186738,
+        "error": 13.08525365833052
+      }
+    }
+  },
+  "checks": {
+    "use_request": true,
+    "earlier": false,
+    "absent": false
+  }
+}

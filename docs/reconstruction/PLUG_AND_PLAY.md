@@ -24,6 +24,8 @@ Smooth continuous motion across the whole arm matters in both tasks. Evaluate al
 
 [CL753](../../artifacts/cl753_repeat_settling/README.md) adds bounded repeated settling on the same motion trigger. Use it as a distinct stress case alongside zero and single disturbance, retaining both polarities. The repeated response overpredicts late motion on real hold 51. Include measured motion after stopping, and avoid inferring a cause or a corrective hardware setting from these simulations.
 
+[CL784](../../artifacts/cl784_hold_coverage/README.md) showed that the modeled wrist can reach the right displacement at the wrong time, while the measured shoulder reversed direction during a hold. Check consecutive signed encoder increments under one response, including unchanged targets and intervals without writes. Compare movement after the last issued command and during recovery. Keep measured and commanded smoothness separate. Agreement among simulated replays does not establish that the arm is still.
+
 ## First evidence to check
 
 [CL694](../../artifacts/cl694_encounter_repeat/README.md) showed an advantage for online joint updates on aided simulation starts. Every paired gain first changed commands after initial contact. [Desk 65](https://github.com/rruhland/Fly-Connectome/tree/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/artifacts/real_bouncing/desk65) observed a first lift and no logged return phase across eight activations. Two recordings show the paddle settling around the next low. There is no measured rate per offered release or verified benefit of learning on the real arm. [CL695](../../artifacts/cl695_desk_timing/PROTOCOL.md) begins with the timing of evidence relative to motion.
