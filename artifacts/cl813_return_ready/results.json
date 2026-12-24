@@ -1,0 +1,4551 @@
+{
+  "scores": {
+    "direct": {
+      "n": 24,
+      "local": {
+        "stable": 10.5,
+        "final": 1.970645868709653e-15,
+        "at30": 24,
+        "sustained": 24,
+        "false_ready": 0
+      },
+      "absolute": {
+        "stable": 13.0,
+        "final": 0.30761718750000056,
+        "at30": 12,
+        "sustained": 12,
+        "false_ready": 0
+      },
+      "reversals": 15,
+      "events": 14,
+      "path": 1.8005740536240717,
+      "peak": 8.463291581022945,
+      "last": 3.0,
+      "after": 0.7725986880091789,
+      "face_after_mm": 4.8223857502737015,
+      "after100": 0.308976543648656,
+      "writes": 4.0,
+      "jerk": 550.6537787402249,
+      "normalized": 799.1871732722915,
+      "rms_speed": 2.591421832667545,
+      "dense_after_mm": 4.849019041266217,
+      "calls": {
+        "near": {
+          "n": 24,
+          "flags": 6,
+          "accepted": false,
+          "at": 10.5,
+          "max_mm": 4.029351611954709,
+          "max_speed": 0.05005160865166547,
+          "path": 0.6726370395123469
+        },
+        "quiet": {
+          "n": 24,
+          "flags": 3,
+          "accepted": false,
+          "at": 13.5,
+          "max_mm": 1.3151696519442027,
+          "max_speed": 0.031378369466415715,
+          "path": 0.21160594922972226
+        },
+        "deadline": {
+          "n": 24,
+          "flags": 0,
+          "accepted": true,
+          "at": 30.0,
+          "max_mm": 0.1692139655810795,
+          "max_speed": 0.004029638501452047,
+          "path": 0.004731917498301598
+        }
+      }
+    },
+    "coordinated": {
+      "n": 24,
+      "local": {
+        "stable": 11.5,
+        "final": 2.275957200481571e-15,
+        "at30": 24,
+        "sustained": 24,
+        "false_ready": 0
+      },
+      "absolute": {
+        "stable": 14.0,
+        "final": 0.30761718750000056,
+        "at30": 12,
+        "sustained": 12,
+        "false_ready": 1
+      },
+      "reversals": 13,
+      "events": 13,
+      "path": 1.6372564678626609,
+      "peak": 5.668807771314146,
+      "last": 5.0,
+      "after": 0.48873790612946855,
+      "face_after_mm": 3.6003139991925766,
+      "after100": 0.21010170513887721,
+      "writes": 6.0,
+      "jerk": 656.0501946076567,
+      "normalized": 608.6033129382422,
+      "rms_speed": 2.2731283385792507,
+      "dense_after_mm": 3.6241497398578932,
+      "calls": {
+        "near": {
+          "n": 24,
+          "flags": 7,
+          "accepted": false,
+          "at": 11.5,
+          "max_mm": 2.9773393531325754,
+          "max_speed": 0.047552265102327684,
+          "path": 0.6078665885908945
+        },
+        "quiet": {
+          "n": 22,
+          "flags": 2,
+          "accepted": false,
+          "at": 15.0,
+          "max_mm": 1.2512694428502775,
+          "max_speed": 0.02150420729335784,
+          "path": 0.16830049425751875
+        },
+        "deadline": {
+          "n": 24,
+          "flags": 0,
+          "accepted": true,
+          "at": 30.0,
+          "max_mm": 0.34242819932398927,
+          "max_speed": 0.004075729159063007,
+          "path": 0.005486188880773945
+        }
+      }
+    },
+    "taper": {
+      "n": 24,
+      "local": {
+        "stable": 11.5,
+        "final": 1.970645868709653e-15,
+        "at30": 24,
+        "sustained": 24,
+        "false_ready": 0
+      },
+      "absolute": {
+        "stable": 14.0,
+        "final": 0.30761718750000056,
+        "at30": 12,
+        "sustained": 12,
+        "false_ready": 1
+      },
+      "reversals": 18,
+      "events": 15,
+      "path": 1.8176522028996593,
+      "peak": 7.631147157957569,
+      "last": 5.0,
+      "after": 0.5119858324192199,
+      "face_after_mm": 3.4049892957351533,
+      "after100": 0.20575788686998528,
+      "writes": 6.0,
+      "jerk": 543.9464057429732,
+      "normalized": 647.5595018144031,
+      "rms_speed": 2.3986259343995293,
+      "dense_after_mm": 3.4585978172592062,
+      "calls": {
+        "near": {
+          "n": 24,
+          "flags": 6,
+          "accepted": false,
+          "at": 12.0,
+          "max_mm": 3.2307824303734543,
+          "max_speed": 0.055725704754276545,
+          "path": 0.5595021631838794
+        },
+        "quiet": {
+          "n": 22,
+          "flags": 3,
+          "accepted": false,
+          "at": 15.0,
+          "max_mm": 1.2512694428502775,
+          "max_speed": 0.02150420729335784,
+          "path": 0.22903442774270316
+        },
+        "deadline": {
+          "n": 24,
+          "flags": 0,
+          "accepted": true,
+          "at": 30.0,
+          "max_mm": 0.3593081610916945,
+          "max_speed": 0.005842319604137866,
+          "path": 0.005201622529690185
+        }
+      }
+    }
+  },
+  "passed": false,
+  "independent": false,
+  "coordinated": false,
+  "effects": {
+    "direct": {
+      "normalized": {
+        "lower": 9,
+        "higher": 13,
+        "n": 24
+      },
+      "peak": {
+        "lower": 22,
+        "higher": 0,
+        "n": 24
+      },
+      "jerk": {
+        "lower": 13,
+        "higher": 9,
+        "n": 24
+      },
+      "dense_after_mm": {
+        "lower": 20,
+        "higher": 2,
+        "n": 24
+      },
+      "reversals": {
+        "lower": 4,
+        "higher": 3,
+        "n": 24
+      }
+    },
+    "taper": {
+      "normalized": {
+        "lower": 2,
+        "higher": 15,
+        "n": 24
+      },
+      "peak": {
+        "lower": 14,
+        "higher": 3,
+        "n": 24
+      },
+      "jerk": {
+        "lower": 4,
+        "higher": 13,
+        "n": 24
+      },
+      "dense_after_mm": {
+        "lower": 7,
+        "higher": 10,
+        "n": 24
+      },
+      "reversals": {
+        "lower": 3,
+        "higher": 0,
+        "n": 24
+      }
+    }
+  },
+  "rows": [
+    {
+      "seed": 80501,
+      "role": "bank",
+      "mode": "direct",
+      "sign": 0,
+      "flex": false,
+      "local": {
+        "first": 14,
+        "stable": 14,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "absolute": {
+        "first": 14,
+        "stable": 14,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "path": 1.9665903466952157,
+      "peak": 7.223812967899843,
+      "last": 6,
+      "after": 1.0612026377677053,
+      "face_after_mm": 7.530484543855817,
+      "after100": 0.43688631230882824,
+      "writes": 7,
+      "jerk": 500.4557073196988,
+      "reversals": 0,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 7.530836723997963,
+      "rms_speed": 2.662484638060967,
+      "normalized": 187.9656694222921,
+      "calls": {
+        "near": {
+          "at": 14,
+          "path": 0.27637584086601086,
+          "mm": 0.27635113282919044,
+          "speed": 0.004466624077024083,
+          "flag": false
+        },
+        "quiet": {
+          "at": 16,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80501,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": 0,
+      "flex": false,
+      "local": {
+        "first": 16,
+        "stable": 15,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "absolute": {
+        "first": 16,
+        "stable": 15,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "path": 1.8424907526868677,
+      "peak": 6.70289247090284,
+      "last": 9,
+      "after": 0.5717133291948762,
+      "face_after_mm": 4.40390115035615,
+      "after100": 0.23045355378056123,
+      "writes": 10,
+      "jerk": 506.1209158441613,
+      "reversals": 0,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 4.404800047172746,
+      "rms_speed": 2.3578056593061185,
+      "normalized": 214.65760498391043,
+      "calls": {
+        "near": {
+          "at": 16,
+          "path": 0.19659287885881782,
+          "mm": 0.19281104418889017,
+          "speed": 0.0029268408159233298,
+          "flag": false
+        },
+        "quiet": {
+          "at": 18,
+          "path": 0.07146598523014304,
+          "mm": 0.07146598511483718,
+          "speed": 0.0022333120386726704,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80501,
+      "role": "bank",
+      "mode": "taper",
+      "sign": 0,
+      "flex": false,
+      "local": {
+        "first": 16,
+        "stable": 15,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "absolute": {
+        "first": 16,
+        "stable": 15,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "path": 1.9350874490579462,
+      "peak": 6.9043430409870945,
+      "last": 9,
+      "after": 0.5557172287200114,
+      "face_after_mm": 3.8196884805420144,
+      "after100": 0.22446887446270986,
+      "writes": 10,
+      "jerk": 471.3048533440542,
+      "reversals": 0,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 3.819824170173604,
+      "rms_speed": 2.454481351393479,
+      "normalized": 192.01810316321246,
+      "calls": {
+        "near": {
+          "at": 16,
+          "path": 0.19778876807608817,
+          "mm": 0.19776970001294625,
+          "speed": 0.0022333120386726704,
+          "flag": false
+        },
+        "quiet": {
+          "at": 18,
+          "path": 0.07146598523014304,
+          "mm": 0.07146598511483718,
+          "speed": 0.0022333120386726704,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80504,
+      "role": "bank",
+      "mode": "direct",
+      "sign": 0,
+      "flex": false,
+      "local": {
+        "first": 7,
+        "stable": 6,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.275957200481571e-15
+      },
+      "absolute": {
+        "first": 14,
+        "stable": 11,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.2636718750000023
+      },
+      "path": 0.5383497481740618,
+      "peak": 2.820543358184835,
+      "last": 1,
+      "after": 0.5351428785545724,
+      "face_after_mm": 4.26320783780464,
+      "after100": 0.29063352255987296,
+      "writes": 2,
+      "jerk": 498.1229890501661,
+      "reversals": 0,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 4.286266924663386,
+      "rms_speed": 0.8600873040271092,
+      "normalized": 579.1539843895495,
+      "calls": {
+        "near": {
+          "at": 7,
+          "path": 0.3579622004113994,
+          "mm": 0.09960110455795305,
+          "speed": 0.0054156259780531275,
+          "flag": false
+        },
+        "quiet": {
+          "at": 10,
+          "path": 0.17329792500720184,
+          "mm": 0.17329792335418837,
+          "speed": 0.005415620054354651,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80504,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": 0,
+      "flex": false,
+      "local": {
+        "first": 8,
+        "stable": 6,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.275957200481571e-15
+      },
+      "absolute": {
+        "first": 14,
+        "stable": 12,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.2636718750000023
+      },
+      "path": 0.5221280471126873,
+      "peak": 2.4462196271308936,
+      "last": 3,
+      "after": 0.4150276175309101,
+      "face_after_mm": 3.259941079947536,
+      "after100": 0.19001125645348205,
+      "writes": 4,
+      "jerk": 262.07702126518797,
+      "reversals": 0,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 3.260159551222584,
+      "rms_speed": 0.7819183202754109,
+      "normalized": 335.17186446389695,
+      "calls": {
+        "near": {
+          "at": 8,
+          "path": 0.2585582048647623,
+          "mm": 0.25842520921813233,
+          "speed": 0.003546015115680489,
+          "flag": false
+        },
+        "quiet": {
+          "at": 11,
+          "path": 0.16859748275092565,
+          "mm": 0.1684347128793921,
+          "speed": 0.002934775344319168,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80504,
+      "role": "bank",
+      "mode": "taper",
+      "sign": 0,
+      "flex": false,
+      "local": {
+        "first": 8,
+        "stable": 6,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.275957200481571e-15
+      },
+      "absolute": {
+        "first": 14,
+        "stable": 12,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.2636718750000023
+      },
+      "path": 0.5220969314130215,
+      "peak": 2.542989700950283,
+      "last": 3,
+      "after": 0.40929171399619957,
+      "face_after_mm": 3.1416234109603787,
+      "after100": 0.18734781661004787,
+      "writes": 4,
+      "jerk": 256.812947402865,
+      "reversals": 0,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 3.1419698000350578,
+      "rms_speed": 0.7819183202754109,
+      "normalized": 328.4396090277168,
+      "calls": {
+        "near": {
+          "at": 8,
+          "path": 0.24918430855985177,
+          "mm": 0.2487180735651243,
+          "speed": 0.0033187203856902773,
+          "flag": false
+        },
+        "quiet": {
+          "at": 11,
+          "path": 0.17082135736380913,
+          "mm": 0.17059429526064274,
+          "speed": 0.0030042774308286346,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80505,
+      "role": "bank",
+      "mode": "direct",
+      "sign": 1,
+      "flex": false,
+      "local": {
+        "first": 19,
+        "stable": 18,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "absolute": {
+        "first": 19,
+        "stable": 18,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "path": 2.8221342584691236,
+      "peak": 8.849410415161781,
+      "last": 12,
+      "after": 0.6960310392711996,
+      "face_after_mm": 3.125199307984821,
+      "after100": 0.1858764037643673,
+      "writes": 13,
+      "jerk": 2699.626419202859,
+      "reversals": 2,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 3.1393917320051057,
+      "rms_speed": 3.318197371450567,
+      "normalized": 813.5822306503436,
+      "calls": {
+        "near": {
+          "at": 19,
+          "path": 0.01782927054177754,
+          "mm": 0.017829270537566045,
+          "speed": 0.00023715048330247515,
+          "flag": false
+        },
+        "quiet": {
+          "at": 20,
+          "path": 0.013144427446388406,
+          "mm": 0.013144427444431905,
+          "speed": 0.00023715048330247515,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80505,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": 1,
+      "flex": false,
+      "local": {
+        "first": 20,
+        "stable": 20,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "absolute": {
+        "first": 20,
+        "stable": 20,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "path": 2.400532166139718,
+      "peak": 5.1583256329144485,
+      "last": 15,
+      "after": 0.43448379635954,
+      "face_after_mm": 1.7000401645298375,
+      "after100": 0.13849631499426163,
+      "writes": 16,
+      "jerk": 658.6694230376042,
+      "reversals": 0,
+      "events": 0,
+      "swap": false,
+      "dense_after_mm": 1.709729036520768,
+      "rms_speed": 2.580374514449415,
+      "normalized": 255.2611721086337,
+      "calls": {
+        "near": {
+          "at": 20,
+          "path": 0.09319448906321726,
+          "mm": 0.05675733441068186,
+          "speed": 0.003442299564321574,
+          "flag": false
+        },
+        "quiet": {
+          "at": 22,
+          "path": 0.16800350576411188,
+          "mm": 0.137153082928558,
+          "speed": 0.003442299564321574,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 4.951878107662807e-10,
+          "mm": 4.951388887570109e-10,
+          "speed": 1.2887707001966192e-11,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80505,
+      "role": "bank",
+      "mode": "taper",
+      "sign": 1,
+      "flex": false,
+      "local": {
+        "first": 20,
+        "stable": 20,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "absolute": {
+        "first": 20,
+        "stable": 20,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "path": 2.8709006065656117,
+      "peak": 8.184552774312285,
+      "last": 15,
+      "after": 0.37992730389108176,
+      "face_after_mm": 1.6520952277659524,
+      "after100": 0.09079199871350009,
+      "writes": 16,
+      "jerk": 2912.94653124491,
+      "reversals": 2,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 1.6598386969781067,
+      "rms_speed": 3.1922421567019916,
+      "normalized": 912.5080079308173,
+      "calls": {
+        "near": {
+          "at": 20,
+          "path": 0.05297142311570698,
+          "mm": 0.05053798809386414,
+          "speed": 0.0013409259892566694,
+          "flag": false
+        },
+        "quiet": {
+          "at": 22,
+          "path": 0.008914635262395925,
+          "mm": 0.008914635261874044,
+          "speed": 0.00011857524203611367,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80506,
+      "role": "bank",
+      "mode": "direct",
+      "sign": -1,
+      "flex": false,
+      "local": {
+        "first": 18,
+        "stable": 18,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.275957200481571e-15
+      },
+      "absolute": {
+        "first": 19,
+        "stable": 17,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.2636718750000023
+      },
+      "path": 3.7344980436080077,
+      "peak": 10.275488457222808,
+      "last": 12,
+      "after": 0.6143148029874466,
+      "face_after_mm": 1.92097554187526,
+      "after100": 0.13870262434782737,
+      "writes": 13,
+      "jerk": 2804.634699523911,
+      "reversals": 2,
+      "events": 0,
+      "swap": false,
+      "dense_after_mm": 1.9223628530977006,
+      "rms_speed": 4.320422362829998,
+      "normalized": 649.1575276651416,
+      "calls": {
+        "near": {
+          "at": 18,
+          "path": 0.018208169987953167,
+          "mm": 0.007930367871209716,
+          "speed": 0.00020190942150781634,
+          "flag": false
+        },
+        "quiet": {
+          "at": 19,
+          "path": 0.015486848981602968,
+          "mm": 0.015486848978871417,
+          "speed": 0.00020190942150781634,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80506,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": -1,
+      "flex": false,
+      "local": {
+        "first": 21,
+        "stable": 20,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.275957200481571e-15
+      },
+      "absolute": {
+        "first": 29,
+        "stable": 22,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.2636718750000023
+      },
+      "path": 4.540102530149255,
+      "peak": 8.49700993947529,
+      "last": 14,
+      "after": 1.4868276821891975,
+      "face_after_mm": 10.466901947176622,
+      "after100": 0.896022066762413,
+      "writes": 15,
+      "jerk": 3959.998404651056,
+      "reversals": 3,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 11.340843296631181,
+      "rms_speed": 4.346908003433125,
+      "normalized": 910.9919974205818,
+      "calls": {
+        "near": {
+          "at": 21,
+          "path": 1.2702119171025297,
+          "mm": 1.2442742220984684,
+          "speed": 0.03155791603980219,
+          "flag": true
+        },
+        "quiet": {
+          "at": 25,
+          "path": 0.10106425564046118,
+          "mm": 0.10106425533025024,
+          "speed": 0.013972077037326575,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80506,
+      "role": "bank",
+      "mode": "taper",
+      "sign": -1,
+      "flex": false,
+      "local": {
+        "first": 20,
+        "stable": 19,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.275957200481571e-15
+      },
+      "absolute": {
+        "first": 26,
+        "stable": 19,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.2636718750000023
+      },
+      "path": 4.4056787476317485,
+      "peak": 10.002509539622341,
+      "last": 14,
+      "after": 0.9716828974184676,
+      "face_after_mm": 6.906680895537619,
+      "after100": 0.39716625972665387,
+      "writes": 15,
+      "jerk": 3990.1522369202507,
+      "reversals": 4,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 7.333559596699685,
+      "rms_speed": 4.564511426027103,
+      "normalized": 874.1685285676308,
+      "calls": {
+        "near": {
+          "at": 20,
+          "path": 0.6019100541678784,
+          "mm": 0.3584021946413283,
+          "speed": 0.01406208245466256,
+          "flag": false
+        },
+        "quiet": {
+          "at": 22,
+          "path": 0.10739959604441349,
+          "mm": 0.10612095162567305,
+          "speed": 0.01406208245466256,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80507,
+      "role": "bank",
+      "mode": "direct",
+      "sign": 0,
+      "flex": false,
+      "local": {
+        "first": 16,
+        "stable": 16,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.9976021664879227e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.8789062500000002
+      },
+      "path": 2.5363638035272094,
+      "peak": 9.007443558558233,
+      "last": 8,
+      "after": 0.9897337672645237,
+      "face_after_mm": 7.292834712174877,
+      "after100": 0.4267947468919906,
+      "writes": 9,
+      "jerk": 518.4502134733582,
+      "reversals": 0,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 7.293288871617286,
+      "rms_speed": 3.2401384803675506,
+      "normalized": 160.00865907883878,
+      "calls": {
+        "near": {
+          "at": 16,
+          "path": 0.28348777594246877,
+          "mm": 0.28348776888398314,
+          "speed": 0.004514762239525035,
+          "flag": false
+        },
+        "quiet": {
+          "at": 18,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80507,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": 0,
+      "flex": false,
+      "local": {
+        "first": 18,
+        "stable": 18,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.9976021664879227e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.8789062500000002
+      },
+      "path": 2.374117754027915,
+      "peak": 6.53043194434981,
+      "last": 12,
+      "after": 0.5786317434952777,
+      "face_after_mm": 4.609799699335814,
+      "after100": 0.22895636850840428,
+      "writes": 13,
+      "jerk": 653.4309661777093,
+      "reversals": 0,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 4.6106759621035005,
+      "rms_speed": 2.726628600327846,
+      "normalized": 239.6479542901962,
+      "calls": {
+        "near": {
+          "at": 18,
+          "path": 0.24510413285191962,
+          "mm": 0.24130248079002845,
+          "speed": 0.0036792517088322144,
+          "flag": false
+        },
+        "quiet": {
+          "at": 21,
+          "path": 0.07223619582955514,
+          "mm": 0.07223619571300662,
+          "speed": 0.002257381119952408,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80507,
+      "role": "bank",
+      "mode": "taper",
+      "sign": 0,
+      "flex": false,
+      "local": {
+        "first": 18,
+        "stable": 18,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.9976021664879227e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.8789062500000002
+      },
+      "path": 2.5498112938983972,
+      "peak": 8.45357000354503,
+      "last": 12,
+      "after": 0.5133040457601822,
+      "face_after_mm": 3.3152780312624026,
+      "after100": 0.22326286106959667,
+      "writes": 13,
+      "jerk": 422.6916747118332,
+      "reversals": 0,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 3.3153088347910344,
+      "rms_speed": 3.0245638361560307,
+      "normalized": 139.75293550062383,
+      "calls": {
+        "near": {
+          "at": 18,
+          "path": 0.2462243741970861,
+          "mm": 0.24622436957091193,
+          "speed": 0.0035650879452039257,
+          "flag": false
+        },
+        "quiet": {
+          "at": 21,
+          "path": 0.07223619582955514,
+          "mm": 0.07223619571300662,
+          "speed": 0.002257381119952408,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80512,
+      "role": "bank",
+      "mode": "direct",
+      "sign": -1,
+      "flex": false,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "absolute": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "path": 0.18920632249165426,
+      "peak": 1.2386785674361245,
+      "last": 0,
+      "after": 0.18920632249165426,
+      "face_after_mm": 1.537995308174918,
+      "after100": 0.11389512667017275,
+      "writes": 1,
+      "jerk": 286.41761006296446,
+      "reversals": 0,
+      "events": 0,
+      "swap": true,
+      "dense_after_mm": 1.548966744700249,
+      "rms_speed": 0.3256214788164956,
+      "normalized": 879.6029399042667,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 0.4826002328826182,
+          "mm": 0.48110727896681876,
+          "speed": 0.007049959188572595,
+          "flag": false
+        },
+        "quiet": {
+          "at": 5,
+          "path": 0.2872474981215972,
+          "mm": 0.24817036104549134,
+          "speed": 0.005516846033345433,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80512,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": -1,
+      "flex": false,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "absolute": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "path": 0.18920632249165426,
+      "peak": 1.2386785674361245,
+      "last": 0,
+      "after": 0.18920632249165426,
+      "face_after_mm": 1.537995308174918,
+      "after100": 0.11389512667017275,
+      "writes": 1,
+      "jerk": 286.41761006296446,
+      "reversals": 0,
+      "events": 0,
+      "swap": true,
+      "dense_after_mm": 1.548966744700249,
+      "rms_speed": 0.3256214788164956,
+      "normalized": 879.6029399042667,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 0.4826002328826182,
+          "mm": 0.48110727896681876,
+          "speed": 0.007049959188572595,
+          "flag": false
+        },
+        "quiet": {
+          "at": 5,
+          "path": 0.2872474981215972,
+          "mm": 0.24817036104549134,
+          "speed": 0.005516846033345433,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80512,
+      "role": "bank",
+      "mode": "taper",
+      "sign": -1,
+      "flex": false,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "absolute": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "path": 0.18920632249165426,
+      "peak": 1.2386785674361245,
+      "last": 0,
+      "after": 0.18920632249165426,
+      "face_after_mm": 1.537995308174918,
+      "after100": 0.11389512667017275,
+      "writes": 1,
+      "jerk": 286.41761006296446,
+      "reversals": 0,
+      "events": 0,
+      "swap": true,
+      "dense_after_mm": 1.548966744700249,
+      "rms_speed": 0.3256214788164956,
+      "normalized": 879.6029399042667,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 0.4826002328826182,
+          "mm": 0.48110727896681876,
+          "speed": 0.007049959188572595,
+          "flag": false
+        },
+        "quiet": {
+          "at": 5,
+          "path": 0.2872474981215972,
+          "mm": 0.24817036104549134,
+          "speed": 0.005516846033345433,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80515,
+      "role": "bank",
+      "mode": "direct",
+      "sign": -1,
+      "flex": false,
+      "local": {
+        "first": 19,
+        "stable": 19,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "absolute": {
+        "first": 19,
+        "stable": 19,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "path": 4.2814693979770935,
+      "peak": 12.283384495455037,
+      "last": 12,
+      "after": 1.6765536253691913,
+      "face_after_mm": 11.67288230292704,
+      "after100": 0.5894533133268569,
+      "writes": 13,
+      "jerk": 2818.8964150755482,
+      "reversals": 1,
+      "events": 1,
+      "swap": true,
+      "dense_after_mm": 12.233613033732961,
+      "rms_speed": 4.756790777294683,
+      "normalized": 592.6046671068286,
+      "calls": {
+        "near": {
+          "at": 19,
+          "path": 0.7100452097444039,
+          "mm": 0.6920251845501152,
+          "speed": 0.017715089936465176,
+          "flag": false
+        },
+        "quiet": {
+          "at": 21,
+          "path": 0.22662359635389928,
+          "mm": 0.22460082126361317,
+          "speed": 0.01771503890314841,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80515,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": -1,
+      "flex": false,
+      "local": {
+        "first": 24,
+        "stable": 24,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 1.2722218725854067e-14
+      },
+      "absolute": {
+        "first": 24,
+        "stable": 24,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 1.2722218725854067e-14
+      },
+      "path": 4.353537740628765,
+      "peak": 9.269353535376078,
+      "last": 18,
+      "after": 1.315000821618923,
+      "face_after_mm": 10.078122218382205,
+      "after100": 0.4902669512794369,
+      "writes": 19,
+      "jerk": 2762.0992139971295,
+      "reversals": 1,
+      "events": 1,
+      "swap": true,
+      "dense_after_mm": 10.697252051980616,
+      "rms_speed": 4.1796312128555755,
+      "normalized": 660.8475899743387,
+      "calls": {
+        "near": {
+          "at": 24,
+          "path": 0.7331329442991708,
+          "mm": 0.2633410199627632,
+          "speed": 0.026027897179455663,
+          "flag": false
+        },
+        "quiet": {
+          "at": 28,
+          "path": 9.427007304455405e-08,
+          "mm": 9.427007265561947e-08,
+          "speed": 2.4312732297779725e-09,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 1.1547973191243416e-08,
+          "mm": 1.1547971753984258e-08,
+          "speed": 2.97957108565808e-10,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80515,
+      "role": "bank",
+      "mode": "taper",
+      "sign": -1,
+      "flex": false,
+      "local": {
+        "first": 24,
+        "stable": 24,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "absolute": {
+        "first": 24,
+        "stable": 24,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "path": 4.3779196568907945,
+      "peak": 10.092852836058361,
+      "last": 18,
+      "after": 0.5668697981552605,
+      "face_after_mm": 2.890649313624684,
+      "after100": 0.24121631631507584,
+      "writes": 19,
+      "jerk": 2690.727617243887,
+      "reversals": 1,
+      "events": 1,
+      "swap": true,
+      "dense_after_mm": 2.988477020674337,
+      "rms_speed": 4.399411931779525,
+      "normalized": 611.6107468380462,
+      "calls": {
+        "near": {
+          "at": 24,
+          "path": 0.22129964953581077,
+          "mm": 0.22129964537793337,
+          "speed": 0.003204202327223725,
+          "flag": false
+        },
+        "quiet": {
+          "at": 27,
+          "path": 0.06492389257953289,
+          "mm": 0.06492389247478142,
+          "speed": 0.002028871643741675,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80516,
+      "role": "bank",
+      "mode": "direct",
+      "sign": 0,
+      "flex": false,
+      "local": {
+        "first": 24,
+        "stable": 24,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 1.1102230246251565e-16
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.9667968749999999
+      },
+      "path": 4.587128949309065,
+      "peak": 9.133861680539136,
+      "last": 16,
+      "after": 0.9297530854412098,
+      "face_after_mm": 5.330617195604695,
+      "after100": 0.4245584709342263,
+      "writes": 17,
+      "jerk": 466.52515583489696,
+      "reversals": 0,
+      "events": 1,
+      "swap": true,
+      "dense_after_mm": 5.330637227898608,
+      "rms_speed": 4.645961581980137,
+      "normalized": 100.41519879207894,
+      "calls": {
+        "near": {
+          "at": 24,
+          "path": 0.253697688039042,
+          "mm": 0.25369768172229173,
+          "speed": 0.004040332033643856,
+          "flag": false
+        },
+        "quiet": {
+          "at": 26,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80516,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": 0,
+      "flex": false,
+      "local": {
+        "first": 30,
+        "stable": 30,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 1.1102230246251565e-16
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.9667968749999999
+      },
+      "path": 4.202112419707665,
+      "peak": 5.668807771314126,
+      "last": 24,
+      "after": 0.5824087985232488,
+      "face_after_mm": 1.3101359860709794,
+      "after100": 0.24096453945978172,
+      "writes": 25,
+      "jerk": 583.9884985834999,
+      "reversals": 0,
+      "events": 1,
+      "swap": true,
+      "dense_after_mm": 1.3109117341039191,
+      "rms_speed": 3.596572184477231,
+      "normalized": 162.3736348470881,
+      "calls": {
+        "near": {
+          "at": 30,
+          "path": 0.2783684112719624,
+          "mm": 0.27771317212632124,
+          "speed": 0.0038717995441185267,
+          "flag": false
+        },
+        "quiet": null,
+        "deadline": {
+          "at": 30,
+          "path": 0.2783684112719624,
+          "mm": 0.27771317212632124,
+          "speed": 0.0038717995441185267,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80516,
+      "role": "bank",
+      "mode": "taper",
+      "sign": 0,
+      "flex": false,
+      "local": {
+        "first": 30,
+        "stable": 30,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 1.1102230246251565e-16
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.9667968749999999
+      },
+      "path": 4.71543253180505,
+      "peak": 8.523953166759648,
+      "last": 24,
+      "after": 0.5119858324192199,
+      "face_after_mm": 2.931713385719779,
+      "after100": 0.2230318205829417,
+      "writes": 25,
+      "jerk": 534.091434541234,
+      "reversals": 0,
+      "events": 1,
+      "swap": true,
+      "dense_after_mm": 2.9317136437972846,
+      "rms_speed": 4.26562669390167,
+      "normalized": 125.20819866979802,
+      "calls": {
+        "near": {
+          "at": 30,
+          "path": 0.22035008128652991,
+          "mm": 0.22035007714649343,
+          "speed": 0.0031904535091898997,
+          "flag": false
+        },
+        "quiet": null,
+        "deadline": {
+          "at": 30,
+          "path": 0.22035008128652991,
+          "mm": 0.22035007714649343,
+          "speed": 0.0031904535091898997,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80517,
+      "role": "bank",
+      "mode": "direct",
+      "sign": 1,
+      "flex": false,
+      "local": {
+        "first": 18,
+        "stable": 17,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.886579864025407e-15
+      },
+      "absolute": {
+        "first": 23,
+        "stable": 23,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.08789062500000289
+      },
+      "path": 4.473022099690592,
+      "peak": 10.381606783585694,
+      "last": 12,
+      "after": 1.6941670265325381,
+      "face_after_mm": 11.985901904288436,
+      "after100": 1.006271349932518,
+      "writes": 13,
+      "jerk": 3051.3520425445404,
+      "reversals": 2,
+      "events": 1,
+      "swap": true,
+      "dense_after_mm": 12.488508475989496,
+      "rms_speed": 4.600517492499964,
+      "normalized": 663.2627845713085,
+      "calls": {
+        "near": {
+          "at": 18,
+          "path": 3.149913058679642,
+          "mm": 2.699893580809786,
+          "speed": 0.0335641898125718,
+          "flag": true
+        },
+        "quiet": {
+          "at": 24,
+          "path": 0.10060828742531136,
+          "mm": 0.10060828711662415,
+          "speed": 0.013909040213032017,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80517,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": 1,
+      "flex": false,
+      "local": {
+        "first": 22,
+        "stable": 21,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.886579864025407e-15
+      },
+      "absolute": {
+        "first": 19,
+        "stable": 25,
+        "at30": true,
+        "sustained": true,
+        "false_ready": true,
+        "final": 0.08789062500000289
+      },
+      "path": 4.488530941700764,
+      "peak": 8.120779811291813,
+      "last": 14,
+      "after": 1.6182051305093357,
+      "face_after_mm": 10.764070340218412,
+      "after100": 1.0865881829608086,
+      "writes": 15,
+      "jerk": 3064.959242555136,
+      "reversals": 2,
+      "events": 1,
+      "swap": true,
+      "dense_after_mm": 11.852089889584953,
+      "rms_speed": 4.302147627220352,
+      "normalized": 712.4253996219622,
+      "calls": {
+        "near": {
+          "at": 22,
+          "path": 1.288640056580432,
+          "mm": 1.2844455827294736,
+          "speed": 0.031349733019754,
+          "flag": true
+        },
+        "quiet": {
+          "at": 26,
+          "path": 0.10060828742531136,
+          "mm": 0.10060828711662415,
+          "speed": 0.013909040213050547,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80517,
+      "role": "bank",
+      "mode": "taper",
+      "sign": 1,
+      "flex": false,
+      "local": {
+        "first": 18,
+        "stable": 18,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.886579864025407e-15
+      },
+      "absolute": {
+        "first": 19,
+        "stable": 25,
+        "at30": true,
+        "sustained": true,
+        "false_ready": true,
+        "final": 0.08789062500000289
+      },
+      "path": 4.4857497373961674,
+      "peak": 8.523953166759808,
+      "last": 14,
+      "after": 1.5013136938643237,
+      "face_after_mm": 10.573882946021886,
+      "after100": 1.0306102742877716,
+      "writes": 15,
+      "jerk": 2933.153884300799,
+      "reversals": 2,
+      "events": 1,
+      "swap": true,
+      "dense_after_mm": 11.70631566648676,
+      "rms_speed": 4.350000592236518,
+      "normalized": 674.2881574626962,
+      "calls": {
+        "near": {
+          "at": 18,
+          "path": 4.108449226192686,
+          "mm": 3.2307824303734543,
+          "speed": 0.055725704754276545,
+          "flag": true
+        },
+        "quiet": {
+          "at": 26,
+          "path": 0.10060828742531136,
+          "mm": 0.10060828711662415,
+          "speed": 0.013909040213050547,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80520,
+      "role": "bank",
+      "mode": "direct",
+      "sign": 1,
+      "flex": false,
+      "local": {
+        "first": 19,
+        "stable": 18,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 3.1086244689504383e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.9667968750000031
+      },
+      "path": 2.842409661345915,
+      "peak": 9.678999533341575,
+      "last": 11,
+      "after": 0.8491663367471582,
+      "face_after_mm": 3.4457847293757973,
+      "after100": 0.36058275764216213,
+      "writes": 12,
+      "jerk": 2645.4021912718,
+      "reversals": 1,
+      "events": 1,
+      "swap": true,
+      "dense_after_mm": 3.4829434925887472,
+      "rms_speed": 3.3708317625712505,
+      "normalized": 784.7921158942394,
+      "calls": {
+        "near": {
+          "at": 19,
+          "path": 0.19313261247035324,
+          "mm": 0.1931326097311263,
+          "speed": 0.003913049459001654,
+          "flag": false
+        },
+        "quiet": {
+          "at": 21,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80520,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": 1,
+      "flex": false,
+      "local": {
+        "first": 22,
+        "stable": 21,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 3.1086244689504383e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.9667968750000031
+      },
+      "path": 2.7433260161534307,
+      "peak": 9.53194620243885,
+      "last": 15,
+      "after": 0.6187864072775584,
+      "face_after_mm": 3.4868259475206305,
+      "after100": 0.2699955991116385,
+      "writes": 16,
+      "jerk": 2769.5855428442537,
+      "reversals": 1,
+      "events": 1,
+      "swap": true,
+      "dense_after_mm": 3.520417181134462,
+      "rms_speed": 3.0371846469468102,
+      "normalized": 911.892382186389,
+      "calls": {
+        "near": {
+          "at": 22,
+          "path": 0.1803438537866437,
+          "mm": 0.17414185365118343,
+          "speed": 0.002852683488692911,
+          "flag": false
+        },
+        "quiet": {
+          "at": 24,
+          "path": 0.0651984285996924,
+          "mm": 0.06519842849449882,
+          "speed": 0.002037450894053326,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80520,
+      "role": "bank",
+      "mode": "taper",
+      "sign": 1,
+      "flex": false,
+      "local": {
+        "first": 21,
+        "stable": 21,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 3.1086244689504383e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.9667968750000031
+      },
+      "path": 2.932061904487706,
+      "peak": 8.35093125856849,
+      "last": 15,
+      "after": 0.5705292280954462,
+      "face_after_mm": 3.3724168949468423,
+      "after100": 0.23294693232817876,
+      "writes": 16,
+      "jerk": 2811.974896606306,
+      "reversals": 1,
+      "events": 1,
+      "swap": true,
+      "dense_after_mm": 3.472895395196949,
+      "rms_speed": 3.1539948955046015,
+      "normalized": 891.5597487536274,
+      "calls": {
+        "near": {
+          "at": 21,
+          "path": 0.2222354333074593,
+          "mm": 0.222235429132,
+          "speed": 0.0032177515613120303,
+          "flag": false
+        },
+        "quiet": {
+          "at": 24,
+          "path": 0.0651984285996924,
+          "mm": 0.06519842849449882,
+          "speed": 0.002037450894053326,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0,
+          "mm": 0.0,
+          "speed": 0.0,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80521,
+      "role": "bank",
+      "mode": "direct",
+      "sign": -1,
+      "flex": true,
+      "local": {
+        "first": 9,
+        "stable": 9,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "absolute": {
+        "first": 9,
+        "stable": 9,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "path": 1.69486634341182,
+      "peak": 9.922088029243453,
+      "last": 2,
+      "after": 1.60560845276837,
+      "face_after_mm": 19.804240341807887,
+      "after100": 1.0317052813567689,
+      "writes": 3,
+      "jerk": 2858.1640266400136,
+      "reversals": 2,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 20.705763543718,
+      "rms_speed": 2.659326944849128,
+      "normalized": 1074.769701475035,
+      "calls": {
+        "near": {
+          "at": 9,
+          "path": 4.096901256706857,
+          "mm": 4.029351611954709,
+          "speed": 0.05005160865166547,
+          "flag": true
+        },
+        "quiet": {
+          "at": 13,
+          "path": 1.5193199210651576,
+          "mm": 1.216938855983158,
+          "speed": 0.024295217370297315,
+          "flag": true
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.14108547215844686,
+          "mm": 0.14086767398339173,
+          "speed": 0.0023836184905332257,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80521,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": -1,
+      "flex": true,
+      "local": {
+        "first": 10,
+        "stable": 10,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "absolute": {
+        "first": 10,
+        "stable": 10,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "path": 1.7002169567413725,
+      "peak": 7.9825435988030895,
+      "last": 4,
+      "after": 1.380873211039269,
+      "face_after_mm": 17.040736738133884,
+      "after100": 0.916173726785062,
+      "writes": 5,
+      "jerk": 2766.826773421899,
+      "reversals": 1,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 17.80584349958499,
+      "rms_speed": 2.348724160712605,
+      "normalized": 1178.0126503158385,
+      "calls": {
+        "near": {
+          "at": 10,
+          "path": 3.1301542617879186,
+          "mm": 2.5768520641074404,
+          "speed": 0.047552265102327684,
+          "flag": true
+        },
+        "quiet": {
+          "at": 15,
+          "path": 1.4040102415521967,
+          "mm": 1.2512694428502775,
+          "speed": 0.02150420729335784,
+          "flag": true
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.16296948058312183,
+          "mm": 0.16296948058312183,
+          "speed": 0.00210999596464346,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80521,
+      "role": "bank",
+      "mode": "taper",
+      "sign": -1,
+      "flex": true,
+      "local": {
+        "first": 10,
+        "stable": 10,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "absolute": {
+        "first": 10,
+        "stable": 10,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "path": 1.7002169567413725,
+      "peak": 7.9825435988030895,
+      "last": 4,
+      "after": 1.380873211039269,
+      "face_after_mm": 17.040736738133884,
+      "after100": 0.916173726785062,
+      "writes": 5,
+      "jerk": 2766.826773421899,
+      "reversals": 1,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 17.80584349958499,
+      "rms_speed": 2.348724160712605,
+      "normalized": 1178.0126503158385,
+      "calls": {
+        "near": {
+          "at": 10,
+          "path": 3.1301542617879186,
+          "mm": 2.5768520641074404,
+          "speed": 0.047552265102327684,
+          "flag": true
+        },
+        "quiet": {
+          "at": 15,
+          "path": 1.4040102415521967,
+          "mm": 1.2512694428502775,
+          "speed": 0.02150420729335784,
+          "flag": true
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.16296948058312183,
+          "mm": 0.16296948058312183,
+          "speed": 0.00210999596464346,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80522,
+      "role": "bank",
+      "mode": "direct",
+      "sign": 0,
+      "flex": true,
+      "local": {
+        "first": 24,
+        "stable": 24,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 1.2212453270876722e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.3515624999999988
+      },
+      "path": 4.549128964266575,
+      "peak": 9.133861681537805,
+      "last": 16,
+      "after": 0.9296478940568904,
+      "face_after_mm": 7.463452607913132,
+      "after100": 0.4247637292157814,
+      "writes": 17,
+      "jerk": 549.0651497362636,
+      "reversals": 0,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 7.48778551399475,
+      "rms_speed": 4.558474171215002,
+      "normalized": 120.44932780433359,
+      "calls": {
+        "near": {
+          "at": 24,
+          "path": 0.2631800224205562,
+          "mm": 0.22507853588053992,
+          "speed": 0.00458170886988175,
+          "flag": false
+        },
+        "quiet": {
+          "at": 26,
+          "path": 0.19658830210554523,
+          "mm": 0.192010587697358,
+          "speed": 0.002827279030143569,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.07905215551959759,
+          "mm": 0.03213447901935501,
+          "speed": 0.0013461333162947012,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80522,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": 0,
+      "flex": true,
+      "local": {
+        "first": 30,
+        "stable": 30,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 8.19310885945002e-12
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.3515624999999988
+      },
+      "path": 4.131459469792044,
+      "peak": 5.668807771314167,
+      "last": 24,
+      "after": 0.542992015899397,
+      "face_after_mm": 2.9460376461053923,
+      "after100": 0.2374148099112859,
+      "writes": 25,
+      "jerk": 697.3530777902372,
+      "reversals": 0,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 2.961719004285786,
+      "rms_speed": 3.5470817893982005,
+      "normalized": 196.59909728457387,
+      "calls": {
+        "near": {
+          "at": 30,
+          "path": 0.1862779232638772,
+          "mm": 0.17301121037780978,
+          "speed": 0.002308376642597177,
+          "flag": false
+        },
+        "quiet": null,
+        "deadline": {
+          "at": 30,
+          "path": 0.1862779232638772,
+          "mm": 0.17301121037780978,
+          "speed": 0.002308376642597177,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80522,
+      "role": "bank",
+      "mode": "taper",
+      "sign": 0,
+      "flex": true,
+      "local": {
+        "first": 30,
+        "stable": 30,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 1.2212453270876722e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.3515624999999988
+      },
+      "path": 4.638083462521756,
+      "peak": 8.523953748995172,
+      "last": 24,
+      "after": 0.5119858324192199,
+      "face_after_mm": 3.437561696523464,
+      "after100": 0.2230318205829417,
+      "writes": 25,
+      "jerk": 553.8013769447125,
+      "reversals": 0,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 3.4443002393214637,
+      "rms_speed": 4.146427215634303,
+      "normalized": 133.5610992655503,
+      "calls": {
+        "near": {
+          "at": 30,
+          "path": 0.2513213829244607,
+          "mm": 0.19940296253086448,
+          "speed": 0.005842319604137866,
+          "flag": false
+        },
+        "quiet": null,
+        "deadline": {
+          "at": 30,
+          "path": 0.2513213829244607,
+          "mm": 0.19940296253086448,
+          "speed": 0.005842319604137866,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80523,
+      "role": "bank",
+      "mode": "direct",
+      "sign": 1,
+      "flex": true,
+      "local": {
+        "first": 13,
+        "stable": 13,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 1.6653345369377348e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.43945312500000167
+      },
+      "path": 2.0512462826533033,
+      "peak": 9.024954873064168,
+      "last": 7,
+      "after": 0.9567942157485804,
+      "face_after_mm": 9.099669468030982,
+      "after100": 0.32143715840957165,
+      "writes": 8,
+      "jerk": 2687.4434014491344,
+      "reversals": 2,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 9.418085972725008,
+      "rms_speed": 2.728012009224384,
+      "normalized": 985.1288749323417,
+      "calls": {
+        "near": {
+          "at": 13,
+          "path": 1.2057889149157934,
+          "mm": 0.46632132156828965,
+          "speed": 0.022801029712741172,
+          "flag": false
+        },
+        "quiet": {
+          "at": 14,
+          "path": 1.2790516432150305,
+          "mm": 1.222269469001952,
+          "speed": 0.017709552615416704,
+          "flag": true
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.13211494372026225,
+          "mm": 0.13211494372026225,
+          "speed": 0.0017471259350708293,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80523,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": 1,
+      "flex": true,
+      "local": {
+        "first": 13,
+        "stable": 13,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 1.6653345369377348e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.43945312500000167
+      },
+      "path": 1.5742959789839492,
+      "peak": 6.080482975487653,
+      "last": 9,
+      "after": 0.3885272235834798,
+      "face_after_mm": 2.215542631406965,
+      "after100": 0.11610392501220015,
+      "writes": 10,
+      "jerk": 802.644706699844,
+      "reversals": 0,
+      "events": 0,
+      "swap": false,
+      "dense_after_mm": 2.23482172655885,
+      "rms_speed": 2.088711931711711,
+      "normalized": 384.2773598952309,
+      "calls": {
+        "near": {
+          "at": 13,
+          "path": 0.2511392498115989,
+          "mm": 0.21285557745897657,
+          "speed": 0.004389177424759568,
+          "flag": false
+        },
+        "quiet": {
+          "at": 15,
+          "path": 0.11931088941507843,
+          "mm": 0.05299745566782495,
+          "speed": 0.002145141477917702,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.009264469728855458,
+          "mm": 0.004092616557641009,
+          "speed": 0.00019020867101313612,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80523,
+      "role": "bank",
+      "mode": "taper",
+      "sign": 1,
+      "flex": true,
+      "local": {
+        "first": 14,
+        "stable": 14,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 1.6653345369377348e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.43945312500000167
+      },
+      "path": 2.111784536600172,
+      "peak": 9.923200131080915,
+      "last": 9,
+      "after": 0.6906351460435104,
+      "face_after_mm": 8.571728374416061,
+      "after100": 0.16669271279982306,
+      "writes": 10,
+      "jerk": 2894.8166437854134,
+      "reversals": 2,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 8.95706263680498,
+      "rms_speed": 2.744064327227436,
+      "normalized": 1054.9376029789707,
+      "calls": {
+        "near": {
+          "at": 14,
+          "path": 1.191106974107099,
+          "mm": 0.7483563500929622,
+          "speed": 0.028995512754842738,
+          "flag": false
+        },
+        "quiet": {
+          "at": 15,
+          "path": 1.0933739323253944,
+          "mm": 0.8763261419403735,
+          "speed": 0.017429971958559397,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.12529278788776557,
+          "mm": 0.12507728037838828,
+          "speed": 0.0017063655597524606,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80524,
+      "role": "bank",
+      "mode": "direct",
+      "sign": -1,
+      "flex": true,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.6645352591003757e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.7910156250000004
+      },
+      "path": 0.18920632249166255,
+      "peak": 1.238678567436037,
+      "last": 0,
+      "after": 0.18920632249166255,
+      "face_after_mm": 2.1903724401019393,
+      "after100": 0.11389512667018684,
+      "writes": 1,
+      "jerk": 286.4176100630084,
+      "reversals": 0,
+      "events": 0,
+      "swap": false,
+      "dense_after_mm": 2.220650958350654,
+      "rms_speed": 0.32562147881649955,
+      "normalized": 879.6029399043911,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 0.8182756753781182,
+          "mm": 0.8171168567584141,
+          "speed": 0.010281118117274364,
+          "flag": false
+        },
+        "quiet": {
+          "at": 5,
+          "path": 0.5231250890092325,
+          "mm": 0.5081613295918156,
+          "speed": 0.0096016569260376,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.004818684124958151,
+          "mm": 0.0030278696682406636,
+          "speed": 0.00011203415942056661,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80524,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": -1,
+      "flex": true,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.6645352591003757e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.7910156250000004
+      },
+      "path": 0.18920632249166255,
+      "peak": 1.238678567436037,
+      "last": 0,
+      "after": 0.18920632249166255,
+      "face_after_mm": 2.1903724401019393,
+      "after100": 0.11389512667018684,
+      "writes": 1,
+      "jerk": 286.4176100630084,
+      "reversals": 0,
+      "events": 0,
+      "swap": false,
+      "dense_after_mm": 2.220650958350654,
+      "rms_speed": 0.32562147881649955,
+      "normalized": 879.6029399043911,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 0.8182756753781182,
+          "mm": 0.8171168567584141,
+          "speed": 0.010281118117274364,
+          "flag": false
+        },
+        "quiet": {
+          "at": 5,
+          "path": 0.5231250890092325,
+          "mm": 0.5081613295918156,
+          "speed": 0.0096016569260376,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.004818684124958151,
+          "mm": 0.0030278696682406636,
+          "speed": 0.00011203415942056661,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80524,
+      "role": "bank",
+      "mode": "taper",
+      "sign": -1,
+      "flex": true,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.6645352591003757e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.7910156250000004
+      },
+      "path": 0.18920632249166255,
+      "peak": 1.238678567436037,
+      "last": 0,
+      "after": 0.18920632249166255,
+      "face_after_mm": 2.1903724401019393,
+      "after100": 0.11389512667018684,
+      "writes": 1,
+      "jerk": 286.4176100630084,
+      "reversals": 0,
+      "events": 0,
+      "swap": false,
+      "dense_after_mm": 2.220650958350654,
+      "rms_speed": 0.32562147881649955,
+      "normalized": 879.6029399043911,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 0.8182756753781182,
+          "mm": 0.8171168567584141,
+          "speed": 0.010281118117274364,
+          "flag": false
+        },
+        "quiet": {
+          "at": 5,
+          "path": 0.5231250890092325,
+          "mm": 0.5081613295918156,
+          "speed": 0.0096016569260376,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.004818684124958151,
+          "mm": 0.0030278696682406636,
+          "speed": 0.00011203415942056661,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80526,
+      "role": "bank",
+      "mode": "direct",
+      "sign": 1,
+      "flex": true,
+      "local": {
+        "first": 9,
+        "stable": 9,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.6645352591003757e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.7910156250000004
+      },
+      "path": 1.5730265038167828,
+      "peak": 8.901259655670511,
+      "last": 1,
+      "after": 1.5696867401752639,
+      "face_after_mm": 19.090816182537814,
+      "after100": 1.2643653491670996,
+      "writes": 2,
+      "jerk": 2848.723827488476,
+      "reversals": 2,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 19.991983454490462,
+      "rms_speed": 2.4269919449142234,
+      "normalized": 1173.7673186175975,
+      "calls": {
+        "near": {
+          "at": 9,
+          "path": 3.9993309320646406,
+          "mm": 3.936909627350304,
+          "speed": 0.04951268133776486,
+          "flag": true
+        },
+        "quiet": {
+          "at": 13,
+          "path": 1.494780661035431,
+          "mm": 1.3151696519442027,
+          "speed": 0.023028940745063953,
+          "flag": true
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.12429057316649071,
+          "mm": 0.12330271521410134,
+          "speed": 0.0022583161099008777,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80526,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": 1,
+      "flex": true,
+      "local": {
+        "first": 10,
+        "stable": 10,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.6645352591003757e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.7910156250000004
+      },
+      "path": 1.555062119145648,
+      "peak": 7.630240968910959,
+      "last": 3,
+      "after": 1.4364033182617548,
+      "face_after_mm": 17.166061527116977,
+      "after100": 1.1476738580546089,
+      "writes": 4,
+      "jerk": 2710.040935301425,
+      "reversals": 1,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 17.95511264636402,
+      "rms_speed": 2.197532516445897,
+      "normalized": 1233.2199478369566,
+      "calls": {
+        "near": {
+          "at": 10,
+          "path": 3.1000374820340295,
+          "mm": 2.5944034205188187,
+          "speed": 0.04622201909476462,
+          "flag": true
+        },
+        "quiet": {
+          "at": 15,
+          "path": 1.3613679505904284,
+          "mm": 1.2285932202288679,
+          "speed": 0.02055505728103286,
+          "flag": true
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.15730418197361845,
+          "mm": 0.15730418197361842,
+          "speed": 0.0020168401352003386,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80526,
+      "role": "bank",
+      "mode": "taper",
+      "sign": 1,
+      "flex": true,
+      "local": {
+        "first": 10,
+        "stable": 10,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.6645352591003757e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.7910156250000004
+      },
+      "path": 1.555062119145648,
+      "peak": 7.630240968910959,
+      "last": 3,
+      "after": 1.4364033182617548,
+      "face_after_mm": 17.166061527116977,
+      "after100": 1.1476738580546089,
+      "writes": 4,
+      "jerk": 2710.040935301425,
+      "reversals": 1,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 17.95511264636402,
+      "rms_speed": 2.197532516445897,
+      "normalized": 1233.2199478369566,
+      "calls": {
+        "near": {
+          "at": 10,
+          "path": 3.1000374820340295,
+          "mm": 2.5944034205188187,
+          "speed": 0.04622201909476462,
+          "flag": true
+        },
+        "quiet": {
+          "at": 15,
+          "path": 1.3613679505904284,
+          "mm": 1.2285932202288679,
+          "speed": 0.02055505728103286,
+          "flag": true
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.15730418197361845,
+          "mm": 0.15730418197361842,
+          "speed": 0.0020168401352003386,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80527,
+      "role": "bank",
+      "mode": "direct",
+      "sign": -1,
+      "flex": true,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 1.1102230246251565e-16
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.9667968749999999
+      },
+      "path": 0.4380693982912717,
+      "peak": 3.4571796121215086,
+      "last": 0,
+      "after": 0.4380693982912717,
+      "face_after_mm": 7.588700855555415,
+      "after100": 0.20477668027791626,
+      "writes": 1,
+      "jerk": 708.6634337093508,
+      "reversals": 0,
+      "events": 0,
+      "swap": false,
+      "dense_after_mm": 7.8564397407564615,
+      "rms_speed": 0.8100896881016642,
+      "normalized": 874.7962652999669,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 1.216502217914999,
+          "mm": 0.7681767655664025,
+          "speed": 0.026867473110167545,
+          "flag": false
+        },
+        "quiet": {
+          "at": 8,
+          "path": 0.8549824884025377,
+          "mm": 0.8271076487267013,
+          "speed": 0.017375223337259493,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.02876699305472761,
+          "mm": 0.028766993054727606,
+          "speed": 0.00035768808097211063,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80527,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": -1,
+      "flex": true,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 1.1102230246251565e-16
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.9667968749999999
+      },
+      "path": 0.43387407670770434,
+      "peak": 3.4371081773153556,
+      "last": 1,
+      "after": 0.3193038041305258,
+      "face_after_mm": 6.588772959650473,
+      "after100": 0.13186068049749036,
+      "writes": 2,
+      "jerk": 754.8890374790645,
+      "reversals": 0,
+      "events": 0,
+      "swap": false,
+      "dense_after_mm": 6.706235269526398,
+      "rms_speed": 0.7934642216392639,
+      "normalized": 951.3838392353664,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 1.1393226980709725,
+          "mm": 0.8157260314319918,
+          "speed": 0.026428066453056325,
+          "flag": false
+        },
+        "quiet": {
+          "at": 8,
+          "path": 0.7920151235188229,
+          "mm": 0.7728065339011331,
+          "speed": 0.014820493043363497,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.02338175904697504,
+          "mm": 0.02338175904697504,
+          "speed": 0.00030181793564547805,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80527,
+      "role": "bank",
+      "mode": "taper",
+      "sign": -1,
+      "flex": true,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 1.1102230246251565e-16
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.9667968749999999
+      },
+      "path": 0.43814441606630133,
+      "peak": 3.4470968632235657,
+      "last": 1,
+      "after": 0.32324118729218254,
+      "face_after_mm": 6.924197691657297,
+      "after100": 0.127448051823588,
+      "writes": 2,
+      "jerk": 707.9297342296803,
+      "reversals": 0,
+      "events": 0,
+      "swap": false,
+      "dense_after_mm": 7.072215821317434,
+      "rms_speed": 0.7966791347885177,
+      "normalized": 888.6008222339144,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 1.1751615108897797,
+          "mm": 0.7731974103488486,
+          "speed": 0.026538924750033048,
+          "flag": false
+        },
+        "quiet": {
+          "at": 8,
+          "path": 0.8032828429503582,
+          "mm": 0.7791671354912502,
+          "speed": 0.016226363989031024,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.026636172658221696,
+          "mm": 0.0266361726582217,
+          "speed": 0.00033239157837221814,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80528,
+      "role": "bank",
+      "mode": "direct",
+      "sign": 0,
+      "flex": true,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 1.6653345369377348e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.43945312500000167
+      },
+      "path": 0.32663579604054355,
+      "peak": 2.4145896484096165,
+      "last": 0,
+      "after": 0.32663579604054355,
+      "face_after_mm": 4.14042513065164,
+      "after100": 0.1795135136253588,
+      "writes": 1,
+      "jerk": 512.528120887296,
+      "reversals": 0,
+      "events": 0,
+      "swap": false,
+      "dense_after_mm": 4.230397437213327,
+      "rms_speed": 0.5897440435524876,
+      "normalized": 869.0687536239283,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 0.8957466360171366,
+          "mm": 0.8612719503734743,
+          "speed": 0.01797131999688384,
+          "flag": false
+        },
+        "quiet": {
+          "at": 7,
+          "path": 0.7528828538218082,
+          "mm": 0.7527424949776299,
+          "speed": 0.00935746684409455,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.011160897915720419,
+          "mm": 0.008015632747151596,
+          "speed": 0.00018102738693387893,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80528,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": 0,
+      "flex": true,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 1.6653345369377348e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.43945312500000167
+      },
+      "path": 0.3117574075205539,
+      "peak": 2.114000876717988,
+      "last": 1,
+      "after": 0.3100875256997915,
+      "face_after_mm": 3.713802050864522,
+      "after100": 0.13506362111988796,
+      "writes": 2,
+      "jerk": 292.34043456076876,
+      "reversals": 0,
+      "events": 0,
+      "swap": false,
+      "dense_after_mm": 3.7278822985813242,
+      "rms_speed": 0.5484799008138658,
+      "normalized": 533.0011804023763,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 1.007529430248287,
+          "mm": 1.005037200148663,
+          "speed": 0.017506871424086454,
+          "flag": true
+        },
+        "quiet": {
+          "at": 7,
+          "path": 0.5907105879423098,
+          "mm": 0.5894046374849737,
+          "speed": 0.008022894762383386,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.00954940325825239,
+          "mm": 0.0034520159468152925,
+          "speed": 0.0001790464719897822,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80528,
+      "role": "bank",
+      "mode": "taper",
+      "sign": 0,
+      "flex": true,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 1.6653345369377348e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.43945312500000167
+      },
+      "path": 0.3117574075205539,
+      "peak": 2.114000876717988,
+      "last": 1,
+      "after": 0.3100875256997915,
+      "face_after_mm": 3.713802050864522,
+      "after100": 0.13506362111988796,
+      "writes": 2,
+      "jerk": 292.34043456076876,
+      "reversals": 0,
+      "events": 0,
+      "swap": false,
+      "dense_after_mm": 3.7278822985813242,
+      "rms_speed": 0.5484799008138658,
+      "normalized": 533.0011804023763,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 1.007529430248287,
+          "mm": 1.005037200148663,
+          "speed": 0.017506871424086454,
+          "flag": true
+        },
+        "quiet": {
+          "at": 7,
+          "path": 0.5907105879423098,
+          "mm": 0.5894046374849737,
+          "speed": 0.008022894762383386,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.00954940325825239,
+          "mm": 0.0034520159468152925,
+          "speed": 0.0001790464719897822,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80529,
+      "role": "bank",
+      "mode": "direct",
+      "sign": 1,
+      "flex": true,
+      "local": {
+        "first": 16,
+        "stable": 16,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.275957200481571e-15
+      },
+      "absolute": {
+        "first": 18,
+        "stable": 18,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.2636718750000023
+      },
+      "path": 2.2746729323286683,
+      "peak": 10.443203577404207,
+      "last": 5,
+      "after": 1.6573688537817557,
+      "face_after_mm": 20.421687045725704,
+      "after100": 0.9720799889413021,
+      "writes": 6,
+      "jerk": 2809.4709738028314,
+      "reversals": 1,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 20.80883058650029,
+      "rms_speed": 2.8501905672033323,
+      "normalized": 985.7133786529735,
+      "calls": {
+        "near": {
+          "at": 16,
+          "path": 1.4740531761684639,
+          "mm": 1.1039065061499445,
+          "speed": 0.03684246240458259,
+          "flag": true
+        },
+        "quiet": {
+          "at": 17,
+          "path": 1.2131803446850424,
+          "mm": 0.7502592438578566,
+          "speed": 0.020019871189504334,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.1830026718247042,
+          "mm": 0.1692139655810795,
+          "speed": 0.004029638501452047,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80529,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": 1,
+      "flex": true,
+      "local": {
+        "first": 18,
+        "stable": 13,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.275957200481571e-15
+      },
+      "absolute": {
+        "first": 20,
+        "stable": 20,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.2636718750000023
+      },
+      "path": 2.3194174813790744,
+      "peak": 8.50996893505302,
+      "last": 7,
+      "after": 1.4815162893121334,
+      "face_after_mm": 17.523322737958974,
+      "after100": 0.9404366639295638,
+      "writes": 8,
+      "jerk": 2681.4562123420314,
+      "reversals": 3,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 18.083658414201974,
+      "rms_speed": 2.6603007613090015,
+      "normalized": 1007.9522779306428,
+      "calls": {
+        "near": {
+          "at": 18,
+          "path": 1.347313732383478,
+          "mm": 0.9171275368926499,
+          "speed": 0.0333756554892788,
+          "flag": false
+        },
+        "quiet": {
+          "at": 19,
+          "path": 1.1818921941322942,
+          "mm": 0.8677875838390483,
+          "speed": 0.019160438596476457,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.3424281993239892,
+          "mm": 0.34242819932398927,
+          "speed": 0.004075729159063007,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80529,
+      "role": "bank",
+      "mode": "taper",
+      "sign": 1,
+      "flex": true,
+      "local": {
+        "first": 18,
+        "stable": 13,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.275957200481571e-15
+      },
+      "absolute": {
+        "first": 20,
+        "stable": 20,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.2636718750000023
+      },
+      "path": 2.3867331144532358,
+      "peak": 8.009459490488535,
+      "last": 7,
+      "after": 1.4510148781509233,
+      "face_after_mm": 17.376345658276374,
+      "after100": 0.9639169597554044,
+      "writes": 8,
+      "jerk": 2680.540873983759,
+      "reversals": 3,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 18.045108987244088,
+      "rms_speed": 2.7247867956491603,
+      "normalized": 983.7616940393092,
+      "calls": {
+        "near": {
+          "at": 18,
+          "path": 1.3667423190045365,
+          "mm": 0.8480836562269868,
+          "speed": 0.03318006304154233,
+          "flag": false
+        },
+        "quiet": {
+          "at": 19,
+          "path": 1.2681748030374935,
+          "mm": 1.0328768081824342,
+          "speed": 0.0201382737243577,
+          "flag": true
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.3593081610916945,
+          "mm": 0.3593081610916945,
+          "speed": 0.004284139757144934,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80530,
+      "role": "bank",
+      "mode": "direct",
+      "sign": -1,
+      "flex": true,
+      "local": {
+        "first": 12,
+        "stable": 12,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.886579864025407e-15
+      },
+      "absolute": {
+        "first": 12,
+        "stable": 12,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.08789062500000289
+      },
+      "path": 1.9062817638363234,
+      "peak": 8.07717274688411,
+      "last": 4,
+      "after": 1.556103125592312,
+      "face_after_mm": 15.873767798054015,
+      "after100": 1.160948801417535,
+      "writes": 5,
+      "jerk": 2814.4185933431627,
+      "reversals": 0,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 16.731546023366676,
+      "rms_speed": 2.5235167204859623,
+      "normalized": 1115.276380178365,
+      "calls": {
+        "near": {
+          "at": 12,
+          "path": 3.1754314360665647,
+          "mm": 3.099767070123668,
+          "speed": 0.03978402560769678,
+          "flag": true
+        },
+        "quiet": {
+          "at": 15,
+          "path": 1.2942875670817136,
+          "mm": 0.8192607560690204,
+          "speed": 0.031378369466415715,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.11196270374328357,
+          "mm": 0.0398857817657174,
+          "speed": 0.001985399865866485,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80530,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": -1,
+      "flex": true,
+      "local": {
+        "first": 14,
+        "stable": 14,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.886579864025407e-15
+      },
+      "absolute": {
+        "first": 17,
+        "stable": 13,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.08789062500000289
+      },
+      "path": 1.95513710511953,
+      "peak": 7.604244116854293,
+      "last": 6,
+      "after": 1.4870217677686148,
+      "face_after_mm": 14.615533829562454,
+      "after100": 1.1326681936488585,
+      "writes": 7,
+      "jerk": 2917.049996227554,
+      "reversals": 1,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 15.569514005544,
+      "rms_speed": 2.4030855826804873,
+      "normalized": 1213.8768661637812,
+      "calls": {
+        "near": {
+          "at": 14,
+          "path": 3.057135541267071,
+          "mm": 2.9773393531325754,
+          "speed": 0.03882799564488036,
+          "flag": true
+        },
+        "quiet": {
+          "at": 18,
+          "path": 1.1229165787776352,
+          "mm": 0.9056339146811878,
+          "speed": 0.017781162000573787,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.2460490274186118,
+          "mm": 0.2460490274186118,
+          "speed": 0.0037823454773913932,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80530,
+      "role": "bank",
+      "mode": "taper",
+      "sign": -1,
+      "flex": true,
+      "local": {
+        "first": 14,
+        "stable": 14,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.886579864025407e-15
+      },
+      "absolute": {
+        "first": 17,
+        "stable": 13,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.08789062500000289
+      },
+      "path": 1.9992935302281771,
+      "peak": 7.632053347004178,
+      "last": 6,
+      "after": 1.4731305397476357,
+      "face_after_mm": 14.671312936477438,
+      "after100": 1.1324177622352523,
+      "writes": 7,
+      "jerk": 2854.2596837091346,
+      "reversals": 1,
+      "events": 1,
+      "swap": false,
+      "dense_after_mm": 15.630012529867003,
+      "rms_speed": 2.4485277080864543,
+      "normalized": 1165.7044657010492,
+      "calls": {
+        "near": {
+          "at": 14,
+          "path": 3.0714190878936565,
+          "mm": 2.9850153256499445,
+          "speed": 0.038696190106750204,
+          "flag": true
+        },
+        "quiet": {
+          "at": 18,
+          "path": 1.122408335594621,
+          "mm": 0.8817718701174825,
+          "speed": 0.01789671371337236,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.2513383547722605,
+          "mm": 0.25133835477226046,
+          "speed": 0.003807659052476795,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80531,
+      "role": "bank",
+      "mode": "direct",
+      "sign": 0,
+      "flex": true,
+      "local": {
+        "first": 7,
+        "stable": 6,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "absolute": {
+        "first": 7,
+        "stable": 6,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "path": 0.5688433356816507,
+      "peak": 3.0265371736511906,
+      "last": 1,
+      "after": 0.5655035720401304,
+      "face_after_mm": 2.741964077055915,
+      "after100": 0.29651592888774037,
+      "writes": 2,
+      "jerk": 520.8598897264442,
+      "reversals": 0,
+      "events": 0,
+      "swap": true,
+      "dense_after_mm": 2.7770945493295223,
+      "rms_speed": 0.9162863045971016,
+      "normalized": 568.4466602995561,
+      "calls": {
+        "near": {
+          "at": 7,
+          "path": 0.5355325695646237,
+          "mm": 0.4910682211571953,
+          "speed": 0.012121424701026298,
+          "flag": false
+        },
+        "quiet": {
+          "at": 10,
+          "path": 0.16384947578958417,
+          "mm": 0.1521413586734068,
+          "speed": 0.00292838769224299,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.006331986042715815,
+          "mm": 0.0031623470867898967,
+          "speed": 0.0001316915234372502,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80531,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": 0,
+      "flex": true,
+      "local": {
+        "first": 8,
+        "stable": 6,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "absolute": {
+        "first": 8,
+        "stable": 6,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "path": 0.5337046568903133,
+      "peak": 2.614241959869582,
+      "last": 3,
+      "after": 0.42211022622091904,
+      "face_after_mm": 1.9880555577741263,
+      "after100": 0.19124704176935015,
+      "writes": 4,
+      "jerk": 408.588713885032,
+      "reversals": 0,
+      "events": 0,
+      "swap": true,
+      "dense_after_mm": 2.020384401181802,
+      "rms_speed": 0.8036958751758204,
+      "normalized": 508.38722271113704,
+      "calls": {
+        "near": {
+          "at": 8,
+          "path": 0.468021376423979,
+          "mm": 0.45258824740277553,
+          "speed": 0.010047003500018078,
+          "flag": false
+        },
+        "quiet": {
+          "at": 11,
+          "path": 0.10347745681938335,
+          "mm": 0.08626468838994643,
+          "speed": 0.0018098555115796178,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0062088287896837685,
+          "mm": 0.005741066607545386,
+          "speed": 0.00011510756502099257,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80531,
+      "role": "bank",
+      "mode": "taper",
+      "sign": 0,
+      "flex": true,
+      "local": {
+        "first": 8,
+        "stable": 6,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "absolute": {
+        "first": 8,
+        "stable": 6,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.0
+      },
+      "path": 0.5511721319391596,
+      "peak": 2.8093554120662327,
+      "last": 3,
+      "after": 0.43276946043171405,
+      "face_after_mm": 2.2053550197347844,
+      "after100": 0.18848395315702887,
+      "writes": 4,
+      "jerk": 264.76312866457357,
+      "reversals": 0,
+      "events": 0,
+      "swap": true,
+      "dense_after_mm": 2.2362165113470436,
+      "rms_speed": 0.8374075637416698,
+      "normalized": 316.1699752048691,
+      "calls": {
+        "near": {
+          "at": 8,
+          "path": 0.5194875570624129,
+          "mm": 0.5076928017126958,
+          "speed": 0.010646527023861926,
+          "flag": false
+        },
+        "quiet": {
+          "at": 11,
+          "path": 0.12484175858752856,
+          "mm": 0.11804224326347237,
+          "speed": 0.0021930122919221794,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.0077583894916261,
+          "mm": 0.00755061453424077,
+          "speed": 0.00012990019433644197,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80534,
+      "role": "bank",
+      "mode": "direct",
+      "sign": 0,
+      "flex": true,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.886579864025407e-15
+      },
+      "absolute": {
+        "first": 7,
+        "stable": 6,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.08789062500000289
+      },
+      "path": 0.3781809831074411,
+      "peak": 1.9430679354381084,
+      "last": 1,
+      "after": 0.37612700242824276,
+      "face_after_mm": 1.7768926595740877,
+      "after100": 0.20538114769324195,
+      "writes": 2,
+      "jerk": 394.6972919728659,
+      "reversals": 0,
+      "events": 0,
+      "swap": true,
+      "dense_after_mm": 1.807766320270639,
+      "rms_speed": 0.619016664325125,
+      "normalized": 637.6198165895576,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 0.7588502955579927,
+          "mm": 0.751325667189927,
+          "speed": 0.008680769992907914,
+          "flag": false
+        },
+        "quiet": {
+          "at": 9,
+          "path": 0.11222128863657083,
+          "mm": 0.08944506822507466,
+          "speed": 0.0020336853189865597,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.004645150871645045,
+          "mm": 0.004642111121669068,
+          "speed": 6.409966658308349e-05,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80534,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": 0,
+      "flex": true,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.886579864025407e-15
+      },
+      "absolute": {
+        "first": 8,
+        "stable": 6,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.08789062500000289
+      },
+      "path": 0.361811054715796,
+      "peak": 1.9062981079567656,
+      "last": 2,
+      "after": 0.34337955552995975,
+      "face_after_mm": 1.7721345632783723,
+      "after100": 0.18485212101358386,
+      "writes": 3,
+      "jerk": 343.0505059975835,
+      "reversals": 0,
+      "events": 0,
+      "swap": true,
+      "dense_after_mm": 1.785359790550437,
+      "rms_speed": 0.5752254160358148,
+      "normalized": 596.3757797103743,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 0.7741804984149039,
+          "mm": 0.7736201653771191,
+          "speed": 0.008342471695760566,
+          "flag": false
+        },
+        "quiet": {
+          "at": 10,
+          "path": 0.12661725860531559,
+          "mm": 0.08547401821263634,
+          "speed": 0.001694077324804629,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.00538781682712567,
+          "mm": 0.0049572172028655,
+          "speed": 7.916145057069794e-05,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80534,
+      "role": "bank",
+      "mode": "taper",
+      "sign": 0,
+      "flex": true,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.886579864025407e-15
+      },
+      "absolute": {
+        "first": 8,
+        "stable": 6,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 0.08789062500000289
+      },
+      "path": 0.3803640979054177,
+      "peak": 1.7628262205809655,
+      "last": 2,
+      "after": 0.33710914523885627,
+      "face_after_mm": 1.4045309303544171,
+      "after100": 0.17387726585161398,
+      "writes": 3,
+      "jerk": 294.0160950697669,
+      "reversals": 0,
+      "events": 0,
+      "swap": true,
+      "dense_after_mm": 1.4105593131624086,
+      "rms_speed": 0.5903194939497631,
+      "normalized": 498.0626560416248,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 0.5995167693053458,
+          "mm": 0.5956948051031075,
+          "speed": 0.006793364851442024,
+          "flag": false
+        },
+        "quiet": {
+          "at": 10,
+          "path": 0.07047949419519008,
+          "mm": 0.06308202318392471,
+          "speed": 0.001173992316894283,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.002137298556141697,
+          "mm": 0.0018516784272044088,
+          "speed": 3.18027224689664e-05,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80537,
+      "role": "bank",
+      "mode": "direct",
+      "sign": 0,
+      "flex": true,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.9976021664879227e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.8789062500000002
+      },
+      "path": 0.39627306580804433,
+      "peak": 2.4201607035203927,
+      "last": 1,
+      "after": 0.3930182696130707,
+      "face_after_mm": 4.314154304942708,
+      "after100": 0.15855019125760236,
+      "writes": 2,
+      "jerk": 510.4203437650834,
+      "reversals": 0,
+      "events": 0,
+      "swap": true,
+      "dense_after_mm": 4.367400854633828,
+      "rms_speed": 0.7030160497575111,
+      "normalized": 726.043657098783,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 1.3377762202293726,
+          "mm": 1.335259387007358,
+          "speed": 0.020789625564000668,
+          "flag": true
+        },
+        "quiet": {
+          "at": 8,
+          "path": 0.4805806115197206,
+          "mm": 0.4501898205554151,
+          "speed": 0.008490373559819632,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.015708358403521503,
+          "mm": 0.015708358403521503,
+          "speed": 0.00020856852642361007,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80537,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": 0,
+      "flex": true,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.9976021664879227e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.8789062500000002
+      },
+      "path": 0.3852822652012321,
+      "peak": 2.1649758078001966,
+      "last": 2,
+      "after": 0.34216578977941825,
+      "face_after_mm": 3.763705005037521,
+      "after100": 0.1306649159015113,
+      "writes": 3,
+      "jerk": 310.3920764967556,
+      "reversals": 0,
+      "events": 0,
+      "swap": true,
+      "dense_after_mm": 3.803479518508862,
+      "rms_speed": 0.6554928719858594,
+      "normalized": 473.5247166859375,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 1.5645557868332047,
+          "mm": 1.5642031083833023,
+          "speed": 0.019240045759489056,
+          "flag": true
+        },
+        "quiet": {
+          "at": 9,
+          "path": 0.34173982097506006,
+          "mm": 0.30956546073802305,
+          "speed": 0.006122773708808418,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.011944305199619976,
+          "mm": 0.011216659357158472,
+          "speed": 0.00017430914546132011,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80537,
+      "role": "bank",
+      "mode": "taper",
+      "sign": 0,
+      "flex": true,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 2.9976021664879227e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.8789062500000002
+      },
+      "path": 0.3843783592977279,
+      "peak": 2.1880805662134595,
+      "last": 2,
+      "after": 0.3398590104417189,
+      "face_after_mm": 3.8236972230308126,
+      "after100": 0.1264549331388953,
+      "writes": 3,
+      "jerk": 307.75817296725216,
+      "reversals": 0,
+      "events": 0,
+      "swap": true,
+      "dense_after_mm": 3.8707713635969876,
+      "rms_speed": 0.6554928719858594,
+      "normalized": 469.50651352604075,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 1.580352098399922,
+          "mm": 1.5793145888991134,
+          "speed": 0.02021796071152139,
+          "flag": true
+        },
+        "quiet": {
+          "at": 9,
+          "path": 0.3355957493034596,
+          "mm": 0.2976525935765569,
+          "speed": 0.006205512323165785,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.012700770933477441,
+          "mm": 0.012524489032626191,
+          "speed": 0.00017991994815250715,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80538,
+      "role": "bank",
+      "mode": "direct",
+      "sign": 1,
+      "flex": true,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 3.1086244689504383e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.9667968750000031
+      },
+      "path": 0.2753858348210465,
+      "peak": 2.3063227287603,
+      "last": 0,
+      "after": 0.2753858348210465,
+      "face_after_mm": 1.5712092924101286,
+      "after100": 0.14363222517253244,
+      "writes": 1,
+      "jerk": 489.4042931919059,
+      "reversals": 0,
+      "events": 0,
+      "swap": true,
+      "dense_after_mm": 1.607623732036905,
+      "rms_speed": 0.4979634679994397,
+      "normalized": 982.8116410990546,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 0.24156865371740305,
+          "mm": 0.093909269493723,
+          "speed": 0.004290464748944803,
+          "flag": false
+        },
+        "quiet": {
+          "at": 6,
+          "path": 0.38259699655986595,
+          "mm": 0.37804683695862484,
+          "speed": 0.004453664040932166,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.005365260274138181,
+          "mm": 0.005240829855084049,
+          "speed": 8.88961246038822e-05,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80538,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": 1,
+      "flex": true,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 3.1086244689504383e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.9667968750000031
+      },
+      "path": 0.26042833006333155,
+      "peak": 1.9430772236770502,
+      "last": 1,
+      "after": 0.2587584482425691,
+      "face_after_mm": 1.3830334803567943,
+      "after100": 0.10415969599466297,
+      "writes": 2,
+      "jerk": 285.16013980332065,
+      "reversals": 0,
+      "events": 0,
+      "swap": true,
+      "dense_after_mm": 1.4083707723184025,
+      "rms_speed": 0.459320186109153,
+      "normalized": 620.8308461661102,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 0.22996203719410258,
+          "mm": 0.1722277794045039,
+          "speed": 0.00402713984057403,
+          "flag": false
+        },
+        "quiet": {
+          "at": 7,
+          "path": 0.30114083985631346,
+          "mm": 0.29777729047787266,
+          "speed": 0.003800663951056713,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.005584560934422219,
+          "mm": 0.005584560934422219,
+          "speed": 7.468666645204036e-05,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80538,
+      "role": "bank",
+      "mode": "taper",
+      "sign": 1,
+      "flex": true,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 3.1086244689504383e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.9667968750000031
+      },
+      "path": 0.26042833006333155,
+      "peak": 1.9430772236770502,
+      "last": 1,
+      "after": 0.2587584482425691,
+      "face_after_mm": 1.3830334803567943,
+      "after100": 0.10415969599466297,
+      "writes": 2,
+      "jerk": 285.16013980332065,
+      "reversals": 0,
+      "events": 0,
+      "swap": true,
+      "dense_after_mm": 1.4083707723184025,
+      "rms_speed": 0.459320186109153,
+      "normalized": 620.8308461661102,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 0.22996203719410258,
+          "mm": 0.1722277794045039,
+          "speed": 0.00402713984057403,
+          "flag": false
+        },
+        "quiet": {
+          "at": 7,
+          "path": 0.30114083985631346,
+          "mm": 0.29777729047787266,
+          "speed": 0.003800663951056713,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.005584560934422219,
+          "mm": 0.005584560934422219,
+          "speed": 7.468666645204036e-05,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80540,
+      "role": "bank",
+      "mode": "direct",
+      "sign": 0,
+      "flex": true,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 1.1102230246251565e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.6152343750000011
+      },
+      "path": 0.33391760053513075,
+      "peak": 2.3719569415761024,
+      "last": 0,
+      "after": 0.33391760053513075,
+      "face_after_mm": 1.8113001618519542,
+      "after100": 0.19827581352113133,
+      "writes": 1,
+      "jerk": 552.242407744186,
+      "reversals": 0,
+      "events": 0,
+      "swap": true,
+      "dense_after_mm": 1.8363218162224435,
+      "rms_speed": 0.5694619991035053,
+      "normalized": 969.761649791509,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 0.6352288692802898,
+          "mm": 0.63288068400979,
+          "speed": 0.008764855489941785,
+          "flag": false
+        },
+        "quiet": {
+          "at": 8,
+          "path": 0.1687897926636124,
+          "mm": 0.08055520853078676,
+          "speed": 0.0031611887889194568,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.003875703442816009,
+          "mm": 0.001622573726473169,
+          "speed": 7.607003103862737e-05,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80540,
+      "role": "bank",
+      "mode": "coordinated",
+      "sign": 0,
+      "flex": true,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 1.1102230246251565e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.6152343750000011
+      },
+      "path": 0.3178152924570264,
+      "peak": 2.005532890486153,
+      "last": 1,
+      "after": 0.316145410636264,
+      "face_after_mm": 1.4576584462063218,
+      "after100": 0.15676016219472372,
+      "writes": 2,
+      "jerk": 292.5802523033974,
+      "reversals": 0,
+      "events": 0,
+      "swap": true,
+      "dense_after_mm": 1.4730306802106257,
+      "rms_speed": 0.5236374508646495,
+      "normalized": 558.7458494809301,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 0.45856411620436677,
+          "mm": 0.4448869998401912,
+          "speed": 0.006762048981740308,
+          "flag": false
+        },
+        "quiet": {
+          "at": 8,
+          "path": 0.15499581017478362,
+          "mm": 0.10904447693410106,
+          "speed": 0.004034642923322753,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.002902515280393308,
+          "mm": 0.0020438684628724525,
+          "speed": 6.34551227553883e-05,
+          "flag": false
+        }
+      }
+    },
+    {
+      "seed": 80540,
+      "role": "bank",
+      "mode": "taper",
+      "sign": 0,
+      "flex": true,
+      "local": {
+        "first": 4,
+        "stable": 4,
+        "at30": true,
+        "sustained": true,
+        "false_ready": false,
+        "final": 1.1102230246251565e-15
+      },
+      "absolute": {
+        "first": null,
+        "stable": null,
+        "at30": false,
+        "sustained": false,
+        "false_ready": false,
+        "final": 0.6152343750000011
+      },
+      "path": 0.3178152924570264,
+      "peak": 2.005532890486153,
+      "last": 1,
+      "after": 0.316145410636264,
+      "face_after_mm": 1.4576584462063218,
+      "after100": 0.15676016219472372,
+      "writes": 2,
+      "jerk": 292.5802523033974,
+      "reversals": 0,
+      "events": 0,
+      "swap": true,
+      "dense_after_mm": 1.4730306802106257,
+      "rms_speed": 0.5236374508646495,
+      "normalized": 558.7458494809301,
+      "calls": {
+        "near": {
+          "at": 4,
+          "path": 0.45856411620436677,
+          "mm": 0.4448869998401912,
+          "speed": 0.006762048981740308,
+          "flag": false
+        },
+        "quiet": {
+          "at": 8,
+          "path": 0.15499581017478362,
+          "mm": 0.10904447693410106,
+          "speed": 0.004034642923322753,
+          "flag": false
+        },
+        "deadline": {
+          "at": 30,
+          "path": 0.002902515280393308,
+          "mm": 0.0020438684628724525,
+          "speed": 6.34551227553883e-05,
+          "flag": false
+        }
+      }
+    }
+  ],
+  "hashes": {
+    "artifacts/cl807_scene_ready/bank-0.json.gz": "53e42de3413482a626a4b37ba71456d227f04526da157bcebe5521c425b1eab9",
+    "artifacts/cl807_scene_ready/bank-1.json.gz": "705aac3b1b1bd7f787d58aea8e5febbd00a54864c2b2c618ae561107d784f218",
+    "artifacts/cl807_scene_ready/bank-2.json.gz": "11d5299a718534d437523182c98a5a9c4c61698a51bfd7d5bcf3265f270c801f",
+    "artifacts/cl807_scene_ready/bank-3.json.gz": "1c7f9f347581cde9817a7a057707413f6e6e6063d5c8c669d88b130845c8f59b"
+  },
+  "counts": {
+    "eligible": 24,
+    "permitted": 1,
+    "miss": 7,
+    "held": 4,
+    "open": 8
+  }
+}
