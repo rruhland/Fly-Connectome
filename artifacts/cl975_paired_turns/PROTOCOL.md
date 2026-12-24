@@ -1,0 +1,5 @@
+# CL975 · Does early success mask rapid changes in joint direction?
+
+Keep the failed CL972 motion check. Compare the combined and zero arms on familiar drops with both activated. Align at first changed pitch command. End at the earlier stop or the end of the shorter recording. Include the preceding pose. Separately report all available time until stopping within these same paired releases. Use CL712's 3°/s threshold and 30 Hz traces. Count turns per second, and turns that follow a prior turn on that axis within 100 ms, on measured and issued positions. Compare median speed-normalized jerk, actual speed and path per second. Report each axis, history, unpaired starts and individual gains and losses. Fast turns are a diagnostic and can be deliberate. No hardware inference.
+
+Check sensitivity on CL970 broad vs CL968 reset on all offers after initial calibration. Flag a shared problem in comparable play if measured turns per second, fast turns per second or median jerk per speed are over 10% higher for paired durations on both panels. Use the joint breakdown to decide which behavior to examine next. No new actions.
