@@ -1,0 +1,1392 @@
+{
+  "all": {
+    "decision": {
+      "n": 48,
+      "missing": 0,
+      "late": 10,
+      "lead": 16.666666666666664,
+      "span": [
+        -18.33333333333334,
+        61.66666666666665
+      ],
+      "peak": 0.0,
+      "stationary": 36,
+      "above": 6,
+      "seeds": [
+        75907,
+        75909,
+        75912,
+        76701,
+        76903,
+        76905
+      ]
+    },
+    "receipt": {
+      "n": 48,
+      "missing": 0,
+      "late": 6,
+      "lead": 30.303458357135202,
+      "span": [
+        -16.06814443096713,
+        70.69703669542982
+      ],
+      "peak": 0.0,
+      "stationary": 27,
+      "above": 12,
+      "seeds": [
+        75901,
+        75903,
+        75907,
+        75909,
+        75911,
+        75912,
+        76701,
+        76703,
+        76902,
+        76903,
+        76905
+      ]
+    },
+    "hypothetical": {
+      "n": 48,
+      "missing": 0,
+      "late": 0,
+      "lead": 100.0,
+      "span": [
+        100.0,
+        100.0
+      ],
+      "peak": 168.49808134435239,
+      "stationary": 0,
+      "above": 48,
+      "seeds": [
+        75901,
+        75902,
+        75903,
+        75904,
+        75905,
+        75906,
+        75907,
+        75908,
+        75909,
+        75910,
+        75911,
+        75912,
+        76701,
+        76702,
+        76703,
+        76704,
+        76705,
+        76706,
+        76707,
+        76708,
+        76901,
+        76902,
+        76903,
+        76904,
+        76905,
+        76906,
+        76907,
+        76908
+      ]
+    },
+    "onset": 109.99999999999999
+  },
+  "by_age": {
+    "40": {
+      "decision": {
+        "n": 24,
+        "missing": 0,
+        "late": 0,
+        "lead": 28.33333333333332,
+        "span": [
+          11.666666666666659,
+          61.66666666666665
+        ],
+        "peak": 0.0,
+        "stationary": 15,
+        "above": 5,
+        "seeds": [
+          75907,
+          75909,
+          76701,
+          76903,
+          76905
+        ]
+      },
+      "receipt": {
+        "n": 24,
+        "missing": 0,
+        "late": 0,
+        "lead": 35.245971590780144,
+        "span": [
+          17.67476410951374,
+          70.69703669542982
+        ],
+        "peak": 37.181231129320366,
+        "stationary": 8,
+        "above": 10,
+        "seeds": [
+          75901,
+          75903,
+          75907,
+          75909,
+          75911,
+          76701,
+          76703,
+          76903,
+          76905
+        ]
+      },
+      "hypothetical": {
+        "n": 24,
+        "missing": 0,
+        "late": 0,
+        "lead": 100.0,
+        "span": [
+          100.0,
+          100.0
+        ],
+        "peak": 168.49808134435239,
+        "stationary": 0,
+        "above": 24,
+        "seeds": [
+          75901,
+          75903,
+          75905,
+          75907,
+          75909,
+          75911,
+          76701,
+          76702,
+          76703,
+          76704,
+          76901,
+          76903,
+          76905,
+          76907
+        ]
+      },
+      "onset": 103.3333333333333
+    },
+    "60": {
+      "decision": {
+        "n": 24,
+        "missing": 0,
+        "late": 10,
+        "lead": 4.166666666666652,
+        "span": [
+          -18.33333333333334,
+          46.66666666666669
+        ],
+        "peak": 0.0,
+        "stationary": 21,
+        "above": 1,
+        "seeds": [
+          75912
+        ]
+      },
+      "receipt": {
+        "n": 24,
+        "missing": 0,
+        "late": 6,
+        "lead": 19.543449333284805,
+        "span": [
+          -16.06814443096713,
+          58.81299760148012
+        ],
+        "peak": 0.0,
+        "stationary": 19,
+        "above": 2,
+        "seeds": [
+          75912,
+          76902
+        ]
+      },
+      "hypothetical": {
+        "n": 24,
+        "missing": 0,
+        "late": 0,
+        "lead": 100.0,
+        "span": [
+          100.0,
+          100.0
+        ],
+        "peak": 168.49808134435239,
+        "stationary": 0,
+        "above": 24,
+        "seeds": [
+          75902,
+          75904,
+          75906,
+          75908,
+          75910,
+          75912,
+          76705,
+          76706,
+          76707,
+          76708,
+          76902,
+          76904,
+          76906,
+          76908
+        ]
+      },
+      "onset": 118.33333333333331
+    }
+  },
+  "records": [
+    {
+      "seed": 75901,
+      "flex": false,
+      "age": 40,
+      "mode": "roll",
+      "swap": false,
+      "impact": 0.18000000000000002,
+      "actual_mm_s": 0.0,
+      "onset_ms": 86.66666666666664,
+      "clocks": {
+        "decision": {
+          "ms": 13.333333333333364,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 33.70722543957072,
+          "maximum": 75.5076843370224
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 195.30073945951193
+        }
+      }
+    },
+    {
+      "seed": 75901,
+      "flex": true,
+      "age": 40,
+      "mode": "roll",
+      "swap": false,
+      "impact": 0.18000000000000002,
+      "actual_mm_s": 0.0,
+      "onset_ms": 86.66666666666664,
+      "clocks": {
+        "decision": {
+          "ms": 13.333333333333364,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 33.70722543957072,
+          "maximum": 27.25854536296249
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 136.55125128802285
+        }
+      }
+    },
+    {
+      "seed": 75905,
+      "flex": false,
+      "age": 40,
+      "mode": "roll",
+      "swap": false,
+      "impact": 0.17833333333333332,
+      "actual_mm_s": 0.0,
+      "onset_ms": 88.33333333333334,
+      "clocks": {
+        "decision": {
+          "ms": 11.666666666666659,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 29.64104393494174,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 195.30073945951193
+        }
+      }
+    },
+    {
+      "seed": 75905,
+      "flex": true,
+      "age": 40,
+      "mode": "roll",
+      "swap": false,
+      "impact": 0.17833333333333332,
+      "actual_mm_s": 0.0,
+      "onset_ms": 88.33333333333334,
+      "clocks": {
+        "decision": {
+          "ms": 11.666666666666659,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 29.64104393494174,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 136.55125128802285
+        }
+      }
+    },
+    {
+      "seed": 75909,
+      "flex": false,
+      "age": 40,
+      "mode": "roll",
+      "swap": false,
+      "impact": 0.2,
+      "actual_mm_s": 0.0,
+      "onset_ms": 99.99999999999997,
+      "clocks": {
+        "decision": {
+          "ms": 33.33333333333336,
+          "maximum": 75.5076843370224
+        },
+        "receipt": {
+          "ms": 52.464754112116374,
+          "maximum": 75.5076843370224
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 195.30073945951193
+        }
+      }
+    },
+    {
+      "seed": 75909,
+      "flex": true,
+      "age": 40,
+      "mode": "roll",
+      "swap": false,
+      "impact": 0.2,
+      "actual_mm_s": 0.0,
+      "onset_ms": 99.99999999999997,
+      "clocks": {
+        "decision": {
+          "ms": 33.33333333333336,
+          "maximum": 27.072829570515864
+        },
+        "receipt": {
+          "ms": 52.464754112116374,
+          "maximum": 38.84314877330316
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 136.55125128802285
+        }
+      }
+    },
+    {
+      "seed": 75902,
+      "flex": false,
+      "age": 60,
+      "mode": "slow",
+      "swap": false,
+      "impact": 0.18166666666666667,
+      "actual_mm_s": 0.0,
+      "onset_ms": 118.33333333333331,
+      "clocks": {
+        "decision": {
+          "ms": -18.33333333333334,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": -0.16793328908606964,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 195.30073945951193
+        }
+      }
+    },
+    {
+      "seed": 75902,
+      "flex": true,
+      "age": 60,
+      "mode": "slow",
+      "swap": false,
+      "impact": 0.18166666666666667,
+      "actual_mm_s": 0.0,
+      "onset_ms": 118.33333333333331,
+      "clocks": {
+        "decision": {
+          "ms": -18.33333333333334,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": -0.16793328908606964,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 136.55125128802285
+        }
+      }
+    },
+    {
+      "seed": 75906,
+      "flex": false,
+      "age": 60,
+      "mode": "slow",
+      "swap": false,
+      "impact": 0.19,
+      "actual_mm_s": 0.0,
+      "onset_ms": 109.99999999999999,
+      "clocks": {
+        "decision": {
+          "ms": 23.333333333333346,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 25.047303139008353,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 195.30073945951193
+        }
+      }
+    },
+    {
+      "seed": 75906,
+      "flex": true,
+      "age": 60,
+      "mode": "slow",
+      "swap": false,
+      "impact": 0.19,
+      "actual_mm_s": 0.0,
+      "onset_ms": 109.99999999999999,
+      "clocks": {
+        "decision": {
+          "ms": 23.333333333333346,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 25.047303139008353,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 136.55125128802285
+        }
+      }
+    },
+    {
+      "seed": 75910,
+      "flex": false,
+      "age": 60,
+      "mode": "slow",
+      "swap": false,
+      "impact": 0.18333333333333332,
+      "actual_mm_s": 0.0,
+      "onset_ms": 116.66666666666667,
+      "clocks": {
+        "decision": {
+          "ms": -16.66666666666669,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": -16.06814443096713,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 195.30073945951193
+        }
+      }
+    },
+    {
+      "seed": 75910,
+      "flex": true,
+      "age": 60,
+      "mode": "slow",
+      "swap": false,
+      "impact": 0.18333333333333332,
+      "actual_mm_s": 0.0,
+      "onset_ms": 116.66666666666667,
+      "clocks": {
+        "decision": {
+          "ms": -16.66666666666669,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": -16.06814443096713,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 136.55125128802285
+        }
+      }
+    },
+    {
+      "seed": 75903,
+      "flex": false,
+      "age": 40,
+      "mode": "roll",
+      "swap": true,
+      "impact": 0.19666666666666668,
+      "actual_mm_s": 0.0,
+      "onset_ms": 103.3333333333333,
+      "clocks": {
+        "decision": {
+          "ms": 30.00000000000003,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 34.65603393124411,
+          "maximum": 72.45553729576338
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 190.34353255828472
+        }
+      }
+    },
+    {
+      "seed": 75903,
+      "flex": true,
+      "age": 40,
+      "mode": "roll",
+      "swap": true,
+      "impact": 0.19666666666666668,
+      "actual_mm_s": 0.0,
+      "onset_ms": 103.3333333333333,
+      "clocks": {
+        "decision": {
+          "ms": 30.00000000000003,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 34.65603393124411,
+          "maximum": 26.656213540087894
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 146.65263013042008
+        }
+      }
+    },
+    {
+      "seed": 75907,
+      "flex": false,
+      "age": 40,
+      "mode": "roll",
+      "swap": true,
+      "impact": 0.20166666666666666,
+      "actual_mm_s": 0.0,
+      "onset_ms": 98.33333333333333,
+      "clocks": {
+        "decision": {
+          "ms": 35.0,
+          "maximum": 72.45553729576338
+        },
+        "receipt": {
+          "ms": 47.96679042384028,
+          "maximum": 72.45553729576338
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 190.34353255828472
+        }
+      }
+    },
+    {
+      "seed": 75907,
+      "flex": true,
+      "age": 40,
+      "mode": "roll",
+      "swap": true,
+      "impact": 0.20166666666666666,
+      "actual_mm_s": 0.0,
+      "onset_ms": 98.33333333333333,
+      "clocks": {
+        "decision": {
+          "ms": 35.0,
+          "maximum": 26.836955842836172
+        },
+        "receipt": {
+          "ms": 47.96679042384028,
+          "maximum": 35.51931348533757
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 146.65263013042008
+        }
+      }
+    },
+    {
+      "seed": 75911,
+      "flex": false,
+      "age": 40,
+      "mode": "roll",
+      "swap": true,
+      "impact": 0.19166666666666665,
+      "actual_mm_s": 0.0,
+      "onset_ms": 108.33333333333334,
+      "clocks": {
+        "decision": {
+          "ms": 24.999999999999993,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 45.146330934813435,
+          "maximum": 72.45553729576338
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 190.34353255828472
+        }
+      }
+    },
+    {
+      "seed": 75911,
+      "flex": true,
+      "age": 40,
+      "mode": "roll",
+      "swap": true,
+      "impact": 0.19166666666666665,
+      "actual_mm_s": 0.0,
+      "onset_ms": 108.33333333333334,
+      "clocks": {
+        "decision": {
+          "ms": 24.999999999999993,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 45.146330934813435,
+          "maximum": 33.352017795103336
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 146.65263013042008
+        }
+      }
+    },
+    {
+      "seed": 75904,
+      "flex": false,
+      "age": 60,
+      "mode": "slow",
+      "swap": true,
+      "impact": 0.20833333333333334,
+      "actual_mm_s": 0.0,
+      "onset_ms": 124.99999999999997,
+      "clocks": {
+        "decision": {
+          "ms": 8.333333333333332,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 14.861243017564002,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 190.34353255828472
+        }
+      }
+    },
+    {
+      "seed": 75904,
+      "flex": true,
+      "age": 60,
+      "mode": "slow",
+      "swap": true,
+      "impact": 0.20833333333333334,
+      "actual_mm_s": 0.0,
+      "onset_ms": 124.99999999999997,
+      "clocks": {
+        "decision": {
+          "ms": 8.333333333333332,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 14.861243017564002,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 146.65263013042008
+        }
+      }
+    },
+    {
+      "seed": 75908,
+      "flex": false,
+      "age": 60,
+      "mode": "slow",
+      "swap": true,
+      "impact": 0.18333333333333332,
+      "actual_mm_s": 0.0,
+      "onset_ms": 116.66666666666667,
+      "clocks": {
+        "decision": {
+          "ms": 16.666666666666664,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 21.63345709050693,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 190.34353255828472
+        }
+      }
+    },
+    {
+      "seed": 75908,
+      "flex": true,
+      "age": 60,
+      "mode": "slow",
+      "swap": true,
+      "impact": 0.18333333333333332,
+      "actual_mm_s": 0.0,
+      "onset_ms": 116.66666666666667,
+      "clocks": {
+        "decision": {
+          "ms": 16.666666666666664,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 21.63345709050693,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 146.65263013042008
+        }
+      }
+    },
+    {
+      "seed": 75912,
+      "flex": false,
+      "age": 60,
+      "mode": "slow",
+      "swap": true,
+      "impact": 0.21333333333333335,
+      "actual_mm_s": 7.374944508854466,
+      "onset_ms": 153.3333333333333,
+      "clocks": {
+        "decision": {
+          "ms": 46.66666666666669,
+          "maximum": 72.45553729576338
+        },
+        "receipt": {
+          "ms": 58.81299760148012,
+          "maximum": 72.45553729576338
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 190.34353255828472
+        }
+      }
+    },
+    {
+      "seed": 75912,
+      "flex": true,
+      "age": 60,
+      "mode": "slow",
+      "swap": true,
+      "impact": 0.21333333333333335,
+      "actual_mm_s": 3.4460519847784954,
+      "onset_ms": 153.3333333333333,
+      "clocks": {
+        "decision": {
+          "ms": 46.66666666666669,
+          "maximum": 34.50348496380115
+        },
+        "receipt": {
+          "ms": 58.81299760148012,
+          "maximum": 44.912147400602294
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 146.65263013042008
+        }
+      }
+    },
+    {
+      "seed": 76701,
+      "flex": false,
+      "age": 40,
+      "mode": "roll",
+      "swap": false,
+      "impact": 0.20166666666666666,
+      "actual_mm_s": 0.0,
+      "onset_ms": 98.33333333333333,
+      "clocks": {
+        "decision": {
+          "ms": 35.0,
+          "maximum": 75.5076843370224
+        },
+        "receipt": {
+          "ms": 35.835909250316185,
+          "maximum": 75.5076843370224
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 195.30073945951193
+        }
+      }
+    },
+    {
+      "seed": 76705,
+      "flex": false,
+      "age": 60,
+      "mode": "roll",
+      "swap": false,
+      "impact": 0.19333333333333333,
+      "actual_mm_s": 0.0,
+      "onset_ms": 106.66666666666666,
+      "clocks": {
+        "decision": {
+          "ms": -6.666666666666682,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 16.437332909603587,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 195.30073945951193
+        }
+      }
+    },
+    {
+      "seed": 76702,
+      "flex": true,
+      "age": 40,
+      "mode": "roll",
+      "swap": false,
+      "impact": 0.18333333333333332,
+      "actual_mm_s": 0.0,
+      "onset_ms": 116.66666666666667,
+      "clocks": {
+        "decision": {
+          "ms": 16.666666666666664,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 17.67476410951374,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 136.55125128802285
+        }
+      }
+    },
+    {
+      "seed": 76706,
+      "flex": true,
+      "age": 60,
+      "mode": "roll",
+      "swap": false,
+      "impact": 0.19833333333333333,
+      "actual_mm_s": 0.0,
+      "onset_ms": 134.99999999999997,
+      "clocks": {
+        "decision": {
+          "ms": -1.6666666666666774,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 17.453441576062684,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 136.55125128802285
+        }
+      }
+    },
+    {
+      "seed": 76703,
+      "flex": false,
+      "age": 40,
+      "mode": "roll",
+      "swap": true,
+      "impact": 0.18333333333333332,
+      "actual_mm_s": 0.0,
+      "onset_ms": 83.33333333333334,
+      "clocks": {
+        "decision": {
+          "ms": 16.666666666666664,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 41.67476410951373,
+          "maximum": 72.45553729576338
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 190.34353255828472
+        }
+      }
+    },
+    {
+      "seed": 76707,
+      "flex": false,
+      "age": 60,
+      "mode": "roll",
+      "swap": true,
+      "impact": 0.18000000000000002,
+      "actual_mm_s": 0.0,
+      "onset_ms": 119.99999999999997,
+      "clocks": {
+        "decision": {
+          "ms": 13.333333333333364,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 24.101755680511317,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 190.34353255828472
+        }
+      }
+    },
+    {
+      "seed": 76704,
+      "flex": true,
+      "age": 40,
+      "mode": "roll",
+      "swap": true,
+      "impact": 0.18000000000000002,
+      "actual_mm_s": 0.0,
+      "onset_ms": 86.66666666666664,
+      "clocks": {
+        "decision": {
+          "ms": 13.333333333333364,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 31.56462904562016,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 146.65263013042008
+        }
+      }
+    },
+    {
+      "seed": 76708,
+      "flex": true,
+      "age": 60,
+      "mode": "roll",
+      "swap": true,
+      "impact": 0.20500000000000002,
+      "actual_mm_s": 2.5329911188199037,
+      "onset_ms": 161.66666666666663,
+      "clocks": {
+        "decision": {
+          "ms": 38.33333333333336,
+          "maximum": 28.733198343639856
+        },
+        "receipt": {
+          "ms": 43.35518943426975,
+          "maximum": 32.04880733216738
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 146.65263013042008
+        }
+      }
+    },
+    {
+      "seed": 76901,
+      "flex": false,
+      "age": 40,
+      "mode": "roll",
+      "swap": false,
+      "impact": 0.19,
+      "actual_mm_s": 0.0,
+      "onset_ms": 109.99999999999999,
+      "clocks": {
+        "decision": {
+          "ms": 23.333333333333346,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 28.226135105506728,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 195.30073945951193
+        }
+      }
+    },
+    {
+      "seed": 76901,
+      "flex": true,
+      "age": 40,
+      "mode": "roll",
+      "swap": false,
+      "impact": 0.19,
+      "actual_mm_s": 0.0,
+      "onset_ms": 109.99999999999999,
+      "clocks": {
+        "decision": {
+          "ms": 23.333333333333346,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 28.226135105506728,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 136.55125128802285
+        }
+      }
+    },
+    {
+      "seed": 76905,
+      "flex": false,
+      "age": 40,
+      "mode": "roll",
+      "swap": false,
+      "impact": 0.19499999999999998,
+      "actual_mm_s": 7.972684544843514,
+      "onset_ms": 138.33333333333334,
+      "clocks": {
+        "decision": {
+          "ms": 61.66666666666665,
+          "maximum": 75.5076843370224
+        },
+        "receipt": {
+          "ms": 62.7685543681597,
+          "maximum": 75.5076843370224
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 195.30073945951193
+        }
+      }
+    },
+    {
+      "seed": 76905,
+      "flex": true,
+      "age": 40,
+      "mode": "roll",
+      "swap": false,
+      "impact": 0.19499999999999998,
+      "actual_mm_s": 4.845186916164689,
+      "onset_ms": 138.33333333333334,
+      "clocks": {
+        "decision": {
+          "ms": 61.66666666666665,
+          "maximum": 45.70951030735944
+        },
+        "receipt": {
+          "ms": 62.7685543681597,
+          "maximum": 46.56380344194864
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 136.55125128802285
+        }
+      }
+    },
+    {
+      "seed": 76902,
+      "flex": false,
+      "age": 60,
+      "mode": "slow",
+      "swap": false,
+      "impact": 0.20666666666666667,
+      "actual_mm_s": 0.0,
+      "onset_ms": 126.66666666666664,
+      "clocks": {
+        "decision": {
+          "ms": 6.666666666666654,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 32.39507077301168,
+          "maximum": 75.5076843370224
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 195.30073945951193
+        }
+      }
+    },
+    {
+      "seed": 76902,
+      "flex": true,
+      "age": 60,
+      "mode": "slow",
+      "swap": false,
+      "impact": 0.20666666666666667,
+      "actual_mm_s": 0.0,
+      "onset_ms": 126.66666666666664,
+      "clocks": {
+        "decision": {
+          "ms": 6.666666666666654,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 32.39507077301168,
+          "maximum": 26.616027582267638
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 136.55125128802285
+        }
+      }
+    },
+    {
+      "seed": 76906,
+      "flex": false,
+      "age": 60,
+      "mode": "slow",
+      "swap": false,
+      "impact": 0.20166666666666666,
+      "actual_mm_s": 0.0,
+      "onset_ms": 131.66666666666666,
+      "clocks": {
+        "decision": {
+          "ms": 1.6666666666666496,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 24.268877486727597,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 195.30073945951193
+        }
+      }
+    },
+    {
+      "seed": 76906,
+      "flex": true,
+      "age": 60,
+      "mode": "slow",
+      "swap": false,
+      "impact": 0.20166666666666666,
+      "actual_mm_s": 0.0,
+      "onset_ms": 131.66666666666666,
+      "clocks": {
+        "decision": {
+          "ms": 1.6666666666666496,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 24.268877486727597,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 136.55125128802285
+        }
+      }
+    },
+    {
+      "seed": 76903,
+      "flex": false,
+      "age": 40,
+      "mode": "roll",
+      "swap": true,
+      "impact": 0.21333333333333335,
+      "actual_mm_s": 1.6324074207579364,
+      "onset_ms": 119.99999999999997,
+      "clocks": {
+        "decision": {
+          "ms": 46.66666666666669,
+          "maximum": 72.45553729576338
+        },
+        "receipt": {
+          "ms": 70.69703669542982,
+          "maximum": 130.8401620208227
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 190.34353255828472
+        }
+      }
+    },
+    {
+      "seed": 76903,
+      "flex": true,
+      "age": 40,
+      "mode": "roll",
+      "swap": true,
+      "impact": 0.21333333333333335,
+      "actual_mm_s": 0.6998055636961507,
+      "onset_ms": 119.99999999999997,
+      "clocks": {
+        "decision": {
+          "ms": 46.66666666666669,
+          "maximum": 34.50348496380115
+        },
+        "receipt": {
+          "ms": 70.69703669542982,
+          "maximum": 79.04226599246782
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 146.65263013042008
+        }
+      }
+    },
+    {
+      "seed": 76907,
+      "flex": false,
+      "age": 40,
+      "mode": "roll",
+      "swap": true,
+      "impact": 0.19499999999999998,
+      "actual_mm_s": 0.0,
+      "onset_ms": 105.00000000000001,
+      "clocks": {
+        "decision": {
+          "ms": 28.33333333333332,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 30.965872779328663,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 190.34353255828472
+        }
+      }
+    },
+    {
+      "seed": 76907,
+      "flex": true,
+      "age": 40,
+      "mode": "roll",
+      "swap": true,
+      "impact": 0.19499999999999998,
+      "actual_mm_s": 0.0,
+      "onset_ms": 105.00000000000001,
+      "clocks": {
+        "decision": {
+          "ms": 28.33333333333332,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 30.965872779328663,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 146.65263013042008
+        }
+      }
+    },
+    {
+      "seed": 76904,
+      "flex": false,
+      "age": 60,
+      "mode": "slow",
+      "swap": true,
+      "impact": 0.19166666666666665,
+      "actual_mm_s": 0.0,
+      "onset_ms": 108.33333333333334,
+      "clocks": {
+        "decision": {
+          "ms": -8.333333333333359,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": -6.969629971236902,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 190.34353255828472
+        }
+      }
+    },
+    {
+      "seed": 76904,
+      "flex": true,
+      "age": 60,
+      "mode": "slow",
+      "swap": true,
+      "impact": 0.19166666666666665,
+      "actual_mm_s": 0.0,
+      "onset_ms": 108.33333333333334,
+      "clocks": {
+        "decision": {
+          "ms": -8.333333333333359,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": -6.969629971236902,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 146.65263013042008
+        }
+      }
+    },
+    {
+      "seed": 76908,
+      "flex": false,
+      "age": 60,
+      "mode": "slow",
+      "swap": true,
+      "impact": 0.19,
+      "actual_mm_s": 0.0,
+      "onset_ms": 109.99999999999999,
+      "clocks": {
+        "decision": {
+          "ms": -10.000000000000009,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 14.738554636694268,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 190.34353255828472
+        }
+      }
+    },
+    {
+      "seed": 76908,
+      "flex": true,
+      "age": 60,
+      "mode": "slow",
+      "swap": true,
+      "impact": 0.19,
+      "actual_mm_s": 0.0,
+      "onset_ms": 109.99999999999999,
+      "clocks": {
+        "decision": {
+          "ms": -10.000000000000009,
+          "maximum": 0.0
+        },
+        "receipt": {
+          "ms": 14.738554636694268,
+          "maximum": 0.0
+        },
+        "hypothetical": {
+          "ms": 100.0,
+          "maximum": 146.65263013042008
+        }
+      }
+    }
+  ]
+}
