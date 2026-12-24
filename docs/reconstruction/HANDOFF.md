@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 24 · CL888
+## Current checkpoint · December 24 · CL893
+
+**A better deadline changed six drops and won no new strikes. Stop timing adjustments.** Keep the [short objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve pinned studies, CL694, Reactive 8 and standard players. Use [the real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware access, motor settings, private data or live launchers. Physical tests require explicit authorization and attendance.
+
+- [CL889](../../artifacts/cl889_hold_state/README.md) found the simulated shoulder seven counts off before the 56 hold. Starting state explains little overall. [CL890](../../artifacts/cl890_arrival_covariation/README.md) learned arrival-speed covariation from optical revisions but lost to a simple ballistic comparison in actual motion.
+- [CL891](../../artifacts/cl891_lift_credit/README.md) crossed bounded and plain pitch responses before and after first optical confirmation on eight CL869 development offers. Applying the stronger response only after the update reproduced both fourth-strike losses. Early alone matched the baseline 19 active strikes with another edge exit.
+- [CL892](../../artifacts/cl892_moving_deadline/README.md) improved timing 26.67 to 22.19 ms with encoder-based displacement. [CL893](../../artifacts/cl893_deadline_action/README.md) scored the same as plain and frozen. An extra tick lost two strikes. No intervention retained, no real trial, no qualification or active retention gain. 33 focused tests passed.
+- **Change direction.** Most runs through fourth come from high-rebound drops. On lower rebounds the flight keeps shrinking. Stop treating a more accurate intermediate estimate or more force alone as the objective. Try learning what effect each movement can sustain from successes and failures. Consider a different learning architecture using simulated practice across varied conditions, separating body, tool and ball, and evaluate on genuinely different histories with matched updating, frozen and cold controls. Revisit actual table play. Keep practice and teacher assistance separate from pure skill transfer. Avoid repeating CL775–81, CL854–56, CL869–71 or more action variants on these same eight drops.
+
+## Previous checkpoint · December 24 · CL888
 
 **Remembering past drops improved simulated stopping forecasts. The advantage over a generic learner disappeared on public arm recordings.** Keep the [short objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve pinned studies, CL694, Reactive 8 and standard players. Use [the real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware access, motor settings, private data or live launchers. Physical tests require explicit authorization and attendance.
 
