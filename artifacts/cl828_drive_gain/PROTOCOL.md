@@ -1,0 +1,12 @@
+# CL828 · Does online joint learning help on a first drop with reduced actuator response?
+
+[CL827](../cl827_desk_play_fit/PROTOCOL.md) rejected a new play operator. The original CL696 response reduced the position error and increased the missed held movements. Use it as one sensitivity condition. Keep the normalized reference. Compare without access to actuator gains, true pitch, simulator contacts or fixture IDs. No action on hardware.
+
+Pair 12 new releases and four held descents across four camera and room settings. Each setting has three unknown starting pitches (−2.5°, 0°, +2.5° in varying order), one zero, one positive and one negative recurring perturbation and restitution .70, .79 and .83. Use the existing CL805 imagery, loaded and rigid cases, ordinary and slower exposures, native actuator order and CL798 gripper camera. Independent starts at nominal Ready with no previous bounce observations. No supervised recovery or command for alignment. Four conditions use the same CL797 plain direct readout and permission rule.
+
+1. Normalized response under CL761 with ongoing joint learning and the CL758 table-motion filter bank.
+2. Original CL696 gain without normalization under the same learner.
+3. Original gain with the within-drop encoder regression frozen at its starting prior. Keep velocity observation, history and visual updates.
+4. Original gain with online regression but all four table-motion displacement filters replaced by zero. This removes extra training on simulated desk motion. Preserve nominal kinematics, timing, local observations and gravity initialization.
+
+Reissue every receipt and reconstruct contacts. Separate unchanged requests from actual motion. Report active hits, pairs, through-fourth, height, displaced wins, readiness and post-expiry path over two seconds. Count every held wait, early start and missed activation. Require at least two net pairs and an additional run through fourth vs both ablations, positive after removing the strongest individual release, no more than one displaced pair, no additional misses, early or held action and measured jerk per speed and reversals per moving second within 10%. Treat gain differences descriptively. Stop claims of learned benefit on failure. Independent motion and body changes before adoption. This is an assisted simulator experiment with a supplied starting pose and nominal observation geometry.
