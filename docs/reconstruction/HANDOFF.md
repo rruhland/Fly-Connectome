@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 24 · CL904
+## Current checkpoint · December 24 · CL906
+
+**Online wrist learning helped after grip changes. Previous wrist practice tied a cold fit overall.** Keep the [open objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve CL694, Reactive 8, standard players and historical studies. [Real reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical tests require explicit authorization and attendance.
+
+- [CL905](../../artifacts/cl905_visual_prediction/README.md) verified 96 complete games on 24 fresh matched starts. Returns and immediate faults were 65 and two for each online player, 49 and four with fixed opening predictions, 53 and five with last impact. Practiced online opened successfully on all seven changes but lost the very first neutral start. Restored games had no zeros and cost two returns versus last impact. Medians stayed at two. Motion per second increased slightly. No qualification. Limited synthetic wrist features and three roll corrections on a practiced table motor.
+- [CL906](../../artifacts/cl906_impact_position/README.md) rejected radius-dependent response coefficients. Of the practiced online player's 24 failures, nine missed the paddle, eight landed on the arm's half and seven ended elsewhere after contact. Only 11 faults provided a readable departure inside the estimated disk. 34 focused tests passed.
+- **Priority for the next comparison.** Seek a better stroke from the public history of both intercepted and missed balls. Measure actual streaks, contact, outbound clearance, smoothness and restored play. A transferable candidate would also improve active bouncing with noisy cameras and actuator lag. Compare against a cold learner with the same observations. Keep CL905 for diagnosis and use fresh starts for claims. No reason yet to tune the wrist prior or edge coefficients.
+
+## Previous checkpoint · December 24 · CL904
 
 **Experience helped the first movement. It did not sustain play.** Keep the [open objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve CL694, Reactive 8, standard players and historical studies. [Real reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical tests require explicit authorization and attendance.
 
