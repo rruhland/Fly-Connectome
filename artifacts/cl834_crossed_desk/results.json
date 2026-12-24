@@ -1,0 +1,7062 @@
+{
+  "scores": {
+    "learn": {
+      "n": 18,
+      "active": [
+        0,
+        12,
+        5,
+        3
+      ],
+      "pair": 5,
+      "all_active": 24,
+      "best": 5,
+      "misses": 2,
+      "early": 0,
+      "writes": 16,
+      "expired": 13,
+      "near_end": 4,
+      "med_ms": {
+        "gate": 166.66666666666666,
+        "write": 233.33333333333334,
+        "motion": 300.0
+      },
+      "speed": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          7.258770123551406,
+          0.0,
+          6.126596232658392,
+          7.074149371817625,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          3.249646724251304,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          85.35990540841357,
+          206.7860847527171,
+          109.66888607888738,
+          184.05991773180506,
+          null,
+          55.30768721829223,
+          150.2425951881902,
+          127.32426518777987,
+          115.82073475863109,
+          0.0,
+          21.216733795740726,
+          95.19841187822276,
+          167.63742960029106,
+          132.45235261615622,
+          159.8246903242027,
+          -49.21478700733912,
+          7.69656712064411
+        ],
+        [
+          null,
+          231.60032232263433,
+          null,
+          141.5202983463139,
+          67.8852127456501,
+          null,
+          null,
+          196.3041616472856,
+          null,
+          null,
+          null,
+          -61.563919538803205,
+          null,
+          null,
+          231.93976560684118,
+          null,
+          null,
+          22.015142171530524
+        ]
+      ],
+      "rise_mm": [
+        108.63073558238315,
+        92.05514147754685,
+        95.26471607339536
+      ],
+      "time_error_ms": 1.9815705842927134,
+      "holds": 74,
+      "repeated": 1,
+      "late_deg": 17.105001543870905,
+      "motion": {
+        "actual": {
+          "reversals": 12.5,
+          "speed": 14.367927582336497,
+          "jerk_per_speed": 616.5192975764762,
+          "concurrent": 0.8169642857142861
+        },
+        "target": {
+          "reversals": 18.0,
+          "speed": 27.848583819009328,
+          "jerk_per_speed": 1382.0167082609337,
+          "concurrent": 0.9484126984126984
+        }
+      },
+      "triple": 3,
+      "ends": {
+        "edge": 13,
+        "open": 3,
+        "settled": 2
+      },
+      "terminal_ready": 4,
+      "median_post_stop_deg": 1.7744817217763433,
+      "at_least": [
+        12,
+        5,
+        3,
+        3,
+        1,
+        0,
+        0,
+        0
+      ],
+      "best_seeds": [
+        83408
+      ],
+      "median_run": 1.0,
+      "immediate": 6,
+      "reversals_per_s": 14.7,
+      "target_hits": 5,
+      "interval_ms": 304.00000000000017,
+      "drift_r": -0.24712614783180006,
+      "rise_r": 4.484354592296373,
+      "available": 15,
+      "tip": 4,
+      "hits": [
+        {
+          "n": 18,
+          "forward": -13.145217523742978,
+          "radius": 13.814739089701126,
+          "time": 196.66666666666669
+        },
+        {
+          "n": 17,
+          "forward": 32.387113230804786,
+          "radius": 30.685271569295796,
+          "time": 493.33333333333337
+        },
+        {
+          "n": 7,
+          "forward": -9.304899203723354,
+          "radius": 24.648113695505657,
+          "time": 783.3333333333334
+        }
+      ]
+    },
+    "body": {
+      "n": 18,
+      "active": [
+        0,
+        11,
+        10,
+        7
+      ],
+      "pair": 9,
+      "all_active": 38,
+      "best": 5,
+      "misses": 2,
+      "early": 0,
+      "writes": 16,
+      "expired": 9,
+      "near_end": 5,
+      "med_ms": {
+        "gate": 166.66666666666666,
+        "write": 200.0,
+        "motion": 300.0
+      },
+      "speed": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          7.242547619359869,
+          0.0,
+          8.681794802146333,
+          7.03858352245803,
+          0.0,
+          -0.03628504295276338,
+          0.04697953718020219,
+          0.0,
+          -0.07396454313115078,
+          -0.02748914141200279,
+          3.249646724251304,
+          0.01812285039387894,
+          0.03494032809851512,
+          0.0005199613953286899
+        ],
+        [
+          0.0,
+          85.35990540841357,
+          232.34340482260714,
+          96.63521853292293,
+          175.69023067787754,
+          161.04049499559756,
+          98.40958355218713,
+          157.10679801595683,
+          90.7360902648958,
+          -0.007045246906694675,
+          36.54305395975103,
+          21.216733795740726,
+          33.08929530094498,
+          268.0813645096495,
+          132.45235261615622,
+          106.33884180136513,
+          21.876788457540567,
+          22.45141241571534
+        ],
+        [
+          0.0,
+          231.60032232263433,
+          227.43246637549097,
+          240.3854817805393,
+          75.64932894552929,
+          null,
+          135.5865168861914,
+          199.36803079714588,
+          190.83995896851945,
+          0.0027910082197923312,
+          61.92782862212283,
+          -61.563919538803205,
+          69.89867358489533,
+          261.5425962834493,
+          231.93976560684118,
+          -20.80673910172877,
+          -97.3638820900631,
+          -8.979459192098505
+        ]
+      ],
+      "rise_mm": [
+        110.48746494292035,
+        92.61611231361103,
+        64.77670245228606
+      ],
+      "time_error_ms": 5.822558551309559,
+      "holds": 71,
+      "repeated": 3,
+      "late_deg": 13.627072662663998,
+      "motion": {
+        "actual": {
+          "reversals": 22.0,
+          "speed": 14.837374637938288,
+          "jerk_per_speed": 705.6385306889932,
+          "concurrent": 0.824829931972789
+        },
+        "target": {
+          "reversals": 28.5,
+          "speed": 27.743457940111636,
+          "jerk_per_speed": 1292.9891226820896,
+          "concurrent": 0.9508647798742139
+        }
+      },
+      "triple": 7,
+      "ends": {
+        "settled": 6,
+        "open": 6,
+        "edge": 6
+      },
+      "terminal_ready": 5,
+      "median_post_stop_deg": 1.7412173866039633,
+      "at_least": [
+        12,
+        9,
+        7,
+        7,
+        3,
+        0,
+        0,
+        0
+      ],
+      "best_seeds": [
+        83403,
+        83407,
+        83408
+      ],
+      "median_run": 1.5,
+      "immediate": 6,
+      "reversals_per_s": 17.071428571428573,
+      "target_hits": 12,
+      "interval_ms": 304.00000000000017,
+      "drift_r": 0.07312346204630603,
+      "rise_r": 4.6049958539047395,
+      "available": 16,
+      "tip": 0,
+      "hits": [
+        {
+          "n": 18,
+          "forward": -1.745255574894685,
+          "radius": 14.719169044964502,
+          "time": 196.66666666666669
+        },
+        {
+          "n": 18,
+          "forward": 49.43121986280647,
+          "radius": 23.429863165364097,
+          "time": 498.33333333333337
+        },
+        {
+          "n": 17,
+          "forward": 46.1377526348805,
+          "radius": 29.40807151468912,
+          "time": 761.6666666666667
+        }
+      ]
+    },
+    "frozen": {
+      "n": 18,
+      "active": [
+        0,
+        12,
+        7,
+        5
+      ],
+      "pair": 7,
+      "all_active": 33,
+      "best": 5,
+      "misses": 2,
+      "early": 0,
+      "writes": 16,
+      "expired": 12,
+      "near_end": 6,
+      "med_ms": {
+        "gate": 166.66666666666666,
+        "write": 200.0,
+        "motion": 300.0
+      },
+      "speed": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          7.242547619359869,
+          0.0,
+          8.681794802146333,
+          7.03858352245803,
+          0.0,
+          -0.03628504295276338,
+          0.04697953718020219,
+          0.0,
+          -0.07396454313115078,
+          -0.02748914141200279,
+          3.249646724251304,
+          0.01812285039387894,
+          0.03494032809851512,
+          0.0005199613953286899
+        ],
+        [
+          0.0,
+          76.77553106177113,
+          212.81852181919754,
+          155.13241059642942,
+          162.00529906038298,
+          148.41330525704748,
+          139.00002806894622,
+          125.47787528505141,
+          137.0464256183519,
+          -0.007045246906694675,
+          36.02944397959366,
+          33.70994789013746,
+          55.448446467194174,
+          234.07741327871534,
+          93.42401397262769,
+          111.53266956675303,
+          21.559744889552768,
+          26.77938905254669
+        ],
+        [
+          0.0,
+          82.56819383677903,
+          61.99602265874063,
+          129.49658498388297,
+          22.526740061573406,
+          null,
+          211.20249151873097,
+          107.23245042598464,
+          23.354243476375416,
+          0.0027910082197923312,
+          -61.4964939173797,
+          5.806981706231862,
+          -29.86522520656421,
+          201.20105331056686,
+          139.5624755122505,
+          -27.23563990932507,
+          -15.057550813570602,
+          -109.96427245388226
+        ]
+      ],
+      "rise_mm": [
+        110.48746494292035,
+        90.67578281302596,
+        43.36568146718746
+      ],
+      "time_error_ms": 4.989225217976207,
+      "holds": 88,
+      "repeated": 1,
+      "late_deg": 17.465899264981488,
+      "motion": {
+        "actual": {
+          "reversals": 18.5,
+          "speed": 12.591495383824878,
+          "jerk_per_speed": 704.6117704013743,
+          "concurrent": 0.8093681917211331
+        },
+        "target": {
+          "reversals": 26.5,
+          "speed": 25.428127259839716,
+          "jerk_per_speed": 1198.5533850701786,
+          "concurrent": 0.907312925170068
+        }
+      },
+      "triple": 5,
+      "ends": {
+        "settled": 7,
+        "edge": 7,
+        "open": 4
+      },
+      "terminal_ready": 6,
+      "median_post_stop_deg": 1.4559169969967507,
+      "at_least": [
+        12,
+        7,
+        5,
+        5,
+        4,
+        0,
+        0,
+        0
+      ],
+      "best_seeds": [
+        83403,
+        83407,
+        83414,
+        83415
+      ],
+      "median_run": 1.0,
+      "immediate": 6,
+      "reversals_per_s": 17.083333333333336,
+      "target_hits": 4,
+      "interval_ms": 304.00000000000017,
+      "drift_r": 0.09430426121295471,
+      "rise_r": 4.6049958539047395,
+      "available": 16,
+      "tip": 0,
+      "hits": [
+        {
+          "n": 18,
+          "forward": -1.745255574894685,
+          "radius": 14.719169044964502,
+          "time": 196.66666666666669
+        },
+        {
+          "n": 18,
+          "forward": 51.31590176332263,
+          "radius": 23.50690437417169,
+          "time": 498.33333333333337
+        },
+        {
+          "n": 17,
+          "forward": 37.29069037951442,
+          "radius": 30.939498463848636,
+          "time": 758.3333333333333
+        }
+      ]
+    }
+  },
+  "effects": {
+    "learn": {
+      "net": 4,
+      "by_view": [
+        4,
+        0
+      ],
+      "lost_second": 2,
+      "pair_trim": 3,
+      "triple": 4,
+      "triple_trim": 3,
+      "records": [
+        {
+          "seed": 83401,
+          "mode": "roll",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": false,
+          "sign": 0
+        },
+        {
+          "seed": 83402,
+          "mode": "roll",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": false,
+          "sign": -1
+        },
+        {
+          "seed": 83403,
+          "mode": "roll",
+          "pair": 1,
+          "triple": 1,
+          "lost_second": false,
+          "flex": false,
+          "sign": 1
+        },
+        {
+          "seed": 83404,
+          "mode": "slow",
+          "pair": 0,
+          "triple": 1,
+          "lost_second": false,
+          "flex": false,
+          "sign": -1
+        },
+        {
+          "seed": 83405,
+          "mode": "slow",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": false,
+          "sign": 1
+        },
+        {
+          "seed": 83406,
+          "mode": "slow",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": false,
+          "sign": 0
+        },
+        {
+          "seed": 83407,
+          "mode": "roll",
+          "pair": 1,
+          "triple": 1,
+          "lost_second": false,
+          "flex": false,
+          "sign": 1
+        },
+        {
+          "seed": 83408,
+          "mode": "roll",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": false,
+          "sign": 0
+        },
+        {
+          "seed": 83409,
+          "mode": "roll",
+          "pair": 1,
+          "triple": 0,
+          "lost_second": false,
+          "flex": false,
+          "sign": -1
+        },
+        {
+          "seed": 83410,
+          "mode": "slow",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": true,
+          "flex": true,
+          "sign": 0
+        },
+        {
+          "seed": 83411,
+          "mode": "slow",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": true,
+          "sign": -1
+        },
+        {
+          "seed": 83412,
+          "mode": "slow",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": true,
+          "sign": 1
+        },
+        {
+          "seed": 83413,
+          "mode": "roll",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": true,
+          "flex": true,
+          "sign": -1
+        },
+        {
+          "seed": 83414,
+          "mode": "roll",
+          "pair": 1,
+          "triple": 1,
+          "lost_second": false,
+          "flex": true,
+          "sign": 1
+        },
+        {
+          "seed": 83415,
+          "mode": "roll",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": true,
+          "sign": 0
+        },
+        {
+          "seed": 83416,
+          "mode": "slow",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": true,
+          "sign": 1
+        },
+        {
+          "seed": 83417,
+          "mode": "slow",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": true,
+          "sign": 0
+        },
+        {
+          "seed": 83418,
+          "mode": "slow",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": true,
+          "sign": -1
+        }
+      ],
+      "pair_wins": 4,
+      "pair_losses": 0,
+      "pair_flex": 1,
+      "triple_wins": 4,
+      "triple_losses": 0,
+      "triple_flex": 1,
+      "pair_group": [
+        1,
+        0,
+        2,
+        0,
+        1,
+        0
+      ],
+      "triple_group": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "pair_angle": [
+        2,
+        0,
+        2
+      ],
+      "triple_angle": [
+        3,
+        0,
+        1
+      ],
+      "new_misses": 1,
+      "level_lost": 0,
+      "pair_drop_best": 2,
+      "triple_drop_best": 3
+    },
+    "frozen": {
+      "net": 2,
+      "by_view": [
+        1,
+        1
+      ],
+      "lost_second": 1,
+      "pair_trim": 1,
+      "triple": 2,
+      "triple_trim": 1,
+      "records": [
+        {
+          "seed": 83401,
+          "mode": "roll",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": false,
+          "sign": 0
+        },
+        {
+          "seed": 83402,
+          "mode": "roll",
+          "pair": 0,
+          "triple": 1,
+          "lost_second": false,
+          "flex": false,
+          "sign": -1
+        },
+        {
+          "seed": 83403,
+          "mode": "roll",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": false,
+          "sign": 1
+        },
+        {
+          "seed": 83404,
+          "mode": "slow",
+          "pair": 0,
+          "triple": 1,
+          "lost_second": false,
+          "flex": false,
+          "sign": -1
+        },
+        {
+          "seed": 83405,
+          "mode": "slow",
+          "pair": 1,
+          "triple": 0,
+          "lost_second": false,
+          "flex": false,
+          "sign": 1
+        },
+        {
+          "seed": 83406,
+          "mode": "slow",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": false,
+          "sign": 0
+        },
+        {
+          "seed": 83407,
+          "mode": "roll",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": false,
+          "sign": 1
+        },
+        {
+          "seed": 83408,
+          "mode": "roll",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": false,
+          "sign": 0
+        },
+        {
+          "seed": 83409,
+          "mode": "roll",
+          "pair": 1,
+          "triple": 0,
+          "lost_second": false,
+          "flex": false,
+          "sign": -1
+        },
+        {
+          "seed": 83410,
+          "mode": "slow",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": true,
+          "sign": 0
+        },
+        {
+          "seed": 83411,
+          "mode": "slow",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": true,
+          "sign": -1
+        },
+        {
+          "seed": 83412,
+          "mode": "slow",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": true,
+          "sign": 1
+        },
+        {
+          "seed": 83413,
+          "mode": "roll",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": true,
+          "flex": true,
+          "sign": -1
+        },
+        {
+          "seed": 83414,
+          "mode": "roll",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": true,
+          "sign": 1
+        },
+        {
+          "seed": 83415,
+          "mode": "roll",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": true,
+          "sign": 0
+        },
+        {
+          "seed": 83416,
+          "mode": "slow",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": true,
+          "sign": 1
+        },
+        {
+          "seed": 83417,
+          "mode": "slow",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": true,
+          "sign": 0
+        },
+        {
+          "seed": 83418,
+          "mode": "slow",
+          "pair": 0,
+          "triple": 0,
+          "lost_second": false,
+          "flex": true,
+          "sign": -1
+        }
+      ],
+      "pair_wins": 2,
+      "pair_losses": 0,
+      "pair_flex": 0,
+      "triple_wins": 2,
+      "triple_losses": 0,
+      "triple_flex": 0,
+      "pair_group": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "triple_group": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pair_angle": [
+        0,
+        1,
+        1
+      ],
+      "triple_angle": [
+        1,
+        1,
+        0
+      ],
+      "new_misses": 0,
+      "level_lost": 0,
+      "pair_drop_best": 1,
+      "triple_drop_best": 1
+    }
+  },
+  "tests": {
+    "learn": {
+      "counts": true,
+      "tilt": true,
+      "tool": true,
+      "losses": true,
+      "permission": false,
+      "height": true,
+      "edge": true,
+      "motion": false
+    },
+    "frozen": {
+      "counts": true,
+      "tilt": false,
+      "tool": false,
+      "losses": true,
+      "permission": true,
+      "height": true,
+      "edge": true,
+      "motion": true
+    }
+  },
+  "passed": {
+    "learn": false,
+    "frozen": false
+  },
+  "groups": {
+    "learn": [
+      {
+        "seed": 83401,
+        "flex": false,
+        "role": "learn",
+        "mode": "roll",
+        "gate": null,
+        "write": null,
+        "motion": null,
+        "stopped": null,
+        "end": "edge",
+        "ready": true,
+        "active": [
+          false,
+          false
+        ],
+        "predictions_ms": [
+          null,
+          null
+        ],
+        "contacts": [
+          [
+            0.0,
+            91.05290805184893,
+            13.758027751346035,
+            0.19666666666666668
+          ],
+          [
+            0.0,
+            43.55471410249451,
+            38.628672368742095,
+            0.4716666666666667
+          ]
+        ],
+        "holds": 0,
+        "repeated": 0,
+        "late_deg": 0,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.0,
+          "path_deg": 0.0,
+          "starts": 0,
+          "stops": 0,
+          "reversals": 0,
+          "concurrent": null,
+          "speed": null,
+          "acceleration": null,
+          "jerk": null,
+          "jerk_per_speed": null
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.0,
+          "path_deg": 0.0,
+          "starts": 0,
+          "stops": 0,
+          "reversals": 0,
+          "concurrent": null,
+          "speed": null,
+          "acceleration": null,
+          "jerk": null,
+          "jerk_per_speed": null
+        },
+        "longest": 0,
+        "travel": null,
+        "triple": false,
+        "level": 0.7,
+        "sign": 0,
+        "angle": -2.5,
+        "marks": null,
+        "forward": [
+          -136.35005718970672,
+          -236.12789524116724
+        ],
+        "threshold_from_target": null,
+        "group": 0,
+        "offer": 0,
+        "updates": 0,
+        "realized": -2.4996540600885013,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83402,
+        "flex": false,
+        "role": "learn",
+        "mode": "roll",
+        "gate": 0.2,
+        "write": 0.23333333333333334,
+        "motion": 0.3,
+        "stopped": null,
+        "end": null,
+        "ready": false,
+        "active": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          null,
+          -6.0093070493133505,
+          3.0522085886453
+        ],
+        "contacts": [
+          [
+            0.0,
+            109.28475628401522,
+            16.45312526396351,
+            0.19
+          ],
+          [
+            85.35990540841357,
+            92.05514147754685,
+            30.685271569295796,
+            0.495
+          ],
+          [
+            231.60032232263433,
+            95.26471607339536,
+            12.870998503243452,
+            0.7566666666666666
+          ],
+          [
+            103.70585907343522,
+            87.81526030344902,
+            21.55087451273605,
+            1.0433333333333334
+          ],
+          [
+            85.20350711411893,
+            69.38966125179499,
+            27.33236989373526,
+            1.3099999999999998
+          ],
+          [
+            36.24021066386039,
+            49.749658360663545,
+            39.41990462094354,
+            1.55
+          ],
+          [
+            95.21155775389597,
+            44.78854733028524,
+            52.088485003629735,
+            1.7516666666666665
+          ],
+          [
+            88.64493268897739,
+            34.76096546318465,
+            68.12401205214111,
+            1.945
+          ]
+        ],
+        "holds": 3,
+        "repeated": 0,
+        "late_deg": 0,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.7666666666666668,
+          "path_deg": 49.56675385920174,
+          "starts": 1,
+          "stops": 0,
+          "reversals": 52,
+          "concurrent": 0.9433962264150945,
+          "speed": 28.91331128793539,
+          "acceleration": 923.1784293099317,
+          "jerk": 40093.45601428098,
+          "jerk_per_speed": 1386.6781156612356
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.666666666666667,
+          "path_deg": 21.970646033733416,
+          "starts": 2,
+          "stops": 1,
+          "reversals": 33,
+          "concurrent": 0.8800000000000002,
+          "speed": 14.52152985487453,
+          "acceleration": 335.12931796191475,
+          "jerk": 10770.7393416562,
+          "jerk_per_speed": 741.7083082359068
+        },
+        "longest": 4,
+        "travel": null,
+        "triple": true,
+        "level": 0.79,
+        "sign": -1,
+        "angle": 0.0,
+        "marks": {
+          "first_ms": 32.93078769252128,
+          "second_ms": 352.93078769252156,
+          "interval_ms": 320.0000000000003,
+          "read_interval_ms": 300.0,
+          "drift_r": -0.5453000372955396,
+          "rise_r": 4.751517276818931
+        },
+        "forward": [
+          -33.47067548561199,
+          61.58013614391911,
+          -28.544456173127113
+        ],
+        "threshold_from_target": 0.3,
+        "group": 0,
+        "offer": 1,
+        "updates": 49,
+        "realized": 0.00034609987055053703,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83403,
+        "flex": false,
+        "role": "learn",
+        "mode": "roll",
+        "gate": 0.16666666666666666,
+        "write": 0.23333333333333334,
+        "motion": 0.3,
+        "stopped": 1.0333333333333334,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false,
+          true
+        ],
+        "predictions_ms": [
+          -7.556865139102836,
+          1.5757877565006906
+        ],
+        "contacts": [
+          [
+            0.0,
+            127.9047880468207,
+            7.662904067931324,
+            0.19666666666666668
+          ],
+          [
+            206.7860847527171,
+            136.5772487837288,
+            55.457861515579914,
+            0.515
+          ]
+        ],
+        "holds": 5,
+        "repeated": 0,
+        "late_deg": 1.5122122877841235,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.8,
+          "path_deg": 17.88698580268398,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 12,
+          "concurrent": 1.0,
+          "speed": 23.552801711475496,
+          "acceleration": 569.5312500000005,
+          "jerk": 22627.85458177205,
+          "jerk_per_speed": 960.728785431383
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.8999999999999998,
+          "path_deg": 13.241390773551345,
+          "starts": 2,
+          "stops": 2,
+          "reversals": 12,
+          "concurrent": 0.7777777777777779,
+          "speed": 15.700186381830873,
+          "acceleration": 280.8274210872204,
+          "jerk": 7963.052129926907,
+          "jerk_per_speed": 507.194751467549
+        },
+        "longest": 1,
+        "travel": 2.2435149897591007,
+        "triple": false,
+        "level": 0.83,
+        "sign": 1,
+        "angle": 2.5,
+        "marks": {
+          "first_ms": 58.562023539321714,
+          "second_ms": 394.562023539322,
+          "interval_ms": 336.0000000000003,
+          "read_interval_ms": 333.33333333333337,
+          "drift_r": 3.134380201062731,
+          "rise_r": 5.258281170341568
+        },
+        "forward": [
+          182.55406000941645,
+          214.51128130751144
+        ],
+        "threshold_from_target": 0.3,
+        "group": 0,
+        "offer": 2,
+        "updates": 20,
+        "realized": 2.5003462598294335,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83404,
+        "flex": false,
+        "role": "learn",
+        "mode": "slow",
+        "gate": 0.2,
+        "write": 0.23333333333333334,
+        "motion": 0.3,
+        "stopped": 1.3,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false,
+          true,
+          true
+        ],
+        "predictions_ms": [
+          null,
+          10.693952144231078,
+          9.015575636672324
+        ],
+        "contacts": [
+          [
+            0.0,
+            120.33660763722504,
+            8.584555021708635,
+            0.19
+          ],
+          [
+            109.66888607888738,
+            116.81832042161007,
+            27.22165134247548,
+            0.51
+          ],
+          [
+            141.5202983463139,
+            113.7521856454208,
+            60.91894851600099,
+            0.8183333333333334
+          ]
+        ],
+        "holds": 9,
+        "repeated": 0,
+        "late_deg": 1.5827154447398062,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.0666666666666667,
+          "path_deg": 29.02894800844267,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 21,
+          "concurrent": 0.9375,
+          "speed": 28.29486097881047,
+          "acceleration": 787.652652361669,
+          "jerk": 33732.24352307785,
+          "jerk_per_speed": 1192.1685548601686
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.1999999999999997,
+          "path_deg": 19.018734808777477,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 17,
+          "concurrent": 0.8611111111111114,
+          "speed": 17.194931422178275,
+          "acceleration": 344.7100762736873,
+          "jerk": 9274.060098923184,
+          "jerk_per_speed": 539.3484784104091
+        },
+        "longest": 2,
+        "travel": 2.6076017829799882,
+        "triple": false,
+        "level": 0.83,
+        "sign": -1,
+        "angle": -2.5,
+        "marks": {
+          "first_ms": 60.07850388709285,
+          "second_ms": 364.078503887093,
+          "interval_ms": 304.00000000000017,
+          "read_interval_ms": 300.0,
+          "drift_r": -1.6426247623265342,
+          "rise_r": 4.7908392122880405
+        },
+        "forward": [
+          -96.32247851468092,
+          -126.5331119547552,
+          -170.66273622408474
+        ],
+        "threshold_from_target": 0.3,
+        "group": 1,
+        "offer": 0,
+        "updates": 27,
+        "realized": -2.4996540600885013,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83405,
+        "flex": false,
+        "role": "learn",
+        "mode": "slow",
+        "gate": 0.16666666666666666,
+        "write": 0.16666666666666666,
+        "motion": 0.36666666666666664,
+        "stopped": 1.3333333333333333,
+        "end": "settled",
+        "ready": false,
+        "active": [
+          false,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          19.13689068854743,
+          13.887892685496283,
+          19.07883657765719
+        ],
+        "contacts": [
+          [
+            7.258770123551406,
+            110.00813649115204,
+            3.22123030038015,
+            0.21333333333333335
+          ],
+          [
+            184.05991773180506,
+            90.23026423895861,
+            10.055644955422093,
+            0.5133333333333333
+          ],
+          [
+            67.8852127456501,
+            53.47331622754829,
+            20.711006373359105,
+            0.7833333333333333
+          ],
+          [
+            -194.25776703304658,
+            4.606165239215608,
+            31.105862072630075,
+            0.9816666666666666
+          ],
+          [
+            28.87287355025641,
+            6.250677188335476,
+            27.884425138035617,
+            1.0583333333333333
+          ],
+          [
+            147.52434661037105,
+            7.293668264164096,
+            28.000448173840343,
+            1.115
+          ]
+        ],
+        "holds": 6,
+        "repeated": 0,
+        "late_deg": 1.5814731832028863,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.0666666666666669,
+          "path_deg": 29.157494894535613,
+          "starts": 3,
+          "stops": 3,
+          "reversals": 23,
+          "concurrent": 0.9687499999999999,
+          "speed": 28.910121143012034,
+          "acceleration": 923.0560200808231,
+          "jerk": 41356.57847151382,
+          "jerk_per_speed": 1430.522489578369
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.2000000000000002,
+          "path_deg": 16.48115384536485,
+          "starts": 3,
+          "stops": 3,
+          "reversals": 18,
+          "concurrent": 0.5833333333333333,
+          "speed": 14.981830190274637,
+          "acceleration": 335.06935685665593,
+          "jerk": 10518.757688404276,
+          "jerk_per_speed": 702.1009819769858
+        },
+        "longest": 2,
+        "travel": 1.7744817217763433,
+        "triple": false,
+        "level": 0.7,
+        "sign": 1,
+        "angle": 0.0,
+        "marks": {
+          "first_ms": 118.59546919928785,
+          "second_ms": 422.595469199288,
+          "interval_ms": 304.00000000000017,
+          "read_interval_ms": 300.0,
+          "drift_r": 0.5180235238518329,
+          "rise_r": 4.156929349179198
+        },
+        "forward": [
+          22.968962732575665,
+          32.387113230804786,
+          28.307324323856847
+        ],
+        "threshold_from_target": 0.36666666666666664,
+        "group": 1,
+        "offer": 1,
+        "updates": 25,
+        "realized": 0.00034609987055053703,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83406,
+        "flex": false,
+        "role": "learn",
+        "mode": "slow",
+        "gate": 0.2,
+        "write": 0.26666666666666666,
+        "motion": 0.3333333333333333,
+        "stopped": 0.7,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false
+        ],
+        "predictions_ms": [
+          16.31597268150353
+        ],
+        "contacts": [
+          [
+            0.0,
+            127.65656722590727,
+            20.015579295291996,
+            0.20666666666666667
+          ]
+        ],
+        "holds": 4,
+        "repeated": 0,
+        "late_deg": 1.2169926453339237,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.43333333333333346,
+          "path_deg": 10.080976186666867,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 9,
+          "concurrent": 0.9230769230769231,
+          "speed": 25.26936303316156,
+          "acceleration": 788.1855063561458,
+          "jerk": 36290.29343142403,
+          "jerk_per_speed": 1436.1380373458344
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.5333333333333332,
+          "path_deg": 6.943093179168759,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 7,
+          "concurrent": 0.8125000000000004,
+          "speed": 13.900877315436869,
+          "acceleration": 248.4731204495362,
+          "jerk": 7595.207759640643,
+          "jerk_per_speed": 546.3833387843943
+        },
+        "longest": 0,
+        "travel": 1.9710659408725308,
+        "triple": false,
+        "level": 0.79,
+        "sign": 0,
+        "angle": 2.5,
+        "marks": null,
+        "forward": [
+          208.33277136599656
+        ],
+        "threshold_from_target": 0.3333333333333333,
+        "group": 1,
+        "offer": 2,
+        "updates": 10,
+        "realized": 2.5003462598294335,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83407,
+        "flex": false,
+        "role": "learn",
+        "mode": "roll",
+        "gate": 0.16666666666666666,
+        "write": 0.16666666666666666,
+        "motion": 0.3333333333333333,
+        "stopped": 0.9666666666666667,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false,
+          true
+        ],
+        "predictions_ms": [
+          -1.5489816798714695,
+          -9.037362338394473
+        ],
+        "contacts": [
+          [
+            6.126596232658392,
+            132.11218993742241,
+            18.237438369703188,
+            0.20833333333333334
+          ],
+          [
+            55.30768721829223,
+            100.71839062323183,
+            63.50799943977804,
+            0.5433333333333333
+          ]
+        ],
+        "holds": 4,
+        "repeated": 0,
+        "late_deg": 1.6200968979154282,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.7000000000000001,
+          "path_deg": 20.327184774520603,
+          "starts": 2,
+          "stops": 2,
+          "reversals": 20,
+          "concurrent": 1.0,
+          "speed": 29.67529045804827,
+          "acceleration": 963.442178768175,
+          "jerk": 44324.23427907954,
+          "jerk_per_speed": 1493.6411268405398
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.8333333333333334,
+          "path_deg": 11.456026913573465,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 12,
+          "concurrent": 0.9200000000000002,
+          "speed": 14.214325309798465,
+          "acceleration": 303.61767303888325,
+          "jerk": 9860.272496809475,
+          "jerk_per_speed": 693.6855799981179
+        },
+        "longest": 1,
+        "travel": 2.3069428955301103,
+        "triple": false,
+        "level": 0.79,
+        "sign": 1,
+        "angle": -2.5,
+        "marks": {
+          "first_ms": 97.10497847857921,
+          "second_ms": 433.10497847857954,
+          "interval_ms": 336.00000000000034,
+          "read_interval_ms": 333.33333333333337,
+          "drift_r": -2.890020869481372,
+          "rise_r": 5.48138732106789
+        },
+        "forward": [
+          -165.00557668790594,
+          -196.06860473595526
+        ],
+        "threshold_from_target": 0.3333333333333333,
+        "group": 2,
+        "offer": 0,
+        "updates": 21,
+        "realized": -2.4996540600885013,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83408,
+        "flex": false,
+        "role": "learn",
+        "mode": "roll",
+        "gate": 0.13333333333333333,
+        "write": 0.13333333333333333,
+        "motion": 0.3333333333333333,
+        "stopped": null,
+        "end": null,
+        "ready": false,
+        "active": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "predictions_ms": [
+          0.4483856360645022,
+          1.9815705842927134,
+          1.1181404212113888
+        ],
+        "contacts": [
+          [
+            7.074149371817625,
+            129.2508913901484,
+            17.500636894829995,
+            0.19499999999999998
+          ],
+          [
+            150.2425951881902,
+            130.23192820306977,
+            29.827981199515584,
+            0.5216666666666667
+          ],
+          [
+            196.3041616472856,
+            141.08320702508442,
+            29.074099159616587,
+            0.8466666666666666
+          ],
+          [
+            158.1896619525169,
+            140.77062767949312,
+            28.147079196354262,
+            1.1866666666666668
+          ],
+          [
+            146.8672249944501,
+            137.54182664394483,
+            28.875453945120356,
+            1.5266666666666666
+          ],
+          [
+            136.18638550291132,
+            128.70150400022735,
+            31.53456488624836,
+            1.8633333333333333
+          ]
+        ],
+        "holds": 4,
+        "repeated": 0,
+        "late_deg": 0.01118373062976495,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.8000000000000003,
+          "path_deg": 44.00400465588223,
+          "starts": 2,
+          "stops": 1,
+          "reversals": 34,
+          "concurrent": 0.9444444444444444,
+          "speed": 25.331210532676508,
+          "acceleration": 602.2306764556588,
+          "jerk": 23224.579279465663,
+          "jerk_per_speed": 916.8365344998672
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.7000000000000002,
+          "path_deg": 26.87328017016803,
+          "starts": 1,
+          "stops": 0,
+          "reversals": 28,
+          "concurrent": 0.8235294117647057,
+          "speed": 16.907203866427103,
+          "acceleration": 321.77417075240743,
+          "jerk": 7609.143755096191,
+          "jerk_per_speed": 450.0533509391098
+        },
+        "longest": 5,
+        "travel": null,
+        "triple": true,
+        "level": 0.83,
+        "sign": 0,
+        "angle": 0.0,
+        "marks": {
+          "first_ms": 115.5221705548708,
+          "second_ms": 419.52217055487097,
+          "interval_ms": 304.00000000000017,
+          "read_interval_ms": 300.0,
+          "drift_r": -0.4391367654720341,
+          "rise_r": 5.357254171585122
+        },
+        "forward": [
+          -29.776822978750957,
+          1.927856367550239,
+          -9.304899203723354
+        ],
+        "threshold_from_target": 0.3333333333333333,
+        "group": 2,
+        "offer": 1,
+        "updates": 49,
+        "realized": 0.00034609987055053703,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83409,
+        "flex": false,
+        "role": "learn",
+        "mode": "roll",
+        "gate": 0.16666666666666666,
+        "write": 0.23333333333333334,
+        "motion": 0.3,
+        "stopped": 0.8666666666666667,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false,
+          true
+        ],
+        "predictions_ms": [
+          -2.534103676213179,
+          -5.482072913717772
+        ],
+        "contacts": [
+          [
+            0.0,
+            92.44488446629767,
+            13.871450428056217,
+            0.19833333333333333
+          ],
+          [
+            127.32426518777987,
+            68.50206083935531,
+            53.188110548359205,
+            0.47833333333333333
+          ]
+        ],
+        "holds": 4,
+        "repeated": 0,
+        "late_deg": 1.3346332816774371,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.6333333333333333,
+          "path_deg": 16.762485244874362,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 18,
+          "concurrent": 1.0,
+          "speed": 27.982975595630464,
+          "acceleration": 922.4748114891986,
+          "jerk": 43319.520285833176,
+          "jerk_per_speed": 1548.0669715695822
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.8000000000000002,
+          "path_deg": 10.057502497003114,
+          "starts": 2,
+          "stops": 2,
+          "reversals": 9,
+          "concurrent": 0.7916666666666665,
+          "speed": 13.806463457971773,
+          "acceleration": 265.60232695169094,
+          "jerk": 9016.104904749054,
+          "jerk_per_speed": 653.0350753612581
+        },
+        "longest": 1,
+        "travel": 1.9937928206724354,
+        "triple": false,
+        "level": 0.7,
+        "sign": -1,
+        "angle": 2.5,
+        "marks": {
+          "first_ms": 90.19157727581047,
+          "second_ms": 362.19157727581063,
+          "interval_ms": 272.00000000000017,
+          "read_interval_ms": 300.0,
+          "drift_r": 2.128089904117671,
+          "rise_r": 3.4386293884323966
+        },
+        "forward": [
+          153.85433353316697,
+          301.67319823118487
+        ],
+        "threshold_from_target": 0.3,
+        "group": 2,
+        "offer": 2,
+        "updates": 17,
+        "realized": 2.5003462598294335,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83410,
+        "flex": true,
+        "role": "learn",
+        "mode": "slow",
+        "gate": 0.2,
+        "write": 0.23333333333333334,
+        "motion": 0.3,
+        "stopped": 0.9333333333333333,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false,
+          true
+        ],
+        "predictions_ms": [
+          null,
+          15.458713418958714
+        ],
+        "contacts": [
+          [
+            0.0,
+            104.83823007335458,
+            17.34827428341356,
+            0.18666666666666665
+          ],
+          [
+            115.82073475863109,
+            94.8478873444053,
+            35.396181284201106,
+            0.48666666666666664
+          ]
+        ],
+        "holds": 5,
+        "repeated": 0,
+        "late_deg": 1.4894167948312087,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.7,
+          "path_deg": 18.95384034320295,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 16,
+          "concurrent": 0.9523809523809524,
+          "speed": 28.3399812395134,
+          "acceleration": 754.2038059462221,
+          "jerk": 30139.035757645488,
+          "jerk_per_speed": 1063.4811471090084
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.8333333333333334,
+          "path_deg": 11.914211160437308,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 14,
+          "concurrent": 0.7999999999999999,
+          "speed": 15.564254625287502,
+          "acceleration": 292.3467575065697,
+          "jerk": 7401.223557080461,
+          "jerk_per_speed": 475.5270159263246
+        },
+        "longest": 1,
+        "travel": 2.455754886412028,
+        "triple": false,
+        "level": 0.79,
+        "sign": 0,
+        "angle": 2.5,
+        "marks": {
+          "first_ms": 43.879614561484956,
+          "second_ms": 347.879614561485,
+          "interval_ms": 304.00000000000006,
+          "read_interval_ms": 300.0,
+          "drift_r": 1.710214164100816,
+          "rise_r": 4.274157730808737
+        },
+        "forward": [
+          117.53332283418683,
+          278.90944199200953
+        ],
+        "threshold_from_target": 0.3,
+        "group": 3,
+        "offer": 0,
+        "updates": 18,
+        "realized": 2.5003462598294335,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83411,
+        "flex": true,
+        "role": "learn",
+        "mode": "slow",
+        "gate": null,
+        "write": null,
+        "motion": null,
+        "stopped": null,
+        "end": "edge",
+        "ready": true,
+        "active": [
+          false,
+          false
+        ],
+        "predictions_ms": [
+          null,
+          null
+        ],
+        "contacts": [
+          [
+            0.0,
+            105.84316334953014,
+            1.734657215362647,
+            0.17833333333333332
+          ],
+          [
+            0.0,
+            70.73464868419063,
+            31.12624040376416,
+            0.47333333333333333
+          ]
+        ],
+        "holds": 0,
+        "repeated": 0,
+        "late_deg": 0,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.0,
+          "path_deg": 0.0,
+          "starts": 0,
+          "stops": 0,
+          "reversals": 0,
+          "concurrent": null,
+          "speed": null,
+          "acceleration": null,
+          "jerk": null,
+          "jerk_per_speed": null
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.0,
+          "path_deg": 0.0,
+          "starts": 0,
+          "stops": 0,
+          "reversals": 0,
+          "concurrent": null,
+          "speed": null,
+          "acceleration": null,
+          "jerk": null,
+          "jerk_per_speed": null
+        },
+        "longest": 0,
+        "travel": null,
+        "triple": false,
+        "level": 0.83,
+        "sign": -1,
+        "angle": -2.5,
+        "marks": null,
+        "forward": [
+          -98.20837230045947,
+          -213.06210436133344
+        ],
+        "threshold_from_target": null,
+        "group": 3,
+        "offer": 1,
+        "updates": 0,
+        "realized": -2.4996540600885013,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83412,
+        "flex": true,
+        "role": "learn",
+        "mode": "slow",
+        "gate": 0.2,
+        "write": 0.23333333333333334,
+        "motion": 0.3,
+        "stopped": 1.0333333333333334,
+        "end": "settled",
+        "ready": true,
+        "active": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          null,
+          8.77616151571553,
+          -168.0108544644313
+        ],
+        "contacts": [
+          [
+            0.0,
+            79.73314640445902,
+            3.6333777589944463,
+            0.18333333333333332
+          ],
+          [
+            21.216733795740726,
+            47.46660477866931,
+            4.431593786408357,
+            0.4483333333333333
+          ],
+          [
+            -61.563919538803205,
+            9.411903741745384,
+            8.817099810064992,
+            0.6266666666666667
+          ],
+          [
+            17.26724371021285,
+            7.341195561026546,
+            18.243394970070707,
+            0.7233333333333333
+          ],
+          [
+            185.97319220248323,
+            8.39512645004513,
+            25.505782090079517,
+            0.7766666666666667
+          ]
+        ],
+        "holds": 5,
+        "repeated": 0,
+        "late_deg": 0.3593061112676159,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.7333333333333334,
+          "path_deg": 17.750719962090447,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 18,
+          "concurrent": 0.7727272727272728,
+          "speed": 26.349203739240078,
+          "acceleration": 965.9801546593031,
+          "jerk": 44072.06573542438,
+          "jerk_per_speed": 1672.6147086483243
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.8000000000000002,
+          "path_deg": 9.394388274275421,
+          "starts": 2,
+          "stops": 2,
+          "reversals": 9,
+          "concurrent": 0.6249999999999999,
+          "speed": 12.344534774846402,
+          "acceleration": 296.6626493998946,
+          "jerk": 10765.422707319496,
+          "jerk_per_speed": 872.0800664967503
+        },
+        "longest": 0,
+        "travel": 0.49620270313638937,
+        "triple": false,
+        "level": 0.7,
+        "sign": 1,
+        "angle": 0.0,
+        "marks": {
+          "first_ms": 60.981638521898915,
+          "second_ms": 300.98163852189913,
+          "interval_ms": 240.00000000000023,
+          "read_interval_ms": 233.33333333333334,
+          "drift_r": -0.30552033488451386,
+          "rise_r": 2.870153888126315
+        },
+        "forward": [
+          -14.140628975927948,
+          55.4286281262605,
+          64.69493675151969
+        ],
+        "threshold_from_target": 0.3,
+        "group": 3,
+        "offer": 2,
+        "updates": 13,
+        "realized": 0.00034609987055053703,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83413,
+        "flex": true,
+        "role": "learn",
+        "mode": "roll",
+        "gate": 0.16666666666666666,
+        "write": 0.2,
+        "motion": 0.3333333333333333,
+        "stopped": 0.8666666666666667,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false,
+          true
+        ],
+        "predictions_ms": [
+          0.7097631386733805,
+          -11.128726742203277
+        ],
+        "contacts": [
+          [
+            0.0,
+            99.27282451428059,
+            7.197638965544939,
+            0.20500000000000002
+          ],
+          [
+            95.19841187822276,
+            65.8063914659073,
+            26.904965581451435,
+            0.49333333333333335
+          ]
+        ],
+        "holds": 5,
+        "repeated": 1,
+        "late_deg": 1.7570099907266872,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.6333333333333333,
+          "path_deg": 16.62078871315451,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 19,
+          "concurrent": 0.7894736842105262,
+          "speed": 28.04175656374536,
+          "acceleration": 894.7572114562718,
+          "jerk": 38623.46204851809,
+          "jerk_per_speed": 1377.355300860632
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.7333333333333333,
+          "path_deg": 8.499656597358586,
+          "starts": 3,
+          "stops": 3,
+          "reversals": 13,
+          "concurrent": 0.863636363636364,
+          "speed": 12.285690230004674,
+          "acceleration": 279.8816031925786,
+          "jerk": 9900.257190456374,
+          "jerk_per_speed": 805.8364654415194
+        },
+        "longest": 1,
+        "travel": 1.410527047655254,
+        "triple": false,
+        "level": 0.7,
+        "sign": -1,
+        "angle": 2.5,
+        "marks": {
+          "first_ms": 82.13949197717093,
+          "second_ms": 370.13949197717125,
+          "interval_ms": 288.00000000000034,
+          "read_interval_ms": 300.0,
+          "drift_r": 1.5639651217105692,
+          "rise_r": 3.930205086035537
+        },
+        "forward": [
+          114.1089345064068,
+          235.49422262795363
+        ],
+        "threshold_from_target": 0.3333333333333333,
+        "group": 4,
+        "offer": 0,
+        "updates": 17,
+        "realized": 2.5003462598294335,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83414,
+        "flex": true,
+        "role": "learn",
+        "mode": "roll",
+        "gate": 0.16666666666666666,
+        "write": 0.23333333333333334,
+        "motion": 0.3,
+        "stopped": 1.0333333333333334,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false,
+          true
+        ],
+        "predictions_ms": [
+          -0.17497989845333128,
+          -5.581891581315501
+        ],
+        "contacts": [
+          [
+            0.0,
+            124.82535811446412,
+            24.00479394989072,
+            0.2033333333333333
+          ],
+          [
+            167.63742960029106,
+            123.47834275969188,
+            9.617880971387066,
+            0.5283333333333333
+          ]
+        ],
+        "holds": 5,
+        "repeated": 0,
+        "late_deg": 1.4535923162955182,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.7666666666666668,
+          "path_deg": 19.99769249378558,
+          "starts": 2,
+          "stops": 2,
+          "reversals": 15,
+          "concurrent": 0.9565217391304348,
+          "speed": 27.71419204238819,
+          "acceleration": 754.4149534553719,
+          "jerk": 32169.381840612907,
+          "jerk_per_speed": 1160.7548144073842
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.9333333333333332,
+          "path_deg": 13.287171856094899,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 14,
+          "concurrent": 0.8214285714285718,
+          "speed": 15.406103735769884,
+          "acceleration": 303.41470806322593,
+          "jerk": 8935.594393022504,
+          "jerk_per_speed": 580.0035197916943
+        },
+        "longest": 1,
+        "travel": 1.5418710061210634,
+        "triple": false,
+        "level": 0.79,
+        "sign": 1,
+        "angle": -2.5,
+        "marks": {
+          "first_ms": 72.28249401929584,
+          "second_ms": 392.28249401929617,
+          "interval_ms": 320.00000000000034,
+          "read_interval_ms": 333.33333333333337,
+          "drift_r": -1.6533977747891004,
+          "rise_r": 5.499114173466908
+        },
+        "forward": [
+          -103.1913338092832,
+          -224.22428918980424
+        ],
+        "threshold_from_target": 0.3,
+        "group": 4,
+        "offer": 1,
+        "updates": 20,
+        "realized": -2.4996540600885013,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83415,
+        "flex": true,
+        "role": "learn",
+        "mode": "roll",
+        "gate": 0.16666666666666666,
+        "write": 0.16666666666666666,
+        "motion": 0.36666666666666664,
+        "stopped": null,
+        "end": null,
+        "ready": false,
+        "active": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "predictions_ms": [
+          0.2462576542124617,
+          -2.296196011934093,
+          -6.950210203658935
+        ],
+        "contacts": [
+          [
+            3.249646724251304,
+            155.792711460481,
+            8.837198171821958,
+            0.215
+          ],
+          [
+            132.45235261615622,
+            148.6964648854719,
+            25.26890975065742,
+            0.575
+          ],
+          [
+            231.93976560684118,
+            170.29671001908727,
+            24.648113695505657,
+            0.9233333333333333
+          ],
+          [
+            248.9074163191569,
+            196.43468153752,
+            25.965536537212408,
+            1.2966666666666666
+          ],
+          [
+            135.6239554578643,
+            173.91782192129253,
+            29.88137365219659,
+            1.695
+          ]
+        ],
+        "holds": 3,
+        "repeated": 0,
+        "late_deg": 0.0034126495841403756,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.7000000000000002,
+          "path_deg": 33.66308054180697,
+          "starts": 2,
+          "stops": 1,
+          "reversals": 30,
+          "concurrent": 0.8627450980392158,
+          "speed": 21.138939416751647,
+          "acceleration": 512.636715401403,
+          "jerk": 20138.659367713564,
+          "jerk_per_speed": 952.6806889731939
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.6666666666666667,
+          "path_deg": 20.817084632625853,
+          "starts": 1,
+          "stops": 0,
+          "reversals": 21,
+          "concurrent": 0.7199999999999995,
+          "speed": 13.645441758797134,
+          "acceleration": 255.18130277374237,
+          "jerk": 6201.901272990796,
+          "jerk_per_speed": 454.5035171904543
+        },
+        "longest": 4,
+        "travel": null,
+        "triple": true,
+        "level": 0.83,
+        "sign": 0,
+        "angle": 0.0,
+        "marks": {
+          "first_ms": 103.03813541098869,
+          "second_ms": 439.0381354109889,
+          "interval_ms": 336.0000000000002,
+          "read_interval_ms": 333.33333333333337,
+          "drift_r": -0.24712614783180006,
+          "rise_r": 6.157616870537134
+        },
+        "forward": [
+          -12.149806071558007,
+          5.864441977390349,
+          -22.419986167745314
+        ],
+        "threshold_from_target": 0.36666666666666664,
+        "group": 4,
+        "offer": 2,
+        "updates": 49,
+        "realized": 0.00034609987055053703,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83416,
+        "flex": true,
+        "role": "learn",
+        "mode": "slow",
+        "gate": 0.16666666666666666,
+        "write": 0.23333333333333334,
+        "motion": 0.3,
+        "stopped": 1.0,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false,
+          true
+        ],
+        "predictions_ms": [
+          15.293394116336263,
+          16.63557141425803
+        ],
+        "contacts": [
+          [
+            0.0,
+            107.97671488075109,
+            19.1197486352348,
+            0.18000000000000002
+          ],
+          [
+            159.8246903242027,
+            118.21424685148557,
+            33.2800289889887,
+            0.48333333333333334
+          ]
+        ],
+        "holds": 4,
+        "repeated": 0,
+        "late_deg": 0.9471082356107617,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.7666666666666666,
+          "path_deg": 17.64871898076485,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 15,
+          "concurrent": 0.9565217391304346,
+          "speed": 24.710160952210277,
+          "acceleration": 605.0106161147695,
+          "jerk": 22731.75776252514,
+          "jerk_per_speed": 919.935641313248
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.8666666666666666,
+          "path_deg": 12.657551491872937,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 12,
+          "concurrent": 0.769230769230769,
+          "speed": 15.563323418154067,
+          "acceleration": 301.5145620922944,
+          "jerk": 8247.65681390654,
+          "jerk_per_speed": 529.941876314537
+        },
+        "longest": 1,
+        "travel": 1.5215498129683342,
+        "triple": false,
+        "level": 0.83,
+        "sign": 1,
+        "angle": 2.5,
+        "marks": {
+          "first_ms": 83.2142884176242,
+          "second_ms": 387.2142884176245,
+          "interval_ms": 304.00000000000034,
+          "read_interval_ms": 300.0,
+          "drift_r": 1.4459617427856257,
+          "rise_r": 4.484354592296373
+        },
+        "forward": [
+          87.79699549205753,
+          248.01010830101978
+        ],
+        "threshold_from_target": 0.3,
+        "group": 5,
+        "offer": 0,
+        "updates": 20,
+        "realized": 2.5003462598294335,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83417,
+        "flex": true,
+        "role": "learn",
+        "mode": "slow",
+        "gate": 0.2,
+        "write": 0.26666666666666666,
+        "motion": 0.3333333333333333,
+        "stopped": 0.8666666666666667,
+        "end": "edge",
+        "ready": true,
+        "active": [
+          false,
+          false
+        ],
+        "predictions_ms": [
+          null,
+          2.2657269955360104
+        ],
+        "contacts": [
+          [
+            0.0,
+            93.71622073677352,
+            22.712162921624802,
+            0.2
+          ],
+          [
+            -49.21478700733912,
+            42.031360312680114,
+            74.83436586361994,
+            0.48500000000000004
+          ]
+        ],
+        "holds": 4,
+        "repeated": 0,
+        "late_deg": 0.8118857552021359,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.5333333333333333,
+          "path_deg": 13.123452318175541,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 14,
+          "concurrent": 0.875,
+          "speed": 26.97003704726208,
+          "acceleration": 986.6734446195238,
+          "jerk": 46693.37830822579,
+          "jerk_per_speed": 1731.3056792024677
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.5666666666666667,
+          "path_deg": 6.883749688360306,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 11,
+          "concurrent": 0.8235294117647055,
+          "speed": 12.388451704763844,
+          "acceleration": 306.3497719321384,
+          "jerk": 10039.484494445916,
+          "jerk_per_speed": 810.3905745207322
+        },
+        "longest": 0,
+        "travel": 0.3492534970635268,
+        "triple": false,
+        "level": 0.7,
+        "sign": 0,
+        "angle": -2.5,
+        "marks": {
+          "first_ms": 76.09241150720908,
+          "second_ms": 364.09241150720914,
+          "interval_ms": 288.00000000000006,
+          "read_interval_ms": 300.0,
+          "drift_r": -2.475848334435476,
+          "rise_r": 3.3293316260309416
+        },
+        "forward": [
+          -183.84838513113493,
+          -200.7338298723913
+        ],
+        "threshold_from_target": 0.3333333333333333,
+        "group": 5,
+        "offer": 1,
+        "updates": 10,
+        "realized": -2.4996540600885013,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83418,
+        "flex": true,
+        "role": "learn",
+        "mode": "slow",
+        "gate": 0.2,
+        "write": 0.23333333333333334,
+        "motion": 0.3,
+        "stopped": 1.0666666666666667,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          null,
+          11.019026157820688,
+          20.443825026679963
+        ],
+        "contacts": [
+          [
+            0.0,
+            99.85306506727962,
+            13.513509615919595,
+            0.18166666666666667
+          ],
+          [
+            7.69656712064411,
+            70.33192773778728,
+            17.15625047621357,
+            0.4766666666666667
+          ],
+          [
+            22.015142171530524,
+            39.280826562419435,
+            49.38105231013567,
+            0.7066666666666667
+          ]
+        ],
+        "holds": 4,
+        "repeated": 0,
+        "late_deg": 1.4239622190694685,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.8333333333333335,
+          "path_deg": 22.44113609244895,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 25,
+          "concurrent": 0.96,
+          "speed": 28.65665707564259,
+          "acceleration": 957.8000033742522,
+          "jerk": 42953.43521466851,
+          "jerk_per_speed": 1498.89902026213
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.9333333333333332,
+          "path_deg": 12.373706540586623,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 15,
+          "concurrent": 0.9285714285714285,
+          "speed": 13.680641070110815,
+          "acceleration": 314.04012105146313,
+          "jerk": 10972.430910451694,
+          "jerk_per_speed": 802.0406978167155
+        },
+        "longest": 0,
+        "travel": 1.7736011094392736,
+        "triple": false,
+        "level": 0.79,
+        "sign": -1,
+        "angle": 0.0,
+        "marks": {
+          "first_ms": 58.63215416703721,
+          "second_ms": 330.63215416703736,
+          "interval_ms": 272.00000000000017,
+          "read_interval_ms": 266.66666666666663,
+          "drift_r": -0.0502521306253263,
+          "rise_r": 3.654313664671211
+        },
+        "forward": [
+          8.61440861023682,
+          109.35269270372021,
+          129.94891631306666
+        ],
+        "threshold_from_target": 0.3,
+        "group": 5,
+        "offer": 2,
+        "updates": 20,
+        "realized": 0.00034609987055053703,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      }
+    ],
+    "body": [
+      {
+        "seed": 83401,
+        "flex": false,
+        "role": "body",
+        "mode": "roll",
+        "gate": null,
+        "write": null,
+        "motion": null,
+        "stopped": null,
+        "end": "settled",
+        "ready": true,
+        "active": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          null,
+          null,
+          null
+        ],
+        "contacts": [
+          [
+            0.0,
+            96.55199845947628,
+            13.545697286408354,
+            0.20166666666666666
+          ],
+          [
+            0.0,
+            46.57257179041009,
+            19.974575713726534,
+            0.48333333333333334
+          ],
+          [
+            0.0,
+            22.613895208140562,
+            29.40807151468912,
+            0.6799999999999999
+          ],
+          [
+            0.0,
+            10.629359126101686,
+            38.88966767226381,
+            0.8166666666666667
+          ],
+          [
+            0.0,
+            4.7557536628042785,
+            46.72732471613908,
+            0.91
+          ],
+          [
+            0.0,
+            2.1428412903074996,
+            52.661213751765786,
+            0.9733333333333333
+          ]
+        ],
+        "holds": 0,
+        "repeated": 0,
+        "late_deg": 0,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.0,
+          "path_deg": 0.0,
+          "starts": 0,
+          "stops": 0,
+          "reversals": 0,
+          "concurrent": null,
+          "speed": null,
+          "acceleration": null,
+          "jerk": null,
+          "jerk_per_speed": null
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.0,
+          "path_deg": 0.0,
+          "starts": 0,
+          "stops": 0,
+          "reversals": 0,
+          "concurrent": null,
+          "speed": null,
+          "acceleration": null,
+          "jerk": null,
+          "jerk_per_speed": null
+        },
+        "longest": 0,
+        "travel": null,
+        "triple": false,
+        "level": 0.7,
+        "sign": 0,
+        "angle": -2.5,
+        "marks": null,
+        "forward": [
+          -31.722179739677987,
+          -58.404381993518356,
+          -77.07697102699346
+        ],
+        "threshold_from_target": -0.5,
+        "group": 0,
+        "offer": 0,
+        "updates": 0,
+        "realized": -0.6525347450189126,
+        "estimate": -2.1758886784196165,
+        "prep_path": 1.1915621453587797,
+        "prep_residual": 0.0,
+        "peak": 0.2284430313359764
+      },
+      {
+        "seed": 83402,
+        "flex": false,
+        "role": "body",
+        "mode": "roll",
+        "gate": 0.2,
+        "write": 0.23333333333333334,
+        "motion": 0.3,
+        "stopped": null,
+        "end": null,
+        "ready": false,
+        "active": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          null,
+          -6.0093070493133505,
+          3.0522085886453
+        ],
+        "contacts": [
+          [
+            0.0,
+            109.28475628401522,
+            16.45312526396351,
+            0.19
+          ],
+          [
+            85.35990540841357,
+            92.05514147754685,
+            30.685271569295796,
+            0.495
+          ],
+          [
+            231.60032232263433,
+            95.26471607339536,
+            12.870998503243452,
+            0.7566666666666666
+          ],
+          [
+            103.70585907343522,
+            87.81526030344902,
+            21.55087451273605,
+            1.0433333333333334
+          ],
+          [
+            85.20350711411893,
+            69.38966125179499,
+            27.33236989373526,
+            1.3099999999999998
+          ],
+          [
+            36.24021066386039,
+            49.749658360663545,
+            39.41990462094354,
+            1.55
+          ],
+          [
+            95.21155775389597,
+            44.78854733028524,
+            52.088485003629735,
+            1.7516666666666665
+          ],
+          [
+            88.64493268897739,
+            34.76096546318465,
+            68.12401205214111,
+            1.945
+          ]
+        ],
+        "holds": 3,
+        "repeated": 0,
+        "late_deg": 0,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.7666666666666668,
+          "path_deg": 49.56675385920174,
+          "starts": 1,
+          "stops": 0,
+          "reversals": 52,
+          "concurrent": 0.9433962264150945,
+          "speed": 28.91331128793539,
+          "acceleration": 923.1784293099317,
+          "jerk": 40093.45601428098,
+          "jerk_per_speed": 1386.6781156612356
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.666666666666667,
+          "path_deg": 21.970646033733416,
+          "starts": 2,
+          "stops": 1,
+          "reversals": 33,
+          "concurrent": 0.8800000000000002,
+          "speed": 14.52152985487453,
+          "acceleration": 335.12931796191475,
+          "jerk": 10770.7393416562,
+          "jerk_per_speed": 741.7083082359068
+        },
+        "longest": 4,
+        "travel": null,
+        "triple": true,
+        "level": 0.79,
+        "sign": -1,
+        "angle": 0.0,
+        "marks": {
+          "first_ms": 32.93078769252128,
+          "second_ms": 352.93078769252156,
+          "interval_ms": 320.0000000000003,
+          "read_interval_ms": 300.0,
+          "drift_r": -0.5453000372955396,
+          "rise_r": 4.751517276818931
+        },
+        "forward": [
+          -33.47067548561199,
+          61.58013614391911,
+          -28.544456173127113
+        ],
+        "threshold_from_target": 0.3,
+        "group": 0,
+        "offer": 1,
+        "updates": 49,
+        "realized": 0.00034609987055053703,
+        "estimate": 0.01974215812808211,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83403,
+        "flex": false,
+        "role": "body",
+        "mode": "roll",
+        "gate": 0.16666666666666666,
+        "write": 0.2,
+        "motion": 0.3,
+        "stopped": null,
+        "end": null,
+        "ready": false,
+        "active": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "predictions_ms": [
+          -6.604246786489798,
+          1.9939788943894587,
+          2.3518238317982165
+        ],
+        "contacts": [
+          [
+            0.0,
+            120.66814128760997,
+            2.726323022064911,
+            0.19
+          ],
+          [
+            232.34340482260714,
+            142.3569235087459,
+            13.531328161092295,
+            0.5016666666666667
+          ],
+          [
+            227.43246637549097,
+            164.42399147068215,
+            18.59201338072447,
+            0.8433333333333334
+          ],
+          [
+            95.96794802665258,
+            139.6720177842524,
+            21.533632413477882,
+            1.21
+          ],
+          [
+            131.94479041765862,
+            131.64535107368766,
+            22.543043588067246,
+            1.5483333333333333
+          ],
+          [
+            239.22047535927192,
+            144.11443929573906,
+            13.325413789663173,
+            1.88
+          ]
+        ],
+        "holds": 3,
+        "repeated": 0,
+        "late_deg": 0.006567271191737751,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.6999999999999997,
+          "path_deg": 36.04566133752552,
+          "starts": 3,
+          "stops": 2,
+          "reversals": 30,
+          "concurrent": 0.8823529411764707,
+          "speed": 22.531160207381046,
+          "acceleration": 522.5585329737413,
+          "jerk": 19410.545818722734,
+          "jerk_per_speed": 861.497838551784
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.6333333333333333,
+          "path_deg": 23.39550457957609,
+          "starts": 2,
+          "stops": 1,
+          "reversals": 26,
+          "concurrent": 0.7551020408163261,
+          "speed": 15.439964350848047,
+          "acceleration": 306.4073782857399,
+          "jerk": 8315.370253785295,
+          "jerk_per_speed": 538.5614930729143
+        },
+        "longest": 5,
+        "travel": null,
+        "triple": true,
+        "level": 0.83,
+        "sign": 1,
+        "angle": 2.5,
+        "marks": {
+          "first_ms": 58.562023539321714,
+          "second_ms": 362.562023539322,
+          "interval_ms": 304.0000000000003,
+          "read_interval_ms": 300.0,
+          "drift_r": 0.7591022181993456,
+          "rise_r": 5.309883361124424
+        },
+        "forward": [
+          40.17246007723829,
+          14.093030322539068,
+          6.653819083073471
+        ],
+        "threshold_from_target": -0.5,
+        "group": 0,
+        "offer": 2,
+        "updates": 52,
+        "realized": 0.1914478153631773,
+        "estimate": 2.6391978670529643,
+        "prep_path": 2.1629248145019746,
+        "prep_residual": 0.0,
+        "peak": 0.41778326517898495
+      },
+      {
+        "seed": 83404,
+        "flex": false,
+        "role": "body",
+        "mode": "slow",
+        "gate": 0.2,
+        "write": 0.23333333333333334,
+        "motion": 0.3333333333333333,
+        "stopped": null,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "predictions_ms": [
+          null,
+          13.367811624861115,
+          24.546881794080377
+        ],
+        "contacts": [
+          [
+            0.0,
+            129.4062784098317,
+            5.1545965283218536,
+            0.19666666666666668
+          ],
+          [
+            96.63521853292293,
+            118.20113771976119,
+            13.980958348193921,
+            0.5266666666666667
+          ],
+          [
+            240.3854817805393,
+            133.84324619163377,
+            55.609319374950616,
+            0.8283333333333334
+          ],
+          [
+            126.59584287824235,
+            128.2616384470667,
+            71.89750164858016,
+            1.1616666666666666
+          ],
+          [
+            138.5983513786529,
+            129.69945486605314,
+            72.05338502679727,
+            1.49
+          ]
+        ],
+        "holds": 8,
+        "repeated": 0,
+        "late_deg": 0.31027020649992243,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.7000000000000002,
+          "path_deg": 43.514887837941174,
+          "starts": 2,
+          "stops": 1,
+          "reversals": 32,
+          "concurrent": 0.9215686274509801,
+          "speed": 26.27136771270486,
+          "acceleration": 668.3244877628747,
+          "jerk": 26716.54541557651,
+          "jerk_per_speed": 1016.9453569277387
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.6666666666666667,
+          "path_deg": 25.718584635445392,
+          "starts": 1,
+          "stops": 0,
+          "reversals": 28,
+          "concurrent": 0.8999999999999999,
+          "speed": 16.8647228682382,
+          "acceleration": 343.7047898796904,
+          "jerk": 9093.08298845603,
+          "jerk_per_speed": 539.1777297201418
+        },
+        "longest": 4,
+        "travel": null,
+        "triple": true,
+        "level": 0.83,
+        "sign": -1,
+        "angle": -2.5,
+        "marks": {
+          "first_ms": 60.07850388709285,
+          "second_ms": 396.07850388709306,
+          "interval_ms": 336.0000000000002,
+          "read_interval_ms": 333.33333333333337,
+          "drift_r": 0.6625128422039598,
+          "rise_r": 5.314505434382292
+        },
+        "forward": [
+          40.72546512950924,
+          114.7998142860135,
+          46.1377526348805
+        ],
+        "threshold_from_target": -0.5,
+        "group": 1,
+        "offer": 0,
+        "updates": 49,
+        "realized": -0.19075495988064314,
+        "estimate": -2.7043839148332207,
+        "prep_path": 2.2100018872942697,
+        "prep_residual": 0.0,
+        "peak": 0.2973523646123399
+      },
+      {
+        "seed": 83405,
+        "flex": false,
+        "role": "body",
+        "mode": "slow",
+        "gate": 0.16666666666666666,
+        "write": 0.16666666666666666,
+        "motion": 0.3,
+        "stopped": 1.4333333333333333,
+        "end": "settled",
+        "ready": true,
+        "active": [
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          17.940081260980318,
+          12.669105451230012,
+          19.9048081870864
+        ],
+        "contacts": [
+          [
+            7.242547619359869,
+            111.69017360182548,
+            2.776981370546445,
+            0.215
+          ],
+          [
+            175.69023067787754,
+            90.26153292397272,
+            13.615820013399803,
+            0.5183333333333333
+          ],
+          [
+            75.64932894552929,
+            53.66274177367369,
+            33.43008887629074,
+            0.7866666666666667
+          ],
+          [
+            -128.63620401716378,
+            11.230178510333568,
+            46.103278879745424,
+            0.9933333333333333
+          ],
+          [
+            82.45701106650601,
+            8.363509405784578,
+            50.923434389235844,
+            1.0816666666666668
+          ],
+          [
+            -10.636600811458562,
+            3.6611509976833405,
+            51.0085350763815,
+            1.1666666666666667
+          ],
+          [
+            55.78070828038196,
+            3.116970019522637,
+            50.39421757037058,
+            1.2183333333333333
+          ]
+        ],
+        "holds": 6,
+        "repeated": 1,
+        "late_deg": 1.077102846549093,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.0666666666666669,
+          "path_deg": 29.069803683838273,
+          "starts": 3,
+          "stops": 3,
+          "reversals": 28,
+          "concurrent": 0.9687499999999999,
+          "speed": 28.55853679715482,
+          "acceleration": 903.1840811848879,
+          "jerk": 39083.29677105612,
+          "jerk_per_speed": 1368.5328855836144
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.3,
+          "path_deg": 15.100951052961424,
+          "starts": 2,
+          "stops": 2,
+          "reversals": 23,
+          "concurrent": 0.6666666666666667,
+          "speed": 13.072364379880252,
+          "acceleration": 315.1901726894725,
+          "jerk": 10480.288970113115,
+          "jerk_per_speed": 801.7133446986365
+        },
+        "longest": 2,
+        "travel": 0.9167914663308786,
+        "triple": false,
+        "level": 0.7,
+        "sign": 1,
+        "angle": 0.0,
+        "marks": {
+          "first_ms": 118.59546919928785,
+          "second_ms": 422.595469199288,
+          "interval_ms": 304.00000000000017,
+          "read_interval_ms": 300.0,
+          "drift_r": 0.6870083707054154,
+          "rise_r": 4.28467468809328
+        },
+        "forward": [
+          37.31615961314935,
+          61.68623953442847,
+          54.48319738541842
+        ],
+        "threshold_from_target": 0.3,
+        "group": 1,
+        "offer": 1,
+        "updates": 27,
+        "realized": 0.2312359969123972,
+        "estimate": -0.32803160687587596,
+        "prep_path": 0.16779787339227414,
+        "prep_residual": 0.0,
+        "peak": 0.039358258447416306
+      },
+      {
+        "seed": 83406,
+        "flex": false,
+        "role": "body",
+        "mode": "slow",
+        "gate": 0.2,
+        "write": 0.23333333333333334,
+        "motion": 0.3333333333333333,
+        "stopped": 1.0333333333333334,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false,
+          true
+        ],
+        "predictions_ms": [
+          15.513800872227367,
+          17.92078504742667
+        ],
+        "contacts": [
+          [
+            0.0,
+            125.00149298503199,
+            23.5089267885938,
+            0.2033333333333333
+          ],
+          [
+            161.04049499559756,
+            116.96831886696799,
+            57.862449891829606,
+            0.5233333333333333
+          ]
+        ],
+        "holds": 4,
+        "repeated": 0,
+        "late_deg": 1.194647219036137,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.7666666666666667,
+          "path_deg": 19.16476270729369,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 18,
+          "concurrent": 1.0,
+          "speed": 26.372918874374832,
+          "acceleration": 623.4738791040966,
+          "jerk": 22953.63247117601,
+          "jerk_per_speed": 870.3485791813071
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.8666666666666667,
+          "path_deg": 13.328619789329913,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 17,
+          "concurrent": 0.8461538461538465,
+          "speed": 16.466981185685142,
+          "acceleration": 294.95597010503366,
+          "jerk": 7158.444975000463,
+          "jerk_per_speed": 434.7150758405765
+        },
+        "longest": 1,
+        "travel": 2.308741314030096,
+        "triple": false,
+        "level": 0.79,
+        "sign": 0,
+        "angle": 2.5,
+        "marks": {
+          "first_ms": 67.28555528402774,
+          "second_ms": 371.2855552840279,
+          "interval_ms": 304.00000000000017,
+          "read_interval_ms": 300.0,
+          "drift_r": 1.231108705893383,
+          "rise_r": 5.041455557599963
+        },
+        "forward": [
+          91.0288718935341,
+          127.3467626626269
+        ],
+        "threshold_from_target": -0.5,
+        "group": 1,
+        "offer": 2,
+        "updates": 21,
+        "realized": 0.6532275592030043,
+        "estimate": 2.15229631083822,
+        "prep_path": 1.19156214535878,
+        "prep_residual": 0.0,
+        "peak": 0.2284430313359764
+      },
+      {
+        "seed": 83407,
+        "flex": false,
+        "role": "body",
+        "mode": "roll",
+        "gate": 0.16666666666666666,
+        "write": 0.16666666666666666,
+        "motion": 0.3333333333333333,
+        "stopped": null,
+        "end": null,
+        "ready": false,
+        "active": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "predictions_ms": [
+          -2.517413794094675,
+          -4.7595172724204104,
+          -10.82547467399575
+        ],
+        "contacts": [
+          [
+            8.681794802146333,
+            142.75219971852204,
+            18.729008704140366,
+            0.215
+          ],
+          [
+            98.40958355218713,
+            112.79608723923684,
+            32.3806367676699,
+            0.5566666666666666
+          ],
+          [
+            135.5865168861914,
+            103.93521064800258,
+            35.82809062171803,
+            0.8633333333333333
+          ],
+          [
+            202.82574795459874,
+            107.95035909175628,
+            36.846505061740665,
+            1.1516666666666666
+          ],
+          [
+            176.49854506450333,
+            103.60864759916318,
+            49.15601879606103,
+            1.445
+          ],
+          [
+            231.19057698894358,
+            125.95425197225445,
+            43.80780636807301,
+            1.7416666666666667
+          ]
+        ],
+        "holds": 3,
+        "repeated": 0,
+        "late_deg": 0.007894200908691834,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.7333333333333334,
+          "path_deg": 49.11320599440325,
+          "starts": 2,
+          "stops": 1,
+          "reversals": 36,
+          "concurrent": 0.9807692307692308,
+          "speed": 29.27917885022143,
+          "acceleration": 737.8902582415157,
+          "jerk": 28202.86922092614,
+          "jerk_per_speed": 963.239760418105
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.7000000000000002,
+          "path_deg": 27.918004379891165,
+          "starts": 1,
+          "stops": 0,
+          "reversals": 33,
+          "concurrent": 0.8627450980392153,
+          "speed": 17.375589803519112,
+          "acceleration": 370.42104586711605,
+          "jerk": 10258.693962752814,
+          "jerk_per_speed": 590.4083877875098
+        },
+        "longest": 5,
+        "travel": null,
+        "triple": true,
+        "level": 0.79,
+        "sign": 1,
+        "angle": -2.5,
+        "marks": {
+          "first_ms": 97.10497847857921,
+          "second_ms": 433.10497847857954,
+          "interval_ms": 336.00000000000034,
+          "read_interval_ms": 333.33333333333337,
+          "drift_r": -0.08724754559890513,
+          "rise_r": 6.30802161259492
+        },
+        "forward": [
+          -3.6594416346350833,
+          10.261779351168292,
+          66.95140212045905
+        ],
+        "threshold_from_target": -0.5,
+        "group": 2,
+        "offer": 0,
+        "updates": 51,
+        "realized": 0.04013493788640085,
+        "estimate": -2.804967944992522,
+        "prep_path": 2.3929486752078346,
+        "prep_residual": 0.0,
+        "peak": 0.3965992686109879
+      },
+      {
+        "seed": 83408,
+        "flex": false,
+        "role": "body",
+        "mode": "roll",
+        "gate": 0.13333333333333333,
+        "write": 0.13333333333333333,
+        "motion": 0.3333333333333333,
+        "stopped": null,
+        "end": null,
+        "ready": false,
+        "active": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "predictions_ms": [
+          -0.016029470814388214,
+          2.8689555869035877,
+          2.332451253740264
+        ],
+        "contacts": [
+          [
+            7.03858352245803,
+            131.48989176219527,
+            17.861468248412145,
+            0.19666666666666668
+          ],
+          [
+            157.10679801595683,
+            132.5115544415864,
+            26.499953076297427,
+            0.525
+          ],
+          [
+            199.36803079714588,
+            142.42587504345863,
+            28.78603544761236,
+            0.8516666666666667
+          ],
+          [
+            159.06012762467273,
+            142.25020105790384,
+            31.16258571539242,
+            1.1933333333333331
+          ],
+          [
+            197.3911462952724,
+            154.6116452827156,
+            36.99399117381201,
+            1.535
+          ],
+          [
+            142.41565865002855,
+            127.0392543815858,
+            40.78900683145041,
+            1.8916666666666666
+          ]
+        ],
+        "holds": 3,
+        "repeated": 0,
+        "late_deg": 0.00606798873425783,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.7333333333333338,
+          "path_deg": 39.36428726539939,
+          "starts": 4,
+          "stops": 3,
+          "reversals": 34,
+          "concurrent": 0.8653846153846151,
+          "speed": 24.00773270452481,
+          "acceleration": 542.0831657364805,
+          "jerk": 19967.46564146454,
+          "jerk_per_speed": 831.7097614845242
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.6333333333333329,
+          "path_deg": 25.393978215287824,
+          "starts": 3,
+          "stops": 2,
+          "reversals": 24,
+          "concurrent": 0.8163265306122449,
+          "speed": 16.459615869108994,
+          "acceleration": 302.97184831295345,
+          "jerk": 6971.951675508756,
+          "jerk_per_speed": 423.57924577046447
+        },
+        "longest": 5,
+        "travel": null,
+        "triple": true,
+        "level": 0.83,
+        "sign": 0,
+        "angle": 0.0,
+        "marks": {
+          "first_ms": 115.5221705548708,
+          "second_ms": 419.52217055487097,
+          "interval_ms": 304.00000000000017,
+          "read_interval_ms": 300.0,
+          "drift_r": 0.02221771072258036,
+          "rise_r": 5.567376816185511
+        },
+        "forward": [
+          -1.3759884531121882,
+          43.43381159935245,
+          27.78950203811836
+        ],
+        "threshold_from_target": 0.3333333333333333,
+        "group": 2,
+        "offer": 1,
+        "updates": 50,
+        "realized": 0.46212589047101593,
+        "estimate": -0.4098364440244786,
+        "prep_path": 0.3355957467845458,
+        "prep_residual": 0.0,
+        "peak": 0.07871651689483528
+      },
+      {
+        "seed": 83409,
+        "flex": false,
+        "role": "body",
+        "mode": "roll",
+        "gate": 0.16666666666666666,
+        "write": 0.2,
+        "motion": 0.3,
+        "stopped": 1.0333333333333334,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false,
+          true,
+          true
+        ],
+        "predictions_ms": [
+          -2.1818167390937617,
+          -6.353345483643191,
+          5.064876641986404
+        ],
+        "contacts": [
+          [
+            0.0,
+            88.65318533934311,
+            17.641909263778228,
+            0.19333333333333333
+          ],
+          [
+            90.7360902648958,
+            60.55100032651525,
+            27.11807691502717,
+            0.4666666666666667
+          ],
+          [
+            190.83995896851945,
+            50.14945935291778,
+            58.94367154936335,
+            0.6766666666666666
+          ]
+        ],
+        "holds": 5,
+        "repeated": 1,
+        "late_deg": 2.129422671137913,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.8,
+          "path_deg": 21.49951727273433,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 20,
+          "concurrent": 0.9583333333333334,
+          "speed": 27.98215832389455,
+          "acceleration": 988.6113154667248,
+          "jerk": 44373.68252535317,
+          "jerk_per_speed": 1585.7848423172404
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.9999999999999999,
+          "path_deg": 9.342128225373498,
+          "starts": 2,
+          "stops": 2,
+          "reversals": 15,
+          "concurrent": 0.6333333333333333,
+          "speed": 9.966501286357685,
+          "acceleration": 257.73899492502056,
+          "jerk": 9636.500864437989,
+          "jerk_per_speed": 966.8890403524648
+        },
+        "longest": 2,
+        "travel": 1.7412173866039633,
+        "triple": false,
+        "level": 0.7,
+        "sign": -1,
+        "angle": 2.5,
+        "marks": {
+          "first_ms": 58.19157727581048,
+          "second_ms": 330.19157727581063,
+          "interval_ms": 272.00000000000017,
+          "read_interval_ms": 266.6666666666667,
+          "drift_r": 0.5596148128086212,
+          "rise_r": 3.6473769774690554
+        },
+        "forward": [
+          46.481221401681005,
+          116.00681943455423,
+          88.25776154436734
+        ],
+        "threshold_from_target": -0.5,
+        "group": 2,
+        "offer": 2,
+        "updates": 21,
+        "realized": 0.6532275592030043,
+        "estimate": 2.1462057178241336,
+        "prep_path": 1.9547515785519898,
+        "prep_residual": 0.0,
+        "peak": 0.30406837578422313
+      },
+      {
+        "seed": 83410,
+        "flex": true,
+        "role": "body",
+        "mode": "slow",
+        "gate": null,
+        "write": null,
+        "motion": null,
+        "stopped": null,
+        "end": "settled",
+        "ready": true,
+        "active": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          null,
+          null,
+          null
+        ],
+        "contacts": [
+          [
+            -0.03628504295276338,
+            98.03308391523852,
+            15.89264080352065,
+            0.18000000000000002
+          ],
+          [
+            -0.007045246906694675,
+            60.04190032513042,
+            21.590816580070776,
+            0.4633333333333333
+          ],
+          [
+            0.0027910082197923312,
+            36.43057221188304,
+            26.465064629873574,
+            0.685
+          ],
+          [
+            -0.001005937563775433,
+            22.216403476442068,
+            31.33727244179725,
+            0.8583333333333333
+          ],
+          [
+            0.0006938789699233753,
+            13.222887589146366,
+            36.22646634247856,
+            0.9933333333333333
+          ],
+          [
+            -0.00029095113382635897,
+            7.990303703938023,
+            40.858429953880645,
+            1.0983333333333334
+          ],
+          [
+            -0.00020936013160009648,
+            4.727958081794791,
+            45.01583898413844,
+            1.18
+          ],
+          [
+            9.103034699777306e-05,
+            2.8043432705655085,
+            48.59027051187637,
+            1.2433333333333332
+          ],
+          [
+            0.000166952091930131,
+            1.5346865216962005,
+            51.52879044942514,
+            1.2916666666666667
+          ]
+        ],
+        "holds": 0,
+        "repeated": 0,
+        "late_deg": 0,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.0,
+          "path_deg": 0.0,
+          "starts": 0,
+          "stops": 0,
+          "reversals": 0,
+          "concurrent": null,
+          "speed": null,
+          "acceleration": null,
+          "jerk": null,
+          "jerk_per_speed": null
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.0,
+          "path_deg": 0.0,
+          "starts": 0,
+          "stops": 0,
+          "reversals": 0,
+          "concurrent": null,
+          "speed": null,
+          "acceleration": null,
+          "jerk": null,
+          "jerk_per_speed": null
+        },
+        "longest": 0,
+        "travel": null,
+        "triple": false,
+        "level": 0.79,
+        "sign": 0,
+        "angle": 2.5,
+        "marks": null,
+        "forward": [
+          -2.1145226966771817,
+          16.15169044722553,
+          30.412367482416936
+        ],
+        "threshold_from_target": -0.5,
+        "group": 3,
+        "offer": 0,
+        "updates": 0,
+        "realized": 0.42233769393708526,
+        "estimate": 2.316955754643619,
+        "prep_path": 1.3241000236465243,
+        "prep_residual": 0.0,
+        "peak": 0.22991675763001695
+      },
+      {
+        "seed": 83411,
+        "flex": true,
+        "role": "body",
+        "mode": "slow",
+        "gate": 0.2,
+        "write": 0.23333333333333334,
+        "motion": 0.3,
+        "stopped": 1.2666666666666666,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false,
+          false,
+          true,
+          false
+        ],
+        "predictions_ms": [
+          null,
+          9.24409677708804,
+          16.434169458656612
+        ],
+        "contacts": [
+          [
+            0.04697953718020219,
+            112.3816924777449,
+            5.544329368964248,
+            0.18333333333333332
+          ],
+          [
+            36.54305395975103,
+            93.1770831496752,
+            9.886028737267925,
+            0.495
+          ],
+          [
+            61.92782862212283,
+            68.93820255917707,
+            44.548805544211696,
+            0.7633333333333333
+          ],
+          [
+            -220.93478084323453,
+            11.568233796036436,
+            69.02282982223223,
+            0.9916666666666667
+          ]
+        ],
+        "holds": 4,
+        "repeated": 0,
+        "late_deg": 1.6590991650325941,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.0333333333333334,
+          "path_deg": 28.87717511763435,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 29,
+          "concurrent": 1.0,
+          "speed": 28.86050395082223,
+          "acceleration": 886.5905534610604,
+          "jerk": 37747.88165134477,
+          "jerk_per_speed": 1307.9425680045804
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.1666666666666665,
+          "path_deg": 16.244068084487434,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 24,
+          "concurrent": 0.8857142857142856,
+          "speed": 14.60275806641244,
+          "acceleration": 337.1188722678517,
+          "jerk": 10586.432875065148,
+          "jerk_per_speed": 724.961190681836
+        },
+        "longest": 1,
+        "travel": 2.0462378870743922,
+        "triple": false,
+        "level": 0.83,
+        "sign": -1,
+        "angle": -2.5,
+        "marks": {
+          "first_ms": 30.79255527303812,
+          "second_ms": 382.79255527303843,
+          "interval_ms": 352.00000000000034,
+          "read_interval_ms": 333.33333333333326,
+          "drift_r": 0.5130757851952019,
+          "rise_r": 4.458474430990547
+        },
+        "forward": [
+          30.47109206012957,
+          130.29173224254168,
+          107.62640952873875
+        ],
+        "threshold_from_target": -0.5,
+        "group": 3,
+        "offer": 1,
+        "updates": 26,
+        "realized": -0.19075495988064314,
+        "estimate": -2.5843836954075394,
+        "prep_path": 2.2100018872942697,
+        "prep_residual": 0.0,
+        "peak": 0.2973523646123399
+      },
+      {
+        "seed": 83412,
+        "flex": true,
+        "role": "body",
+        "mode": "slow",
+        "gate": 0.2,
+        "write": 0.23333333333333334,
+        "motion": 0.3,
+        "stopped": 1.0333333333333334,
+        "end": "settled",
+        "ready": true,
+        "active": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          null,
+          8.77616151571553,
+          -168.0108544644313
+        ],
+        "contacts": [
+          [
+            0.0,
+            79.73314640445902,
+            3.6333777589944463,
+            0.18333333333333332
+          ],
+          [
+            21.216733795740726,
+            47.46660477866931,
+            4.431593786408357,
+            0.4483333333333333
+          ],
+          [
+            -61.563919538803205,
+            9.411903741745384,
+            8.817099810064992,
+            0.6266666666666667
+          ],
+          [
+            17.26724371021285,
+            7.341195561026546,
+            18.243394970070707,
+            0.7233333333333333
+          ],
+          [
+            185.97319220248323,
+            8.39512645004513,
+            25.505782090079517,
+            0.7766666666666667
+          ]
+        ],
+        "holds": 5,
+        "repeated": 0,
+        "late_deg": 0.3593061112676159,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.7333333333333334,
+          "path_deg": 17.750719962090447,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 18,
+          "concurrent": 0.7727272727272728,
+          "speed": 26.349203739240078,
+          "acceleration": 965.9801546593031,
+          "jerk": 44072.06573542438,
+          "jerk_per_speed": 1672.6147086483243
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.8000000000000002,
+          "path_deg": 9.394388274275421,
+          "starts": 2,
+          "stops": 2,
+          "reversals": 9,
+          "concurrent": 0.6249999999999999,
+          "speed": 12.344534774846402,
+          "acceleration": 296.6626493998946,
+          "jerk": 10765.422707319496,
+          "jerk_per_speed": 872.0800664967503
+        },
+        "longest": 0,
+        "travel": 0.49620270313638937,
+        "triple": false,
+        "level": 0.7,
+        "sign": 1,
+        "angle": 0.0,
+        "marks": {
+          "first_ms": 60.981638521898915,
+          "second_ms": 300.98163852189913,
+          "interval_ms": 240.00000000000023,
+          "read_interval_ms": 233.33333333333334,
+          "drift_r": -0.30552033488451386,
+          "rise_r": 2.870153888126315
+        },
+        "forward": [
+          -14.140628975927948,
+          55.4286281262605,
+          64.69493675151969
+        ],
+        "threshold_from_target": 0.3,
+        "group": 3,
+        "offer": 2,
+        "updates": 13,
+        "realized": 0.00034609987055053703,
+        "estimate": 0.027255896687934822,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83413,
+        "flex": true,
+        "role": "body",
+        "mode": "roll",
+        "gate": 0.16666666666666666,
+        "write": 0.2,
+        "motion": 0.3,
+        "stopped": 1.2,
+        "end": "settled",
+        "ready": true,
+        "active": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          -2.735727280286815,
+          -9.590305254333408,
+          -6.164716148001181
+        ],
+        "contacts": [
+          [
+            -0.07396454313115078,
+            96.82009667720699,
+            2.2349642780583454,
+            0.19866666666666666
+          ],
+          [
+            33.08929530094498,
+            56.69369084523583,
+            14.651253454741722,
+            0.48666666666666664
+          ],
+          [
+            69.89867358489533,
+            31.454723701045165,
+            17.908617061759553,
+            0.6933333333333334
+          ],
+          [
+            -16.00903497165777,
+            7.441662320802754,
+            28.07026265894446,
+            0.835
+          ],
+          [
+            -69.49683252830577,
+            3.8588099222955643,
+            31.911322356900182,
+            0.9333333333333333
+          ],
+          [
+            107.72071486677802,
+            5.916132531132718,
+            35.59566842087127,
+            0.9866666666666667
+          ]
+        ],
+        "holds": 5,
+        "repeated": 0,
+        "late_deg": 1.7261265834300419,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.9000000000000001,
+          "path_deg": 23.50416154570268,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 28,
+          "concurrent": 0.9629629629629628,
+          "speed": 27.504757556328723,
+          "acceleration": 1017.1770247220763,
+          "jerk": 47931.17164865688,
+          "jerk_per_speed": 1742.6502142582285
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.0666666666666669,
+          "path_deg": 11.907901794041466,
+          "starts": 3,
+          "stops": 3,
+          "reversals": 21,
+          "concurrent": 0.8437499999999996,
+          "speed": 11.562619097971412,
+          "acceleration": 284.61508789862273,
+          "jerk": 10313.052916511595,
+          "jerk_per_speed": 891.9305244882584
+        },
+        "longest": 0,
+        "travel": 1.3046999925460543,
+        "triple": false,
+        "level": 0.7,
+        "sign": -1,
+        "angle": 2.5,
+        "marks": {
+          "first_ms": 82.13949197717093,
+          "second_ms": 370.13949197717125,
+          "interval_ms": 288.00000000000034,
+          "read_interval_ms": 300.0,
+          "drift_r": -0.45200890286404216,
+          "rise_r": 3.9618693976303296
+        },
+        "forward": [
+          -23.86246523291736,
+          40.756841284253866,
+          30.932897117197268
+        ],
+        "threshold_from_target": -0.5,
+        "group": 4,
+        "offer": 0,
+        "updates": 19,
+        "realized": 0.1914478153631773,
+        "estimate": 2.7350899076859925,
+        "prep_path": 2.2100018872942737,
+        "prep_residual": 0.0,
+        "peak": 0.29735236461234166
+      },
+      {
+        "seed": 83414,
+        "flex": true,
+        "role": "body",
+        "mode": "roll",
+        "gate": 0.16666666666666666,
+        "write": 0.2,
+        "motion": 0.3,
+        "stopped": null,
+        "end": null,
+        "ready": false,
+        "active": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "predictions_ms": [
+          -0.06714648652803024,
+          -4.909298024996511,
+          -6.799522582129236
+        ],
+        "contacts": [
+          [
+            -0.02748914141200279,
+            131.593266365699,
+            19.708164413180512,
+            0.20833333333333334
+          ],
+          [
+            268.0813645096495,
+            156.61278789820165,
+            30.59864207598842,
+            0.5383333333333333
+          ],
+          [
+            261.5425962834493,
+            181.07253911047727,
+            17.26041241955959,
+            0.9016666666666667
+          ],
+          [
+            216.02972046883275,
+            172.71745615342297,
+            18.699717663226046,
+            1.2833333333333332
+          ],
+          [
+            169.75955701867775,
+            154.52787118556702,
+            27.606831217186794,
+            1.6583333333333332
+          ]
+        ],
+        "holds": 4,
+        "repeated": 0,
+        "late_deg": 0.008444896658888802,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.7333333333333332,
+          "path_deg": 37.14964699344264,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 29,
+          "concurrent": 0.8653846153846153,
+          "speed": 23.258145062813654,
+          "acceleration": 596.9071006263642,
+          "jerk": 23298.949148328677,
+          "jerk_per_speed": 1001.7543998201414
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.666666666666667,
+          "path_deg": 23.219027161694825,
+          "starts": 2,
+          "stops": 1,
+          "reversals": 24,
+          "concurrent": 0.8,
+          "speed": 15.27395947198401,
+          "acceleration": 308.39455186782766,
+          "jerk": 9117.255096941082,
+          "jerk_per_speed": 596.91497241853
+        },
+        "longest": 4,
+        "travel": null,
+        "triple": true,
+        "level": 0.79,
+        "sign": 1,
+        "angle": -2.5,
+        "marks": {
+          "first_ms": 72.28249401929584,
+          "second_ms": 392.28249401929617,
+          "interval_ms": 320.00000000000034,
+          "read_interval_ms": 333.33333333333337,
+          "drift_r": 0.5023336944069658,
+          "rise_r": 5.519477510092942
+        },
+        "forward": [
+          25.636511678234026,
+          -44.683742489191786,
+          -25.80070554822556
+        ],
+        "threshold_from_target": -0.5,
+        "group": 4,
+        "offer": 1,
+        "updates": 50,
+        "realized": -0.4216448534692273,
+        "estimate": -2.3085346821645034,
+        "prep_path": 2.132075195146328,
+        "prep_residual": 0.0,
+        "peak": 0.3848025405705936
+      },
+      {
+        "seed": 83415,
+        "flex": true,
+        "role": "body",
+        "mode": "roll",
+        "gate": 0.16666666666666666,
+        "write": 0.16666666666666666,
+        "motion": 0.36666666666666664,
+        "stopped": null,
+        "end": null,
+        "ready": false,
+        "active": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "predictions_ms": [
+          0.2462576542124617,
+          -2.296196011934093,
+          -6.950210203658935
+        ],
+        "contacts": [
+          [
+            3.249646724251304,
+            155.792711460481,
+            8.837198171821958,
+            0.215
+          ],
+          [
+            132.45235261615622,
+            148.6964648854719,
+            25.26890975065742,
+            0.575
+          ],
+          [
+            231.93976560684118,
+            170.29671001908727,
+            24.648113695505657,
+            0.9233333333333333
+          ],
+          [
+            248.9074163191569,
+            196.43468153752,
+            25.965536537212408,
+            1.2966666666666666
+          ],
+          [
+            135.6239554578643,
+            173.91782192129253,
+            29.88137365219659,
+            1.695
+          ]
+        ],
+        "holds": 3,
+        "repeated": 0,
+        "late_deg": 0.0034126495841403756,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.7000000000000002,
+          "path_deg": 33.66308054180697,
+          "starts": 2,
+          "stops": 1,
+          "reversals": 30,
+          "concurrent": 0.8627450980392158,
+          "speed": 21.138939416751647,
+          "acceleration": 512.636715401403,
+          "jerk": 20138.659367713564,
+          "jerk_per_speed": 952.6806889731939
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.6666666666666667,
+          "path_deg": 20.817084632625853,
+          "starts": 1,
+          "stops": 0,
+          "reversals": 21,
+          "concurrent": 0.7199999999999995,
+          "speed": 13.645441758797134,
+          "acceleration": 255.18130277374237,
+          "jerk": 6201.901272990796,
+          "jerk_per_speed": 454.5035171904543
+        },
+        "longest": 4,
+        "travel": null,
+        "triple": true,
+        "level": 0.83,
+        "sign": 0,
+        "angle": 0.0,
+        "marks": {
+          "first_ms": 103.03813541098869,
+          "second_ms": 439.0381354109889,
+          "interval_ms": 336.0000000000002,
+          "read_interval_ms": 333.33333333333337,
+          "drift_r": -0.24712614783180006,
+          "rise_r": 6.157616870537134
+        },
+        "forward": [
+          -12.149806071558007,
+          5.864441977390349,
+          -22.419986167745314
+        ],
+        "threshold_from_target": 0.36666666666666664,
+        "group": 4,
+        "offer": 2,
+        "updates": 49,
+        "realized": 0.00034609987055053703,
+        "estimate": 0.0353830833949722,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83416,
+        "flex": true,
+        "role": "body",
+        "mode": "slow",
+        "gate": 0.16666666666666666,
+        "write": 0.2,
+        "motion": 0.3,
+        "stopped": 1.2666666666666666,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          15.65592382273323,
+          13.702833347439825,
+          11.358431638070599
+        ],
+        "contacts": [
+          [
+            0.01812285039387894,
+            102.39462700968272,
+            16.923019080571063,
+            0.175
+          ],
+          [
+            106.33884180136513,
+            102.23550694091502,
+            30.82120119469837,
+            0.4716666666666667
+          ],
+          [
+            -20.80673910172877,
+            64.77670245228606,
+            48.51626036066666,
+            0.7616666666666667
+          ],
+          [
+            -206.51716914434203,
+            9.973307117262388,
+            72.73600198438383,
+            0.98
+          ]
+        ],
+        "holds": 6,
+        "repeated": 1,
+        "late_deg": 1.5568063242367327,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.0333333333333334,
+          "path_deg": 27.832591008708334,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 29,
+          "concurrent": 0.870967741935484,
+          "speed": 28.176340803754822,
+          "acceleration": 845.61475684143,
+          "jerk": 36010.368804641694,
+          "jerk_per_speed": 1278.0356773595986
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.2000000000000002,
+          "path_deg": 16.76638530051269,
+          "starts": 2,
+          "stops": 2,
+          "reversals": 23,
+          "concurrent": 0.7777777777777776,
+          "speed": 15.071991209464136,
+          "acceleration": 327.6295773944617,
+          "jerk": 10344.146770048104,
+          "jerk_per_speed": 686.3158706961505
+        },
+        "longest": 1,
+        "travel": 2.117818583679191,
+        "triple": false,
+        "level": 0.83,
+        "sign": 1,
+        "angle": 2.5,
+        "marks": {
+          "first_ms": 83.2142884176242,
+          "second_ms": 355.21428841762446,
+          "interval_ms": 272.0000000000002,
+          "read_interval_ms": 266.6666666666667,
+          "drift_r": -0.21617748989226415,
+          "rise_r": 4.065494141883205
+        },
+        "forward": [
+          -17.397775813242582,
+          75.31785974749933,
+          150.86915622299935
+        ],
+        "threshold_from_target": -0.5,
+        "group": 5,
+        "offer": 0,
+        "updates": 28,
+        "realized": 0.6532275592030043,
+        "estimate": 2.123311841325993,
+        "prep_path": 1.8910136068431065,
+        "prep_residual": 0.0,
+        "peak": 0.3855992150834863
+      },
+      {
+        "seed": 83417,
+        "flex": true,
+        "role": "body",
+        "mode": "slow",
+        "gate": 0.2,
+        "write": 0.23333333333333334,
+        "motion": 0.3333333333333333,
+        "stopped": 1.1666666666666667,
+        "end": "settled",
+        "ready": false,
+        "active": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          15.387370255835586,
+          10.507038607797892,
+          14.849976709076174
+        ],
+        "contacts": [
+          [
+            0.03494032809851512,
+            101.4924218783713,
+            26.34244742079269,
+            0.20666666666666667
+          ],
+          [
+            21.876788457540567,
+            57.409931635496505,
+            44.0821979411554,
+            0.5016666666666667
+          ],
+          [
+            -97.3638820900631,
+            13.675217951071382,
+            44.099667726260186,
+            0.7116666666666667
+          ],
+          [
+            145.57014987711585,
+            16.62869790384644,
+            41.49924055922885,
+            0.8133333333333332
+          ],
+          [
+            46.02251803942863,
+            5.161929713331809,
+            42.642725232544805,
+            0.9083333333333333
+          ],
+          [
+            25.651452639536085,
+            2.215930162965049,
+            43.623575722777666,
+            0.9666666666666667
+          ]
+        ],
+        "holds": 4,
+        "repeated": 0,
+        "late_deg": 1.5384202592123943,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.9,
+          "path_deg": 25.485792369642105,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 28,
+          "concurrent": 0.962962962962963,
+          "speed": 29.264630693366705,
+          "acceleration": 971.9013166741468,
+          "jerk": 40557.82517735687,
+          "jerk_per_speed": 1385.8990944502145
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.0,
+          "path_deg": 11.554925994578998,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 17,
+          "concurrent": 0.8333333333333331,
+          "speed": 11.9040842421752,
+          "acceleration": 295.69215552877984,
+          "jerk": 9915.978654900282,
+          "jerk_per_speed": 832.989623827491
+        },
+        "longest": 0,
+        "travel": 1.3925799955841418,
+        "triple": false,
+        "level": 0.7,
+        "sign": 0,
+        "angle": -2.5,
+        "marks": {
+          "first_ms": 76.09241150720908,
+          "second_ms": 364.09241150720914,
+          "interval_ms": 288.00000000000006,
+          "read_interval_ms": 300.0,
+          "drift_r": -0.5070765764396032,
+          "rise_r": 3.895397402051299
+        },
+        "forward": [
+          -36.230557179950026,
+          33.09234506088267,
+          66.82486306335868
+        ],
+        "threshold_from_target": -0.5,
+        "group": 5,
+        "offer": 1,
+        "updates": 21,
+        "realized": 0.04013493788640085,
+        "estimate": -2.834609061126322,
+        "prep_path": 1.5999555089630615,
+        "prep_residual": 0.0,
+        "peak": 0.25858108805040647
+      },
+      {
+        "seed": 83418,
+        "flex": true,
+        "role": "body",
+        "mode": "slow",
+        "gate": 0.2,
+        "write": 0.23333333333333334,
+        "motion": 0.3,
+        "stopped": 1.0666666666666667,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          null,
+          11.647692164122647,
+          22.646468997623458
+        ],
+        "contacts": [
+          [
+            0.0005199613953286899,
+            101.68882658434697,
+            13.01905578074196,
+            0.18333333333333332
+          ],
+          [
+            22.45141241571534,
+            73.72563860967742,
+            20.10418448575393,
+            0.48
+          ],
+          [
+            -8.979459192098505,
+            35.90657965272786,
+            57.6816157466972,
+            0.715
+          ]
+        ],
+        "holds": 5,
+        "repeated": 0,
+        "late_deg": 2.0434842691838377,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.8333333333333335,
+          "path_deg": 23.132032853605182,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 23,
+          "concurrent": 0.96,
+          "speed": 28.941516704557074,
+          "acceleration": 934.3982737797592,
+          "jerk": 42763.64399869214,
+          "jerk_per_speed": 1477.5882147171183
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.9333333333333332,
+          "path_deg": 13.616936230555963,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 16,
+          "concurrent": 0.8928571428571427,
+          "speed": 15.112935097122271,
+          "acceleration": 327.03972811333904,
+          "jerk": 10978.159247913736,
+          "jerk_per_speed": 726.4081515181086
+        },
+        "longest": 0,
+        "travel": 2.070493019334684,
+        "triple": false,
+        "level": 0.79,
+        "sign": -1,
+        "angle": 0.0,
+        "marks": {
+          "first_ms": 58.63215416703721,
+          "second_ms": 330.63215416703736,
+          "interval_ms": 272.00000000000017,
+          "read_interval_ms": 266.66666666666663,
+          "drift_r": 0.1240292133700317,
+          "rise_r": 3.901475053047694
+        },
+        "forward": [
+          21.587278926711452,
+          126.23967684121016,
+          143.19864093407287
+        ],
+        "threshold_from_target": 0.3,
+        "group": 5,
+        "offer": 2,
+        "updates": 21,
+        "realized": 0.2312359969123972,
+        "estimate": -0.24636322012756118,
+        "prep_path": 0.16779787339227414,
+        "prep_residual": 0.0,
+        "peak": 0.039358258447416306
+      }
+    ],
+    "frozen": [
+      {
+        "seed": 83401,
+        "flex": false,
+        "role": "frozen",
+        "mode": "roll",
+        "gate": null,
+        "write": null,
+        "motion": null,
+        "stopped": null,
+        "end": "settled",
+        "ready": true,
+        "active": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          null,
+          null,
+          null
+        ],
+        "contacts": [
+          [
+            0.0,
+            96.55199845947628,
+            13.545697286408354,
+            0.20166666666666666
+          ],
+          [
+            0.0,
+            46.57257179041009,
+            19.974575713726534,
+            0.48333333333333334
+          ],
+          [
+            0.0,
+            22.613895208140562,
+            29.40807151468912,
+            0.6799999999999999
+          ],
+          [
+            0.0,
+            10.629359126101686,
+            38.88966767226381,
+            0.8166666666666667
+          ],
+          [
+            0.0,
+            4.7557536628042785,
+            46.72732471613908,
+            0.91
+          ],
+          [
+            0.0,
+            2.1428412903074996,
+            52.661213751765786,
+            0.9733333333333333
+          ]
+        ],
+        "holds": 0,
+        "repeated": 0,
+        "late_deg": 0,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.0,
+          "path_deg": 0.0,
+          "starts": 0,
+          "stops": 0,
+          "reversals": 0,
+          "concurrent": null,
+          "speed": null,
+          "acceleration": null,
+          "jerk": null,
+          "jerk_per_speed": null
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.0,
+          "path_deg": 0.0,
+          "starts": 0,
+          "stops": 0,
+          "reversals": 0,
+          "concurrent": null,
+          "speed": null,
+          "acceleration": null,
+          "jerk": null,
+          "jerk_per_speed": null
+        },
+        "longest": 0,
+        "travel": null,
+        "triple": false,
+        "level": 0.7,
+        "sign": 0,
+        "angle": -2.5,
+        "marks": null,
+        "forward": [
+          -31.722179739677987,
+          -58.404381993518356,
+          -77.07697102699346
+        ],
+        "threshold_from_target": -0.5,
+        "group": 0,
+        "offer": 0,
+        "updates": 0,
+        "realized": -0.6525347450189126,
+        "estimate": -2.1758886784196165,
+        "prep_path": 1.1915621453587797,
+        "prep_residual": 0.0,
+        "peak": 0.2284430313359764
+      },
+      {
+        "seed": 83402,
+        "flex": false,
+        "role": "frozen",
+        "mode": "roll",
+        "gate": 0.2,
+        "write": 0.23333333333333334,
+        "motion": 0.3,
+        "stopped": 1.8,
+        "end": "edge",
+        "ready": true,
+        "active": [
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          null,
+          -4.342640382646701,
+          -1.4569013089829053
+        ],
+        "contacts": [
+          [
+            0.0,
+            109.28475628401522,
+            16.45312526396351,
+            0.19
+          ],
+          [
+            76.77553106177113,
+            88.2559291687004,
+            29.487269962772817,
+            0.49333333333333335
+          ],
+          [
+            82.56819383677903,
+            64.16041372617732,
+            14.346240796468756,
+            0.7549999999999999
+          ],
+          [
+            -49.779479340552044,
+            27.037626595048415,
+            16.703527395719284,
+            0.9766666666666667
+          ],
+          [
+            44.23916282742035,
+            20.606200195533635,
+            17.016782626529096,
+            1.125
+          ],
+          [
+            142.5777840090665,
+            24.85302658419921,
+            15.858834892760527,
+            1.25
+          ],
+          [
+            -57.051115506798006,
+            9.898536732077003,
+            24.962513258174724,
+            1.395
+          ],
+          [
+            -49.9476743128453,
+            4.033003962753377,
+            42.58105583913302,
+            1.4916666666666667
+          ],
+          [
+            -6.280023058539786,
+            2.0097678549740388,
+            55.625170397531534,
+            1.5516666666666665
+          ],
+          [
+            -82.37933668627548,
+            0.21528946405693222,
+            69.5562191318219,
+            1.6033333333333333
+          ]
+        ],
+        "holds": 6,
+        "repeated": 0,
+        "late_deg": 1.338665230652137,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.4000000000000001,
+          "path_deg": 36.749521405345774,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 36,
+          "concurrent": 0.9285714285714287,
+          "speed": 27.271396121447037,
+          "acceleration": 912.3234729086564,
+          "jerk": 38864.920517362385,
+          "jerk_per_speed": 1425.1166439842755
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.6000000000000005,
+          "path_deg": 18.519048397764468,
+          "starts": 3,
+          "stops": 2,
+          "reversals": 29,
+          "concurrent": 0.7499999999999999,
+          "speed": 12.227011643310076,
+          "acceleration": 301.1539940873151,
+          "jerk": 10694.806016587365,
+          "jerk_per_speed": 874.6868268861879
+        },
+        "longest": 2,
+        "travel": 0.930443037789188,
+        "triple": false,
+        "level": 0.79,
+        "sign": -1,
+        "angle": 0.0,
+        "marks": {
+          "first_ms": 32.93078769252128,
+          "second_ms": 320.93078769252156,
+          "interval_ms": 288.0000000000003,
+          "read_interval_ms": 266.66666666666663,
+          "drift_r": -0.5785495130411603,
+          "rise_r": 4.751517276818931
+        },
+        "forward": [
+          -33.47067548561199,
+          54.48756645289864,
+          43.27774720568626
+        ],
+        "threshold_from_target": 0.3,
+        "group": 0,
+        "offer": 1,
+        "updates": 0,
+        "realized": 0.00034609987055053703,
+        "estimate": 0.01974215812808211,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83403,
+        "flex": false,
+        "role": "frozen",
+        "mode": "roll",
+        "gate": 0.16666666666666666,
+        "write": 0.2,
+        "motion": 0.3,
+        "stopped": null,
+        "end": null,
+        "ready": false,
+        "active": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "predictions_ms": [
+          -6.604246786489798,
+          0.3273122277228646,
+          1.6236765192250147
+        ],
+        "contacts": [
+          [
+            0.0,
+            120.66814128760997,
+            2.726323022064911,
+            0.19
+          ],
+          [
+            212.81852181919754,
+            138.58985041204352,
+            13.222576311025446,
+            0.5033333333333333
+          ],
+          [
+            61.99602265874063,
+            114.31563466660066,
+            23.19222246348491,
+            0.8403333333333334
+          ],
+          [
+            85.59518009750701,
+            98.86405589490487,
+            34.61484295070053,
+            1.1466666666666665
+          ],
+          [
+            91.06707217200567,
+            86.54151947144304,
+            48.34952433265139,
+            1.43
+          ],
+          [
+            111.65295025177527,
+            83.40270919832012,
+            53.30579288973689,
+            1.6966666666666665
+          ],
+          [
+            46.77745431769989,
+            38.9640391298309,
+            56.91789306402089,
+            1.9583333333333333
+          ]
+        ],
+        "holds": 6,
+        "repeated": 0,
+        "late_deg": 0.009465993454074787,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.666666666666667,
+          "path_deg": 36.91743606020121,
+          "starts": 4,
+          "stops": 3,
+          "reversals": 35,
+          "concurrent": 0.8600000000000002,
+          "speed": 23.301792170809133,
+          "acceleration": 627.2848291401075,
+          "jerk": 23982.11027909022,
+          "jerk_per_speed": 1029.1959564008703
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.7000000000000002,
+          "path_deg": 19.898100583852038,
+          "starts": 1,
+          "stops": 0,
+          "reversals": 32,
+          "concurrent": 0.8627450980392154,
+          "speed": 12.168430293924397,
+          "acceleration": 277.27547657705867,
+          "jerk": 8813.841601980448,
+          "jerk_per_speed": 724.3203428120988
+        },
+        "longest": 5,
+        "travel": null,
+        "triple": true,
+        "level": 0.83,
+        "sign": 1,
+        "angle": 2.5,
+        "marks": {
+          "first_ms": 58.562023539321714,
+          "second_ms": 362.562023539322,
+          "interval_ms": 304.0000000000003,
+          "read_interval_ms": 300.0,
+          "drift_r": 0.7389883670437205,
+          "rise_r": 5.301436376880417
+        },
+        "forward": [
+          40.17246007723829,
+          23.72812210780171,
+          31.452001028701847
+        ],
+        "threshold_from_target": -0.5,
+        "group": 0,
+        "offer": 2,
+        "updates": 0,
+        "realized": 0.1914478153631773,
+        "estimate": 2.6391978670529643,
+        "prep_path": 2.1629248145019746,
+        "prep_residual": 0.0,
+        "peak": 0.41778326517898495
+      },
+      {
+        "seed": 83404,
+        "flex": false,
+        "role": "frozen",
+        "mode": "slow",
+        "gate": 0.2,
+        "write": 0.23333333333333334,
+        "motion": 0.3333333333333333,
+        "stopped": 1.3333333333333333,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false,
+          true,
+          true
+        ],
+        "predictions_ms": [
+          null,
+          13.367811624861115,
+          24.456578487845547
+        ],
+        "contacts": [
+          [
+            0.0,
+            129.4062784098317,
+            5.1545965283218536,
+            0.19666666666666668
+          ],
+          [
+            155.13241059642942,
+            135.4898571257469,
+            14.951897096512244,
+            0.5266666666666667
+          ],
+          [
+            129.49658498388297,
+            119.34882023272489,
+            55.36720460108583,
+            0.8533333333333334
+          ]
+        ],
+        "holds": 7,
+        "repeated": 0,
+        "late_deg": 2.3956836456705357,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.9666666666666666,
+          "path_deg": 20.41775289736809,
+          "starts": 4,
+          "stops": 4,
+          "reversals": 18,
+          "concurrent": 0.8620689655172415,
+          "speed": 22.88184954112502,
+          "acceleration": 579.8056727164063,
+          "jerk": 23247.45390847129,
+          "jerk_per_speed": 1015.9779202589884
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.2,
+          "path_deg": 14.608077915092986,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 18,
+          "concurrent": 0.7222222222222223,
+          "speed": 12.323984515565927,
+          "acceleration": 246.45000483870896,
+          "jerk": 7203.981639174017,
+          "jerk_per_speed": 584.5497152381975
+        },
+        "longest": 2,
+        "travel": 2.3817455810935915,
+        "triple": false,
+        "level": 0.83,
+        "sign": -1,
+        "angle": -2.5,
+        "marks": {
+          "first_ms": 60.07850388709285,
+          "second_ms": 396.07850388709306,
+          "interval_ms": 336.0000000000002,
+          "read_interval_ms": 333.33333333333337,
+          "drift_r": 0.7444260784122714,
+          "rise_r": 5.274446883264241
+        },
+        "forward": [
+          40.72546512950924,
+          108.76939600962058,
+          77.54939806631744
+        ],
+        "threshold_from_target": -0.5,
+        "group": 1,
+        "offer": 0,
+        "updates": 0,
+        "realized": -0.19075495988064314,
+        "estimate": -2.7043839148332207,
+        "prep_path": 2.2100018872942697,
+        "prep_residual": 0.0,
+        "peak": 0.2973523646123399
+      },
+      {
+        "seed": 83405,
+        "flex": false,
+        "role": "frozen",
+        "mode": "slow",
+        "gate": 0.16666666666666666,
+        "write": 0.16666666666666666,
+        "motion": 0.3,
+        "stopped": 1.4333333333333333,
+        "end": "settled",
+        "ready": false,
+        "active": [
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          17.940081260980318,
+          12.669105451230012,
+          21.22380529739065
+        ],
+        "contacts": [
+          [
+            7.242547619359869,
+            111.69017360182548,
+            2.776981370546445,
+            0.215
+          ],
+          [
+            162.00529906038298,
+            87.1523880494203,
+            14.335474355747003,
+            0.5183333333333333
+          ],
+          [
+            22.526740061573406,
+            42.960690350057824,
+            34.291480405058024,
+            0.7816666666666666
+          ],
+          [
+            -48.25355595426312,
+            13.836809133162694,
+            44.17958913451277,
+            0.965
+          ],
+          [
+            97.88242176537702,
+            13.18897174102332,
+            46.3117333552061,
+            1.07
+          ],
+          [
+            27.376978485778945,
+            4.356957389318309,
+            47.89689971647673,
+            1.16
+          ],
+          [
+            -91.28669135063856,
+            0.42942064684365483,
+            42.56384972122254,
+            1.2283333333333333
+          ]
+        ],
+        "holds": 5,
+        "repeated": 0,
+        "late_deg": 0.758824225180648,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.0666666666666664,
+          "path_deg": 28.672176233104402,
+          "starts": 6,
+          "stops": 6,
+          "reversals": 31,
+          "concurrent": 0.9687500000000001,
+          "speed": 27.86155339580164,
+          "acceleration": 864.8022858421068,
+          "jerk": 36621.4146620554,
+          "jerk_per_speed": 1314.4067791846005
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.1999999999999997,
+          "path_deg": 14.815665373422636,
+          "starts": 2,
+          "stops": 2,
+          "reversals": 19,
+          "concurrent": 0.6388888888888891,
+          "speed": 12.858786918723842,
+          "acceleration": 293.7399695503848,
+          "jerk": 10095.220246449502,
+          "jerk_per_speed": 785.0834071874792
+        },
+        "longest": 1,
+        "travel": 1.6572198735522923,
+        "triple": false,
+        "level": 0.7,
+        "sign": 1,
+        "angle": 0.0,
+        "marks": {
+          "first_ms": 118.59546919928785,
+          "second_ms": 422.595469199288,
+          "interval_ms": 304.00000000000017,
+          "read_interval_ms": 300.0,
+          "drift_r": 0.7191698712847816,
+          "rise_r": 4.278060759855608
+        },
+        "forward": [
+          37.31615961314935,
+          58.124192530065805,
+          37.29069037951442
+        ],
+        "threshold_from_target": 0.3,
+        "group": 1,
+        "offer": 1,
+        "updates": 0,
+        "realized": 0.2312359969123972,
+        "estimate": -0.32803160687587596,
+        "prep_path": 0.16779787339227414,
+        "prep_residual": 0.0,
+        "peak": 0.039358258447416306
+      },
+      {
+        "seed": 83406,
+        "flex": false,
+        "role": "frozen",
+        "mode": "slow",
+        "gate": 0.2,
+        "write": 0.23333333333333334,
+        "motion": 0.3333333333333333,
+        "stopped": 1.0333333333333334,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false,
+          true
+        ],
+        "predictions_ms": [
+          15.513800872227367,
+          17.92078504742667
+        ],
+        "contacts": [
+          [
+            0.0,
+            125.00149298503199,
+            23.5089267885938,
+            0.2033333333333333
+          ],
+          [
+            148.41330525704748,
+            113.35580675757707,
+            57.89851362073847,
+            0.5233333333333333
+          ]
+        ],
+        "holds": 4,
+        "repeated": 0,
+        "late_deg": 1.2583677491818988,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.7666666666666667,
+          "path_deg": 17.547555899755682,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 20,
+          "concurrent": 0.8695652173913044,
+          "speed": 24.74072393352987,
+          "acceleration": 646.4667649189988,
+          "jerk": 25912.976467317476,
+          "jerk_per_speed": 1047.381496876852
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.8666666666666667,
+          "path_deg": 11.67680831542302,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 17,
+          "concurrent": 0.9230769230769231,
+          "speed": 13.731591255084739,
+          "acceleration": 271.1338933687798,
+          "jerk": 7356.644548909826,
+          "jerk_per_speed": 535.7459607010729
+        },
+        "longest": 1,
+        "travel": 1.9276665540861593,
+        "triple": false,
+        "level": 0.79,
+        "sign": 0,
+        "angle": 2.5,
+        "marks": {
+          "first_ms": 67.28555528402774,
+          "second_ms": 371.2855552840279,
+          "interval_ms": 304.00000000000017,
+          "read_interval_ms": 300.0,
+          "drift_r": 1.2153234060547453,
+          "rise_r": 5.041840465040905
+        },
+        "forward": [
+          91.0288718935341,
+          139.46454639021377
+        ],
+        "threshold_from_target": -0.5,
+        "group": 1,
+        "offer": 2,
+        "updates": 0,
+        "realized": 0.6532275592030043,
+        "estimate": 2.15229631083822,
+        "prep_path": 1.19156214535878,
+        "prep_residual": 0.0,
+        "peak": 0.2284430313359764
+      },
+      {
+        "seed": 83407,
+        "flex": false,
+        "role": "frozen",
+        "mode": "roll",
+        "gate": 0.16666666666666666,
+        "write": 0.16666666666666666,
+        "motion": 0.3333333333333333,
+        "stopped": null,
+        "end": null,
+        "ready": false,
+        "active": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "predictions_ms": [
+          -2.517413794094675,
+          -4.7595172724204104,
+          -6.911145802193985
+        ],
+        "contacts": [
+          [
+            8.681794802146333,
+            142.75219971852204,
+            18.729008704140366,
+            0.215
+          ],
+          [
+            139.00002806894622,
+            124.07534201833631,
+            32.3370110518132,
+            0.5566666666666666
+          ],
+          [
+            211.20249151873097,
+            132.15422316320203,
+            35.676483561337584,
+            0.8766666666666667
+          ],
+          [
+            109.66462133664437,
+            105.92969346372145,
+            37.01674750502552,
+            1.2033333333333334
+          ],
+          [
+            104.609160083298,
+            88.81810694361059,
+            39.23199735911975,
+            1.4983333333333335
+          ],
+          [
+            100.47541491858512,
+            76.82155519502606,
+            36.67373756339321,
+            1.77
+          ]
+        ],
+        "holds": 5,
+        "repeated": 0,
+        "late_deg": 0.28262638125000805,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.6333333333333333,
+          "path_deg": 39.113158932950846,
+          "starts": 5,
+          "stops": 4,
+          "reversals": 38,
+          "concurrent": 0.8979591836734697,
+          "speed": 25.4721948489292,
+          "acceleration": 677.6757234881098,
+          "jerk": 25810.840827150805,
+          "jerk_per_speed": 1013.2947309892238
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.7000000000000002,
+          "path_deg": 21.97898265362847,
+          "starts": 1,
+          "stops": 0,
+          "reversals": 34,
+          "concurrent": 0.8039215686274511,
+          "speed": 13.504860892678963,
+          "acceleration": 309.8078253662693,
+          "jerk": 9522.002431528179,
+          "jerk_per_speed": 705.0796381538512
+        },
+        "longest": 5,
+        "travel": null,
+        "triple": true,
+        "level": 0.79,
+        "sign": 1,
+        "angle": -2.5,
+        "marks": {
+          "first_ms": 97.10497847857921,
+          "second_ms": 433.10497847857954,
+          "interval_ms": 336.00000000000034,
+          "read_interval_ms": 333.33333333333337,
+          "drift_r": -0.06040931639818964,
+          "rise_r": 6.274385144338386
+        },
+        "forward": [
+          -3.6594416346350833,
+          14.506893504700184,
+          45.29513979913597
+        ],
+        "threshold_from_target": -0.5,
+        "group": 2,
+        "offer": 0,
+        "updates": 0,
+        "realized": 0.04013493788640085,
+        "estimate": -2.804967944992522,
+        "prep_path": 2.3929486752078346,
+        "prep_residual": 0.0,
+        "peak": 0.3965992686109879
+      },
+      {
+        "seed": 83408,
+        "flex": false,
+        "role": "frozen",
+        "mode": "roll",
+        "gate": 0.13333333333333333,
+        "write": 0.13333333333333333,
+        "motion": 0.36666666666666664,
+        "stopped": 1.8333333333333333,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "predictions_ms": [
+          -0.016029470814388214,
+          1.2022889202368825,
+          3.5337212257952055
+        ],
+        "contacts": [
+          [
+            7.03858352245803,
+            131.48989176219527,
+            17.861468248412145,
+            0.19666666666666668
+          ],
+          [
+            125.47787528505141,
+            125.27023536412496,
+            26.38883126978336,
+            0.5266666666666667
+          ],
+          [
+            107.23245042598464,
+            108.34295032077377,
+            30.939498463848636,
+            0.8433333333333334
+          ],
+          [
+            100.6331060796263,
+            98.13198140908793,
+            42.906764320847124,
+            1.1416666666666666
+          ],
+          [
+            77.47742003920293,
+            83.76758648194624,
+            62.459723323697375,
+            1.425
+          ]
+        ],
+        "holds": 7,
+        "repeated": 0,
+        "late_deg": 0.9135544301553018,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.6,
+          "path_deg": 37.806767409229046,
+          "starts": 3,
+          "stops": 3,
+          "reversals": 38,
+          "concurrent": 0.9166666666666664,
+          "speed": 24.825212292181266,
+          "acceleration": 698.957230736584,
+          "jerk": 28681.187137925102,
+          "jerk_per_speed": 1155.3249495053979
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.7000000000000002,
+          "path_deg": 20.637720023917822,
+          "starts": 1,
+          "stops": 0,
+          "reversals": 34,
+          "concurrent": 0.8235294117647054,
+          "speed": 12.482387859939399,
+          "acceleration": 271.24024078032795,
+          "jerk": 7667.939503786617,
+          "jerk_per_speed": 614.3006922894834
+        },
+        "longest": 4,
+        "travel": 1.127282608114562,
+        "triple": true,
+        "level": 0.83,
+        "sign": 0,
+        "angle": 0.0,
+        "marks": {
+          "first_ms": 115.5221705548708,
+          "second_ms": 419.52217055487097,
+          "interval_ms": 304.00000000000017,
+          "read_interval_ms": 300.0,
+          "drift_r": 0.0387263452697193,
+          "rise_r": 5.526036579173196
+        },
+        "forward": [
+          -1.3759884531121882,
+          55.655831352624105,
+          66.00974878648553
+        ],
+        "threshold_from_target": 0.36666666666666664,
+        "group": 2,
+        "offer": 1,
+        "updates": 0,
+        "realized": 0.46212589047101593,
+        "estimate": -0.4098364440244786,
+        "prep_path": 0.3355957467845458,
+        "prep_residual": 0.0,
+        "peak": 0.07871651689483528
+      },
+      {
+        "seed": 83409,
+        "flex": false,
+        "role": "frozen",
+        "mode": "roll",
+        "gate": 0.16666666666666666,
+        "write": 0.2,
+        "motion": 0.3,
+        "stopped": 1.2333333333333334,
+        "end": "settled",
+        "ready": true,
+        "active": [
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          -2.1818167390937617,
+          -6.353345483643191,
+          11.146366444576339
+        ],
+        "contacts": [
+          [
+            0.0,
+            88.65318533934311,
+            17.641909263778228,
+            0.19333333333333333
+          ],
+          [
+            137.0464256183519,
+            69.62712971525283,
+            27.275793204847268,
+            0.4666666666666667
+          ],
+          [
+            23.354243476375416,
+            26.63858769863697,
+            63.13268765104399,
+            0.6866666666666668
+          ],
+          [
+            29.3804985170125,
+            11.306646281931696,
+            75.3279273270979,
+            0.8233333333333333
+          ],
+          [
+            -90.53500366404313,
+            3.0724168952223003,
+            73.07711672800711,
+            0.9316666666666666
+          ],
+          [
+            84.39160711984879,
+            4.2114171361972845,
+            72.16281394512025,
+            0.98
+          ],
+          [
+            -14.482860117559936,
+            0.9179356317956799,
+            70.47790560513286,
+            1.035
+          ]
+        ],
+        "holds": 5,
+        "repeated": 0,
+        "late_deg": 1.7695458203484906,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.8666666666666669,
+          "path_deg": 20.5917326568552,
+          "starts": 2,
+          "stops": 2,
+          "reversals": 25,
+          "concurrent": 0.923076923076923,
+          "speed": 24.90698309442525,
+          "acceleration": 843.6469968866335,
+          "jerk": 36960.630311703535,
+          "jerk_per_speed": 1483.946496915404
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.1,
+          "path_deg": 10.670647088761854,
+          "starts": 4,
+          "stops": 4,
+          "reversals": 13,
+          "concurrent": 0.6969696969696969,
+          "speed": 9.982399589403473,
+          "acceleration": 219.6324571716709,
+          "jerk": 7978.499686414412,
+          "jerk_per_speed": 799.2566932387437
+        },
+        "longest": 1,
+        "travel": 1.4018850726006198,
+        "triple": false,
+        "level": 0.7,
+        "sign": -1,
+        "angle": 2.5,
+        "marks": {
+          "first_ms": 58.19157727581048,
+          "second_ms": 330.19157727581063,
+          "interval_ms": 272.00000000000017,
+          "read_interval_ms": 266.6666666666667,
+          "drift_r": 0.5754686319075758,
+          "rise_r": 3.6452136223767955
+        },
+        "forward": [
+          46.481221401681005,
+          116.4183527393847,
+          60.88279132500982
+        ],
+        "threshold_from_target": -0.5,
+        "group": 2,
+        "offer": 2,
+        "updates": 0,
+        "realized": 0.6532275592030043,
+        "estimate": 2.1462057178241336,
+        "prep_path": 1.9547515785519898,
+        "prep_residual": 0.0,
+        "peak": 0.30406837578422313
+      },
+      {
+        "seed": 83410,
+        "flex": true,
+        "role": "frozen",
+        "mode": "slow",
+        "gate": null,
+        "write": null,
+        "motion": null,
+        "stopped": null,
+        "end": "settled",
+        "ready": true,
+        "active": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          null,
+          null,
+          null
+        ],
+        "contacts": [
+          [
+            -0.03628504295276338,
+            98.03308391523852,
+            15.89264080352065,
+            0.18000000000000002
+          ],
+          [
+            -0.007045246906694675,
+            60.04190032513042,
+            21.590816580070776,
+            0.4633333333333333
+          ],
+          [
+            0.0027910082197923312,
+            36.43057221188304,
+            26.465064629873574,
+            0.685
+          ],
+          [
+            -0.001005937563775433,
+            22.216403476442068,
+            31.33727244179725,
+            0.8583333333333333
+          ],
+          [
+            0.0006938789699233753,
+            13.222887589146366,
+            36.22646634247856,
+            0.9933333333333333
+          ],
+          [
+            -0.00029095113382635897,
+            7.990303703938023,
+            40.858429953880645,
+            1.0983333333333334
+          ],
+          [
+            -0.00020936013160009648,
+            4.727958081794791,
+            45.01583898413844,
+            1.18
+          ],
+          [
+            9.103034699777306e-05,
+            2.8043432705655085,
+            48.59027051187637,
+            1.2433333333333332
+          ],
+          [
+            0.000166952091930131,
+            1.5346865216962005,
+            51.52879044942514,
+            1.2916666666666667
+          ]
+        ],
+        "holds": 0,
+        "repeated": 0,
+        "late_deg": 0,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.0,
+          "path_deg": 0.0,
+          "starts": 0,
+          "stops": 0,
+          "reversals": 0,
+          "concurrent": null,
+          "speed": null,
+          "acceleration": null,
+          "jerk": null,
+          "jerk_per_speed": null
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.0,
+          "path_deg": 0.0,
+          "starts": 0,
+          "stops": 0,
+          "reversals": 0,
+          "concurrent": null,
+          "speed": null,
+          "acceleration": null,
+          "jerk": null,
+          "jerk_per_speed": null
+        },
+        "longest": 0,
+        "travel": null,
+        "triple": false,
+        "level": 0.79,
+        "sign": 0,
+        "angle": 2.5,
+        "marks": null,
+        "forward": [
+          -2.1145226966771817,
+          16.15169044722553,
+          30.412367482416936
+        ],
+        "threshold_from_target": -0.5,
+        "group": 3,
+        "offer": 0,
+        "updates": 0,
+        "realized": 0.42233769393708526,
+        "estimate": 2.316955754643619,
+        "prep_path": 1.3241000236465243,
+        "prep_residual": 0.0,
+        "peak": 0.22991675763001695
+      },
+      {
+        "seed": 83411,
+        "flex": true,
+        "role": "frozen",
+        "mode": "slow",
+        "gate": 0.2,
+        "write": 0.23333333333333334,
+        "motion": 0.3,
+        "stopped": 1.2666666666666666,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          null,
+          9.24409677708804,
+          18.763238279400962
+        ],
+        "contacts": [
+          [
+            0.04697953718020219,
+            112.3816924777449,
+            5.544329368964248,
+            0.18333333333333332
+          ],
+          [
+            36.02944397959366,
+            93.09563645735152,
+            9.954336625538115,
+            0.495
+          ],
+          [
+            -61.4964939173797,
+            43.36568146718746,
+            44.09472355705228,
+            0.7616666666666667
+          ],
+          [
+            72.63444733405179,
+            25.20069218853231,
+            68.532014264008,
+            0.9266666666666666
+          ]
+        ],
+        "holds": 4,
+        "repeated": 0,
+        "late_deg": 1.6510745633414323,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.9333333333333335,
+          "path_deg": 23.698977356219267,
+          "starts": 4,
+          "stops": 4,
+          "reversals": 28,
+          "concurrent": 0.9285714285714286,
+          "speed": 26.782959387661766,
+          "acceleration": 796.1897428100528,
+          "jerk": 33258.5920704028,
+          "jerk_per_speed": 1241.7818206349593
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.1333333333333335,
+          "path_deg": 14.694633767062514,
+          "starts": 2,
+          "stops": 2,
+          "reversals": 20,
+          "concurrent": 0.8823529411764705,
+          "speed": 13.145275484976572,
+          "acceleration": 277.3878091426967,
+          "jerk": 8981.391144914822,
+          "jerk_per_speed": 683.2409982719223
+        },
+        "longest": 0,
+        "travel": 1.9691017019513068,
+        "triple": false,
+        "level": 0.83,
+        "sign": -1,
+        "angle": -2.5,
+        "marks": {
+          "first_ms": 30.79255527303812,
+          "second_ms": 334.7925552730384,
+          "interval_ms": 304.0000000000002,
+          "read_interval_ms": 300.0,
+          "drift_r": 0.27393197569839145,
+          "rise_r": 4.458474430990547
+        },
+        "forward": [
+          30.47109206012957,
+          126.13925198906514,
+          123.05953406669313
+        ],
+        "threshold_from_target": -0.5,
+        "group": 3,
+        "offer": 1,
+        "updates": 0,
+        "realized": -0.19075495988064314,
+        "estimate": -2.5843836954075394,
+        "prep_path": 2.2100018872942697,
+        "prep_residual": 0.0,
+        "peak": 0.2973523646123399
+      },
+      {
+        "seed": 83412,
+        "flex": true,
+        "role": "frozen",
+        "mode": "slow",
+        "gate": 0.2,
+        "write": 0.23333333333333334,
+        "motion": 0.3,
+        "stopped": 1.1,
+        "end": "settled",
+        "ready": true,
+        "active": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          null,
+          8.77616151571553,
+          -164.6775211310979
+        ],
+        "contacts": [
+          [
+            0.0,
+            79.73314640445902,
+            3.6333777589944463,
+            0.18333333333333332
+          ],
+          [
+            33.70994789013746,
+            49.61272937332332,
+            4.053373023732271,
+            0.4483333333333333
+          ],
+          [
+            5.806981706231862,
+            13.163834189862374,
+            11.043573774665523,
+            0.6233333333333333
+          ],
+          [
+            22.583259241496915,
+            10.19816619930787,
+            16.855860040207514,
+            0.7366666666666667
+          ],
+          [
+            129.68195365557986,
+            7.494325501733082,
+            22.01477049653733,
+            0.8083333333333333
+          ],
+          [
+            33.90293182198958,
+            1.4917802288555992,
+            19.264951664179325,
+            0.8666666666666667
+          ]
+        ],
+        "holds": 5,
+        "repeated": 0,
+        "late_deg": 0.3759483436313331,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.7333333333333334,
+          "path_deg": 18.598297360543143,
+          "starts": 2,
+          "stops": 2,
+          "reversals": 17,
+          "concurrent": 1.0,
+          "speed": 26.653277474842056,
+          "acceleration": 836.8207596856946,
+          "jerk": 37700.83701016585,
+          "jerk_per_speed": 1414.4915966057665
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.9,
+          "path_deg": 11.027114015505164,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 9,
+          "concurrent": 0.6666666666666669,
+          "speed": 13.022716014919437,
+          "acceleration": 271.72955456168313,
+          "jerk": 9759.975016742508,
+          "jerk_per_speed": 749.4577172351006
+        },
+        "longest": 0,
+        "travel": 0.6065256883321117,
+        "triple": false,
+        "level": 0.7,
+        "sign": 1,
+        "angle": 0.0,
+        "marks": {
+          "first_ms": 60.981638521898915,
+          "second_ms": 300.98163852189913,
+          "interval_ms": 240.00000000000023,
+          "read_interval_ms": 233.33333333333334,
+          "drift_r": -0.28037542254105885,
+          "rise_r": 2.870153888126315
+        },
+        "forward": [
+          -14.140628975927948,
+          48.14423707374661,
+          23.38259087574295
+        ],
+        "threshold_from_target": 0.3,
+        "group": 3,
+        "offer": 2,
+        "updates": 0,
+        "realized": 0.00034609987055053703,
+        "estimate": 0.027255896687934822,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83413,
+        "flex": true,
+        "role": "frozen",
+        "mode": "roll",
+        "gate": 0.16666666666666666,
+        "write": 0.2,
+        "motion": 0.3,
+        "stopped": 1.1666666666666667,
+        "end": "settled",
+        "ready": true,
+        "active": [
+          false,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          -2.735727280286815,
+          -7.923638587666815,
+          1.5749817891241857
+        ],
+        "contacts": [
+          [
+            -0.07396454313115078,
+            96.82009667720699,
+            2.2349642780583454,
+            0.19866666666666666
+          ],
+          [
+            55.448446467194174,
+            59.64606142876132,
+            13.28194235012258,
+            0.48500000000000004
+          ],
+          [
+            -29.86522520656421,
+            18.152249295069513,
+            17.798522179648888,
+            0.6916666666666667
+          ],
+          [
+            54.55503989149393,
+            12.484290825293288,
+            24.907198986838658,
+            0.8133333333333332
+          ],
+          [
+            9.546181417556049,
+            4.382261679509996,
+            29.048440440997926,
+            0.9066666666666666
+          ],
+          [
+            25.580404898211018,
+            2.4347106284643565,
+            32.21580862071789,
+            0.965
+          ]
+        ],
+        "holds": 6,
+        "repeated": 0,
+        "late_deg": 2.2373835453745414,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.8333333333333335,
+          "path_deg": 18.98247309645465,
+          "starts": 3,
+          "stops": 3,
+          "reversals": 23,
+          "concurrent": 0.88,
+          "speed": 24.33221436457827,
+          "acceleration": 794.5390973384799,
+          "jerk": 34723.07256541625,
+          "jerk_per_speed": 1427.0412073947746
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.9999999999999997,
+          "path_deg": 10.431192990650313,
+          "starts": 3,
+          "stops": 3,
+          "reversals": 12,
+          "concurrent": 0.7333333333333334,
+          "speed": 10.260156789470425,
+          "acceleration": 241.37775068501182,
+          "jerk": 9314.178306618434,
+          "jerk_per_speed": 907.8007770970119
+        },
+        "longest": 1,
+        "travel": 1.4845546047235514,
+        "triple": false,
+        "level": 0.7,
+        "sign": -1,
+        "angle": 2.5,
+        "marks": {
+          "first_ms": 82.13949197717093,
+          "second_ms": 370.13949197717125,
+          "interval_ms": 288.00000000000034,
+          "read_interval_ms": 300.0,
+          "drift_r": -0.3403111394022297,
+          "rise_r": 3.9619479709284073
+        },
+        "forward": [
+          -23.86246523291736,
+          22.23329047468643,
+          2.0458472832026176
+        ],
+        "threshold_from_target": -0.5,
+        "group": 4,
+        "offer": 0,
+        "updates": 0,
+        "realized": 0.1914478153631773,
+        "estimate": 2.7350899076859925,
+        "prep_path": 2.2100018872942737,
+        "prep_residual": 0.0,
+        "peak": 0.29735236461234166
+      },
+      {
+        "seed": 83414,
+        "flex": true,
+        "role": "frozen",
+        "mode": "roll",
+        "gate": 0.16666666666666666,
+        "write": 0.2,
+        "motion": 0.3,
+        "stopped": null,
+        "end": null,
+        "ready": false,
+        "active": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "predictions_ms": [
+          -0.06714648652803024,
+          -4.909298024996511,
+          -7.192480457439254
+        ],
+        "contacts": [
+          [
+            -0.02748914141200279,
+            131.593266365699,
+            19.708164413180512,
+            0.20833333333333334
+          ],
+          [
+            234.07741327871534,
+            146.00334062063817,
+            30.12810582502837,
+            0.5383333333333333
+          ],
+          [
+            201.20105331056686,
+            148.65578159642897,
+            27.075724634964086,
+            0.8866666666666667
+          ],
+          [
+            199.82857168665976,
+            148.42623525482173,
+            20.298672693544415,
+            1.2366666666666668
+          ],
+          [
+            199.98000984213755,
+            141.95323088662408,
+            29.444592574642133,
+            1.5816666666666668
+          ],
+          [
+            221.17823913702142,
+            101.67103296072402,
+            35.29655920336716,
+            1.925
+          ]
+        ],
+        "holds": 7,
+        "repeated": 0,
+        "late_deg": 0.4212838175203125,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.4666666666666668,
+          "path_deg": 35.07592367847191,
+          "starts": 9,
+          "stops": 8,
+          "reversals": 31,
+          "concurrent": 0.8636363636363635,
+          "speed": 25.384059670750233,
+          "acceleration": 609.074128944741,
+          "jerk": 22604.54505298776,
+          "jerk_per_speed": 890.5015724901846
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.7000000000000002,
+          "path_deg": 22.53237573466988,
+          "starts": 1,
+          "stops": 0,
+          "reversals": 28,
+          "concurrent": 0.8039215686274509,
+          "speed": 14.103986930441229,
+          "acceleration": 287.5815996077704,
+          "jerk": 8651.617356695786,
+          "jerk_per_speed": 613.4164331946902
+        },
+        "longest": 5,
+        "travel": null,
+        "triple": true,
+        "level": 0.79,
+        "sign": 1,
+        "angle": -2.5,
+        "marks": {
+          "first_ms": 72.28249401929584,
+          "second_ms": 392.28249401929617,
+          "interval_ms": 320.00000000000034,
+          "read_interval_ms": 333.33333333333337,
+          "drift_r": 0.47711951204390046,
+          "rise_r": 5.5102880943687484
+        },
+        "forward": [
+          25.636511678234026,
+          -17.89691763213505,
+          -31.04302445277493
+        ],
+        "threshold_from_target": -0.5,
+        "group": 4,
+        "offer": 1,
+        "updates": 0,
+        "realized": -0.4216448534692273,
+        "estimate": -2.3085346821645034,
+        "prep_path": 2.132075195146328,
+        "prep_residual": 0.0,
+        "peak": 0.3848025405705936
+      },
+      {
+        "seed": 83415,
+        "flex": true,
+        "role": "frozen",
+        "mode": "roll",
+        "gate": 0.16666666666666666,
+        "write": 0.16666666666666666,
+        "motion": 0.36666666666666664,
+        "stopped": null,
+        "end": null,
+        "ready": false,
+        "active": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "predictions_ms": [
+          0.2462576542124617,
+          -2.296196011934093,
+          -4.648913996569526
+        ],
+        "contacts": [
+          [
+            3.249646724251304,
+            155.792711460481,
+            8.837198171821958,
+            0.215
+          ],
+          [
+            93.42401397262769,
+            136.48703719819136,
+            25.4229921682726,
+            0.575
+          ],
+          [
+            139.5624755122505,
+            132.032359234149,
+            24.926213849754436,
+            0.907
+          ],
+          [
+            114.14253968106743,
+            121.246125682832,
+            25.30814915975016,
+            1.2366666666666668
+          ],
+          [
+            112.70234766980153,
+            113.07179011550522,
+            22.59625752145987,
+            1.5533333333333335
+          ],
+          [
+            97.69321143686136,
+            99.52543264582455,
+            22.04562740041804,
+            1.8566666666666667
+          ]
+        ],
+        "holds": 6,
+        "repeated": 0,
+        "late_deg": 0.49661820896676123,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.666666666666667,
+          "path_deg": 36.44223090215989,
+          "starts": 3,
+          "stops": 2,
+          "reversals": 37,
+          "concurrent": 0.8400000000000002,
+          "speed": 23.660051773543476,
+          "acceleration": 643.5596745951125,
+          "jerk": 25809.376239667297,
+          "jerk_per_speed": 1090.8419172830038
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.6666666666666667,
+          "path_deg": 20.222326069657115,
+          "starts": 1,
+          "stops": 0,
+          "reversals": 33,
+          "concurrent": 0.8400000000000002,
+          "speed": 12.477256805791416,
+          "acceleration": 250.0810192903205,
+          "jerk": 6634.872879403347,
+          "jerk_per_speed": 531.7573391872257
+        },
+        "longest": 5,
+        "travel": null,
+        "triple": true,
+        "level": 0.83,
+        "sign": 0,
+        "angle": 0.0,
+        "marks": {
+          "first_ms": 103.03813541098869,
+          "second_ms": 439.0381354109889,
+          "interval_ms": 336.0000000000002,
+          "read_interval_ms": 333.33333333333337,
+          "drift_r": -0.24696712293547585,
+          "rise_r": 6.156140419206124
+        },
+        "forward": [
+          -12.149806071558007,
+          28.11634401818175,
+          19.097200353911983
+        ],
+        "threshold_from_target": 0.36666666666666664,
+        "group": 4,
+        "offer": 2,
+        "updates": 0,
+        "realized": 0.00034609987055053703,
+        "estimate": 0.0353830833949722,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83416,
+        "flex": true,
+        "role": "frozen",
+        "mode": "slow",
+        "gate": 0.16666666666666666,
+        "write": 0.2,
+        "motion": 0.3,
+        "stopped": 1.3,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          15.65592382273323,
+          13.702833347439825,
+          17.08881284046693
+        ],
+        "contacts": [
+          [
+            0.01812285039387894,
+            102.39462700968272,
+            16.923019080571063,
+            0.175
+          ],
+          [
+            111.53266956675303,
+            103.66343871162621,
+            30.481683872909723,
+            0.4716666666666667
+          ],
+          [
+            -27.23563990932507,
+            59.90827311415279,
+            47.99120561810053,
+            0.7583333333333333
+          ],
+          [
+            -118.80635883989585,
+            19.266914830704167,
+            64.2412696164098,
+            0.9733333333333333
+          ]
+        ],
+        "holds": 5,
+        "repeated": 1,
+        "late_deg": 1.6890280298277784,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.0,
+          "path_deg": 25.66908904880485,
+          "starts": 3,
+          "stops": 3,
+          "reversals": 29,
+          "concurrent": 0.8666666666666666,
+          "speed": 26.777087320982236,
+          "acceleration": 803.501423350184,
+          "jerk": 33793.563776423696,
+          "jerk_per_speed": 1262.0328481336887
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 1.1999999999999997,
+          "path_deg": 14.336188276072493,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 21,
+          "concurrent": 0.8333333333333333,
+          "speed": 12.700602907710357,
+          "acceleration": 288.9568784483858,
+          "jerk": 9350.401733712237,
+          "jerk_per_speed": 736.2171545443516
+        },
+        "longest": 1,
+        "travel": 1.4272793892699502,
+        "triple": false,
+        "level": 0.83,
+        "sign": 1,
+        "angle": 2.5,
+        "marks": {
+          "first_ms": 83.2142884176242,
+          "second_ms": 355.21428841762446,
+          "interval_ms": 272.0000000000002,
+          "read_interval_ms": 266.6666666666667,
+          "drift_r": -0.18628753709678292,
+          "rise_r": 4.065005645650123
+        },
+        "forward": [
+          -17.397775813242582,
+          68.29830554846156,
+          105.26847959829902
+        ],
+        "threshold_from_target": -0.5,
+        "group": 5,
+        "offer": 0,
+        "updates": 0,
+        "realized": 0.6532275592030043,
+        "estimate": 2.123311841325993,
+        "prep_path": 1.8910136068431065,
+        "prep_residual": 0.0,
+        "peak": 0.3855992150834863
+      },
+      {
+        "seed": 83417,
+        "flex": true,
+        "role": "frozen",
+        "mode": "slow",
+        "gate": 0.2,
+        "write": 0.23333333333333334,
+        "motion": 0.3333333333333333,
+        "stopped": 1.2,
+        "end": "settled",
+        "ready": false,
+        "active": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          15.387370255835586,
+          10.507038607797892,
+          21.880715010223707
+        ],
+        "contacts": [
+          [
+            0.03494032809851512,
+            101.4924218783713,
+            26.34244742079269,
+            0.20666666666666667
+          ],
+          [
+            21.559744889552768,
+            57.35926578045583,
+            44.008863435652565,
+            0.5016666666666667
+          ],
+          [
+            -15.057550813570602,
+            19.244014725035363,
+            42.955732285918906,
+            0.705
+          ],
+          [
+            91.67172893372609,
+            14.650845178456864,
+            42.65250911150704,
+            0.825
+          ],
+          [
+            19.920576587061255,
+            4.785689964810456,
+            44.863124148042004,
+            0.9216666666666666
+          ],
+          [
+            4.649386368351365,
+            2.242115403674923,
+            46.803307584872556,
+            0.985
+          ]
+        ],
+        "holds": 5,
+        "repeated": 0,
+        "late_deg": 0.6828775238121989,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.8666666666666668,
+          "path_deg": 21.06497331698595,
+          "starts": 3,
+          "stops": 3,
+          "reversals": 22,
+          "concurrent": 0.9230769230769232,
+          "speed": 26.138013971451752,
+          "acceleration": 832.6096231289646,
+          "jerk": 36565.97531748034,
+          "jerk_per_speed": 1398.9576774049524
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.9666666666666666,
+          "path_deg": 11.160260280018342,
+          "starts": 2,
+          "stops": 2,
+          "reversals": 12,
+          "concurrent": 0.896551724137931,
+          "speed": 11.881943971154243,
+          "acceleration": 245.43583034788676,
+          "jerk": 8366.598398904089,
+          "jerk_per_speed": 704.1439026488976
+        },
+        "longest": 0,
+        "travel": 1.0738217750998857,
+        "triple": false,
+        "level": 0.7,
+        "sign": 0,
+        "angle": -2.5,
+        "marks": {
+          "first_ms": 76.09241150720908,
+          "second_ms": 364.09241150720914,
+          "interval_ms": 288.00000000000006,
+          "read_interval_ms": 300.0,
+          "drift_r": -0.4947111234804977,
+          "rise_r": 3.896503599267584
+        },
+        "forward": [
+          -36.230557179950026,
+          30.590632273217093,
+          27.754948775886408
+        ],
+        "threshold_from_target": -0.5,
+        "group": 5,
+        "offer": 1,
+        "updates": 0,
+        "realized": 0.04013493788640085,
+        "estimate": -2.834609061126322,
+        "prep_path": 1.5999555089630615,
+        "prep_residual": 0.0,
+        "peak": 0.25858108805040647
+      },
+      {
+        "seed": 83418,
+        "flex": true,
+        "role": "frozen",
+        "mode": "slow",
+        "gate": 0.2,
+        "write": 0.23333333333333334,
+        "motion": 0.3,
+        "stopped": 1.0333333333333334,
+        "end": "edge",
+        "ready": false,
+        "active": [
+          false,
+          false,
+          false
+        ],
+        "predictions_ms": [
+          null,
+          11.647692164122647,
+          26.683313226222417
+        ],
+        "contacts": [
+          [
+            0.0005199613953286899,
+            101.68882658434697,
+            13.01905578074196,
+            0.18333333333333332
+          ],
+          [
+            26.77938905254669,
+            74.74554367563394,
+            20.51327360986383,
+            0.48
+          ],
+          [
+            -109.96427245388226,
+            20.92780314087306,
+            56.33239923339139,
+            0.7133333333333333
+          ]
+        ],
+        "holds": 5,
+        "repeated": 0,
+        "late_deg": 1.1849517566140362,
+        "target": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.7333333333333332,
+          "path_deg": 19.90112211233351,
+          "starts": 3,
+          "stops": 3,
+          "reversals": 21,
+          "concurrent": 1.0,
+          "speed": 28.236514874067645,
+          "acceleration": 757.725258750838,
+          "jerk": 29167.91478654964,
+          "jerk_per_speed": 1032.985654094918
+        },
+        "actual": {
+          "seconds": 2.466666666666667,
+          "active_s": 0.9,
+          "path_deg": 12.067779092279777,
+          "starts": 1,
+          "stops": 1,
+          "reversals": 15,
+          "concurrent": 0.8148148148148149,
+          "speed": 13.921240925604964,
+          "acceleration": 294.18214522874496,
+          "jerk": 9146.412104445397,
+          "jerk_per_speed": 657.0112645362417
+        },
+        "longest": 0,
+        "travel": 1.7156901477014885,
+        "triple": false,
+        "level": 0.79,
+        "sign": -1,
+        "angle": 0.0,
+        "marks": {
+          "first_ms": 58.63215416703721,
+          "second_ms": 330.63215416703736,
+          "interval_ms": 272.00000000000017,
+          "read_interval_ms": 266.66666666666663,
+          "drift_r": 0.14988217715619012,
+          "rise_r": 3.900270241305707
+        },
+        "forward": [
+          21.587278926711452,
+          120.56387857590032,
+          124.69086245735609
+        ],
+        "threshold_from_target": 0.3,
+        "group": 5,
+        "offer": 2,
+        "updates": 0,
+        "realized": 0.2312359969123972,
+        "estimate": -0.24636322012756118,
+        "prep_path": 0.16779787339227414,
+        "prep_residual": 0.0,
+        "peak": 0.039358258447416306
+      }
+    ]
+  },
+  "waits": {
+    "learn": [
+      {
+        "seed": 83419,
+        "allowed": false,
+        "wrote": false,
+        "realized": -2.4996540600885013,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83420,
+        "allowed": false,
+        "wrote": false,
+        "realized": -2.4996540600885013,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83421,
+        "allowed": false,
+        "wrote": false,
+        "realized": -2.4996540600885013,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83422,
+        "allowed": false,
+        "wrote": false,
+        "realized": 2.5003462598294335,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83423,
+        "allowed": false,
+        "wrote": false,
+        "realized": 2.5003462598294335,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      },
+      {
+        "seed": 83424,
+        "allowed": false,
+        "wrote": false,
+        "realized": 2.5003462598294335,
+        "estimate": 0.0,
+        "prep_path": 0.0,
+        "prep_residual": 0.0,
+        "peak": 0.0
+      }
+    ],
+    "body": [
+      {
+        "seed": 83419,
+        "allowed": false,
+        "wrote": false,
+        "realized": -0.6525347450189126,
+        "estimate": -2.1764476907127124,
+        "prep_path": 1.1915621453587797,
+        "prep_residual": 0.0,
+        "peak": 0.2284430313359764
+      },
+      {
+        "seed": 83420,
+        "allowed": false,
+        "wrote": false,
+        "realized": -0.19075495988064314,
+        "estimate": -2.7163370924657615,
+        "prep_path": 2.2100018872942697,
+        "prep_residual": 0.0,
+        "peak": 0.2973523646123399
+      },
+      {
+        "seed": 83421,
+        "allowed": false,
+        "wrote": false,
+        "realized": -0.19075495988064314,
+        "estimate": -2.746275452606751,
+        "prep_path": 2.16292481450197,
+        "prep_residual": 0.0,
+        "peak": 0.41778326517898495
+      },
+      {
+        "seed": 83422,
+        "allowed": false,
+        "wrote": false,
+        "realized": 0.42233769393708526,
+        "estimate": 2.309343296979116,
+        "prep_path": 1.3241000236465243,
+        "prep_residual": 0.0,
+        "peak": 0.22991675763001695
+      },
+      {
+        "seed": 83423,
+        "allowed": false,
+        "wrote": false,
+        "realized": 0.1914478153631773,
+        "estimate": 2.735194175074545,
+        "prep_path": 2.2100018872942737,
+        "prep_residual": 0.0,
+        "peak": 0.29735236461234166
+      },
+      {
+        "seed": 83424,
+        "allowed": false,
+        "wrote": false,
+        "realized": 0.6532275592030043,
+        "estimate": 2.1387453510854755,
+        "prep_path": 1.8910136068431065,
+        "prep_residual": 0.0,
+        "peak": 0.3855992150834863
+      }
+    ],
+    "frozen": [
+      {
+        "seed": 83419,
+        "allowed": false,
+        "wrote": false,
+        "realized": -0.6525347450189126,
+        "estimate": -2.1764476907127124,
+        "prep_path": 1.1915621453587797,
+        "prep_residual": 0.0,
+        "peak": 0.2284430313359764
+      },
+      {
+        "seed": 83420,
+        "allowed": false,
+        "wrote": false,
+        "realized": -0.19075495988064314,
+        "estimate": -2.7163370924657615,
+        "prep_path": 2.2100018872942697,
+        "prep_residual": 0.0,
+        "peak": 0.2973523646123399
+      },
+      {
+        "seed": 83421,
+        "allowed": false,
+        "wrote": false,
+        "realized": -0.19075495988064314,
+        "estimate": -2.746275452606751,
+        "prep_path": 2.16292481450197,
+        "prep_residual": 0.0,
+        "peak": 0.41778326517898495
+      },
+      {
+        "seed": 83422,
+        "allowed": false,
+        "wrote": false,
+        "realized": 0.42233769393708526,
+        "estimate": 2.309343296979116,
+        "prep_path": 1.3241000236465243,
+        "prep_residual": 0.0,
+        "peak": 0.22991675763001695
+      },
+      {
+        "seed": 83423,
+        "allowed": false,
+        "wrote": false,
+        "realized": 0.1914478153631773,
+        "estimate": 2.735194175074545,
+        "prep_path": 2.2100018872942737,
+        "prep_residual": 0.0,
+        "peak": 0.29735236461234166
+      },
+      {
+        "seed": 83424,
+        "allowed": false,
+        "wrote": false,
+        "realized": 0.6532275592030043,
+        "estimate": 2.1387453510854755,
+        "prep_path": 1.8910136068431065,
+        "prep_residual": 0.0,
+        "peak": 0.3855992150834863
+      }
+    ]
+  },
+  "hashes": {
+    "artifacts/cl834_crossed_desk/observations.json": "4255757055c50f38c5b890050599e2e45109fea025e7bca7e698065a8c6d60c7",
+    "artifacts/cl834_crossed_desk/part-0.json.gz": "a8068d0412d2ebaa2713f0ffa570accec7ce3486a4f6c8cdcff9c27eeb0409c5",
+    "artifacts/cl834_crossed_desk/part-1.json.gz": "fa2557e7d181e9a9f8e01f2a7c06db522c739475783463d4e5348c2a34757bb4",
+    "artifacts/cl834_crossed_desk/part-2.json.gz": "e8a842c06f968321609349910a55efc23e2caa8254bc442e23042439f646c633",
+    "artifacts/cl834_crossed_desk/part-3.json.gz": "3518383a08474594b90e49fa0dc5503ad427627feccecb7bdb95a3b5673b87de",
+    "artifacts/cl834_crossed_desk/part-4.json.gz": "dc1f4808d21d631e46e60c26c48f46e179b6607ef1859a99cbe231641faf6ab3",
+    "artifacts/cl834_crossed_desk/part-5.json.gz": "ba029d07de54d0f601e2b563b5d2d2a34e071234ca68177dc2151e0e81ea533c"
+  }
+}
