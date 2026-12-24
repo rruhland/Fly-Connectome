@@ -1,0 +1,7 @@
+# CL917 · What would have saved the short games?
+
+Use every recorded CL909 and CL914 carry approach as development data. Reconstruct all native cue states and verify replay of the prior action and legal outcome. Keep the public history, clocks and starts. Independently assess legal return and contact from the same state. No score concatenation.
+
+Compare the carried stroke to its initial forecast alone, to replacing that forecast with the later public measurement at decision time and to fitting the CL907 teacher directly with either initial or later estimate. Later information given early and teacher fits are diagnostic. Split by long history (more than four inward packets), low descending (forecast below 1 m and vertical velocity below −.7 m/s), high (above 1.25 m), opening, and the short games (one or two returns). Report saves, displacements and stable wins at ±1 mm starting height for those five alternatives.
+
+Probe local freedom of the acquired movement on ordinary long histories. Holding the initial forecast fixed, change each joint's integrated movement by ±.06 rad, and separately shift time ±.5 cycles, one at a time. Record all native outcomes. This privileged survey measures the availability of improvements, never a policy. If the later forecast saves at least half of long-history faults and has net gains on both panels, prioritize perception. Otherwise check if simple movement changes can save at least half on both panels before testing experience-based selection. Preserve the failures.
