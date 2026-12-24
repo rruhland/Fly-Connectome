@@ -1,0 +1,5 @@
+# CL926 · Is there time to learn which way to prepare?
+
+CL925 fitted many lost shots only when allowed to choose the starting posture. Replace that freedom with the actual joint reference and actual remaining time at three public events on the 65 flagged follow-ups. Use the CL922 intermediate reading, CL921 first inward observation and the previous legal return. Give each the later cue forecast in hindsight. Count new feasible contacts over CL925 wide, split by earlier wins and losses. Replicate the original wide fit at the cue. Record median additional cycles, plus the fraction of the 28 newly accessible losses with a fit at each time.
+
+This is an optimistic screen. The earliest event precedes the opponent response. Six additional fits on losses using the first inward reading justify testing a predictor on those observations. If only the previous return reaches that threshold, prioritize learning a useful recovery posture before the shot is known. Require actual native outcomes for any play claim.
