@@ -1,0 +1,3 @@
+# CL752 · Follow remaining active CL751 launches to a terminal outcome
+
+Complete every CL751 trajectory with no terminal event at 12 seconds. Replay from the same seed, controller and sensors to 60 seconds with the existing stop behavior. Check prefix equality and reissue all actions, heights and contacts. No change to the original 12-second test or controls. Report any right censoring, total and consecutive active hits, height relative to the 160 mm goal, end readiness and travel after expiry. Keep every original trajectory when comparing results. No additional learned memory, new offers or physical inference.
