@@ -1,0 +1,10 @@
+# CL859 · Can the learner isolate movement from command arithmetic?
+
+[CL858](../cl858_desk_return/README.md) exposed excess opening reversals after carrying inverse evidence from one task into another. For two steps the first issued change equals twice the mean minus the second one. This identity has no body information and can dominate learning. Transfer only prediction errors and measured state differences left over after fitting the part explained by the four command features. Test whether this preserves both movement and task success. Use CL858 native units and the same 18 histories. Compare the unchanged baseline, unrestricted native and four new treatments on exactly the same eight starts. Keep online updates and audit native physics.
+
+1. Residualize by least squares against mean reference change, final issued change before the observation and both initial command lags, independently by horizon across all three pitch axes. Transfer only the resulting residual equations for the four encoder features. The first two horizons contain no outcome evidence. Omit them.
+2. Rotate the three axes of the residual labels at every training time, with the same residual precision.
+3. Use prior predictions on the residual features as labels, preserving the mean.
+4. Omit just horizons one and two from the unrestricted native transfer, as a simple test of whether the two-step identity alone explains the problem.
+
+Require at least CL858 baseline median, no extra zero, at least 80% of baseline total and at least 90% of baseline median opening speed. For the eight matched opening windows require at most 10% higher median measured jerk per speed and at most two extra reversals summed vs baseline. Compare commands and measured motion. If these pass and residual gains at least four returns over baseline, rotated and confidence, with at least two paired wins and positive after dropping its largest gain in each comparison, seek fresh replication. Otherwise stop this transfer rule. Distinguish evidence about the short inverse from protection by effectively ignoring the desk. No qualification claim.
