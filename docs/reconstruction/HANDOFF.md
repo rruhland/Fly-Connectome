@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 24 · CL900
+## Current checkpoint · December 24 · CL904
+
+**Experience helped the first movement. It did not sustain play.** Keep the [open objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve CL694, Reactive 8, standard players and historical studies. [Real reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical tests require explicit authorization and attendance.
+
+- [CL901](../../artifacts/cl901_empty_memory/README.md) traced all three camera misses to the absent left edge on 54/54 candidate observations across players. An empty-room image stopped four hidden holds on fresh observations but lost two timely releases net and still allowed six substitutions. Reject it.
+- [CL902](../../artifacts/cl902_ready_response/README.md) used the same calibration to learn how the actuators respond. Tested 12 simulated first drops per role including extra actuator lag. Active seconds 7 to 9, pairs tied at five, through fourth fell from four to three. Freezing after practice matched all warm pair and fourth outcomes. Keep cold updating. [CL903](../../artifacts/cl903_feedback_state/README.md) found earlier real practice helped forecast the first five exchanges of activation 51. Simulated practice carried little advantage over cold updating later. Adding tracking error and recent velocity lost to command history overall.
+- [CL904](../../artifacts/cl904_table_rhythm/README.md) repeated the table timing comparison on CL902 cold play. Lower jerk, 17 vs 23 active strikes. A single correlation matched every count. Close the timing transfer approach. No qualification, deployment or physical readiness. 65 focused tests passed.
+- **Return to actual table games.** CL895 exposed a first-game loss on restoration. An unannounced change with no visible cue may force one mistake. Consider learning how to respond to the first surprising outcome without spoiling unchanged play. Distinguish movement knowledge, belief about the current body and the ability to gather evidence. Test reuse across genuinely new rapid starts with cold, locked and simple geometric comparisons and restored play. Keep priorities open. Avoid another forecast-only sweep, tuning a release threshold, or practicing on these 12 drops. Any claimed improvement should affect actual game or bounce outcomes and preserve smoothness.
+
+## Previous checkpoint · December 24 · CL900
 
 **A six-second calibration movement helped the first simulated drop. Hidden support still caused false starts.** Keep the [open objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve CL694, Reactive 8, standard players and historical studies. [Real reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical tests require explicit authorization and attendance.
 
