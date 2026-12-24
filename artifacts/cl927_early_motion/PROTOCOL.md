@@ -1,0 +1,7 @@
+# CL927 · Can the arm start to move before a reliable flight projection?
+
+At the first inward observation after earning a return, learn to anticipate the first six joint reference increments of the subsequent stroke by local regression on the raw optical packet. Also test two cycles later using both readings. These times are motivated by CL926 and the many failed flight projections in CL921. Stop at the cue if it comes first. The reader cannot know the future cue delay. Update only after the stroke starts, using the learner's own six issued commands whether the return worked or failed.
+
+Practice on CL909 and predict each of 113 CL914 follow-ups before updating. Compare carry, frozen CL909, restart, mismatched labels and staying still. Score mean Euclidean error of the five-axis average rate, and agreement on pan direction where the actual mean pan exceeds .01 rad per cycle. Lose credit for wrong signs and missing readings. Also inspect the 12 CL926 losses with new options at the first reading across both panels, scoring CL909 in chronological order. They are a diagnostic subset, never an input. The label is a movement the actor chose, including failed ones. It cannot establish the right response.
+
+Advance to a trial of preparatory motion if error beats staying still and scrambled by 30%, at least 90% of resolved directions are right and at least eight of the twelve cases have four or more cycles available and correct resolved pan. Require lower error than frozen and restart to attribute a benefit to continued learning. No native outcome claims.
