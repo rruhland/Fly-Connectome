@@ -1,0 +1,5 @@
+# CL919 · Does asking for the middle exclude legal strokes?
+
+A post hoc check on CL917 found large estimated distances between the ball and racket center at the learned movement time. Test only the long-history decisions where this tangential distance exceeds 55 mm, using the initial forecast, acquired movement and optical body model before looking at the outcome. Preserve every other action.
+
+On those states compare the CL907 teacher to the same optimizer with a horizontal landing region of ±.50 m across and ±.36 m in depth around the usual target. Keep a weak quadratic preference for the middle. Same starts, speeds, arrival estimate, time and budget. Compare the movement fit and the native contact, legal and three-height results against the centered teacher and original policy. Advance a practice source only with more legal returns on both panels and no loss in combined stable count against both references. Check first returns, saves and displacements. Short history uses CL909 revision unchanged throughout. These offline interventions cannot establish a streak or online gain.
