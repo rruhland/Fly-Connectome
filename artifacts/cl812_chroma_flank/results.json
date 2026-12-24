@@ -1,0 +1,4249 @@
+{
+  "receipts": "3518073d1703c1db40c4047461985c20ef257798c7bd644f1ce4eca5056343ab",
+  "passed": false,
+  "archive": {
+    "original": {
+      "releases": {
+        "n": 40,
+        "reasons": {
+          "verified": 33,
+          "missing_flank": 6,
+          "clearance_unconfirmed": 1
+        },
+        "no_lock": 0,
+        "missing_flank": 7,
+        "median_lead": 19.99999999999999,
+        "absent": 7,
+        "late": 7,
+        "accepted": 33,
+        "timely": 26,
+        "premature": 0,
+        "false_start": 0
+      },
+      "waits": {
+        "n": 4,
+        "reasons": {
+          "attachment": 2,
+          "missing_flank": 2
+        },
+        "no_lock": 0,
+        "missing_flank": 4,
+        "median_lead": null,
+        "absent": 4,
+        "late": 0,
+        "accepted": 0,
+        "timely": 0,
+        "premature": 0,
+        "false_start": 0
+      }
+    },
+    "chroma": {
+      "releases": {
+        "n": 40,
+        "reasons": {
+          "verified": 39,
+          "clearance_unconfirmed": 1
+        },
+        "no_lock": 0,
+        "missing_flank": 1,
+        "median_lead": 21.666666666666696,
+        "absent": 1,
+        "late": 7,
+        "accepted": 39,
+        "timely": 32,
+        "premature": 0,
+        "false_start": 0
+      },
+      "waits": {
+        "n": 4,
+        "reasons": {
+          "attachment": 4
+        },
+        "no_lock": 0,
+        "missing_flank": 2,
+        "median_lead": null,
+        "absent": 4,
+        "late": 0,
+        "accepted": 0,
+        "timely": 0,
+        "premature": 0,
+        "false_start": 0
+      }
+    },
+    "gains": [
+      {
+        "seed": 80503,
+        "kind": "drop"
+      },
+      {
+        "seed": 80508,
+        "kind": "drop"
+      },
+      {
+        "seed": 80509,
+        "kind": "drop"
+      },
+      {
+        "seed": 80510,
+        "kind": "drop"
+      },
+      {
+        "seed": 80511,
+        "kind": "drop"
+      },
+      {
+        "seed": 80518,
+        "kind": "drop"
+      },
+      {
+        "seed": 80535,
+        "kind": "drop"
+      }
+    ],
+    "losses": [
+      {
+        "seed": 80502,
+        "kind": "drop"
+      }
+    ],
+    "timely_gains": [
+      {
+        "seed": 80503,
+        "kind": "drop"
+      },
+      {
+        "seed": 80508,
+        "kind": "drop"
+      },
+      {
+        "seed": 80509,
+        "kind": "drop"
+      },
+      {
+        "seed": 80510,
+        "kind": "drop"
+      },
+      {
+        "seed": 80511,
+        "kind": "drop"
+      },
+      {
+        "seed": 80518,
+        "kind": "drop"
+      },
+      {
+        "seed": 80535,
+        "kind": "drop"
+      }
+    ],
+    "timely_losses": [
+      {
+        "seed": 80502,
+        "kind": "drop"
+      }
+    ],
+    "timing": {
+      "same": 31,
+      "earlier": 1,
+      "later": 0
+    }
+  },
+  "fresh": {
+    "original": {
+      "releases": {
+        "n": 16,
+        "reasons": {
+          "verified": 8,
+          "clearance_unconfirmed": 3,
+          "missing_flank": 5
+        },
+        "no_lock": 0,
+        "missing_flank": 6,
+        "median_lead": 27.703951889325396,
+        "absent": 8,
+        "late": 1,
+        "accepted": 8,
+        "timely": 7,
+        "premature": 0,
+        "false_start": 0
+      },
+      "waits": {
+        "n": 48,
+        "reasons": {
+          "attachment": 14,
+          "missing_flank": 13,
+          "identity_veto": 20,
+          "verified": 1
+        },
+        "no_lock": 0,
+        "missing_flank": 26,
+        "median_lead": null,
+        "absent": 47,
+        "late": 0,
+        "accepted": 0,
+        "timely": 0,
+        "premature": 0,
+        "false_start": 1
+      }
+    },
+    "chroma": {
+      "releases": {
+        "n": 16,
+        "reasons": {
+          "verified": 5,
+          "missing_flank": 10,
+          "attachment": 1
+        },
+        "no_lock": 0,
+        "missing_flank": 11,
+        "median_lead": 27.703951889325396,
+        "absent": 11,
+        "late": 0,
+        "accepted": 5,
+        "timely": 5,
+        "premature": 0,
+        "false_start": 0
+      },
+      "waits": {
+        "n": 48,
+        "reasons": {
+          "attachment": 6,
+          "missing_flank": 33,
+          "identity_veto": 9
+        },
+        "no_lock": 0,
+        "missing_flank": 37,
+        "median_lead": null,
+        "absent": 48,
+        "late": 0,
+        "accepted": 0,
+        "timely": 0,
+        "premature": 0,
+        "false_start": 0
+      }
+    },
+    "gains": [
+      {
+        "seed": 81202,
+        "kind": "drop",
+        "color": false,
+        "gray": false
+      },
+      {
+        "seed": 81202,
+        "kind": "retreat",
+        "color": false,
+        "gray": false
+      }
+    ],
+    "losses": [
+      {
+        "seed": 81201,
+        "kind": "drop",
+        "color": false,
+        "gray": true
+      },
+      {
+        "seed": 81201,
+        "kind": "retreat",
+        "color": false,
+        "gray": true
+      },
+      {
+        "seed": 81201,
+        "kind": "retreat",
+        "color": true,
+        "gray": false
+      },
+      {
+        "seed": 81201,
+        "kind": "drop",
+        "color": true,
+        "gray": true
+      },
+      {
+        "seed": 81201,
+        "kind": "retreat",
+        "color": true,
+        "gray": true
+      }
+    ],
+    "timely_gains": [
+      {
+        "seed": 81202,
+        "kind": "drop",
+        "color": false,
+        "gray": false
+      },
+      {
+        "seed": 81202,
+        "kind": "retreat",
+        "color": false,
+        "gray": false
+      }
+    ],
+    "timely_losses": [
+      {
+        "seed": 81201,
+        "kind": "drop",
+        "color": false,
+        "gray": true
+      },
+      {
+        "seed": 81201,
+        "kind": "retreat",
+        "color": false,
+        "gray": true
+      },
+      {
+        "seed": 81201,
+        "kind": "retreat",
+        "color": true,
+        "gray": false
+      },
+      {
+        "seed": 81201,
+        "kind": "drop",
+        "color": true,
+        "gray": true
+      }
+    ],
+    "timing": {
+      "same": 3,
+      "earlier": 0,
+      "later": 0
+    }
+  },
+  "cells": {
+    "neutral_warm": {
+      "original": {
+        "releases": {
+          "n": 4,
+          "reasons": {
+            "verified": 2,
+            "clearance_unconfirmed": 1,
+            "missing_flank": 1
+          },
+          "no_lock": 0,
+          "missing_flank": 1,
+          "median_lead": 27.703951889325396,
+          "absent": 2,
+          "late": 0,
+          "accepted": 2,
+          "timely": 2,
+          "premature": 0,
+          "false_start": 0
+        },
+        "waits": {
+          "n": 12,
+          "reasons": {
+            "attachment": 4,
+            "missing_flank": 2,
+            "identity_veto": 6
+          },
+          "no_lock": 0,
+          "missing_flank": 6,
+          "median_lead": null,
+          "absent": 12,
+          "late": 0,
+          "accepted": 0,
+          "timely": 0,
+          "premature": 0,
+          "false_start": 0
+        }
+      },
+      "chroma": {
+        "releases": {
+          "n": 4,
+          "reasons": {
+            "verified": 4
+          },
+          "no_lock": 0,
+          "missing_flank": 0,
+          "median_lead": 31.729566026452382,
+          "absent": 0,
+          "late": 0,
+          "accepted": 4,
+          "timely": 4,
+          "premature": 0,
+          "false_start": 0
+        },
+        "waits": {
+          "n": 12,
+          "reasons": {
+            "attachment": 4,
+            "missing_flank": 2,
+            "identity_veto": 6
+          },
+          "no_lock": 0,
+          "missing_flank": 4,
+          "median_lead": null,
+          "absent": 12,
+          "late": 0,
+          "accepted": 0,
+          "timely": 0,
+          "premature": 0,
+          "false_start": 0
+        }
+      },
+      "gains": [
+        {
+          "seed": 81202,
+          "kind": "drop",
+          "color": false,
+          "gray": false
+        },
+        {
+          "seed": 81202,
+          "kind": "retreat",
+          "color": false,
+          "gray": false
+        }
+      ],
+      "losses": [],
+      "timely_gains": [
+        {
+          "seed": 81202,
+          "kind": "drop",
+          "color": false,
+          "gray": false
+        },
+        {
+          "seed": 81202,
+          "kind": "retreat",
+          "color": false,
+          "gray": false
+        }
+      ],
+      "timely_losses": [],
+      "timing": {
+        "same": 2,
+        "earlier": 0,
+        "later": 0
+      }
+    },
+    "neutral_gray": {
+      "original": {
+        "releases": {
+          "n": 4,
+          "reasons": {
+            "verified": 2,
+            "clearance_unconfirmed": 1,
+            "missing_flank": 1
+          },
+          "no_lock": 0,
+          "missing_flank": 1,
+          "median_lead": 27.703951889325396,
+          "absent": 2,
+          "late": 0,
+          "accepted": 2,
+          "timely": 2,
+          "premature": 0,
+          "false_start": 0
+        },
+        "waits": {
+          "n": 12,
+          "reasons": {
+            "attachment": 4,
+            "missing_flank": 2,
+            "identity_veto": 6
+          },
+          "no_lock": 0,
+          "missing_flank": 6,
+          "median_lead": null,
+          "absent": 12,
+          "late": 0,
+          "accepted": 0,
+          "timely": 0,
+          "premature": 0,
+          "false_start": 0
+        }
+      },
+      "chroma": {
+        "releases": {
+          "n": 4,
+          "reasons": {
+            "missing_flank": 4
+          },
+          "no_lock": 0,
+          "missing_flank": 4,
+          "median_lead": null,
+          "absent": 4,
+          "late": 0,
+          "accepted": 0,
+          "timely": 0,
+          "premature": 0,
+          "false_start": 0
+        },
+        "waits": {
+          "n": 12,
+          "reasons": {
+            "missing_flank": 12
+          },
+          "no_lock": 0,
+          "missing_flank": 12,
+          "median_lead": null,
+          "absent": 12,
+          "late": 0,
+          "accepted": 0,
+          "timely": 0,
+          "premature": 0,
+          "false_start": 0
+        }
+      },
+      "gains": [],
+      "losses": [
+        {
+          "seed": 81201,
+          "kind": "drop",
+          "color": false,
+          "gray": true
+        },
+        {
+          "seed": 81201,
+          "kind": "retreat",
+          "color": false,
+          "gray": true
+        }
+      ],
+      "timely_gains": [],
+      "timely_losses": [
+        {
+          "seed": 81201,
+          "kind": "drop",
+          "color": false,
+          "gray": true
+        },
+        {
+          "seed": 81201,
+          "kind": "retreat",
+          "color": false,
+          "gray": true
+        }
+      ],
+      "timing": {
+        "same": 0,
+        "earlier": 0,
+        "later": 0
+      }
+    },
+    "color_warm": {
+      "original": {
+        "releases": {
+          "n": 4,
+          "reasons": {
+            "verified": 2,
+            "missing_flank": 2
+          },
+          "no_lock": 0,
+          "missing_flank": 2,
+          "median_lead": 27.703951889325396,
+          "absent": 2,
+          "late": 0,
+          "accepted": 2,
+          "timely": 2,
+          "premature": 0,
+          "false_start": 0
+        },
+        "waits": {
+          "n": 12,
+          "reasons": {
+            "attachment": 2,
+            "missing_flank": 7,
+            "identity_veto": 3
+          },
+          "no_lock": 0,
+          "missing_flank": 9,
+          "median_lead": null,
+          "absent": 12,
+          "late": 0,
+          "accepted": 0,
+          "timely": 0,
+          "premature": 0,
+          "false_start": 0
+        }
+      },
+      "chroma": {
+        "releases": {
+          "n": 4,
+          "reasons": {
+            "verified": 1,
+            "attachment": 1,
+            "missing_flank": 2
+          },
+          "no_lock": 0,
+          "missing_flank": 3,
+          "median_lead": 27.703951889325396,
+          "absent": 3,
+          "late": 0,
+          "accepted": 1,
+          "timely": 1,
+          "premature": 0,
+          "false_start": 0
+        },
+        "waits": {
+          "n": 12,
+          "reasons": {
+            "attachment": 2,
+            "missing_flank": 7,
+            "identity_veto": 3
+          },
+          "no_lock": 0,
+          "missing_flank": 9,
+          "median_lead": null,
+          "absent": 12,
+          "late": 0,
+          "accepted": 0,
+          "timely": 0,
+          "premature": 0,
+          "false_start": 0
+        }
+      },
+      "gains": [],
+      "losses": [
+        {
+          "seed": 81201,
+          "kind": "retreat",
+          "color": true,
+          "gray": false
+        }
+      ],
+      "timely_gains": [],
+      "timely_losses": [
+        {
+          "seed": 81201,
+          "kind": "retreat",
+          "color": true,
+          "gray": false
+        }
+      ],
+      "timing": {
+        "same": 1,
+        "earlier": 0,
+        "later": 0
+      }
+    },
+    "color_gray": {
+      "original": {
+        "releases": {
+          "n": 4,
+          "reasons": {
+            "verified": 2,
+            "clearance_unconfirmed": 1,
+            "missing_flank": 1
+          },
+          "no_lock": 0,
+          "missing_flank": 2,
+          "median_lead": 11.037285222658719,
+          "absent": 2,
+          "late": 1,
+          "accepted": 2,
+          "timely": 1,
+          "premature": 0,
+          "false_start": 0
+        },
+        "waits": {
+          "n": 12,
+          "reasons": {
+            "attachment": 4,
+            "missing_flank": 2,
+            "identity_veto": 5,
+            "verified": 1
+          },
+          "no_lock": 0,
+          "missing_flank": 5,
+          "median_lead": null,
+          "absent": 11,
+          "late": 0,
+          "accepted": 0,
+          "timely": 0,
+          "premature": 0,
+          "false_start": 1
+        }
+      },
+      "chroma": {
+        "releases": {
+          "n": 4,
+          "reasons": {
+            "missing_flank": 4
+          },
+          "no_lock": 0,
+          "missing_flank": 4,
+          "median_lead": null,
+          "absent": 4,
+          "late": 0,
+          "accepted": 0,
+          "timely": 0,
+          "premature": 0,
+          "false_start": 0
+        },
+        "waits": {
+          "n": 12,
+          "reasons": {
+            "missing_flank": 12
+          },
+          "no_lock": 0,
+          "missing_flank": 12,
+          "median_lead": null,
+          "absent": 12,
+          "late": 0,
+          "accepted": 0,
+          "timely": 0,
+          "premature": 0,
+          "false_start": 0
+        }
+      },
+      "gains": [],
+      "losses": [
+        {
+          "seed": 81201,
+          "kind": "drop",
+          "color": true,
+          "gray": true
+        },
+        {
+          "seed": 81201,
+          "kind": "retreat",
+          "color": true,
+          "gray": true
+        }
+      ],
+      "timely_gains": [],
+      "timely_losses": [
+        {
+          "seed": 81201,
+          "kind": "drop",
+          "color": true,
+          "gray": true
+        }
+      ],
+      "timing": {
+        "same": 0,
+        "earlier": 0,
+        "later": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "seed": 80501,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 19,
+      "positive": true,
+      "last": 5,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 15.000000000000014,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 15.000000000000014,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80502,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 18,
+      "positive": true,
+      "last": 4,
+      "original": {
+        "reason": "verified",
+        "at": 0.13333333333333333,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": 49.999999999999986,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "clearance_unconfirmed",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80503,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 73,
+      "positive": true,
+      "last": 59,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 40.33333333333333,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80504,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 20,
+      "positive": true,
+      "last": 5,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 21.666666666666696,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 21.666666666666696,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80505,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 19,
+      "positive": true,
+      "last": 5,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 15.000000000000014,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 15.000000000000014,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80506,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 17,
+      "positive": true,
+      "last": 5,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 21.666666666666696,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 21.666666666666696,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80541,
+      "kind": "carry",
+      "mode": "roll",
+      "frames": 73,
+      "positive": false,
+      "last": 59,
+      "original": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80507,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 18,
+      "positive": true,
+      "last": 4,
+      "original": {
+        "reason": "verified",
+        "at": 0.13333333333333333,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": 56.66666666666667,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.13333333333333333,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": 56.66666666666667,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80508,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 74,
+      "positive": true,
+      "last": 59,
+      "original": {
+        "reason": "clearance_unconfirmed",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 30.00000000000003,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80509,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 74,
+      "positive": true,
+      "last": 59,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 44.999999999999986,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80510,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 72,
+      "positive": true,
+      "last": 59,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 43.333333333333336,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80511,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 73,
+      "positive": true,
+      "last": 59,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 43.333333333333336,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80512,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 20,
+      "positive": true,
+      "last": 6,
+      "original": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 3,
+        "lead_ms": -10.000000000000009,
+        "accepted": true,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 3,
+        "lead_ms": -10.000000000000009,
+        "accepted": true,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80513,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 20,
+      "positive": true,
+      "last": 5,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 2,
+        "lead_ms": 41.666666666666686,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 41.666666666666686,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80514,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 19,
+      "positive": true,
+      "last": 5,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 21.666666666666696,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 21.666666666666696,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80515,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 20,
+      "positive": true,
+      "last": 6,
+      "original": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": -15.000000000000014,
+        "accepted": true,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": -15.000000000000014,
+        "accepted": true,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80516,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 17,
+      "positive": true,
+      "last": 5,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 46.66666666666669,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 46.66666666666669,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80542,
+      "kind": "carry",
+      "mode": "slow",
+      "frames": 74,
+      "positive": false,
+      "last": 59,
+      "original": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 5,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 5,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80517,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 20,
+      "positive": true,
+      "last": 6,
+      "original": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 8.333333333333332,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 8.333333333333332,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80518,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 72,
+      "positive": true,
+      "last": 59,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 13.333333333333336,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80519,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 20,
+      "positive": true,
+      "last": 5,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": 28.33333333333332,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": 28.33333333333332,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80520,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 20,
+      "positive": true,
+      "last": 6,
+      "original": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": -19.99999999999999,
+        "accepted": true,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": -19.99999999999999,
+        "accepted": true,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80521,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 20,
+      "positive": true,
+      "last": 5,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 38.33333333333336,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 38.33333333333336,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80522,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 18,
+      "positive": true,
+      "last": 5,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 16.666666666666664,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 2,
+        "lead_ms": 16.666666666666664,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80523,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 20,
+      "positive": true,
+      "last": 6,
+      "original": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 3.3333333333332993,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 3.3333333333332993,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80524,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 20,
+      "positive": true,
+      "last": 5,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": 43.333333333333336,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": 43.333333333333336,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80525,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 20,
+      "positive": true,
+      "last": 6,
+      "original": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 6.666666666666654,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 6.666666666666654,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80526,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 21,
+      "positive": true,
+      "last": 6,
+      "original": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": -8.333333333333359,
+        "accepted": true,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": -8.333333333333359,
+        "accepted": true,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80543,
+      "kind": "carry",
+      "mode": "slow",
+      "frames": 75,
+      "positive": false,
+      "last": 59,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 5,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 5,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80527,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 21,
+      "positive": true,
+      "last": 6,
+      "original": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 8.333333333333332,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 8.333333333333332,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80528,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 20,
+      "positive": true,
+      "last": 6,
+      "original": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": -19.99999999999999,
+        "accepted": true,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": -19.99999999999999,
+        "accepted": true,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80529,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 20,
+      "positive": true,
+      "last": 6,
+      "original": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 3,
+        "lead_ms": -10.000000000000009,
+        "accepted": true,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 3,
+        "lead_ms": -10.000000000000009,
+        "accepted": true,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80530,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 20,
+      "positive": true,
+      "last": 6,
+      "original": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": -15.000000000000014,
+        "accepted": true,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": -15.000000000000014,
+        "accepted": true,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80531,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 18,
+      "positive": true,
+      "last": 5,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 18.33333333333334,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 18.33333333333334,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80532,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 19,
+      "positive": true,
+      "last": 4,
+      "original": {
+        "reason": "verified",
+        "at": 0.13333333333333333,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 73.66666666666666,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.13333333333333333,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 73.66666666666666,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80533,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 20,
+      "positive": true,
+      "last": 5,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 13.333333333333364,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 13.333333333333364,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80534,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 19,
+      "positive": true,
+      "last": 4,
+      "original": {
+        "reason": "verified",
+        "at": 0.13333333333333333,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 71.66666666666669,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.13333333333333333,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 71.66666666666669,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80535,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 72,
+      "positive": true,
+      "last": 59,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.13333333333333333,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": 69.99999999999999,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80536,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 19,
+      "positive": true,
+      "last": 5,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 23.333333333333346,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 23.333333333333346,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80544,
+      "kind": "carry",
+      "mode": "roll",
+      "frames": 75,
+      "positive": false,
+      "last": 59,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80537,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 19,
+      "positive": true,
+      "last": 5,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 3,
+        "lead_ms": 19.99999999999999,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.13333333333333333,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 53.333333333333314,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80538,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 18,
+      "positive": true,
+      "last": 5,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 19.99999999999999,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 19.99999999999999,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80539,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 18,
+      "positive": true,
+      "last": 5,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 44.999999999999986,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 44.999999999999986,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 80540,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 19,
+      "positive": true,
+      "last": 5,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 46.66666666666669,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 46.66666666666669,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 28,
+      "positive": true,
+      "color": false,
+      "gray": false,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 27.703951889325396,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 27.703951889325396,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "retreat",
+      "mode": "roll",
+      "frames": 28,
+      "positive": true,
+      "color": false,
+      "gray": false,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 27.703951889325396,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 27.703951889325396,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "carry",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": false,
+      "original": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 5,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 5,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "gravity",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": false,
+      "original": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "hidden",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": false,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "vanish",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": false,
+      "original": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "cover",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": false,
+      "original": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "near",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": false,
+      "original": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 28,
+      "positive": true,
+      "color": false,
+      "gray": true,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 27.703951889325396,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "retreat",
+      "mode": "roll",
+      "frames": 28,
+      "positive": true,
+      "color": false,
+      "gray": true,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 27.703951889325396,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "carry",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": true,
+      "original": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 5,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 5,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "gravity",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": true,
+      "original": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "hidden",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": true,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "vanish",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": true,
+      "original": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 2,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "cover",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": true,
+      "original": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 2,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "near",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": true,
+      "original": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 28,
+      "positive": true,
+      "color": true,
+      "gray": false,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 27.703951889325396,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 27.703951889325396,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "retreat",
+      "mode": "roll",
+      "frames": 28,
+      "positive": true,
+      "color": true,
+      "gray": false,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 27.703951889325396,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "carry",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": false,
+      "original": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 5,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 5,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "gravity",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": false,
+      "original": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "hidden",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": false,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "vanish",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": false,
+      "original": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "cover",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": false,
+      "original": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "near",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": false,
+      "original": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "drop",
+      "mode": "roll",
+      "frames": 28,
+      "positive": true,
+      "color": true,
+      "gray": true,
+      "original": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 27.703951889325396,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "retreat",
+      "mode": "roll",
+      "frames": 28,
+      "positive": true,
+      "color": true,
+      "gray": true,
+      "original": {
+        "reason": "verified",
+        "at": 0.2,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": -5.629381444007958,
+        "accepted": true,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "carry",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": true,
+      "original": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 5,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 5,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "gravity",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": true,
+      "original": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "hidden",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": true,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "vanish",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": true,
+      "original": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 2,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "cover",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": true,
+      "original": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 2,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81201,
+      "kind": "near",
+      "mode": "roll",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": true,
+      "original": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 28,
+      "positive": true,
+      "color": false,
+      "gray": false,
+      "original": {
+        "reason": "clearance_unconfirmed",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 35.75518016357937,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "retreat",
+      "mode": "slow",
+      "frames": 28,
+      "positive": true,
+      "color": false,
+      "gray": false,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 2,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "verified",
+        "at": 0.16666666666666666,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": 35.75518016357937,
+        "accepted": true,
+        "timely": true,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "carry",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": false,
+      "original": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 5,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 5,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "gravity",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": false,
+      "original": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "hidden",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": false,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "vanish",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": false,
+      "original": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "cover",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": false,
+      "original": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "near",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": false,
+      "original": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 28,
+      "positive": true,
+      "color": false,
+      "gray": true,
+      "original": {
+        "reason": "clearance_unconfirmed",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 2,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "retreat",
+      "mode": "slow",
+      "frames": 28,
+      "positive": true,
+      "color": false,
+      "gray": true,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 2,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 2,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "carry",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": true,
+      "original": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 5,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 5,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "gravity",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": true,
+      "original": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "hidden",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": true,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "vanish",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": true,
+      "original": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "cover",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": true,
+      "original": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "near",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": false,
+      "gray": true,
+      "original": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 2,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 28,
+      "positive": true,
+      "color": true,
+      "gray": false,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "retreat",
+      "mode": "slow",
+      "frames": 28,
+      "positive": true,
+      "color": true,
+      "gray": false,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "carry",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": false,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 5,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 5,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "gravity",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": false,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "hidden",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": false,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "vanish",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": false,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "cover",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": false,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "near",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": false,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 2,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 2,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "drop",
+      "mode": "slow",
+      "frames": 28,
+      "positive": true,
+      "color": true,
+      "gray": true,
+      "original": {
+        "reason": "clearance_unconfirmed",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 2,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "retreat",
+      "mode": "slow",
+      "frames": 28,
+      "positive": true,
+      "color": true,
+      "gray": true,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 2,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 2,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "carry",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": true,
+      "original": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 5,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 5,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "gravity",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": true,
+      "original": {
+        "reason": "attachment",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "hidden",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": true,
+      "original": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "vanish",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": true,
+      "original": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "cover",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": true,
+      "original": {
+        "reason": "identity_veto",
+        "at": null,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 1,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 3,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    },
+    {
+      "seed": 81202,
+      "kind": "near",
+      "mode": "slow",
+      "frames": 28,
+      "positive": false,
+      "color": true,
+      "gray": true,
+      "original": {
+        "reason": "verified",
+        "at": 0.1,
+        "lock": true,
+        "missing_flank": false,
+        "evidence": 2,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": true
+      },
+      "chroma": {
+        "reason": "missing_flank",
+        "at": null,
+        "lock": true,
+        "missing_flank": true,
+        "evidence": 4,
+        "lead_ms": null,
+        "accepted": false,
+        "timely": false,
+        "premature": false,
+        "false_start": false
+      }
+    }
+  ]
+}
