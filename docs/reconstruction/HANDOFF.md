@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 24 · CL868
+## Current checkpoint · December 24 · CL871
+
+**The latest ball estimate helped on repeat drops and lost its advantage at switches. A delayed optical observation can measure small changes in flight time.** Keep the [short objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve pinned studies, CL694, Reactive 8 and standard players. Use [the real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware access, motor settings, private data or live launchers. Physical tests require explicit authorization and attendance.
+
+- [CL869](../../artifacts/cl869_rebound_power/README.md) tested 24 two-second drops plus four waits per arm in four fresh histories in CL864 rooms with CL866 position feedback. Vary the ball and restore it. Four missed drops per role. A bounded inverse raised second-contact speed but edge exits rose from 5 to 14. Reject it. With the original inverse, carrying the latest observed rebound ratio raised pairs 16 to 18 and runs through fourth 10 to 12. Median 2 to 2.5.
+- [CL870](../../artifacts/cl870_rebound_controls/README.md) matched both totals assuming the weaker ball after one observation. Latest gained fourths on two repeats, losing two at changes vs that guess. Freezing the first estimate earned 67 active hits vs 63 latest. Censored. Stop latest-only carry. Keep 86912 as a saved run and 86913 as a displaced one.
+- [CL871](../../artifacts/cl871_lift_probe/README.md) measured the difference in flight time between two actions from the public camera. Correct direction on 19/20 but the stronger action gained just 6 ms at the median. Stop the action perturbation. The paired contrast cannot be observed in a single drop. 41 focused tests passed.
+- **Open question.** Can the learner separate the effect of its own actions from ball properties or changes in what it sees? Earlier timing accuracy alone failed in CL791 and CL794. Avoid repeating a scalar recall or a gain sweep. Distinguish acquired skill from continued improvement with frozen and simple controls, including after restoration. Do not lose sight of active table retention. No hardware or table qualification here.
+
+## Previous checkpoint · December 24 · CL868
 
 **Simple position feedback prolonged two flexible-paddle runs from 6 and 7 active bounces to 40 and 83+. Median still 2.5.** Keep the [short objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve pinned studies, CL694, Reactive 8 and standard players. Use [the real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware access, motor settings, private data or live launchers. Physical tests require explicit authorization and attendance.
 
