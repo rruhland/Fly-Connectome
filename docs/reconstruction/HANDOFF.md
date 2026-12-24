@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 24 · CL874
+## Current checkpoint · December 24 · CL878
+
+**The CL874 gain disappeared without one streak. The applied command experiment identified a cause of simulated shoulder and elbow oscillation.** Keep the [short objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve pinned studies, CL694, Reactive 8 and standard players. Use [the real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware access, motor settings, private data or live launchers. Physical tests require explicit authorization and attendance.
+
+- [CL875](../../artifacts/cl875_plain_update/README.md) tested the final eight development starts. Uniform confidence made 22 vs frozen 20, original 19 and fixed 17. Remove start three and all comparisons reverse. Stop. Both difficult openings (8919 and 6484) had contact but original shots landed short.
+- [CL876](../../artifacts/cl876_bound_labels/README.md) located all 781 one-step label mismatches at shoulder and elbow limits. Training on the applied increment gave 27 returns but no gain excluding the second start. Opening turns rose from 14 to 73. Omitting clamped labels gave 18 and 42 turns.
+- [CL877](../../artifacts/cl877_turn_source/README.md) held observations fixed. Restoring only the longer readout gave 45 reference turns vs 84 applied and 103 restoring short. [CL878](../../artifacts/cl878_horizon_read/README.md) confirmed the direction in native play. Using only short updates cut measured turns to 27 vs 71 with only long. Still too rough. No player promoted. 72 new assisted games verified under native physics. No physical trial or qualification.
+- **Open direction.** The inverse learns how to repeat its own proposals even when the shot falls short. Change what is learned about the effect on the ball. Consider using the public observation history through a flight to distinguish too short from too long after an unsuccessful action. Look at CL642–643 and CL659 first. Check if lessons from an error actually help a different shot and transfer to bouncing. Avoid further tuning of horizons and update strength.
+
+## Previous checkpoint · December 24 · CL874
 
 **A simpler online update gave 29 legal returns vs 19 ordinary online and 20 frozen across eight starts. Its median was three.** Keep the [short objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve pinned studies, CL694, Reactive 8 and standard players. Use [the real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware access, motor settings, private data or live launchers. Physical tests require explicit authorization and attendance.
 
