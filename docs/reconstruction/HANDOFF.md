@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 24 · CL882
+## Current checkpoint · December 24 · CL885
+
+**Ten of 16 optimized returns on the high damping challenge disappeared when only the physics step around contact changed.** Keep the [short objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve the native engine, pinned studies, CL694, Reactive 8 and standard players. Use [the real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware access, motor settings, private data or live launchers. Physical tests require explicit authorization and attendance.
+
+- [CL883](../../artifacts/cl883_velocity_space/README.md) used an offline teacher on 24 TT6 medium openings. Changing five joint positions and speeds gave 16 nominal wins vs zero. Six passed ±1 mm and measured reversals rose from 36 to 67. Do not distill.
+- [CL884](../../artifacts/cl884_motion_reuse/README.md) found just one of those six passed intermediate heights. Borrowing an adjustment increased forward speed in 461/547 paired medium contacts but only four openings had any borrowed movement that passed all five heights.
+- [CL885](../../artifacts/cl885_contact_resolution/README.md) reduced the step locally while preserving command times. Median height sensitivity .501 to .148 m/s at 8×, six nominal wins. Stock original kept 21 wins and gained one. This is a diagnostic about optimizing the simulator. No player, qualification, physical or learning gain. 38 focused tests passed.
+- **Open direction.** Move back to actual learning on the user's bouncing problem. Check whether a lesson about action effects from a table attempt predicts the consequence of a different movement on a new drop. A win on the teacher's own shot is unreliable. Consider separating table-specific timing, the arm's lag and overshoot, and the ball response. Use an actual change of behavior, frozen and wrong-association controls, public observations and active retention. Avoid returning to a larger search over the same teacher movements.
+
+## Previous checkpoint · December 24 · CL882
 
 **One observed impact distinguished two simulated paddle responses on 24 of 24 paired openings. Choosing a compensating movement remains unsolved.** Keep the [short objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve pinned studies, CL694, Reactive 8 and standard players. Use [the real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware access, motor settings, private data or live launchers. Physical tests require explicit authorization and attendance.
 
