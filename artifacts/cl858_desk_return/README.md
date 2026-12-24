@@ -24,7 +24,7 @@ The extra opening analysis is retrospective. Compare the exact same first 500 ms
 | Clock | 148.2 | 1378 | 0 / 52 / 62 / 10 / 0 | 141 | 34.01 |
 | Confidence | 143.7 | 889 | 0 / 8 / 3 / 10 / 0 | 32 | 24.87 |
 
-Measured opening jerk per speed rose on all eight starts for both desk transfers. Over whole play, joints also moved after individual reference changes stopped. One or more reversals occurred in 100/105 baseline, 121/122 native, 118/123 clock and 110/111 confidence holds of at least 100 ms. These holds can occur while other joints move. No joining across feeds or extrapolation past the recording. This characterizes the simulator only. It cannot establish the cause of a real shoulder rebound.
+Measured opening jerk per speed rose on all eight starts for both desk transfers. Over whole play, joints also moved after individual reference changes stopped. One or more reversals occurred in 100/105 baseline, 121/122 native, 120/123 clock and 103/111 confidence holds of at least 100 ms. These holds can occur while other joints move. No joining across feeds or extrapolation past the recording. This characterizes the simulator only. It cannot establish the cause of a real shoulder rebound.
 
 ## What crossed the switch
 
