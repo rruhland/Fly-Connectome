@@ -22,6 +22,8 @@ Smooth continuous motion across the whole arm matters in both tasks. Evaluate al
 
 [CL729](../../artifacts/cl729_recorded_motion/README.md) supplies an encoder-visible settling test from a public shoulder, elbow and wrist trace. Include both disturbance directions and zero, independently of blade compliance, in comparisons of candidate timing and control. Keep an unaltered reference. Repeat starts on matched releases and track changes in motion, strikes gained and lost, and recovery. Superimposing a single measured deviation on modeled lag may exaggerate motion. Do not treat this as a calibrated mechanical model or assume that the cause is inertia.
 
+[CL753](../../artifacts/cl753_repeat_settling/README.md) adds bounded repeated settling on the same motion trigger. Use it as a distinct stress case alongside zero and single disturbance, retaining both polarities. The repeated response overpredicts late motion on real hold 51. Include measured motion after stopping, and avoid inferring a cause or a corrective hardware setting from these simulations.
+
 ## First evidence to check
 
 [CL694](../../artifacts/cl694_encounter_repeat/README.md) showed an advantage for online joint updates on aided simulation starts. Every paired gain first changed commands after initial contact. [Desk 65](https://github.com/rruhland/Fly-Connectome/tree/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/artifacts/real_bouncing/desk65) observed a first lift and no logged return phase across eight activations. Two recordings show the paddle settling around the next low. There is no measured rate per offered release or verified benefit of learning on the real arm. [CL695](../../artifacts/cl695_desk_timing/PROTOCOL.md) begins with the timing of evidence relative to motion.

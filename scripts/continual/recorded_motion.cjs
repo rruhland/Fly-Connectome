@@ -74,10 +74,9 @@ function create(role,polarity) {
 }
 
 // Only the environment sees the disturbance direction and arm configuration.
-function environment(play,polarity,swap=false) {
+function environment(play,polarity,swap=false,residual=new Residual(polarity)) {
   check([-1,0,1].includes(polarity),"Invalid disturbance");
   const motor=arm(gain,"curve",swap);
-  const residual=new Residual(polarity);
   let q=ready,j=0;
   return observation=>{
     const actual=add(q,residual.at(j));

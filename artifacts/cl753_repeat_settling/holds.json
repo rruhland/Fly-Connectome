@@ -1,0 +1,2287 @@
+[
+  {
+    "id": 51,
+    "start": 733.19,
+    "stop": 933.72,
+    "triggers": [
+      5,
+      21
+    ],
+    "applied": [
+      {
+        "t": 5.21,
+        "sign": 1
+      },
+      {
+        "t": 21.21,
+        "sign": -1
+      }
+    ],
+    "tail": {
+      "observed": {
+        "path": 0.09000000000000002,
+        "late": 0.09000000000000002,
+        "reversals": 0,
+        "increment_mae": 0
+      },
+      "nominal": {
+        "path": 0.439453125,
+        "late": 0.087890625,
+        "reversals": 0,
+        "increment_mae": 0.08824218750000001
+      },
+      "single": {
+        "path": 0.439453125,
+        "late": 0.087890625,
+        "reversals": 0,
+        "increment_mae": 0.08824218750000001
+      },
+      "opposite": {
+        "path": 0.439453125,
+        "late": 0.087890625,
+        "reversals": 0,
+        "increment_mae": 0.08824218750000001
+      },
+      "repeat": {
+        "path": 0.966796875,
+        "late": 0.3515625,
+        "reversals": 1,
+        "increment_mae": 0.1461328125
+      },
+      "inverse": {
+        "path": 0.52734375,
+        "late": 0.3515625,
+        "reversals": 0,
+        "increment_mae": 0.10289062500000001
+      }
+    },
+    "rows": [
+      {
+        "ms": 0,
+        "observed": 0,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": 0,
+        "inverse": 0
+      },
+      {
+        "ms": 33.95,
+        "observed": 0,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": 0,
+        "inverse": 0
+      },
+      {
+        "ms": 66.97,
+        "observed": 0,
+        "nominal": -0.087890625,
+        "single": -0.087890625,
+        "opposite": -0.087890625,
+        "repeat": -0.087890625,
+        "inverse": -0.087890625
+      },
+      {
+        "ms": 100.22,
+        "observed": 0.09,
+        "nominal": -0.17578125,
+        "single": -0.17578125,
+        "opposite": -0.17578125,
+        "repeat": -0.17578125,
+        "inverse": -0.17578125
+      },
+      {
+        "ms": 133.73,
+        "observed": 0.18,
+        "nominal": -0.3515625,
+        "single": -0.3515625,
+        "opposite": -0.3515625,
+        "repeat": -0.3515625,
+        "inverse": -0.3515625
+      },
+      {
+        "ms": 166.86,
+        "observed": -0.18,
+        "nominal": -0.615234375,
+        "single": -0.615234375,
+        "opposite": -0.615234375,
+        "repeat": -0.615234375,
+        "inverse": -0.615234375
+      },
+      {
+        "ms": 200.11,
+        "observed": -0.62,
+        "nominal": -0.87890625,
+        "single": -0.703125,
+        "opposite": -1.0546875,
+        "repeat": -0.703125,
+        "inverse": -1.0546875
+      },
+      {
+        "ms": 233.43,
+        "observed": -1.23,
+        "nominal": -1.142578125,
+        "single": -0.966796875,
+        "opposite": -1.23046875,
+        "repeat": -0.966796875,
+        "inverse": -1.23046875
+      },
+      {
+        "ms": 266.69,
+        "observed": -1.58,
+        "nominal": -1.318359375,
+        "single": -1.23046875,
+        "opposite": -1.318359375,
+        "repeat": -1.23046875,
+        "inverse": -1.318359375
+      },
+      {
+        "ms": 300.1,
+        "observed": -1.41,
+        "nominal": -1.40625,
+        "single": -1.494140625,
+        "opposite": -1.318359375,
+        "repeat": -1.494140625,
+        "inverse": -1.318359375
+      },
+      {
+        "ms": 333.44,
+        "observed": -1.32,
+        "nominal": -1.494140625,
+        "single": -1.7578125,
+        "opposite": -1.23046875,
+        "repeat": -1.7578125,
+        "inverse": -1.23046875
+      },
+      {
+        "ms": 366.94,
+        "observed": -1.23,
+        "nominal": -1.494140625,
+        "single": -1.669921875,
+        "opposite": -1.40625,
+        "repeat": -1.669921875,
+        "inverse": -1.40625
+      },
+      {
+        "ms": 399.84,
+        "observed": -1.23,
+        "nominal": -1.58203125,
+        "single": -1.58203125,
+        "opposite": -1.494140625,
+        "repeat": -1.58203125,
+        "inverse": -1.494140625
+      },
+      {
+        "ms": 432.94,
+        "observed": -1.23,
+        "nominal": -1.58203125,
+        "single": -1.494140625,
+        "opposite": -1.58203125,
+        "repeat": -1.494140625,
+        "inverse": -1.58203125
+      },
+      {
+        "ms": 466.95,
+        "observed": -1.23,
+        "nominal": -1.58203125,
+        "single": -1.494140625,
+        "opposite": -1.669921875,
+        "repeat": -1.494140625,
+        "inverse": -1.669921875
+      },
+      {
+        "ms": 500.42,
+        "observed": -1.41,
+        "nominal": -1.58203125,
+        "single": -1.494140625,
+        "opposite": -1.669921875,
+        "repeat": -1.494140625,
+        "inverse": -1.669921875
+      },
+      {
+        "ms": 533.7,
+        "observed": -1.41,
+        "nominal": -1.494140625,
+        "single": -1.494140625,
+        "opposite": -1.494140625,
+        "repeat": -1.494140625,
+        "inverse": -1.494140625
+      },
+      {
+        "ms": 566.94,
+        "observed": -1.41,
+        "nominal": -1.40625,
+        "single": -1.40625,
+        "opposite": -1.40625,
+        "repeat": -1.40625,
+        "inverse": -1.40625
+      },
+      {
+        "ms": 599.94,
+        "observed": -1.32,
+        "nominal": -1.318359375,
+        "single": -1.318359375,
+        "opposite": -1.318359375,
+        "repeat": -1.318359375,
+        "inverse": -1.318359375
+      },
+      {
+        "ms": 632.98,
+        "observed": -0.88,
+        "nominal": -1.0546875,
+        "single": -1.0546875,
+        "opposite": -1.0546875,
+        "repeat": -1.0546875,
+        "inverse": -1.0546875
+      },
+      {
+        "ms": 667.05,
+        "observed": -0.79,
+        "nominal": -0.791015625,
+        "single": -0.791015625,
+        "opposite": -0.791015625,
+        "repeat": -0.791015625,
+        "inverse": -0.791015625
+      },
+      {
+        "ms": 700.2,
+        "observed": -0.62,
+        "nominal": -0.615234375,
+        "single": -0.615234375,
+        "opposite": -0.615234375,
+        "repeat": -0.615234375,
+        "inverse": -0.615234375
+      },
+      {
+        "ms": 733.19,
+        "observed": -0.53,
+        "nominal": -0.439453125,
+        "single": -0.439453125,
+        "opposite": -0.439453125,
+        "repeat": -0.615234375,
+        "inverse": -0.263671875
+      },
+      {
+        "ms": 766.93,
+        "observed": -0.53,
+        "nominal": -0.3515625,
+        "single": -0.3515625,
+        "opposite": -0.3515625,
+        "repeat": -0.439453125,
+        "inverse": -0.17578125
+      },
+      {
+        "ms": 799.93,
+        "observed": -0.53,
+        "nominal": -0.17578125,
+        "single": -0.17578125,
+        "opposite": -0.17578125,
+        "repeat": -0.263671875,
+        "inverse": -0.17578125
+      },
+      {
+        "ms": 833.95,
+        "observed": -0.53,
+        "nominal": -0.087890625,
+        "single": -0.087890625,
+        "opposite": -0.087890625,
+        "repeat": 0,
+        "inverse": -0.263671875
+      },
+      {
+        "ms": 867.22,
+        "observed": -0.44,
+        "nominal": -0.087890625,
+        "single": -0.087890625,
+        "opposite": -0.087890625,
+        "repeat": 0.17578125,
+        "inverse": -0.3515625
+      },
+      {
+        "ms": 900.46,
+        "observed": -0.44,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": 0.17578125,
+        "inverse": -0.17578125
+      },
+      {
+        "ms": 933.72,
+        "observed": -0.44,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": 0,
+        "inverse": -0.087890625
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "start": 300.12,
+    "stop": 766.38,
+    "triggers": [
+      5
+    ],
+    "applied": [
+      {
+        "t": 5.21,
+        "sign": 1
+      }
+    ],
+    "tail": {
+      "observed": {
+        "path": 0.5199999999999998,
+        "late": 0.2599999999999998,
+        "reversals": 0,
+        "increment_mae": 0
+      },
+      "nominal": {
+        "path": 0.263671875,
+        "late": 0.087890625,
+        "reversals": 0,
+        "increment_mae": 0.044547991071428546
+      },
+      "single": {
+        "path": 0.52734375,
+        "late": 0.087890625,
+        "reversals": 0,
+        "increment_mae": 0.05082589285714283
+      },
+      "opposite": {
+        "path": 0.615234375,
+        "late": 0.3515625,
+        "reversals": 0,
+        "increment_mae": 0.06965959821428569
+      },
+      "repeat": {
+        "path": 0.52734375,
+        "late": 0.087890625,
+        "reversals": 0,
+        "increment_mae": 0.05082589285714283
+      },
+      "inverse": {
+        "path": 0.615234375,
+        "late": 0.3515625,
+        "reversals": 0,
+        "increment_mae": 0.06965959821428569
+      }
+    },
+    "rows": [
+      {
+        "ms": 0,
+        "observed": 0,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": 0,
+        "inverse": 0
+      },
+      {
+        "ms": 33,
+        "observed": 0,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": 0,
+        "inverse": 0
+      },
+      {
+        "ms": 67.03,
+        "observed": 0,
+        "nominal": -0.087890625,
+        "single": -0.087890625,
+        "opposite": -0.087890625,
+        "repeat": -0.087890625,
+        "inverse": -0.087890625
+      },
+      {
+        "ms": 100.12,
+        "observed": 0.09,
+        "nominal": -0.17578125,
+        "single": -0.17578125,
+        "opposite": -0.17578125,
+        "repeat": -0.17578125,
+        "inverse": -0.17578125
+      },
+      {
+        "ms": 133.12,
+        "observed": 0.09,
+        "nominal": -0.3515625,
+        "single": -0.3515625,
+        "opposite": -0.3515625,
+        "repeat": -0.3515625,
+        "inverse": -0.3515625
+      },
+      {
+        "ms": 166.64,
+        "observed": -0.09,
+        "nominal": -0.52734375,
+        "single": -0.52734375,
+        "opposite": -0.52734375,
+        "repeat": -0.52734375,
+        "inverse": -0.52734375
+      },
+      {
+        "ms": 199.8,
+        "observed": -0.53,
+        "nominal": -0.87890625,
+        "single": -0.703125,
+        "opposite": -0.966796875,
+        "repeat": -0.703125,
+        "inverse": -0.966796875
+      },
+      {
+        "ms": 233.15,
+        "observed": -0.97,
+        "nominal": -1.142578125,
+        "single": -0.966796875,
+        "opposite": -1.23046875,
+        "repeat": -0.966796875,
+        "inverse": -1.23046875
+      },
+      {
+        "ms": 266.39,
+        "observed": -1.41,
+        "nominal": -1.318359375,
+        "single": -1.318359375,
+        "opposite": -1.40625,
+        "repeat": -1.318359375,
+        "inverse": -1.40625
+      },
+      {
+        "ms": 300.12,
+        "observed": -1.23,
+        "nominal": -1.494140625,
+        "single": -1.58203125,
+        "opposite": -1.318359375,
+        "repeat": -1.58203125,
+        "inverse": -1.318359375
+      },
+      {
+        "ms": 333.51,
+        "observed": -1.14,
+        "nominal": -1.58203125,
+        "single": -1.845703125,
+        "opposite": -1.318359375,
+        "repeat": -1.845703125,
+        "inverse": -1.318359375
+      },
+      {
+        "ms": 366.51,
+        "observed": -1.05,
+        "nominal": -1.669921875,
+        "single": -1.7578125,
+        "opposite": -1.494140625,
+        "repeat": -1.7578125,
+        "inverse": -1.494140625
+      },
+      {
+        "ms": 400.14,
+        "observed": -0.97,
+        "nominal": -1.669921875,
+        "single": -1.669921875,
+        "opposite": -1.58203125,
+        "repeat": -1.669921875,
+        "inverse": -1.58203125
+      },
+      {
+        "ms": 433.41,
+        "observed": -0.97,
+        "nominal": -1.669921875,
+        "single": -1.669921875,
+        "opposite": -1.7578125,
+        "repeat": -1.669921875,
+        "inverse": -1.7578125
+      },
+      {
+        "ms": 466.55,
+        "observed": -1.05,
+        "nominal": -1.7578125,
+        "single": -1.669921875,
+        "opposite": -1.845703125,
+        "repeat": -1.669921875,
+        "inverse": -1.845703125
+      },
+      {
+        "ms": 499.63,
+        "observed": -1.14,
+        "nominal": -1.7578125,
+        "single": -1.669921875,
+        "opposite": -1.845703125,
+        "repeat": -1.669921875,
+        "inverse": -1.845703125
+      },
+      {
+        "ms": 533.62,
+        "observed": -1.14,
+        "nominal": -1.7578125,
+        "single": -1.7578125,
+        "opposite": -1.7578125,
+        "repeat": -1.7578125,
+        "inverse": -1.7578125
+      },
+      {
+        "ms": 566.51,
+        "observed": -1.14,
+        "nominal": -1.7578125,
+        "single": -1.7578125,
+        "opposite": -1.7578125,
+        "repeat": -1.7578125,
+        "inverse": -1.7578125
+      },
+      {
+        "ms": 599.98,
+        "observed": -1.05,
+        "nominal": -1.7578125,
+        "single": -1.7578125,
+        "opposite": -1.7578125,
+        "repeat": -1.7578125,
+        "inverse": -1.7578125
+      },
+      {
+        "ms": 633.35,
+        "observed": -1.05,
+        "nominal": -1.7578125,
+        "single": -1.7578125,
+        "opposite": -1.7578125,
+        "repeat": -1.7578125,
+        "inverse": -1.7578125
+      },
+      {
+        "ms": 666.88,
+        "observed": -1.05,
+        "nominal": -1.7578125,
+        "single": -1.7578125,
+        "opposite": -1.7578125,
+        "repeat": -1.7578125,
+        "inverse": -1.7578125
+      },
+      {
+        "ms": 700.16,
+        "observed": -1.05,
+        "nominal": -1.7578125,
+        "single": -1.7578125,
+        "opposite": -1.7578125,
+        "repeat": -1.7578125,
+        "inverse": -1.7578125
+      },
+      {
+        "ms": 733.38,
+        "observed": -1.05,
+        "nominal": -1.7578125,
+        "single": -1.7578125,
+        "opposite": -1.7578125,
+        "repeat": -1.7578125,
+        "inverse": -1.7578125
+      },
+      {
+        "ms": 766.38,
+        "observed": -1.05,
+        "nominal": -1.7578125,
+        "single": -1.7578125,
+        "opposite": -1.7578125,
+        "repeat": -1.7578125,
+        "inverse": -1.7578125
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "start": 833,
+    "stop": 966.25,
+    "triggers": [
+      4,
+      12,
+      15,
+      26
+    ],
+    "applied": [
+      {
+        "t": 4.21,
+        "sign": 1
+      },
+      {
+        "t": 26.21,
+        "sign": -1
+      }
+    ],
+    "tail": {
+      "observed": {
+        "path": 0.35,
+        "late": 0,
+        "reversals": 0,
+        "increment_mae": 0
+      },
+      "nominal": {
+        "path": 0.615234375,
+        "late": 0.087890625,
+        "reversals": 0,
+        "increment_mae": 0.15341796875
+      },
+      "single": {
+        "path": 0.615234375,
+        "late": 0.087890625,
+        "reversals": 0,
+        "increment_mae": 0.15341796875
+      },
+      "opposite": {
+        "path": 0.615234375,
+        "late": 0.087890625,
+        "reversals": 0,
+        "increment_mae": 0.15341796875
+      },
+      "repeat": {
+        "path": 0.615234375,
+        "late": 0.263671875,
+        "reversals": 0,
+        "increment_mae": 0.19736328125
+      },
+      "inverse": {
+        "path": 0.703125,
+        "late": 0.087890625,
+        "reversals": 0,
+        "increment_mae": 0.08828125
+      }
+    },
+    "rows": [
+      {
+        "ms": 0,
+        "observed": 0,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": 0,
+        "inverse": 0
+      },
+      {
+        "ms": 33,
+        "observed": 0,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": 0,
+        "inverse": 0
+      },
+      {
+        "ms": 66.74,
+        "observed": 0,
+        "nominal": -0.087890625,
+        "single": -0.087890625,
+        "opposite": -0.087890625,
+        "repeat": -0.087890625,
+        "inverse": -0.087890625
+      },
+      {
+        "ms": 100.12,
+        "observed": 0.09,
+        "nominal": -0.17578125,
+        "single": -0.17578125,
+        "opposite": -0.17578125,
+        "repeat": -0.17578125,
+        "inverse": -0.17578125
+      },
+      {
+        "ms": 133.52,
+        "observed": 0.09,
+        "nominal": -0.3515625,
+        "single": -0.3515625,
+        "opposite": -0.3515625,
+        "repeat": -0.3515625,
+        "inverse": -0.3515625
+      },
+      {
+        "ms": 166.87,
+        "observed": -0.09,
+        "nominal": -0.615234375,
+        "single": -0.439453125,
+        "opposite": -0.703125,
+        "repeat": -0.439453125,
+        "inverse": -0.703125
+      },
+      {
+        "ms": 200.14,
+        "observed": -0.53,
+        "nominal": -0.87890625,
+        "single": -0.791015625,
+        "opposite": -0.966796875,
+        "repeat": -0.791015625,
+        "inverse": -0.966796875
+      },
+      {
+        "ms": 232.8,
+        "observed": -1.05,
+        "nominal": -1.142578125,
+        "single": -1.0546875,
+        "opposite": -1.142578125,
+        "repeat": -1.0546875,
+        "inverse": -1.142578125
+      },
+      {
+        "ms": 266.79,
+        "observed": -1.14,
+        "nominal": -1.318359375,
+        "single": -1.40625,
+        "opposite": -1.23046875,
+        "repeat": -1.40625,
+        "inverse": -1.23046875
+      },
+      {
+        "ms": 300.01,
+        "observed": -1.05,
+        "nominal": -1.40625,
+        "single": -1.669921875,
+        "opposite": -1.142578125,
+        "repeat": -1.669921875,
+        "inverse": -1.142578125
+      },
+      {
+        "ms": 333.87,
+        "observed": -0.97,
+        "nominal": -1.494140625,
+        "single": -1.669921875,
+        "opposite": -1.318359375,
+        "repeat": -1.669921875,
+        "inverse": -1.318359375
+      },
+      {
+        "ms": 367.12,
+        "observed": -0.88,
+        "nominal": -1.58203125,
+        "single": -1.58203125,
+        "opposite": -1.494140625,
+        "repeat": -1.58203125,
+        "inverse": -1.494140625
+      },
+      {
+        "ms": 400.5,
+        "observed": -0.88,
+        "nominal": -1.669921875,
+        "single": -1.58203125,
+        "opposite": -1.669921875,
+        "repeat": -1.58203125,
+        "inverse": -1.669921875
+      },
+      {
+        "ms": 433.27,
+        "observed": -0.97,
+        "nominal": -1.669921875,
+        "single": -1.669921875,
+        "opposite": -1.7578125,
+        "repeat": -1.669921875,
+        "inverse": -1.7578125
+      },
+      {
+        "ms": 466.63,
+        "observed": -0.97,
+        "nominal": -1.845703125,
+        "single": -1.7578125,
+        "opposite": -1.93359375,
+        "repeat": -1.7578125,
+        "inverse": -1.93359375
+      },
+      {
+        "ms": 499.99,
+        "observed": -1.05,
+        "nominal": -2.021484375,
+        "single": -1.93359375,
+        "opposite": -2.021484375,
+        "repeat": -1.93359375,
+        "inverse": -2.021484375
+      },
+      {
+        "ms": 533.01,
+        "observed": -1.05,
+        "nominal": -2.021484375,
+        "single": -2.021484375,
+        "opposite": -2.021484375,
+        "repeat": -2.021484375,
+        "inverse": -2.021484375
+      },
+      {
+        "ms": 566.86,
+        "observed": -1.05,
+        "nominal": -2.021484375,
+        "single": -2.021484375,
+        "opposite": -2.021484375,
+        "repeat": -2.021484375,
+        "inverse": -2.021484375
+      },
+      {
+        "ms": 599.76,
+        "observed": -1.05,
+        "nominal": -2.021484375,
+        "single": -2.021484375,
+        "opposite": -2.021484375,
+        "repeat": -2.021484375,
+        "inverse": -2.021484375
+      },
+      {
+        "ms": 632.95,
+        "observed": -1.05,
+        "nominal": -1.93359375,
+        "single": -1.93359375,
+        "opposite": -1.93359375,
+        "repeat": -1.93359375,
+        "inverse": -1.93359375
+      },
+      {
+        "ms": 666.61,
+        "observed": -1.05,
+        "nominal": -1.93359375,
+        "single": -1.93359375,
+        "opposite": -1.93359375,
+        "repeat": -1.93359375,
+        "inverse": -1.93359375
+      },
+      {
+        "ms": 699.61,
+        "observed": -1.05,
+        "nominal": -1.845703125,
+        "single": -1.845703125,
+        "opposite": -1.845703125,
+        "repeat": -1.845703125,
+        "inverse": -1.845703125
+      },
+      {
+        "ms": 732.46,
+        "observed": -0.97,
+        "nominal": -1.669921875,
+        "single": -1.669921875,
+        "opposite": -1.669921875,
+        "repeat": -1.669921875,
+        "inverse": -1.669921875
+      },
+      {
+        "ms": 766.98,
+        "observed": -1.14,
+        "nominal": -1.58203125,
+        "single": -1.58203125,
+        "opposite": -1.58203125,
+        "repeat": -1.58203125,
+        "inverse": -1.58203125
+      },
+      {
+        "ms": 799.87,
+        "observed": -0.62,
+        "nominal": -1.318359375,
+        "single": -1.318359375,
+        "opposite": -1.318359375,
+        "repeat": -1.318359375,
+        "inverse": -1.318359375
+      },
+      {
+        "ms": 833,
+        "observed": -0.44,
+        "nominal": -0.966796875,
+        "single": -0.966796875,
+        "opposite": -0.966796875,
+        "repeat": -0.966796875,
+        "inverse": -0.966796875
+      },
+      {
+        "ms": 866.85,
+        "observed": -0.44,
+        "nominal": -0.791015625,
+        "single": -0.791015625,
+        "opposite": -0.791015625,
+        "repeat": -0.791015625,
+        "inverse": -0.791015625
+      },
+      {
+        "ms": 899.86,
+        "observed": -0.09,
+        "nominal": -0.615234375,
+        "single": -0.615234375,
+        "opposite": -0.615234375,
+        "repeat": -0.703125,
+        "inverse": -0.439453125
+      },
+      {
+        "ms": 933.5,
+        "observed": -0.09,
+        "nominal": -0.439453125,
+        "single": -0.439453125,
+        "opposite": -0.439453125,
+        "repeat": -0.615234375,
+        "inverse": -0.3515625
+      },
+      {
+        "ms": 966.25,
+        "observed": -0.09,
+        "nominal": -0.3515625,
+        "single": -0.3515625,
+        "opposite": -0.3515625,
+        "repeat": -0.3515625,
+        "inverse": -0.263671875
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "start": 566.74,
+    "stop": 865.65,
+    "triggers": [
+      2,
+      6,
+      10,
+      15
+    ],
+    "applied": [
+      {
+        "t": 2.21,
+        "sign": 1
+      },
+      {
+        "t": 15.21,
+        "sign": 1
+      }
+    ],
+    "tail": {
+      "observed": {
+        "path": 0.8900000000000001,
+        "late": 0.27000000000000013,
+        "reversals": 0,
+        "increment_mae": 0
+      },
+      "nominal": {
+        "path": 0.439453125,
+        "late": 0.087890625,
+        "reversals": 0,
+        "increment_mae": 0.0891232638888889
+      },
+      "single": {
+        "path": 0.439453125,
+        "late": 0.087890625,
+        "reversals": 0,
+        "increment_mae": 0.0891232638888889
+      },
+      "opposite": {
+        "path": 0.439453125,
+        "late": 0.087890625,
+        "reversals": 0,
+        "increment_mae": 0.0891232638888889
+      },
+      "repeat": {
+        "path": 1.142578125,
+        "late": 0.263671875,
+        "reversals": 0,
+        "increment_mae": 0.029470486111111124
+      },
+      "inverse": {
+        "path": 0.87890625,
+        "late": 0.439453125,
+        "reversals": 0,
+        "increment_mae": 0.17701388888888892
+      }
+    },
+    "rows": [
+      {
+        "ms": 0,
+        "observed": 0,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": 0,
+        "inverse": 0
+      },
+      {
+        "ms": 33.39,
+        "observed": 0,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": 0,
+        "inverse": 0
+      },
+      {
+        "ms": 66.61,
+        "observed": 0,
+        "nominal": -0.087890625,
+        "single": -0.087890625,
+        "opposite": -0.087890625,
+        "repeat": -0.087890625,
+        "inverse": -0.087890625
+      },
+      {
+        "ms": 100.35,
+        "observed": 0.09,
+        "nominal": -0.17578125,
+        "single": 0,
+        "opposite": -0.263671875,
+        "repeat": 0,
+        "inverse": -0.263671875
+      },
+      {
+        "ms": 133.16,
+        "observed": 0.09,
+        "nominal": -0.17578125,
+        "single": -0.087890625,
+        "opposite": -0.3515625,
+        "repeat": -0.087890625,
+        "inverse": -0.3515625
+      },
+      {
+        "ms": 166.64,
+        "observed": -0.09,
+        "nominal": -0.3515625,
+        "single": -0.263671875,
+        "opposite": -0.3515625,
+        "repeat": -0.263671875,
+        "inverse": -0.3515625
+      },
+      {
+        "ms": 199.67,
+        "observed": -0.18,
+        "nominal": -0.52734375,
+        "single": -0.615234375,
+        "opposite": -0.439453125,
+        "repeat": -0.615234375,
+        "inverse": -0.439453125
+      },
+      {
+        "ms": 233.01,
+        "observed": -0.35,
+        "nominal": -0.703125,
+        "single": -0.966796875,
+        "opposite": -0.439453125,
+        "repeat": -0.966796875,
+        "inverse": -0.439453125
+      },
+      {
+        "ms": 266.52,
+        "observed": -0.35,
+        "nominal": -0.703125,
+        "single": -0.87890625,
+        "opposite": -0.615234375,
+        "repeat": -0.87890625,
+        "inverse": -0.615234375
+      },
+      {
+        "ms": 299.97,
+        "observed": -0.35,
+        "nominal": -0.791015625,
+        "single": -0.87890625,
+        "opposite": -0.703125,
+        "repeat": -0.87890625,
+        "inverse": -0.703125
+      },
+      {
+        "ms": 333.64,
+        "observed": -0.35,
+        "nominal": -0.87890625,
+        "single": -0.87890625,
+        "opposite": -0.966796875,
+        "repeat": -0.87890625,
+        "inverse": -0.966796875
+      },
+      {
+        "ms": 366.52,
+        "observed": -0.35,
+        "nominal": -0.966796875,
+        "single": -0.87890625,
+        "opposite": -0.966796875,
+        "repeat": -0.87890625,
+        "inverse": -0.966796875
+      },
+      {
+        "ms": 399.94,
+        "observed": -0.35,
+        "nominal": -0.791015625,
+        "single": -0.703125,
+        "opposite": -0.87890625,
+        "repeat": -0.703125,
+        "inverse": -0.87890625
+      },
+      {
+        "ms": 433.95,
+        "observed": -0.35,
+        "nominal": -0.615234375,
+        "single": -0.615234375,
+        "opposite": -0.615234375,
+        "repeat": -0.615234375,
+        "inverse": -0.615234375
+      },
+      {
+        "ms": 467.23,
+        "observed": -0.26,
+        "nominal": -0.52734375,
+        "single": -0.52734375,
+        "opposite": -0.52734375,
+        "repeat": -0.52734375,
+        "inverse": -0.52734375
+      },
+      {
+        "ms": 500.45,
+        "observed": -0.26,
+        "nominal": -0.615234375,
+        "single": -0.615234375,
+        "opposite": -0.615234375,
+        "repeat": -0.615234375,
+        "inverse": -0.615234375
+      },
+      {
+        "ms": 533.22,
+        "observed": -0.26,
+        "nominal": -0.703125,
+        "single": -0.703125,
+        "opposite": -0.703125,
+        "repeat": -0.615234375,
+        "inverse": -0.87890625
+      },
+      {
+        "ms": 566.74,
+        "observed": -0.26,
+        "nominal": -0.87890625,
+        "single": -0.87890625,
+        "opposite": -0.87890625,
+        "repeat": -0.703125,
+        "inverse": -0.966796875
+      },
+      {
+        "ms": 600.32,
+        "observed": -0.44,
+        "nominal": -0.966796875,
+        "single": -0.966796875,
+        "opposite": -0.966796875,
+        "repeat": -0.966796875,
+        "inverse": -1.0546875
+      },
+      {
+        "ms": 633.12,
+        "observed": -0.7,
+        "nominal": -1.0546875,
+        "single": -1.0546875,
+        "opposite": -1.0546875,
+        "repeat": -1.23046875,
+        "inverse": -0.966796875
+      },
+      {
+        "ms": 666.59,
+        "observed": -0.88,
+        "nominal": -1.142578125,
+        "single": -1.142578125,
+        "opposite": -1.142578125,
+        "repeat": -1.494140625,
+        "inverse": -0.87890625
+      },
+      {
+        "ms": 699.76,
+        "observed": -0.88,
+        "nominal": -1.23046875,
+        "single": -1.23046875,
+        "opposite": -1.23046875,
+        "repeat": -1.40625,
+        "inverse": -1.0546875
+      },
+      {
+        "ms": 733.27,
+        "observed": -0.79,
+        "nominal": -1.23046875,
+        "single": -1.23046875,
+        "opposite": -1.23046875,
+        "repeat": -1.318359375,
+        "inverse": -1.23046875
+      },
+      {
+        "ms": 766.59,
+        "observed": -0.7,
+        "nominal": -1.318359375,
+        "single": -1.318359375,
+        "opposite": -1.318359375,
+        "repeat": -1.23046875,
+        "inverse": -1.318359375
+      },
+      {
+        "ms": 800.09,
+        "observed": -0.7,
+        "nominal": -1.318359375,
+        "single": -1.318359375,
+        "opposite": -1.318359375,
+        "repeat": -1.23046875,
+        "inverse": -1.40625
+      },
+      {
+        "ms": 833.58,
+        "observed": -0.7,
+        "nominal": -1.318359375,
+        "single": -1.318359375,
+        "opposite": -1.318359375,
+        "repeat": -1.23046875,
+        "inverse": -1.40625
+      },
+      {
+        "ms": 865.65,
+        "observed": -0.79,
+        "nominal": -1.318359375,
+        "single": -1.318359375,
+        "opposite": -1.318359375,
+        "repeat": -1.318359375,
+        "inverse": -1.318359375
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "start": 566.59,
+    "stop": 566.59,
+    "triggers": [
+      4,
+      10
+    ],
+    "applied": [
+      {
+        "t": 4.21,
+        "sign": 1
+      }
+    ],
+    "tail": {
+      "observed": null,
+      "nominal": null,
+      "single": null,
+      "opposite": null,
+      "repeat": null,
+      "inverse": null
+    },
+    "rows": [
+      {
+        "ms": 0,
+        "observed": 0,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": 0,
+        "inverse": 0
+      },
+      {
+        "ms": 33.38,
+        "observed": 0,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": 0,
+        "inverse": 0
+      },
+      {
+        "ms": 67.11,
+        "observed": 0,
+        "nominal": -0.087890625,
+        "single": -0.087890625,
+        "opposite": -0.087890625,
+        "repeat": -0.087890625,
+        "inverse": -0.087890625
+      },
+      {
+        "ms": 100.09,
+        "observed": 0.09,
+        "nominal": -0.17578125,
+        "single": -0.17578125,
+        "opposite": -0.17578125,
+        "repeat": -0.17578125,
+        "inverse": -0.17578125
+      },
+      {
+        "ms": 133.47,
+        "observed": 0.18,
+        "nominal": -0.3515625,
+        "single": -0.3515625,
+        "opposite": -0.3515625,
+        "repeat": -0.3515625,
+        "inverse": -0.3515625
+      },
+      {
+        "ms": 166.88,
+        "observed": -0.09,
+        "nominal": -0.615234375,
+        "single": -0.439453125,
+        "opposite": -0.703125,
+        "repeat": -0.439453125,
+        "inverse": -0.703125
+      },
+      {
+        "ms": 200.13,
+        "observed": -0.7,
+        "nominal": -0.87890625,
+        "single": -0.791015625,
+        "opposite": -0.966796875,
+        "repeat": -0.791015625,
+        "inverse": -0.966796875
+      },
+      {
+        "ms": 232.62,
+        "observed": -1.05,
+        "nominal": -1.142578125,
+        "single": -1.0546875,
+        "opposite": -1.142578125,
+        "repeat": -1.0546875,
+        "inverse": -1.142578125
+      },
+      {
+        "ms": 266.75,
+        "observed": -1.14,
+        "nominal": -1.23046875,
+        "single": -1.318359375,
+        "opposite": -1.0546875,
+        "repeat": -1.318359375,
+        "inverse": -1.0546875
+      },
+      {
+        "ms": 299.71,
+        "observed": -0.88,
+        "nominal": -1.23046875,
+        "single": -1.494140625,
+        "opposite": -0.966796875,
+        "repeat": -1.494140625,
+        "inverse": -0.966796875
+      },
+      {
+        "ms": 333.32,
+        "observed": -0.79,
+        "nominal": -1.23046875,
+        "single": -1.40625,
+        "opposite": -1.0546875,
+        "repeat": -1.40625,
+        "inverse": -1.0546875
+      },
+      {
+        "ms": 366.84,
+        "observed": -0.53,
+        "nominal": -1.142578125,
+        "single": -1.142578125,
+        "opposite": -1.0546875,
+        "repeat": -1.142578125,
+        "inverse": -1.0546875
+      },
+      {
+        "ms": 399.87,
+        "observed": -0.35,
+        "nominal": -0.966796875,
+        "single": -0.87890625,
+        "opposite": -0.966796875,
+        "repeat": -0.87890625,
+        "inverse": -0.966796875
+      },
+      {
+        "ms": 433.34,
+        "observed": -0.35,
+        "nominal": -0.791015625,
+        "single": -0.703125,
+        "opposite": -0.87890625,
+        "repeat": -0.703125,
+        "inverse": -0.87890625
+      },
+      {
+        "ms": 466.33,
+        "observed": -0.35,
+        "nominal": -0.703125,
+        "single": -0.615234375,
+        "opposite": -0.791015625,
+        "repeat": -0.615234375,
+        "inverse": -0.791015625
+      },
+      {
+        "ms": 499.84,
+        "observed": -0.44,
+        "nominal": -0.615234375,
+        "single": -0.615234375,
+        "opposite": -0.615234375,
+        "repeat": -0.615234375,
+        "inverse": -0.615234375
+      },
+      {
+        "ms": 533.33,
+        "observed": -0.62,
+        "nominal": -0.615234375,
+        "single": -0.615234375,
+        "opposite": -0.615234375,
+        "repeat": -0.615234375,
+        "inverse": -0.615234375
+      },
+      {
+        "ms": 566.59,
+        "observed": -0.88,
+        "nominal": -0.52734375,
+        "single": -0.52734375,
+        "opposite": -0.52734375,
+        "repeat": -0.52734375,
+        "inverse": -0.52734375
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "start": 599.46,
+    "stop": 966.36,
+    "triggers": [
+      2,
+      10,
+      18
+    ],
+    "applied": [
+      {
+        "t": 2.21,
+        "sign": 1
+      },
+      {
+        "t": 18.21,
+        "sign": -1
+      }
+    ],
+    "tail": {
+      "observed": {
+        "path": 1.1300000000000001,
+        "late": 0.7899999999999999,
+        "reversals": 2,
+        "increment_mae": 0
+      },
+      "nominal": {
+        "path": 0.52734375,
+        "late": 0.17578125,
+        "reversals": 0,
+        "increment_mae": 0.1187073863636364
+      },
+      "single": {
+        "path": 0.52734375,
+        "late": 0.17578125,
+        "reversals": 0,
+        "increment_mae": 0.1187073863636364
+      },
+      "opposite": {
+        "path": 0.52734375,
+        "late": 0.17578125,
+        "reversals": 0,
+        "increment_mae": 0.1187073863636364
+      },
+      "repeat": {
+        "path": 1.23046875,
+        "late": 0.791015625,
+        "reversals": 1,
+        "increment_mae": 0.21458806818181814
+      },
+      "inverse": {
+        "path": 1.0546875,
+        "late": 0.703125,
+        "reversals": 2,
+        "increment_mae": 0.057940340909090886
+      }
+    },
+    "rows": [
+      {
+        "ms": 0,
+        "observed": 0,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": 0,
+        "inverse": 0
+      },
+      {
+        "ms": 32.85,
+        "observed": 0,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": 0,
+        "inverse": 0
+      },
+      {
+        "ms": 66.39,
+        "observed": 0,
+        "nominal": -0.087890625,
+        "single": -0.087890625,
+        "opposite": -0.087890625,
+        "repeat": -0.087890625,
+        "inverse": -0.087890625
+      },
+      {
+        "ms": 99.37,
+        "observed": 0.09,
+        "nominal": -0.17578125,
+        "single": 0,
+        "opposite": -0.263671875,
+        "repeat": 0,
+        "inverse": -0.263671875
+      },
+      {
+        "ms": 132.59,
+        "observed": 0.09,
+        "nominal": -0.263671875,
+        "single": -0.087890625,
+        "opposite": -0.3515625,
+        "repeat": -0.087890625,
+        "inverse": -0.3515625
+      },
+      {
+        "ms": 166.23,
+        "observed": -0.09,
+        "nominal": -0.3515625,
+        "single": -0.3515625,
+        "opposite": -0.439453125,
+        "repeat": -0.3515625,
+        "inverse": -0.439453125
+      },
+      {
+        "ms": 199.48,
+        "observed": -0.18,
+        "nominal": -0.52734375,
+        "single": -0.615234375,
+        "opposite": -0.439453125,
+        "repeat": -0.615234375,
+        "inverse": -0.439453125
+      },
+      {
+        "ms": 232.87,
+        "observed": -0.35,
+        "nominal": -0.52734375,
+        "single": -0.87890625,
+        "opposite": -0.263671875,
+        "repeat": -0.87890625,
+        "inverse": -0.263671875
+      },
+      {
+        "ms": 266.13,
+        "observed": -0.09,
+        "nominal": -0.52734375,
+        "single": -0.703125,
+        "opposite": -0.3515625,
+        "repeat": -0.703125,
+        "inverse": -0.3515625
+      },
+      {
+        "ms": 299.47,
+        "observed": 0.09,
+        "nominal": -0.52734375,
+        "single": -0.615234375,
+        "opposite": -0.52734375,
+        "repeat": -0.615234375,
+        "inverse": -0.52734375
+      },
+      {
+        "ms": 333.28,
+        "observed": 0.09,
+        "nominal": -0.703125,
+        "single": -0.703125,
+        "opposite": -0.791015625,
+        "repeat": -0.703125,
+        "inverse": -0.791015625
+      },
+      {
+        "ms": 366.25,
+        "observed": 0.09,
+        "nominal": -0.87890625,
+        "single": -0.87890625,
+        "opposite": -0.966796875,
+        "repeat": -0.87890625,
+        "inverse": -0.966796875
+      },
+      {
+        "ms": 399.85,
+        "observed": 0,
+        "nominal": -1.0546875,
+        "single": -0.966796875,
+        "opposite": -1.142578125,
+        "repeat": -0.966796875,
+        "inverse": -1.142578125
+      },
+      {
+        "ms": 432.73,
+        "observed": -0.26,
+        "nominal": -1.23046875,
+        "single": -1.142578125,
+        "opposite": -1.23046875,
+        "repeat": -1.142578125,
+        "inverse": -1.23046875
+      },
+      {
+        "ms": 466.13,
+        "observed": -0.53,
+        "nominal": -1.23046875,
+        "single": -1.23046875,
+        "opposite": -1.23046875,
+        "repeat": -1.23046875,
+        "inverse": -1.23046875
+      },
+      {
+        "ms": 499.92,
+        "observed": -0.44,
+        "nominal": -1.0546875,
+        "single": -1.0546875,
+        "opposite": -1.0546875,
+        "repeat": -1.0546875,
+        "inverse": -1.0546875
+      },
+      {
+        "ms": 532.92,
+        "observed": -0.18,
+        "nominal": -0.87890625,
+        "single": -0.87890625,
+        "opposite": -0.87890625,
+        "repeat": -0.87890625,
+        "inverse": -0.87890625
+      },
+      {
+        "ms": 566.25,
+        "observed": 0,
+        "nominal": -0.703125,
+        "single": -0.703125,
+        "opposite": -0.703125,
+        "repeat": -0.703125,
+        "inverse": -0.703125
+      },
+      {
+        "ms": 599.46,
+        "observed": 0.09,
+        "nominal": -0.52734375,
+        "single": -0.52734375,
+        "opposite": -0.52734375,
+        "repeat": -0.52734375,
+        "inverse": -0.52734375
+      },
+      {
+        "ms": 633.04,
+        "observed": 0.26,
+        "nominal": -0.439453125,
+        "single": -0.439453125,
+        "opposite": -0.439453125,
+        "repeat": -0.615234375,
+        "inverse": -0.263671875
+      },
+      {
+        "ms": 666.26,
+        "observed": 0.18,
+        "nominal": -0.263671875,
+        "single": -0.263671875,
+        "opposite": -0.263671875,
+        "repeat": -0.439453125,
+        "inverse": -0.17578125
+      },
+      {
+        "ms": 700.15,
+        "observed": 0.09,
+        "nominal": -0.17578125,
+        "single": -0.17578125,
+        "opposite": -0.17578125,
+        "repeat": -0.263671875,
+        "inverse": -0.17578125
+      },
+      {
+        "ms": 733.02,
+        "observed": -0.09,
+        "nominal": -0.087890625,
+        "single": -0.087890625,
+        "opposite": -0.087890625,
+        "repeat": 0,
+        "inverse": -0.17578125
+      },
+      {
+        "ms": 766.15,
+        "observed": -0.26,
+        "nominal": -0.087890625,
+        "single": -0.087890625,
+        "opposite": -0.087890625,
+        "repeat": 0.17578125,
+        "inverse": -0.3515625
+      },
+      {
+        "ms": 799.24,
+        "observed": -0.09,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": 0.17578125,
+        "inverse": -0.17578125
+      },
+      {
+        "ms": 832.53,
+        "observed": 0,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": 0,
+        "inverse": -0.087890625
+      },
+      {
+        "ms": 866.24,
+        "observed": 0.09,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": -0.087890625,
+        "inverse": 0
+      },
+      {
+        "ms": 899.11,
+        "observed": 0.09,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": -0.087890625,
+        "inverse": 0.087890625
+      },
+      {
+        "ms": 932.46,
+        "observed": 0.09,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": -0.087890625,
+        "inverse": 0.087890625
+      },
+      {
+        "ms": 966.36,
+        "observed": 0,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": 0,
+        "inverse": 0
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "start": 631.96,
+    "stop": 766.5,
+    "triggers": [
+      3,
+      9,
+      18
+    ],
+    "applied": [
+      {
+        "t": 3.21,
+        "sign": 1
+      },
+      {
+        "t": 18.21,
+        "sign": -1
+      }
+    ],
+    "tail": {
+      "observed": {
+        "path": 0.44999999999999996,
+        "late": 0.09,
+        "reversals": 0,
+        "increment_mae": 0
+      },
+      "nominal": {
+        "path": 0.263671875,
+        "late": 0,
+        "reversals": 0,
+        "increment_mae": 0.09052734374999999
+      },
+      "single": {
+        "path": 0.263671875,
+        "late": 0,
+        "reversals": 0,
+        "increment_mae": 0.09052734374999999
+      },
+      "opposite": {
+        "path": 0.263671875,
+        "late": 0,
+        "reversals": 0,
+        "increment_mae": 0.09052734374999999
+      },
+      "repeat": {
+        "path": 0.703125,
+        "late": 0.17578125,
+        "reversals": 0,
+        "increment_mae": 0.1564453125
+      },
+      "inverse": {
+        "path": 0.17578125,
+        "late": 0.087890625,
+        "reversals": 0,
+        "increment_mae": 0.06855468749999999
+      }
+    },
+    "rows": [
+      {
+        "ms": 0,
+        "observed": 0,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": 0,
+        "inverse": 0
+      },
+      {
+        "ms": 32.72,
+        "observed": 0,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": 0,
+        "inverse": 0
+      },
+      {
+        "ms": 66.37,
+        "observed": 0,
+        "nominal": -0.087890625,
+        "single": -0.087890625,
+        "opposite": -0.087890625,
+        "repeat": -0.087890625,
+        "inverse": -0.087890625
+      },
+      {
+        "ms": 99.72,
+        "observed": 0.09,
+        "nominal": -0.17578125,
+        "single": -0.17578125,
+        "opposite": -0.17578125,
+        "repeat": -0.17578125,
+        "inverse": -0.17578125
+      },
+      {
+        "ms": 133.23,
+        "observed": 0.18,
+        "nominal": -0.3515625,
+        "single": -0.17578125,
+        "opposite": -0.439453125,
+        "repeat": -0.17578125,
+        "inverse": -0.439453125
+      },
+      {
+        "ms": 166.33,
+        "observed": -0.09,
+        "nominal": -0.52734375,
+        "single": -0.439453125,
+        "opposite": -0.703125,
+        "repeat": -0.439453125,
+        "inverse": -0.703125
+      },
+      {
+        "ms": 199.09,
+        "observed": -0.7,
+        "nominal": -0.791015625,
+        "single": -0.791015625,
+        "opposite": -0.87890625,
+        "repeat": -0.791015625,
+        "inverse": -0.87890625
+      },
+      {
+        "ms": 232.34,
+        "observed": -0.7,
+        "nominal": -0.966796875,
+        "single": -1.0546875,
+        "opposite": -0.87890625,
+        "repeat": -1.0546875,
+        "inverse": -0.87890625
+      },
+      {
+        "ms": 265.76,
+        "observed": -0.7,
+        "nominal": -1.0546875,
+        "single": -1.318359375,
+        "opposite": -0.703125,
+        "repeat": -1.318359375,
+        "inverse": -0.703125
+      },
+      {
+        "ms": 299.46,
+        "observed": -0.62,
+        "nominal": -0.966796875,
+        "single": -1.142578125,
+        "opposite": -0.87890625,
+        "repeat": -1.142578125,
+        "inverse": -0.87890625
+      },
+      {
+        "ms": 333.11,
+        "observed": -0.44,
+        "nominal": -1.0546875,
+        "single": -1.0546875,
+        "opposite": -0.966796875,
+        "repeat": -1.0546875,
+        "inverse": -0.966796875
+      },
+      {
+        "ms": 365.98,
+        "observed": -0.44,
+        "nominal": -1.0546875,
+        "single": -0.966796875,
+        "opposite": -1.0546875,
+        "repeat": -0.966796875,
+        "inverse": -1.0546875
+      },
+      {
+        "ms": 399.23,
+        "observed": -0.44,
+        "nominal": -1.0546875,
+        "single": -0.966796875,
+        "opposite": -1.142578125,
+        "repeat": -0.966796875,
+        "inverse": -1.142578125
+      },
+      {
+        "ms": 432.83,
+        "observed": -0.44,
+        "nominal": -1.0546875,
+        "single": -0.966796875,
+        "opposite": -1.142578125,
+        "repeat": -0.966796875,
+        "inverse": -1.142578125
+      },
+      {
+        "ms": 466.01,
+        "observed": -0.53,
+        "nominal": -0.966796875,
+        "single": -0.966796875,
+        "opposite": -0.966796875,
+        "repeat": -0.966796875,
+        "inverse": -0.966796875
+      },
+      {
+        "ms": 499.47,
+        "observed": -0.62,
+        "nominal": -0.87890625,
+        "single": -0.87890625,
+        "opposite": -0.87890625,
+        "repeat": -0.87890625,
+        "inverse": -0.87890625
+      },
+      {
+        "ms": 532.87,
+        "observed": -0.88,
+        "nominal": -0.87890625,
+        "single": -0.87890625,
+        "opposite": -0.87890625,
+        "repeat": -0.87890625,
+        "inverse": -0.87890625
+      },
+      {
+        "ms": 566.01,
+        "observed": -0.7,
+        "nominal": -0.703125,
+        "single": -0.703125,
+        "opposite": -0.703125,
+        "repeat": -0.703125,
+        "inverse": -0.703125
+      },
+      {
+        "ms": 598.56,
+        "observed": -0.18,
+        "nominal": -0.52734375,
+        "single": -0.52734375,
+        "opposite": -0.52734375,
+        "repeat": -0.52734375,
+        "inverse": -0.52734375
+      },
+      {
+        "ms": 631.96,
+        "observed": -0.09,
+        "nominal": -0.3515625,
+        "single": -0.3515625,
+        "opposite": -0.3515625,
+        "repeat": -0.52734375,
+        "inverse": -0.17578125
+      },
+      {
+        "ms": 666.09,
+        "observed": 0.09,
+        "nominal": -0.263671875,
+        "single": -0.263671875,
+        "opposite": -0.263671875,
+        "repeat": -0.3515625,
+        "inverse": -0.17578125
+      },
+      {
+        "ms": 699.07,
+        "observed": 0.18,
+        "nominal": -0.17578125,
+        "single": -0.17578125,
+        "opposite": -0.17578125,
+        "repeat": -0.263671875,
+        "inverse": -0.17578125
+      },
+      {
+        "ms": 732.98,
+        "observed": 0.09,
+        "nominal": -0.087890625,
+        "single": -0.087890625,
+        "opposite": -0.087890625,
+        "repeat": 0,
+        "inverse": -0.263671875
+      },
+      {
+        "ms": 766.5,
+        "observed": 0,
+        "nominal": -0.087890625,
+        "single": -0.087890625,
+        "opposite": -0.087890625,
+        "repeat": 0.17578125,
+        "inverse": -0.3515625
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "start": 632.75,
+    "stop": 732.46,
+    "triggers": [
+      2,
+      11,
+      20
+    ],
+    "applied": [
+      {
+        "t": 2.21,
+        "sign": 1
+      },
+      {
+        "t": 20.21,
+        "sign": -1
+      }
+    ],
+    "tail": {
+      "observed": {
+        "path": 0.53,
+        "late": 0,
+        "reversals": 0,
+        "increment_mae": 0
+      },
+      "nominal": {
+        "path": 0.52734375,
+        "late": 0,
+        "reversals": 0,
+        "increment_mae": 0.06333333333333335
+      },
+      "single": {
+        "path": 0.52734375,
+        "late": 0,
+        "reversals": 0,
+        "increment_mae": 0.06333333333333335
+      },
+      "opposite": {
+        "path": 0.52734375,
+        "late": 0,
+        "reversals": 0,
+        "increment_mae": 0.06333333333333335
+      },
+      "repeat": {
+        "path": 0.439453125,
+        "late": 0,
+        "reversals": 0,
+        "increment_mae": 0.08596354166666664
+      },
+      "inverse": {
+        "path": 0.615234375,
+        "late": 0,
+        "reversals": 0,
+        "increment_mae": 0.09263020833333335
+      }
+    },
+    "rows": [
+      {
+        "ms": 0,
+        "observed": 0,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": 0,
+        "inverse": 0
+      },
+      {
+        "ms": 32.47,
+        "observed": 0,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": 0,
+        "inverse": 0
+      },
+      {
+        "ms": 66.09,
+        "observed": 0,
+        "nominal": -0.087890625,
+        "single": -0.087890625,
+        "opposite": -0.087890625,
+        "repeat": -0.087890625,
+        "inverse": -0.087890625
+      },
+      {
+        "ms": 99.57,
+        "observed": 0.09,
+        "nominal": -0.17578125,
+        "single": 0,
+        "opposite": -0.263671875,
+        "repeat": 0,
+        "inverse": -0.263671875
+      },
+      {
+        "ms": 133.26,
+        "observed": 0.09,
+        "nominal": -0.17578125,
+        "single": -0.087890625,
+        "opposite": -0.3515625,
+        "repeat": -0.087890625,
+        "inverse": -0.3515625
+      },
+      {
+        "ms": 165.97,
+        "observed": -0.09,
+        "nominal": -0.3515625,
+        "single": -0.263671875,
+        "opposite": -0.3515625,
+        "repeat": -0.263671875,
+        "inverse": -0.3515625
+      },
+      {
+        "ms": 199.09,
+        "observed": -0.09,
+        "nominal": -0.52734375,
+        "single": -0.615234375,
+        "opposite": -0.3515625,
+        "repeat": -0.615234375,
+        "inverse": -0.3515625
+      },
+      {
+        "ms": 233.18,
+        "observed": -0.09,
+        "nominal": -0.52734375,
+        "single": -0.87890625,
+        "opposite": -0.263671875,
+        "repeat": -0.87890625,
+        "inverse": -0.263671875
+      },
+      {
+        "ms": 265.94,
+        "observed": -0.09,
+        "nominal": -0.52734375,
+        "single": -0.703125,
+        "opposite": -0.3515625,
+        "repeat": -0.703125,
+        "inverse": -0.3515625
+      },
+      {
+        "ms": 299.68,
+        "observed": 0,
+        "nominal": -0.52734375,
+        "single": -0.52734375,
+        "opposite": -0.439453125,
+        "repeat": -0.52734375,
+        "inverse": -0.439453125
+      },
+      {
+        "ms": 333.11,
+        "observed": 0,
+        "nominal": -0.52734375,
+        "single": -0.52734375,
+        "opposite": -0.615234375,
+        "repeat": -0.52734375,
+        "inverse": -0.615234375
+      },
+      {
+        "ms": 366.68,
+        "observed": 0,
+        "nominal": -0.615234375,
+        "single": -0.52734375,
+        "opposite": -0.615234375,
+        "repeat": -0.52734375,
+        "inverse": -0.615234375
+      },
+      {
+        "ms": 399.44,
+        "observed": 0,
+        "nominal": -0.52734375,
+        "single": -0.439453125,
+        "opposite": -0.615234375,
+        "repeat": -0.439453125,
+        "inverse": -0.615234375
+      },
+      {
+        "ms": 433.11,
+        "observed": 0,
+        "nominal": -0.52734375,
+        "single": -0.52734375,
+        "opposite": -0.615234375,
+        "repeat": -0.52734375,
+        "inverse": -0.615234375
+      },
+      {
+        "ms": 466.6,
+        "observed": -0.09,
+        "nominal": -0.615234375,
+        "single": -0.615234375,
+        "opposite": -0.615234375,
+        "repeat": -0.615234375,
+        "inverse": -0.615234375
+      },
+      {
+        "ms": 499.35,
+        "observed": -0.09,
+        "nominal": -0.703125,
+        "single": -0.703125,
+        "opposite": -0.703125,
+        "repeat": -0.703125,
+        "inverse": -0.703125
+      },
+      {
+        "ms": 533.18,
+        "observed": -0.09,
+        "nominal": -0.703125,
+        "single": -0.703125,
+        "opposite": -0.703125,
+        "repeat": -0.703125,
+        "inverse": -0.703125
+      },
+      {
+        "ms": 566.08,
+        "observed": -0.09,
+        "nominal": -0.703125,
+        "single": -0.703125,
+        "opposite": -0.703125,
+        "repeat": -0.703125,
+        "inverse": -0.703125
+      },
+      {
+        "ms": 599.44,
+        "observed": 0,
+        "nominal": -0.615234375,
+        "single": -0.615234375,
+        "opposite": -0.615234375,
+        "repeat": -0.615234375,
+        "inverse": -0.615234375
+      },
+      {
+        "ms": 632.75,
+        "observed": 0,
+        "nominal": -0.52734375,
+        "single": -0.52734375,
+        "opposite": -0.52734375,
+        "repeat": -0.52734375,
+        "inverse": -0.52734375
+      },
+      {
+        "ms": 666.21,
+        "observed": 0.18,
+        "nominal": -0.439453125,
+        "single": -0.439453125,
+        "opposite": -0.439453125,
+        "repeat": -0.439453125,
+        "inverse": -0.439453125
+      },
+      {
+        "ms": 699.46,
+        "observed": 0.35,
+        "nominal": -0.17578125,
+        "single": -0.17578125,
+        "opposite": -0.17578125,
+        "repeat": -0.3515625,
+        "inverse": -0.087890625
+      },
+      {
+        "ms": 732.46,
+        "observed": 0.53,
+        "nominal": 0,
+        "single": 0,
+        "opposite": 0,
+        "repeat": -0.087890625,
+        "inverse": 0.087890625
+      }
+    ]
+  }
+]

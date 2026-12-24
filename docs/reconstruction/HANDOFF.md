@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 24 · CL752
+## Current checkpoint · December 24 · CL753
+
+**The third hit often arrived while the paddle was moving down.** [CL753](../../artifacts/cl753_repeat_settling/README.md) compared the same 24 CL751 releases on both tool responses, controlling the camera, actuator order and disturbance. Active second-third pairs fell from 17 rigid to 6 flexible. Among 21 histories with identical commands and encoder motion through second impact, median upward speed fell by 45 mm/s. Flex lost 12 pairs and gained one. On those 12 losses the third hit arrived 3–30 ms earlier, ten while the surface was descending. This is a within-simulation effect. Continue only on table-tennis under [the active objective](PLUG_AND_PLAY.md), no changes to real hardware, launchers, standard players or pinned records.
+
+The [recurrent stress test](../../scripts/continual/repeat_settling.cjs) adds three-axis settling after repeated shoulder holds or reversals. It changed longer runs, including a drop from 33 to 16 active hits by 12 s on the best rigid release. Keep the single and zero controls. Reusing one recorded wave overestimated movement on quiet public Desk 65 hold 51. No support for a calibrated repeated physical response. Flexible 75121 in the single condition was still in play at 12 s. No unfinished run counts as a complete result.
+
+**Next direction.** Learn a direct joint change that sustains lift across plausible early arrivals. Measure whether earlier motion or a broader interval of upward speed recovers third contacts and preserves previously successful openings, under both blades and recurrent settling. Compare matched frozen and broken updates against genuinely shared learning, count substitutions, compare travel, jerk, recovery and extended runs, then test on new seeds. Keep the [CL752 video](../../artifacts/cl752_finish_repeat/bounce-48.mp4) as an example under the original single disturbance.
+
+## Previous checkpoint · December 24 · CL752
 
 **[Watch 48 active simulated bounces](../../artifacts/cl752_finish_repeat/bounce-48.mp4). The typical drop still lasts two active hits.** Continue only on table-tennis under [the active objective](PLUG_AND_PLAY.md). Keep the CL739 motor and CL749 original, drift and center comparisons. No promotion, native table improvement, hardware access, launcher changes or real readiness claim. Use real-bouncing@aa3cc1bef6b0 read-only, including the public Desk 65 log.
 
