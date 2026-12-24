@@ -12,13 +12,13 @@ LAST=120
 FIRST=46
 
 
-def long_trial(original):
+def long_trial(original=None):
     def trial(seed,role,mode,flexible,model,step,*,gate_type,frequency):
         rig,sensor=study.old.rig_for(mode,flexible)
         world=play.desk.World(rig,seed,'drop')
         world.flex.omega*=frequency
         # An already expired prefix cannot resume. It needs no new images.
-        assert not original['trace'][-1]['stopped']
+        assert original is None or not original['trace'][-1]['stopped']
         image=play.Images(rig,sensor,seed,model)
         gate,observer=gate_type(),play.desk.Vision()
         trace,detections=[],[]
@@ -38,7 +38,7 @@ def long_trial(original):
             world.advance(i,out.pop('steps'))
             trace.append(dict(i=i,obs=obs,**out))
             stopped=out['stopped']
-            if i==FIRST-1:
+            if original is not None and i==FIRST-1:
                 assert world.hits==original['contacts'] and world.end==original['end']
         return dict(trace=trace,contacts=world.hits,end=world.end,detections=detections)
     return trial
