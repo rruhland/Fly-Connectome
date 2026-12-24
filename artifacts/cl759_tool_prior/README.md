@@ -22,7 +22,7 @@ The mean of four separately learned transfer functions initializes the eight-coe
 | Updated | 300 | 16.6 | 727 | 600 | 1.71 |
 | Mismatched | 300 | 16.3 | 750 | 591 | 1.40 |
 
-Only three of the updated motor's 48 active impacts were within 20 mm of the 160 mm target. Median verification was 167 ms and first changed reference 233 ms everywhere. All releases activated, no early writes. There were no waiting-only tests. Every release used CL753 recurrent disturbance with assigned sign or zero. Results use a two-second simulation clock. Open runs and incomplete settling prevent conclusions about duration, stable resetting, actual throughput or physical performance. No additional test of native table retention.
+Only three of the updated motor's 48 active impacts were within 20 mm of the 160 mm target. Median verification was 167 ms and first changed reference 233 ms everywhere. All releases activated, no early writes. There were no waiting-only tests. Every release used CL753 recurrent disturbance with assigned sign or zero. The last read at 2.000 s integrates motion to 2.033 s. At exactly 2.000 s the mismatched arm had 51 active hits and drift had two rises in band. See [cutoff audit](../cl765_cross_restitution/README.md). Open runs and incomplete settling prevent conclusions about duration, stable resetting, actual throughput or physical performance. No additional test of native table retention.
 
 Generation about 376.64 Python CPU seconds excluding Node. Reconstruct the table prior without using any drop data before rendering.
 
