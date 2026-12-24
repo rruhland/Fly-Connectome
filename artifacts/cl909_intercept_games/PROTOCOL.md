@@ -1,0 +1,7 @@
+# CL909 · Transfer the acquired stroke to complete games
+
+Reserve a new 24-start TT1126 assessment plus 16 continuations, seed 31990900. Keep the stock court, camera forecast, approach cue, recovery, CL486 reactive opponent, serve and fault scoring intact. Play uncapped to actual arm failure. Check native physics and command replay.
+
+Use the original CL486 online player, the CL908 acquired player with only the initial prediction, and the same acquired player with CL486 four-cycle optical revision using either fixed unit gain or an online gain carried across all starts. Read the revised forecast through the new memory and repay the missed command changes over the next four cycles. Use the same early packet condition and learning evidence as CL486. No solver in play. The new motor ignores requested placement. No test-time correction selection from simulator state.
+
+Report complete streaks, medians, zeros, best, totals, halves, paired effects excluding the largest gain, opponent responses, changes in multiple dimensions, fallback choices, actual motion and timing. Advance acquired play if initial-only beats CL486 in both total and median, retains a positive total gain without the best start and adds at most one immediate failure. Credit online updates only if carried beats both initial-only and fixed gain on total excluding the largest paired gain, without losing median or increasing immediate failures. Inspect motion before recommending further use. Keep all arms. No claim about the hardware, wrist camera or transfer to bouncing.
