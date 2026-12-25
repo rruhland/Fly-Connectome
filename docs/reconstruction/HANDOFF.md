@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 25 · CL1106
+## Current checkpoint · December 25 · CL1110
+
+**Better tracking did not make difficult returns playable.** Continue the [open objective](PLUG_AND_PLAY.md) on table-tennis. Preserve CL694, Reactive 8, standard players, CL990 false permissions and pinned evidence. [Real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical trials require explicit authorization and attendance.
+
+- [CL1107](../../artifacts/cl1107_swing_join/README.md) on the same 115 CL1102 follow-ups both immediate and smoothed revision lost the same three wins and saved none. Smoothing cut normalized measured jerk 3.2% against immediate. Only a future observation given early helped. [CL1108](../../artifacts/cl1108_lag_pulse/README.md) motion along encoder lag changed velocity on all 66 warnings. Zero stable rescues.
+- [CL1109](../../artifacts/cl1109_reply_contrast/README.md) 30 pairs of changed returns. Departure differences ranked the harder reply in 3 of 8 unequal outcomes vs 7 at the next cue. Shifted pairing also got 7. No reliable early credit.
+- [CL1110](../../artifacts/cl1110_strike_repetition/README.md) on 12 prior low failures, repeated practice with the later cue supplied early cut median joint tracking error 14%. Identical legal and stable outcomes across 384 initial vs corrected attempts. Only two launches with a stable option. No new complete games or deployment changes.
+- **Next work.** Focus on what can be learned when the current movement set has no good option. For table tennis, distinguish low-ball geometry from loss of travel time and compare against actual retained wins. CL925–926 suggest a better starting posture could help in some cases, but CL923 displaced many successes. Avoid more small perturbations of the same stroke. For transfer, test whether learning the feasible outcome of a movement improves control on a changed setup before repeating a movement to reduce tracking error. Preserve poor views, mixed mechanical changes and early attempts. Check prior versus online evidence and retention.
+
+## Previous checkpoint · December 25 · CL1106
 
 **Both sports gained forecast accuracy. Neither gained sustained play from directly revising the movement.** Continue the [open objective](PLUG_AND_PLAY.md) on table-tennis. Preserve CL694, Reactive 8, standard players, CL990 false permissions and pinned evidence. [Real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical trials require explicit authorization and attendance.
 
