@@ -1,0 +1,5 @@
+# CL1062 · Does recognition before the first stroke prevent interference?
+
+Lock CL1059 with the same 12 starts, drive order and four policies. Before each game condition only the drive likelihood with the short CL1061 public command and encoder history. Keep the initial posture in each native game unchanged. The evaluator selects a record from the current simulated drive and scheduled movement. The learner sees no drive identity and receives only public data, no terminal command or error label. Use the same sample under each policy.
+
+Compare carry against table-only, fixed bounce prior and reset with the CL1059 retention and improvement requirements. Also compare each against its own CL1059 no-sample run, including median, losses, extra immediate faults and omitting the best launch. Check the very first gain estimate, incoming variety and first movement. Report if a fixed bounce bank improves over learning from the sample alone separately, under the same total, median, omissions and zero requirements. No claim from prior-selected conditions alone. Practice motions are simulated separately before each game. Not an uninterrupted hardware movement.
