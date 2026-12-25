@@ -14,7 +14,7 @@ Each branch starts from the complete learner history. Remove only the outcome of
 | All first follow-ups (8) | 7 / 2 | 6 / 0 | 24 / 7 | .60° / 3.26° |
 | All later follow-ups (16) | 9 / 8 | 7 / 6 | 38 / 33 | .32° / .49° |
 
-Later observations added one pair on 99213, and five active hits overall with a loss on 99275. Removing the best gain left three extra hits. Most benefit came straight after a change. No pair displaced. Each branch missed the same three activations and made no early command. In 24.07 matched active seconds, keeping vs omitting gave 14.17 vs 14.29 reversals/s, 2.16 vs 2.33 rapid turns/s, median speed 15.20 vs 15.14°/s and jerk per speed 703 vs 677. Retain this result for independent replication. Separate the two held-camera tests in CL992 from this comparison of releases only.
+Later observations added one pair on 99213, and five active hits overall with a loss on 99275. Removing the best gain left three extra hits. Most benefit came straight after a change. No pair displaced. Each branch missed the same three activations and made no early command. In 24.07 matched active seconds, keeping vs omitting gave 14.17 vs 14.29 reversals/s, 2.16 vs 2.33 rapid turns/s, median speed 15.20 vs 15.14°/s and jerk per speed 703 vs 677. Retain this result for independent replication. CL992 also tested held descents. This comparison only evaluates releases.
 
 ## Why the extra CL992 miss occurred
 
