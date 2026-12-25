@@ -1,0 +1,7 @@
+# CL1066 · Can a learner discover how long its body knowledge lasts?
+
+Use the other 12 CL624 development starts, in order, with the CL909 acquired movement. No calibration sample, hidden setting input or previous response profiles. Introduce three unfamiliar combinations of pitch strengths, A (.83, 1.17, 1.26), B (1.34, .87, .79), C (1.11, 1.29, .73), three starts each in A B A C order. Only the evaluator knows the schedule. Keep the same optical learning in all players.
+
+Compare nominal direct play without joint response correction, learning the response anew within each game, adding the last game as an equal alternative to the broad prior, and learning the prior odds of persistence by scoring both alternatives on each subsequent game's encoder evidence. Give both initial weights one, then add fractional credit at each boundary. The reset interpretation should remain available even after multiple repeats. Measure response error and score on transitions and repeats separately. Check the original A after B. Verify complete actions, memory and native games.
+
+For each added mechanism compare against the simpler one. Require increased total, gain without the largest launch, median no lower and no extra immediate failure. Require learned persistence also to beat the within-game learner and reduce early response error on repeats. Report costs on switches and differences in joint motion. These reused starts with assisted forecasts are diagnostics.
