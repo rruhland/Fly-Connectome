@@ -1,0 +1,5 @@
+# CL1043 · Use acquired time in direct movement
+
+CL1042 cleared the forecast screen. Use its frozen CL1012 coefficient as the primary arm. Compare relearning the coefficient from zero on each CL1029 startup history and retaining it through every offer, and the original startup histories with no duration correction. All three still adapt steering, motion and preparation. Multiply remaining time for the three pitch components of the motor only, retaining the original physical permission and expiry boundaries. The correction vanishes at expiry. No change to the ball fit, the readout used by roll, or the set of motor decisions.
+
+Use the CL1039 behavioral criteria against original on 44 later releases. Compare cold and later, lower flexible releases and learned vs reacquired explicitly. Require no fewer pairs or fourths across the four initial drops too. Even if a change fails, check whether its new movements still have better predicted arrivals. Report timing on comparable actual events per policy and on the shared third-contact subset. These histories were used for forecast evaluation so any improvement needs a fresh panel.

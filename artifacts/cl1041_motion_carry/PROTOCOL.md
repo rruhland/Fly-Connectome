@@ -1,0 +1,3 @@
+# CL1041 · Learn the movement already underway
+
+CL1040 found better estimates from the first flight. Keep the four original responses for command sensitivity and the spread of their predictions. Translate the four predicted velocities together so their mean equals the estimate from the learned paddle and current commands. Solve the original joint moment equations. Compare local and rotated first-drop estimates against archived CL1029 startup under the same protocol, conditions, analysis and joint criteria as [CL1039](../cl1039_mode_play/PROTOCOL.md). Check all logged pending terms against independently reconstructed values. Do not adjust the clock, onset or grip memory. A replay on four familiar setups is a pilot only.

@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 25 · CL1039
+## Current checkpoint · December 25 · CL1044
+
+**Two better predictions lost the same three lower-bounce wins. All 14 failed third contacts in two baseline panels had no usable lift in the previous 33 ms. In 13 the paddle reached speed shortly afterward.** Continue the [open objective](PLUG_AND_PLAY.md) on table-tennis. Preserve CL694, Reactive 8, standard players, CL990 release failures and historical studies. [Real reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor changes. Physical trials require explicit authorization and attendance.
+
+- [CL1040](../../artifacts/cl1040_pending_lift/README.md) actual actuator forks at first third forecast. First-drop estimate cut speed error from 25.68 to 12.57 mm/s under held commands. [CL1041](../../artifacts/cl1041_motion_carry/README.md) keeping uncertainty while correcting this term lost 3 pairs and 9 hits on 44 later drops.
+- [CL1042](../../artifacts/cl1042_flight_duration/README.md) learned remaining flight time from public observations in CL1012. [CL1043](../../artifacts/cl1043_duration_play/README.md) on 32 common thirds in CL1029, transferred time MAE 18.89 vs 32.28 ms and 12.44 vs 23.85 after confirmation. Transfer earned 25 pairs vs 24 relearning online and 28 original. Keep the original. Familiar simulation family, supervised offers, passive opening. No new table qualification.
+- [CL1044](../../artifacts/cl1044_lift_window/README.md) on 96 baseline drops across two panels, 80 activations and 74 active seconds with third contact. The 3 displaced wins had under 7 ms above 50 mm/s before contact. Nine of 14 failures had under half a tick of lift in the whole ±33 ms window. Check the timing of body response and the duration of useful movement independently of arrival. Learn a predictive signal from delivered encoders and blade marks before intervention. Test for a benefit across tasks and bodies, displacement, rapid reversals and retention. Avoid another constant timing or filter sweep.
+
+## Previous checkpoint · December 25 · CL1039
 
 **The learner measured wrist timing independently and learned how its blade moved relative to the hand. Both measurements were accurate in simulation. Neither earned more hits than the previous motor.** Keep the [open objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve CL694, Reactive 8, standard players and historical studies. [Real reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical tests require explicit authorization and attendance.
 
