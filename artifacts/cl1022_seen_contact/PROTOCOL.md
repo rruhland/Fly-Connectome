@@ -1,0 +1,5 @@
+# CL1022 · Observe when the ball turned, independent of the current prediction
+
+CL1021 found that using revisions as a measure of arrival uncertainty underestimated real error. Test a different source of feedback on the same two development panels. At the end of each observation find near-paddle lows in public delivered ball heights. Fit the fall and the rise as separate arcs with the existing table gravity, intersect them to estimate the time of the event. Use the CL964 public 50 ms camera delay assumption. No true collision data, predicted arrival or feedback permission in the timing label. Use ordinal low three to label the first provisional third-contact forecast. Restrict learning to verified play. Score held controls and absent contacts separately.
+
+Require at least 75% coverage of actual third contacts with provisional forecasts in each panel, median absolute timestamp error below 15 ms and fewer than two spurious third labels in either panel. Compare the raw minimum and existing revision, including common coverage. If accurate, report how often one RMS learned on CL1006 covers provisional error on CL1012. Do not change any action in this test.
