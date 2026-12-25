@@ -1,0 +1,5 @@
+# CL1024 · Does a body representation separate receipt delay from differences in joint lag?
+
+Follow up CL1023's universal late bias without subtracting its fitted offset. Replace projection onto the two dominant joint directions with displacement in the two nominal body coordinates seen by a side camera. Infer the mapping to observed image pixels and time offset together from the quantized public joint readings. Use the existing nominal body map. Compare with CL1023 and a single shared clock, including a post-hoc CL1023 constant bias correction as a diagnostic only.
+
+Primary sample is a fresh 12 paired configurations under the same distribution with alternate actuator order, signs and blade gain. Keep the same arm trajectory within each pair. Check CL1023 separately. Require below 6 ms MAE, below 8 ms on each blade, at least ten correct orderings, and at least two ms lower MAE than unadjusted CL1023 on fresh sessions. Retain all failures. Do not retune lag offset. No change to movement.
