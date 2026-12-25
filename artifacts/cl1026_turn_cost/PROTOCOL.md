@@ -1,0 +1,3 @@
+# CL1026 · Which motions account for the reversal difference?
+
+On every matched active CL1025 and CL1012 closest pair reproduce the published rapid turns at 3°/s and three ticks, with delivered references and measured positions separately. Report each joint, session, before and after second contact, and common duration vs complete play and the full trace including post-expiry hold. Separate reversals after one, two and three ticks. Measure travel between consecutive turns and report whether the effect survives 2 and 4 tick windows, 2 and 5°/s thresholds and removing any one session. Keep all starts and missing windows visible. Use these diagnostics to distinguish a broad change from a concentrated effect. No contact data supplied to control.
