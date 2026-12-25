@@ -1,0 +1,5 @@
+# CL1030 · Can the return to Ready warn of clock changes?
+
+Use all CL1029 adaptive histories. Before any new ball, render a 30 Hz side stream through the existing 10 idle and 30 return ticks. Reproduce physical command and actuator histories exactly. Use public blade centroids and quantized pitch encoders only. The learner retains its first-drop filter and last clock measurement. Compare estimating from the available Ready movement against carrying the last age and keeping startup, with a rigid version to check learned response. Retain the incoming value below 5 mm of vertical range. Use that value as the prior in fitting to prevent drift in nearly stationary returns. Never give changed/unchanged labels to the learner.
+
+Require a reduction in mean absolute error vs carry on the first drop after a change and overall, surviving omission of any session overall, at most 1 ms regression on unchanged drops, and beat a rigid projection. Split changes by observed range, include missing motion and held descents. No motor effect claimed.
