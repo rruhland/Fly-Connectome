@@ -1,0 +1,3 @@
+# CL1014 · At which step do starts fail across camera changes?
+
+Diagnostic on the CL1006 and CL1012 closest streams. Count every released and held offer. Before any changes, classify each missed release by the last evidence reached. Separate absent stationary lock, missing departure evidence, surface or support clearance, dual continuity, extra shape veto and downstream handling. Use the saved public detection history and recompute dual continuity and shape at the first clearance. Report lock by the tenth packet and false warnings on actual starts. If a single missing stage accounts for at least half of misses, prioritize it. Check the two sets of sessions separately. No new permissions.
