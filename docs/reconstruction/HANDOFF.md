@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 25 · CL1114
+## Current checkpoint · December 25 · CL1116
+
+**Paused at user request.** No research runs pending. Resume only on request. Keep the [open objective](PLUG_AND_PLAY.md) and work on table-tennis. Preserve existing controllers, permissions and pinned evidence. No hardware, private data, live launcher or motor setting changes.
+
+- [CL1115](../../artifacts/cl1115_recovery_clock/README.md) starting four cycles into recovery with the future cue retained 23 of 24 reliable CL1111 saves on native replay. Waiting for the legal receipt retained six. Waiting for the first inward camera reading retained none. This tests specific alternatives on previously selected shots with the opponent trajectory held fixed.
+- [CL1116](../../artifacts/cl1116_time_corridor/README.md) on the historical speed scale, nine of ten later rescue examples conflict with at least one win even allowing preparation to change with time since receipt. Protecting additional successes online recovered no new compatible rescues. Stop this shared preparation approach. No deployment, fresh game or real arm improvement claimed.
+- **On resumption** the desk question from CL1114 remains open. Measure how flight time and energy constrain successive lifts on slow and mixed tools, using the recorded histories first. For table play, seek a movement family that leaves options open later or a genuinely earlier observable cue. Keep original wins and full online tests in the evaluation.
+
+## Previous checkpoint · December 25 · CL1114
 
 **Preparation changed what the arm could hit. The timing of the information still limits what it can learn to do.** Continue the [open objective](PLUG_AND_PLAY.md) on table-tennis. Preserve CL694, Reactive 8, standard players, CL990 false permissions and pinned evidence. [Real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launcher or motor setting changes. Physical trials require explicit authorization and attendance.
 
