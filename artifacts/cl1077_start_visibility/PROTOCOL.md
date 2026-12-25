@@ -1,0 +1,3 @@
+# CL1077 · What evidence was absent at missed starts?
+
+After observing a missing finger measurement on 107214, inspect the existing camera evidence for all CL1072 carry offers, the crossed CL1074 responses and the older CL1052 flight player. Separate successful starts, no observed paired descent, paired descent without simultaneous finger measurements, incomplete clearance, and unverified continuity after apparent clearance. Record the first missing side and whether each side was ever observed in those candidates. Check against actual decisions and unchanged commands on denied starts. Include held descents and report each simulated release once per controller. Do not change the release logic, replay with weaker checks, or infer safety.
