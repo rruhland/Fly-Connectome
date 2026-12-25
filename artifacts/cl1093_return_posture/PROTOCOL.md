@@ -1,0 +1,7 @@
+# CL1093 · Keep enough travel for a repeat
+
+Starting from CL1086 early, condition the joint readout on one more outcome. Request that the sum of the pitch references at estimated impact be near its pre-drop position, while still asking for measured pitch and paddle speed. Use one joint's rate limit as the standard deviation for this soft target. No lookup of how a diagnostic movement was made. No impact or score data.
+
+Compare neutral to adaptation of the request. After the second encounter is labeled by the public observer, read the issued reference one tick before its rounded time. Learn the mean difference between requested and realized endpoint, with one zero prior example. Apply it as a bias correction on the next drop, capped at one full exchange of total movement in either direction. Skip unavailable labels. No retroactive cue revision. Both use CL1086 body, visual and rebound learning.
+
+Use the same 32 short offers plus four held and compare to earlier identity readout. Check actual travel at second impact separately from public training signals. For each new player require at least two net later pair gains vs identity with no displacements and a positive gain omitting the best setup, no fewer active hits, no added misses, held starts or preparation flags, and at most 10% extra measured jerk and rapid reversals. Claim learning benefit only with additional pairs that survive strongest setup omission vs neutral and without losing neutral pairs. Require independent replication. Treat increased travel without pairs as a negative result.

@@ -1,0 +1,7 @@
+# CL1091 · Can learned repetition rate improve the next hit?
+
+Condition the same direct joint readout on a periodic covariance over increments at different times. Each joint has independent sine and cosine coefficients, with equal variance and no assumed phase. Add 15% independent variation. The conditional readout only emits a current joint change, without a trajectory, stroke library or search. Test whether this steers movement back before the joint runs out of travel.
+
+Estimate period from the first optically inferred rebound speed after each preceding drop using the existing public gravity estimate. Use the mean, counting failures and skipping missing observations. Start with the normal 160 mm height request's interval. Contrast freezing that period for the session and retaining the original CL1086 early identity prior. Both new variants keep online body, camera and rebound memory. Use the same four setups including missed starts and holds. Check period availability and every issued command. Measure all, first and later results, pairs, retained wins, active hits, movement and authorization.
+
+Seek at least two new later pairs vs identity without displaced wins, a positive gain over fixed after omitting strongest setup, no fewer total hits vs either, no new preparation or gate failures and ≤10% extra measured rapid turns and jerk on matched windows. Confirm any success on unrelated setups before promotion. Diagnostic-only comparisons with CL1090 do not train the actor.
