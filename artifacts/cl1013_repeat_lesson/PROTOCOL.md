@@ -1,0 +1,5 @@
+# CL1013 · Independent replication of the observed correction after failed play
+
+On every CL1012 closest query for which a past measured flight is used, rerun the CL1011 exact-history intervention. Keep the source view, admission and wrist correction. Replace only the retrieved numerical correction by what was predicted before that source attempt. Include unchanged actions, early exits and actual failures to start. Verify every preceding receipt and the common physical prefix. No altered history enters another comparison.
+
+Primary subset is all corrections from attempts that failed to produce consecutive active second and third contacts. Require at least two net saves, positive after dropping any single source and any session, no loss through fourth, positive extra hits after removing the strongest, no new misses or early writes and the three CL1011 motion checks. Report repeated uses of the same source, successes separately, and immediate vs delayed uses. Do not pool the development panel with these histories or replace uninformative sessions. Use group labels at analysis only.
