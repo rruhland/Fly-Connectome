@@ -1,0 +1,5 @@
+# CL1035 · Estimate wrist timing without using the side clock
+
+Pair two independent exposure ages at each of eight fresh wrist setups during the CL1004 empty movement. Randomize the gripper-mounted lens, scene distance and texture, shutter, jitter, JPEG and gain. Render a physically stationary textured wall through the moving wrist camera at every exposure. Compare motion of tracked background corners to measured encoders. The controller receives images, receipt times and quantized encoder angles. No wall model, true camera geometry, side images, pitch labels or exposure times. Include a stationary image control, returning the 50 ms prior if no movement is visible.
+
+Fit two latent projection axes using pitch sum and pan. Compare to the two dominant joint modes and 50 ms. Require both ages ordered on at least seven setups and under 7 ms mean absolute error overall and under 9 ms on each half by mount flex for a usable absolute clock. Separately test whether the size of change is known to within 4 ms on average. This is measurement research only. Do not change active play on this evidence alone.
