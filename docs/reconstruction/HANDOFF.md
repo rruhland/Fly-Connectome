@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 25 · CL1110
+## Current checkpoint · December 25 · CL1114
+
+**Preparation changed what the arm could hit. The timing of the information still limits what it can learn to do.** Continue the [open objective](PLUG_AND_PLAY.md) on table-tennis. Preserve CL694, Reactive 8, standard players, CL990 false permissions and pinned evidence. [Real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launcher or motor setting changes. Physical trials require explicit authorization and attendance.
+
+- [CL1111](../../artifacts/cl1111_free_stance/README.md) full shot-specific preparation with future knowledge and assisted time made 50 of 66 difficult table shots vs 28 original. Recovered 24 prior misses at nominal and both ±1 mm heights, displaced five nominal wins. Moving only by the predicted travel deficit already gave 20 stable saves on low balls. The same fitted strikes from the ordinary start won zero. This is a conditional physical opportunity.
+- [CL1112](../../artifacts/cl1112_shared_stance/README.md) one pose learned from 159 earlier arrivals on 113 later replies. Waiting with the new pose raised the free-pose teacher from 52 to 68. Carried early approach 76 vs 77 frozen and 74 cold. Original player 89. Even supplying the later cue early gave 77. No player promotion or new games.
+- [CL1113](../../artifacts/cl1113_joint_rhythm/README.md) individual pitch timing from simulated rehearsal made four pairs during practice and one later, losing two previously active second hits on the later 16. Neither timing family made pairs on slow or mixed. [CL1114](../../artifacts/cl1114_desk_stance/README.md) neutral preparation lost all seven paired opportunities among the 512 motions. Keep camera alignment. Both desk probes imposed the original start times. No hardware or safety conclusions.
+- **Next work.** Focus on learning the feasible consequences of action from actual observations and mistakes. For table, test when physical motion would have to diverge to reach CL1111's alternatives, and whether earlier observations can distinguish competing movements by then. Evaluate selection against existing successes and a held movement family. For bounce, measure how much time and energy remain after each impact under changing tools and contact laws. Try learning corrective feedback that transfers across these effects. Preserve weak observations, drift, held offers and real-like delays. Avoid another shared-pose or fixed rhythm sweep. Verify any gain under the full observer, memory and stop conditions.
+
+## Previous checkpoint · December 25 · CL1110
 
 **Better tracking did not make difficult returns playable.** Continue the [open objective](PLUG_AND_PLAY.md) on table-tennis. Preserve CL694, Reactive 8, standard players, CL990 false permissions and pinned evidence. [Real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical trials require explicit authorization and attendance.
 

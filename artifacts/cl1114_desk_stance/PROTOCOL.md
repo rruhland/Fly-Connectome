@@ -1,0 +1,5 @@
+# CL1114 · Does leveling consume the travel needed for a third strike?
+
+On every activated CL1096 release, reconstruct the full command prefix up to the current Ready preparation. Keep the earlier history fixed. Compare the original measured alignment (all three pitch axes at −11 counts) with a neutral joint reference, using the same coordinated return, joint limits, drop, wrist mount, tool flex and actuator response. Replay the individual joint sequences from CL1113 at the same original decision times. Include both the actual choice and availability within the original 512 motions. Reissue selected and positive witnesses in the full apparatus. Check the original aligned results.
+
+A neutral posture gives more upward travel but leaves additional pitch error. Test if that trade yields pairs on at least two of the slow or mixed drops without removing more paired opportunities elsewhere. Separate new starts, losses and later drops. Archived start times are imposed for this test. No inference that images or safety decisions would stay the same with a changed starting pose. No deployed actions or claims about permission.

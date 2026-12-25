@@ -1,0 +1,7 @@
+# CL1111 · Can the arm actually play the strokes that require more preparation?
+
+Reproduce all 66 CL925 free posture solutions on the CL919 warning set. Prior work found 30 of 38 losses geometrically feasible if the arm could start anywhere. This is a diagnostic with future knowledge of the cue. Use the exact best feasible fit chosen by that study, falling back to its minimum cost fit. Hold the modeled impact time, posture and speed fixed.
+
+Reissue the original stroke in native simulation. Compare the fitted stroke from the actual ready state, from preparation only by the predicted travel deficit, and from a complete head start at the fitted pre-strike pose. Prepare using a bounded smooth transition followed by settling with the ball out of the way, then transplant only arm and grasped tool into the same arrival. Count rejected transitions and initial states as failures. Do not change simulation limits. Score nominal and ±1 mm initial height. Include the prior legal shots and report what is lost. Check both panels, low shots below 1.1 m and the stricter descending slice from CL923.
+
+Seek at least six nominal saves with at least four stable saves beyond attempting that fit from the ordinary start before investing in predicting these postures. A net gain over the original direct player at both nominal and stable settings would motivate testing preparation in actual rallies. These postures use advance information and assisted setup. They cannot count as a player.
