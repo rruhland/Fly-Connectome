@@ -1,0 +1,7 @@
+# CL1080 · Do better estimates of the incoming ball and paddle change active play?
+
+Apply CL1079 to provisional forecasts after an observed flight. Use the previous and current predicted contact times, encoder heights and calibrated response. Keep the existing request if the new prediction lies outside its valid interval. Recompute rise, time, direction and demand by the original rules. No change to the initial cue, guard, observed flight count, joint learner, motor, subsequent optical measurements or time limits.
+
+Four new eight-release supervised sessions plus one held descent each. New release seeds, placement seeds, lens offsets, clock ages and rebound order with the same four CL1072 apparatus families. Compare both corrections, paddle speed alone, incoming estimate alone, both with an archived response two slots away, and the original player. Each player learns separately. Confirm exact observations and actions through the first provisional revision of each session. Replay all actions and public lessons. Report cue coverage and prediction changes on matched prefixes separately from diverging play.
+
+Require the same later screen as CL1078, including no lost fast or rigid pairs against the previous player, measured and issued movement checks, and preparation flags. Check lost wins, cold and sustained runs, active hits and each setup. Separate evidence against the original from evidence against each ablation. No real or unsupervised release.
