@@ -1,0 +1,5 @@
+# CL1089 · How late can the arm begin the next stroke?
+
+Use all CL1086 early histories. Keep missed starts and short strikes in totals, then condition the diagnostic on the eleven active second contacts. Fork the physical state at two observable boundaries. Late is the first forecast for the following rebound after the first observed flight. Early is the first readout with at most two exchanges left after the first observed flight and before the next rebound forecast. Preserve cases without a cue. Re-score the second collision after every intervention.
+
+Use the same mechanical diagnostic as CL1085, including the 13 synchronized movements. Limit absolute and relative travel. Preserve pan, roll and the entire preceding history. Compare remaining upward travel, second losses, active pairs and pairs followed by another collision, including a smoother reversal. Distinguish a lost opportunity, leaving the blade, and insufficient lift. A successful branch establishes conditional physical opportunity. Report selection on the reference player's success and never use the branches, collisions or evaluator choices in a player.
