@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 25 · CL1051
+## Current checkpoint · December 25 · CL1056
+
+**A lesson from active strokes improved forecasts during quiet preparation. Four paddles appeared quiet before oscillating past the limit again. Transferring inverse motor statistics hurt table retention.** Continue the [open objective](PLUG_AND_PLAY.md) on table-tennis. Preserve CL694, Reactive 8, standard players, CL990 safety evidence and historical records. [Real reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, live launchers, private data or motor-setting changes. Physical trials require attendance and explicit authorization.
+
+- [CL1052](../../artifacts/cl1052_blade_sessions/README.md) four fresh continuous simulations with independent cameras and unfamiliar paddle responses. Learning measured flight corrections gave 14 vs 10 later active pairs and 76 vs 65 active hits. Three of four extra pairs on one setup. Seven shared misses of 40 and three vs two preparation flags. No promotion.
+- [CL1053](../../artifacts/cl1053_response_transfer/README.md) independent native replay of 40 table games. After two identical CL641 starts wrote inverse statistics from 40 CL1052 drops, then resumed learning for six reused starts. Replacing expected tracking error earned 15 returns vs 21 raw and 25 without bounce writes. One extra zero. Batch transfer from a different policy. Historical carry had only 16 on the suffix despite barely different prefix commands. Reissue matched controls in the same build. No qualification.
+- [CL1054](../../artifacts/cl1054_settle_prediction/README.md) 96 stationary preparations. Joints alone missed seven warnings. Startup predictions left one and two timeouts. [CL1055](../../artifacts/cl1055_play_settling/README.md) cumulative camera evidence from active strokes forecast quiet motion more accurately than startup, first and recent. Two timeouts remained.
+- [CL1056](../../artifacts/cl1056_unfamiliar_settling/README.md) four fresh response spectra. Prediction error .120 accumulated vs .135 startup and .105 first useful play. All three had zero initial flags at selected times and four later violations during the same stationary half second. Shadow predictions only. Four missed starts and 14 active pairs on 40 supervised drops. Passive first contact and two-second play. No hardware claims.
+- **Next work.** Test which parts of an observation should be retained across tasks. Separate persistent action effects from local command statistics. Seek a comparison where same-skill changes are larger than a skill switch on the same body. Prioritize active benefit and retention against matched controls. For arm settling, evaluate the full relevant interval and delayed motion on independent setups. A single quiet window is insufficient. Avoid tuning another threshold to this panel.
+
+## Previous checkpoint · December 25 · CL1051
 
 **Startup calibration learned a useful paddle response before any ball. Two new control changes failed.** Keep the [open objective](PLUG_AND_PLAY.md) active on table-tennis. Preserve CL694, Reactive 8, standard players and CL990 false-start evidence. [Real reference](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor settings. Physical trials require explicit authorization and attendance.
 
