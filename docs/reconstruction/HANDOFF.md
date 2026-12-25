@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 25 · CL1096
+## Current checkpoint · December 25 · CL1100
+
+**Better knowledge of the arm changed the next ball as well as the current stroke.** Continue the [open objective](PLUG_AND_PLAY.md) on table-tennis. Preserve CL694, Reactive 8, standard players, CL990 false permissions and pinned evidence. [Real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical trials require explicit authorization and attendance.
+
+- [CL1097](../../artifacts/cl1097_drift_reach/README.md) 15,288 alternatives on CL1096. Six of eleven edge losses had a two-hit alternative, none of twelve low thirds did. [CL1098](../../artifacts/cl1098_tilt_remainder/README.md) carrying estimated tilt beyond clipped preparation reduced median absolute drift after second contact from 158 to 79 mm/s. Two pairs vs zero, both on rigid, and three lost active seconds on mixed. Fixed correction reduced drift even further with no pairs. No promotion.
+- [CL1099](../../artifacts/cl1099_single_donor/README.md) one earlier bounce movement reissued on the table arm. Matching reduced first four drive error .247 to .050 vs no donor. Complete-game totals and medians on 12 reused starts each were matching online 56 and 3, opposing 70 and 5.5, no donor 48 and 3.5, matching locked 65 and 4. Zero immediate failures. Opposing opening jerk more than doubled. Controlled donor assignment, modified response and assisted optics. No milestone or autonomous transfer claim.
+- [CL1100](../../artifacts/cl1100_donor_cuts/README.md) 287 identical arrivals. Opposing vs matching online 240 vs 239. Locking saved six without a loss. Exact compensated response saved ten and lost one. Even under identical opponent targets, second bounce locations after opposing vs matching experience differed by a median 136 mm. Early actions alter later challenges.
+- **Next work.** Learn what a movement leaves behind. Test public predictions of outgoing ball motion and arm readiness at the next approach, including poor contacts, tracking gaps and delays. Separate effects of the arm from the ball or opponent. Use matched cues alongside complete games. Prioritize learning sustained lift and drift together on flexible setups, with early, held and ordinary drops retained. Keep fresh table and transfer tests distinct from development replays.
+
+## Previous checkpoint · December 25 · CL1096
 
 **Continued optical learning gained seven hits on each of two fresh simulated panels. The harder one still produced zero consecutive active hits.** Continue the [open objective](PLUG_AND_PLAY.md) on table-tennis. Preserve CL694, Reactive 8, standard players, CL990 false permissions and pinned evidence. [Real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical trials require explicit authorization and attendance.
 

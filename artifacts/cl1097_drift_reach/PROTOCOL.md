@@ -1,0 +1,3 @@
+# CL1097 · Does an earlier choice permit two useful hits on the drifting desk?
+
+Reuse all 32 CL1096 carry histories including the six denied offers. At the first authorized readout test exactly the 588 bounded whole movements in CL1090. Reconstruct the original queue, motion, flex and ball. Cross-check selected alternatives and each opportunity on the original apparatus model. Count second and third active contacts, fourth touches, active triples and the best single common movement. Split reference successes by edge exit before third versus low third. Preserve misses and partial results. This is a deliberately restricted search without further feedback. Preserve no teacher state or commands in a player.
