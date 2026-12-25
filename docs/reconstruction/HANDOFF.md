@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 25 · CL1100
+## Current checkpoint · December 25 · CL1106
+
+**Both sports gained forecast accuracy. Neither gained sustained play from directly revising the movement.** Continue the [open objective](PLUG_AND_PLAY.md) on table-tennis. Preserve CL694, Reactive 8, standard players, CL990 false permissions and pinned evidence. [Real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical trials require explicit authorization and attendance.
+
+- [CL1101](../../artifacts/cl1101_flight_context/README.md) prior plus ongoing inward observations reduced follow-up arrival error 19–27% on four histories. Adding earlier departure and readiness did not help. [CL1102](../../artifacts/cl1102_inward_play/README.md) 24 fresh complete starts per player with native physics and assisted observation. All 470 shots answered. No immediate arm failures. Original 115 median 3.5, prior and continuing 111 median 3.5 best 24, frozen 132 median 4, cold 112 median 4. Matched forecast error improved on all four histories. Keep original.
+- [CL1103](../../artifacts/cl1103_gap_bridge/README.md) table curvature plus local updates predicted a missing desk gap with later MAE .248 ball radii vs .789 frozen and .301 cold on seven later recorded Desk 65 drops. Gravity plus updates .234. [CL1104](../../artifacts/cl1104_turn_clock/README.md) applying descent lessons after reversal worsened next visible low timing 26 to 54 ms. Keep evidence phase-specific provisionally. Visible low is not physical contact.
+- [CL1105](../../artifacts/cl1105_stamp_clock/README.md) table prior and estimated camera delay cut simulation contact timing error 17 to 10 and 26 to 11 ms. [CL1106](../../artifacts/cl1106_gap_play/README.md) changed all authorized movements. One extra opening hit, no pair, 12% higher measured jerk and one new blade recovery flag. No controller promotion.
+- **Next work.** Test how an improved forecast maps to an achievable change after commands have already gone out. Start from the exact same arrivals and command prefixes. Measure remaining time, actual velocity changes, movement smoothness and displaced wins. Separate errors in arrival prediction from errors in strike execution. Avoid another timing-only sweep. Keep prior and online evidence separate, and check actual retention before claiming transfer. The desk results are optical replays on known records only.
+
+## Previous checkpoint · December 25 · CL1100
 
 **Better knowledge of the arm changed the next ball as well as the current stroke.** Continue the [open objective](PLUG_AND_PLAY.md) on table-tennis. Preserve CL694, Reactive 8, standard players, CL990 false permissions and pinned evidence. [Real handoff](https://github.com/rruhland/Fly-Connectome/blob/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/docs/reconstruction/REAL_BOUNCING_TRANSFER.md) read-only. No hardware, private data, live launchers or motor setting changes. Physical trials require explicit authorization and attendance.
 
