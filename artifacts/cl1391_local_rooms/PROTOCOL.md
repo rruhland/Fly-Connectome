@@ -1,0 +1,5 @@
+# CL1391 · Does the arm update repeat outside CL1388?
+
+Keep the local and frozen CL1389 branches unchanged. Replay four fresh development installations with no history carried between installations. Each sees eight offers and an empty hold. Both use the table prior on the first offer. Change camera placement and age, wrist mounting, release height, grip, velocity, spin and restitution. Switch between .57 and .67 on attempts 3–5, with overlapping changes to the grip on 4–6, reversing the order of the strong and weak surfaces from CL1388. Retain physical preparation, gate, motion limits, perception and mounting compensation. Change only the update from observed arm response.
+
+Require equivalent first attempts, independent camera and physics replay, no extra immediate misses or held activation and more consecutive powered hits, with displaced wins reported individually. Report every room and both material classes, motion in matched windows, residual movement, changes and restoration. Count any failure to preserve earlier wins against the case for using the update by default. This compares simulated setup adaptation only.

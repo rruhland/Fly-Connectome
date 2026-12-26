@@ -2,6 +2,19 @@
 
 These checks work from saved files on the `table-tennis` branch. They have no motor or camera connection. They cannot authorize a drop, motion or stop. The research player still needs simulation work before an attended trial.
 
+## Carry arm memory between saved sessions
+
+Download the [offline replay kit](../../artifacts/cl1392_ready_kit/ready-replay.zip) and follow the [quick start](../../artifacts/cl1392_ready_kit/START.md) to try two simulated drops. The reader takes the recorded camera marks and encoder readings one exchange at a time. After each attempt it updates its estimate of how the arm responded. Keep separate profiles for different arms and cadences.
+
+From the repository root, use two folders containing numeric Ready v3 JSON files in recording order, one clock session per folder. Put new profile files outside those folders.
+
+```sh
+python -m scripts.continual.pitch_stream first-session --save arm.json
+python -m scripts.continual.pitch_stream next-session --resume arm.json --save updated.json
+```
+
+This version uses a 40 ms side camera estimate and an activation-relative reference. It keeps the rebound cue neutral, accepts recorded activation and replays through recovery. It uses the actual recorded pitch commands for the next observation. External joint limits can change the relative proposals. See [replay checks](../../artifacts/cl1390_pitch_stream/README.md) and [recorded prediction results](../../artifacts/cl1392_ready_kit/README.md).
+
 ## Replay the return to Ready
 
 With NumPy installed, compare proposed pitch commands to the recorded ones on two simulated example drops.

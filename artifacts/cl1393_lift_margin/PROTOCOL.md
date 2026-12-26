@@ -1,0 +1,3 @@
+# CL1393 · Are the observed improvements concentrated at one scoring threshold?
+
+After seeing the 45 mm results compare local vs frozen CL1389 and CL1391 without changing either player. Keep the original score authoritative. Diagnose sensitivity at minimum rises of 35 through 55 mm in 5 mm steps with speed held above .05 m/s. Measure mean change in second and third rise over every attempt, zero for absent contacts, plus first offers and changed materials. Count the number of histories and later drops where the sign is positive. Pair by release. Whole histories vary after the first action change. No inference from independent sampling of consecutive attempts.

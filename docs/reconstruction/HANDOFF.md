@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1388
+## Current checkpoint · December 26 · CL1393
+
+**Active.** Work only on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and public records. Keep earlier players, limits, sealed evaluations and historical pins. No hardware, live launcher, private files, new table result or real bounce trial.
+
+- **Local adaptation.** [CL1389](../../artifacts/cl1389_local_pitch/README.md) used the table prior, 40 ms and activation-relative pitch with response updates from ordinary movements only. 29 vs 23 powered hits frozen. [CL1391](../../artifacts/cl1391_local_rooms/README.md) yielded 25 vs 24 fresh. Seven gains and no losses at 45 mm. Identical first trials. Five of eight first drops earned a powered hit. Two of 64 drops missed activation. No triple. Physical startup and external limits still apply.
+- **Weak evidence for sustained play.** [CL1393](../../artifacts/cl1393_lift_margin/README.md) found the fresh gain disappeared at all four other thresholds. Mean third rise fell by 2.15 and 1.39 mm. Matched rapid reversals decreased on the first panel but increased on the second. Keep local as a comparison.
+- **Practical.** [CL1390](../../artifacts/cl1390_pitch_stream/README.md) reconstructs the full pitch stream from Ready v3 records with resumable arm memory. Independent absolute clipping changed 134 of 771 local proposals. [CL1392 kit](../../artifacts/cl1392_ready_kit/START.md) is offline. The same response model resumed after ten Desk 65 recordings predicted the next recording with 23% lower error than a table start. Two simulation profiles hurt and two helped. Keep profiles separate.
+- **Next.** Change the motor learning problem. Diagnose how often the learner reaches a second strike with insufficient joint travel or timing for the third. Work from both local histories and their frozen controls. Test a joint feedback policy that preserves follow-through and range across multiple impacts, with continuous rise and measured settling alongside the existing count. Separate learning useful response from blindly importing a mismatched simulated profile. Do not silently remove the absolute joint envelope or count startup calibration as ordinary play.
+
+## Earlier checkpoint · December 26 · CL1388
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public records and simulation only. Preserve pinned studies, existing players, motion limits, real-bouncing and sealed evaluations. No hardware, live launcher or private data. No physical or table score this pass.
 
