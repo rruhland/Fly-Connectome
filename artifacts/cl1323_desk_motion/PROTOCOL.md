@@ -1,0 +1,3 @@
+# CL1323 · Does the sliding panel represent the desk?
+
+Use all eight public Desk 65 R8 releases and all 32 CL1321 nearest releases with the CL1296 learner. Reuse CL1081 joint match on first low-to-low timing, rise and drift. Measure first increment, requested and realized displacement along the local vertical encoder tangent after 100 and 200 ms via linear interpolation. Estimate coverage after adding a 5 mm tolerance on realized 200 ms travel to that optical match. Report medians and individual records. This is an approximate screen for simulation gaps, with no camera registration, flex or contact claims. Capture the same simulated starts for later physics diagnostics. Require each recorded contact and two edited branches to match CL1321 physics within 1e-7.
