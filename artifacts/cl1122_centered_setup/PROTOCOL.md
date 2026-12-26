@@ -1,0 +1,5 @@
+# CL1122 · Reduce opposing rotations during automatic setup
+
+Preserve the two observed calibration orientations in the same number of ticks. Replace the opposing shoulder, elbow and wrist pitch offsets at the second calibration endpoint by an even split of their sum in integral counts. Leave pan, roll, first calibration movement, timing, limits, continuous Ready return and play unchanged. No release assistance. Compare CL1096 carry vs centered with carry, and the same two setups with rebound memory frozen at .8. All players learn from cameras and the arm.
+
+On the 32 development offers and four held descents per role, require fewer early blade motion flags on first drops and no new flagged offers. Check every 100 ms window beginning at ticks 0–12 of the 500 ms held preparation for later violations, without granting movement from this diagnostic. Seek no lost first or later active seconds or pairs, no new missed activations, no held activations and at most a 10% increase in matched play jerk and rapid turns. Compare travel, jerk and speed during startup separately. Assess continued rebound learning under the new calibration. No physical trials.

@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1119
+## Current checkpoint · December 26 · CL1123
+
+**Active.** Prioritize practical setup and continual learning under the [open objective](PLUG_AND_PLAY.md). Work only on table-tennis. No hardware, live launcher, private data or motor settings.
+
+- [CL1120](../../artifacts/cl1120_encoder_tail/README.md) velocity corrections from encoders reduced simulated errors but worsened recorded holds and reversals. [CL1121](../../artifacts/cl1121_follow_lift/README.md) predicting an additional lift using measured vibration gained one second hit, tied the rigid assumption and added a preparation flag. Keep the original stroke controller.
+- [CL1122](../../artifacts/cl1122_centered_setup/README.md) eliminated all three initial blade flags and gained one first drop on the mixed mount by reducing opposing rotations at calibration. It added one later flag and increased normalized startup jerk by 21%. Retaining optical rebound lessons gained seven later active second strikes with no losses under either calibration. Zero pairs. Keep as a development candidate only.
+- [CL1123](../../artifacts/cl1123_even_setup/README.md) grouped the calibration movements into steadier increments and lost that first-drop gain. Stop changing profiles on these four installations. Compare the CL1122 calibration and original on independently varied setups, including reversed mount angles and multicomponent vibration. Measure camera estimates, full-window settling, movement and immediate play. Check the six missed activations independently with the original hand checks. Neither a quiet window nor a missed start gives permission to move.
+
+## Previous checkpoint · December 26 · CL1119
 
 **Active following the user's request to resume.** Prioritize practical transfer and continual learning under the [open objective](PLUG_AND_PLAY.md). Keep table-tennis, published records only and no physical or live changes.
 
