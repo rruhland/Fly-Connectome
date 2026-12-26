@@ -1,0 +1,3 @@
+# CL1150 · Can the camera correction help on the very first drop?
+
+Repeat CL1142 light on the four stationary setups that motivated the estimator. Apply CL1147's first-image blade orientation alone to each offer. Compare to uncorrected carry and CL1145's continually estimated vertical from previous falls. Require more first starts and first active seconds, more overall hits after dropping the best contributing setup, no loss of active seconds or pairs, no added preparation flags and both rapid turns and jerk within 10%. Keep held offers inactive. Compare first-frame centers against the original observations. This is a development test. No motion on hardware.

@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1146
+## Current checkpoint · December 26 · CL1152
+
+**Active.** Prioritize practical transfer and continual learning under the [open objective](PLUG_AND_PLAY.md). Work only on table-tennis. Published data and simulation only. No hardware, live launcher, private data or motor settings.
+
+- [CL1151](../../artifacts/cl1151_level_view/README.md) checks apparent tilt on saved side pictures. Run `python -m scripts.continual.level_view artifacts/cl1143_held_view/examples/side-3.png`. Supports one to ten held pictures, optional raw wrist images and JSON. Original warnings remain visible. No release decision. [CL1149](../../artifacts/cl1149_roll_challenge/README.md) retained all 25 timely decisions on the blade-only challenge but still accepted 18 displaced substitutions and eight exact twins. Keep all protections.
+- [CL1147](../../artifacts/cl1147_blade_roll/README.md) estimated roll from the first external image of the paddle. First offers after lens movement started four of four vs zero using the last fall. [CL1150](../../artifacts/cl1150_first_view/README.md) on stationary development installations lifted two of four first drops vs one. [CL1148](../../artifacts/cl1148_roll_grip/README.md) tested four fresh setups with grip, camera and ball changes. Subtracting the estimated grip and measured arm pitch from the blade angle reduced mean roll error from 8.75° to 0.84°. Starts rose from 18 to 29 of 32, active second contacts from 16 to 25 and pairs from three to six. Median 0.5 to one. Prior-fall bias learning cost one hit. No promotion. Two new preparation flags, peak 100 ms travel 3.03 to 4.73 mm and best run five to two.
+- [CL1152](../../artifacts/cl1152_level_transfer/README.md) kept the simpler blade cue. Continuing table-derived joint response updates gained three pairs over freezing after setup but lost one total hit, increased rapid turns and lost both runs through contact four. Generic updates tied at 31 hits. Startup still reached five on 114825 with the blade cue. Three open frozen trajectories. No new table or physical qualification.
+- **Next, identify which changes in the body response matter for lateral control.** Compare 114802 and 114825 against the three newly successful pairs. On 114825 vertical speed is similar on the third contact but the ball is 11 mm farther from center when updating. Evaluate the startup and online predictors side by side on identical public histories, including missed strokes and recovery. Test whether predicting actual lateral drift and paddle tilt separately from upward response can improve direct joint output without discarding new pairs or increasing residual movement. Score preparation and play separately. Compare to both controls on fresh conditions. Keep the fall and blade estimates distinct. Physical readiness still requires independent evidence about hand clearance and identity.
+
+## Previous checkpoint · December 26 · CL1146
 
 **Active.** Prioritize practical transfer and continual learning under the [open objective](PLUG_AND_PLAY.md). Work only on table-tennis. Published data and simulation only. No hardware, live launcher, private data or motor settings.
 
