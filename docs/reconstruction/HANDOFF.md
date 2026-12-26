@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1158
+## Current checkpoint · December 26 · CL1163
+
+**Active.** Prioritize practical transfer and continual learning under the [open objective](PLUG_AND_PLAY.md). Work only on table-tennis. Published recordings and simulation only. No hardware, live launcher, private data or motor changes.
+
+- **The current bounce test allows too much response time for a hardware claim.** [CL1162](../../artifacts/cl1162_camera_margin/README.md) joins archived Desk 65 optical and joint times with `python -m scripts.continual.camera_margin`. At 40 ms assumed camera lag, five of eight activations had the measured opening duration left at the first visible rise, two at the third mark. [CL1163](../../artifacts/cl1163_margin_gap/README.md) found 23/32 at the third mark on wide in simulation, 20/32 by exact contact. Median interval between observed lows 304 vs 224 ms. The recorded controller moved at the opening while the new one receives a passive first bounce. Preserve that distinction and the lag sensitivity.
+- [CL1159](../../artifacts/cl1159_drop_switch/README.md) tested four new flexible installations with two unsignaled changes of drop direction separate from grip, camera and ball changes. Wide without release memory lifted 29 powered seconds and 42 total hits vs mean memory 25 and 35. Motor updates with mean cost one hit vs startup. [CL1161](../../artifacts/cl1161_release_direction/README.md) learned direction persistence and regained one hit on each setup vs mean. Latest reached eight pairs on both steady and reversal panels. Median one. No promotion due to lost runs and preparation flags. Keep both ordinary and wide controls.
+- [CL1160](../../artifacts/cl1160_drift_split/README.md) adds `python -m scripts.continual.drift_split`. In seven measurable archived attempts the direction varied before the first low and shifted right in all seven afterward. The correction recovered all 31 measurable incoming directions on each simulated player, but the outgoing change failed the wide comparison. These logs cannot establish a physical cause. Keep [CL1151](../../artifacts/cl1151_level_view/README.md) for saved framing.
+- **Next, close the timing gap.** Build a paired development challenge with short and long flights by varying the ball, drop height and racket response independently of camera age. Check the observed interval, visual coverage, lateral shift and read-to-contact time against the archived range before judging control. Include missed starts and held descents. Test whether earlier direct updates using the current approach and learned time-to-motion can preserve a second lift when a detailed post-contact measurement arrives too late. Keep that measurement for subsequent learning. Compare a frozen motor, continued updates and no release correction. Score signed movement, preparation flags, rapid turns and displaced pairs. No table retention or hardware qualification for this candidate.
+
+## Previous checkpoint · December 26 · CL1158
 
 **Active.** Practical transfer and continual learning under the [open objective](PLUG_AND_PLAY.md). Work only on table-tennis. Published recordings and simulation only. No live launcher, hardware, private data or motor changes.
 
