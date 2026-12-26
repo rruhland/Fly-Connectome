@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1407
+## Current checkpoint · December 26 · CL1413
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Development simulation and public recordings only. Keep hard limits, reference players, pinned studies, real-bouncing and sealed evaluations intact. No device, live launcher, private data or new physical or table result.
+
+- **Cause.** [CL1408](../../artifacts/cl1408_edge_axis/README.md) saw 46 low rises and 16 misses along the handle. [CL1409](../../artifacts/cl1409_handle_authority/README.md) could recover five misses with power by early pitch changes in hindsight and zero at first optical revision. [CL1410](../../artifacts/cl1410_free_drop/README.md) separated release drift and spin from grip. Nearest prior flight cost three hits vs visual calibration.
+- **Learning.** [CL1411](../../artifacts/cl1411_flight_persistence/README.md) estimates persistence across wrist views. [CL1412](../../artifacts/cl1412_steady_grip/README.md) used it in full feedback for 26 vs 22 on independently varying releases, 35 vs 32 repeat and 27 vs 23 fresh. Both triples retained, one displaced follow-up, median one. First drops identical. Mixed rapid turns. Keep as a candidate. Still uses startup calibration and learned bounce practice.
+- **Practical.** [CL1413](../../artifacts/cl1413_image_shift/README.md) added an [offline camera check](BOUNCE_CHECKS.md#check-whether-a-release-pattern-repeats). On Desk 65 the simple historical mean predicted the second low with .91 radii error vs 1.11 inferred and 1.77 static. Mean hurt in simulation. Equal weighting beat evidence weighting on squared error in all four groups. This separate task cannot verify preparation or physical control.
+- **Next.** Test whether CL1412 gains need inference about what changes. Compare posterior to equal mixing, simple pooled residual and no past correction. Keep the same body learner. Include fixed grip with a persistent release pattern like CL1343, sudden switches unrelated to grip and restoration. Use new development setups with different camera timing and movement response. Check early transfer, displaced wins, physical coverage and post-command movement. First check the public tilt correction survives Ready export and distinguish what needs the active empty-wrist startup. No repeated tuning on these 96 offers. Preserve a comparison with the prior joint learner and revisit table skill retention.
+
+## Earlier checkpoint · December 26 · CL1407
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Development simulation and public recordings only. Maintain players, hard limits, historical pins, real-bouncing and sealed evaluations. No device, private recordings, live launcher or new physical or table result.
 

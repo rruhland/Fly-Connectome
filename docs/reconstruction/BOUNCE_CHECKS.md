@@ -13,6 +13,16 @@ python -m scripts.continual.servo_review my-next-session --resume first-review.j
 
 The report lists unexpected changes in joint direction, including when the target was held, and checks for movements outside the simulation's pitch range. A saved Ready home and joint limits give the range available at activation. The CSV omits these bounds. The reader missed all three abrupt reversals during holds in the [public development recordings](../../artifacts/cl1406_servo_distribution/README.md). Keep profiles private and separate from the earlier pitch replay format.
 
+## Check whether a release pattern repeats
+
+From the checkout, run the side-camera comparison on your saved session folder of ordered Ready v3 numeric JSON files or paired Desk 65 CSV files. One simulated example is included.
+
+```sh
+python -m scripts.continual.image_shift artifacts/cl1300_ready_feedback/example
+```
+
+Look at `summary.mae` for the average error in held ball radii on later usable attempts. Lower is better. If `mean` beats `still`, earlier releases helped predict the horizontal position at the second visible low. Check `usable` against `attempts`. Skipped releases can be the hardest ones. The [Desk 65 result](../../artifacts/cl1413_image_shift/README.md) reversed in simulation. This is a check of camera evidence only. It cannot establish contact, estimate true spin or select a physical adjustment.
+
 ## Carry arm memory between saved sessions
 
 Download the [offline replay kit](../../artifacts/cl1392_ready_kit/ready-replay.zip) and follow the [quick start](../../artifacts/cl1392_ready_kit/START.md) to try two simulated drops. The reader takes the recorded camera marks and encoder readings one exchange at a time. After each attempt it updates its estimate of how the arm responded. Keep separate profiles for different arms and cadences.

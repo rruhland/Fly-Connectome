@@ -1,0 +1,3 @@
+# CL1408 · What ends powered runs?
+
+Use all CL1399 offers from the CL1400 independent solver. Verify the original contact history. Instrument crossings of the plane, including the first missed blade. Record offsets along the handle and across it, incoming and outgoing movement, and remaining time in the active commands. For each first failure distinguish missing activation, miss, inadequate rise, inadequate blade speed and other outcomes. Exclude the first impact from powered scoring. Check the availability and timing of optical evidence relative to the first three crossings. These offsets are scoring data only, excluded from controller observations.
