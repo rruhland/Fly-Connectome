@@ -1,0 +1,3 @@
+# CL1299 · Act on the rising evidence
+
+Test the CL1298 blended forecast on the four CL1296 rooms, all releases and holds. Change only the provisional opening time, speed and ratio presented to the pitch readout. Keep original effort, history, observation rules and optical memory labels. Compare against both CL1296 online and constant. The rising samples must be delivered before they affect issued commands. Primary outcomes are powered returns on exchanges, losses on repeats, missed activations and sustained warnings. Require more hits than both and gains outside the strongest room with no new warnings before wider testing. Compare matched reversals, jerk and early expiry. No hardware changes.

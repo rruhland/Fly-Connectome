@@ -1,0 +1,5 @@
+# CL1297 · Where can a second lift come from?
+
+Training diagnosis on the same 31 activated CL1294 starts. Count missed activation 129304 as zero. Search a continuous reward for the lower of two post-impact rises, with a penalty for edge hits and for rough commands. Preserve command position, speed, acceleration and expiry limits. Start from the CL1294 free solution. Compare preserving through its second impact, adapting earlier with the same endpoint and adapting earlier with the endpoint free but still stopping on time. No new iteration on any case after results.
+
+Measure powered pairs starting at contact two, loss of contact at the edge, remaining rise deficit and motion. Keep all unsuccessful starts. Replay the optimized commands changing only sign or presence of the measured reversal disturbance, and with spin reduced by 15 percent. These open-loop controls use privileged state and future outcomes. Require a pair that survives both disturbance alternatives before imitation. If fragile or rare, prioritize practical recovery and the transition from broad to short initial estimates over reproducing privileged trajectories.

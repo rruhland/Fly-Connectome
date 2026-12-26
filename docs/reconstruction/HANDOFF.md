@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1296
+## Current checkpoint · December 26 · CL1302
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public records and simulation only. Preserve players, history pins, independent motion and release limits, real-bouncing and sealed evaluations. No hardware or private recordings. No live launcher.
+
+- **Practical transfer.** [Standalone ZIP](../../artifacts/cl1300_ready_feedback/ready-feedback.zip) · [Instructions](BOUNCE_CHECKS.md#replay-the-short-flight-learner). [CL1300](../../artifacts/cl1300_ready_feedback/README.md) ports the short-flight forecast, three pitch increments and optical memory to Python with a 2.6 kB model. Numeric Ready-shaped CL1296 online histories, 143/143 full-weight receipts after absolute clipping with supplied startup camera lag and self-learned response. 99/143 with 40 ms. Timing error against simulated contacts 24.47 vs 41.05 ms at fixed .55. Conditional playback only. No release logic, complete motor or actual user JSON. Keep CL1296.
+- **Continual learning.** [CL1298](../../artifacts/cl1298_rise_update/README.md) first two rising samples cut exchange timing error from 60 to 27 ms. [CL1299](../../artifacts/cl1299_rise_play/README.md) actual movement gained one pair in one room and no returns at switches. Stop this revision. [CL1297](../../artifacts/cl1297_pair_lift/README.md) no privileged pairs even after allowing a different endpoint on the short CL1293 starts. Different motion authority or a new strategy is needed.
+- **Camera delay.** [CL1301](../../artifacts/cl1301_ready_lag/README.md) matching paddle motion to encoder projection made timing worse. [CL1302](../../artifacts/cl1302_lag_split/README.md) removing deflection only in the image projection reduced apparent clock error from 29.13 to .97 ms. Do not apply a blanket correction or assume real vibration has this origin.
+- **Next.** Find a physically observable way to separate movement of the gripper from that of the racket. Test on retained views and new rendering, with unknown camera, compliance, actuator and delay changes, including low motion and missing observations. A rigid detector or learned response filter must beat the existing timing baseline without privileged coordinates. Prioritize actual improvements in closed-loop first and repeated drops and retention when revisiting different equipment. A further offline report alone is insufficient. Check CL1028 and CL758 before repeating a camera filter. Preserve normal subagent use and practical efficiency.
+
+## Previous checkpoint · December 26 · CL1296
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and public saved records only. Keep earlier players and pins, independent release and safety limits, sealed evaluations and real-bouncing unchanged. No hardware, private recordings or live launcher.
 

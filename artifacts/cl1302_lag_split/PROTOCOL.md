@@ -1,0 +1,3 @@
+# CL1302 · Does the apparent delay belong to the camera?
+
+Rebuild every CL1293 online history on the verified host mechanics. Freeze actual issued commands, exposures and detected frame availability. Estimate lag with the CL1301 routine on three alternatives. Use detected centers, mean projected centers during exposure with ball-free geometry and the same geometric projection with paddle deflection removed. Removing deflection affects this diagnostic projection only. Measure signed and absolute errors relative to the evaluator camera age. Include unmeasurable cases. No simulator parameters used by a deployed estimator. Treat a substantial reduction in bias when deflection is removed as evidence of a confound in simulation only.
