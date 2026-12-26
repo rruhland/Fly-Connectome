@@ -2,6 +2,20 @@
 
 These checks work from saved files on the `table-tennis` branch. They have no motor or camera connection. They cannot authorize a drop, motion or stop. The research player still needs simulation work before an attended trial.
 
+## Estimate a rise between frames
+
+From the repository root with Python and NumPy, try the two simulated examples.
+
+```sh
+python -m scripts.continual.arc_crossing artifacts/cl1300_ready_feedback/example
+```
+
+Replace the folder with one timestamp-ordered session of original numeric Ready v3 drop JSON files. Output goes to the terminal. The reader only uses saved records. A folder with paired `optical.csv` and `readings.csv` takes precedence over JSON.
+
+Look for `absolute` in each drop. It uses the original side-camera ball positions and estimates how far the ball rose after the second apparent impact. `rise_mm` is the estimated rise. `offset_ms` gives the fitted impact time relative to the second visible low. `residual_mm` measures disagreement with the fitted path. `speed_mm_s` estimates the paddle's upward speed from the encoders. `approach` and `departure` are signed vertical ball speeds in m/s. A missing estimate appears as `null`.
+
+The entries labeled `10`, `40` and `70` reconstruct the ball path from the ball-to-paddle gap and motion readings under three possible camera delays in milliseconds. These are the only estimates available from the paired CSVs. They were more sensitive to timing and less accurate than original positions in [simulation](../../artifacts/cl1348_arc_crossing/README.md). The method assumes a fixed side view and enough frames on both sides of a low. It cannot verify physical contact or tell the arm when to move.
+
 ## Recognize a familiar arm
 
 [Download the offline motion reader](../../artifacts/cl1315_body_choice/body-choice.zip) · [Quick start](../../artifacts/cl1315_body_choice/START.md) · [Evaluation](../../artifacts/cl1315_body_choice/README.md)

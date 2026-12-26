@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1341
+## Current checkpoint · December 26 · CL1348
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and public records only. Keep prior players, independent limits, pins and sealed evaluations intact. No real-bouncing edits, private files, live launcher or hardware. No new physical or table score.
+
+- **Real observations.** [CL1342](../../artifacts/cl1342_release_path/README.md) found seven of eight public activations moved inward then outward. Last shift helped forecast the next second low on recorded drops but hurt in both previous simulations. [CL1343](../../artifacts/cl1343_hand_release/README.md) keeps grip constant and varies release direction, timing and spin with two abrupt reversals. Reusing previous flight corrections gained third contacts and lost powered hits, 23 vs 27. [CL1344](../../artifacts/cl1344_landing_credit/README.md) reduced edge exits. It tied recency alone at 24 hits without a pair.
+- **Motor.** [CL1345](../../artifacts/cl1345_drop_practice/README.md) learned a single shared function with more weak rebounds and the usual .55 starting estimate. [CL1346](../../artifacts/cl1346_weak_opening/README.md) made all four first returns vs three. Without flight lessons for pitch preparation it scored 30 powered hits and two pairs across 32 drops. With them it scored 23 and zero, despite better drift and six of eight public image matches. All other adaptation active. Reversals increased slightly. Do not promote across conditions.
+- **Feedback.** [CL1347](../../artifacts/cl1347_observed_power/README.md) had 19.95 mm mean absolute rise error measured from the second visible low. [CL1348](../../artifacts/cl1348_arc_crossing/README.md) used two ballistic paths and original side-camera positions to cut this to 2.09 mm in simulation. Only one of six motor outcome changes recognized using a binary power threshold. [Saved Ready log reader](BOUNCE_CHECKS.md#estimate-a-rise-between-frames) also accepts paired Desk 65 CSVs with the lower-accuracy relative gap method. Hardware accuracy unknown.
+- **Next.** Check whether continuous estimated rise distinguishes good and bad preparation actions, including under camera changes and against reporting a miss when the ball leaves. Use time and position from previous contacts to learn whether to retrieve an earlier correction or keep initial geometry, while preserving useful retrieval on CL1336 restoration. Compare full learning to the same motor without that memory. Recheck changing grips and short weak drops, retained table skills and motion after stopping. Seek gains in actual behavior before optimizing observation details.
+
+## Previous checkpoint · December 26 · CL1341
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public records and simulation only. Preserve previous players, pins, independent release and motion limits, real-bouncing and sealed evaluations. No live launcher, hardware or private files. No new physical or table score.
 

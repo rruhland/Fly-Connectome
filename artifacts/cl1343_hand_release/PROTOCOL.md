@@ -1,0 +1,3 @@
+# CL1343 · Repeat an inward release on a fixed grip
+
+Four new development rooms. Short drops with systematic inward velocity and opposing post-contact tendency from simulated spin. Two rooms repeat the release style, two reverse both velocity and spin for drops 4–6 before restoration. Keep each grip and normal coefficient stable within a room. No labels or change signals to the player. Reuse the CL1339 motor with flight evidence for pitch preparation, compared with visual calibration alone. Compare firsts, later behavior, switches and restoration, total power, losses, activation, third contacts, motion, held controls and coverage of Desk 65 including approach. Unmeasured physical parameters are stress settings. No assumption that spin is the real cause.

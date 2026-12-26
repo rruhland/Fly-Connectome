@@ -1,0 +1,3 @@
+# CL1348 · Estimate missing motion between exposures
+
+Same panels as CL1347. Infer impact by fitting two ballistic arcs with shared height and time of contact near the second visible low. Test encoder-corrected relative camera gap on simulation and public Desk 65 at 40 ms nominal delay and 10/70 ms sensitivity. Separately test side ball positions on Ready-format simulation where absolute marks are available. Use only public observations. Compare rise errors and classification at the original physical thresholds, coverage and attribution when prior powered wins change. Same offer order, no new commands, no real power labels.

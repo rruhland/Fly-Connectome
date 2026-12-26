@@ -1,0 +1,3 @@
+# CL1342 · Does the optical history predict where the ball goes?
+
+Use the public Desk 65 optical trace and CL1336 initial and CL1339. Record image displacement from activation to the first visible low and between the two visible lows. Add a half-held-radius tolerance on the approach displacement to the CL1081 match. Compare the mean and latest previous low-to-low displacement against zero displacement in chronological forecasts, both alone and added to the current activation position to predict the next second low position. Reset at each new room. Include missing labels and firsts. Restrict to recorded images and avoid causal claims about physical spin or angular pose.
