@@ -1,0 +1,8 @@
+# CL1471 · Was the zero-spin gain specific to learning?
+
+This attribution check follows the paired CL1469 pilot, which failed its generalization criterion. Keep that rejection and end the pilot without lower surfaces. On the initially unspun livelier family alone, identify whether the observed gain of eight and zero displacements distinguishes locally earned corrections from two simple alternatives. Keep ongoing arm and wrist learning in every arm. Freeze the same first drop. This is a development explanation of a positive subgroup.
+
+1. Compare a common −1 degree starting estimate adjustment after attempt one with no local velocity lessons. This rounded value is informed by the magnitudes seen in the pilot.
+2. Compare transfer of another installation's chronological trim sequence from the completed CL1469 pilot, pairing 0 with 1 and 2 with 3 in both directions, indexing by the number of previous offered drops. This is a diagnostic wrong-association control. No borrowing of evaluation-time local feedback or simulator observations as input. The hold after attempt eight carries the final trim.
+
+Use the same CL1467 zero-initial-spin installation sequences, activated movement and scoring. Check matched starts, inactivity during waits and complete receipt replay. Compare totals, improved and displaced starts, pairs and triples and matched measured reversals against local learning and unchanged. Claim evidence for specificity in this subgroup only if local learning beats both controls in total and three-hit count and survives excluding any one setup in total. No promotion or true generalization claim.
