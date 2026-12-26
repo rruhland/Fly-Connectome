@@ -1,0 +1,7 @@
+# CL1426 · Interference in active play after learning from bounce recordings
+
+Use the eight development starts and table player of CL641. Reproduce its first two games, insert eight recorded bounce attempts into the inverse motor regression and continue online through the next six full games. Compare CL641 without interruption against the first CL1420 vision room and Desk 65 public records 51–58. Both use just the three shared pitch axes from activation, never outcomes, camera calibration, other axes or world state. Learn from failures too.
+
+Use two coordinate systems per source. Physical scales each movement by the table player's angular reference stride. Relative scales eight encoder counts to the usual .8 table input. Both use one receipt per step and relative tracking errors from the first command reference and first measured position. A 30 Hz update therefore spans about twice as much physical time as a 60 Hz table update. The change of scale tests how much the new examples count. Do not tune either on results.
+
+Require the prefix to reproduce exactly. Reissue every command and independently replay native physics. Compare per-start legal scores to actual arm fault under normal streak scoring, displaced returns, first changed commands and motion. Repeating the same six suffix starts tests interference, not fresh performance. Retention screen from CL647 is at least 80% of uninterrupted total for each intervention, no additional immediate losses and combined median at least baseline. Do not infer that protected memories transfer from a null effect.
