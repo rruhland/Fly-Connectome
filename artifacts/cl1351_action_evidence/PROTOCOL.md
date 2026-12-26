@@ -1,0 +1,3 @@
+# CL1351 · Prefer previously productive actions when views are nearly identical
+
+Keep the motor and CL1350 stored values unchanged. Rank admitted prior flights by the wrist model's log likelihood plus the sum of estimated rise on contacts two and three scaled by 45 mm and clipped to one per contact. Missing arcs add zero. Compare full histories with distance alone, unmodified flight corrections, and visual calibration. Check whether a change in recalled source changes motion and power. Stop this branch if it reduces restored performance and cannot improve total hits on the short and fixed-grip panels. Distinguish visibility from actual height before claiming a benefit from height.

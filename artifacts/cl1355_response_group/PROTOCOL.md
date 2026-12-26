@@ -1,0 +1,3 @@
+# CL1355 · Does grouping follow cadence or order?
+
+Downsample only the table stream from CL1354 by retaining every second sample, starting at zero. Retain the reference already issued at that sample. This hides an intervening command and doubles the forecast horizon. The other two streams run at their recorded cadence. Cross this with exchanging which bounce source comes first during learning and on return. Repeat the four histories per condition. Check the learned partition and accuracy against the same comparators within condition. Do not attribute differences between table errors to rate alone. Keep all training parameters and exclusions unchanged.

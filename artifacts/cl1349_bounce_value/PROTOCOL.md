@@ -1,0 +1,3 @@
+# CL1349 · Continuous lift feedback for the next motion
+
+From completed public camera detections only, reconstruct the height after the second and when available third visible low using the absolute trajectory method from CL1348. Check timing and estimates on the existing long and short panels, and both sets of CL1343 release controls. Contrast the direction of change between powered and missed outcomes on matched releases. Include missing arcs and cases where two active outcomes change together. Evaluate whether the sign of the change in rise is more reliable than a threshold. No use of hidden labels in the estimator. Keep power, passive contacts and edge exits distinct.

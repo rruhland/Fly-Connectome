@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1348
+## Current checkpoint · December 26 · CL1355
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and public records only. Keep all existing players, independent limits, real-bouncing, historical pins and sealed evaluations intact. No hardware, private files or live launcher. No new physical or table score.
+
+- **Learning from flights.** [CL1349](../../artifacts/cl1349_bounce_value/README.md) measured both rises and identified the better second hit on 10 of 11 observable changes. [CL1350](../../artifacts/cl1350_hold_success/README.md) remembered successful actions. [CL1351](../../artifacts/cl1351_action_evidence/README.md) preferred memories with higher rebounds. Fixed grip improved from 23 powered hits and zero pairs to 28 and two. Visual setup with no prior flight correction still gave 30 and two. The changing-arm panel retained 31 hits and lost one restored pair. The short panel stayed at 19 with one pair. First traces identical. [CL1353](../../artifacts/cl1353_memory_signal/README.md) found only six of 84 targets sensitive to height in ranking alone. Stop ranking tweaks.
+- **Transfer.** [CL1352](../../artifacts/cl1352_servo_switch/README.md) replayed table, simulated bounce and real movements twice with hidden changes. [CL1354](../../artifacts/cl1354_infer_body/README.md) learned which response profile to update. On return it cut prediction error vs pooling by 29% for table, 32% for simulated bounce and 1.7% on the same eight later hardware recordings. First recorded return improved 19% but first five transitions per recording lost to pooling. Small gains on unchanged commands after motion, no evidence of less actual oscillation. [CL1355](../../artifacts/cl1355_response_group/README.md) found the two bounce sources shared one profile whenever simulation came first even after matching cadence. Opposite order sometimes separated them.
+- **Next.** Test whether the prior can guide the earliest commands while independently learning a local response from deviations, even when the shared model predicts better than a reset. Use simulation first. Check against the existing state learner, especially first movements, residual travel and old skill retention. Show that a better estimate can change a bounded command and improve actual play before more predictor tuning. Compare first-use behavior, later sustained hits and motion under realistic poor visibility, weak rebound and body changes.
+
+## Previous checkpoint · December 26 · CL1348
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and public records only. Keep prior players, independent limits, pins and sealed evaluations intact. No real-bouncing edits, private files, live launcher or hardware. No new physical or table score.
 

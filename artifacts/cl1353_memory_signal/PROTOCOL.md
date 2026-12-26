@@ -1,0 +1,3 @@
+# CL1353 · Is height doing anything beyond visible continuation?
+
+Hold CL1351 histories fixed. At each preparation reconstruct the source and both issued joint targets. Compare replacing the height score by one per fitted arc, replacing the blend by retaining the full earlier action whenever both arcs are visible, doing both, and using distance only. Count changed sources and changed physical references. These one-decision comparisons cannot predict the subsequent flight. If height rarely changes any commands compared with visibility alone, avoid spending another simulation panel on tuning it.

@@ -1,0 +1,3 @@
+# CL1350 · Store the action that produced the flight
+
+Use the CL1349 public camera estimate after each release. Set the fraction of the actual prepared pitch to retain instead of the computed lateral correction to the product of two clipped ratios, second rise to 45 mm and third rise to 20 mm. Missing arcs give zero retention, leaving the previous correction including partial-flight learning in place. Preserve all other updates. Compare CL1346, CL1336 initial and CL1339 with and without the previous pitch memory. Require exact first traces. Score displacement, power, restoration, motion, warnings, held controls and early success. Use the same search for a compatible wrist image. No privileged labels, new motion limits or threshold selection from the results.
