@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1393
+## Current checkpoint · December 26 · CL1401
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Development simulation and public observations only. Preserve prior players, limits, historical pins, real-bouncing and sealed evaluations. No hardware, private files, live launcher or new physical or table result.
+
+- **Early movement.** [CL1394](../../artifacts/cl1394_motion_window/README.md) found only 12/32 third contacts had two cycles of visual warning. [CL1395](../../artifacts/cl1395_return_time/README.md) anticipated all 32 from earlier optics. [CL1396](../../artifacts/cl1396_flight_drive/README.md) and [CL1397](../../artifacts/cl1397_follow_value/README.md) increased motion too much. [CL1398](../../artifacts/cl1398_gradual_drive/README.md) learned a gradual follow-through.
+- **Full play.** [CL1399](../../artifacts/cl1399_next_flight/README.md) gave 32 vs 29 powered hits and two triples on CL1389, 23 vs 25 on CL1391. Median one. Measured rapid reversals and post-command travel fell on both, issued rapid reversals rose. Keep existing player and kit. [CL1400](../../artifacts/cl1400_pitch_space/README.md) found 438/980 late proposals changed by absolute limits. Both triples survived reserving five counts.
+- **Continual transfer.** [CL1401](../../artifacts/cl1401_profile_swap/README.md) swapped the profile from prior movements on matched starts. Follow-through earned 32 vs 22 from table prior on repeat and 23 vs 25 on fresh. Both new losses recovered from the table response in replay. The new response mattered on triple 138835. The initial alignment also changed on 139116 and 139122.
+- **Next.** Use the CL1394 and CL1400 starts for fast diagnosis. Test whether the learned joint response predicts the relevant direction and magnitude of new motion better than the table prior when setup and travel change. Separate errors in prediction from failures of the policy to use accurate predictions. Check if the public observations in a Ready recording suffice to infer remaining travel. Learn from actual receipts and early motion across changed references. Avoid tuning another late drive or choosing by room. Preserve both triples, monitor activation and physical preparation, recheck early losses and measured settling before promoting anything. Keep cold, continuing and mismatched experience comparisons.
+
+## Earlier checkpoint · December 26 · CL1393
 
 **Active.** Work only on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and public records. Keep earlier players, limits, sealed evaluations and historical pins. No hardware, live launcher, private files, new table result or real bounce trial.
 

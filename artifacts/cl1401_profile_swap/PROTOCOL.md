@@ -1,0 +1,3 @@
+# CL1401 · Does learning from a different movement change the next strike?
+
+Cross the learned pitch response on CL1399 and CL1389/91 histories for the same offer. Keep the recorded starting pose, timing, lateral control and expiry in each. Compare no profile updates, both profiles learned up to the offer, and a joint mismatch control. Test both motors. Verify the original movement on each unchanged history. Distinguish effects of the local pitch response from startup, pose and optical changes left in the history. Check both fresh losses and all original gains. This paired counterfactual test cannot identify the independent effect of preparation.
