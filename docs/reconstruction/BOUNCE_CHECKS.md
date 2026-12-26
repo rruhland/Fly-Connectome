@@ -2,6 +2,17 @@
 
 These checks work from saved files on the `table-tennis` branch. They have no motor or camera connection. They cannot authorize a drop, motion or stop. The research player still needs simulation work before an attended trial.
 
+## Check recorded jitter and available movement
+
+[Download the offline movement reader](../../artifacts/cl1407_servo_review/servo-review.zip) and [try the examples](../../artifacts/cl1407_servo_review/START.md). It uses Python and NumPy. The examples include public recordings and two simulated drops. From the repository, review your own saved numeric Ready v3 session or a Desk 65 format readings CSV with
+
+```sh
+python -m scripts.continual.servo_review my-session --save first-review.json
+python -m scripts.continual.servo_review my-next-session --resume first-review.json
+```
+
+The report lists unexpected changes in joint direction, including when the target was held, and checks for movements outside the simulation's pitch range. A saved Ready home and joint limits give the range available at activation. The CSV omits these bounds. The reader missed all three abrupt reversals during holds in the [public development recordings](../../artifacts/cl1406_servo_distribution/README.md). Keep profiles private and separate from the earlier pitch replay format.
+
 ## Carry arm memory between saved sessions
 
 Download the [offline replay kit](../../artifacts/cl1392_ready_kit/ready-replay.zip) and follow the [quick start](../../artifacts/cl1392_ready_kit/START.md) to try two simulated drops. The reader takes the recorded camera marks and encoder readings one exchange at a time. After each attempt it updates its estimate of how the arm responded. Keep separate profiles for different arms and cadences.

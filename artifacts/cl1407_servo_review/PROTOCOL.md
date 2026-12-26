@@ -1,0 +1,3 @@
+# CL1407 · Make the uncertainty and movement limits visible
+
+Build an offline reader of numeric Ready v3 and Desk 65 readings with no hardware interface. It should learn from actual commands and report prediction error, interval coverage, rapid reversals under unchanged targets and incompatibilities with the pitch range of the current simulations. Check the saved public home and limits only when supplied. Test the extracted archive independent of this checkout on the public records and synthetic Ready-format histories. Verify restart predictions, missing limits and repeated-input handling. No readiness verdict.

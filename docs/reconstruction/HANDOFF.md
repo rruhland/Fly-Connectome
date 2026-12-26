@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1401
+## Current checkpoint · December 26 · CL1407
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Development simulation and public recordings only. Maintain players, hard limits, historical pins, real-bouncing and sealed evaluations. No device, private recordings, live launcher or new physical or table result.
+
+- **Transfer.** [CL1402](../../artifacts/cl1402_motion_credit/README.md) improved joint forecasts on all 54 later CL1399 drops and all 53 scored second contacts, including displaced wins. Learning how much motion is pending did not improve control in [CL1403](../../artifacts/cl1403_pending_motion/README.md). The direct control gained three fresh but lost two repeat and one triple.
+- **Reference.** [CL1404](../../artifacts/cl1404_reference_room/README.md) found that centering the independent pitch boundary at activation cost three hits on repeat and tied fresh. [CL1405](../../artifacts/cl1405_travel_room/README.md) trained with and without explicit available travel. Neither passed. Preserve prior players. Real Ready has a saved attempt home and device limits but may lack the untrimmed pose.
+- **Practical.** [CL1406](../../artifacts/cl1406_servo_distribution/README.md) learned a distribution around an adaptive response. On 51–58 with earlier real history, 93.4% coverage, .06863° mean error. Only two of six reversals flagged and none on holds. [CL1407 reader](../../artifacts/cl1407_servo_review/START.md) checks recorded motion, headroom and missed reversals and resumes offline. Eight real exchanges exceeded the simulation step and four targets exceeded its relative range. The kit does not authorize real motion.
+- **Next.** Shift away from further pitch range or velocity corrections. Investigate lateral escape and the route to a centered second and third hit. Quantify the difference between a low rise and a missed blade with public camera trajectories, then test how early a lateral correction is feasible in the independent physics fork. Include spin, angle, timing and wrist occlusion. Consider joint learning of roll and pitch with observed contact offsets and retained arm response. Contrast frozen, continuing and mismatched experience. Keep both triples and check fresh setups before committing to native camera tests. Separately preserve the distinction between uncertainty on measured motion and hardware readiness.
+
+## Earlier checkpoint · December 26 · CL1401
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Development simulation and public observations only. Preserve prior players, limits, historical pins, real-bouncing and sealed evaluations. No hardware, private files, live launcher or new physical or table result.
 
