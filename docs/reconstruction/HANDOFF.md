@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1173
+## Current checkpoint · December 26 · CL1178
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and published archives only. No hardware, launcher, motor setting or private data changes. Preserve clearance, identity and stop protections.
+
+- [CL1174](../../artifacts/cl1174_signed_hold/README.md) adds `python -m scripts.continual.signed_hold` for offline Desk 65 logs. Forecast signed joint travel over three reads with unchanged targets. On 37 overlapping archived windows it caught five of nine large excursions, with nine false warnings. Continuing to learn modestly improved on freezing. No readiness decision.
+- [CL1175](../../artifacts/cl1175_soft_mount/README.md) adds four longer-oscillating simulated mounts with remount, restoration, independent camera and release changes. Learning grip from flights cut mean angle error from 2.39° to .72°. Hits 15 vs 13 without associations and 14 with joint response frozen after startup. No first-offer hits. [CL1176](../../artifacts/cl1176_sustained_motion/README.md) predicted sustained quiet in shadow. Over 36 preparations it avoided five later motion violations but timed out nine times and indicated quiet too soon once. A fixed 200 ms still left two flags.
+- [CL1177](../../artifacts/cl1177_opening_drive/README.md) aimed joint motion at the incoming ball while the optical deadline remained ahead. First powered contacts 0 to 2 but powered seconds 14 to 6 and rapid turns increased. Updating earned ten hits vs six for frozen startup and 15 for wide. [CL1178](../../artifacts/cl1178_frame_age/README.md) reduced both simulated image ages by up to 20 ms. Median available lead 43 to 72 ms. Seven powered first contacts, including two of four first drops. Neither first drop continued. Total 15 vs wide 16. Both missed a previously started drop. Median zero. No deployment or table retention qualification.
+- **Next, predict the motion available for both contacts.** Test whether prior joint and optical response can forecast useful upward speed before a given deadline and the ability to recover for the next one. Initial predicted arrivals were about 16 ms early at both frame ages. Evaluate timestamp bias and blade flex separately on saved trajectories before changing control. Keep learning from failures. Compare updated, frozen and absent response history on unfamiliar timing, including weak drops, held descents, smoothness and lost prior wins. Keep the first-offer comparison separate from all first contacts.
+
+## Previous checkpoint · December 26 · CL1173
 
 **Active.** Work on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and published archives only. No hardware, launcher, private data or motor settings. Keep all identity, clearance and stop protections.
 
