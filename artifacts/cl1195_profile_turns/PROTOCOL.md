@@ -1,0 +1,5 @@
+# CL1195 · Can personal motion history anticipate sharp reversals?
+
+Keep the CL1194 split, tests and commands. Use the CL848 and CL1073 events on Desk 65. Score reversal when successive measured increments on the same joint round to at least two counts each in opposite directions. Require a forecast of at least two counts opposing the most recent material increment to call a reversal. Count false calls on every eligible axis, held and changed commands. Show the archived events individually. Contrast resumed learning, frozen after earlier practice, table initialization with no earlier practice, per-activation reset and generic initialization with and without earlier practice. All forecasts precede their labels. Compare absolute errors pooled over events, separating first five intervals and unchanged targets.
+
+For a claim about improvement on reversals require better event error and more correct calls with no additional false calls than fresh updating and frozen. Check the incremental value of CL952 vs generic separately at both practice levels. No new hardware records or safety claims. Add a local log review for misses even if the predictor fails.

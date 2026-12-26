@@ -1,0 +1,5 @@
+# CL1194 · Persist the learned motor response across disconnected recordings
+
+Save only response parameters, input fingerprints and counts. Clear command history on each new activation. Retain the existing CL952 table prior and ordinary joint update. Use the public Desk 65 export in order. Check that training on 41–50, saving the profile, then resuming on 51–58 reproduces every forecast and parameter from uninterrupted processing. Require independent reconstruction of all posterior means and covariance by dense fitting. Check overlap, malformed state and file clobbering.
+
+On 51–58 compare continued updating, the same ten earlier activations frozen, starting from the table prior, and a fresh model per activation. Report first use, early intervals, held commands, and later results including the gain after removing the strongest test activation. Measure absolute signed next-reading prediction errors in degrees, equally weighted per activation. Include all intervals and separate active histories. No device, action or launcher integration. Do not infer physical readiness or improved play from these forecasts.

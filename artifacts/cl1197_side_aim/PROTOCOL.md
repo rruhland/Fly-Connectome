@@ -1,0 +1,5 @@
+# CL1197 · Can one camera adjustment replace per-drop help?
+
+Repeat the CL1190 unaided schedule with the external lens aimed five degrees higher in its image plane, about 47 pixels near center at 540 px focal length. Preserve lens position, roll convention, intrinsic parameters, clocks, raw image dimensions, wrist attachment, hand height, ball and command limits. One setup intervention across every installation and offer. No per-offer prompt, extra second, or simulated person changing the drop. No parameters supplied to the player.
+
+Compare against CL1190 unassisted and assisted cue. Require at least as many starts as cue, more hits than unassisted even without the strongest setup, preservation of earlier powered seconds and runs, no sustained preparation or new missed starts and matched rapid turns and jerk per speed within 10%. Count all first offers, held descents and failures. Record what happens to the weakest rebound and to earlier visibility. Repeated development conditions. This tests an installation choice. No inference of automatic camera adaptation, real-arm readiness or generalization to a new installation.
