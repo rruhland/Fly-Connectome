@@ -2,6 +2,27 @@
 
 These checks work from saved files on the `table-tennis` branch. They have no motor or camera connection. They cannot authorize a drop, motion or stop. The research player still needs simulation work before an attended trial.
 
+## Read the original Ready drop logs
+
+If you still have the version 3 files from the real-bouncing Ready app, this is the shortest path. Use a local folder of **numeric drop JSON files from one session**. No CSV conversion, video, upload, camera connection, new calibration movement or physical trial is needed. Python and NumPy are sufficient. Run the reader from the table-tennis checkout, pointing it at the existing recordings.
+
+```sh
+python -m scripts.continual.paddle_future /path/to/runs/ready/drops
+```
+
+You can also supply individual files in chronological order. Try these two **simulated** examples first.
+
+```sh
+python -m scripts.continual.paddle_future artifacts/cl1280_paddle_future/sample-1.json artifacts/cl1280_paddle_future/sample-2.json
+```
+
+The reader processes the original timestamp filenames in order. Use a separate invocation for a different camera setup, arm or clock session. It carries learning across files within one run and saves nothing. Add `--json` for numeric output. It reads version 3, non-demo desk logs with `active`, `samples`, `marks` and `exchanges`. It does not open the clips folder. Only the full numeric logs retain the paddle centers needed here. The public Desk 65 optical CSV omits them.
+
+- **Camera** shows how well joint measurements and the previous references predict where the paddle will appear 100 ms later. Lower error in vertical pixels is better. Compare Online with Frozen and Reset over later drops. Cold starts with no simulated training. Recent keeps the latest observed center. Scored shows how often the later image was available. Missing marks do not teach the predictor.
+- **Joints** compares the next measured change with a frozen model and a model updating as the session unfolds. The opening comparison highlights unusual movement during the first five intervals. It can run without a visible paddle. Missing commands, cadence breaks or discontinuous references can prevent a joint score.
+
+[Validation and limits](../../artifacts/cl1280_paddle_future/README.md) cover simulated logs and a separate replay of public joint data. Image error does not indicate contact, safety or readiness for real motion.
+
 ## Start with one folder
 
 The offline review needs only Python 3.12, NumPy and OpenCV in a checkout of this branch. The default project install omits OpenCV. In a fresh Python 3.12 virtual environment, run the following from the repository root.

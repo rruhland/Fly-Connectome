@@ -1,0 +1,5 @@
+# CL1277 · Faster experiments from a moving start
+
+Reimplement only the evaluator after initial activation for two development panels. Preserve native actuator exchange, absolute gain, altered elbow, measured recurrent shake after reversals, three pitch axes, pan and roll, two damped modes, tilted handle and native substep contact logic. Initialize from the exact camera-driven history before first movement with a settled actuator. Never supply this state to the learner. Compare every recorded collision including speed, time, rise and radius to within 1e-7, including contact count through the end of the two-second window. Exclude activations with no start from replay and report them.
+
+For changed commands on each active drop use two independent smooth perturbations of direct joint increments and replay them in the original JS actuator and Python world. Require matched contacts before search. Measure batch throughput separately from the cost of history capture and reference checks. No image generation or deployment in the new evaluator.

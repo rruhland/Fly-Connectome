@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1276
+## Current checkpoint · December 26 · CL1280
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and public saved records only. Preserve standard players, hardware limits, sealed evaluations and historical pins. No hardware, private recordings, live launcher or motor setting changes.
+
+- **Practical transfer.** [Ready JSON review](BOUNCE_CHECKS.md#read-the-original-ready-drop-logs) learns from native saved drop files with no manual CSV formatting or clip needed. [CL1280](../../artifacts/cl1280_paddle_future/README.md) uses ordinary readings to predict the paddle in the fixed camera 100 ms ahead. Later simulated error 11–30% lower than frozen across five panels. The native format has measured face coordinates, although the public CSV lacks them. Numeric joint import checked with 18 public traces. No real camera evaluation or physical play claim.
+- **Throughput.** [CL1277](../../artifacts/cl1277_fast_impact/README.md) native fork matched 938 contacts on 186 branches with and without command changes. About 13,650 branches/s from one saved start, excluding vision. Training and evaluator use only. Keep any states and outcomes from this fork out of policy inputs.
+- **Energy.** [CL1278](../../artifacts/cl1278_energy_paths/README.md) locked opening reached 12 powered triples on 16 weak drops vs zero observed, one retained after changing the elbow. [CL1279](../../artifacts/cl1279_tolerant_motion/README.md) optimized only the pitch joints across six conditions. Five triples in all six and only one across four additional shifts. All 11 existing pairs held in all six. Teacher histories depend on future actions and outcomes. Preserve CL1253 and CL1272. No change to the deployed or reference player.
+- **Next.** Test whether a learned direct increment can retain upward travel at contact three and keep lifting through the following approach. In four robust examples with previous third contacts, mean pitch offset at that contact moved from −26…−18 counts toward −9…+2. Extract common state-dependent movement lessons with separate training and camera-driven evaluation, keeping the opening. Require cross-body and weak-ball improvements alongside retained pairs, motion quality and stronger-ball performance. Separate privileged trajectory search from causal imitation and continual updates. Evaluate held and changed arm motion with this same forecaster and verify retention on returning to earlier setups. Avoid another sweep of fixed opening variants.
+
+## Previous checkpoint · December 26 · CL1276
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public saved records and simulation only. Preserve standard players, independent limits and sealed evaluations. No hardware, private recordings, live launcher or motor setting changes.
 
