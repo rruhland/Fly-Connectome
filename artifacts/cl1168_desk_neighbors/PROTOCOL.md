@@ -1,0 +1,3 @@
+# CL1168 · Compare controllers on a fixed set of observed flight profiles
+
+Match archived or local Desk 65 optical logs to the CL1164 wide reference using CL1081 features and tolerances. Show missing observations explicitly. Keep the same matched seeds for every player on CL1164–67. Count each simulated drop once even where multiple real recordings matched. Report powered seconds, pairs and total powered hits on that subset, on its complement and on the full panel. Compare the loose matches to the archived CL1164 links exactly and rescore with adjacent samples only. Do not use simulated outcomes for matching or extrapolate from associated episodes to a physical win rate. No real actuation.

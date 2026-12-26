@@ -1,0 +1,5 @@
+# CL1169 · Does wider alignment actually use continual learning?
+
+Hold the CL1167 grip control fixed and remove one memory update at a time. Anchor keeps the empty calibration, wrist-relative cues and ongoing motor learning, but writes no new grip associations from observed ball flights. Startup keeps all visual learning but freezes joint response after the first preparation. Both use the same 26-count range, optics, ball prior, permission and handling of missing data. Require identical first traces for anchor vs grip. Check sustained motor updates only on anchor and replay the startup estimate and all later visual receipts separately. Use CL1164 wide as an additional reference.
+
+Compare grip vs each ablation across all 32 drops and the fixed CL1168 matched subset. Require positive gains after omission of the best installation, no displaced starts, powered seconds, pairs or triples, matched movement within 10%, no additional preparation flags and holds inactive for credit. Report narrower evidence separately if only the outcomes improve. Test only in simulation. These setups are already examined.

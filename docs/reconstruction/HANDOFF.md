@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1163
+## Current checkpoint · December 26 · CL1169
+
+**Active.** Work on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public archive and simulation only. No hardware, live launcher, private data or motor changes.
+
+- [CL1164](../../artifacts/cl1164_short_margin/README.md) is the new short-flight development challenge. Four flexible installations, 32 releases and four held descents. Median observed low-to-low time 240 ms vs Desk 65 at 224 ms. Six of eight archived activations have at least one similar interval, rise and drift. Median drift still 1.06 vs 2.41 radii. Wide starts all 32 but only 12 powered seconds and two pairs. [CL1165](../../artifacts/cl1165_fast_flights/README.md) favored earlier arrivals and lost a pair. [CL1166](../../artifacts/cl1166_linked_impacts/README.md) added the predicted first impact's contribution to the direct speed readout. It reduced opening downward speed but tied 14 hits.
+- [CL1167](../../artifacts/cl1167_mount_reserve/README.md) let the learned grip estimate use more of the existing simulated range during Ready. Up to 26 counts per pitch axis, one full play increment left either way. Same limits. Starts and cold traces unchanged. Second contacts 24 to 31, powered seconds 12 to 16, pairs two to four, hits 14 to 22 and median zero to 0.5. Kept all previous powered seconds and pairs. All gains on .62 and .77. Rapid turns rose 11.1%, failing the motion criterion. Research candidate only. Adding the latest incoming velocity cost six hits.
+- [CL1168](../../artifacts/cl1168_desk_neighbors/README.md) adds `python -m scripts.continual.desk_neighbors` for comparing a saved optical export or the published desk log to fixed simulation cases across players. On the 12 matching releases the three extra grip hits were all on 116417. The fastest recorded bounce remains outside coverage. Earlier [CL1162](../../artifacts/cl1162_camera_margin/README.md) checks timing with paired saved logs. No physical readiness or table qualification from these tests.
+- [CL1169](../../artifacts/cl1169_grip_learning/README.md) separated grip learning from continued motor updates at the same 26-count allowance. Removing associations with previous flights reduced second contacts from 31 to 21 and powered hits from 22 to nine. Freezing the motor estimate after preparation retained 31 contacts but reduced hits to 16 and pairs from four to one. Both effects remained positive after removing the strongest setup. All comparisons failed the rapid turn limit. Repeated development conditions with pooled bounce experience.
+- **Next, check learning when the grip moves.** Replicate grip vs wide, anchor and startup on unseen installations with short and mixed flights. Test a change and return in mounting angle in both directions, independent of shifts in release and camera age. Score first offers and recovery separately. Locate the extra reversals on shared windows, then test whether the controller can suppress them while retaining new lifts. Keep the smoothness criterion and held controls. Weak rebounds still produced only one powered hit across 16 drops. Keep them visible. No real motion or table retention claim.
+
+## Previous checkpoint · December 26 · CL1163
 
 **Active.** Prioritize practical transfer and continual learning under the [open objective](PLUG_AND_PLAY.md). Work only on table-tennis. Published recordings and simulation only. No hardware, live launcher, private data or motor changes.
 
