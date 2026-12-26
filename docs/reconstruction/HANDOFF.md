@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1379
+## Current checkpoint · December 26 · CL1384
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and public records only. Preserve earlier players, limits, historical pins, real-bouncing and sealed evaluations. No live launcher, hardware or private files. No new physical or table score.
+
+- **Practical sensitivity.** [CL1380](../../artifacts/cl1380_release_leverage/README.md) found a 15 mm outward change gained one short-panel hit but lost two on changed materials. Delaying pitch by a single 33 ms exchange erased all five .54 wins. [CL1381](../../artifacts/cl1381_motion_delay/README.md) found direct phase compensation and response compensation together lost 12 net hits across five response shifts.
+- **Learning.** [CL1382](../../artifacts/cl1382_group_response/README.md) learned separate contributions from common and individual joint response. Assisted estimates gave 90 vs 84 without changes and 83 for the previous motor. [CL1383](../../artifacts/cl1383_group_play/README.md) got 19 powered hits vs 18 prior with new cameras and arm responses. Three wins on four first drops vs two. Ongoing updates registered slower motion but tied the initial estimate on every score. No pairs. Three missed starts. Keep CL1368.
+- **Active movement.** [CL1384](../../artifacts/cl1384_active_span/README.md) found median second rise gain vs stationary of 30 mm on CL1368 online and 40 on CL1377 neutral. Keeping just the first eight commands retained all 19 short wins but lost all 12 pairs on changing materials. Further motion still raised short third contacts slightly.
+- **Next.** Change the learning problem. Test whether early evidence predicts when further movement will sustain a bounce and when starting recovery can save reversals. Compare to continuing and shortening on every attempt. Use a smooth direct readout and real public measurement timing. Preserve power on stronger surfaces. Distinguish outcomes caused by active motion from passive hops. If authority stays limited, investigate which plausible physical response families can support sustained play at all and how a setup can identify them on ordinary attempts. Avoid another scalar routing sweep.
+
+## Previous checkpoint · December 26 · CL1379
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and public records only. Preserve earlier players, limits, pins, real-bouncing and sealed evaluations. No live launcher, hardware or private files. No new table or physical result.
 
