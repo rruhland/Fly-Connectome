@@ -1,0 +1,62 @@
+{
+  "groups": {
+    "1493": {
+      "n": 351,
+      "saves": [
+        {
+          "id": 13998,
+          "leg": 2,
+          "role": 1493,
+          "clock": 25.195039264777257,
+          "pose": 0.03434403320501705,
+          "reference": 0.0003557607854505207,
+          "rate": 0.5694802701289147,
+          "requested": 1.2596069602441242,
+          "saved": true
+        }
+      ],
+      "pose": 0.0584759699927724,
+      "reference": 3.1401849173675503e-16,
+      "rate": 1.5044068143786988,
+      "requested": 1.8588962476159119
+    },
+    "1498": {
+      "n": 351,
+      "saves": [
+        {
+          "id": 10835,
+          "leg": 2,
+          "role": 1498,
+          "clock": 22.916351225558042,
+          "pose": 0.0669078280910892,
+          "reference": 5.438959822042073e-16,
+          "rate": 0.8243064384295817,
+          "requested": 2.1668339578678464,
+          "saved": true
+        },
+        {
+          "id": 9579,
+          "leg": 2,
+          "role": 1498,
+          "clock": 19.86025145668996,
+          "pose": 0.12087194183762306,
+          "reference": 0.00019302222322981066,
+          "rate": 0.6940423227035573,
+          "requested": 2.784369827503817,
+          "saved": true
+        }
+      ],
+      "pose": 0.12849056025995997,
+      "reference": 2.847483988694276e-16,
+      "rate": 0.8428985585427105,
+      "requested": 2.3013264445999395
+    }
+  },
+  "pins": {
+    "artifacts/cl1593_drive_swap/trials.json.gz": "f63ad9237c3a00bed8ae9eb32b6f66f8a3d992bffed76884b5232876aa94ffa0",
+    "artifacts/cl242_recall_games/motor.npz": "ff4ed5f68adbe43845c30b1aa7c7c8a18c15aeee90ec2e0f5995b3d6f8793b6b",
+    "scripts/continual/drive_swap_delivery.py": "1cc3da2598ac673409291733aea3d0c9e659f4c6e33712283438414ae136f981",
+    "scripts/continual/drive_swap.py": "a59bd0df96e6ac76838694942b6350b8fea473b4ef48de600db353a4f38cd6b6"
+  },
+  "cpu": 1.904915034
+}
