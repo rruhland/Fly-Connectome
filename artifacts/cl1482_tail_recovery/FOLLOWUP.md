@@ -1,0 +1,3 @@
+# Why the first simulated reversal lacked any matching request
+
+Exploratory, after seeing the absence of both opening and reversal matches in all three arms. Work on the same saved movements. Compare command increments alone at the original two-count tolerance, leaving each trajectory unchanged. Ignore signs, allow an independent donor window for each axis or allow an independent donor window for each of three time steps. Also test each axis alone. Include the first activation write alone. These optimistic relaxations are diagnostics, never valid evidence for actual time series. Keep active donors only. No fitting or control change.

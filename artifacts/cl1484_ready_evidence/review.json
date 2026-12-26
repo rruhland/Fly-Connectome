@@ -1,0 +1,225 @@
+{
+  "desk": {
+    "51": {
+      "completed": 29,
+      "first_low_r": 2.379,
+      "first_ms": 833.95,
+      "frames": 29,
+      "gap_r": -0.617,
+      "later_supported": 0,
+      "missing_ball": 0,
+      "missing_face": 0,
+      "motion": {
+        "changed_targets": 0,
+        "intervals": 3,
+        "peak_abs_deg": [
+          0.09,
+          0.17,
+          0.0
+        ],
+        "span_ms": 99.77
+      },
+      "observations": [
+        "fixed",
+        "adaptive"
+      ],
+      "point_flags": true,
+      "state": "visible ball without reconstructed position"
+    },
+    "52": {
+      "completed": 24,
+      "first_low_r": 2.105,
+      "first_ms": 666.88,
+      "frames": 24,
+      "gap_r": -3.763,
+      "later_supported": 0,
+      "missing_ball": 0,
+      "missing_face": 0,
+      "motion": {
+        "changed_targets": 0,
+        "intervals": 3,
+        "peak_abs_deg": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "span_ms": 99.5
+      },
+      "observations": [
+        "fixed",
+        "adaptive"
+      ],
+      "point_flags": true,
+      "state": "visible ball without reconstructed position"
+    },
+    "53": {
+      "completed": 30,
+      "first_low_r": 2.361,
+      "first_ms": 866.85,
+      "frames": 29,
+      "gap_r": -3.357,
+      "later_supported": 0,
+      "missing_ball": 0,
+      "missing_face": 1,
+      "motion": {
+        "changed_targets": 0,
+        "intervals": 3,
+        "peak_abs_deg": [
+          0.35,
+          0.09,
+          0.08
+        ],
+        "span_ms": 99.4
+      },
+      "observations": [
+        "fixed",
+        "adaptive"
+      ],
+      "point_flags": true,
+      "state": "visible ball without reconstructed position"
+    },
+    "54": {
+      "completed": 27,
+      "first_low_r": 2.962,
+      "first_ms": 766.59,
+      "frames": 27,
+      "gap_r": -1.386,
+      "later_supported": 0,
+      "missing_ball": 0,
+      "missing_face": 0,
+      "motion": {
+        "changed_targets": 0,
+        "intervals": 3,
+        "peak_abs_deg": [
+          0.09,
+          0.0,
+          0.0
+        ],
+        "span_ms": 99.06
+      },
+      "observations": [
+        "fixed",
+        "adaptive"
+      ],
+      "point_flags": true,
+      "state": "visible ball without reconstructed position"
+    },
+    "55": {
+      "completed": 18,
+      "first_low_r": 2.397,
+      "frames": 18,
+      "missing_ball": 0,
+      "missing_face": 0,
+      "point_flags": true,
+      "state": "no loss in completed reads"
+    },
+    "56": {
+      "completed": 30,
+      "first_low_r": 2.636,
+      "first_ms": 866.24,
+      "frames": 30,
+      "gap_r": -2.27,
+      "later_supported": 0,
+      "missing_ball": 1,
+      "missing_face": 0,
+      "motion": {
+        "changed_targets": 0,
+        "intervals": 3,
+        "peak_abs_deg": [
+          0.09,
+          0.0,
+          0.0
+        ],
+        "span_ms": 100.12
+      },
+      "observations": [
+        "fixed",
+        "adaptive"
+      ],
+      "point_flags": true,
+      "state": "visible ball without reconstructed position"
+    },
+    "57": {
+      "completed": 24,
+      "first_low_r": 2.672,
+      "first_ms": 666.09,
+      "frames": 24,
+      "gap_r": null,
+      "later_supported": 0,
+      "missing_ball": 3,
+      "missing_face": 5,
+      "motion": {
+        "changed_targets": 0,
+        "intervals": 3,
+        "peak_abs_deg": [
+          0.09,
+          0.18,
+          0.18
+        ],
+        "span_ms": 100.41
+      },
+      "observations": [],
+      "point_flags": true,
+      "state": "ball missing"
+    },
+    "58": {
+      "completed": 23,
+      "first_low_r": 2.386,
+      "first_ms": 699.46,
+      "frames": 23,
+      "gap_r": 0.322,
+      "later_supported": 0,
+      "missing_ball": 0,
+      "missing_face": 0,
+      "motion": {
+        "changed_targets": 0,
+        "intervals": 1,
+        "peak_abs_deg": [
+          0.18,
+          0.0,
+          0.09
+        ],
+        "span_ms": 33.0
+      },
+      "observations": [
+        "adaptive"
+      ],
+      "point_flags": true,
+      "state": "visible ball without reconstructed position"
+    }
+  },
+  "notice": "Offline diagnostic only. A visible ball does not establish valid tracking, departure, contact, a safe stop or permission for movement.",
+  "pins": {
+    "aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91:artifacts/real_bouncing/desk65/optical.csv": "a7e384daead46b4610fbd3bc2dbfeda9fc7d6a2a8bd225dc283c314d50ecdce8",
+    "aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91:artifacts/real_bouncing/desk65/readings.csv": "51d398bea6233bae466690045d460c6696e69ab07e6838a22b85e893bf622720",
+    "artifacts/cl1300_ready_feedback/example/drop-0.json": "c582077559588b24493a28ef6fd3ed638604b6650eba83818c99e9831148c8cb",
+    "artifacts/cl1300_ready_feedback/example/drop-1.json": "437723fbdf6c7f8956543e5385fa1214380271412572e3f51f8bed98d125fafa",
+    "artifacts/cl1484_ready_evidence/REVIEW.md": "7f87b574eccd6f6848e36638943f1d33f88257b7edfe9d12de5612594aeca4ec",
+    "scripts/continual/ready_evidence.py": "6d43c21975d89f724e1881c289d3c4f5c520196de107a3ae910adca7c113e06c",
+    "scripts/continual/ready_evidence_review.py": "dbee59255e3d7b5db8153e7873ed91006bc88d3fe2bfc2aea73e567546fe754e",
+    "scripts/continual/ready_evidence_score.py": "13de160b5e4846f18133639e02c980d8762ceb636dc87adfd59149629b38d816",
+    "tests/test_ready_evidence_review.py": "fc585342296ca3d81810797aa033bfc0336d40899af641020c5dd8582d8e8f2d"
+  },
+  "synthetic": [
+    {
+      "completed": 54,
+      "first_low_r": 1.8828527282033745,
+      "frames": 25,
+      "held_scale": true,
+      "missing_ball": 4,
+      "missing_face": 0,
+      "point_flags": false,
+      "state": "no recorded point flags"
+    },
+    {
+      "completed": 55,
+      "first_low_r": 1.2592379860882734,
+      "frames": 24,
+      "held_scale": true,
+      "missing_ball": 3,
+      "missing_face": 0,
+      "point_flags": false,
+      "state": "no recorded point flags"
+    }
+  ]
+}
