@@ -1,0 +1,5 @@
+# CL1230 · Can the camera miss the release?
+
+Offline tool only for footage known to have a stationary paddle. Preserve the earlier held-height estimate when available. Otherwise use a fitted fall to estimate the incoming energy from an incomplete descent, then measure rebound height. Predict the peak from earlier clips before using the observed peak for a new update. No edited or disputed clips into a controller or profile.
+
+Replay the whole CL1226 roster, retaining both groups separately. Its 17 missing holds include six with large lateral separation and eleven without an early ball. Aim for at least 75% coverage and median absolute error below .045 in each stationary group, no estimates on held clips. Measure false acceptance on active footage. Check a separate development sample using twelve new CL1225-style views with the ball first visible during descent, including raw detector misses, 12 holds and 12 misses. Use the same vertical ratio reference and thresholds as CL1225. Check uniform video timing separately from delivered times on the archived roster. Expose limitations including motion, perspective, irregular times and mistakes.

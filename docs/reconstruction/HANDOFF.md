@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1226
+## Current checkpoint · December 26 · CL1230
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public simulation and saved clips only. Keep standard players, identity, clearance and stop checks and sealed reserve intact. No device, hardware changes or live launcher.
+
+- **Direct movement.** [CL1227](../../artifacts/cl1227_middle_play/README.md) changed rebound and grip separately in four development installations. [CL1228](../../artifacts/cl1228_motion_lessons/README.md) used a training-only teacher in different rooms. [CL1229](../../artifacts/cl1229_movement_field/README.md) learned one pitch increment per joint and exchange. Powered pairs 8 to 15 on 32 drops including 0 to 5 at .66 and one to three on the four first offers. Lower matched jerk. Lost both triples, 23 vs 11 edge endings. Median still one. No promotion.
+- **Continual learning.** Removing recent optical history lost two pairs, averaging lost one and removing outcome weights lost three. All update joint responses. The deployed example bank is fixed. Bounce practice, no new table or hardware claim.
+- **Camera.** [Partial view review](BOUNCE_CHECKS.md#when-the-ball-enters-the-frame-mid-fall) uses a visible fall when the release is outside the frame. [CL1230](../../artifacts/cl1230_partial_view/README.md) recovered eight additional estimates across 38 archived simulated passive drops. Use only clips known to have stationary camera and paddle.
+- **Next.** Seven of fifteen pairs missed the next contact. All eight actual fourth touches were too slow. Check motion range left and launch direction against the original and training teacher. Learn to leave room for the next movement. Require the new gains, prior triples and smoothness together. Keep adaptation controls separate from learning a better initial movement.
+
+## Previous checkpoint · December 26 · CL1226
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Keep original player, identity checks, clearance, independent stop and final reserve. Public simulation and archived logs only. No device, live launcher, private data or motor changes.
 

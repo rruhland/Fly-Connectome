@@ -56,6 +56,18 @@ For other saved clips, replace the two paths with local MP4, MOV, AVI or MKV fil
 
 Check the reported low and peak frame numbers against the recording. Heights are in held ball radii above an estimated contact point. Apparent rebound is the square root of the fraction of drop height regained. For example, .6 corresponds to a rise of about 36 percent. The pooled estimate averages those fractions before taking the square root. The last clip may be more useful after something changes. A missed estimate leaves the history intact. Tilt, perspective, spin and deflection can change the result. Do not use it as a material coefficient, a hardware readiness decision or a command. No learner profile is modified. See [results](../../artifacts/cl1225_passive_view/README.md) and [failure cases](../../artifacts/cl1226_passive_challenge/README.md).
 
+### When the ball enters the frame mid-fall
+
+For the same stationary setup, try the [partial view review](../../artifacts/cl1230_partial_view/README.md). It can estimate the incoming speed even if the ball starts above the picture. The example is simulated.
+
+```sh
+python -m scripts.continual.partial_view artifacts/cl1230_partial_view/late.mp4
+```
+
+Replace the sample with one or more saved clips from one setup in chronological order. Keep the 152 mm paddle and camera still. Include at least four clear positions during the descent before the low, the rebound peak and the beginning of the next descent. Keep the fall centered over the paddle. The tool estimates from a visible hold first, then tries a curved fit if the hold was missing. Low and peak frame numbers start at zero.
+
+The fit assumes evenly spaced frames. For irregular recordings, add a file beside each clip with the full name plus `.times.txt`, for example `drop.mp4.times.txt`. Use one increasing timestamp per decoded frame in a consistent unit. For a folder called `drop`, put `drop.times.txt` beside the folder. The tool compares the original estimate with the most recent and average observations from earlier clips in this command. It never writes to the player. **Use only with independent knowledge that the paddle was still.** A moving paddle can produce a plausible but incorrect estimate.
+
 ## Earlier motion-only profiles
 
 The older `setup_review` command below still handles pictures and joint logs with its own motion profile format. Keep using the same command for each saved profile.
