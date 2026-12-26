@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1368
+## Current checkpoint · December 26 · CL1374
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public records and simulation only. Preserve earlier players, independent safety limits, historical pins, real-bouncing and sealed evaluations. No hardware, live launcher or private files. No new table or physical result.
+
+- **Opportunity.** [CL1369](../../artifacts/cl1369_release_runway/README.md) found 16 third contacts after 19 powered seconds on CL1368, with upward velocity on 13 but zero at 45 mm. Even granting privileged early movement found no .54 pairs. [CL1370](../../artifacts/cl1370_repeat_loss/README.md) varied subsequent response with the same first collision. At .61 then .71, matched search found 11 pairs robust to a speed change vs four from unchanged-material search. At .61 then .51 both failed. The two camera estimates disagree on Desk 65. Do not infer the actual material law from them.
+- **Learning.** [CL1371](../../artifacts/cl1371_rise_forecast/README.md) transferred the wrong rise forecast to Desk 65. [CL1372](../../artifacts/cl1372_motion_novelty/README.md) checked movement similarity and remembered local outcomes. Error on the later seven camera estimates 7.08 mm vs 54.60 frozen and 8.15 for running mean. Most benefit was the passive prior. Remembered local outcomes resisted simulated interruptions. [CL1373](../../artifacts/cl1373_rise_transfer/README.md) found no broad advantage on earlier players. [CL1374](../../artifacts/cl1374_flight_revision/README.md) improved forecasts with another image, but it was often late and weak at ranking actions. [Offline reader](BOUNCE_CHECKS.md#forecast-the-next-rise).
+- **Next.** Prioritize actual play. Test whether the response to subsequent contacts can be learned when the first is uninformative. Use smoothly changing or speed-dependent simulated response, independent changes of grip and body, and unchanged controls. Check opportunity on matched actions before training. Vary launch height independently to detect shortcuts. Compare a shared smooth motor, direct adaptation after one public flight, wrong lessons and frozen controls. Move early to full camera feedback if a clear gain survives. Preserve the difficult low-contact panel without treating a physically different stress case as a solution to it.
+
+## Previous checkpoint · December 26 · CL1368
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and public records only. Keep existing players, limits, historical pins, real-bouncing and sealed evaluations intact. No hardware, live launcher, private files or new table score.
 

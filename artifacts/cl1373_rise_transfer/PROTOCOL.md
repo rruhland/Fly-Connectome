@@ -1,0 +1,3 @@
+# CL1373 · Does the movement check travel?
+
+Without changing CL1372, evaluate older simulations absent from fitting. Include CL1094 and CL1096 carry, CL1164 wide, CL1188 lower and higher, CL1199 guided and fixed, CL1214 lift and balance, CL1229 recent, CL1236 continual, CL1253 balanced and CL1276 local. Require a prediction before actual second contact, reporting both coverage and lead. Compare true second rises, forecast error against the frozen prediction, passive prior and local baselines. Measure whether forecast ranking on the two same-start player comparisons selects the higher rise when the physical difference exceeds 5 mm. Include missing forecasts and lost contacts in reporting. No post-selection changes to the predictor.

@@ -2,6 +2,23 @@
 
 These checks work from saved files on the `table-tennis` branch. They have no motor or camera connection. They cannot authorize a drop, motion or stop. The research player still needs simulation work before an attended trial.
 
+## Forecast the next rise
+
+With NumPy installed, replay the two simulated examples from the repository root.
+
+```sh
+python -m scripts.continual.flight_revision artifacts/cl1300_ready_feedback/example
+```
+
+For your own saved records, use a directory of timestamp-ordered, numeric Ready v3 drop JSON files from one session, or a paired Desk 65 export with `optical.csv` and `readings.csv`. The paired CSV files take precedence. The reader only uses saved data and starts with fresh local memory each invocation. Use the same camera and joint conventions. It cannot decide whether a real drop or movement is safe.
+
+The reader forecasts how far the ball will rise after its **second** apparent contact. Times are milliseconds relative to activation, heights in mm.
+
+- The `at` field gives the time of the first visible rise. At that point `frozen` uses earlier simulation practice. `adapt` weighs that forecast against outcomes of similar prior openings and a passive estimate. A low `transfer` weight means the early commands and measured movement differed from familiar examples.
+- At `when`, the next usable image, `revision` updates the simulation forecast. `blend` combines the update with local experience. These fields are absent if the next image was unavailable or too late for the image interval check.
+- `observed` estimates the later rise from camera gaps and encoder travel. `margin` compares the estimated second impact time to the revision time under a 40 ms delay assumption. A negative margin indicates the revision probably arrived too late. Only earlier completed drops contribute to `n`, the number of local lessons.
+- A row with only `n` lacked the observations for a forecast. An absent lesson supplies no outcome. These estimates can be wrong even when every field is present. See [tests on earlier players](../../artifacts/cl1374_flight_revision/README.md).
+
 ## Compare recorded joint movements
 
 With NumPy installed, try the two simulated examples in the repository. The command compares each movement with the other and prints a summary. It never sends commands to the arm.
