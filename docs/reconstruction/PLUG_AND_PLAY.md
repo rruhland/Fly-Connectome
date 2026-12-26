@@ -4,7 +4,7 @@
 
 Build a general-purpose continual learner that can use what it already knows to act in unfamiliar environments, adapt in real time and acquire new skills without losing old ones. It should control its body through smooth, continuous joint movements from public observations, without backpropagation.
 
-Demonstrate it through varied SO-101 table tennis and ball bouncing. Aim for the user to plug in their arm, choose Ready and drop a ball, with useful play from the first attempt and rapid improvement. Show how much transfers to a new setup and how much transfers to a new skill, then verify that earlier skills still work. Let evidence guide the approach.
+Demonstrate it through varied SO-101 table tennis and ball bouncing. Prioritize practical transfer to the user's real setup. Aim for the user to plug in their arm, choose Ready and drop a ball, with useful play from the first attempt and rapid improvement. Show how much transfers to a new setup and how much transfers to a new skill, then verify that earlier skills still work. Let evidence guide the approach.
 
 ## Existing constraints and benchmarks
 

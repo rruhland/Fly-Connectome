@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 25 · CL1116
+## Current checkpoint · December 26 · CL1119
+
+**Active following the user's request to resume.** Prioritize practical transfer and continual learning under the [open objective](PLUG_AND_PLAY.md). Keep table-tennis, published records only and no physical or live changes.
+
+- Run `python -m scripts.continual.desk_replay` from the repository root for [CL1118](../../artifacts/cl1118_return_spot/README.md). The read-only tool pairs the published camera logs and encoder response. On seven later real activations, mean error predicting the second visible horizontal position was 0.91 ball radii with updates, 0.93 remembering the first example and 1.77 ignoring prior shift. The learner did worse on CL1094. No new hardware data.
+- [CL1117](../../artifacts/cl1117_drift_memory/README.md) used prior optical rebound velocity to decide when to compensate residual tilt on CL1096. Retained all 23 active seconds and added a single rigid pair. First observation alone tied. [CL1119](../../artifacts/cl1119_spot_control/README.md) used predicted position, gaining that pair and losing 109611. Keep CL1096. Retire these binary leveling choices.
+- **Next practical test** target renewed lift on flexible tools. In Desk 65 attempts 51 and 52, pitch targets stayed fixed while the arm was already settling near the second visible low. Test learning the change in delivered lift after a reversal from encoders during ordinary preparation and play. Evaluate early enough to change actual movements. Preserve first hits, held-ball protection, smoothness and direct control. Avoid more steering thresholds. Keep the recorded setup as development evidence.
+
+## Previous checkpoint · December 25 · CL1116
 
 **Paused at user request.** No research runs pending. Resume only on request. Keep the [open objective](PLUG_AND_PLAY.md) and work on table-tennis. Preserve existing controllers, permissions and pinned evidence. No hardware, private data, live launcher or motor setting changes.
 
