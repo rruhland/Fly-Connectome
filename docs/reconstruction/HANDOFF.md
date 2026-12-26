@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1327
+## Current checkpoint · December 26 · CL1332
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public recordings and simulation only. Preserve prior players, pins, independent motion and release limits, real-bouncing and reserved evaluations. No live launcher, hardware or private files. Keep CL1296 as reference. No new table or physical score.
+
+- **Earlier lift.** [CL1328](../../artifacts/cl1328_low_energy/README.md) found no 45 mm powered return on the weakest short drops even with all joints editable from activation. [CL1329](../../artifacts/cl1329_joint_energy/README.md) learned a shared feedback function that uses each joint's early response. Swapping shoulder and elbow estimates cut 99 successes to 43 in 128 branches. [CL1330](../../artifacts/cl1330_energy_play/README.md) retained all 12 CL1296 powered returns and added five across four fresh development rooms. Initial calibration held fixed for this input got 18. Edge exits rose from nine to 15 with updates, rapid reversals increased and one release went unverified. Best run one.
+- **Practical learning.** [CL1331](../../artifacts/cl1331_startup_body/README.md) found that earlier public R7 commands and readings cut early joint prediction error on R8 from .1121° to .0900° but degraded simulated control. Fitting from ordinary simulated drops improved 86 to 97 successes on fixed histories. [CL1332](../../artifacts/cl1332_drop_body/README.md) found no net gain in feedback. Two weak gains traded for two stronger losses at 16/32. Camera and grip preparation still required.
+- **Next.** Use the new motor as a comparison. Find out why the ball leaves after stronger lifts. Check whether centering and preparation for a second powered hit can be learned together under variable drift, preserving first hits, visibility and smoothness. Check at reachable rebounds before stressing the weakest. Compare calibration, learning during ordinary play and fixed profiles under actual changes to arm response on new development setups. Include revisits, failures and displaced wins. Keep earlier table skills in scope.
+
+## Previous checkpoint · December 26 · CL1327
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public records and simulation only. Preserve independent motion and release limits, prior players, pins, real-bouncing and reserved evaluations. No live launcher, hardware or private files. Keep CL1296 as the reference. No physical success or new table score.
 
