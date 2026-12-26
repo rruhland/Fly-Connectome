@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1230
+## Current checkpoint · December 26 · CL1233
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Saved material and public simulation only. Preserve standard players, identity, clearance, independent stop and final reserve. No device, hardware changes or live launcher.
+
+- **Practical.** [One recording](BOUNCE_CHECKS.md#review-repeated-drops-in-one-recording) now supports successive passive drops and independent wrist visibility. [CL1233](../../artifacts/cl1233_drop_session/README.md) recovered 32 of 32 estimates in eight simulated streams. No erroneous update on 24 negative segments. Recent peak error .08 vs 1.02 ball radii one drop after change but worse on the first changed drop. Requires known stillness and a fresh visible hold. No hardware claim.
+- **Fourth contact.** [CL1231](../../artifacts/cl1231_after_motion/README.md) learning this approach from the teacher matched leaving pitch still on every command. Reusing the third readout preserved CL1229's 15 pairs and got three powered fourths, all in one room. Two came with no pitch command travel between impacts. Extra preparation movement on 122722. No promotion.
+- **Adaptation.** [CL1232](../../artifacts/cl1232_response_blend/README.md) using current optical evidence to blend joint increments produced 13 fourth touches on 14 pairs vs 8 on 15. Zero powered fourths. Carrying earlier evidence into the blend lost three powered hits. Abrupt turns worsened. No promotion.
+- **Next.** Use the 13 actual CL1232 fresh fourth arrivals to check when speed was still reachable and whether the camera forecast or the response model was wrong. Seek a recurring learned movement with directional control. Check motion between drops and whether consecutive hits rely on passive oscillation. Require evidence across new rooms and independent arm and rebound memory comparisons.
+
+## Previous checkpoint · December 26 · CL1230
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public simulation and saved clips only. Keep standard players, identity, clearance and stop checks and sealed reserve intact. No device, hardware changes or live launcher.
 

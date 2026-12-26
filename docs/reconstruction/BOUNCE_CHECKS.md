@@ -42,6 +42,20 @@ python -m scripts.continual.offline_ready path/to/later --resume session-1.json 
 
 Add `--new-view` on a later run if the camera setup or ball changed. This clears the camera lessons while keeping arm experience. For a different arm or command cadence start a new profile. Keep profiles local. They include recent joint examples, fingerprints and optical statistics. The [resume test](../../artifacts/cl1218_offline_ready/README.md) matched uninterrupted replay exactly. On the archived recordings the first estimate still missed by about 100 ms. No live controller reads these profiles.
 
+## Review repeated drops in one recording
+
+Use this for **saved footage of a known stationary paddle and camera**. The tool can find several attempts in a single side video. Try the [simulated example](../../artifacts/cl1233_drop_session/session.mp4) first.
+
+```sh
+python -m scripts.continual.drop_session artifacts/cl1233_drop_session/session.mp4
+```
+
+For your own saved recording, replace the path with a 640 × 480 upright side video or a folder of pictures in filename order. Optionally append `--wrist path/to/wrist.mp4` for an independent visibility count in raw gripper camera orientation. The views are not synchronized. Add `--json` for frame indices and full measurements.
+
+Use a dark blade with a red rim and an orange ball. Each attempt needs at least five clear frames with the ball held over the middle of the paddle, then a visible descent, rebound and peak. Review the reported frames against the footage. A descent with no recognized hold can go uncounted. For that case, see [partial falls](#when-the-ball-enters-the-frame-mid-fall). Leave active footage out. The tool cannot prove a paddle was stationary.
+
+The [example](../../artifacts/cl1233_drop_session/README.md) has six descents, including two skipped attempts. The most recent accepted estimate often helps on the next drop. An unexpected change can make that estimate misleading. History stays within the command and never updates the live arm.
+
 ## Check a saved stationary-paddle clip
 
 For a rough rebound estimate without CSV logs, use an existing 640 × 480 color video or a folder of original camera stills in filename order. The camera and paddle must be stationary throughout. Include one orange ball held above the center of a dark paddle with a red rim for at least five clear frames before release. The recording should show one fall, the rebound, the first peak and the start of the next descent. Use the upright side view. Do not use active arm footage. The tool cannot reliably detect an arm that moved.

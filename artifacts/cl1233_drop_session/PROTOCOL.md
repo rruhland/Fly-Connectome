@@ -1,0 +1,5 @@
+# CL1233 · Repeated passive drops from one saved recording
+
+Use an uncut chronological stream of side frames, with no trial boundaries or camera settings supplied. Require a stationary paddle and camera known independently. Require a new held ball above the blade for each trial so secondary bounces cannot be counted as new drops. Issue peak estimates in image coordinates as soon as the reference is visible. Only a complete tracked rebound can update the next estimate. Keep the CL1230 single-clip path available when the release is missing. No control, profile, live source or connection to hardware.
+
+Use eight new CL1225-style views with four drops and a change halfway through. Include no-drop holds, off-paddle misses and an extra failed attempt with a gap at impact. Score exact boundaries, timing, median error under .045, at least 75% complete coverage, zero updates on misses, holds or interrupted attempts, and prediction on the first and second encounters with a new response. Evaluate a compressed example separately. Synthetic concatenation cannot establish real tracking quality.
