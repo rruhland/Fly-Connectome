@@ -1,6 +1,8 @@
 # CL1547 · When the camera first sees the ball turn
 
-**Stop the new trigger.** On the 24 [CL1543](../cl1543_local_drive_play/README.md) second shots it advanced six prior wins and none of the three misses. The existing inward velocity signal already preceded the ordinary cue by 45 reads for 12507 and 21 for 13492, versus two for 7278. An earlier camera packet alone leaves the two longer opportunities unexplained. On those two, check whether the **estimated crossing and the blade center** actually converge as the cue is revised. On 7278 first test whether a different striking posture can be reached from the existing recovery.
+**Stop the new trigger.** On the 24 [CL1543](../cl1543_local_drive_play/README.md) second shots it advanced six prior wins and none of the three misses. The existing inward velocity signal already preceded the ordinary cue by 9 reads for 12507 and 21 for 13492, versus two for 7278. An earlier camera packet alone leaves the two longer opportunities unexplained. On those two, check whether the **estimated crossing and the blade center** actually converge as the cue is revised. On 7278 first test whether a different striking posture can be reached from the existing recovery.
+
+**Correction.** The archived three-shot comparison originally reported 45 reads on 12507. A previous failed feed occupied 36 reads on the game clock. [CL1548](../cl1548_blade_error/README.md) subtracts it before indexing the point and verifies the corrected lead against encoders. Use that result for this one timing entry. The original file and script remain available for reproduction. Neither the earlier-trigger decision nor any arm result changes.
 
 [Protocol](PROTOCOL.md) · [Analysis](../../scripts/continual/reply_turn.py) · [Evidence](results.json) · [Tests](../../tests/test_reply_turn.py)
 

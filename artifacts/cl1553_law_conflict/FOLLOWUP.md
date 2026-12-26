@@ -1,0 +1,5 @@
+# CL1553 · Was it too late to revise the archived action?
+
+Written after the [primary result](results.json). The simultaneous search kept its second everywhere but failed to obtain a third touch under speed dependence on either 150219 or 150221. Even the speed-only search failed to touch on those. Check whether starting from an existing speed-successful movement makes both goals possible. These comparisons are post hoc.
+
+Use the CL1517 free movement throughout as the initial proposal, unchanged budget of 18 × 96 proposals and simultaneous objective. Either keep its prefix through the same CL1513 early boundary (first edited command may be at that index) or permit edits at the original activation. Keep nominal and stressed scoring and common central reference check unchanged. Attribute any difference to movement and search initialization together. The early boundary itself can change under different motions. Do not call it the observed trigger after divergence. Stop on completing all three offers or before the next one if projected to exceed 90 CPU seconds.
