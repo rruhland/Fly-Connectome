@@ -1,0 +1,5 @@
+# CL1456 · Challenge the small margins
+
+After the main test, the two new factual lower-rebound scores were within .2 mm of the edge. Test continuity of the locked comparison at −1, 0 and +1 rad/s about each x spin (both signs), corresponding to a 20 mm/s change in tangential relative speed. For nonzero changes use the same approximate side sensor and retain other proposals. Apply no additional optical stress. Check the original at zero perturbation against the saved measurements. Count paired wins across all three variants and retest the same factual gains at each perturbation. Do not fit a response or change the acceptance rule.
+
+When checking grades, one diagnostic side coordinate pair put a missed crossing within the usable radius. The simulation itself uses exact distance to reject a miss. For misses, the CL1408 diagnostic divides tilted normal components by a length computed before the tilt. Quantify the distance discrepancy on the original second crossings and on all unperturbed raw CL1456 pitch branches, including the diagnostic menu. Keep the original practice parameters and earlier studies unchanged.

@@ -1,0 +1,3 @@
+# Short replay budget
+
+A single exact CL598 half-0 replay took 12.58 CPU seconds of the 30 available. It reproduced every event, time and completed rise. All ten post-opening flights cleared .05 m/s. Preserve that check as an optional replay with the transcribed speeds below. Use the archived 60 Hz joint positions and the local CL698 blade transform for an approximate speed comparison across all twenty tapes. Use the latest complete pre-impact interval, and separately the interval containing the impact to check sensitivity. Use archived solver events for contact offset and the audited apex heights. Missing apices earn zero. Do not infer exact motor effects from the estimates. Omit costly changed-spin branches and refer to CL1439 for that single-factor test.
