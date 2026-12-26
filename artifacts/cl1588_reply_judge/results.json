@@ -1,0 +1,1847 @@
+{
+  "stats": {
+    "integrated": {
+      "total": 47,
+      "median": 2.0,
+      "scores": [
+        2,
+        1,
+        1,
+        2,
+        8,
+        1,
+        2,
+        1,
+        5,
+        17,
+        3,
+        4
+      ],
+      "reached": 11,
+      "aligned": 0,
+      "paid": 8,
+      "following": 5,
+      "ms": [
+        0.037836,
+        0.35408
+      ]
+    },
+    "aligned": {
+      "total": 35,
+      "median": 2.0,
+      "scores": [
+        2,
+        1,
+        1,
+        2,
+        4,
+        1,
+        2,
+        1,
+        4,
+        9,
+        6,
+        2
+      ],
+      "reached": 11,
+      "aligned": 11,
+      "paid": 8,
+      "following": 4,
+      "ms": [
+        0.041901,
+        0.20422
+      ]
+    },
+    "online": {
+      "total": 39,
+      "median": 2.0,
+      "scores": [
+        2,
+        1,
+        1,
+        2,
+        8,
+        1,
+        2,
+        1,
+        4,
+        9,
+        6,
+        2
+      ],
+      "reached": 11,
+      "aligned": 8,
+      "paid": 8,
+      "following": 4,
+      "ms": [
+        0.043604,
+        0.086336
+      ]
+    },
+    "frozen": {
+      "total": 35,
+      "median": 2.0,
+      "scores": [
+        2,
+        1,
+        1,
+        2,
+        4,
+        1,
+        2,
+        1,
+        4,
+        9,
+        6,
+        2
+      ],
+      "reached": 11,
+      "aligned": 10,
+      "paid": 8,
+      "following": 4,
+      "ms": [
+        0.036063,
+        0.037636
+      ]
+    },
+    "empty": {
+      "total": 35,
+      "median": 2.0,
+      "scores": [
+        2,
+        1,
+        1,
+        2,
+        4,
+        1,
+        2,
+        1,
+        4,
+        9,
+        6,
+        2
+      ],
+      "reached": 11,
+      "aligned": 8,
+      "paid": 8,
+      "following": 4,
+      "ms": [
+        0.031326,
+        0.085466
+      ]
+    },
+    "immediate": {
+      "total": 43,
+      "median": 2.0,
+      "scores": [
+        2,
+        1,
+        1,
+        2,
+        4,
+        1,
+        2,
+        1,
+        5,
+        17,
+        3,
+        4
+      ],
+      "reached": 11,
+      "aligned": 2,
+      "paid": 8,
+      "following": 5,
+      "ms": [
+        0.038887,
+        0.046428
+      ]
+    },
+    "global": {
+      "total": 39,
+      "median": 2.0,
+      "scores": [
+        2,
+        1,
+        1,
+        2,
+        8,
+        1,
+        2,
+        1,
+        4,
+        9,
+        6,
+        2
+      ],
+      "reached": 11,
+      "aligned": 6,
+      "paid": 8,
+      "following": 4,
+      "ms": [
+        0.012829,
+        0.031386
+      ]
+    },
+    "rotated": {
+      "total": 43,
+      "median": 2.0,
+      "scores": [
+        2,
+        1,
+        1,
+        2,
+        4,
+        1,
+        2,
+        1,
+        5,
+        17,
+        3,
+        4
+      ],
+      "reached": 11,
+      "aligned": 3,
+      "paid": 8,
+      "following": 5,
+      "ms": [
+        0.039157,
+        0.066678
+      ]
+    }
+  },
+  "online_vs": {
+    "integrated": {
+      "net": -8,
+      "trimmed": -11,
+      "longer": 1,
+      "shorter": 3,
+      "changes": 8,
+      "next_gain": 0,
+      "next_lost": 1
+    },
+    "aligned": {
+      "net": 4,
+      "trimmed": 0,
+      "longer": 1,
+      "shorter": 0,
+      "changes": 3,
+      "next_gain": 0,
+      "next_lost": 0
+    },
+    "frozen": {
+      "net": 4,
+      "trimmed": 0,
+      "longer": 1,
+      "shorter": 0,
+      "changes": 2,
+      "next_gain": 0,
+      "next_lost": 0
+    },
+    "empty": {
+      "net": 4,
+      "trimmed": 0,
+      "longer": 1,
+      "shorter": 0,
+      "changes": 6,
+      "next_gain": 0,
+      "next_lost": 0
+    },
+    "immediate": {
+      "net": -4,
+      "trimmed": -8,
+      "longer": 2,
+      "shorter": 3,
+      "changes": 10,
+      "next_gain": 0,
+      "next_lost": 1
+    },
+    "global": {
+      "net": 0,
+      "trimmed": 0,
+      "longer": 0,
+      "shorter": 0,
+      "changes": 2,
+      "next_gain": 0,
+      "next_lost": 0
+    },
+    "rotated": {
+      "net": -4,
+      "trimmed": -8,
+      "longer": 2,
+      "shorter": 3,
+      "changes": 11,
+      "next_gain": 0,
+      "next_lost": 1
+    }
+  },
+  "records": {
+    "integrated": [
+      {
+        "game": 0,
+        "id": 10028,
+        "action": 0,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.45905199526225116,
+          0.5243458909786795
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.35408
+      },
+      {
+        "game": 1,
+        "id": 6285,
+        "score": 1,
+        "action": null
+      },
+      {
+        "game": 2,
+        "id": 12062,
+        "action": 0,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.28921140388487093,
+          0.2935074210438536
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.048221
+      },
+      {
+        "game": 3,
+        "id": 12219,
+        "action": 0,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.5749822444534116,
+          0.506378999932487
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.039528
+      },
+      {
+        "game": 4,
+        "id": 11577,
+        "action": 0,
+        "score": 8,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.32244154016849075,
+          0.3273771432558514
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.037024
+      },
+      {
+        "game": 5,
+        "id": 10669,
+        "action": 0,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.29088665489942217,
+          0.29255755015094165
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.038927
+      },
+      {
+        "game": 6,
+        "id": 7631,
+        "action": 0,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.5048883680411342,
+          0.6622804585361614
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.037836
+      },
+      {
+        "game": 7,
+        "id": 11882,
+        "action": 0,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.499778827508301,
+          0.4997788338297814
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.036834
+      },
+      {
+        "game": 8,
+        "id": 11580,
+        "action": 0,
+        "score": 5,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.44218047823695134,
+          0.4446998144937382
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.037885
+      },
+      {
+        "game": 9,
+        "id": 4913,
+        "action": 0,
+        "score": 17,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.4963968273309205,
+          0.6803803890451294
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.037545
+      },
+      {
+        "game": 10,
+        "id": 9424,
+        "action": 0,
+        "score": 3,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.5068963452453736,
+          0.70274256775292
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.036374
+      },
+      {
+        "game": 11,
+        "id": 6541,
+        "action": 0,
+        "score": 4,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.4958247117682228,
+          0.6561910993689533
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.035843
+      }
+    ],
+    "aligned": [
+      {
+        "game": 0,
+        "id": 10028,
+        "action": 1,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.45905199526225116,
+          0.5243458909786795
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.041901
+      },
+      {
+        "game": 1,
+        "id": 6285,
+        "score": 1,
+        "action": null
+      },
+      {
+        "game": 2,
+        "id": 12062,
+        "action": 1,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.28921140388487093,
+          0.2935074210438536
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.036794
+      },
+      {
+        "game": 3,
+        "id": 12219,
+        "action": 1,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.5749822444534116,
+          0.506378999932487
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.077284
+      },
+      {
+        "game": 4,
+        "id": 11577,
+        "action": 1,
+        "score": 4,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.32244154016849075,
+          0.3273771432558514
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.042843
+      },
+      {
+        "game": 5,
+        "id": 10669,
+        "action": 1,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.29088665489942217,
+          0.29255755015094165
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.036474
+      },
+      {
+        "game": 6,
+        "id": 7631,
+        "action": 1,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.5048883680411342,
+          0.6622804585361614
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.034811
+      },
+      {
+        "game": 7,
+        "id": 11882,
+        "action": 1,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.499778827508301,
+          0.4997788338297814
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.20422
+      },
+      {
+        "game": 8,
+        "id": 11580,
+        "action": 1,
+        "score": 4,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.44218047823695134,
+          0.4446998144937382
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.035843
+      },
+      {
+        "game": 9,
+        "id": 4913,
+        "action": 1,
+        "score": 9,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.4963968273309205,
+          0.6803803890451294
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.075871
+      },
+      {
+        "game": 10,
+        "id": 9424,
+        "action": 1,
+        "score": 6,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.5068963452453736,
+          0.70274256775292
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.048181
+      },
+      {
+        "game": 11,
+        "id": 6541,
+        "action": 1,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.4958247117682228,
+          0.6561910993689533
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.034971
+      }
+    ],
+    "online": [
+      {
+        "game": 0,
+        "id": 10028,
+        "action": 1,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.45905199526225116,
+          0.5243458909786795
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.04052
+      },
+      {
+        "game": 1,
+        "id": 6285,
+        "score": 1,
+        "action": null
+      },
+      {
+        "game": 2,
+        "id": 12062,
+        "action": 1,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.28921140388487093,
+          0.31957077290411506
+        ],
+        "count": [
+          11,
+          12
+        ],
+        "ms": 0.04036
+      },
+      {
+        "game": 3,
+        "id": 12219,
+        "action": 0,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.5749822444534116,
+          0.5063789968612129
+        ],
+        "count": [
+          11,
+          13
+        ],
+        "ms": 0.047229
+      },
+      {
+        "game": 4,
+        "id": 11577,
+        "action": 0,
+        "score": 8,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.3224415542407321,
+          0.24958206881267478
+        ],
+        "count": [
+          12,
+          13
+        ],
+        "ms": 0.038367
+      },
+      {
+        "game": 5,
+        "id": 10669,
+        "action": 0,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.49153290766286467,
+          0.23965554609184125
+        ],
+        "count": [
+          13,
+          13
+        ],
+        "ms": 0.038656
+      },
+      {
+        "game": 6,
+        "id": 7631,
+        "action": 1,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.5048883679658063,
+          0.6622804568625958
+        ],
+        "count": [
+          14,
+          13
+        ],
+        "ms": 0.044916
+      },
+      {
+        "game": 7,
+        "id": 11882,
+        "action": 1,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.499778827508301,
+          0.499778833836078
+        ],
+        "count": [
+          14,
+          14
+        ],
+        "ms": 0.040169
+      },
+      {
+        "game": 8,
+        "id": 11580,
+        "action": 1,
+        "score": 4,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.44218060282200344,
+          0.445221506697771
+        ],
+        "count": [
+          14,
+          15
+        ],
+        "ms": 0.086336
+      },
+      {
+        "game": 9,
+        "id": 4913,
+        "action": 1,
+        "score": 9,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.4985651577124121,
+          0.657059484269291
+        ],
+        "count": [
+          14,
+          16
+        ],
+        "ms": 0.043604
+      },
+      {
+        "game": 10,
+        "id": 9424,
+        "action": 1,
+        "score": 6,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.5068963442896239,
+          0.6440983424755876
+        ],
+        "count": [
+          14,
+          17
+        ],
+        "ms": 0.050093
+      },
+      {
+        "game": 11,
+        "id": 6541,
+        "action": 1,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.49789602670900496,
+          0.7223314640151831
+        ],
+        "count": [
+          14,
+          18
+        ],
+        "ms": 0.047189
+      }
+    ],
+    "frozen": [
+      {
+        "game": 0,
+        "id": 10028,
+        "action": 1,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.45905199526225116,
+          0.5243458909786795
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.037636
+      },
+      {
+        "game": 1,
+        "id": 6285,
+        "score": 1,
+        "action": null
+      },
+      {
+        "game": 2,
+        "id": 12062,
+        "action": 1,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.28921140388487093,
+          0.2935074210438536
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.037616
+      },
+      {
+        "game": 3,
+        "id": 12219,
+        "action": 0,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.5749822444534116,
+          0.506378999932487
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.036063
+      },
+      {
+        "game": 4,
+        "id": 11577,
+        "action": 1,
+        "score": 4,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.32244154016849075,
+          0.3273771432558514
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.035562
+      },
+      {
+        "game": 5,
+        "id": 10669,
+        "action": 1,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.29088665489942217,
+          0.29255755015094165
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.036003
+      },
+      {
+        "game": 6,
+        "id": 7631,
+        "action": 1,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.5048883680411342,
+          0.6622804585361614
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.036153
+      },
+      {
+        "game": 7,
+        "id": 11882,
+        "action": 1,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.499778827508301,
+          0.4997788338297814
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.035582
+      },
+      {
+        "game": 8,
+        "id": 11580,
+        "action": 1,
+        "score": 4,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.44218047823695134,
+          0.4446998144937382
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.036995
+      },
+      {
+        "game": 9,
+        "id": 4913,
+        "action": 1,
+        "score": 9,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.4963968273309205,
+          0.6803803890451294
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.036324
+      },
+      {
+        "game": 10,
+        "id": 9424,
+        "action": 1,
+        "score": 6,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.5068963452453736,
+          0.70274256775292
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.036053
+      },
+      {
+        "game": 11,
+        "id": 6541,
+        "action": 1,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.4958247117682228,
+          0.6561910993689533
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.034911
+      }
+    ],
+    "empty": [
+      {
+        "game": 0,
+        "id": 10028,
+        "action": 0,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.5,
+          0.5
+        ],
+        "count": [
+          0,
+          0
+        ],
+        "ms": 0.000952
+      },
+      {
+        "game": 1,
+        "id": 6285,
+        "score": 1,
+        "action": null
+      },
+      {
+        "game": 2,
+        "id": 12062,
+        "action": 0,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.5,
+          0.5
+        ],
+        "count": [
+          1,
+          0
+        ],
+        "ms": 0.018518
+      },
+      {
+        "game": 3,
+        "id": 12219,
+        "action": 1,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.4999999961763346,
+          0.5
+        ],
+        "count": [
+          2,
+          0
+        ],
+        "ms": 0.017395
+      },
+      {
+        "game": 4,
+        "id": 11577,
+        "action": 1,
+        "score": 4,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.30534982129204963,
+          0.5
+        ],
+        "count": [
+          2,
+          1
+        ],
+        "ms": 0.030655
+      },
+      {
+        "game": 5,
+        "id": 10669,
+        "action": 1,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.3313538800017767,
+          0.7066796879731829
+        ],
+        "count": [
+          2,
+          2
+        ],
+        "ms": 0.029523
+      },
+      {
+        "game": 6,
+        "id": 7631,
+        "action": 1,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.4999999999998367,
+          0.5000000000014544
+        ],
+        "count": [
+          2,
+          3
+        ],
+        "ms": 0.031516
+      },
+      {
+        "game": 7,
+        "id": 11882,
+        "action": 0,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.5,
+          0.5
+        ],
+        "count": [
+          2,
+          4
+        ],
+        "ms": 0.032608
+      },
+      {
+        "game": 8,
+        "id": 11580,
+        "action": 1,
+        "score": 4,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.49999784882198006,
+          0.5000000000000403
+        ],
+        "count": [
+          3,
+          4
+        ],
+        "ms": 0.031326
+      },
+      {
+        "game": 9,
+        "id": 4913,
+        "action": 1,
+        "score": 9,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.49411580097236085,
+          0.5053509425470555
+        ],
+        "count": [
+          3,
+          5
+        ],
+        "ms": 0.039268
+      },
+      {
+        "game": 10,
+        "id": 9424,
+        "action": 1,
+        "score": 6,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.4999999965096026,
+          0.5053032934091597
+        ],
+        "count": [
+          3,
+          6
+        ],
+        "ms": 0.037075
+      },
+      {
+        "game": 11,
+        "id": 6541,
+        "action": 1,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.4936553363993682,
+          0.7427306197028067
+        ],
+        "count": [
+          3,
+          7
+        ],
+        "ms": 0.085466
+      }
+    ],
+    "immediate": [
+      {
+        "game": 0,
+        "id": 10028,
+        "action": 0,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.6614286348779496,
+          0.6614286348779496
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.041501
+      },
+      {
+        "game": 1,
+        "id": 6285,
+        "score": 1,
+        "action": null
+      },
+      {
+        "game": 2,
+        "id": 12062,
+        "action": 0,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.3905503502249396,
+          0.30251416607191856
+        ],
+        "count": [
+          12,
+          11
+        ],
+        "ms": 0.037194
+      },
+      {
+        "game": 3,
+        "id": 12219,
+        "action": 0,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.7667609311730447,
+          0.7667608876571648
+        ],
+        "count": [
+          13,
+          11
+        ],
+        "ms": 0.036153
+      },
+      {
+        "game": 4,
+        "id": 11577,
+        "action": 1,
+        "score": 4,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.3171429384614579,
+          0.3427134984104842
+        ],
+        "count": [
+          14,
+          11
+        ],
+        "ms": 0.038547
+      },
+      {
+        "game": 5,
+        "id": 10669,
+        "action": 1,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.2843005246293103,
+          0.4993241340085388
+        ],
+        "count": [
+          14,
+          12
+        ],
+        "ms": 0.037445
+      },
+      {
+        "game": 6,
+        "id": 7631,
+        "action": 0,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.6628723571006773,
+          0.6628723483632992
+        ],
+        "count": [
+          14,
+          13
+        ],
+        "ms": 0.038186
+      },
+      {
+        "game": 7,
+        "id": 11882,
+        "action": 0,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.49977884838743225,
+          0.4997788341464016
+        ],
+        "count": [
+          15,
+          13
+        ],
+        "ms": 0.039478
+      },
+      {
+        "game": 8,
+        "id": 11580,
+        "action": 0,
+        "score": 5,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.4520332233018293,
+          0.4467988295412426
+        ],
+        "count": [
+          16,
+          13
+        ],
+        "ms": 0.042984
+      },
+      {
+        "game": 9,
+        "id": 4913,
+        "action": 0,
+        "score": 17,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.8147238129994722,
+          0.79594636642618
+        ],
+        "count": [
+          17,
+          13
+        ],
+        "ms": 0.038887
+      },
+      {
+        "game": 10,
+        "id": 9424,
+        "action": 0,
+        "score": 3,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.7950778585286337,
+          0.7038764738195643
+        ],
+        "count": [
+          18,
+          13
+        ],
+        "ms": 0.044155
+      },
+      {
+        "game": 11,
+        "id": 6541,
+        "action": 0,
+        "score": 4,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.8624374538073417,
+          0.7959471201793217
+        ],
+        "count": [
+          19,
+          13
+        ],
+        "ms": 0.046428
+      }
+    ],
+    "global": [
+      {
+        "game": 0,
+        "id": 10028,
+        "action": 1,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.5,
+          0.5416666666666666
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.031386
+      },
+      {
+        "game": 1,
+        "id": 6285,
+        "score": 1,
+        "action": null
+      },
+      {
+        "game": 2,
+        "id": 12062,
+        "action": 1,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.5,
+          0.5384615384615384
+        ],
+        "count": [
+          11,
+          12
+        ],
+        "ms": 0.012959
+      },
+      {
+        "game": 3,
+        "id": 12219,
+        "action": 0,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.5,
+          0.5
+        ],
+        "count": [
+          11,
+          13
+        ],
+        "ms": 0.012458
+      },
+      {
+        "game": 4,
+        "id": 11577,
+        "action": 0,
+        "score": 8,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.5,
+          0.5
+        ],
+        "count": [
+          12,
+          13
+        ],
+        "ms": 0.012278
+      },
+      {
+        "game": 5,
+        "id": 10669,
+        "action": 0,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.5357142857142857,
+          0.5
+        ],
+        "count": [
+          13,
+          13
+        ],
+        "ms": 0.012529
+      },
+      {
+        "game": 6,
+        "id": 7631,
+        "action": 0,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.5,
+          0.5
+        ],
+        "count": [
+          14,
+          13
+        ],
+        "ms": 0.012408
+      },
+      {
+        "game": 7,
+        "id": 11882,
+        "action": 0,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.5,
+          0.5
+        ],
+        "count": [
+          15,
+          13
+        ],
+        "ms": 0.012829
+      },
+      {
+        "game": 8,
+        "id": 11580,
+        "action": 1,
+        "score": 4,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.47058823529411764,
+          0.5
+        ],
+        "count": [
+          16,
+          13
+        ],
+        "ms": 0.013009
+      },
+      {
+        "game": 9,
+        "id": 4913,
+        "action": 1,
+        "score": 9,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.47058823529411764,
+          0.5333333333333333
+        ],
+        "count": [
+          16,
+          14
+        ],
+        "ms": 0.016184
+      },
+      {
+        "game": 10,
+        "id": 9424,
+        "action": 1,
+        "score": 6,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.47058823529411764,
+          0.5625
+        ],
+        "count": [
+          16,
+          15
+        ],
+        "ms": 0.012879
+      },
+      {
+        "game": 11,
+        "id": 6541,
+        "action": 1,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.47058823529411764,
+          0.5882352941176471
+        ],
+        "count": [
+          16,
+          16
+        ],
+        "ms": 0.012699
+      }
+    ],
+    "rotated": [
+      {
+        "game": 0,
+        "id": 10028,
+        "action": 0,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.4038580271617664,
+          0.36294547641928515
+        ],
+        "count": [
+          11,
+          11
+        ],
+        "ms": 0.042081
+      },
+      {
+        "game": 1,
+        "id": 6285,
+        "score": 1,
+        "action": null
+      },
+      {
+        "game": 2,
+        "id": 12062,
+        "action": 0,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.6763137417664625,
+          0.4909940334061824
+        ],
+        "count": [
+          12,
+          11
+        ],
+        "ms": 0.035672
+      },
+      {
+        "game": 3,
+        "id": 12219,
+        "action": 1,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.508380405297239,
+          0.5802325571722892
+        ],
+        "count": [
+          13,
+          11
+        ],
+        "ms": 0.036814
+      },
+      {
+        "game": 4,
+        "id": 11577,
+        "action": 1,
+        "score": 4,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.44491211536323655,
+          0.4846749405369323
+        ],
+        "count": [
+          13,
+          12
+        ],
+        "ms": 0.036614
+      },
+      {
+        "game": 5,
+        "id": 10669,
+        "action": 1,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.5200055445349633,
+          0.6348875635310578
+        ],
+        "count": [
+          13,
+          13
+        ],
+        "ms": 0.066678
+      },
+      {
+        "game": 6,
+        "id": 7631,
+        "action": 0,
+        "score": 2,
+        "paid": true,
+        "following": false,
+        "prediction": [
+          0.3474356727737848,
+          0.3433824155449548
+        ],
+        "count": [
+          13,
+          14
+        ],
+        "ms": 0.037305
+      },
+      {
+        "game": 7,
+        "id": 11882,
+        "action": 0,
+        "score": 1,
+        "paid": false,
+        "following": false,
+        "prediction": [
+          0.4997788272012445,
+          0.499778794016386
+        ],
+        "count": [
+          14,
+          14
+        ],
+        "ms": 0.065867
+      },
+      {
+        "game": 8,
+        "id": 11580,
+        "action": 0,
+        "score": 5,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.44022634260493915,
+          0.43647937376192464
+        ],
+        "count": [
+          15,
+          14
+        ],
+        "ms": 0.039198
+      },
+      {
+        "game": 9,
+        "id": 4913,
+        "action": 0,
+        "score": 17,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.395600344791355,
+          0.38857682502441326
+        ],
+        "count": [
+          16,
+          14
+        ],
+        "ms": 0.038867
+      },
+      {
+        "game": 10,
+        "id": 9424,
+        "action": 0,
+        "score": 3,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.3730184806068951,
+          0.3056888205050751
+        ],
+        "count": [
+          17,
+          14
+        ],
+        "ms": 0.039157
+      },
+      {
+        "game": 11,
+        "id": 6541,
+        "action": 0,
+        "score": 4,
+        "paid": true,
+        "following": true,
+        "prediction": [
+          0.5278749376112126,
+          0.3641655158956204
+        ],
+        "count": [
+          18,
+          14
+        ],
+        "ms": 0.040219
+      }
+    ]
+  },
+  "pins": {
+    "artifacts/cl1584_aligned_play/results.json": "fe2aba661e4f4119aa7958a0eb23f1ea24b899b12cd8facafef8ceb471e6022f",
+    "artifacts/cl1588_reply_judge/PROTOCOL.md": "8077c77a161c67c862079a4437028871a0b26efec51943872da3d3f67b44d6c4",
+    "scripts/continual/reply_judge.py": "be46b964298a1faa437875e48035b2b45793c43057d709dded997df448c55fca",
+    "scripts/continual/intercept_memory.py": "7d454f2ac0760fa37f1f81254aee3a1d6e69f070967948d55f45b5e4ffd9cf78",
+    "scripts/continual/signed_response_archive.py": "4f011f12ba2dfcde5858291990c174acf8bd37121ed97aa6e0f10ceee501fe84"
+  },
+  "cpu": 0.027028190000000007
+}

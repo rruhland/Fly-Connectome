@@ -1,0 +1,228 @@
+{
+  "static": {
+    "online": {
+      "eligible": 11,
+      "selected": 8,
+      "observed": 39,
+      "assignments": 165,
+      "mean": 38.27272727272727,
+      "median": 37.0,
+      "low": 32,
+      "high": 49,
+      "at_least": 73
+    },
+    "frozen": {
+      "eligible": 11,
+      "selected": 10,
+      "observed": 35,
+      "assignments": 11,
+      "mean": 36.09090909090909,
+      "median": 35.0,
+      "low": 32,
+      "high": 43,
+      "at_least": 10
+    }
+  },
+  "omit": {
+    "online": [
+      {
+        "removed": 4259,
+        "changed": [],
+        "total": 39
+      },
+      {
+        "removed": 11735,
+        "changed": [],
+        "total": 39
+      },
+      {
+        "removed": 4201,
+        "changed": [],
+        "total": 39
+      },
+      {
+        "removed": 13551,
+        "changed": [],
+        "total": 39
+      },
+      {
+        "removed": 4549,
+        "changed": [
+          7631,
+          11580,
+          9424
+        ],
+        "total": 37
+      },
+      {
+        "removed": 11294,
+        "changed": [],
+        "total": 39
+      },
+      {
+        "removed": 10309,
+        "changed": [],
+        "total": 39
+      },
+      {
+        "removed": 10835,
+        "changed": [
+          10028,
+          12062,
+          11577,
+          10669
+        ],
+        "total": 35
+      },
+      {
+        "removed": 7010,
+        "changed": [],
+        "total": 39
+      },
+      {
+        "removed": 13998,
+        "changed": [],
+        "total": 39
+      },
+      {
+        "removed": 10318,
+        "changed": [],
+        "total": 39
+      }
+    ],
+    "frozen": [
+      {
+        "removed": 4259,
+        "changed": [],
+        "total": 35
+      },
+      {
+        "removed": 11735,
+        "changed": [],
+        "total": 35
+      },
+      {
+        "removed": 4201,
+        "changed": [],
+        "total": 35
+      },
+      {
+        "removed": 13551,
+        "changed": [],
+        "total": 35
+      },
+      {
+        "removed": 4549,
+        "changed": [
+          7631,
+          11580,
+          9424
+        ],
+        "total": 33
+      },
+      {
+        "removed": 11294,
+        "changed": [],
+        "total": 35
+      },
+      {
+        "removed": 10309,
+        "changed": [],
+        "total": 35
+      },
+      {
+        "removed": 10835,
+        "changed": [
+          10028,
+          12062,
+          11577,
+          10669
+        ],
+        "total": 39
+      },
+      {
+        "removed": 7010,
+        "changed": [],
+        "total": 35
+      },
+      {
+        "removed": 13998,
+        "changed": [
+          11882
+        ],
+        "total": 35
+      },
+      {
+        "removed": 10318,
+        "changed": [],
+        "total": 35
+      }
+    ]
+  },
+  "writes": [
+    {
+      "id": 10028,
+      "chosen": 1,
+      "single_preceding_writes_that_flip": []
+    },
+    {
+      "id": 12062,
+      "chosen": 1,
+      "single_preceding_writes_that_flip": []
+    },
+    {
+      "id": 12219,
+      "chosen": 0,
+      "single_preceding_writes_that_flip": []
+    },
+    {
+      "id": 11577,
+      "chosen": 0,
+      "single_preceding_writes_that_flip": [
+        12062
+      ]
+    },
+    {
+      "id": 10669,
+      "chosen": 0,
+      "single_preceding_writes_that_flip": []
+    },
+    {
+      "id": 7631,
+      "chosen": 1,
+      "single_preceding_writes_that_flip": []
+    },
+    {
+      "id": 11882,
+      "chosen": 1,
+      "single_preceding_writes_that_flip": []
+    },
+    {
+      "id": 11580,
+      "chosen": 1,
+      "single_preceding_writes_that_flip": []
+    },
+    {
+      "id": 4913,
+      "chosen": 1,
+      "single_preceding_writes_that_flip": []
+    },
+    {
+      "id": 9424,
+      "chosen": 1,
+      "single_preceding_writes_that_flip": []
+    },
+    {
+      "id": 6541,
+      "chosen": 1,
+      "single_preceding_writes_that_flip": []
+    }
+  ],
+  "pins": {
+    "scripts/continual/reply_judge_checks.py": "f5cb3356aba06b81851791abd380f08e3c64af972c6535fffe0b63562ce2575d",
+    "artifacts/cl1588_reply_judge/results.json": "68b8e95d5c996ff67423018ae9286e7ab2ed64c8b1678e565a728fa8672de973",
+    "artifacts/cl1584_aligned_play/results.json": "fe2aba661e4f4119aa7958a0eb23f1ea24b899b12cd8facafef8ceb471e6022f",
+    "scripts/continual/reply_judge.py": "be46b964298a1faa437875e48035b2b45793c43057d709dded997df448c55fca"
+  },
+  "cpu": 0.02568920000000008
+}

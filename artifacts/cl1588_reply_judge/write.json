@@ -1,0 +1,161 @@
+{
+  "origin": 12062,
+  "target": 11577,
+  "weight": 0.8494575293539759,
+  "modes": {
+    "observed": {
+      "prefix": {
+        "action": 0,
+        "prediction": [
+          0.3224415542407321,
+          0.24958206881267478
+        ]
+      },
+      "sequence": {
+        "target": {
+          "action": 0,
+          "prediction": [
+            0.3224415542407321,
+            0.24958206881267478
+          ]
+        },
+        "total": 39,
+        "changed": [],
+        "scores": [
+          2,
+          1,
+          1,
+          2,
+          8,
+          1,
+          2,
+          1,
+          4,
+          9,
+          6,
+          2
+        ]
+      }
+    },
+    "omit": {
+      "prefix": {
+        "action": 1,
+        "prediction": [
+          0.3224415542407321,
+          0.3562635320124506
+        ]
+      },
+      "sequence": {
+        "target": {
+          "action": 1,
+          "prediction": [
+            0.3224415542407321,
+            0.3562635320124506
+          ]
+        },
+        "total": 35,
+        "changed": [
+          11577,
+          10669
+        ],
+        "scores": [
+          2,
+          1,
+          1,
+          2,
+          4,
+          1,
+          2,
+          1,
+          4,
+          9,
+          6,
+          2
+        ]
+      }
+    },
+    "paired": {
+      "prefix": {
+        "action": 1,
+        "prediction": [
+          0.2130658725908969,
+          0.24958206881267478
+        ]
+      },
+      "sequence": {
+        "target": {
+          "action": 1,
+          "prediction": [
+            0.2130658725908969,
+            0.24958206881267478
+          ]
+        },
+        "total": 35,
+        "changed": [
+          11577,
+          10669
+        ],
+        "scores": [
+          2,
+          1,
+          1,
+          2,
+          4,
+          1,
+          2,
+          1,
+          4,
+          9,
+          6,
+          2
+        ]
+      }
+    },
+    "other": {
+      "prefix": {
+        "action": 1,
+        "prediction": [
+          0.2130658725908969,
+          0.3562635320124506
+        ]
+      },
+      "sequence": {
+        "target": {
+          "action": 1,
+          "prediction": [
+            0.2130658725908969,
+            0.3562635320124506
+          ]
+        },
+        "total": 35,
+        "changed": [
+          11577,
+          10669
+        ],
+        "scores": [
+          2,
+          1,
+          1,
+          2,
+          4,
+          1,
+          2,
+          1,
+          4,
+          9,
+          6,
+          2
+        ]
+      }
+    }
+  },
+  "pins": {
+    "scripts/continual/reply_write.py": "bd95478c5a16d16edacccf77037e7f76ee868c488f64ce58c441503bba30ef07",
+    "scripts/continual/reply_judge.py": "be46b964298a1faa437875e48035b2b45793c43057d709dded997df448c55fca",
+    "scripts/continual/intercept_memory.py": "7d454f2ac0760fa37f1f81254aee3a1d6e69f070967948d55f45b5e4ffd9cf78",
+    "artifacts/cl1588_reply_judge/results.json": "68b8e95d5c996ff67423018ae9286e7ab2ed64c8b1678e565a728fa8672de973",
+    "artifacts/cl1588_reply_judge/checks.json": "b8c312881f53b747dacee0d2cf4ac88ec022f40f07960691dfeaea73213de137",
+    "artifacts/cl1584_aligned_play/results.json": "fe2aba661e4f4119aa7958a0eb23f1ea24b899b12cd8facafef8ceb471e6022f"
+  },
+  "cpu": 0.005475554999999993
+}
