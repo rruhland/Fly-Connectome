@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1132
+## Current checkpoint · December 26 · CL1139
+
+**Active.** Prioritize practical transfer and continual learning under the [open objective](PLUG_AND_PLAY.md). Work only on table-tennis. Published recordings and simulation only. No hardware, live launcher, private data or motor settings.
+
+- [CL1138](../../artifacts/cl1138_exit_frame/README.md) isolates a camera error. Use the paddle to detect the lows and a stationary external image for the ball's velocity. On 125 observed simulated exits this cut mean absolute error from 49 to 7 mm/s and direction errors from 32 to zero. Preserve separate ball and paddle centers, held scale, timestamps and missing detections for a future physical test. Existing Desk 65 extracts only give relative positions. Run `python -m scripts.continual.exit_forecast` for [CL1137](../../artifacts/cl1137_exit_forecast/README.md) read-only replay of the eight activations. All eight showed apparent rightward drift. Current velocity beat carrying residual error on the seven later drops.
+- [CL1135](../../artifacts/cl1135_exit_memory/README.md) learned from exits. Third contacts following active seconds increased from 15 to 19 on CL1128. On four new flexible setups [CL1136](../../artifacts/cl1136_exit_transfer/README.md) had 28 active hits vs 31 without this correction. [CL1139](../../artifacts/cl1139_fixed_exit/README.md) stationary updating reached 29 vs 27 first only. Keep the sensor change experimental and retain original control. [CL1133](../../artifacts/cl1133_joint_box/README.md) redistributing movement near joint limits lost two hits with recall. [CL1134](../../artifacts/cl1134_flight_margin/README.md) estimated timing margins excluded observed simulated successes. Avoid gating on this estimate.
+- Next, account for 11 missed starts on the CL1136 fresh panel. All four first offers activated. The loss on 113628 came after activation. Distinguish missing camera evidence, actual unreleased or unsafe cases, and stale evidence from repeated frames. Use the public history and known held tests. Keep hand and motion protections intact. Then test whether the earlier position of the *ball relative to the paddle* and its velocity in a *stationary image* can jointly predict which way the ball will leave while preserving upward speed. Directly compare continual updates with first-only and zero at matched exposure. Require actual active hits, first-drop benefit and stability. No new table or physical qualification.
+
+## Previous checkpoint · December 26 · CL1132
 
 **Active.** Prioritize practical transfer and continual learning under the [open objective](PLUG_AND_PLAY.md). Work only on table-tennis. Published logs and simulation only. No hardware, live launcher, private data or motor settings.
 

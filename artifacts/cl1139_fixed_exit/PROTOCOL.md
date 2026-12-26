@@ -1,0 +1,3 @@
+# CL1139 · Close the loop with ball velocity in the stationary image
+
+On CL1136 with the same four flexible setups, substitute the CL1138 fixed estimate for the relative exit measurement. Use the same first-only and ongoing feedback rules, base prior and constraints. Compare matched results with zero correction and updating relative feedback. Repeat CL1136 placement, play, retention, motion and held checks. Also require a net gain in pairs and hits over updating relative feedback. Keep visual-only updates and investigate disagreement between improvements in absolute velocity and the actual purpose of keeping the ball on the paddle. Development only.
