@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1374
+## Current checkpoint · December 26 · CL1379
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and public records only. Preserve earlier players, limits, pins, real-bouncing and sealed evaluations. No live launcher, hardware or private files. No new table or physical result.
+
+- **Learning.** [CL1375](../../artifacts/cl1375_speed_loss/README.md) varied slow collision response smoothly with speed. [CL1376](../../artifacts/cl1376_rebound_context/README.md) trained a direct pitch motor modulated by remembered response. Assisted screen 73 hits vs neutral 70. [CL1377](../../artifacts/cl1377_rebound_play/README.md) used only completed camera and encoder histories. On 32 offers with changing materials, carry scored 38 powered hits vs 40 neutral and 35 reflected. First drops identical. Both losses came on restoration. No powered triple.
+- **Practical regression.** [CL1378](../../artifacts/cl1378_constant_check/README.md) got 18 vs 19 powered hits on the earlier short drops and rapid measured reversals rose from .357 to 1.518/s at similar speed. Keep CL1368. [CL1379](../../artifacts/cl1379_response_choice/README.md) selected the best of eleven memory values per offer in hindsight, just 42 vs 40 in replay. A shared motor also gave 42. Stop tuning this memory input.
+- **Next.** Change the movement available to the learner. Test which parts of a short flight need a different action to sustain a pair. Compare earliest preparation, approach and recovery on matched low releases under realistic response delays. Measure available lift and lateral drift as well as full-arm reversals. Check how much of the action choice is predictable from public observations before its deadline, how much carries from an earlier attempt, and whether weak surfaces can support continued play under these motion limits. Expand only with room to improve behavior. Use original cameras and full feedback early.
+
+## Previous checkpoint · December 26 · CL1374
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public records and simulation only. Preserve earlier players, independent safety limits, historical pins, real-bouncing and sealed evaluations. No hardware, live launcher or private files. No new table or physical result.
 

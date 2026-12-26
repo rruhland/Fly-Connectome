@@ -1,0 +1,3 @@
+# CL1379 · Is the memory changing the right movement?
+
+Replay CL1377 neutral with the speed-dependent normal law independently implemented in the fast branch simulator. Reproduce physical contacts and two deterministic edits on every activation. Require the unmodified readout to match pitch commands throughout its learned interval. Compare latest available feedback, reversed, neutral, known slow response, the independently trained shared motor, the CL1368 weak motor and a grid of memory values. Preserve observed optical revision, pan, roll and expiry. Compare with the first policy evaluated on the same branch with its original fallback. Inspect best constant, per-law and individual hindsight potential and swaps. These branch diagnostics cannot count as online wins.
