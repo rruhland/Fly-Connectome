@@ -1,0 +1,1423 @@
+{
+  "groups": [
+    {
+      "uid": 3125,
+      "cases": [
+        {
+          "shift": 0,
+          "stamps": {
+            "recovery": 94,
+            "receipt": 123,
+            "inward": 152,
+            "cue": 172
+          },
+          "seed": 709780479,
+          "opponent": {
+            "leg": 1,
+            "selected_index": 0,
+            "family": "arc",
+            "selected_sector": "switch"
+          },
+          "delivered": true,
+          "legal": true,
+          "hit": true,
+          "bounce": [
+            0.009774055616550292,
+            -0.8090677007456089
+          ],
+          "forecast": [
+            0.02678366977433761,
+            1.2821628055208838,
+            0.5511267870046898,
+            0.08817026130269687,
+            -2.471537422823254,
+            0.4831798863992489
+          ]
+        },
+        {
+          "shift": 6,
+          "stamps": {
+            "recovery": 94,
+            "receipt": 123,
+            "inward": 152,
+            "cue": 172
+          },
+          "seed": 622061641,
+          "opponent": {
+            "leg": 1,
+            "selected_index": 0,
+            "family": "regular",
+            "selected_sector": "switch"
+          },
+          "delivered": true,
+          "legal": true,
+          "hit": true,
+          "bounce": [
+            0.1287866435540618,
+            -0.7094358584389996
+          ],
+          "forecast": [
+            0.18928649852715781,
+            1.2737101676542981,
+            0.5834370243719144,
+            0.2054069596212828,
+            -2.4021557039151866,
+            -0.08789244949499037
+          ]
+        },
+        {
+          "shift": 12,
+          "stamps": {
+            "recovery": 94,
+            "receipt": 123,
+            "inward": 148,
+            "cue": 168
+          },
+          "seed": 943957989,
+          "opponent": {
+            "leg": 1,
+            "selected_index": 0,
+            "family": "arc",
+            "selected_sector": "switch"
+          },
+          "delivered": true,
+          "legal": true,
+          "hit": true,
+          "bounce": [
+            -0.13303364228216574,
+            -0.7041647727308744
+          ],
+          "forecast": [
+            -0.1616219673477499,
+            1.321493859805408,
+            0.627356906862921,
+            -0.06231215529155236,
+            -2.205715763829016,
+            -0.19594045116346437
+          ]
+        },
+        {
+          "shift": 18,
+          "stamps": {
+            "recovery": 94,
+            "receipt": 123,
+            "inward": 156,
+            "cue": 177
+          },
+          "seed": 990379408,
+          "opponent": {
+            "leg": 1,
+            "selected_index": 0,
+            "family": "arc",
+            "selected_sector": "switch"
+          },
+          "delivered": true,
+          "legal": true,
+          "hit": true,
+          "bounce": [
+            -0.07540448770155223,
+            -0.7066268767518677
+          ],
+          "forecast": [
+            -0.06468538806906617,
+            1.248292916804982,
+            0.5401027936514605,
+            0.029881871948062397,
+            -2.5866952908115666,
+            0.11317285231444368
+          ]
+        }
+      ],
+      "pairs": [
+        {
+          "shifts": [
+            0,
+            6
+          ],
+          "earlier": {
+            "recovery": 94,
+            "receipt": 123,
+            "inward": 152,
+            "cue": 172
+          },
+          "rgb": 84,
+          "mask": 94,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 96,
+          "player": 148,
+          "command": 172
+        },
+        {
+          "shifts": [
+            0,
+            12
+          ],
+          "earlier": {
+            "recovery": 94,
+            "receipt": 123,
+            "inward": 148,
+            "cue": 168
+          },
+          "rgb": 84,
+          "mask": 98,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 100,
+          "player": 144,
+          "command": 168
+        },
+        {
+          "shifts": [
+            0,
+            18
+          ],
+          "earlier": {
+            "recovery": 94,
+            "receipt": 123,
+            "inward": 152,
+            "cue": 172
+          },
+          "rgb": 84,
+          "mask": 96,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 98,
+          "player": 148,
+          "command": 172
+        },
+        {
+          "shifts": [
+            6,
+            12
+          ],
+          "earlier": {
+            "recovery": 94,
+            "receipt": 123,
+            "inward": 148,
+            "cue": 168
+          },
+          "rgb": 84,
+          "mask": 96,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 98,
+          "player": 144,
+          "command": 168
+        },
+        {
+          "shifts": [
+            6,
+            18
+          ],
+          "earlier": {
+            "recovery": 94,
+            "receipt": 123,
+            "inward": 152,
+            "cue": 172
+          },
+          "rgb": 84,
+          "mask": 94,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 96,
+          "player": 148,
+          "command": 172
+        },
+        {
+          "shifts": [
+            12,
+            18
+          ],
+          "earlier": {
+            "recovery": 94,
+            "receipt": 123,
+            "inward": 148,
+            "cue": 168
+          },
+          "rgb": 84,
+          "mask": 94,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 96,
+          "player": 144,
+          "command": 168
+        }
+      ],
+      "eligible": false,
+      "bounce_span": [
+        0.2618202858362275,
+        0.10490292801473444
+      ],
+      "forecast_span": [
+        0.3509084658749077,
+        0.07320094300042612,
+        0.08725411321146048,
+        0.2677191149128352,
+        0.38097952698255044,
+        0.6791203375627133
+      ]
+    },
+    {
+      "uid": 10728,
+      "cases": [
+        {
+          "shift": 0,
+          "stamps": {
+            "recovery": 94,
+            "receipt": 127,
+            "inward": 138,
+            "cue": 145
+          },
+          "seed": 269427922,
+          "opponent": {
+            "leg": 1,
+            "selected_index": 0,
+            "family": "regular",
+            "selected_sector": "switch"
+          },
+          "delivered": true,
+          "legal": true,
+          "hit": true,
+          "bounce": [
+            0.11644518038517945,
+            -0.5362029491277915
+          ],
+          "forecast": [
+            0.2566296380283793,
+            0.9774635020530617,
+            0.3432781156835113,
+            0.579655454551841,
+            -4.22931474065402,
+            -0.18357524837583122
+          ]
+        },
+        {
+          "shift": 6,
+          "stamps": {
+            "recovery": 94,
+            "receipt": 127,
+            "inward": 150,
+            "cue": 168
+          },
+          "seed": 747918967,
+          "opponent": {
+            "leg": 1,
+            "selected_index": 0,
+            "family": "regular",
+            "selected_sector": "switch"
+          },
+          "delivered": true,
+          "legal": true,
+          "hit": true,
+          "bounce": [
+            -0.13009314038715428,
+            -0.7707798792994588
+          ],
+          "forecast": [
+            -0.12628950855692436,
+            1.3082672323693643,
+            0.5798970316561974,
+            0.018254544213826353,
+            -2.391462646940588,
+            0.17323566483750258
+          ]
+        },
+        {
+          "shift": 12,
+          "stamps": {
+            "recovery": 94,
+            "receipt": 127,
+            "inward": 148,
+            "cue": 164
+          },
+          "seed": 719626955,
+          "opponent": {
+            "leg": 1,
+            "selected_index": 0,
+            "family": "regular",
+            "selected_sector": "switch"
+          },
+          "delivered": true,
+          "legal": true,
+          "hit": true,
+          "bounce": [
+            0.22222428268439778,
+            -0.9954722394177499
+          ],
+          "forecast": [
+            0.29053784815072625,
+            1.194551680376485,
+            0.5092192382843581,
+            0.3862608926043018,
+            -2.6324167319453373,
+            1.2756634935249207
+          ]
+        },
+        {
+          "shift": 18,
+          "stamps": {
+            "recovery": 94,
+            "receipt": 127,
+            "inward": 154,
+            "cue": 175
+          },
+          "seed": 681832207,
+          "opponent": {
+            "leg": 1,
+            "selected_index": 0,
+            "family": "arc",
+            "selected_sector": "switch"
+          },
+          "delivered": true,
+          "legal": true,
+          "hit": true,
+          "bounce": [
+            -0.15536249111315417,
+            -0.7988231959400982
+          ],
+          "forecast": [
+            -0.15717464369000864,
+            1.3178702349195965,
+            0.558225441991416,
+            0.004737734273801396,
+            -2.487912760781141,
+            0.5884669278888217
+          ]
+        }
+      ],
+      "pairs": [
+        {
+          "shifts": [
+            0,
+            6
+          ],
+          "earlier": {
+            "recovery": 94,
+            "receipt": 127,
+            "inward": 138,
+            "cue": 145
+          },
+          "rgb": 86,
+          "mask": 94,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 96,
+          "player": 136,
+          "command": 145
+        },
+        {
+          "shifts": [
+            0,
+            12
+          ],
+          "earlier": {
+            "recovery": 94,
+            "receipt": 127,
+            "inward": 138,
+            "cue": 145
+          },
+          "rgb": 86,
+          "mask": 94,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 96,
+          "player": 136,
+          "command": 145
+        },
+        {
+          "shifts": [
+            0,
+            18
+          ],
+          "earlier": {
+            "recovery": 94,
+            "receipt": 127,
+            "inward": 138,
+            "cue": 145
+          },
+          "rgb": 86,
+          "mask": 94,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 96,
+          "player": 136,
+          "command": 145
+        },
+        {
+          "shifts": [
+            6,
+            12
+          ],
+          "earlier": {
+            "recovery": 94,
+            "receipt": 127,
+            "inward": 148,
+            "cue": 164
+          },
+          "rgb": 86,
+          "mask": 94,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 96,
+          "player": 144,
+          "command": 164
+        },
+        {
+          "shifts": [
+            6,
+            18
+          ],
+          "earlier": {
+            "recovery": 94,
+            "receipt": 127,
+            "inward": 150,
+            "cue": 168
+          },
+          "rgb": 86,
+          "mask": 100,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 102,
+          "player": 146,
+          "command": 168
+        },
+        {
+          "shifts": [
+            12,
+            18
+          ],
+          "earlier": {
+            "recovery": 94,
+            "receipt": 127,
+            "inward": 148,
+            "cue": 164
+          },
+          "rgb": 86,
+          "mask": 94,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 96,
+          "player": 144,
+          "command": 164
+        }
+      ],
+      "eligible": false,
+      "bounce_span": [
+        0.37758677379755196,
+        0.45926929028995833
+      ],
+      "forecast_span": [
+        0.4477124918407349,
+        0.3404067328665349,
+        0.23661891597268614,
+        0.5749177202780396,
+        1.8378520937134324,
+        1.459238741900752
+      ]
+    },
+    {
+      "uid": 4391,
+      "cases": [
+        {
+          "shift": 0,
+          "stamps": {
+            "recovery": 96,
+            "receipt": 126,
+            "inward": 154,
+            "cue": 176
+          },
+          "seed": 322811029,
+          "opponent": {
+            "leg": 1,
+            "selected_index": 0,
+            "family": "arc",
+            "selected_sector": "switch"
+          },
+          "delivered": true,
+          "legal": true,
+          "hit": true,
+          "bounce": [
+            -0.10551087709652959,
+            -0.5864159000715774
+          ],
+          "forecast": [
+            -0.12286004861611569,
+            1.2926993378724483,
+            0.6178024645612612,
+            -0.04469300340934681,
+            -2.2902769381870782,
+            -0.5675116310798495
+          ]
+        },
+        {
+          "shift": 6,
+          "stamps": {
+            "recovery": 96,
+            "receipt": 126,
+            "inward": 156,
+            "cue": 175
+          },
+          "seed": 123055149,
+          "opponent": {
+            "leg": 1,
+            "selected_index": 0,
+            "family": "arc",
+            "selected_sector": "switch"
+          },
+          "delivered": true,
+          "legal": true,
+          "hit": true,
+          "bounce": [
+            0.24571867132205039,
+            -0.9534966417936711
+          ],
+          "forecast": [
+            0.3044144320226293,
+            1.2109829787121442,
+            0.5161781484745765,
+            0.3002346059306917,
+            -2.66640659488924,
+            1.3215842326928662
+          ]
+        },
+        {
+          "shift": 12,
+          "stamps": {
+            "recovery": 96,
+            "receipt": 126,
+            "inward": 154,
+            "cue": 174
+          },
+          "seed": 416833629,
+          "opponent": {
+            "leg": 1,
+            "selected_index": 0,
+            "family": "arc",
+            "selected_sector": "switch"
+          },
+          "delivered": true,
+          "legal": true,
+          "hit": true,
+          "bounce": [
+            -0.12182743194903153,
+            -0.6711042100474784
+          ],
+          "forecast": [
+            -0.1377525970363684,
+            1.2727616088867666,
+            0.5351806536035393,
+            -0.057623518577869536,
+            -2.5782425283204953,
+            0.08118212646807405
+          ]
+        },
+        {
+          "shift": 18,
+          "stamps": {
+            "recovery": 96,
+            "receipt": 126,
+            "inward": 150,
+            "cue": 167
+          },
+          "seed": 981714828,
+          "opponent": {
+            "leg": 1,
+            "selected_index": 0,
+            "family": "regular",
+            "selected_sector": "switch"
+          },
+          "delivered": true,
+          "legal": false,
+          "hit": true,
+          "bounce": [
+            -0.24196522417511226,
+            -0.7200156400216997
+          ],
+          "forecast": [
+            -0.3004254790929967,
+            1.2473630243844291,
+            0.5295463891946661,
+            -0.2062047604946471,
+            -2.671952582403228,
+            0.32530789456490894
+          ]
+        }
+      ],
+      "pairs": [
+        {
+          "shifts": [
+            0,
+            6
+          ],
+          "earlier": {
+            "recovery": 96,
+            "receipt": 126,
+            "inward": 154,
+            "cue": 175
+          },
+          "rgb": 86,
+          "mask": 98,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 100,
+          "player": 150,
+          "command": 175
+        },
+        {
+          "shifts": [
+            0,
+            12
+          ],
+          "earlier": {
+            "recovery": 96,
+            "receipt": 126,
+            "inward": 154,
+            "cue": 174
+          },
+          "rgb": 86,
+          "mask": 94,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 96,
+          "player": 154,
+          "command": 174
+        },
+        {
+          "shifts": [
+            0,
+            18
+          ],
+          "earlier": {
+            "recovery": 96,
+            "receipt": 126,
+            "inward": 150,
+            "cue": 167
+          },
+          "rgb": 86,
+          "mask": 92,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": false,
+          "delayed": 94,
+          "player": 146,
+          "command": 167
+        },
+        {
+          "shifts": [
+            6,
+            12
+          ],
+          "earlier": {
+            "recovery": 96,
+            "receipt": 126,
+            "inward": 154,
+            "cue": 174
+          },
+          "rgb": 86,
+          "mask": 96,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 98,
+          "player": 150,
+          "command": 174
+        },
+        {
+          "shifts": [
+            6,
+            18
+          ],
+          "earlier": {
+            "recovery": 96,
+            "receipt": 126,
+            "inward": 150,
+            "cue": 167
+          },
+          "rgb": 86,
+          "mask": 94,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 96,
+          "player": 146,
+          "command": 167
+        },
+        {
+          "shifts": [
+            12,
+            18
+          ],
+          "earlier": {
+            "recovery": 96,
+            "receipt": 126,
+            "inward": 150,
+            "cue": 167
+          },
+          "rgb": 86,
+          "mask": 94,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 96,
+          "player": 146,
+          "command": 167
+        }
+      ],
+      "eligible": false,
+      "bounce_span": [
+        0.4876838954971626,
+        0.3670807417220937
+      ],
+      "forecast_span": [
+        0.604839911115626,
+        0.08171635916030406,
+        0.10162431608668465,
+        0.5064393664253388,
+        0.38167564421614975,
+        1.8890958637727158
+      ]
+    },
+    {
+      "uid": 8887,
+      "cases": [
+        {
+          "shift": 0,
+          "stamps": {
+            "recovery": 94,
+            "receipt": 124,
+            "inward": 154,
+            "cue": 171
+          },
+          "seed": 699423287,
+          "opponent": {
+            "leg": 1,
+            "selected_index": 0,
+            "family": "regular",
+            "selected_sector": "switch"
+          },
+          "delivered": true,
+          "legal": true,
+          "hit": true,
+          "bounce": [
+            0.18625507349669043,
+            -0.6592106820621737
+          ],
+          "forecast": [
+            0.19278914676322037,
+            1.2392506340358236,
+            0.6552366859696693,
+            0.01335330630599292,
+            -2.143714444880533,
+            -0.6861851425867372
+          ]
+        },
+        {
+          "shift": 6,
+          "stamps": {
+            "recovery": 94,
+            "receipt": 124,
+            "inward": 148,
+            "cue": 159
+          },
+          "seed": 698985036,
+          "opponent": {
+            "leg": 1,
+            "selected_index": 0,
+            "family": "regular",
+            "selected_sector": "switch"
+          },
+          "delivered": true,
+          "legal": true,
+          "hit": true,
+          "bounce": [
+            0.28124617976634475,
+            -1.0968090240838768
+          ],
+          "forecast": [
+            0.3019865674209825,
+            1.148528759460353,
+            0.5514296924723666,
+            0.15200096179470796,
+            -2.4449804519450664,
+            1.5298166576654662
+          ]
+        },
+        {
+          "shift": 12,
+          "stamps": {
+            "recovery": 94,
+            "receipt": 124,
+            "inward": 150,
+            "cue": 160
+          },
+          "seed": 705296283,
+          "opponent": {
+            "leg": 1,
+            "selected_index": 0,
+            "family": "regular",
+            "selected_sector": "switch"
+          },
+          "delivered": true,
+          "legal": true,
+          "hit": true,
+          "bounce": [
+            0.31035713116672514,
+            -1.1115798585668055
+          ],
+          "forecast": [
+            0.3375610578651497,
+            1.0536839486369354,
+            0.4773557694960897,
+            0.1974108911367092,
+            -2.862903966769992,
+            1.6671178143182397
+          ]
+        },
+        {
+          "shift": 18,
+          "stamps": {
+            "recovery": 94,
+            "receipt": 124,
+            "inward": 154,
+            "cue": 171
+          },
+          "seed": 664517232,
+          "opponent": {
+            "leg": 1,
+            "selected_index": 0,
+            "family": "regular",
+            "selected_sector": "switch"
+          },
+          "delivered": true,
+          "legal": true,
+          "hit": true,
+          "bounce": [
+            0.0204367603351251,
+            -0.7763216559268467
+          ],
+          "forecast": [
+            -0.033362027323319894,
+            1.3019587658679779,
+            0.6275642555913592,
+            -0.15645369367481,
+            -2.178584786011948,
+            0.044136039083755685
+          ]
+        }
+      ],
+      "pairs": [
+        {
+          "shifts": [
+            0,
+            6
+          ],
+          "earlier": {
+            "recovery": 94,
+            "receipt": 124,
+            "inward": 148,
+            "cue": 159
+          },
+          "rgb": 86,
+          "mask": 98,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 100,
+          "player": 144,
+          "command": 159
+        },
+        {
+          "shifts": [
+            0,
+            12
+          ],
+          "earlier": {
+            "recovery": 94,
+            "receipt": 124,
+            "inward": 150,
+            "cue": 160
+          },
+          "rgb": 86,
+          "mask": 98,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 100,
+          "player": 146,
+          "command": 160
+        },
+        {
+          "shifts": [
+            0,
+            18
+          ],
+          "earlier": {
+            "recovery": 94,
+            "receipt": 124,
+            "inward": 154,
+            "cue": 171
+          },
+          "rgb": 86,
+          "mask": 98,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 100,
+          "player": 154,
+          "command": 171
+        },
+        {
+          "shifts": [
+            6,
+            12
+          ],
+          "earlier": {
+            "recovery": 94,
+            "receipt": 124,
+            "inward": 148,
+            "cue": 159
+          },
+          "rgb": 86,
+          "mask": 112,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 114,
+          "player": 144,
+          "command": 159
+        },
+        {
+          "shifts": [
+            6,
+            18
+          ],
+          "earlier": {
+            "recovery": 94,
+            "receipt": 124,
+            "inward": 148,
+            "cue": 159
+          },
+          "rgb": 86,
+          "mask": 98,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 100,
+          "player": 144,
+          "command": 159
+        },
+        {
+          "shifts": [
+            12,
+            18
+          ],
+          "earlier": {
+            "recovery": 94,
+            "receipt": 124,
+            "inward": 150,
+            "cue": 160
+          },
+          "rgb": 86,
+          "mask": 98,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 100,
+          "player": 146,
+          "command": 160
+        }
+      ],
+      "eligible": false,
+      "bounce_span": [
+        0.28992037083160005,
+        0.4523691765046318
+      ],
+      "forecast_span": [
+        0.3709230851884696,
+        0.2482748172310425,
+        0.17788091647357962,
+        0.35386458481151917,
+        0.7191895218894588,
+        2.353302956904977
+      ]
+    },
+    {
+      "uid": 8241,
+      "cases": [
+        {
+          "shift": 0,
+          "stamps": {
+            "recovery": 96,
+            "receipt": 129,
+            "inward": 160,
+            "cue": 178
+          },
+          "seed": 322504321,
+          "opponent": {
+            "leg": 1,
+            "selected_index": 0,
+            "family": "arc",
+            "selected_sector": "switch"
+          },
+          "delivered": true,
+          "legal": true,
+          "hit": true,
+          "bounce": [
+            -0.11203849498280642,
+            -0.8173561671091103
+          ],
+          "forecast": [
+            -0.1568080610932703,
+            1.3041801020598531,
+            0.6048273285952225,
+            -0.14423645611890953,
+            -2.284796767529649,
+            0.3321013586679713
+          ]
+        },
+        {
+          "shift": 6,
+          "stamps": {
+            "recovery": 96,
+            "receipt": 129,
+            "inward": 160,
+            "cue": 179
+          },
+          "seed": 978798861,
+          "opponent": {
+            "leg": 1,
+            "selected_index": 0,
+            "family": "regular",
+            "selected_sector": "switch"
+          },
+          "delivered": true,
+          "legal": false,
+          "hit": true,
+          "bounce": [
+            0.19079251008871967,
+            -0.6534504226400745
+          ],
+          "forecast": [
+            0.2597885626593756,
+            1.2665743748488387,
+            0.6375007897152534,
+            0.16995236748578596,
+            -2.1994636608727216,
+            -0.5244703252147471
+          ]
+        },
+        {
+          "shift": 12,
+          "stamps": {
+            "recovery": 96,
+            "receipt": 129,
+            "inward": 154,
+            "cue": 168
+          },
+          "seed": 274355602,
+          "opponent": {
+            "leg": 1,
+            "selected_index": 0,
+            "family": "regular",
+            "selected_sector": "switch"
+          },
+          "delivered": true,
+          "legal": true,
+          "hit": true,
+          "bounce": [
+            0.2506400489854278,
+            -1.0962967119001172
+          ],
+          "forecast": [
+            0.2816323156202109,
+            1.1781331723789328,
+            0.5436313671248838,
+            0.2344161899182023,
+            -2.4604026962584267,
+            1.4919701890229846
+          ]
+        },
+        {
+          "shift": 18,
+          "stamps": {
+            "recovery": 96,
+            "receipt": 129,
+            "inward": 154,
+            "cue": 170
+          },
+          "seed": 125506483,
+          "opponent": {
+            "leg": 1,
+            "selected_index": 0,
+            "family": "arc",
+            "selected_sector": "switch"
+          },
+          "delivered": true,
+          "legal": true,
+          "hit": true,
+          "bounce": [
+            -0.01380525032120963,
+            -0.8271614544206196
+          ],
+          "forecast": [
+            -0.024725455035941812,
+            1.3125938645807913,
+            0.6286910315078331,
+            -0.03309772791946448,
+            -2.1950999751201064,
+            0.2969098808295991
+          ]
+        }
+      ],
+      "pairs": [
+        {
+          "shifts": [
+            0,
+            6
+          ],
+          "earlier": {
+            "recovery": 96,
+            "receipt": 129,
+            "inward": 160,
+            "cue": 178
+          },
+          "rgb": 88,
+          "mask": 98,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 100,
+          "player": 156,
+          "command": 178
+        },
+        {
+          "shifts": [
+            0,
+            12
+          ],
+          "earlier": {
+            "recovery": 96,
+            "receipt": 129,
+            "inward": 154,
+            "cue": 168
+          },
+          "rgb": 88,
+          "mask": 98,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 100,
+          "player": 150,
+          "command": 168
+        },
+        {
+          "shifts": [
+            0,
+            18
+          ],
+          "earlier": {
+            "recovery": 96,
+            "receipt": 129,
+            "inward": 154,
+            "cue": 170
+          },
+          "rgb": 88,
+          "mask": 100,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 102,
+          "player": 150,
+          "command": 170
+        },
+        {
+          "shifts": [
+            6,
+            12
+          ],
+          "earlier": {
+            "recovery": 96,
+            "receipt": 129,
+            "inward": 154,
+            "cue": 168
+          },
+          "rgb": 88,
+          "mask": 98,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 100,
+          "player": 150,
+          "command": 168
+        },
+        {
+          "shifts": [
+            6,
+            18
+          ],
+          "earlier": {
+            "recovery": 96,
+            "receipt": 129,
+            "inward": 154,
+            "cue": 170
+          },
+          "rgb": 88,
+          "mask": 98,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 100,
+          "player": 150,
+          "command": 170
+        },
+        {
+          "shifts": [
+            12,
+            18
+          ],
+          "earlier": {
+            "recovery": 96,
+            "receipt": 129,
+            "inward": 154,
+            "cue": 168
+          },
+          "rgb": 88,
+          "mask": 98,
+          "first_channels": [
+            "ball"
+          ],
+          "both_cropped": true,
+          "delayed": 100,
+          "player": 154,
+          "command": 168
+        }
+      ],
+      "eligible": false,
+      "bounce_span": [
+        0.36267854396823423,
+        0.44284628926004277
+      ],
+      "forecast_span": [
+        0.43844037671348124,
+        0.13446069220185852,
+        0.09386942259036957,
+        0.3786526460371118,
+        0.2653027211383203,
+        2.0164405142377317
+      ]
+    }
+  ],
+  "timing": {
+    "recovery": {
+      "n": 30,
+      "rgb": 30,
+      "mask": 13,
+      "delayed": 4,
+      "player": 0,
+      "command": 0
+    },
+    "receipt": {
+      "n": 30,
+      "rgb": 30,
+      "mask": 30,
+      "delayed": 30,
+      "player": 0,
+      "command": 0
+    },
+    "inward": {
+      "n": 30,
+      "rgb": 30,
+      "mask": 30,
+      "delayed": 30,
+      "player": 30,
+      "command": 0
+    },
+    "cue": {
+      "n": 30,
+      "rgb": 30,
+      "mask": 30,
+      "delayed": 30,
+      "player": 30,
+      "command": 30
+    }
+  },
+  "counts": {
+    "openings": 5,
+    "branches": 20,
+    "pairs": 30,
+    "delivered": 20,
+    "no_contact": 0,
+    "legal": 18,
+    "original_legal": 5,
+    "fallback": 0,
+    "mixed": 2
+  },
+  "leads": {
+    "receipt_to_first_input": [
+      9,
+      21.0,
+      30
+    ],
+    "delayed_mask_to_input": [
+      30,
+      49.0,
+      58
+    ],
+    "input_to_command": [
+      9,
+      20.0,
+      25
+    ]
+  },
+  "eligible": 0,
+  "pins": {
+    "scripts/continual/recovery_forks_score.py": "880d8ea645d7f715e9a357ed51ac4fd1a019e6e435d8b7754c80fe1e9e63c147",
+    "artifacts/cl1617_recovery_forks/trials.json.gz": "c2ebe9a829c71266e766af9a2e9c4e2c9ab5a6fdc5b0e6a2d57757a92c7d878e"
+  },
+  "native_cpu": 198.095370597,
+  "score_cpu": 0.357946117
+}

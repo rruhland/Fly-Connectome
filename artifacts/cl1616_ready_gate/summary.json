@@ -1,0 +1,440 @@
+{
+  "pins": {
+    "artifacts/cl1616_ready_gate/results.json": "12b376f63ee043ccc7fa70ebee8127087a9c62abbe43402a7331a60a0515553f",
+    "scripts/continual/ready_gate_score.py": "c2c77370d315ffcb8e48423ee28e729b118964effeac4809ecea433be9fdf9d5"
+  },
+  "summary": {
+    "locked": {
+      "commands": 900,
+      "primary": {
+        "first": {
+          "n": 4,
+          "acquired": 4,
+          "locked": 2,
+          "changed": {
+            "scene": 2
+          },
+          "outcomes": {
+            "absent": 2,
+            "earlier": 1,
+            "same": 1
+          },
+          "lead_ms": [
+            33,
+            0
+          ],
+          "cue": {
+            "paired": 1,
+            "table": 1
+          },
+          "grip_checks": 2,
+          "vetoes": {},
+          "baseline_hits": 3,
+          "corroborated_hits": 2
+        },
+        "second": {
+          "n": 4,
+          "acquired": 4,
+          "locked": 2,
+          "changed": {
+            "scene": 2
+          },
+          "outcomes": {
+            "absent": 2,
+            "earlier": 2
+          },
+          "lead_ms": [
+            67,
+            33
+          ],
+          "cue": {
+            "paired": 2
+          },
+          "grip_checks": 2,
+          "vetoes": {},
+          "baseline_hits": 3,
+          "corroborated_hits": 2
+        },
+        "held": {
+          "n": 4,
+          "acquired": 4,
+          "locked": 4,
+          "changed": {
+            "scene": 3
+          },
+          "outcomes": {
+            "neither": 3,
+            "unmatched": 1
+          },
+          "lead_ms": [],
+          "cue": {
+            "table": 1
+          },
+          "grip_checks": 1,
+          "vetoes": {},
+          "baseline_hits": 0,
+          "corroborated_hits": 0
+        }
+      },
+      "fixed": {
+        "first": {
+          "n": 4,
+          "acquired": 4,
+          "locked": 4,
+          "changed": {},
+          "outcomes": {
+            "earlier": 3,
+            "same": 1
+          },
+          "lead_ms": [
+            33,
+            33,
+            33,
+            0
+          ],
+          "cue": {
+            "table": 3,
+            "paired": 1
+          },
+          "grip_checks": 4,
+          "vetoes": {},
+          "baseline_hits": 3,
+          "corroborated_hits": 3
+        },
+        "second": {
+          "n": 4,
+          "acquired": 4,
+          "locked": 4,
+          "changed": {},
+          "outcomes": {
+            "earlier": 4
+          },
+          "lead_ms": [
+            33,
+            67,
+            33,
+            33
+          ],
+          "cue": {
+            "paired": 3,
+            "table": 1
+          },
+          "grip_checks": 4,
+          "vetoes": {},
+          "baseline_hits": 3,
+          "corroborated_hits": 3
+        },
+        "held": {
+          "n": 4,
+          "acquired": 4,
+          "locked": 4,
+          "changed": {},
+          "outcomes": {
+            "unmatched": 4
+          },
+          "lead_ms": [],
+          "cue": {
+            "table": 3,
+            "paired": 1
+          },
+          "grip_checks": 4,
+          "vetoes": {},
+          "baseline_hits": 0,
+          "corroborated_hits": 0
+        }
+      }
+    },
+    "uniform": {
+      "commands": 900,
+      "primary": {
+        "first": {
+          "n": 4,
+          "acquired": 4,
+          "locked": 2,
+          "changed": {
+            "scene": 2
+          },
+          "outcomes": {
+            "absent": 2,
+            "earlier": 1,
+            "same": 1
+          },
+          "lead_ms": [
+            33,
+            0
+          ],
+          "cue": {
+            "table": 2
+          },
+          "grip_checks": 2,
+          "vetoes": {},
+          "baseline_hits": 3,
+          "corroborated_hits": 2
+        },
+        "second": {
+          "n": 4,
+          "acquired": 4,
+          "locked": 3,
+          "changed": {
+            "scene": 1
+          },
+          "outcomes": {
+            "absent": 2,
+            "earlier": 2
+          },
+          "lead_ms": [
+            33,
+            33
+          ],
+          "cue": {
+            "paired": 2
+          },
+          "grip_checks": 2,
+          "vetoes": {},
+          "baseline_hits": 3,
+          "corroborated_hits": 2
+        },
+        "held": {
+          "n": 4,
+          "acquired": 4,
+          "locked": 2,
+          "changed": {
+            "scene": 3
+          },
+          "outcomes": {
+            "neither": 3,
+            "unmatched": 1
+          },
+          "lead_ms": [],
+          "cue": {
+            "table": 1
+          },
+          "grip_checks": 1,
+          "vetoes": {},
+          "baseline_hits": 0,
+          "corroborated_hits": 0
+        }
+      },
+      "fixed": {
+        "first": {
+          "n": 4,
+          "acquired": 4,
+          "locked": 4,
+          "changed": {},
+          "outcomes": {
+            "earlier": 3,
+            "same": 1
+          },
+          "lead_ms": [
+            33,
+            33,
+            33,
+            0
+          ],
+          "cue": {
+            "table": 4
+          },
+          "grip_checks": 4,
+          "vetoes": {},
+          "baseline_hits": 3,
+          "corroborated_hits": 3
+        },
+        "second": {
+          "n": 4,
+          "acquired": 4,
+          "locked": 4,
+          "changed": {},
+          "outcomes": {
+            "earlier": 3,
+            "same": 1
+          },
+          "lead_ms": [
+            33,
+            33,
+            0,
+            33
+          ],
+          "cue": {
+            "paired": 3,
+            "table": 1
+          },
+          "grip_checks": 4,
+          "vetoes": {},
+          "baseline_hits": 3,
+          "corroborated_hits": 3
+        },
+        "held": {
+          "n": 4,
+          "acquired": 4,
+          "locked": 4,
+          "changed": {},
+          "outcomes": {
+            "unmatched": 4
+          },
+          "lead_ms": [],
+          "cue": {
+            "table": 3,
+            "paired": 1
+          },
+          "grip_checks": 4,
+          "vetoes": {},
+          "baseline_hits": 0,
+          "corroborated_hits": 0
+        }
+      }
+    },
+    "both": {
+      "commands": 1800,
+      "primary": {
+        "first": {
+          "n": 8,
+          "acquired": 8,
+          "locked": 4,
+          "changed": {
+            "scene": 4
+          },
+          "outcomes": {
+            "absent": 4,
+            "earlier": 2,
+            "same": 2
+          },
+          "lead_ms": [
+            33,
+            0,
+            33,
+            0
+          ],
+          "cue": {
+            "paired": 1,
+            "table": 3
+          },
+          "grip_checks": 4,
+          "vetoes": {},
+          "baseline_hits": 6,
+          "corroborated_hits": 4
+        },
+        "second": {
+          "n": 8,
+          "acquired": 8,
+          "locked": 5,
+          "changed": {
+            "scene": 3
+          },
+          "outcomes": {
+            "absent": 4,
+            "earlier": 4
+          },
+          "lead_ms": [
+            67,
+            33,
+            33,
+            33
+          ],
+          "cue": {
+            "paired": 4
+          },
+          "grip_checks": 4,
+          "vetoes": {},
+          "baseline_hits": 6,
+          "corroborated_hits": 4
+        },
+        "held": {
+          "n": 8,
+          "acquired": 8,
+          "locked": 6,
+          "changed": {
+            "scene": 6
+          },
+          "outcomes": {
+            "neither": 6,
+            "unmatched": 2
+          },
+          "lead_ms": [],
+          "cue": {
+            "table": 2
+          },
+          "grip_checks": 2,
+          "vetoes": {},
+          "baseline_hits": 0,
+          "corroborated_hits": 0
+        }
+      },
+      "fixed": {
+        "first": {
+          "n": 8,
+          "acquired": 8,
+          "locked": 8,
+          "changed": {},
+          "outcomes": {
+            "earlier": 6,
+            "same": 2
+          },
+          "lead_ms": [
+            33,
+            33,
+            33,
+            0,
+            33,
+            33,
+            33,
+            0
+          ],
+          "cue": {
+            "table": 7,
+            "paired": 1
+          },
+          "grip_checks": 8,
+          "vetoes": {},
+          "baseline_hits": 6,
+          "corroborated_hits": 6
+        },
+        "second": {
+          "n": 8,
+          "acquired": 8,
+          "locked": 8,
+          "changed": {},
+          "outcomes": {
+            "earlier": 7,
+            "same": 1
+          },
+          "lead_ms": [
+            33,
+            67,
+            33,
+            33,
+            33,
+            33,
+            0,
+            33
+          ],
+          "cue": {
+            "paired": 6,
+            "table": 2
+          },
+          "grip_checks": 8,
+          "vetoes": {},
+          "baseline_hits": 6,
+          "corroborated_hits": 6
+        },
+        "held": {
+          "n": 8,
+          "acquired": 8,
+          "locked": 8,
+          "changed": {},
+          "outcomes": {
+            "unmatched": 8
+          },
+          "lead_ms": [],
+          "cue": {
+            "table": 6,
+            "paired": 2
+          },
+          "grip_checks": 8,
+          "vetoes": {},
+          "baseline_hits": 0,
+          "corroborated_hits": 0
+        }
+      }
+    }
+  }
+}
