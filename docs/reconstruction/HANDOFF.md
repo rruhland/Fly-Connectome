@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1243
+## Current checkpoint · December 26 · CL1248
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public simulation and saved records only. No hardware, private data, live launcher, motor-setting changes or sealed evaluation. Preserve the standard players and independent safety checks.
+
+- **Practical setup.** [CL1244](../../artifacts/cl1244_body_cross/README.md) rotated pitch response curves cost five powered hits with native dynamics and gained nine with exchanged dynamics on the same rooms. [CL1245](../../artifacts/cl1245_setup_match/README.md) identifies the order from existing calibration. Two distinct setup traces per order. [CL1246](../../artifacts/cl1246_response_match/README.md) implements online association in play. 50 vs 45 powered hits and 15 vs 13 pairs with updates vs freezing after setup. Fewer rapid turns. Lost two pairs vs table prior. Median one. No promotion.
+- **Continual adaptation.** [CL1247](../../artifacts/cl1247_first_motion/README.md) five intervals identified five of eight expected real assignments despite perfect simulation. [CL1248](../../artifacts/cl1248_body_recall/README.md) separate fits lowered joint error .1243° to .0927° vs one carried fit on simulated body changes. Reconsidering which applies each drop helped on switches. Little benefit on unchanged Desk 65 recordings. These are fixed-command forecasts.
+- **Next.** Test learning under an actual mid-session dynamics change with online actions, earlier response recovery and no setup reset or abrupt pose discontinuity. Compare one carried response vs separately retained fits, fresh association vs remembered probability and freezing. Use only motions already available, including ordinary preparation. Require retained powered pairs and low jerk. Challenge the two repeated calibration traces with unfamiliar actuator response, delays and real mishaps. Keep direct behavior, smoothness, camera validity and retention distinct from identification.
+
+## Previous checkpoint · December 26 · CL1243
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public records and simulation only. No hardware, motor settings, private data, live launcher or sealed evaluation. Preserve original players and independent safety checks.
 
