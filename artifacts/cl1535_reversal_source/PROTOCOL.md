@@ -1,0 +1,3 @@
+# CL1535 · Where did the extra reversals come from?
+
+CL1530 instant vs base gained eight fewer fast measured reversals under uniform exposure and three more under locked exposure. At unchanged commands for all earlier movement and releases, replay through the simulated actuator including the measured reversal disturbance, removing that component and inverting its sign. Check exact measured positions on the original polarity. Count consecutive measured turns within three reads over the original common window using the same >3°/s criterion. Include braking only on the same windows. Report joints, releases and sensitivity to adding four more reads to both windows. This does not repeat active play or identify a mechanical cause on a real arm.
