@@ -1,0 +1,5 @@
+# CL1218 · One offline setup review with separate camera and arm memory
+
+Use one local folder with the existing optional still, two held views, optical.csv or readings.csv. Validate paired activation times when both recordings are present. At activation compare response-only CL1215 against its frozen version, and at first rise use the adjusted CL1212 interval from CL1213. Count withheld timings. Reuse CL1203 for the arm. Keep the camera calibration and motor memory separate so a changed view can start fresh while retaining the earlier motor experience. Store only optical summary statistics and fingerprints alongside the existing local motor profile. No device connection.
+
+Verify uninterrupted vs saved and resumed predictions on Desk 65 with motor history 41–50, paired 51–54, then paired 55–58. Compare against the independently archived scores and test camera reset, duplicated inputs and missing data. This packages the diagnostic comparisons on development histories and carries no play or safety claim.

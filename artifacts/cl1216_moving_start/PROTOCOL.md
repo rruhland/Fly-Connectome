@@ -1,0 +1,5 @@
+# CL1216 · Account for early lift in the next deadline
+
+CL1214 lift scored 13 powered first contacts but only 15 powered seconds, with timing still based on a stationary first rebound. Add twice estimated upward surface velocity times one plus the current optical response ratio divided by the table estimate of gravity to the existing time. Use requested first effort until a centered velocity difference is available at the most recent predicted first crossing. Then use the encoders and the existing ready-pose lever. Compare using the request throughout, the uncorrected CL1214 lift, CL1199 guided, and the revision with joint learning frozen after setup. Change only the provisional time before an optical confirmation. Preserve the original write and observation window, including expiry and release restrictions.
+
+Apply the CL1214 screens and first-divergence audit. Check how much prediction changes on the same history, report first, second, both and longer runs, all misses and motion. A gain from extra first hits alone cannot qualify. Report opportunity conditional on reaching a second contact. No hardware.

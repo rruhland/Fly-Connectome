@@ -24,11 +24,27 @@ For your own saved data, put any combination of these inputs in one local folder
 |---|---|
 | `empty.png` | A rough direction and distance for repositioning the external camera from one 640 × 480 picture of the stationary paddle without a ball. Assumes a dark face with red rim, 152 mm across, and 540 px focal length. Distance is along the viewing axis. |
 | `side/` and `wrist/` | Visibility checks on consecutive pictures of the same stationary hold. Keep both sets in camera orientation. See [image requirements](#check-the-two-views). |
+| `optical.csv` | Timing predictions from the falling ball and the first visible rise. Use a single camera setup per file. |
 | `readings.csv` | A replay of Desk 65 joint measurements, with the next movement predicted before each update. See [recording format](#carry-motion-experience-across-saved-recordings). |
 
 ```sh
-python -m scripts.continual.setup_review path/to/export
+python -m scripts.continual.offline_ready path/to/export
 ```
+
+If both logs are present the tool checks their activation order and read times. Use the [camera format](#check-what-the-camera-learned-from-earlier-drops) and [motor format](#carry-motion-experience-across-saved-recordings) below. The timing columns show the predicted time from activation to the second visible low. **Frozen** uses the starting assumptions. **Adapted** uses earlier drops and the current descent. **At rise** revises the estimate after the first upward mark. Compare all three to **Observed**. An optical low is only an image measurement.
+
+To carry experience between recordings, use chronological exports from the same arm and read cadence. At least one CSV is required to save. Use a new output name each time.
+
+```sh
+python -m scripts.continual.offline_ready path/to/export --save session-1.json
+python -m scripts.continual.offline_ready path/to/later --resume session-1.json --save session-2.json
+```
+
+Add `--new-view` on a later run if the camera setup or ball changed. This clears the camera lessons while keeping arm experience. For a different arm or command cadence start a new profile. Keep profiles local. They include recent joint examples, fingerprints and optical statistics. The [resume test](../../artifacts/cl1218_offline_ready/README.md) matched uninterrupted replay exactly. On the archived recordings the first estimate still missed by about 100 ms. No live controller reads these profiles.
+
+## Earlier motion-only profiles
+
+The older `setup_review` command below still handles pictures and joint logs with its own motion profile format. Keep using the same command for each saved profile.
 
 Add `--json` for details. Camera suggestions are for human review. Lens, paddle size, occlusion and tilt affect the estimates. Inspect the hand and paddle at both low and high positions. The tool cannot determine synchronization or calibrate the physical setup. [Wider framing helped visibility](../../artifacts/cl1200_frame_fit/README.md) but [did not improve simulated play over angle advice alone](../../artifacts/cl1201_distance_play/README.md).
 

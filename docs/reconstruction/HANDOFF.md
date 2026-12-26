@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1213
+## Current checkpoint · December 26 · CL1218
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public archives and simulation only. Preserve the player, identity veto, clearance, stop protections and final reserve. No live launcher, hardware, private data or motor changes.
+
+- **One offline setup command.** [CL1218](../../artifacts/cl1218_offline_ready/README.md) reviews saved camera views, optical and joint logs in one folder. Separate camera and arm histories, exact save and resume, optional manual camera reset. See [usage](BOUNCE_CHECKS.md). [CL1215](../../artifacts/cl1215_descent_clock/README.md) on Desk 65 predicted second visible low at activation with 35.9 ms error vs 44.5 frozen on seven later recordings. Waiting for rise gave 33.7. Opening miss 100 ms. Updating camera scale and response together hurt. Stronger learning gains on stable simulated setups than on unannounced switches.
+- **Early movement.** [CL1214](../../artifacts/cl1214_first_balance/README.md) conditioned current movement on both opening velocity and the next contact. Thirteen powered first contacts on 32 releases but 15 seconds vs 21 guided, five both. [CL1216](../../artifacts/cl1216_moving_start/README.md) accounting for motion reduced arrival error 44 to 35 ms while losing further seconds. Best run six with requested correction, median one. Never equate opening gains to continuation.
+- **Continual learning.** [CL1217](../../artifacts/cl1217_learned_opening/README.md) modulated opening movement from previous optical response. Joint updates vs matched freeze gained seven hits to 37, seven pairs vs four, no prior seconds or pairs lost and same rapid turns. Across 32 drops vs CL1199 guided, 18 vs 21 powered seconds and one vs three triples. Turning rate 1.95 vs 2.49/s. Opposite response tied in total. Reject replacing the player. Development histories, no new table or physical test.
+- **Next.** Challenge the joint update effect on unfamiliar installations with stable and switching physical response histories. Do not tune opening effort further on CL1199. Check the observation or movement that could predict an impending change vs what is fundamentally unobservable until after the first bounce. Prioritize sustained second-to-fourth lift and rapid adaptation on hardware-like short flights. Compare first offers, equivalent motion and retained hits. Revisit table play before claiming generality. Keep proof of actual action improvement separate from the diagnostics.
+
+## Previous checkpoint · December 26 · CL1213
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public recordings and simulation only. Preserve the existing player, release identity, clearance, stop protections and reserve. No hardware access, private data, live launcher or motor changes. The [setup guide](BOUNCE_CHECKS.md) now includes a timing review from a saved optical.csv.
 
