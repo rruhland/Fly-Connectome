@@ -1,0 +1,3 @@
+# Missing descent at activation
+
+The first version of the Desk 65 mask test indexed from the beginning of the recording, which can include negative read times. That exposed ten incorrectly accepted lows of fifteen skipped. Retain that failed comparison. The intended index from activation produced no missed warnings. Also evaluate masks starting at activation indices 0 and 1 in both domains. Compare requiring the falling pair to begin at the activation read against allowing it to begin later. Do not change the zero extrapolation or upper time allowance. Check for any additional lost first lows and lost timing lessons. Losing coverage is acceptable for offline review if reported explicitly. This is an exploratory stress test.

@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1208
+## Current checkpoint · December 26 · CL1213
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public recordings and simulation only. Preserve the existing player, release identity, clearance, stop protections and reserve. No hardware access, private data, live launcher or motor changes. The [setup guide](BOUNCE_CHECKS.md) now includes a timing review from a saved optical.csv.
+
+- **Practical learning.** [CL1212](../../artifacts/cl1212_image_interval/README.md) learned time between visible lows on simulated bounce trajectories. First Desk 65 prediction 291 ms vs 192 observed. On the seven later attempts adjusting a single average error gave mean absolute error 33.7 ms vs frozen 61.6, full update 43.0 and cold 48.9. Activation 55 still missed by 109 ms. Carrying that correction hurt some simulation panels. [CL1213](../../artifacts/cl1213_camera_phase/README.md) caught three cases where the camera skipped the first impact. The local review withholds suspect lessons. In masks overlapping activation it excluded six usable intervals out of fourteen aligned ones on the real recordings. No physical labels for Desk 65.
+- **Sustained bouncing.** [CL1209](../../artifacts/cl1209_lift_lead/README.md) raised median paddle speed at 17 comparable thirds from 25 to 59 or 91 mm/s by advancing speed or both velocity and pitch. Hits fell from 35 to 33 or 31. [CL1210](../../artifacts/cl1210_early_energy/README.md) improved simulated median arrival error at the last partial rise from 38 to 17 ms with an extra 33 ms lead on CL1199. Gains on two other panels were only around 1 ms. [CL1211](../../artifacts/cl1211_rising_play/README.md) acted from the first rise. Timing alone gained four hits on one offer and lost two elsewhere including a pair. Rapid turns fell from 2.39 to 2.03/s. No gain in first successes or weak returns. Median one, best five. Updating speed too gained four over joint freeze but displaced a triple. Keep CL1199 as the comparison.
+- **Next.** Target movement that can matter before the first rise. Test a shared forecast of the approaching ball and ongoing paddle motion from the descent, including partial visibility and early occlusion. Differentiate a measurement of this drop from an installation correction that should persist. Verify what helps with short flights on actual trajectories before relying on simulation. Use broad changes and matched controls for practical play, with loss of previous hits and abrupt joint reversals reported. Revisit table play before transfer or retention claims. Keep the setup, camera and arm reviews offline.
+
+## Previous checkpoint · December 26 · CL1208
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public recordings and simulation only. Keep the existing player, release identity, clearance, stop protections and final reserve intact. No hardware, private data, live launcher or motor-setting changes. [Setup guide](BOUNCE_CHECKS.md) and [recorded arm comparison](../../artifacts/cl1208_arm_match/README.md).
 

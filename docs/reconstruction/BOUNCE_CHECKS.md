@@ -68,6 +68,20 @@ The two folders have no shared timestamps. Both cameras can show the ball yet di
 
 **Check framing over the full range of expected hand positions.** In [one simulation](../../artifacts/cl1197_side_aim/README.md), giving the side camera more room above the hand recovered 11 of 13 missed starts while keeping all drop heights. It also increased rapid measured turns. The useful check is whether the view contains the entire paddle and the space above the fingers at the same time. Five degrees was a simulated intervention on four specific setups. It is not a calibrated setting for your camera. [Per-drop help](../../artifacts/cl1190_hand_prompt/README.md) changed the flight itself.
 
+## Check what the camera learned from earlier drops
+
+With a saved [Desk 65](https://github.com/rruhland/Fly-Connectome/tree/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/artifacts/real_bouncing/desk65) format `optical.csv`, run the following from the repository root. No motor log or connected devices are needed.
+
+```sh
+python -m scripts.continual.rise_review path/to/export
+```
+
+Use one installation per file, ordered by attempt with distinct IDs. Required columns are `id,read_ms,frame_ms,gap_r,dx_r`. Each attempt has a read at zero. Frame times increase, read times never go backward, and the frame must already be available at the read. Distances are measured in held ball radii. Leave missing coordinates empty. The tool accepts a folder or a CSV file. Add `--json` for individual forecasts and times.
+
+- **Frozen** predicts the time between two visible lows from the first rise using simulated bounce experience. **Adjusted** incorporates errors from earlier completed intervals in this file. The review starts fresh each invocation. **Observed** comes from a later image. A dash means evidence was missing or excluded.
+- **No descent** means the opening fall could not be measured from activation. **Missing low** or **late low** suggests checking for occlusion around the first rebound. **In window** means only that the first low passes an approximate timing check. The tool assumes a 20 mm radius and Earth gravity. It may exclude usable lessons.
+- The [recorded comparison](../../artifacts/cl1212_image_interval/README.md) reduced average timing error on seven later attempts from 62 to 34 ms. The first estimate missed by 99 ms. The [missing-frame test](../../artifacts/cl1213_camera_phase/README.md) explains when the review skips learning. An image low can occur after contact. These numbers cannot tell you when to move the arm.
+
 ## Review a recorded attempt
 
 Use a folder containing [Desk 65](https://github.com/rruhland/Fly-Connectome/tree/aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91/artifacts/real_bouncing/desk65) format `optical.csv` and `readings.csv`. These commands support `--json` and use the published recordings if the folder argument is omitted and the Git objects exist locally.
