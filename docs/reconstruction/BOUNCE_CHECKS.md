@@ -2,6 +2,20 @@
 
 These checks work from saved files on the `table-tennis` branch. They have no motor or camera connection. They cannot authorize a drop, motion or stop. The research player still needs simulation work before an attended trial.
 
+## Review a session
+
+[Open the example report](../../artifacts/cl1292_ready_report/desk65.png) for the eight public Desk 65 activations. To create one locally from an existing folder of version 3 numeric Ready drop files, run this from the table-tennis checkout with Python and NumPy.
+
+```sh
+python -m scripts.continual.ready_report /path/to/runs/ready/drops session-review.html
+```
+
+Open the resulting HTML in your browser. The command creates a new file and refuses to overwrite an existing one. It reads a single session in timestamp filename order. For paired exports, point it instead at a folder containing both `optical.csv` and `readings.csv` with the public Desk 65 field names. If both formats are present, it uses the CSVs. Only corresponding joint traces for optical activation IDs enter a paired review. The report contains derived camera and motion measurements. Keep reports local if the records are private.
+
+- **Camera** strips show the side ball, side paddle and wrist ball by read time. Gray means a missing mark on a delivered frame. Orange identifies enlarged marks against the historical Reactive 8 comparison. For a local log the first five consecutive paired ball and face observations before activation define the radius scale. Without them the size test and low-to-low motion measurements are unavailable.
+- **Motion** compares initial encoder response to simulated practice. The last column compares three predictions of the next joint movement using the actual previous commands. Frozen keeps the original weights. Reset adapts within one drop. Online also uses previous drops. Only continuous, ordered joint records at the expected cadence receive scores. Rerun the same folder to review it from the same starting weights.
+- **Interpretation** depends on the recorded camera and grip. A larger visible radius can accompany blur. An unusual axis can reflect timing, load, pose or actuation. [The benchmark](../../artifacts/cl1292_ready_report/README.md) documents the evidence and limits. No report establishes readiness to move.
+
 ## Read the original Ready drop logs
 
 If you still have the version 3 files from the real-bouncing Ready app, this is the shortest path. Use a local folder of **numeric drop JSON files from one session**. No CSV conversion, video, upload, camera connection, new calibration movement or physical trial is needed. Python and NumPy are sufficient. Run the reader from the table-tennis checkout, pointing it at the existing recordings.

@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1287
+## Current checkpoint · December 26 · CL1292
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public records and simulation only. Preserve standard players, hardware settings, independent limits, sealed trials, historical pins and real-bouncing read-only. No hardware, private recordings or live launcher.
+
+- **Practical transfer.** [One-folder Ready report](BOUNCE_CHECKS.md#review-a-session) and [public preview](../../artifacts/cl1292_ready_report/desk65.png). [CL1292](../../artifacts/cl1292_ready_report/README.md) separated visible but enlarged marks (7/8 early Desk 65) from absent side ball (0/8). Seven unusual actuator openings vs none of 31 simulated. Carried next-change MAE .093° vs .107° reset on later Desk 65, each improved. The median interval between visible lows was 224 vs 320 ms, rightward drift 2.41 vs .57 radii and rise 2.19 vs 5.66 radii. Different players and selection.
+- **Behavior.** [CL1288](../../artifacts/cl1288_track_loss/README.md) two 70 ms ball interruptions cut 55 to 23 powered contacts, face loss to 52. [CL1289](../../artifacts/cl1289_reacquire_play/README.md) recovery from genuine side and wrist detections raised interrupted hits to 34 but cost six clean hits. [CL1291](../../artifacts/cl1291_last_read/README.md) waiting until the last read gave 33 ball-loss hits vs 30 with joint learning frozen after setup. The difference vanished outside the best room. Clean 55 but one fewer pair. Sustained warning 125322 under both interruptions. Keep CL1253 and CL1272. No changes to the real arm.
+- **Learning.** [CL1290](../../artifacts/cl1290_gap_lessons/README.md) using a predicted face center only for interrupted post-drop calibration recovered two pairs to 20, the clean 55 hits and no warnings. Repeating the last center also recovered 20 pairs but retained the warning. Frozen and online image models produced identical joint commands. Keep this separation of calibration evidence from authorization.
+- **Next.** Move past the artificial gaps. Target short flights, consistent rightward drift and enlarged marks in the first two recorded clips. Compare current and historical visible measurement rejection paths. Evaluate if restoring the correct *timing and direction of renewed lift* while accounting for early elbow mismatch and later oscillation gives useful actual returns. Prefer a new development panel that covers several real properties together, including held controls and changed and restored setup, with same-input comparisons before additional player variants. Test retention alongside continual updating. Do not infer physical causes from projected motion or change existing safety gates.
+
+## Previous checkpoint · December 26 · CL1287
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public records and simulation only. Preserve standard players, hardware limits, sealed evaluations and historical pins. No hardware, private recordings, live launcher or motor setting changes.
 
