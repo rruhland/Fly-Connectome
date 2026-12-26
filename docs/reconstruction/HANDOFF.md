@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1259
+## Current checkpoint · December 26 · CL1263
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public simulation and saved records only. Preserve standard players, safety checks and sealed tests. No hardware, live launcher, private records or motor changes.
+
+- **Real setup.** [Replay](BOUNCE_CHECKS.md#check-motion-after-a-reversal) now predicts movement over the next three reads before seeing intervening commands. [CL1263](../../artifacts/cl1263_live_travel/README.md) found over .5 mm net travel in the old direction over 100 ms on 13 of 23 recorded reversals. Lift MAE 1.37 mm transferred online vs 1.65 updating impulse and 1.42 frozen transfer. Gains unreliable outside the best activation even though robust in simulation. Encoders cannot measure blade vibration.
+- **In play.** [CL1260](../../artifacts/cl1260_edge_play/README.md) inward steering reduced edge endings 20 to 18 and matched rapid turns 3.19 to 2.73/s. Lost a net pair. [CL1261](../../artifacts/cl1261_pose_forecast/README.md) learned angle after a proposed command, near error .872° to .433° or .417° frozen. [CL1262](../../artifacts/cl1262_follow_edge/README.md) transferred updating 15 pairs on 32 drops vs 14 frozen and 16 cold. Best total 52 cold with median 1.5. Keep CL1253 balanced reference with 17 pairs, 49 hits and median two. No extra practice clip.
+- **Next.** Distinguish predicting what would happen under the usual controller from changing the outcome with an available movement. Use paired counterfactuals in simulation at the preceding contact to measure how early a small coordinated change must start and whether lateral recovery is compatible with retained lift. Separate achievable motion from camera timing. If late correction lacks authority, try changing how the arm prepares for an entire rebound. Compare to ordinary play with matched effort and smoothness. Continue learning real setup cues from visual and joint histories, especially where real motion differs from simulation.
+
+## Previous checkpoint · December 26 · CL1259
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public simulation and saved records only. Preserve standard players, safety checks and sealed tests. No hardware, live launcher, private records or motor changes.
 

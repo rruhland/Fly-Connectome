@@ -95,6 +95,18 @@ The table shows the third read after the start, usually about 100 ms. **Requeste
 
 Use a profile from strictly earlier data. This command leaves the file unchanged. The [archived comparison](../../artifacts/cl1239_opening_replay/README.md) found smaller lift error after carrying calibration across attempts. Motion after a reversal and flex at the blade need separate evidence. This review cannot determine contact or authorize an action.
 
+## Check motion after a reversal
+
+Use the same [saved joint log](#carry-motion-experience-across-saved-recordings) to check what the learner can anticipate about 100 ms ahead at 30 Hz. Keep the activations in order and use a single arm per file. Each activation needs four readings for one complete prediction.
+
+```sh
+python -m scripts.continual.live_travel path/to/readings.csv
+```
+
+The report gives average absolute lift error in mm for changes of direction, recent holds and all complete windows. Lower is better. Compare **online** with **frozen** to check if adapting the simulation forecast helps. Compare with **reset** to check whether carrying experience between attempts helps. **Cold** learns without the simulated follow-through examples. **Still** assumes zero movement. **Table** and **impulse** assume the command stays fixed, with the latter learning how the joints respond as it goes.
+
+Add `--json` for horizon ranges, pitch errors and the number of turns with over 0.5 mm of net movement in the old direction. [The seven recorded examples](../../artifacts/cl1263_live_travel/README.md) gave mixed results. These estimates cover encoder motion near Ready. They cannot establish when a paddle stopped vibrating. This review reads one file and saves no changes.
+
 ## Earlier motion-only profiles
 
 The older `setup_review` command below still handles pictures and joint logs with its own motion profile format. Keep using the same command for each saved profile.
