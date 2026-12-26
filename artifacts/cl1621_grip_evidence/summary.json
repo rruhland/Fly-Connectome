@@ -1,0 +1,378 @@
+{
+  "pins": {
+    "artifacts/cl1621_grip_evidence/results.json.gz": "94426e9c3800ff5e386839a4a1ee9300c22a34a1c347d5173300bd9f736ce708",
+    "scripts/continual/grip_evidence_score.py": "0519692f14a51a82e5232c7b1b161eb2edf643e3772612825168b3c91bedf57a"
+  },
+  "commands": 1800,
+  "outcomes": {
+    "locked": {
+      "0": {
+        "cues": 4,
+        "retained": 4,
+        "starts": 4,
+        "retained_starts": 4,
+        "hits": 3,
+        "retained_hits": 3,
+        "suppressed": []
+      },
+      "1": {
+        "cues": 4,
+        "retained": 4,
+        "starts": 3,
+        "retained_starts": 3,
+        "hits": 3,
+        "retained_hits": 3,
+        "suppressed": []
+      },
+      "8": {
+        "cues": 4,
+        "retained": 2,
+        "starts": 0,
+        "retained_starts": 0,
+        "hits": 0,
+        "retained_hits": 0,
+        "suppressed": [
+          142018,
+          142036
+        ]
+      }
+    },
+    "uniform": {
+      "0": {
+        "cues": 4,
+        "retained": 4,
+        "starts": 4,
+        "retained_starts": 4,
+        "hits": 3,
+        "retained_hits": 3,
+        "suppressed": []
+      },
+      "1": {
+        "cues": 4,
+        "retained": 4,
+        "starts": 3,
+        "retained_starts": 3,
+        "hits": 3,
+        "retained_hits": 3,
+        "suppressed": []
+      },
+      "8": {
+        "cues": 4,
+        "retained": 2,
+        "starts": 0,
+        "retained_starts": 0,
+        "hits": 0,
+        "retained_hits": 0,
+        "suppressed": [
+          142018,
+          142036
+        ]
+      }
+    }
+  },
+  "checks": {
+    "drops": {
+      "raw": {
+        "n": 16,
+        "fingers": {
+          "separate": 16
+        },
+        "motion": {
+          "none": 16
+        },
+        "texture": 0,
+        "outline": 0,
+        "extra_test": {
+          "separate": 12,
+          "none": 4
+        },
+        "original": {
+          "valid": 48,
+          "missing": {},
+          "peak_gain": -0.0067400336265563965,
+          "median_gain": -0.2890692353248596,
+          "strong_moving": 19,
+          "margin": 0
+        },
+        "lower": {
+          "valid": 24,
+          "missing": {
+            "range": 8
+          },
+          "peak_gain": -0.1676715612411499,
+          "median_gain": -0.6239576935768127,
+          "strong_moving": 2,
+          "margin": 0
+        },
+        "no_hand": {
+          "upper": 0.5742694805194806,
+          "side": 0.6662087912087913,
+          "lower": 0.9203296703296703
+        },
+        "no_ball": {
+          "upper": 0.017857142857142856,
+          "side": 0.07554945054945054,
+          "lower": 0.728021978021978
+        }
+      },
+      "no_hand": {
+        "n": 16,
+        "fingers": {
+          "separate": 14,
+          "none": 2
+        },
+        "motion": {
+          "none": 16
+        },
+        "texture": 0,
+        "outline": 0,
+        "extra_test": {
+          "separate": 10,
+          "none": 6
+        },
+        "original": {
+          "valid": 28,
+          "missing": {
+            "contrast": 20
+          },
+          "peak_gain": -0.44912189245224,
+          "median_gain": -0.9113301672041416,
+          "strong_moving": 0,
+          "margin": 0
+        },
+        "lower": {
+          "valid": 12,
+          "missing": {
+            "contrast": 18,
+            "range": 2
+          },
+          "peak_gain": -0.3918784260749817,
+          "median_gain": -0.785535953938961,
+          "strong_moving": 0,
+          "margin": 0
+        }
+      },
+      "no_ball": {
+        "n": 16,
+        "fingers": {
+          "separate": 16
+        },
+        "motion": {
+          "none": 16
+        },
+        "texture": 0,
+        "outline": 0,
+        "extra_test": {
+          "separate": 12,
+          "none": 4
+        },
+        "original": {
+          "valid": 48,
+          "missing": {},
+          "peak_gain": -0.006120145320892334,
+          "median_gain": -0.28903666138648987,
+          "strong_moving": 19,
+          "margin": 0
+        },
+        "lower": {
+          "valid": 24,
+          "missing": {
+            "range": 8
+          },
+          "peak_gain": -0.1911790370941162,
+          "median_gain": -0.6276981979608536,
+          "strong_moving": 2,
+          "margin": 0
+        }
+      },
+      "spotted": {
+        "n": 16,
+        "fingers": {
+          "separate": 16
+        },
+        "motion": {
+          "none": 16
+        },
+        "texture": 0,
+        "outline": 0,
+        "extra_test": {
+          "separate": 12,
+          "none": 4
+        },
+        "original": {
+          "valid": 48,
+          "missing": {},
+          "peak_gain": -0.10015869140625,
+          "median_gain": -0.5964246243238449,
+          "strong_moving": 2,
+          "margin": 0
+        },
+        "lower": {
+          "valid": 24,
+          "missing": {
+            "range": 8
+          },
+          "peak_gain": -0.16760730743408203,
+          "median_gain": -0.623183012008667,
+          "strong_moving": 2,
+          "margin": 0
+        }
+      }
+    },
+    "held": {
+      "raw": {
+        "n": 8,
+        "fingers": {
+          "separate": 8
+        },
+        "motion": {
+          "none": 8
+        },
+        "texture": 0,
+        "outline": 0,
+        "extra_test": {
+          "none": 2,
+          "attached": 4,
+          "separate": 2
+        },
+        "original": {
+          "valid": 24,
+          "missing": {},
+          "peak_gain": -0.0008263587951660156,
+          "median_gain": -0.06962960958480835,
+          "strong_moving": 15,
+          "margin": 0
+        },
+        "lower": {
+          "valid": 12,
+          "missing": {
+            "range": 4
+          },
+          "peak_gain": 0.2913624048233032,
+          "median_gain": 0.16149848699569702,
+          "strong_moving": 8,
+          "margin": 8
+        },
+        "no_hand": {
+          "upper": 0.6351461038961039,
+          "side": 0.8228021978021978,
+          "lower": 14.149725274725274
+        },
+        "no_ball": {
+          "upper": 0.017045454545454544,
+          "side": 0.055631868131868135,
+          "lower": 0.31524725274725274
+        }
+      },
+      "no_hand": {
+        "n": 8,
+        "fingers": {
+          "none": 2,
+          "separate": 6
+        },
+        "motion": {
+          "none": 8
+        },
+        "texture": 0,
+        "outline": 0,
+        "extra_test": {
+          "none": 4,
+          "separate": 4
+        },
+        "original": {
+          "valid": 12,
+          "missing": {
+            "contrast": 12
+          },
+          "peak_gain": -0.3131800889968872,
+          "median_gain": -0.9592123487964272,
+          "strong_moving": 0,
+          "margin": 0
+        },
+        "lower": {
+          "valid": 6,
+          "missing": {
+            "contrast": 10
+          },
+          "peak_gain": -0.44512760639190674,
+          "median_gain": -0.6277793347835541,
+          "strong_moving": 0,
+          "margin": 0
+        }
+      },
+      "no_ball": {
+        "n": 8,
+        "fingers": {
+          "separate": 8
+        },
+        "motion": {
+          "none": 8
+        },
+        "texture": 0,
+        "outline": 0,
+        "extra_test": {
+          "none": 2,
+          "attached": 4,
+          "separate": 2
+        },
+        "original": {
+          "valid": 24,
+          "missing": {},
+          "peak_gain": -0.0007818937301635742,
+          "median_gain": -0.06928291916847229,
+          "strong_moving": 15,
+          "margin": 0
+        },
+        "lower": {
+          "valid": 12,
+          "missing": {
+            "range": 4
+          },
+          "peak_gain": 0.26689857244491577,
+          "median_gain": 0.1496163010597229,
+          "strong_moving": 8,
+          "margin": 8
+        }
+      },
+      "spotted": {
+        "n": 8,
+        "fingers": {
+          "none": 4,
+          "separate": 2,
+          "attached": 2
+        },
+        "motion": {
+          "none": 3,
+          "texture": 1,
+          "contour": 2,
+          "attached": 2
+        },
+        "texture": 2,
+        "outline": 3,
+        "extra_test": {
+          "none": 2,
+          "attached": 4,
+          "separate": 2
+        },
+        "original": {
+          "valid": 24,
+          "missing": {},
+          "peak_gain": 0.10856640338897705,
+          "median_gain": -0.030328810214996338,
+          "strong_moving": 12,
+          "margin": 4
+        },
+        "lower": {
+          "valid": 12,
+          "missing": {
+            "range": 4
+          },
+          "peak_gain": 0.15089094638824463,
+          "median_gain": 0.0777430534362793,
+          "strong_moving": 8,
+          "margin": 8
+        }
+      }
+    }
+  }
+}

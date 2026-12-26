@@ -1,0 +1,5 @@
+# CL1633 · Do the earlier hand references survive the rest of the challenges?
+
+[CL1632](../cl1632_earlier_reference/PROTOCOL.md) improved the combination of two-sided appearance and earlier pose references on 64 matched cases. Complete the panel before considering any use. Reuse the existing CL1632 trajectories. Rerender the remaining 96 trials from CL1624 and CL1626 using both age choices. Keep the exact observer, stationary lock, deadlines, contact assumptions and thresholds. Check all previous recorded input digests and decisions as in CL1632. Count every early signal and late release. Include intersection with the corresponding CL900 research cue only if within 80 ms and without a new stationary lock as in CL1630. No simulated or physical permission to move.
+
+Score visible hand motion, hidden support, identity substitutions, nudges and genuine lowering separately. Preserve coverage on genuine drops, require zero false signals across all cases and look for ≥50 ms to move among accepted releases. A late grant is insufficient. This completes an inspected development roster. Never infer actual setup performance or a safety guarantee.

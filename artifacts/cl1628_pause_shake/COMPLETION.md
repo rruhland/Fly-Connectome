@@ -1,0 +1,3 @@
+# CL1628 · Finish the paired roster from pooled time
+
+The per-room allowance left the last two offers in rooms 4 and 5 and the last one in rooms 6 and 7. The first four jobs used 205 CPU seconds combined. Before checking the remaining outcomes, use the available pooled allowance to complete these same six pairs in roster order. No change to the observer, clocks, measurements, comparisons or cases. Limit the additional pass to 42 CPU seconds, ending before another offer if the most expensive pair would not fit. Report any missing cases. The later of the research and Ready-derived times indicates only co-occurrence. Mark a new research lock between indications and keep early Ready indications visible.

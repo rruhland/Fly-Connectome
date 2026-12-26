@@ -1,0 +1,129 @@
+{
+  "checked": [
+    {
+      "id": 13551,
+      "shift": 0,
+      "steps": 251,
+      "contacts": 3,
+      "events": "bf7529f03632ddce973b6eeff5f809d4c83f1c52a47163ea7b2138bedacde78c",
+      "near_landed": false,
+      "near_contact": false
+    },
+    {
+      "id": 13551,
+      "shift": 6,
+      "steps": 238,
+      "contacts": 4,
+      "events": "c854ca778cc612589f92147a198abf9c8e944ea05d4e010b0ae6ebdad4242fe9",
+      "near_landed": true,
+      "near_contact": true
+    },
+    {
+      "id": 12062,
+      "shift": 0,
+      "steps": 240,
+      "contacts": 3,
+      "events": "4195e3bd726288345c8edfc0e0c34b4e626362e724c6c161506fa5f939d4483c",
+      "near_landed": false,
+      "near_contact": false
+    },
+    {
+      "id": 12062,
+      "shift": 6,
+      "steps": 264,
+      "contacts": 4,
+      "events": "cd90e7ba573540db2a98b770dfe4c60009b7a12f93f7a37134f14f4887d4c15b",
+      "near_landed": false,
+      "near_contact": true
+    },
+    {
+      "id": 11294,
+      "shift": 0,
+      "steps": 245,
+      "contacts": 3,
+      "events": "337a49b044a47ac474739fae6ca89e166aeeb2c9ee8e9905c1ce740e6a6edc70",
+      "near_landed": false,
+      "near_contact": false
+    },
+    {
+      "id": 11294,
+      "shift": 6,
+      "steps": 226,
+      "contacts": 4,
+      "events": "50d8244e8be70ce6a60df3f1b3f697dbb8fbe21b64ff0b5d6799df08ae132bdb",
+      "near_landed": true,
+      "near_contact": true
+    },
+    {
+      "id": 10669,
+      "shift": 0,
+      "steps": 255,
+      "contacts": 3,
+      "events": "9ab70de4adf2d9e837baf828ccd073f1bb93ec0674f2a501955d4d958f85a809",
+      "near_landed": false,
+      "near_contact": false
+    },
+    {
+      "id": 10669,
+      "shift": 6,
+      "steps": 268,
+      "contacts": 4,
+      "events": "4a67aee23123a2f6d6521743a22f9afdce05bdc8f8894d6eb976a058452f5f2f",
+      "near_landed": true,
+      "near_contact": true
+    },
+    {
+      "id": 10318,
+      "shift": 0,
+      "steps": 190,
+      "contacts": 3,
+      "events": "e11c965775d4a0a254aee00ff227ed8351f3606f41ddba7f9e3c6369513d1bc7",
+      "near_landed": false,
+      "near_contact": false
+    },
+    {
+      "id": 10318,
+      "shift": 6,
+      "steps": 230,
+      "contacts": 4,
+      "events": "129ac7db53afc5a2dd4919daa117c8931299cc055ef8e91591e42d283c9c9365",
+      "near_landed": true,
+      "near_contact": true
+    },
+    {
+      "id": 11882,
+      "shift": 0,
+      "steps": 188,
+      "contacts": 3,
+      "events": "2d164585e1c6c0ddb3109cffe2706c56b516c1b8f6fe187b2b4b66e1c997cb4b",
+      "near_landed": false,
+      "near_contact": false
+    },
+    {
+      "id": 11882,
+      "shift": 6,
+      "steps": 241,
+      "contacts": 4,
+      "events": "18db0c12d71cf8648a9e5275939c3e755d770bd66c08e6a810e3278fd342737f",
+      "near_landed": true,
+      "near_contact": true
+    }
+  ],
+  "cpu": 46.697619664,
+  "pins": {
+    "artifacts/cl1623_table_context/results.json": "e661d1d2d5a6c98993573a1a3562698c9063e8fb94c39964eb13ea051cb866a4",
+    "scripts/continual/table_context_verify.py": "5c0fe4d100f8154b97288207cf8e4f833ee48701ec7a26101f3aaf563a2a2302",
+    "artifacts/cl1102_inward_play/original/live-0.json.gz": "53bf78eb8bb2e2c91b949a1aa5d9bf717a7ca658c1037f5f8908e20462e72ad1",
+    "scripts/experimental/tt2260_low_after_high.py": "f1d5a565650ecf9ac4b7e3a222695c3f0c1275683fed4bd659d47b397762b9fd",
+    "artifacts/tt476_teacher_capacity/protocol.json": "36eda8a5dfb30bc9a69f0173a83c4de54499d5ebdec05791fac5aac55f63b7a8",
+    "artifacts/cl914_stroke_replication/carry/live-0.json.gz": "fd3ef224dbcee867b5c69c9e09f9d0318ce0fb422cb219ff50ce5c071ef36808",
+    "scripts/experimental/tt510_court_runtime.py": "1334b81f4d0d6594e51ee745cb61239e4012758af5bd1be6891ee13dd4204963",
+    "scripts/experimental/tt1188_switch_witness.py": "8917aeecadcaa9bbf57b2433c0669f5827025eaceb424e7bc0e0f0d1a78453cf",
+    "scripts/experimental/tt462_streak_witness.py": "8c8d2aa46bc89eb8ef42d939f18092fee5d534c0efc5df6c6b65a6534af2bfeb",
+    "artifacts/cl1623_table_context/trials.json.gz": "3323509b96cd32a0e6c7bed40702c326b85bbc667499cd1d30c50a5002b4f855",
+    "scripts/continual/opening.py": "f156e5eee01bf497abd7e289e9ea599a98c1d28d5489dbbd4406f2d8ae812517",
+    "scripts/continual/offer_capture.py": "c983a052377303021375c934a98c95a47253d6f884a6f1dfbececb2b29e9a3b1",
+    "scripts/continual/live_stand.py": "7665c358d52e8ea7acd81cb6696add41768972a8a12febbdab54d29d5c994314",
+    "scripts/experimental/tt1187_switch_games.py": "3d909ecc289045086d144a4202ebf2b3593b74dbce86a20bdaaaaa242d54882a"
+  }
+}
