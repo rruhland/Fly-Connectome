@@ -1,0 +1,622 @@
+{
+  "cl1420": {
+    "choices": [
+      [
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": -1,
+          "equal": false
+        },
+        {
+          "balance": -1,
+          "equal": false
+        },
+        {
+          "balance": -3,
+          "equal": false
+        },
+        {
+          "balance": -4,
+          "equal": false
+        },
+        {
+          "balance": -4,
+          "equal": false
+        }
+      ],
+      [
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": -1,
+          "equal": false
+        },
+        {
+          "balance": -1,
+          "equal": false
+        },
+        {
+          "balance": -1,
+          "equal": false
+        },
+        {
+          "balance": -2,
+          "equal": false
+        },
+        {
+          "balance": -2,
+          "equal": false
+        },
+        {
+          "balance": -2,
+          "equal": false
+        }
+      ],
+      [
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": 1,
+          "equal": true
+        },
+        {
+          "balance": 1,
+          "equal": true
+        },
+        {
+          "balance": -1,
+          "equal": false
+        },
+        {
+          "balance": -1,
+          "equal": false
+        },
+        {
+          "balance": -1,
+          "equal": false
+        },
+        {
+          "balance": -3,
+          "equal": false
+        }
+      ],
+      [
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": -1,
+          "equal": false
+        },
+        {
+          "balance": -1,
+          "equal": false
+        },
+        {
+          "balance": -1,
+          "equal": false
+        },
+        {
+          "balance": -2,
+          "equal": false
+        },
+        {
+          "balance": -2,
+          "equal": false
+        },
+        {
+          "balance": -2,
+          "equal": false
+        },
+        {
+          "balance": -3,
+          "equal": false
+        }
+      ]
+    ],
+    "correct": 26,
+    "n": 28,
+    "second": 4
+  },
+  "cl1434": {
+    "choices": [
+      [
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": -1,
+          "equal": false
+        },
+        {
+          "balance": -1,
+          "equal": false
+        },
+        {
+          "balance": -2,
+          "equal": false
+        },
+        {
+          "balance": -3,
+          "equal": false
+        },
+        {
+          "balance": -5,
+          "equal": false
+        },
+        {
+          "balance": -6,
+          "equal": false
+        },
+        {
+          "balance": -6,
+          "equal": false
+        }
+      ],
+      [
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": -1,
+          "equal": false
+        },
+        {
+          "balance": -2,
+          "equal": false
+        },
+        {
+          "balance": -2,
+          "equal": false
+        },
+        {
+          "balance": -2,
+          "equal": false
+        },
+        {
+          "balance": -3,
+          "equal": false
+        },
+        {
+          "balance": -4,
+          "equal": false
+        },
+        {
+          "balance": -4,
+          "equal": false
+        }
+      ],
+      [
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": -1,
+          "equal": false
+        },
+        {
+          "balance": -2,
+          "equal": false
+        },
+        {
+          "balance": -2,
+          "equal": false
+        },
+        {
+          "balance": -4,
+          "equal": false
+        },
+        {
+          "balance": -5,
+          "equal": false
+        }
+      ],
+      [
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": -3,
+          "equal": false
+        },
+        {
+          "balance": -3,
+          "equal": false
+        },
+        {
+          "balance": -4,
+          "equal": false
+        },
+        {
+          "balance": -6,
+          "equal": false
+        },
+        {
+          "balance": -6,
+          "equal": false
+        },
+        {
+          "balance": -10,
+          "equal": false
+        },
+        {
+          "balance": -10,
+          "equal": false
+        }
+      ]
+    ],
+    "correct": 28,
+    "n": 28,
+    "second": 4
+  },
+  "full": {
+    "decisions": [
+      {
+        "balance": 0,
+        "equal": false
+      },
+      {
+        "balance": 2,
+        "equal": true
+      },
+      {
+        "balance": 4,
+        "equal": true
+      },
+      {
+        "balance": 3,
+        "equal": true
+      },
+      {
+        "balance": 5,
+        "equal": true
+      },
+      {
+        "balance": 6,
+        "equal": true
+      },
+      {
+        "balance": 6,
+        "equal": true
+      },
+      {
+        "balance": 6,
+        "equal": true
+      }
+    ],
+    "stats": {
+      "fall_image": {
+        "first": {
+          "equal": 0.6370000000000031,
+          "online": 1.0232340567276283,
+          "stamped": 1.0232340567276283
+        },
+        "later": {
+          "equal": {
+            "baseline": 0.43942857142857106,
+            "lost": 0,
+            "n": 7,
+            "omitted": 0.0,
+            "online": 0.43942857142857106,
+            "won": 0
+          },
+          "stamped": {
+            "baseline": 0.6190492507027406,
+            "lost": 0,
+            "n": 7,
+            "omitted": 0.7905806950211862,
+            "online": 0.43942857142857106,
+            "won": 7
+          }
+        }
+      },
+      "rise_image": {
+        "first": {
+          "equal": 0.0770000000000004,
+          "online": 0.20383456864189764,
+          "stamped": 0.20383456864189764
+        },
+        "later": {
+          "equal": {
+            "baseline": 0.4162857142857142,
+            "lost": 0,
+            "n": 7,
+            "omitted": 0.0,
+            "online": 0.4162857142857142,
+            "won": 0
+          },
+          "stamped": {
+            "baseline": 0.5821870144769336,
+            "lost": 3,
+            "n": 7,
+            "omitted": 0.28754381352071423,
+            "online": 0.4162857142857142,
+            "won": 4
+          }
+        }
+      },
+      "rise_low": {
+        "first": {
+          "equal": -28.724582407936627,
+          "online": -26.636779558172673,
+          "stamped": -26.636779558172673
+        },
+        "later": {
+          "equal": {
+            "baseline": 26.226654304709008,
+            "lost": 0,
+            "n": 7,
+            "omitted": 0.0,
+            "online": 26.226654304709008,
+            "won": 0
+          },
+          "stamped": {
+            "baseline": 30.41253644472264,
+            "lost": 4,
+            "n": 7,
+            "omitted": -8.889497417058077,
+            "online": 26.226654304709008,
+            "won": 3
+          }
+        }
+      }
+    }
+  },
+  "locked": {
+    "choices": [
+      [
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": 0,
+          "equal": false
+        }
+      ],
+      [
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": -1,
+          "equal": false
+        }
+      ],
+      [
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": 1,
+          "equal": true
+        }
+      ],
+      [
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": -1,
+          "equal": false
+        }
+      ]
+    ],
+    "correct": 3,
+    "n": 4,
+    "second": 3
+  },
+  "pins": {
+    "artifacts/cl1514_setup_lesson/LEARN.md": "443037c6da136a507329f1b0d4356c872c058efbe084e2f3cf1f5fc19906c86e",
+    "artifacts/cl1514_setup_lesson/active-0-locked.json.gz": "ff3f5643e89b593c1f66d04950b8d9d89415981ffcd34b9c9b74960c15d42505",
+    "artifacts/cl1514_setup_lesson/active-0-uniform.json.gz": "7865ae8e36627296802e338cf894603eb4e713a83abb9a672a4b96bc10a533d4",
+    "artifacts/cl1514_setup_lesson/active-1-locked.json.gz": "c96361fcf9e4002a49af58d51ca69c65a4d6b48fcda5c829b09f59f7b18e0699",
+    "artifacts/cl1514_setup_lesson/active-1-uniform.json.gz": "606329fd73b14b6762270657e41d67822fc22810d645b66d4c148bbf121a4fa2",
+    "artifacts/cl1514_setup_lesson/active-2-locked.json.gz": "9bbab964a7d01cee11af6128a03442045a49d38fb2f97fa385e740bee78d82ba",
+    "artifacts/cl1514_setup_lesson/active-2-uniform.json.gz": "ce1199c20f349415a1aa80ffb882ca49e78d1019080dea365990c2d2f9603326",
+    "artifacts/cl1514_setup_lesson/active-3-locked.json.gz": "63e38651b86604437a90ccbb80c8b5a8b08dfa0b10c7e27db945ff50d3945074",
+    "artifacts/cl1514_setup_lesson/active-3-uniform.json.gz": "a6ca692c6b4e8aa4ae5df9b674efff4276b59fce3c799f4f5818fb2e687057f3",
+    "artifacts/cl1514_setup_lesson/cadence.json.gz": "0c75ffc3bb835f55b38ec1ca11e603b3c149aac8602c46705eeb47607462dfee",
+    "scripts/continual/setup_lesson_cadence.py": "843ff6acad6ce409fd22f3c3639504db43b9a06db4b2de93c0f0337fa7f1d629",
+    "scripts/continual/setup_lesson_learn.py": "9d7bab7ad2b09c57670d968f3e7ce2c9e1ee632d77ccfb5c2e7b008bb46715e8"
+  },
+  "supported": {
+    "decisions": [
+      {
+        "balance": 0,
+        "equal": false
+      },
+      {
+        "balance": 1,
+        "equal": true
+      },
+      {
+        "balance": 3,
+        "equal": true
+      },
+      {
+        "balance": 2,
+        "equal": true
+      },
+      {
+        "balance": 3,
+        "equal": true
+      },
+      {
+        "balance": 4,
+        "equal": true
+      },
+      {
+        "balance": 4,
+        "equal": true
+      },
+      {
+        "balance": 4,
+        "equal": true
+      }
+    ],
+    "stats": {
+      "fall_image": {
+        "first": {
+          "equal": 0.6370000000000031,
+          "online": 1.0232340567276283,
+          "stamped": 1.0232340567276283
+        },
+        "later": {
+          "equal": {
+            "baseline": 0.43942857142857106,
+            "lost": 0,
+            "n": 7,
+            "omitted": 0.0,
+            "online": 0.43942857142857106,
+            "won": 0
+          },
+          "stamped": {
+            "baseline": 0.6190492507027406,
+            "lost": 0,
+            "n": 7,
+            "omitted": 0.7905806950211862,
+            "online": 0.43942857142857106,
+            "won": 7
+          }
+        }
+      },
+      "rise_image": {
+        "first": {
+          "equal": 0.0770000000000004,
+          "online": 0.20383456864189764,
+          "stamped": 0.20383456864189764
+        },
+        "later": {
+          "equal": {
+            "baseline": 0.4162857142857142,
+            "lost": 0,
+            "n": 7,
+            "omitted": 0.0,
+            "online": 0.4162857142857142,
+            "won": 0
+          },
+          "stamped": {
+            "baseline": 0.5821870144769336,
+            "lost": 3,
+            "n": 7,
+            "omitted": 0.28754381352071423,
+            "online": 0.4162857142857142,
+            "won": 4
+          }
+        }
+      },
+      "rise_low": {
+        "first": {
+          "equal": -28.724582407936627,
+          "online": -26.636779558172673,
+          "stamped": -26.636779558172673
+        },
+        "later": {
+          "equal": {
+            "baseline": 26.226654304709008,
+            "lost": 0,
+            "n": 7,
+            "omitted": 0.0,
+            "online": 26.226654304709008,
+            "won": 0
+          },
+          "stamped": {
+            "baseline": 30.41253644472264,
+            "lost": 4,
+            "n": 7,
+            "omitted": -8.889497417058077,
+            "online": 26.226654304709008,
+            "won": 3
+          }
+        }
+      }
+    }
+  },
+  "uniform": {
+    "choices": [
+      [
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": 0,
+          "equal": false
+        }
+      ],
+      [
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": 0,
+          "equal": false
+        }
+      ],
+      [
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": 0,
+          "equal": false
+        }
+      ],
+      [
+        {
+          "balance": 0,
+          "equal": false
+        },
+        {
+          "balance": 1,
+          "equal": true
+        }
+      ]
+    ],
+    "correct": 1,
+    "n": 4,
+    "second": 1
+  }
+}

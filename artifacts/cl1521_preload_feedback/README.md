@@ -1,0 +1,11 @@
+# CL1521 · The cheap practice screen reproduced all 24 active counts
+
+[Protocol](PROTOCOL.md) · [Capture](../../scripts/continual/response_preload_feedback.py) · [Prefixes](prefix.json) · [Comparison](../../scripts/continual/response_preload_feedback_score.py) · [Results](results.json) · [Tests](../../tests/test_response_preload.py)
+
+**The practice gain disappeared even under the original training approximation.** Training gained six powered hits in 32 familiar records. On 24 new CL1519 releases that approximation predicted 25 vs 26, including all seven changed counts and the exact score on every drop. The main failure here was generalization across releases. Retain the approximation for cheaply rejecting new movement ideas. Require active evidence for promotion.
+
+The unmodified controller reproduced every pitch command and 87 contacts within 2.1e−13. Hold preconditions, actuator history, expiry, pan and roll to [CL1519](../cl1519_preload_play/README.md) base. Replay the CL1518 adjustment. Use base optics and response, then borrow the corresponding learned first revision, later revision inputs on common support, the response from previous learned play alone, or both sources. All five versions agreed with the learned 25 hits, three pairs, three first-drop hits. This is a privileged diagnosis. The borrowing test has access to movements that the original path never took.
+
+Fresh feedback still mattered. The two players' first optical revisions happened at identical read indices, but mean absolute differences were .071 exchange in estimated crossing and .0124 in speed ratio. Replacing only the first correction changed at least one of the first four contact vectors on 17 releases, including 14 second contacts. Adding later revisions changed the fourth contact on four releases. Changing optics and body together moved contacts on 21. The combined replay reproduced common active pitch commands on 22 releases, differing by up to one count on 151931 and three counts on 151932. Base renewals apply beyond available learned support. Equivalent grades give no general license to discard vision.
+
+Run modules `scripts.continual.response_preload_feedback` and `scripts.continual.response_preload_feedback_score` with outputs absent.
