@@ -1,0 +1,3 @@
+# CL1368 · Does practice on weak rebounds help under full camera feedback?
+
+Run the CL1367 weak motor on the CL1339 four development setups (8 drops and 1 hold each), using the CL1339 initial body estimate vs revising it from ordinary play. Camera timing and the other joints keep their feedback in both. Verify observations, feedback, commands and scores. Check first drops agree. Compare to CL1362 removed, CL1358 base and CL1339 initial. Inspect seeds 133004 and 133023 where saved replay predicted two extra second hits over the CL1362 motor. Require gains over both older 19/32 players without sacrificing consecutive hits, control on holds or matched motion before pursuing. No sealed trials or live commands.

@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1363
+## Current checkpoint · December 26 · CL1368
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and public records only. Keep existing players, limits, historical pins, real-bouncing and sealed evaluations intact. No hardware, live launcher, private files or new table score.
+
+- **Practical movement.** [CL1368](../../artifacts/cl1368_surface_feedback/README.md) reduced rapid reversals by 78% vs CL1358 base on matched simulated active windows, at slightly higher speed and 10% lower jerk per speed. Most of that benefit also appears with the initial body estimate. The learned player still exceeds recorded travel and recovery has the same reversal count. No hardware smoothness claim.
+- **Continual play.** Letting the pitch motor use ongoing estimates of response raised weak second hits from 2 to 5 of 16 and lost two other hits. The two predicted gains survived with updates only. First attempts unchanged. Overall 19 powered second hits with no follow-through vs the parent’s 18 plus one third. No promotion.
+- **When knowledge matters.** [CL1364](../../artifacts/cl1364_travel_memory/README.md) found the same simulated shoulder law at all eight second releases in each stable condition. Memory hurt on sudden switches. [CL1365](../../artifacts/cl1365_travel_practice/README.md) gave little reason to choose a different motor from this knowledge. [CL1366](../../artifacts/cl1366_strike_phase/README.md) found more potential early than late. [CL1367](../../artifacts/cl1367_surface_motor/README.md) found only one extra hit even when selecting by true rebound over always using the weak motor.
+- **Next.** Test continuation past the first powered return. Find out whether the next movement is constrained by low outgoing energy, poor position, late camera observations, or a readout that stops revising after one observation. Check what information arrives before the next usable command on both short and lively drops. Use the smooth online comparison and bound possible gains before training. Preserve full feedback and measure benefit of prior drops, first release, recovery and abrupt changes separately.
+
+## Previous checkpoint · December 26 · CL1363
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public records and simulation only. Preserve earlier players, safety limits, pins, real-bouncing and sealed evaluations. No live launcher, hardware or private files. No new physical or table score.
 
