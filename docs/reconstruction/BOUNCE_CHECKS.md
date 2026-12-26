@@ -95,6 +95,18 @@ The table shows the third read after the start, usually about 100 ms. **Requeste
 
 Use a profile from strictly earlier data. This command leaves the file unchanged. The [archived comparison](../../artifacts/cl1239_opening_replay/README.md) found smaller lift error after carrying calibration across attempts. Motion after a reversal and flex at the blade need separate evidence. This review cannot determine contact or authorize an action.
 
+## Compare early movement with simulated practice
+
+For a saved [Desk 65 log](#carry-motion-experience-across-saved-recordings), use the following check to see how closely the first joint readings resemble either of the two actuator responses learned in simulation.
+
+```sh
+python -m scripts.continual.response_check path/to/export
+```
+
+The two columns cover the first two and five intervals, about 67 and 167 ms. Each shows mean absolute error in degrees per increment and the joint with the largest error. **Different** means the discrepancy exceeded the 95th percentile of [separate simulated practice](../../artifacts/cl1268_varied_response/README.md). **Within sample** can also occur on the real arm. Neither result establishes that the camera, grip or controller is correct. Check cadence means at least one interval differs from 33.3 ms by over 5 ms. Incomplete or undriven windows cannot be assessed. Add `--json` for thresholds and each axis.
+
+Use an existing recording with relative command and measured offsets, starting at rest. Compare like movements across attempts. Review the movement and timestamp data if a joint repeatedly stands out. The check has no hardware access and cannot diagnose a mechanical fault or recommend changing motor settings.
+
 ## Check motion after a reversal
 
 Use the same [saved joint log](#carry-motion-experience-across-saved-recordings) to check what the learner can anticipate about 100 ms ahead at 30 Hz. Keep the activations in order and use a single arm per file. Each activation needs four readings for one complete prediction.

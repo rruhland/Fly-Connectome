@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1263
+## Current checkpoint · December 26 · CL1270
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and public saved records only. Protect sealed tests and standard players. No hardware, live launcher, private recordings or motor-setting changes.
+
+- **Practical transfer.** [The early movement check](BOUNCE_CHECKS.md#compare-early-movement-with-simulated-practice) learns two responses from simulated practice. [CL1268](../../artifacts/cl1268_varied_response/README.md) flagged 7/8 recorded starts vs zero of 48 matched simulator replays after five intervals. The elbow had the largest discrepancy in seven. Narrow and broad practice tied. The earlier [CL1266](../../artifacts/cl1266_sensor_recall/README.md) cue had passed retention but [CL1267](../../artifacts/cl1267_matched_recall/README.md) exposed a command shortcut. Always use matched inputs.
+- **Continual learning.** [CL1269](../../artifacts/cl1269_body_camera/README.md) showed the better arm cue still associated recording 54 with the old skill. [CL1270](../../artifacts/cl1270_visual_write/README.md) updating every reading and separately assigning the completed camera lessons preserved first simulated return .265 / 1.133 vs single .694 / 1.601. Recorded return lateral .543 vs uninterrupted .472 still failed. No retained play claim.
+- **Behavior.** [CL1264](../../artifacts/cl1264_early_control/README.md) edits before the preceding contact could extend 13 interrupted runs vs four later under recorded future commands. [CL1265](../../artifacts/cl1265_approach_play/README.md) early steering reduced first edge failures from ten to five, replaced by weak contacts. 18 pairs and 51 hits, tied with reverse. 15 and 43 with joint learning frozen after setup. Median two. Preserve CL1253 balanced. Stop steering variants.
+- **Next.** Investigate the measured elbow mismatch under the same input. Test how early a learned signed response or uncertain timing improves future lift on new commands and whether it bridges the observed discrepancy better than earlier impulse learning. Separate command size and direction, initial rest, and possible output timing from explanations involving mechanical changes. Bring plausible variations back into sustained play. Focus on retaining energy at each return, including the weaker rebounds observed on the real setup. Track physical progress separately from the easier visual replay. No new calibration movement required.
+
+## Previous checkpoint · December 26 · CL1263
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public simulation and saved records only. Preserve standard players, safety checks and sealed tests. No hardware, live launcher, private records or motor changes.
 

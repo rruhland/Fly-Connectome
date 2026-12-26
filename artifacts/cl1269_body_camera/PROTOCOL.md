@@ -1,0 +1,3 @@
+# CL1269 · Recall the visual predictor after recognizing a movement
+
+Use both CL1268 fits on CL1266 replay windows. Evaluate the routing decision after two intervals only, also with .1° encoder rounding. Separately allow one correction when five complete intervals have arrived. Use the latest arrived evidence for future forecasts and for learning when delayed marks arrive. No changes to predictions already issued. A short history defaults to familiar. Compare against CL1266 uninterrupted, single, reset and frozen camera memory on all four blocks. Require return within 10% on each axis and improvements on the two harmed lateral return blocks. Preserve the negative result if rare false associations damage an earlier skill. Diagnostic only, no real movements.
