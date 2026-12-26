@@ -1,0 +1,7 @@
+# CL1274 · Where is speed lost?
+
+Use CL1253 balanced and CL1272 online. Analyze each second and following collision through the first failed powered hit. Match the closest available readout to 100 ms before collision within 2–4 reads. The evaluator supplies the contact time and subsequent actual issued references, so the question is only how well the learner knows the motion those commands will produce. Compare error in local speed against the simulated contact speed.
+
+1. Reconstruct the current CL758 four-filter mean using the actual command tape. Try signed rotation from the CL1259 lateral estimate, reversed or true contact location. Missing estimates get zero.
+2. Separate body and blade by comparing the existing estimate with the same filter using future measured encoders. Compare a rigid tool and the damped response averaged over the other three installations, the paired other installation and the true simulator modes. No rotation for this comparison. Also check past and future measured encoders through the true modes plus true contact position.
+3. For both panels require at least 10 percent lower mean absolute error beyond the best room to pursue an estimator. Treat the setups as repeated. Count omitted contacts, active and missed strikes and report the first two powered opportunities separately. No action or deployment claims. Use simulator information for diagnosis only.

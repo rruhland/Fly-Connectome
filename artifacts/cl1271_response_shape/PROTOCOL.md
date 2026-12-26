@@ -1,0 +1,7 @@
+# CL1271 · Is the early response shifted or reshaped?
+
+CL1268 found a mismatch on the elbow. Exploratory inspection of the first five reads shows less travel by the second read and often more by the third. Keep the archived target histories fixed, predict the signed joint positions and increments from relative rest. Fit corrections only on Desk 65 activations 41–50. Evaluate 51–58, also excluding 56. Previously seen development records, all opening elbow commands negative. Do not infer the opposite direction from this evidence.
+
+Compare the original CL696 nominal curve, the same curve using logged read and acknowledgement times, a constant gain, a uniform timing shift and a refit of the first four response knots preserving the remaining response and the final gain. For the refit use nominal timing, ridge strength one around the original knots. Fit from first five reads only. Compare elbow alone and all axes. Include the previous CL1194 impulse fit on 41–50. Grade mean absolute errors equally by activation, report time profiles and later intervals by command direction. Treat lift as a local encoder projection. No physical contact inference.
+
+Pursue the elbow change as a simulated stress test if it improves first five increment error on that joint by 20% over nominal and beats gain and delay after omitting the biggest gain, with no more than 10% degradation on later increments. Report lift separately and require a new test under closed-loop control. No claim of identifying true hardware.

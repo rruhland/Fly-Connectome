@@ -1,0 +1,5 @@
+# CL1276 · Use the startup camera lesson to move
+
+Use CL1272 with the same elbow response and simulated camera setup. Keep CL1253 balanced including the existing movement blend. Replace the mean of the four historical displacement filters by a 30-read response estimated from the public startup motion in CL1275. Preserve each short filter's deviation from the mean and the existing regularization, timing and position limits. Compare the same readout using a paired neighboring setup's startup lesson, and the local lesson with joint learning frozen after startup. Carry the startup blade fit without accumulating play images because CL1275 degraded with these updates. Compare to CL1272 online. No earlier bounce data in the tool fit.
+
+Use the same eight drops and one hold per room. Require additional powered hits and pairs after removing the strongest room, no displaced powered seconds or pairs, retained movement quality and no new preparation flags for promotion. Test continual joint learning independently. Stop after this panel if sustained play degrades. No hardware, extra probing, standard player or live setting changes.

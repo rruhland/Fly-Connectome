@@ -1,0 +1,5 @@
+# CL1275 · Learning paddle movement from a side camera
+
+Reuse the two CL1274 panels, identical motion tapes and event times. Fit a nonnegative mixture over the CL1038 oscillator grid using visible paddle displacement relative to encoder travel. Infer image projection and blade movement separately. Fit once on the existing startup passage, or keep accumulating moments from each completed attempt. No extra movement and no feedback from scoring. Apply the result on the next attempt. The device setup itself still uses the earlier simulated calibration. Compare the single CL1049 startup estimator, the original table filters and startup lessons exchanged between paired setups. No true mode or future measured encoder in the forecast.
+
+Require a 10% reduction outside any single room vs table and improvement vs mismatched setup on both panels to pursue use in play. Treat online adaptation as a separate question, requiring improvement over startup outside every room on later drops. Report the first release separately. Use only the simplest qualifying estimator. Contacts sampled repeatedly within a setup do not constitute independent tests of transfer.

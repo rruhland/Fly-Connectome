@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1270
+## Current checkpoint · December 26 · CL1276
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public saved records and simulation only. Preserve standard players, independent limits and sealed evaluations. No hardware, private recordings, live launcher or motor setting changes.
+
+- **Personal response.** [CL1271](../../artifacts/cl1271_response_shape/README.md) first five elbow increments on eight previously examined Desk 65 activations .160° to .103° by changing transient shape. A delay alone achieved .150°. Earlier adaptive impulse .102°. Used the shape in [CL1272](../../artifacts/cl1272_elbow_play/README.md) as a sensitivity test. Online 55 powered hits and 20 pairs vs 51 and 17 freezing joint learning after setup. Median two. No claim of identifying the hardware.
+- **Paddle calibration.** [CL1273](../../artifacts/cl1273_lift_cycle/README.md) found poor speed margins for steady low bounces in four models. [CL1274](../../artifacts/cl1274_contact_motion/README.md) tool dynamics explained more conditional speed error than future encoder motion. [CL1275](../../artifacts/cl1275_blade_learning/README.md) startup images and encoders reduced conditional error 64 to 37 mm/s, exchanged setup 47. Pooling later footage degraded predictions. The available Desk 65 export lacks moving paddle coordinates. No extra movement required in simulation.
+- **Play.** [CL1276](../../artifacts/cl1276_fitted_play/README.md) local setup 57 powered hits and 17 pairs vs wrong setup 55 and 18. Six powered triples vs four with existing CL1272, but three fewer weak-ball pairs and two new sustained movement warnings. Retain CL1253 balanced and CL1272 controls. Do not replace the tool mean again on these data.
+- **Next.** Address power before the ball reaches a short flight. Assess how much energy the arm can add on the first two contacts while keeping lateral control, including logged real response uncertainty. Test a new way to learn from the difference between predicted and observed rebounds across drops. Preserve ordinary earlier wins and evaluate changed and restored conditions. For practical transfer prioritize a path to learning tool response from ordinary movements without a long startup routine. Check how much the existing public exports can establish about visible paddle motion. Separate the camera reference moving from a ball actually gaining height.
+
+## Previous checkpoint · December 26 · CL1270
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and public saved records only. Protect sealed tests and standard players. No hardware, live launcher, private recordings or motor-setting changes.
 
