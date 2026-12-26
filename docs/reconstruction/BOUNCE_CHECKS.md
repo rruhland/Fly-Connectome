@@ -2,6 +2,18 @@
 
 These checks work from saved files on the `table-tennis` branch. They have no motor or camera connection. They cannot authorize a drop, motion or stop. The research player still needs simulation work before an attended trial.
 
+## Recognize a familiar arm
+
+[Download the offline motion reader](../../artifacts/cl1315_body_choice/body-choice.zip) · [Quick start](../../artifacts/cl1315_body_choice/START.md) · [Evaluation](../../artifacts/cl1315_body_choice/README.md)
+
+Extract the ZIP. With Python 3.10 or newer and NumPy, run this from the directory containing `later.csv`.
+
+```sh
+python -m motion.body_choice later.csv --profile desk-early.json
+```
+
+The reader uses earlier Desk 65 experience alongside a table-trained model. It learns how much to trust each from joint feedback. The included example should give about .06976° mean error predicting the next measured joint change. The quick start shows how to save separate sessions for reuse on local numeric Ready v3 histories or Desk 65 readings CSVs. Keep profiles local because they include motion examples. The result says how well the model predicted recorded movements. It cannot tell you whether the paddle is secure or the arm is ready to move.
+
 ## Replay the short-flight learner
 
 [Download the standalone reader with examples](../../artifacts/cl1306_ready_history/ready-history.zip) or read the [quick start](../../artifacts/cl1306_ready_history/START.md). This uses only Python 3.10 or newer. From the repository, try

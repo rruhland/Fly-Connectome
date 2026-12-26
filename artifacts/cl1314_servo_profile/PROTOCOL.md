@@ -1,0 +1,3 @@
+# CL1314 · Resume the per-joint model on a different day
+
+Ship a separate offline bundle. Start from the table profile or saved sensor history. Train a portable example from Desk 65 public activations 41–50 only, reload it and verify the exact later predictions against uninterrupted CL1313 on 51–58. Check native numeric Ready conversion, duplicate records and timing interruptions. Test the cost of reusing this same physical memory on all simulated CL1310 online setups versus a new table profile and a reset per drop. Track performance early, later and on returning hardware conditions. No claim of transfer to the physical arm without a new experiment.

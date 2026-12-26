@@ -1,0 +1,7 @@
+# CL1309 · Can the arm impart useful tangential velocity?
+
+The two real clips described in the hardware handoff had tipward drift. The new sliding law makes surface motion consequential but the short motor does not explicitly control velocity along the handle. Screen CL1296 archived active prefixes in the CL1294 host-verified fork. On the earliest valid public track with a second contact forecast two to five ticks ahead, use learned joint responses to compute a direction that changes handle-axis speed while minimizing pitch and normal speed change. Compare the inward and reversed directions, and the unmodified receipts. Use the same subsequent recorded commands as a reference with the existing limits and expiry. This is an offline sensitivity analysis, with no future reference available to a deployed player.
+
+Check actual signed differences in paddle and outgoing ball speed, powered second contacts, pairs, third touches and losses. Pursue this cue only if it moves the ball measurably in the intended direction and improves third-contact coverage or pairs outside one room while retaining earlier success. No changes to hardware or the player. No hidden contact time, spin or sign in deciding when and how to intervene.
+
+Added an acceleration-limited neutral control after finding the same two missing powered seconds in both directions. The archived player sometimes reverses by 16 counts per interval squared. The projected suffix limits acceleration to eight counts and can itself change success. Compare to this control to isolate the sideways edit.

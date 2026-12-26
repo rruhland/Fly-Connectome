@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1306
+## Current checkpoint · December 26 · CL1315
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public recordings and simulation only. Preserve prior players, pins, independent motion and release limits, real-bouncing and sealed evaluations. No live launcher, hardware or private files.
+
+- **Practical continual learning.** [Standalone ZIP](../../artifacts/cl1315_body_choice/body-choice.zip) · [Instructions](BOUNCE_CHECKS.md#recognize-a-familiar-arm). [CL1313](../../artifacts/cl1313_servo_state/README.md) learned which motion forecast to trust per joint. On Desk 65 attempts 51–58 next-reading error was .06946° versus .07558° fresh and .07775° frozen. [CL1314](../../artifacts/cl1314_servo_profile/README.md) restored exact predictions across sessions but reusing the same real profile hurt simulation. [CL1315](../../artifacts/cl1315_body_choice/README.md) protected separate memories and mixed them from joint feedback. After alternating public real and simulated blocks, return errors fell 2.6% and 10% respectively against pooled learning. Real first attempt tied pooled. Session boundaries supplied. Same eight real attempts in four histories. No change to real operation.
+- **Observed shoulder rebound.** [CL1312](../../artifacts/cl1312_real_reversals/README.md) found no sharp requested reversal before any of six physical shoulder reversals. CL1313 caught two, none of three on holds. All 15 increments over eight counts on 51–58 were at activation. Simulation lacks those openings. Do not claim the simulated turn limit addresses this real behavior.
+- **Closed-loop play.** [CL1307](../../artifacts/cl1307_relative_flex/README.md) improved simulated speed prediction using the blade without a lens. [CL1308](../../artifacts/cl1308_flex_play/README.md) added a motion warning without gains. [CL1309](../../artifacts/cl1309_surface_slide/README.md) changed ball speed too little and lost returns. [CL1310](../../artifacts/cl1310_soft_turn/README.md) cut rapid reversals 21% but lost a pair. [CL1311](../../artifacts/cl1311_grip_residual/README.md) separated visual grip and learned flight bias. Smoother than CL1296, four pairs instead of three, 20 powered seconds instead of 21, same 24 powered hits. Gains in one room only. Retain CL1296.
+- **Next.** Test whether learned arm response changes useful actions. Compare the effect of small permitted command changes over the next few ticks under different starting gaps and delayed motion. Check latency, public inputs, command sensitivity and abrupt unannounced changes before applying the predictor. Include carried, fresh, frozen and pooled controls. Prefer a fast test of actual first and repeated powered returns, displaced wins, motion and retention on revisits. Avoid another series of predictor tweaks without testing action benefit. Keep independent limits intact.
+
+## Previous checkpoint · December 26 · CL1306
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public records and simulation only. Preserve players, history pins, independent motion and release limits, real-bouncing and sealed evaluations. No hardware or private recordings. No live launcher.
 
