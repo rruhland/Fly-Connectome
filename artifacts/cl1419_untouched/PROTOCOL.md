@@ -1,0 +1,3 @@
+# CL1419 · Keep the external camera fixed
+
+Repeat CL1418 vision with no external framing instruction and zero applied tilt adjustment. Keep initial placements, wrist-only stationary alignment estimate, limits, ordinary movement learning, motion and releases. Four histories of eight offers and one wait. Verify the first aligned pose and that the room which had no adjustment is unchanged. Compare activations, failures before play, stability on waits, powered runs at 35–55 mm, coverage of public optical records and matched movement. Diagnose missing activation using optical evidence including held ball visibility, and separate from misses after motion. Development simulation only.

@@ -1,0 +1,3 @@
+# CL1424 · Use the external view at startup without repositioning either camera
+
+Repeat CL1420 vision and CL1421 slower cameras. Add five external stills over the same time as the five wrist photographs. Use the 11-feature CL1422 estimator when both ellipses are available and the previous wrist estimate otherwise. Use only the first observation for the starting pose. Keep subsequent wrist changes, motion learning, release rules, clock and envelope identical. No moving calibration. Measure initial and later powered hits, failures, paired rapid turns, travel during settling, coverage and threshold sensitivity. Compare against wrist only, and against the previous zero start on ordinary cadence. Do not accept a prediction gain as a play gain.

@@ -1,0 +1,3 @@
+# CL1425 · Portable still-image review
+
+Use ten saved files per setup, the first five stationary empty frames of each camera. Match CL1422 using original simulation JPEG packets in sensor orientation. No camera connection. No controller output. Refuse malformed inputs. Suppress the estimate on duplicate, unstable or missing views. Flag unfamiliar views by the 95th percentile nearest-neighbor distance among the 88 training examples, excluding self. Show view disagreement. Test whether either signal indicates larger errors on the 64 independent CL1422 scenes. Quantify detection, flagged and unflagged errors. Include a simulated example and check the extracted tool in isolation. No hardware guarantee.

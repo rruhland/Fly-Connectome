@@ -2,6 +2,16 @@
 
 These checks work from saved files on the `table-tennis` branch. They have no motor or camera connection. They cannot authorize a drop, motion or stop. The research player still needs simulation work before an attended trial.
 
+## Check the empty paddle before a drop
+
+[Download the still-image reader with simulated examples](../../artifacts/cl1425_still_check/still-check.zip) and follow the [quick start](../../artifacts/cl1425_still_check/START.md). It needs only five stationary saved pictures from each camera. Use separate folders, raw 640 × 480 frames and an empty dark paddle with a red rim. Leave wrist pictures in camera orientation. From this checkout you can run
+
+```sh
+python -m scripts.continual.still_check path/to/side path/to/wrist
+```
+
+Check whether the paddle was visible throughout both sequences. The estimates can agree and still be wrong. [Results on saved simulation images](../../artifacts/cl1425_still_check/README.md) illustrate the limits. Never use this as a physical correction, safety check or release signal.
+
 ## Check recorded jitter and available movement
 
 [Download the offline movement reader](../../artifacts/cl1407_servo_review/servo-review.zip) and [try the examples](../../artifacts/cl1407_servo_review/START.md). It uses Python and NumPy. The examples include public recordings and two simulated drops. From the repository, review your own saved numeric Ready v3 session or a Desk 65 format readings CSV with

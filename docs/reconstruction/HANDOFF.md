@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1418
+## Current checkpoint · December 26 · CL1425
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Keep the historical studies, reference controllers, hard limits and sealed evaluations unchanged. No device, live launcher, private data, new real trial or new table score.
+
+- **Continual learning.** [CL1419](../../artifacts/cl1419_untouched/README.md) removed external re-aiming for the four prior placements and preserved each powered run. [CL1420](../../artifacts/cl1420_as_placed/README.md) left the new cameras untouched too. Updating the joint response earned 24 powered returns vs 19 with the frozen table profile, on 32 drops. First attempts identical, six gains and one displacement. Two rooms drove the gains. Median one and seven pairs. Two of four opening drops scored vs one of four with neutral initial alignment. Measured rapid turns and settling improved vs frozen but issued turns rose. The motor still has bounce practice.
+- **Release.** [CL1421](../../artifacts/cl1421_sparse_camera/README.md) lost three detections at 48 ms intervals. [CL1423](../../artifacts/cl1423_wrist_queue/README.md) recovered all three from discarded wrist observations in optical replay. Only two were before contact. Reject for play because it also added two adversarial acceptances. The original guard already mistakes two hidden-hand scenarios for releases. Preserve existing safeguards. No permission from these diagnostics.
+- **Practical.** [CL1422](../../artifacts/cl1422_two_stills/README.md) learned from earlier calibrations. Two stationary views lowered angle error from 1.10° to .93° in 64 independent synthetic scenes. [CL1424](../../artifacts/cl1424_stereo_start/README.md) found no powered score change on either camera schedule. [Portable review](../../artifacts/cl1425_still_check/START.md) accepts five saved pictures per camera and reports disagreements without physical advice. No real image validation.
+- **Next.** Leave the camera estimators fixed. Prioritize useful joint response learning that persists across tasks. Check the CL1420 profile against actual motion outside the learned setup including table and recorded Desk 65 motion. Revisit the table with the same adaptive state and explicit prior, reset and pooled controls. Distinguish activation-relative gains from persistent change in the physical arm. Test on independent setup histories without picking a controller by room. Keep opening opportunity, measured and issued turns, restoration and realistic camera gaps. For release ambiguity prioritize independent support evidence over another continuity threshold.
+
+## Earlier checkpoint · December 26 · CL1418
 
 **Active.** Continue only on table-tennis under the [open objective](PLUG_AND_PLAY.md). Keep the reference players, historical files, hard limits, real-bouncing and sealed tests unchanged. No device, live launcher, private recordings or new table or physical result.
 
