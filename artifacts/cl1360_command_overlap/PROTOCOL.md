@@ -1,0 +1,5 @@
+# CL1360 · Can the recordings distinguish actuators on the actions the player uses?
+
+For each pitch axis measure the largest signed change in requested angle in three updates (about 100 ms) across all public Desk 65 movements including starts. Compare with the same change on CL1358 and on each CL1357 branch. Include a stationary prefix. Use whole counts. Also measure overlap with the latest eight records alone, and proximity to a complete three-update history across all axes within two counts on each increment. Omit idle windows in that proximity check.
+
+Construct a second hypothetical actuator with rate saturation at the observed three-update bounds, leaving the original delay curve, steady target and all other motion effects intact. Require it to take identical inputs on all 18 recorded movements. Check effects on physical branches using the fixed CL1357 commands, revision, activation and initial state. Check full and half strength. This is a sensitivity test. Do not infer a real rate limit or use the saturator as a player.

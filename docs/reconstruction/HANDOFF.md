@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1355
+## Current checkpoint · December 26 · CL1363
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public records and simulation only. Preserve earlier players, safety limits, pins, real-bouncing and sealed evaluations. No live launcher, hardware or private files. No new physical or table score.
+
+- **Practical gap.** [CL1360](../../artifacts/cl1360_command_overlap/README.md) found the simulated shoulder exceeded previously recorded three-update travel on 150 of 719 active intervals. A hypothetical actuator identical on all Desk 65 commands lost five net powered hits on simulated branches. [CL1363](../../artifacts/cl1363_sequence_overlap/README.md) gives a [local reader](BOUNCE_CHECKS.md#compare-recorded-joint-movements). During the first six writes no simulated sequence matched both requests and measured changes across three updates. The old real player lifted early where simulation often dips. Keep extrapolation explicit.
+- **Learning.** [CL1356](../../artifacts/cl1356_motor_evidence/README.md) split familiar table behavior too readily. Retain CL1354 as a predictor comparison. [CL1357](../../artifacts/cl1357_residual_motion/README.md) learned how continuing joint motion should change the next increment. Three gains in replay became a net loss of one in [CL1358](../../artifacts/cl1358_coast_play/README.md) with full cameras. [CL1359](../../artifacts/cl1359_step_scale/README.md) found small average improvements on the recordings with linear updates but none on holds or turns.
+- **Movement.** [CL1361](../../artifacts/cl1361_supported_motor/README.md) recovered the loss from projecting increments into recorded ranges in replay. [CL1362](../../artifacts/cl1362_span_motor/README.md) cut rapid reversals 48% vs parent at slightly lower speed but scored 17 vs 19 on short drops. No out-of-range movement in 582 learned updates and 13 in fallback. Removing projection scored 18 with fewer reversals and lower jerk than the parent. No promotion.
+- **Next.** Prioritize real transfer under uncertain response. Train for useful action across plausible responses that agree on the logs, including the unknown first movement. Test whether early measured feedback distinguishes those responses in time to improve the next exchange and whether it carries to later drops. Include a matched frozen motor and wrong association. Keep first offers, complete sensor histories and residual motion in the comparison. Treat hypothetical saturation as one stress only. Do not make travel matching the objective or promote on fixed-history gains alone.
+
+## Previous checkpoint · December 26 · CL1355
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and public records only. Keep all existing players, independent limits, real-bouncing, historical pins and sealed evaluations intact. No hardware, private files or live launcher. No new physical or table score.
 

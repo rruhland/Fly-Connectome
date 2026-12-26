@@ -1,0 +1,3 @@
+# CL1362 · Use the supported pitch motor in camera feedback
+
+Pair the CL1361 projected and unprojected learned increments on CL1358 short drops. Compare the unmodified parent motor and earlier CL1339 player. Count three-update deviations on the active readout, then during the entire movement including the unchanged fallback before expiry. Check ability to achieve powered hits, pairs and opening performance with decreased extrapolation. Compare measured rapid reversals and jerk per speed on matched intervals. Gains must survive complete sensor histories. Include held controls. Keep every independent limit.

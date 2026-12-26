@@ -2,6 +2,18 @@
 
 These checks work from saved files on the `table-tennis` branch. They have no motor or camera connection. They cannot authorize a drop, motion or stop. The research player still needs simulation work before an attended trial.
 
+## Compare recorded joint movements
+
+With NumPy installed, try the two simulated examples in the repository. The command compares each movement with the other and prints a summary. It never sends commands to the arm.
+
+```sh
+python -m scripts.continual.sequence_overlap artifacts/cl1300_ready_feedback/example artifacts/cl1300_ready_feedback/example
+```
+
+Replace the first path with a reference session and the second with the session to review. Either can be a folder of numeric Ready v3 drop JSON files or a Desk 65 format readings CSV. Use the same joint conventions. Exact duplicate motion tapes are excluded from their own reference bank.
+
+For each set of three successive commands containing movement, `requests` counts close matches on all three pitch axes. `both` also requires the corresponding encoder changes in the same reference window to match. The tolerance is two counts for each change. `opening` covers windows ending in the first six commands. Windows need all three subsequent readings with intervals of 20–50 ms. If there are few request matches, the reference says little about how that arm would respond to the new commands. The comparison does not establish readiness or identify a hardware fault. See [CL1363](../../artifacts/cl1363_sequence_overlap/README.md).
+
 ## Estimate a rise between frames
 
 From the repository root with Python and NumPy, try the two simulated examples.

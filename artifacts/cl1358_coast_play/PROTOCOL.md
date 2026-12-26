@@ -1,0 +1,3 @@
+# CL1358 · Does accounting for continuing motion help on short drops?
+
+Replay the short CL1339 panel with the CL1345 motor with and without CL1357 correction. Keep the same fixed initial response for the base motor as CL1339. Compare full histories beginning with identical camera observations and arm calibration, including all four held offers. Check powered hits, pairs, weak starts, displaced wins, reversals and measured jerk. If the correction matches or beats its parent on total hits, check what is gained over learning during the initial warm movement alone. Use identical camera, independent stop, release and physical limits. No device.
