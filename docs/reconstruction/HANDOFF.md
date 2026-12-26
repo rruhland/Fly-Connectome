@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1218
+## Current checkpoint · December 26 · CL1221
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public simulation and saved recordings only. Preserve the standard players, camera identity checks, clearance, independent stop and final reserve. No live launcher, hardware, private data or motor changes. Keep [offline review](BOUNCE_CHECKS.md) defaults.
+
+- **Fresh paired setups.** [CL1219](../../artifacts/cl1219_response_return/README.md) isolated rebound changes in four new installations. Carrying joint updates gained three powered seconds vs startup on both panels of 32. Net pairs unchanged. Prior wins displaced and rapid turns increased on steady response. First visible difference 67–77 ms after hidden change, first different command 110–138 ms. No cue on descent. First drops unchanged. No physical or table qualification claim.
+- **Memory scope.** [CL1220](../../artifacts/cl1220_joint_exchange/README.md) continuous vs resetting to calibrated coefficients on each drop gained weak seconds 5 to 7 and lost strong pairs 8 to 6. All four controls had zero weak pairs. All seven continuous weak seconds led to third contacts with median 177 ms flight and 11 mm subsequent rise. Strong equivalents 304 ms and 80 mm. Waiting to apply joint updates lost one hit from continuous. Keep both short and longer learning windows for comparison.
+- **Incomplete flight.** [CL1221](../../artifacts/cl1221_partial_flight/README.md) peak-only memory when tracking ends early gave 39.3 vs 44.5 ms frozen across seven later Desk 65 recordings, lost benefit without best case. Full tracking gave 35.9. Peak estimate helped fixed simulation but hurt on switches. Avoid promoting this fallback.
+- **Next.** Address weak-ball third lift. Check how much power is actually available on the short flight. Compare using the public estimate of the coming interval to prepare motion before the second contact against waiting for confirmation, protecting strong returns and smoothness. Separate retrospective trajectory diagnoses from actual commands. Avoid opening effort sweeps, forbidden change labels or tuning to room identity. New behavior needs active testing, carry vs restart and delayed controls, retained wins and fresh histories. Revisit table play before claiming generality.
+
+## Previous checkpoint · December 26 · CL1218
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public archives and simulation only. Preserve the player, identity veto, clearance, stop protections and final reserve. No live launcher, hardware, private data or motor changes.
 

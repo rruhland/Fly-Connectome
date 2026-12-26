@@ -1,0 +1,7 @@
+# CL1219 · When is yesterday's response useful?
+
+Run CL1217 unchanged on four new installations, eight releases and a held ball each. Compare carrying both lessons, freezing the joint model after preparation while continuing to learn ball response, and continuing joint learning without adjusting the opening (guided). The primary comparison isolates joint updates. Also test what carrying the last optical estimate adds over guided.
+
+Run each history twice with all other disturbances paired. Two rooms start weak and two strong. In one history response stays constant. In the other, change after two drops and restore after three more. Separately remount on drops four through six. Keep camera ages constant within an installation. Never supply labels, indices, release heights or switches to the learner. Check the paired histories through the first changed collision and measure the first visible difference. Distinguish first attempts, changes and restoration, one and two attempts later, and prior wins lost. Later observations can already reflect divergent earlier actions.
+
+Require CL1217 checks separately in each panel including matched movement, gains outside the best installation, no displacement of powered second contacts, pairs or triples. Report held-ball safety, actual movement and runs through the fourth contact. Treat these as development histories, not independent evidence from eight rooms. No hardware.
