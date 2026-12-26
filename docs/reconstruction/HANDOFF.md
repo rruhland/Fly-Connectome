@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1239
+## Current checkpoint · December 26 · CL1243
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public records and simulation only. No hardware, motor settings, private data, live launcher or sealed evaluation. Preserve original players and independent safety checks.
+
+- **Actual motion.** [CL1240](../../artifacts/cl1240_turn_travel/README.md) found continued travel on 16 of 26 real commanded turns. Earlier full response updates lowered lift error from 1.83 to 1.28 mm. No benefit over zero movement on holds. No paddle measurement.
+- **Personalization.** [CL1241](../../artifacts/cl1241_personal_start/README.md) imported the response learned on 18 public arm histories into CL1238 reference, resetting confidence. 17 powered pairs vs 14 table and 13 frozen after setup. Median two vs one. Two powered fourths. [CL1242](../../artifacts/cl1242_separate_start/README.md) excluded simulator source records. 15 vs 13 frozen, median one, lost three prior seconds. Rotating the three joint responses gave 16 pairs and 53 hits vs 45. No promotion. Both source fits match offline_ready.
+- **Transfer.** [CL1243](../../artifacts/cl1243_smooth_revisit/README.md) reused the acquired body on scaled table movements. Improved turns vs center filter. Average gain vs preparation confined to exchanged actuator order. No rally qualification.
+- **Next.** Separate which physical knowledge transferred from a lucky change in action. Swap only simulated actuator order within matched rooms especially 0 and 3. Check first changed commands, whether the prior predicts actual travel better during calibration and play, whether changing it after preparation alters the result, and whether the useful movement can be learned from public errors. Preserve active pairs and smoothness on new setups. Keep focus on the user's real camera and drop conditions.
+
+## Previous checkpoint · December 26 · CL1239
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). No hardware access, motor changes, private material, live launcher or sealed evaluation. Preserve standard players and all identity, clearance and stop checks.
 

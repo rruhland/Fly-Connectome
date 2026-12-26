@@ -1,0 +1,7 @@
+# CL1243 · Can the body learned while bouncing execute earlier table movements smoothly?
+
+Use the CL1241 mean pilot and CL1238 reference, at rest after the eighth drop in each room. Refit the 24 pitch coefficients on public history. Test the same twelve held table opening references as CL1075, scaled and resampled to 30 Hz. Each probe restarts from the same state. No ball, table score, online changes within probe, new practice on target movements or motion on hardware. The entire desired movement is available at the cue. This tests reuse of the learned response, a narrower question than table retention.
+
+Apply a linear filter to the known desired joint angles. Fit the filter to track a unit step with the acquired response while penalizing command jerk on that step. Constrain the steady gain like CL1076. Compare the old temporal center and impulse filter on identical memory. Test the new filter alone with the table prior, after importing the physical mean, with preparation but no further practice, following the alternative CL1238 practice and with shoulder and elbow exchanged after practice.
+
+Seek lower mean and turn errors than the center, less than 10% increases in measured and commanded jerk per speed and in measured travel and reversals. Require a gain over setup and table prior in mean error in both actuator orders and after dropping the best target. Show turns and opening error even if worse. No filter search.
