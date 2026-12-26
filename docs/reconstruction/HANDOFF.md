@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1203
+## Current checkpoint · December 26 · CL1208
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public recordings and simulation only. Keep the existing player, release identity, clearance, stop protections and final reserve intact. No hardware, private data, live launcher or motor-setting changes. [Setup guide](BOUNCE_CHECKS.md) and [recorded arm comparison](../../artifacts/cl1208_arm_match/README.md).
+
+- **Continual learning.** [CL1208](../../artifacts/cl1208_arm_match/README.md) adds an offline local HTML report with individual traces and matched controls. On Desk 65 51–58 after 41–50, carried updates predicted the next joint change with .07079° mean absolute error vs .07882° for fully frozen, .08001° learning from 51 and .10921° restarting each time. Wins on 7, 7 and 8 of 8. Gains survive removing the best activation. Only two of six abrupt turns called, one false, none of the three on holds. Development data only. [CL1204](../../artifacts/cl1204_feedback_motion/README.md) added recent encoder changes to the linear fit, beating retrieval on two simulated averages but missing every real turn.
+- **Simulation gap under identical commands.** [CL1207](../../artifacts/cl1207_response_spread/README.md) quiet simulation missed all six turns. The only timed match for recurring disturbances came from activation 56 which informed that perturbation. Omitting 56 still gave .01593° benefit from retrieval on actual measurements vs a .00260° penalty on nominal motion. Pooled transient response brought positions closer while giving four wrong turns. Reject this model for evaluating online memory. Measure real learning on real recordings separately.
+- **Motion.** [CL1205](../../artifacts/cl1205_moment_share/README.md) used the learned response to redistribute each joint increment while preserving two contact moments before quantization. Matched rapid turns 2.38 to 2.03/s at comparable speed but powered hits 35 to 32, with two lost pairs and a lost triple. [CL1206](../../artifacts/cl1206_count_exchange/README.md) kept whole steps and verified local predicted gains on 201 exchanges. Only 30 hits and 2.41 rapid turns/s. Neither improves on CL1199. Stop this allocation family.
+- **Next.** Return to the practical bottleneck in sustained play. Compare actual height and timing of the second, third and fourth attempts on switches and weak rebounds. Test whether a movement can change in time to affect the outcome, with feedback from every public observation. Challenge forecasts using altered response and unexpected loss of marks. Audit the three release failures in the previous checkpoint separately with no relaxation of identity. Prefer a distinct mechanism to further local smoothing. Require a closed-loop gain with comparable movement and a table revisit before any behavioral transfer or retention claim.
+
+## Previous checkpoint · December 26 · CL1203
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). See the [local setup guide](BOUNCE_CHECKS.md). Public recordings and simulation only. Preserve identity, clearance and stop protections and the final reserve. No live launcher, hardware access, private data or motor changes.
 

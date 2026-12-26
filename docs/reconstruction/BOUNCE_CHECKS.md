@@ -81,6 +81,22 @@ python -m scripts.continual.camera_margin path/to/export --lag-ms 40
 - [Response time](../../artifacts/cl1162_camera_margin/README.md) asks whether the next visible low left enough time to repeat the initial 5 mm lift. A negative number means a shortfall under those assumptions.
 - A question mark means missing evidence. A visible low cannot confirm contact. The published logs cover activations only. They cannot tell us how many releases the arm missed entirely.
 
+## Compare recorded and simulated motion
+
+[View the shoulder plots from the real recordings](../../artifacts/cl1208_arm_match/README.md) or [download the complete Desk 65 report](https://github.com/rruhland/Fly-Connectome/raw/refs/heads/table-tennis/artifacts/cl1208_arm_match/desk65.html) and open it locally. Expand each activation to see the commanded, recorded and simulated motions. Purple dots are one-read forecasts from the latest encoder position. Red circles mark abrupt measured turns.
+
+To build a report from one local `readings.csv`, use the same installation as the folder review. Use a new filename for the output. The report includes recorded movements, stays local and has no network dependencies.
+
+```sh
+python -m scripts.continual.arm_match path/to/readings.csv --history 10 --html review.html
+```
+
+Replace 10 with the number of earlier activations to learn from before comparing. Leave at least one for evaluation. Omit `--history` to score from the first activation. This replay starts with the table-derived prior each time and leaves saved profiles unchanged. It supports `--json`.
+
+- **Does experience help?** Compare the next-read error to freezing all learning after the earlier activations, beginning at the split, restarting each time, and omitting similar movement corrections. The comparisons use the same measurements. Without earlier activations, carrying and beginning at the split are identical.
+- **Does the simulated motion match?** The nominal simulator starts at rest and replays the exact target sequence at 30 Hz using the Desk 65 response. Its trace is aligned by read index, even when actual read intervals vary. Use the recorded cadence and [CSV format](#carry-motion-experience-across-saved-recordings) to judge whether the comparison is relevant. This is an accumulated position estimate. It can diverge even if next-read prediction is accurate.
+- **Check the turns on holds.** On the eight later published activations, the arm reversed abruptly three times with targets unchanged. The nominal replay and carried predictor both missed all three. The recordings cover three pitch joints and cannot show paddle flex, motion between samples or what happened after recording stopped.
+
 ## Carry motion experience across saved recordings
 
 For the smaller linear profile without recent examples, use two chronological, nonoverlapping Desk 65 `readings.csv` exports from the same arm and cadence. A profile stores 24 coefficients, their covariance, update counts and a fingerprint per activation. Keep the exports and profiles local. The examples assume a new destination filename each time.

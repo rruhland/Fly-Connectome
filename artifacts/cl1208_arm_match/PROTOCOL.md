@@ -1,0 +1,5 @@
+# CL1208 · Matched replay for a local recording
+
+Accept a Desk 65 CSV with the number of earlier activations supplied explicitly. Start the same CL1203 learner and rescore every later arm movement with chronological updates, starting fresh at the split, restarting on each activation and freezing both the model and examples after earlier experience. Keep transient command and encoder history in each case. Compare the quiet CL854 reference for identical commands. Use a causal one-exchange forecast and a separate accumulated position comparison for the nominal simulation. Show misses even when mean prediction error decreases. Include a local HTML report with no network dependencies.
+
+Verify every nominal movement against the CL854 Node implementation on published Desk 65. Check the warm and linear metrics against CL1203, including hold flags and turn calls. Verify fresh behavior against CL1202, frozen responses against an independent implementation, no future leakage, HTML text escaping and refusal to overwrite. Report gains per activation and whether the mean advantage survives removing the best one. The scope is read-only offline diagnosis.
