@@ -1,0 +1,5 @@
+# CL1144 · Does the whole visible descent admit one release time?
+
+For each existing decision, independently intersect possible onset times across distinct frames within each camera. Use the measured height relative to the stationary ball, held radius, and the existing CL816 3 mm position tolerance. Assume a passive drop from rest and compare fixed Earth gravity with the earlier CL1103 table estimate of apparent gravity. Unknown camera age shifts the clock, so do not constrain the two cameras to share an absolute time origin. Keep invalid or missing views separate. A contradiction in either camera can only veto an existing decision. No tuning on the outcomes.
+
+Compare total and timely decisions on genuine trials, held and substitution errors and image-identical twins on CL1141. Count genuine activations displaced in CL1140 and CL1142. Demand fewer errors and no lost true starts or timely grants on every panel. Apparent gravity, perspective, scale, nudge and exposure smear can violate the model. Do not infer object identity or safety from a plausible track. Offline only.

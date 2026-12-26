@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1139
+## Current checkpoint · December 26 · CL1146
+
+**Active.** Prioritize practical transfer and continual learning under the [open objective](PLUG_AND_PLAY.md). Work only on table-tennis. Published data and simulation only. No hardware, live launcher, private data or motor settings.
+
+- [CL1143](../../artifacts/cl1143_held_view/README.md) adds a local check for saved images. Try `python -m scripts.continual.held_view artifacts/cl1143_held_view/examples/side-3.png`. The optional wrist folder uses raw 640 × 480 images rotated left internally. It reports framing only. [CL1140](../../artifacts/cl1140_desk_visibility/README.md) found eight of 11 missed starts lacked stationary hand edges. A plain light background recovered seven starts and gained eight hits. [CL1141](../../artifacts/cl1141_wall_challenge/README.md) also found nine new substitution errors. [CL1144](../../artifacts/cl1144_fall_interval/README.md) could block some but rejected valid drops. Keep all existing protections. No physical release qualification.
+- [CL1142](../../artifacts/cl1142_clear_desk/README.md) repeated the light setup with new angles. One extra start only. Continuous joint updates tied freezing after initial calibration at 31 hits and increased rapid reversals. Generic updating reached 29. [CL1145](../../artifacts/cl1145_learn_vertical/README.md) inferred camera vertical from the ball's acceleration even after denied starts. Reusing that information on subsequent drops improved active seconds from 21 to 26, pairs from six to eight and hits from 31 to 38. One lesson tied continued averaging. Same first offers, one displaced pair and two new settling flags. No new table claim.
+- [CL1146](../../artifacts/cl1146_camera_bump/README.md) rolled the physical lens in simulation. On the first shifted offer all four updating and all four frozen players missed. Across the next twelve, using the latest fall gave 11 starts vs one frozen and five uncorrected. Total hits across all offers tied uncorrected at 25 and beat frozen at 15. **Next, learn to tell that a camera moved before the first shifted drop.** Test a cue available before release such as the change in blade image orientation relative to observed encoders and its own previous image. Separate camera change from a changed grip, settling and user placement. Compare learning vertical on a denied drop with an independent cue and fused estimates. Earlier CL805 background cues may fail on plain walls. Check both lenses, holds, false starts and displaced wins. Include actual first-drop benefit and sustained pairs. Use a fresh verification panel if a candidate survives.
+
+## Previous checkpoint · December 26 · CL1139
 
 **Active.** Prioritize practical transfer and continual learning under the [open objective](PLUG_AND_PLAY.md). Work only on table-tennis. Published recordings and simulation only. No hardware, live launcher, private data or motor settings.
 
