@@ -1,0 +1,3 @@
+# CL1567 · Mechanical sensitivity of the isolated correction
+
+Exploratory after seeing the one recovered pair. Reconstruct the two tapes with encoder updates on fixed 155501, including the smallest winning correction. Keep those commands fixed and compare the reversal disturbance as recorded, absent or reversed, each with the simulated tool modes on or disabled. The altered response starts at the CL1557 archive cut. Keep the exact initial face and ball state. Report contacts, rise, lift and the delivered command difference on all six comparisons. These are sensitivities of the same histories, never changed optics or claims of robust physical play.

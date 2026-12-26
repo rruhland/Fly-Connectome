@@ -1,0 +1,5650 @@
+{
+  "stats": {
+    "CL909": {
+      "n": 18,
+      "supported": 18,
+      "independent": 11,
+      "update_changes": 3,
+      "directional": {
+        "legal": {
+          "lookup": {
+            "n": 0,
+            "correct": 0,
+            "events": []
+          },
+          "phase": {
+            "n": 0,
+            "correct": 0,
+            "events": []
+          }
+        },
+        "stable": {
+          "lookup": {
+            "n": 0,
+            "correct": 0,
+            "events": []
+          },
+          "phase": {
+            "n": 0,
+            "correct": 0,
+            "events": []
+          }
+        }
+      },
+      "possible": {
+        "legal": 14,
+        "stable": 13
+      },
+      "roles": {
+        "rolling": {
+          "legal": 14,
+          "stable": 13,
+          "contact": 16,
+          "issued": 53.93080597090128,
+          "measured": 6.439859853860558,
+          "rates": 501.5612991569419,
+          "travel": 44.25217262935402,
+          "first": true,
+          "early": 4,
+          "vs_rolling": {
+            "save": 0,
+            "lost": 0,
+            "robust_save": 0,
+            "robust_lost": 0,
+            "stable_gain": 0,
+            "stable_loss": 0,
+            "first": 0,
+            "early": 0
+          }
+        },
+        "lookup": {
+          "legal": 14,
+          "stable": 13,
+          "contact": 16,
+          "issued": 53.35759099208496,
+          "measured": 6.390594485350827,
+          "rates": 501.22028233609245,
+          "travel": 44.10958451881243,
+          "first": true,
+          "early": 4,
+          "vs_rolling": {
+            "save": 0,
+            "lost": 0,
+            "robust_save": 0,
+            "robust_lost": 0,
+            "stable_gain": 0,
+            "stable_loss": 0,
+            "first": 0,
+            "early": 0
+          }
+        },
+        "phase": {
+          "legal": 14,
+          "stable": 13,
+          "contact": 16,
+          "issued": 54.80744131428973,
+          "measured": 6.613544121488209,
+          "rates": 501.4035835509656,
+          "travel": 44.420085687927454,
+          "first": true,
+          "early": 4,
+          "vs_rolling": {
+            "save": 0,
+            "lost": 0,
+            "robust_save": 0,
+            "robust_lost": 0,
+            "stable_gain": 0,
+            "stable_loss": 0,
+            "first": 0,
+            "early": 0
+          }
+        },
+        "unit": {
+          "legal": 14,
+          "stable": 13,
+          "contact": 16,
+          "issued": 53.92716226427134,
+          "measured": 6.446646474483071,
+          "rates": 501.1152232255632,
+          "travel": 44.219794531301034,
+          "first": true,
+          "early": 4,
+          "vs_rolling": {
+            "save": 0,
+            "lost": 0,
+            "robust_save": 0,
+            "robust_lost": 0,
+            "stable_gain": 0,
+            "stable_loss": 0,
+            "first": 0,
+            "early": 0
+          }
+        },
+        "raw": {
+          "legal": 3,
+          "stable": 3,
+          "contact": 14,
+          "issued": 49.984992279665136,
+          "measured": 6.24132947953898,
+          "rates": 551.8541771230817,
+          "travel": 47.71210934532379,
+          "first": false,
+          "early": 0,
+          "vs_rolling": {
+            "save": 0,
+            "lost": 11,
+            "robust_save": 0,
+            "robust_lost": 10,
+            "stable_gain": 0,
+            "stable_loss": 10,
+            "first": -1,
+            "early": -4
+          }
+        },
+        "online": {
+          "legal": 14,
+          "stable": 13,
+          "contact": 16,
+          "issued": 54.0250488505174,
+          "measured": 6.535986533147682,
+          "rates": 503.1695388625374,
+          "travel": 44.454554402867146,
+          "first": true,
+          "early": 4,
+          "vs_rolling": {
+            "save": 0,
+            "lost": 0,
+            "robust_save": 0,
+            "robust_lost": 0,
+            "stable_gain": 0,
+            "stable_loss": 0,
+            "first": 0,
+            "early": 0
+          }
+        },
+        "tied": {
+          "legal": 14,
+          "stable": 13,
+          "contact": 16,
+          "issued": 53.6959137459679,
+          "measured": 6.421526072133162,
+          "rates": 501.857692402766,
+          "travel": 44.2256695856161,
+          "first": true,
+          "early": 4,
+          "vs_rolling": {
+            "save": 0,
+            "lost": 0,
+            "robust_save": 0,
+            "robust_lost": 0,
+            "stable_gain": 0,
+            "stable_loss": 0,
+            "first": 0,
+            "early": 0
+          }
+        },
+        "swapped": {
+          "legal": 14,
+          "stable": 13,
+          "contact": 16,
+          "issued": 53.51957875468528,
+          "measured": 6.403620404547295,
+          "rates": 501.6190076079812,
+          "travel": 44.16557827606401,
+          "first": true,
+          "early": 4,
+          "vs_rolling": {
+            "save": 0,
+            "lost": 0,
+            "robust_save": 0,
+            "robust_lost": 0,
+            "stable_gain": 0,
+            "stable_loss": 0,
+            "first": 0,
+            "early": 0
+          }
+        },
+        "fixed": {
+          "legal": 14,
+          "stable": 13,
+          "contact": 16,
+          "issued": 54.133372286924505,
+          "measured": 6.527370614941996,
+          "rates": 503.77371051705137,
+          "travel": 44.513890395458944,
+          "first": true,
+          "early": 4,
+          "vs_rolling": {
+            "save": 0,
+            "lost": 0,
+            "robust_save": 0,
+            "robust_lost": 0,
+            "stable_gain": 0,
+            "stable_loss": 0,
+            "first": 0,
+            "early": 0
+          }
+        },
+        "cold": {
+          "legal": 14,
+          "stable": 13,
+          "contact": 16,
+          "issued": 53.68732254709986,
+          "measured": 6.509692241926821,
+          "rates": 502.3346526195835,
+          "travel": 44.38076197017213,
+          "first": true,
+          "early": 4,
+          "vs_rolling": {
+            "save": 0,
+            "lost": 0,
+            "robust_save": 0,
+            "robust_lost": 0,
+            "stable_gain": 0,
+            "stable_loss": 0,
+            "first": 0,
+            "early": 0
+          }
+        }
+      },
+      "online": {
+        "unit": {
+          "save": 0,
+          "lost": 0,
+          "robust_save": 0,
+          "robust_lost": 0,
+          "stable_gain": 0,
+          "stable_loss": 0,
+          "first": 0,
+          "early": 0
+        },
+        "rolling": {
+          "save": 0,
+          "lost": 0,
+          "robust_save": 0,
+          "robust_lost": 0,
+          "stable_gain": 0,
+          "stable_loss": 0,
+          "first": 0,
+          "early": 0
+        },
+        "fixed": {
+          "save": 0,
+          "lost": 0,
+          "robust_save": 0,
+          "robust_lost": 0,
+          "stable_gain": 0,
+          "stable_loss": 0,
+          "first": 0,
+          "early": 0
+        },
+        "cold": {
+          "save": 0,
+          "lost": 0,
+          "robust_save": 0,
+          "robust_lost": 0,
+          "stable_gain": 0,
+          "stable_loss": 0,
+          "first": 0,
+          "early": 0
+        },
+        "tied": {
+          "save": 0,
+          "lost": 0,
+          "robust_save": 0,
+          "robust_lost": 0,
+          "stable_gain": 0,
+          "stable_loss": 0,
+          "first": 0,
+          "early": 0
+        },
+        "swapped": {
+          "save": 0,
+          "lost": 0,
+          "robust_save": 0,
+          "robust_lost": 0,
+          "stable_gain": 0,
+          "stable_loss": 0,
+          "first": 0,
+          "early": 0
+        }
+      }
+    },
+    "CL914": {
+      "n": 12,
+      "supported": 12,
+      "independent": 5,
+      "update_changes": 1,
+      "directional": {
+        "legal": {
+          "lookup": {
+            "n": 0,
+            "correct": 0,
+            "events": []
+          },
+          "phase": {
+            "n": 0,
+            "correct": 0,
+            "events": []
+          }
+        },
+        "stable": {
+          "lookup": {
+            "n": 0,
+            "correct": 0,
+            "events": []
+          },
+          "phase": {
+            "n": 0,
+            "correct": 0,
+            "events": []
+          }
+        }
+      },
+      "possible": {
+        "legal": 9,
+        "stable": 9
+      },
+      "roles": {
+        "rolling": {
+          "legal": 9,
+          "stable": 9,
+          "contact": 11,
+          "issued": 34.65458012342089,
+          "measured": 4.1100568735657745,
+          "rates": 350.1114780280673,
+          "travel": 30.598939021730224,
+          "first": false,
+          "early": 3,
+          "vs_rolling": {
+            "save": 0,
+            "lost": 0,
+            "robust_save": 0,
+            "robust_lost": 0,
+            "stable_gain": 0,
+            "stable_loss": 0,
+            "first": 0,
+            "early": 0
+          }
+        },
+        "lookup": {
+          "legal": 9,
+          "stable": 9,
+          "contact": 11,
+          "issued": 34.393579192016745,
+          "measured": 4.08645240106196,
+          "rates": 348.8738441585376,
+          "travel": 30.487803002260037,
+          "first": false,
+          "early": 3,
+          "vs_rolling": {
+            "save": 0,
+            "lost": 0,
+            "robust_save": 0,
+            "robust_lost": 0,
+            "stable_gain": 0,
+            "stable_loss": 0,
+            "first": 0,
+            "early": 0
+          }
+        },
+        "phase": {
+          "legal": 9,
+          "stable": 9,
+          "contact": 11,
+          "issued": 35.108967053667946,
+          "measured": 4.100745412936856,
+          "rates": 350.17042529507984,
+          "travel": 30.61603786210456,
+          "first": false,
+          "early": 3,
+          "vs_rolling": {
+            "save": 0,
+            "lost": 0,
+            "robust_save": 0,
+            "robust_lost": 0,
+            "stable_gain": 0,
+            "stable_loss": 0,
+            "first": 0,
+            "early": 0
+          }
+        },
+        "unit": {
+          "legal": 9,
+          "stable": 9,
+          "contact": 10,
+          "issued": 34.80730598810648,
+          "measured": 4.104288076968588,
+          "rates": 348.96640792198735,
+          "travel": 30.50954001571016,
+          "first": false,
+          "early": 3,
+          "vs_rolling": {
+            "save": 0,
+            "lost": 0,
+            "robust_save": 0,
+            "robust_lost": 0,
+            "stable_gain": 0,
+            "stable_loss": 0,
+            "first": 0,
+            "early": 0
+          }
+        },
+        "raw": {
+          "legal": 6,
+          "stable": 6,
+          "contact": 10,
+          "issued": 32.827996582111844,
+          "measured": 4.109987466907063,
+          "rates": 359.7316700831442,
+          "travel": 31.335676039173187,
+          "first": false,
+          "early": 2,
+          "vs_rolling": {
+            "save": 0,
+            "lost": 3,
+            "robust_save": 0,
+            "robust_lost": 3,
+            "stable_gain": 0,
+            "stable_loss": 3,
+            "first": 0,
+            "early": -1
+          }
+        },
+        "online": {
+          "legal": 9,
+          "stable": 9,
+          "contact": 11,
+          "issued": 34.880332057546624,
+          "measured": 4.076470905415636,
+          "rates": 349.58321549348756,
+          "travel": 30.534574029163444,
+          "first": false,
+          "early": 3,
+          "vs_rolling": {
+            "save": 0,
+            "lost": 0,
+            "robust_save": 0,
+            "robust_lost": 0,
+            "stable_gain": 0,
+            "stable_loss": 0,
+            "first": 0,
+            "early": 0
+          }
+        },
+        "tied": {
+          "legal": 9,
+          "stable": 9,
+          "contact": 10,
+          "issued": 34.85199161714505,
+          "measured": 4.103349483176465,
+          "rates": 349.66159020640305,
+          "travel": 30.561045353091735,
+          "first": false,
+          "early": 3,
+          "vs_rolling": {
+            "save": 0,
+            "lost": 0,
+            "robust_save": 0,
+            "robust_lost": 0,
+            "stable_gain": 0,
+            "stable_loss": 0,
+            "first": 0,
+            "early": 0
+          }
+        },
+        "swapped": {
+          "legal": 9,
+          "stable": 9,
+          "contact": 11,
+          "issued": 34.57014421129867,
+          "measured": 4.119082270259058,
+          "rates": 349.5342951841906,
+          "travel": 30.557523299961186,
+          "first": false,
+          "early": 3,
+          "vs_rolling": {
+            "save": 0,
+            "lost": 0,
+            "robust_save": 0,
+            "robust_lost": 0,
+            "stable_gain": 0,
+            "stable_loss": 0,
+            "first": 0,
+            "early": 0
+          }
+        },
+        "fixed": {
+          "legal": 9,
+          "stable": 9,
+          "contact": 11,
+          "issued": 34.87311903478755,
+          "measured": 4.074965846448779,
+          "rates": 349.5206312201343,
+          "travel": 30.52271009738571,
+          "first": false,
+          "early": 3,
+          "vs_rolling": {
+            "save": 0,
+            "lost": 0,
+            "robust_save": 0,
+            "robust_lost": 0,
+            "stable_gain": 0,
+            "stable_loss": 0,
+            "first": 0,
+            "early": 0
+          }
+        },
+        "cold": {
+          "legal": 9,
+          "stable": 9,
+          "contact": 11,
+          "issued": 34.81610441508928,
+          "measured": 4.110954931148233,
+          "rates": 350.76011426233333,
+          "travel": 30.6467331052089,
+          "first": false,
+          "early": 3,
+          "vs_rolling": {
+            "save": 0,
+            "lost": 0,
+            "robust_save": 0,
+            "robust_lost": 0,
+            "stable_gain": 0,
+            "stable_loss": 0,
+            "first": 0,
+            "early": 0
+          }
+        }
+      },
+      "online": {
+        "unit": {
+          "save": 0,
+          "lost": 0,
+          "robust_save": 0,
+          "robust_lost": 0,
+          "stable_gain": 0,
+          "stable_loss": 0,
+          "first": 0,
+          "early": 0
+        },
+        "rolling": {
+          "save": 0,
+          "lost": 0,
+          "robust_save": 0,
+          "robust_lost": 0,
+          "stable_gain": 0,
+          "stable_loss": 0,
+          "first": 0,
+          "early": 0
+        },
+        "fixed": {
+          "save": 0,
+          "lost": 0,
+          "robust_save": 0,
+          "robust_lost": 0,
+          "stable_gain": 0,
+          "stable_loss": 0,
+          "first": 0,
+          "early": 0
+        },
+        "cold": {
+          "save": 0,
+          "lost": 0,
+          "robust_save": 0,
+          "robust_lost": 0,
+          "stable_gain": 0,
+          "stable_loss": 0,
+          "first": 0,
+          "early": 0
+        },
+        "tied": {
+          "save": 0,
+          "lost": 0,
+          "robust_save": 0,
+          "robust_lost": 0,
+          "stable_gain": 0,
+          "stable_loss": 0,
+          "first": 0,
+          "early": 0
+        },
+        "swapped": {
+          "save": 0,
+          "lost": 0,
+          "robust_save": 0,
+          "robust_lost": 0,
+          "stable_gain": 0,
+          "stable_loss": 0,
+          "first": 0,
+          "early": 0
+        }
+      }
+    }
+  },
+  "details": {
+    "CL909": [
+      {
+        "id": 10728,
+        "leg": 6,
+        "game": 1,
+        "gain": 0.5086940116260507,
+        "n": 292,
+        "supported": true,
+        "choice": {
+          "online": 2,
+          "tied": 3,
+          "swapped": 1,
+          "fixed": 2,
+          "cold": 3
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 2.505219771767356,
+            "issued": 2.979606033906352,
+            "measured": 0.4078217029183576,
+            "rates": 28.36278125177047,
+            "travel": 2.5895910660487043
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 2.4819604906164487,
+            "issued": 2.90754124743547,
+            "measured": 0.38958131528256956,
+            "rates": 27.28563845802079,
+            "travel": 2.477504574947268
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.1441869126915578,
+            "issued": 3.3024405679746804,
+            "measured": 0.44006794499822427,
+            "rates": 28.33449284520781,
+            "travel": 2.6001790646611687
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.0923211356105853,
+            "issued": 2.978487042828138,
+            "measured": 0.40437871611169385,
+            "rates": 27.25817075793158,
+            "travel": 2.4901124190198227
+          },
+          "raw": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 4.232866388672309,
+            "issued": 3.0830208323529487,
+            "measured": 0.429248948003045,
+            "rates": 29.622140514732234,
+            "travel": 2.6852070192962953
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.1441869126915578,
+            "issued": 3.3024405679746804,
+            "measured": 0.44006794499822427,
+            "rates": 28.33449284520781,
+            "travel": 2.6001790646611687
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.0923211356105853,
+            "issued": 2.978487042828138,
+            "measured": 0.40437871611169385,
+            "rates": 27.25817075793158,
+            "travel": 2.4901124190198227
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 2.4819604906164487,
+            "issued": 2.90754124743547,
+            "measured": 0.38958131528256956,
+            "rates": 27.28563845802079,
+            "travel": 2.477504574947268
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.1441869126915578,
+            "issued": 3.3024405679746804,
+            "measured": 0.44006794499822427,
+            "rates": 28.33449284520781,
+            "travel": 2.6001790646611687
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.0923211356105853,
+            "issued": 2.978487042828138,
+            "measured": 0.40437871611169385,
+            "rates": 27.25817075793158,
+            "travel": 2.4901124190198227
+          }
+        }
+      },
+      {
+        "id": 8887,
+        "leg": 2,
+        "game": 3,
+        "gain": 1.1241779493054638,
+        "n": 301,
+        "supported": true,
+        "choice": {
+          "online": 3,
+          "tied": 3,
+          "swapped": 3,
+          "fixed": 3,
+          "cold": 3
+        },
+        "detail": {
+          "rolling": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 3.656368921743708,
+            "issued": 4.027063281662866,
+            "measured": 0.3714087387518522,
+            "rates": 30.58529125365982,
+            "travel": 2.5949949106856467
+          },
+          "lookup": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 3.2439460075366284,
+            "issued": 3.7491297828389483,
+            "measured": 0.3239513521365345,
+            "rates": 33.322688930914985,
+            "travel": 2.736799286152401
+          },
+          "phase": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 2.798221076460321,
+            "issued": 3.9750810034498336,
+            "measured": 0.38679985889197865,
+            "rates": 30.094339494812715,
+            "travel": 2.5470821753595727
+          },
+          "unit": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 2.232530671831037,
+            "issued": 3.6792327097851416,
+            "measured": 0.3253971195455835,
+            "rates": 32.93141187677698,
+            "travel": 2.7176268929576963
+          },
+          "raw": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 9.665954222647091,
+            "issued": 2.036670737078585,
+            "measured": 0.1921047058058924,
+            "rates": 48.42792645226714,
+            "travel": 3.4412549493449522
+          },
+          "online": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 2.232530671831037,
+            "issued": 3.6792327097851416,
+            "measured": 0.3253971195455835,
+            "rates": 32.93141187677698,
+            "travel": 2.7176268929576963
+          },
+          "tied": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 2.232530671831037,
+            "issued": 3.6792327097851416,
+            "measured": 0.3253971195455835,
+            "rates": 32.93141187677698,
+            "travel": 2.7176268929576963
+          },
+          "swapped": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 2.232530671831037,
+            "issued": 3.6792327097851416,
+            "measured": 0.3253971195455835,
+            "rates": 32.93141187677698,
+            "travel": 2.7176268929576963
+          },
+          "fixed": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 2.232530671831037,
+            "issued": 3.6792327097851416,
+            "measured": 0.3253971195455835,
+            "rates": 32.93141187677698,
+            "travel": 2.7176268929576963
+          },
+          "cold": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 2.232530671831037,
+            "issued": 3.6792327097851416,
+            "measured": 0.3253971195455835,
+            "rates": 32.93141187677698,
+            "travel": 2.7176268929576963
+          }
+        }
+      },
+      {
+        "id": 7270,
+        "leg": 10,
+        "game": 5,
+        "gain": 0.8680941194501566,
+        "n": 322,
+        "supported": true,
+        "choice": {
+          "online": 0,
+          "tied": 0,
+          "swapped": 0,
+          "fixed": 0,
+          "cold": 1
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.0427136790487637,
+            "issued": 2.775219715907496,
+            "measured": 0.24791822594260265,
+            "rates": 26.27778123817916,
+            "travel": 2.2146843747951785
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.0779185098109136,
+            "issued": 2.749655637960945,
+            "measured": 0.25392798866900057,
+            "rates": 26.482701959755154,
+            "travel": 2.2479879823379134
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.9653947629449688,
+            "issued": 3.105294356286655,
+            "measured": 0.27191381870309594,
+            "rates": 26.498452838893222,
+            "travel": 2.270060814661787
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.0033162739830075,
+            "issued": 3.0481681515796177,
+            "measured": 0.26495284379041584,
+            "rates": 26.682551707099286,
+            "travel": 2.2891544866941365
+          },
+          "raw": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 9.127168294627596,
+            "issued": 1.8015276949488528,
+            "measured": 0.13396045418844738,
+            "rates": 19.558077419634635,
+            "travel": 1.577985295901132
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.0427136790487637,
+            "issued": 2.775219715907496,
+            "measured": 0.24791822594260265,
+            "rates": 26.27778123817916,
+            "travel": 2.2146843747951785
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.0427136790487637,
+            "issued": 2.775219715907496,
+            "measured": 0.24791822594260265,
+            "rates": 26.27778123817916,
+            "travel": 2.2146843747951785
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.0427136790487637,
+            "issued": 2.775219715907496,
+            "measured": 0.24791822594260265,
+            "rates": 26.27778123817916,
+            "travel": 2.2146843747951785
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.0427136790487637,
+            "issued": 2.775219715907496,
+            "measured": 0.24791822594260265,
+            "rates": 26.27778123817916,
+            "travel": 2.2146843747951785
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.0779185098109136,
+            "issued": 2.749655637960945,
+            "measured": 0.25392798866900057,
+            "rates": 26.482701959755154,
+            "travel": 2.2479879823379134
+          }
+        }
+      },
+      {
+        "id": 5697,
+        "leg": 2,
+        "game": 7,
+        "gain": 0.896816933163362,
+        "n": 338,
+        "supported": true,
+        "choice": {
+          "online": 3,
+          "tied": 3,
+          "swapped": 3,
+          "fixed": 3,
+          "cold": 3
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.0357172917109785,
+            "issued": 2.962594023875658,
+            "measured": 0.39177797374104106,
+            "rates": 29.079204028929478,
+            "travel": 2.667815406213036
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.04115093800808,
+            "issued": 2.9332811602219544,
+            "measured": 0.396900761298131,
+            "rates": 28.87476318270905,
+            "travel": 2.646518982278617
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.7210345982054687,
+            "issued": 2.9998076853205227,
+            "measured": 0.4071861043170279,
+            "rates": 29.087360731663516,
+            "travel": 2.6739420431830285
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.7288181248948891,
+            "issued": 2.9703780499340318,
+            "measured": 0.40784403564345073,
+            "rates": 28.881781017110157,
+            "travel": 2.6558343586773323
+          },
+          "raw": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 3.8359407121666655,
+            "issued": 2.963645507032928,
+            "measured": 0.40715957987519946,
+            "rates": 30.979070320832786,
+            "travel": 2.826478514368992
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.7288181248948891,
+            "issued": 2.9703780499340318,
+            "measured": 0.40784403564345073,
+            "rates": 28.881781017110157,
+            "travel": 2.6558343586773323
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.7288181248948891,
+            "issued": 2.9703780499340318,
+            "measured": 0.40784403564345073,
+            "rates": 28.881781017110157,
+            "travel": 2.6558343586773323
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.7288181248948891,
+            "issued": 2.9703780499340318,
+            "measured": 0.40784403564345073,
+            "rates": 28.881781017110157,
+            "travel": 2.6558343586773323
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.7288181248948891,
+            "issued": 2.9703780499340318,
+            "measured": 0.40784403564345073,
+            "rates": 28.881781017110157,
+            "travel": 2.6558343586773323
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.7288181248948891,
+            "issued": 2.9703780499340318,
+            "measured": 0.40784403564345073,
+            "rates": 28.881781017110157,
+            "travel": 2.6558343586773323
+          }
+        }
+      },
+      {
+        "id": 5697,
+        "leg": 4,
+        "game": 7,
+        "gain": 0.9091412671178821,
+        "n": 340,
+        "supported": true,
+        "choice": {
+          "online": 2,
+          "tied": 3,
+          "swapped": 1,
+          "fixed": 2,
+          "cold": 2
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.80375265661563,
+            "issued": 3.026145948837609,
+            "measured": 0.40354164348645377,
+            "rates": 26.761746933032573,
+            "travel": 2.443293384201845
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.7953867874437163,
+            "issued": 2.927200823511979,
+            "measured": 0.400291048669165,
+            "rates": 26.461769801149497,
+            "travel": 2.417308962312273
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.5275546912974132,
+            "issued": 3.0839558447481505,
+            "measured": 0.4076835829368396,
+            "rates": 26.78459289673667,
+            "travel": 2.447678344729806
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.5147191087702705,
+            "issued": 2.9847457253182035,
+            "measured": 0.4021251224971901,
+            "rates": 26.486437421287064,
+            "travel": 2.421072082837312
+          },
+          "raw": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 4.569821795085419,
+            "issued": 2.9943860336257844,
+            "measured": 0.39475208633548675,
+            "rates": 28.80981462380955,
+            "travel": 2.5651234425846368
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.5275546912974132,
+            "issued": 3.0839558447481505,
+            "measured": 0.4076835829368396,
+            "rates": 26.78459289673667,
+            "travel": 2.447678344729806
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.5147191087702705,
+            "issued": 2.9847457253182035,
+            "measured": 0.4021251224971901,
+            "rates": 26.486437421287064,
+            "travel": 2.421072082837312
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.7953867874437163,
+            "issued": 2.927200823511979,
+            "measured": 0.400291048669165,
+            "rates": 26.461769801149497,
+            "travel": 2.417308962312273
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.5275546912974132,
+            "issued": 3.0839558447481505,
+            "measured": 0.4076835829368396,
+            "rates": 26.78459289673667,
+            "travel": 2.447678344729806
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.5275546912974132,
+            "issued": 3.0839558447481505,
+            "measured": 0.4076835829368396,
+            "rates": 26.78459289673667,
+            "travel": 2.447678344729806
+          }
+        }
+      },
+      {
+        "id": 5697,
+        "leg": 7,
+        "game": 7,
+        "gain": 0.9196747471397427,
+        "n": 343,
+        "supported": true,
+        "choice": {
+          "online": 2,
+          "tied": 3,
+          "swapped": 1,
+          "fixed": 2,
+          "cold": 2
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.9335105018006776,
+            "issued": 2.9602503898492847,
+            "measured": 0.3579396655748795,
+            "rates": 26.125012102905384,
+            "travel": 2.3056094708802157
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.8272789373968205,
+            "issued": 2.9743417306777538,
+            "measured": 0.37231837483682456,
+            "rates": 25.58638736275151,
+            "travel": 2.266917422643795
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.5767374125801116,
+            "issued": 2.942971336241367,
+            "measured": 0.4122147312184006,
+            "rates": 26.11408736127828,
+            "travel": 2.376370726272003
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.38154243061271853,
+            "issued": 2.9579315069272853,
+            "measured": 0.3547652056014787,
+            "rates": 25.580915449941575,
+            "travel": 2.2566861287771385
+          },
+          "raw": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 10.231651583399614,
+            "issued": 3.1654706927442806,
+            "measured": 0.4156641348934518,
+            "rates": 33.10803930291112,
+            "travel": 2.941906788183513
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.5767374125801116,
+            "issued": 2.942971336241367,
+            "measured": 0.4122147312184006,
+            "rates": 26.11408736127828,
+            "travel": 2.376370726272003
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.38154243061271853,
+            "issued": 2.9579315069272853,
+            "measured": 0.3547652056014787,
+            "rates": 25.580915449941575,
+            "travel": 2.2566861287771385
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.8272789373968205,
+            "issued": 2.9743417306777538,
+            "measured": 0.37231837483682456,
+            "rates": 25.58638736275151,
+            "travel": 2.266917422643795
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.5767374125801116,
+            "issued": 2.942971336241367,
+            "measured": 0.4122147312184006,
+            "rates": 26.11408736127828,
+            "travel": 2.376370726272003
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.5767374125801116,
+            "issued": 2.942971336241367,
+            "measured": 0.4122147312184006,
+            "rates": 26.11408736127828,
+            "travel": 2.376370726272003
+          }
+        }
+      },
+      {
+        "id": 3966,
+        "leg": 3,
+        "game": 8,
+        "gain": 0.943186060386379,
+        "n": 350,
+        "supported": true,
+        "choice": {
+          "online": 3,
+          "tied": 3,
+          "swapped": 3,
+          "fixed": 3,
+          "cold": 3
+        },
+        "detail": {
+          "rolling": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 1.1246122043251914,
+            "issued": 2.183261352124018,
+            "measured": 0.20850251421402477,
+            "rates": 23.96839478003743,
+            "travel": 1.8810594354910521
+          },
+          "lookup": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 1.114453447298644,
+            "issued": 2.178792540939126,
+            "measured": 0.20798011931431087,
+            "rates": 23.947459030001447,
+            "travel": 1.879600097756969
+          },
+          "phase": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 1.0380614016875795,
+            "issued": 2.1871033059160077,
+            "measured": 0.20971553113261848,
+            "rates": 24.07400499839232,
+            "travel": 1.8901267492554117
+          },
+          "unit": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 1.027046907279433,
+            "issued": 2.1825925498691072,
+            "measured": 0.20914466803970833,
+            "rates": 24.053081697376037,
+            "travel": 1.8886323366661402
+          },
+          "raw": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 2.917979163999224,
+            "issued": 2.059215078953589,
+            "measured": 0.19129437272405952,
+            "rates": 22.931470567059616,
+            "travel": 1.809790490377834
+          },
+          "online": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 1.027046907279433,
+            "issued": 2.1825925498691072,
+            "measured": 0.20914466803970833,
+            "rates": 24.053081697376037,
+            "travel": 1.8886323366661402
+          },
+          "tied": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 1.027046907279433,
+            "issued": 2.1825925498691072,
+            "measured": 0.20914466803970833,
+            "rates": 24.053081697376037,
+            "travel": 1.8886323366661402
+          },
+          "swapped": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 1.027046907279433,
+            "issued": 2.1825925498691072,
+            "measured": 0.20914466803970833,
+            "rates": 24.053081697376037,
+            "travel": 1.8886323366661402
+          },
+          "fixed": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 1.027046907279433,
+            "issued": 2.1825925498691072,
+            "measured": 0.20914466803970833,
+            "rates": 24.053081697376037,
+            "travel": 1.8886323366661402
+          },
+          "cold": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 1.027046907279433,
+            "issued": 2.1825925498691072,
+            "measured": 0.20914466803970833,
+            "rates": 24.053081697376037,
+            "travel": 1.8886323366661402
+          }
+        }
+      },
+      {
+        "id": 5663,
+        "leg": 2,
+        "game": 9,
+        "gain": 0.9483382251782072,
+        "n": 353,
+        "supported": true,
+        "choice": {
+          "online": 2,
+          "tied": 3,
+          "swapped": 1,
+          "fixed": 2,
+          "cold": 2
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.3030109921562127,
+            "issued": 3.1742153032886264,
+            "measured": 0.4050409984483971,
+            "rates": 32.62817232269814,
+            "travel": 2.9101228642080588
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.4115441795971895,
+            "issued": 3.267830347332978,
+            "measured": 0.40609989746438313,
+            "rates": 32.88050348372382,
+            "travel": 2.919811627600282
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.5685168970626133,
+            "issued": 3.209231225654559,
+            "measured": 0.4244421255737655,
+            "rates": 32.649721266351115,
+            "travel": 2.950680347429647
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.6597784736662038,
+            "issued": 3.304031302084329,
+            "measured": 0.4262039914132726,
+            "rates": 32.87862528203615,
+            "travel": 2.9632759460132028
+          },
+          "raw": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 11.705298906464243,
+            "issued": 3.278187714470829,
+            "measured": 0.38495729192789124,
+            "rates": 39.45536794855527,
+            "travel": 3.445963211948419
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.5685168970626133,
+            "issued": 3.209231225654559,
+            "measured": 0.4244421255737655,
+            "rates": 32.649721266351115,
+            "travel": 2.950680347429647
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.6597784736662038,
+            "issued": 3.304031302084329,
+            "measured": 0.4262039914132726,
+            "rates": 32.87862528203615,
+            "travel": 2.9632759460132028
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.4115441795971895,
+            "issued": 3.267830347332978,
+            "measured": 0.40609989746438313,
+            "rates": 32.88050348372382,
+            "travel": 2.919811627600282
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.5685168970626133,
+            "issued": 3.209231225654559,
+            "measured": 0.4244421255737655,
+            "rates": 32.649721266351115,
+            "travel": 2.950680347429647
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.5685168970626133,
+            "issued": 3.209231225654559,
+            "measured": 0.4244421255737655,
+            "rates": 32.649721266351115,
+            "travel": 2.950680347429647
+          }
+        }
+      },
+      {
+        "id": 4905,
+        "leg": 3,
+        "game": 10,
+        "gain": 0.9415170126828251,
+        "n": 358,
+        "supported": true,
+        "choice": {
+          "online": 2,
+          "tied": 3,
+          "swapped": 1,
+          "fixed": 2,
+          "cold": 2
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.6594439608733687,
+            "issued": 2.911305176673822,
+            "measured": 0.30683296792550546,
+            "rates": 24.68859871259024,
+            "travel": 2.150091392234041
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.6375869976538419,
+            "issued": 2.8940722184461203,
+            "measured": 0.3071299591443254,
+            "rates": 24.570619980230106,
+            "travel": 2.139645525586789
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.5319357365375136,
+            "issued": 2.930983566156654,
+            "measured": 0.3078538383248566,
+            "rates": 24.697397426196144,
+            "travel": 2.1490083824572794
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.5045854435579669,
+            "issued": 2.91384256575388,
+            "measured": 0.3055498992463403,
+            "rates": 24.579866091296655,
+            "travel": 2.138461857453409
+          },
+          "raw": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 5.07164837050526,
+            "issued": 3.1028648577931848,
+            "measured": 0.3886193223000169,
+            "rates": 27.23405367624236,
+            "travel": 2.412927128979917
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.5319357365375136,
+            "issued": 2.930983566156654,
+            "measured": 0.3078538383248566,
+            "rates": 24.697397426196144,
+            "travel": 2.1490083824572794
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.5045854435579669,
+            "issued": 2.91384256575388,
+            "measured": 0.3055498992463403,
+            "rates": 24.579866091296655,
+            "travel": 2.138461857453409
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.6375869976538419,
+            "issued": 2.8940722184461203,
+            "measured": 0.3071299591443254,
+            "rates": 24.570619980230106,
+            "travel": 2.139645525586789
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.5319357365375136,
+            "issued": 2.930983566156654,
+            "measured": 0.3078538383248566,
+            "rates": 24.697397426196144,
+            "travel": 2.1490083824572794
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.5319357365375136,
+            "issued": 2.930983566156654,
+            "measured": 0.3078538383248566,
+            "rates": 24.697397426196144,
+            "travel": 2.1490083824572794
+          }
+        }
+      },
+      {
+        "id": 15040,
+        "leg": 2,
+        "game": 13,
+        "gain": 0.9472559754423286,
+        "n": 388,
+        "supported": true,
+        "choice": {
+          "online": 2,
+          "tied": 3,
+          "swapped": 1,
+          "fixed": 3,
+          "cold": 2
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.6448549090763922,
+            "issued": 2.7669078106755283,
+            "measured": 0.36221505061549314,
+            "rates": 22.537856324642924,
+            "travel": 2.0321405161009944
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.6448400055749572,
+            "issued": 2.7669130618764015,
+            "measured": 0.362214351555164,
+            "rates": 22.537825797953225,
+            "travel": 2.03213753995986
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.644846149401275,
+            "issued": 2.766906045899733,
+            "measured": 0.3622152205919488,
+            "rates": 22.537854268462986,
+            "travel": 2.0321408485717374
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.6448312456973843,
+            "issued": 2.766911297105735,
+            "measured": 0.3622145215448829,
+            "rates": 22.537823741786454,
+            "travel": 2.0321378724436165
+          },
+          "raw": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.6452799847974573,
+            "issued": 2.766845194417918,
+            "measured": 0.36222454702094375,
+            "rates": 22.538441497029826,
+            "travel": 2.0321879877238844
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.644846149401275,
+            "issued": 2.766906045899733,
+            "measured": 0.3622152205919488,
+            "rates": 22.537854268462986,
+            "travel": 2.0321408485717374
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.6448312456973843,
+            "issued": 2.766911297105735,
+            "measured": 0.3622145215448829,
+            "rates": 22.537823741786454,
+            "travel": 2.0321378724436165
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.6448400055749572,
+            "issued": 2.7669130618764015,
+            "measured": 0.362214351555164,
+            "rates": 22.537825797953225,
+            "travel": 2.03213753995986
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.6448312456973843,
+            "issued": 2.766911297105735,
+            "measured": 0.3622145215448829,
+            "rates": 22.537823741786454,
+            "travel": 2.0321378724436165
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.644846149401275,
+            "issued": 2.766906045899733,
+            "measured": 0.3622152205919488,
+            "rates": 22.537854268462986,
+            "travel": 2.0321408485717374
+          }
+        }
+      },
+      {
+        "id": 15040,
+        "leg": 5,
+        "game": 13,
+        "gain": 0.9473073410665329,
+        "n": 391,
+        "supported": true,
+        "choice": {
+          "online": 0,
+          "tied": 0,
+          "swapped": 0,
+          "fixed": 0,
+          "cold": 0
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.3059165071316332,
+            "issued": 3.0651601076350605,
+            "measured": 0.3462937231446071,
+            "rates": 23.57280041036268,
+            "travel": 2.055607714182155
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.3295985951027744,
+            "issued": 3.0427549154148106,
+            "measured": 0.34367433826517574,
+            "rates": 23.447008188312694,
+            "travel": 2.0450722822556537
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.100316574430452,
+            "issued": 3.0753940344793693,
+            "measured": 0.34875230807077007,
+            "rates": 23.562304565164165,
+            "travel": 2.0535299492652985
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.1283222343226031,
+            "issued": 3.053118088136683,
+            "measured": 0.3450762712795056,
+            "rates": 23.435930711246108,
+            "travel": 2.0421687984019683
+          },
+          "raw": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 6.219734048255968,
+            "issued": 3.1922013874110036,
+            "measured": 0.42301007675131314,
+            "rates": 24.834891626238626,
+            "travel": 2.2687646331532747
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.3059165071316332,
+            "issued": 3.0651601076350605,
+            "measured": 0.3462937231446071,
+            "rates": 23.57280041036268,
+            "travel": 2.055607714182155
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.3059165071316332,
+            "issued": 3.0651601076350605,
+            "measured": 0.3462937231446071,
+            "rates": 23.57280041036268,
+            "travel": 2.055607714182155
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.3059165071316332,
+            "issued": 3.0651601076350605,
+            "measured": 0.3462937231446071,
+            "rates": 23.57280041036268,
+            "travel": 2.055607714182155
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.3059165071316332,
+            "issued": 3.0651601076350605,
+            "measured": 0.3462937231446071,
+            "rates": 23.57280041036268,
+            "travel": 2.055607714182155
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.3059165071316332,
+            "issued": 3.0651601076350605,
+            "measured": 0.3462937231446071,
+            "rates": 23.57280041036268,
+            "travel": 2.055607714182155
+          }
+        }
+      },
+      {
+        "id": 15040,
+        "leg": 10,
+        "game": 13,
+        "gain": 0.9553825716408909,
+        "n": 396,
+        "supported": true,
+        "choice": {
+          "online": 3,
+          "tied": 3,
+          "swapped": 3,
+          "fixed": 3,
+          "cold": 3
+        },
+        "detail": {
+          "rolling": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 0.9185783003022984,
+            "issued": 1.846343326310658,
+            "measured": 0.19058229490971035,
+            "rates": 23.61023544852965,
+            "travel": 1.910972922050071
+          },
+          "lookup": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 0.9187755763026016,
+            "issued": 1.8462972599935863,
+            "measured": 0.19058523258251314,
+            "rates": 23.607051412137984,
+            "travel": 1.9106961154766502
+          },
+          "phase": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 0.9141974259037855,
+            "issued": 1.8465206142713666,
+            "measured": 0.19060816879263062,
+            "rates": 23.61333547317134,
+            "travel": 1.9112330753993336
+          },
+          "unit": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 0.9143956470549418,
+            "issued": 1.8464745370125766,
+            "measured": 0.1906065588491241,
+            "rates": 23.61015153543667,
+            "travel": 1.910956263398068
+          },
+          "raw": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 1.0113806358657822,
+            "issued": 1.8429891753413414,
+            "measured": 0.18998655177562027,
+            "rates": 23.612426610591367,
+            "travel": 1.9113805334978944
+          },
+          "online": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 0.9143956470549418,
+            "issued": 1.8464745370125766,
+            "measured": 0.1906065588491241,
+            "rates": 23.61015153543667,
+            "travel": 1.910956263398068
+          },
+          "tied": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 0.9143956470549418,
+            "issued": 1.8464745370125766,
+            "measured": 0.1906065588491241,
+            "rates": 23.61015153543667,
+            "travel": 1.910956263398068
+          },
+          "swapped": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 0.9143956470549418,
+            "issued": 1.8464745370125766,
+            "measured": 0.1906065588491241,
+            "rates": 23.61015153543667,
+            "travel": 1.910956263398068
+          },
+          "fixed": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 0.9143956470549418,
+            "issued": 1.8464745370125766,
+            "measured": 0.1906065588491241,
+            "rates": 23.61015153543667,
+            "travel": 1.910956263398068
+          },
+          "cold": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 0.9143956470549418,
+            "issued": 1.8464745370125766,
+            "measured": 0.1906065588491241,
+            "rates": 23.61015153543667,
+            "travel": 1.910956263398068
+          }
+        }
+      },
+      {
+        "id": 15537,
+        "leg": 2,
+        "game": 14,
+        "gain": 0.956103825379756,
+        "n": 399,
+        "supported": true,
+        "choice": {
+          "online": 0,
+          "tied": 0,
+          "swapped": 0,
+          "fixed": 0,
+          "cold": 0
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.19931875877336275,
+            "issued": 3.1530369546889614,
+            "measured": 0.37103406174370834,
+            "rates": 24.89309119839374,
+            "travel": 2.2020661444861753
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.13629888191495185,
+            "issued": 3.144144294759593,
+            "measured": 0.36438471597186795,
+            "rates": 24.75545192346382,
+            "travel": 2.1832676251562426
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.3923462360690581,
+            "issued": 3.1313373589840423,
+            "measured": 0.36462815681597355,
+            "rates": 24.90859463441793,
+            "travel": 2.2044365195953435
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.3643967433579354,
+            "issued": 3.122520204463838,
+            "measured": 0.3651402918209427,
+            "rates": 24.768930191538594,
+            "travel": 2.1879293464745317
+          },
+          "raw": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 7.169884614313947,
+            "issued": 3.147351932954746,
+            "measured": 0.41600463759036654,
+            "rates": 30.09383274173307,
+            "travel": 2.6781817709745557
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.19931875877336275,
+            "issued": 3.1530369546889614,
+            "measured": 0.37103406174370834,
+            "rates": 24.89309119839374,
+            "travel": 2.2020661444861753
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.19931875877336275,
+            "issued": 3.1530369546889614,
+            "measured": 0.37103406174370834,
+            "rates": 24.89309119839374,
+            "travel": 2.2020661444861753
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.19931875877336275,
+            "issued": 3.1530369546889614,
+            "measured": 0.37103406174370834,
+            "rates": 24.89309119839374,
+            "travel": 2.2020661444861753
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.19931875877336275,
+            "issued": 3.1530369546889614,
+            "measured": 0.37103406174370834,
+            "rates": 24.89309119839374,
+            "travel": 2.2020661444861753
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.19931875877336275,
+            "issued": 3.1530369546889614,
+            "measured": 0.37103406174370834,
+            "rates": 24.89309119839374,
+            "travel": 2.2020661444861753
+          }
+        }
+      },
+      {
+        "id": 11812,
+        "leg": 10,
+        "game": 15,
+        "gain": 0.9576993538308042,
+        "n": 413,
+        "supported": true,
+        "choice": {
+          "online": 2,
+          "tied": 3,
+          "swapped": 1,
+          "fixed": 2,
+          "cold": 3
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.9892170468721527,
+            "issued": 2.9706691743674316,
+            "measured": 0.4065939895462427,
+            "rates": 27.31450412440255,
+            "travel": 2.4941320334335404
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.9886725830074714,
+            "issued": 2.982458480738612,
+            "measured": 0.4080234680091126,
+            "rates": 27.35101972063632,
+            "travel": 2.4971702126022426
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.9117432289520752,
+            "issued": 2.9833293305609647,
+            "measured": 0.404700350035037,
+            "rates": 27.311651354035163,
+            "travel": 2.493891893125725
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.9111524713834445,
+            "issued": 2.9951206302365208,
+            "measured": 0.40808552497430894,
+            "rates": 27.348166476781447,
+            "travel": 2.49686249852932
+          },
+          "raw": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 2.8374449737118175,
+            "issued": 2.9851649210140643,
+            "measured": 0.40727431981202844,
+            "rates": 28.409400121262138,
+            "travel": 2.5664770867571027
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.9117432289520752,
+            "issued": 2.9833293305609647,
+            "measured": 0.404700350035037,
+            "rates": 27.311651354035163,
+            "travel": 2.493891893125725
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.9111524713834445,
+            "issued": 2.9951206302365208,
+            "measured": 0.40808552497430894,
+            "rates": 27.348166476781447,
+            "travel": 2.49686249852932
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.9886725830074714,
+            "issued": 2.982458480738612,
+            "measured": 0.4080234680091126,
+            "rates": 27.35101972063632,
+            "travel": 2.4971702126022426
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.9117432289520752,
+            "issued": 2.9833293305609647,
+            "measured": 0.404700350035037,
+            "rates": 27.311651354035163,
+            "travel": 2.493891893125725
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.9111524713834445,
+            "issued": 2.9951206302365208,
+            "measured": 0.40808552497430894,
+            "rates": 27.348166476781447,
+            "travel": 2.49686249852932
+          }
+        }
+      },
+      {
+        "id": 3691,
+        "leg": 2,
+        "game": 21,
+        "gain": 0.9442762574997863,
+        "n": 440,
+        "supported": true,
+        "choice": {
+          "online": 2,
+          "tied": 0,
+          "swapped": 1,
+          "fixed": 2,
+          "cold": 2
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.5004459695029455,
+            "issued": 3.415640673391356,
+            "measured": 0.4690648574345624,
+            "rates": 33.14919429468744,
+            "travel": 3.016319350390565
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.4162687038752981,
+            "issued": 3.401333860592429,
+            "measured": 0.4678039920594639,
+            "rates": 32.95414864311508,
+            "travel": 2.9990460378857247
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.3254068143871012,
+            "issued": 3.4168838608647176,
+            "measured": 0.4677171466465946,
+            "rates": 33.13572734921358,
+            "travel": 3.0171465172207874
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.2293014918248277,
+            "issued": 3.397105067815848,
+            "measured": 0.4681643319637778,
+            "rates": 32.94558077000583,
+            "travel": 3.0005157766661665
+          },
+          "raw": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 6.367813038540417,
+            "issued": 3.2075050606057642,
+            "measured": 0.4446272040677595,
+            "rates": 35.46856776094852,
+            "travel": 3.219912048539088
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.3254068143871012,
+            "issued": 3.4168838608647176,
+            "measured": 0.4677171466465946,
+            "rates": 33.13572734921358,
+            "travel": 3.0171465172207874
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.5004459695029455,
+            "issued": 3.415640673391356,
+            "measured": 0.4690648574345624,
+            "rates": 33.14919429468744,
+            "travel": 3.016319350390565
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.4162687038752981,
+            "issued": 3.401333860592429,
+            "measured": 0.4678039920594639,
+            "rates": 32.95414864311508,
+            "travel": 2.9990460378857247
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.3254068143871012,
+            "issued": 3.4168838608647176,
+            "measured": 0.4677171466465946,
+            "rates": 33.13572734921358,
+            "travel": 3.0171465172207874
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.3254068143871012,
+            "issued": 3.4168838608647176,
+            "measured": 0.4677171466465946,
+            "rates": 33.13572734921358,
+            "travel": 3.0171465172207874
+          }
+        }
+      },
+      {
+        "id": 3691,
+        "leg": 6,
+        "game": 21,
+        "gain": 0.952348957334057,
+        "n": 444,
+        "supported": true,
+        "choice": {
+          "online": 1,
+          "tied": 0,
+          "swapped": 2,
+          "fixed": 2,
+          "cold": 1
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": false,
+            "award": [
+              true,
+              false,
+              true
+            ],
+            "contact": true,
+            "optical": 0.8449423072849027,
+            "issued": 3.4731702655864423,
+            "measured": 0.33487237679036164,
+            "rates": 31.607835645861776,
+            "travel": 2.727376377655509
+          },
+          "lookup": {
+            "legal": true,
+            "stable": false,
+            "award": [
+              true,
+              false,
+              true
+            ],
+            "contact": true,
+            "optical": 0.8809255737247086,
+            "issued": 3.416894122855736,
+            "measured": 0.34031374634497,
+            "rates": 30.966316294005633,
+            "travel": 2.680976161267677
+          },
+          "phase": {
+            "legal": true,
+            "stable": false,
+            "award": [
+              true,
+              false,
+              true
+            ],
+            "contact": true,
+            "optical": 1.440028764798625,
+            "issued": 3.550842852752643,
+            "measured": 0.3365057808701864,
+            "rates": 31.58206721955405,
+            "travel": 2.741504204770953
+          },
+          "unit": {
+            "legal": true,
+            "stable": false,
+            "award": [
+              true,
+              false,
+              true
+            ],
+            "contact": true,
+            "optical": 1.4614325873093583,
+            "issued": 3.492564723516768,
+            "measured": 0.3509699085511089,
+            "rates": 30.9252402303922,
+            "travel": 2.690410498957713
+          },
+          "raw": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 14.948081976809712,
+            "issued": 2.178869505157548,
+            "measured": 0.20623627984800982,
+            "rates": 37.16220024895702,
+            "travel": 3.0750274653034375
+          },
+          "online": {
+            "legal": true,
+            "stable": false,
+            "award": [
+              true,
+              false,
+              true
+            ],
+            "contact": true,
+            "optical": 0.8809255737247086,
+            "issued": 3.416894122855736,
+            "measured": 0.34031374634497,
+            "rates": 30.966316294005633,
+            "travel": 2.680976161267677
+          },
+          "tied": {
+            "legal": true,
+            "stable": false,
+            "award": [
+              true,
+              false,
+              true
+            ],
+            "contact": true,
+            "optical": 0.8449423072849027,
+            "issued": 3.4731702655864423,
+            "measured": 0.33487237679036164,
+            "rates": 31.607835645861776,
+            "travel": 2.727376377655509
+          },
+          "swapped": {
+            "legal": true,
+            "stable": false,
+            "award": [
+              true,
+              false,
+              true
+            ],
+            "contact": true,
+            "optical": 1.440028764798625,
+            "issued": 3.550842852752643,
+            "measured": 0.3365057808701864,
+            "rates": 31.58206721955405,
+            "travel": 2.741504204770953
+          },
+          "fixed": {
+            "legal": true,
+            "stable": false,
+            "award": [
+              true,
+              false,
+              true
+            ],
+            "contact": true,
+            "optical": 1.440028764798625,
+            "issued": 3.550842852752643,
+            "measured": 0.3365057808701864,
+            "rates": 31.58206721955405,
+            "travel": 2.741504204770953
+          },
+          "cold": {
+            "legal": true,
+            "stable": false,
+            "award": [
+              true,
+              false,
+              true
+            ],
+            "contact": true,
+            "optical": 0.8809255737247086,
+            "issued": 3.416894122855736,
+            "measured": 0.34031374634497,
+            "rates": 30.966316294005633,
+            "travel": 2.680976161267677
+          }
+        }
+      },
+      {
+        "id": 3609,
+        "leg": 4,
+        "game": 22,
+        "gain": 0.9451944619090096,
+        "n": 451,
+        "supported": true,
+        "choice": {
+          "online": 2,
+          "tied": 3,
+          "swapped": 1,
+          "fixed": 2,
+          "cold": 2
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.9321975911217821,
+            "issued": 2.5922444283488355,
+            "measured": 0.412196178531271,
+            "rates": 31.881082912855405,
+            "travel": 2.90482154630345
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.9778759030025619,
+            "issued": 2.560290237695358,
+            "measured": 0.4100155211547301,
+            "rates": 31.77262989555279,
+            "travel": 2.8868654298606056
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.8377925004817054,
+            "issued": 2.625755776261382,
+            "measured": 0.419509309742938,
+            "rates": 31.888333909653635,
+            "travel": 2.9084112371914337
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.8883384527550358,
+            "issued": 2.5936849897746894,
+            "measured": 0.4066939761700071,
+            "rates": 31.78180379271415,
+            "travel": 2.8945731054726185
+          },
+          "raw": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 4.928864284532799,
+            "issued": 2.641700037219639,
+            "measured": 0.4178848737570839,
+            "rates": 33.91376336391016,
+            "travel": 3.0499006934071655
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.8377925004817054,
+            "issued": 2.625755776261382,
+            "measured": 0.419509309742938,
+            "rates": 31.888333909653635,
+            "travel": 2.9084112371914337
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.8883384527550358,
+            "issued": 2.5936849897746894,
+            "measured": 0.4066939761700071,
+            "rates": 31.78180379271415,
+            "travel": 2.8945731054726185
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.9778759030025619,
+            "issued": 2.560290237695358,
+            "measured": 0.4100155211547301,
+            "rates": 31.77262989555279,
+            "travel": 2.8868654298606056
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.8377925004817054,
+            "issued": 2.625755776261382,
+            "measured": 0.419509309742938,
+            "rates": 31.888333909653635,
+            "travel": 2.9084112371914337
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.8377925004817054,
+            "issued": 2.625755776261382,
+            "measured": 0.419509309742938,
+            "rates": 31.888333909653635,
+            "travel": 2.9084112371914337
+          }
+        }
+      },
+      {
+        "id": 3609,
+        "leg": 7,
+        "game": 22,
+        "gain": 0.9466395825505145,
+        "n": 454,
+        "supported": true,
+        "choice": {
+          "online": 2,
+          "tied": 3,
+          "swapped": 1,
+          "fixed": 0,
+          "cold": 2
+        },
+        "detail": {
+          "rolling": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 0.5960346881780907,
+            "issued": 3.6479720037712786,
+            "measured": 0.44622289014148653,
+            "rates": 34.51771617340303,
+            "travel": 3.1514737199937786
+          },
+          "lookup": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 0.606723724170497,
+            "issued": 3.614659268793158,
+            "measured": 0.44539830259258556,
+            "rates": 34.41629827165857,
+            "travel": 3.1422586527314724
+          },
+          "phase": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 0.46529444771171674,
+            "issued": 3.673602548467081,
+            "measured": 0.451030143825322,
+            "rates": 34.52926491776098,
+            "travel": 3.152662794777137
+          },
+          "unit": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 0.4789104833172009,
+            "issued": 3.640253122128943,
+            "measured": 0.4493334874402789,
+            "rates": 34.42875447480631,
+            "travel": 3.1433838618608427
+          },
+          "raw": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 3.111368126750436,
+            "issued": 3.53737591654213,
+            "measured": 0.43632009286236434,
+            "rates": 35.69469232636627,
+            "travel": 3.2036402849816943
+          },
+          "online": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 0.46529444771171674,
+            "issued": 3.673602548467081,
+            "measured": 0.451030143825322,
+            "rates": 34.52926491776098,
+            "travel": 3.152662794777137
+          },
+          "tied": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 0.4789104833172009,
+            "issued": 3.640253122128943,
+            "measured": 0.4493334874402789,
+            "rates": 34.42875447480631,
+            "travel": 3.1433838618608427
+          },
+          "swapped": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 0.606723724170497,
+            "issued": 3.614659268793158,
+            "measured": 0.44539830259258556,
+            "rates": 34.41629827165857,
+            "travel": 3.1422586527314724
+          },
+          "fixed": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 0.5960346881780907,
+            "issued": 3.6479720037712786,
+            "measured": 0.44622289014148653,
+            "rates": 34.51771617340303,
+            "travel": 3.1514737199937786
+          },
+          "cold": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 0.46529444771171674,
+            "issued": 3.673602548467081,
+            "measured": 0.451030143825322,
+            "rates": 34.52926491776098,
+            "travel": 3.152662794777137
+          }
+        }
+      }
+    ],
+    "CL914": [
+      {
+        "id": 12364,
+        "leg": 1,
+        "game": 1,
+        "gain": 0.927754938464689,
+        "n": 287,
+        "supported": true,
+        "choice": {
+          "online": 2,
+          "tied": 3,
+          "swapped": 1,
+          "fixed": 2,
+          "cold": 1
+        },
+        "detail": {
+          "rolling": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              true
+            ],
+            "contact": true,
+            "optical": 2.591567900953869,
+            "issued": 3.6970918706954428,
+            "measured": 0.35711122530516637,
+            "rates": 39.83475955988781,
+            "travel": 3.461601917148095
+          },
+          "lookup": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              true
+            ],
+            "contact": true,
+            "optical": 2.9726850109809515,
+            "issued": 3.73413617953592,
+            "measured": 0.3786014683251899,
+            "rates": 40.36899080674843,
+            "travel": 3.521282168087081
+          },
+          "phase": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              true
+            ],
+            "contact": true,
+            "optical": 3.295217385654775,
+            "issued": 3.9083134322320863,
+            "measured": 0.3566907042244021,
+            "rates": 39.83475955988781,
+            "travel": 3.465759004391285
+          },
+          "unit": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              true
+            ],
+            "contact": false,
+            "optical": 3.6026503588299916,
+            "issued": 3.9596126805969942,
+            "measured": 0.38328428588668984,
+            "rates": 40.36899080674842,
+            "travel": 3.527409727208427
+          },
+          "raw": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 17.121407750127698,
+            "issued": 0.9950309296740711,
+            "measured": 0.10990437439771951,
+            "rates": 32.06396576010457,
+            "travel": 2.6962152924245215
+          },
+          "online": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              true
+            ],
+            "contact": true,
+            "optical": 3.295217385654775,
+            "issued": 3.9083134322320863,
+            "measured": 0.3566907042244021,
+            "rates": 39.83475955988781,
+            "travel": 3.465759004391285
+          },
+          "tied": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              true
+            ],
+            "contact": false,
+            "optical": 3.6026503588299916,
+            "issued": 3.9596126805969942,
+            "measured": 0.38328428588668984,
+            "rates": 40.36899080674842,
+            "travel": 3.527409727208427
+          },
+          "swapped": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              true
+            ],
+            "contact": true,
+            "optical": 2.9726850109809515,
+            "issued": 3.73413617953592,
+            "measured": 0.3786014683251899,
+            "rates": 40.36899080674843,
+            "travel": 3.521282168087081
+          },
+          "fixed": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              true
+            ],
+            "contact": true,
+            "optical": 3.295217385654775,
+            "issued": 3.9083134322320863,
+            "measured": 0.3566907042244021,
+            "rates": 39.83475955988781,
+            "travel": 3.465759004391285
+          },
+          "cold": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              true
+            ],
+            "contact": true,
+            "optical": 2.9726850109809515,
+            "issued": 3.73413617953592,
+            "measured": 0.3786014683251899,
+            "rates": 40.36899080674843,
+            "travel": 3.521282168087081
+          }
+        }
+      },
+      {
+        "id": 10309,
+        "leg": 2,
+        "game": 7,
+        "gain": 0.8657845147150249,
+        "n": 306,
+        "supported": true,
+        "choice": {
+          "online": 2,
+          "tied": 3,
+          "swapped": 1,
+          "fixed": 2,
+          "cold": 3
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.824668478992383,
+            "issued": 2.7905697213633345,
+            "measured": 0.29229049420061953,
+            "rates": 24.148043019075203,
+            "travel": 2.101915907607701
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.8887038571367567,
+            "issued": 2.7544678837386307,
+            "measured": 0.29112665793181625,
+            "rates": 24.19901782009134,
+            "travel": 2.106735038668358
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.5516515429868891,
+            "issued": 2.811821339564671,
+            "measured": 0.2962834263394065,
+            "rates": 24.147971816012173,
+            "travel": 2.1004409032926183
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.6264715529601121,
+            "issued": 2.77611058815754,
+            "measured": 0.29499114224926815,
+            "rates": 24.205812843913538,
+            "travel": 2.106764761871736
+          },
+          "raw": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 4.475810533483104,
+            "issued": 2.8213081148061043,
+            "measured": 0.3573740224919054,
+            "rates": 24.89770157493102,
+            "travel": 2.215631340734019
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.5516515429868891,
+            "issued": 2.811821339564671,
+            "measured": 0.2962834263394065,
+            "rates": 24.147971816012173,
+            "travel": 2.1004409032926183
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.6264715529601121,
+            "issued": 2.77611058815754,
+            "measured": 0.29499114224926815,
+            "rates": 24.205812843913538,
+            "travel": 2.106764761871736
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.8887038571367567,
+            "issued": 2.7544678837386307,
+            "measured": 0.29112665793181625,
+            "rates": 24.19901782009134,
+            "travel": 2.106735038668358
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.5516515429868891,
+            "issued": 2.811821339564671,
+            "measured": 0.2962834263394065,
+            "rates": 24.147971816012173,
+            "travel": 2.1004409032926183
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.6264715529601121,
+            "issued": 2.77611058815754,
+            "measured": 0.29499114224926815,
+            "rates": 24.205812843913538,
+            "travel": 2.106764761871736
+          }
+        }
+      },
+      {
+        "id": 10309,
+        "leg": 5,
+        "game": 7,
+        "gain": 0.8740183929211145,
+        "n": 309,
+        "supported": true,
+        "choice": {
+          "online": 0,
+          "tied": 0,
+          "swapped": 0,
+          "fixed": 0,
+          "cold": 0
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.0888736583026948,
+            "issued": 3.057673519392739,
+            "measured": 0.3934091410103393,
+            "rates": 27.467202008253693,
+            "travel": 2.466383739226288
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.0769365884621036,
+            "issued": 2.9994551397409097,
+            "measured": 0.3830773041181718,
+            "rates": 27.212957923742714,
+            "travel": 2.444896759978407
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.5029998922828901,
+            "issued": 3.0996778710772044,
+            "measured": 0.3965286929791169,
+            "rates": 27.443492703812076,
+            "travel": 2.4760478688979535
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.47660829142965966,
+            "issued": 3.041082367598004,
+            "measured": 0.38271346988723653,
+            "rates": 27.186095769221275,
+            "travel": 2.4443545191714167
+          },
+          "raw": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 5.443765014500606,
+            "issued": 3.2715870824659614,
+            "measured": 0.4420235756093459,
+            "rates": 28.868468814541885,
+            "travel": 2.625257028805203
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.0888736583026948,
+            "issued": 3.057673519392739,
+            "measured": 0.3934091410103393,
+            "rates": 27.467202008253693,
+            "travel": 2.466383739226288
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.0888736583026948,
+            "issued": 3.057673519392739,
+            "measured": 0.3934091410103393,
+            "rates": 27.467202008253693,
+            "travel": 2.466383739226288
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.0888736583026948,
+            "issued": 3.057673519392739,
+            "measured": 0.3934091410103393,
+            "rates": 27.467202008253693,
+            "travel": 2.466383739226288
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.0888736583026948,
+            "issued": 3.057673519392739,
+            "measured": 0.3934091410103393,
+            "rates": 27.467202008253693,
+            "travel": 2.466383739226288
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.0888736583026948,
+            "issued": 3.057673519392739,
+            "measured": 0.3934091410103393,
+            "rates": 27.467202008253693,
+            "travel": 2.466383739226288
+          }
+        }
+      },
+      {
+        "id": 3742,
+        "leg": 3,
+        "game": 13,
+        "gain": 0.8930697281241277,
+        "n": 336,
+        "supported": true,
+        "choice": {
+          "online": 2,
+          "tied": 3,
+          "swapped": 1,
+          "fixed": 2,
+          "cold": 2
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.7531880778096975,
+            "issued": 2.9213554932483694,
+            "measured": 0.3190527915728516,
+            "rates": 29.616284331073405,
+            "travel": 2.580947975318486
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.7531607959088222,
+            "issued": 2.899321968163403,
+            "measured": 0.314474866976892,
+            "rates": 29.477834087192363,
+            "travel": 2.5682437769279804
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.5418028596995914,
+            "issued": 2.935725956825272,
+            "measured": 0.317999455868959,
+            "rates": 29.62464042727037,
+            "travel": 2.5820401590685886
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.5417718373077878,
+            "issued": 2.913623711637416,
+            "measured": 0.3158321803244343,
+            "rates": 29.48574258885206,
+            "travel": 2.5701870345766937
+          },
+          "raw": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 3.851527646230542,
+            "issued": 2.9408357793836233,
+            "measured": 0.3278350898225135,
+            "rates": 30.815157796071087,
+            "travel": 2.6868782576411077
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.5418028596995914,
+            "issued": 2.935725956825272,
+            "measured": 0.317999455868959,
+            "rates": 29.62464042727037,
+            "travel": 2.5820401590685886
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.5417718373077878,
+            "issued": 2.913623711637416,
+            "measured": 0.3158321803244343,
+            "rates": 29.48574258885206,
+            "travel": 2.5701870345766937
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.7531607959088222,
+            "issued": 2.899321968163403,
+            "measured": 0.314474866976892,
+            "rates": 29.477834087192363,
+            "travel": 2.5682437769279804
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.5418028596995914,
+            "issued": 2.935725956825272,
+            "measured": 0.317999455868959,
+            "rates": 29.62464042727037,
+            "travel": 2.5820401590685886
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.5418028596995914,
+            "issued": 2.935725956825272,
+            "measured": 0.317999455868959,
+            "rates": 29.62464042727037,
+            "travel": 2.5820401590685886
+          }
+        }
+      },
+      {
+        "id": 3742,
+        "leg": 5,
+        "game": 13,
+        "gain": 0.9014181643442061,
+        "n": 338,
+        "supported": true,
+        "choice": {
+          "online": 3,
+          "tied": 3,
+          "swapped": 3,
+          "fixed": 3,
+          "cold": 3
+        },
+        "detail": {
+          "rolling": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 1.1003517615136993,
+            "issued": 1.9277398545071533,
+            "measured": 0.21349203479578419,
+            "rates": 23.752832187550197,
+            "travel": 1.9113306722728356
+          },
+          "lookup": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 1.1090225336032193,
+            "issued": 1.9310176894333968,
+            "measured": 0.21370470148093473,
+            "rates": 23.734799933033145,
+            "travel": 1.9097978748879165
+          },
+          "phase": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 1.0716731668602255,
+            "issued": 1.927191533511304,
+            "measured": 0.21363779310478587,
+            "rates": 23.78373239810588,
+            "travel": 1.913081591722023
+          },
+          "unit": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 1.0805740870211662,
+            "issued": 1.930471538803047,
+            "measured": 0.21384770325188857,
+            "rates": 23.765766128699784,
+            "travel": 1.9115520776737924
+          },
+          "raw": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 1.3233810422807109,
+            "issued": 1.8989460844194004,
+            "measured": 0.20980560389577016,
+            "rates": 23.710722773641038,
+            "travel": 1.9135891217011327
+          },
+          "online": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 1.0805740870211662,
+            "issued": 1.930471538803047,
+            "measured": 0.21384770325188857,
+            "rates": 23.765766128699784,
+            "travel": 1.9115520776737924
+          },
+          "tied": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 1.0805740870211662,
+            "issued": 1.930471538803047,
+            "measured": 0.21384770325188857,
+            "rates": 23.765766128699784,
+            "travel": 1.9115520776737924
+          },
+          "swapped": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 1.0805740870211662,
+            "issued": 1.930471538803047,
+            "measured": 0.21384770325188857,
+            "rates": 23.765766128699784,
+            "travel": 1.9115520776737924
+          },
+          "fixed": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 1.0805740870211662,
+            "issued": 1.930471538803047,
+            "measured": 0.21384770325188857,
+            "rates": 23.765766128699784,
+            "travel": 1.9115520776737924
+          },
+          "cold": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": false,
+            "optical": 1.0805740870211662,
+            "issued": 1.930471538803047,
+            "measured": 0.21384770325188857,
+            "rates": 23.765766128699784,
+            "travel": 1.9115520776737924
+          }
+        }
+      },
+      {
+        "id": 8139,
+        "leg": 4,
+        "game": 14,
+        "gain": 0.9019303245422378,
+        "n": 343,
+        "supported": true,
+        "choice": {
+          "online": 0,
+          "tied": 0,
+          "swapped": 0,
+          "fixed": 0,
+          "cold": 0
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.216275540404257,
+            "issued": 2.995100986388292,
+            "measured": 0.4578785778263837,
+            "rates": 27.66512186802121,
+            "travel": 2.5437563134928025
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.2666687513043644,
+            "issued": 2.923918972467135,
+            "measured": 0.4480372579655859,
+            "rates": 27.32821776848058,
+            "travel": 2.507844290479051
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.6597941000457557,
+            "issued": 3.0456200199692556,
+            "measured": 0.4655282057330448,
+            "rates": 27.633795269961475,
+            "travel": 2.5600775217186724
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.7486332812535653,
+            "issued": 2.974219531903525,
+            "measured": 0.4710179017084659,
+            "rates": 27.313630095991194,
+            "travel": 2.526144127943835
+          },
+          "raw": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 7.914908166374596,
+            "issued": 3.3470078022123637,
+            "measured": 0.49686827288216423,
+            "rates": 32.15333957943577,
+            "travel": 2.8943013603552896
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.216275540404257,
+            "issued": 2.995100986388292,
+            "measured": 0.4578785778263837,
+            "rates": 27.66512186802121,
+            "travel": 2.5437563134928025
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.216275540404257,
+            "issued": 2.995100986388292,
+            "measured": 0.4578785778263837,
+            "rates": 27.66512186802121,
+            "travel": 2.5437563134928025
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.216275540404257,
+            "issued": 2.995100986388292,
+            "measured": 0.4578785778263837,
+            "rates": 27.66512186802121,
+            "travel": 2.5437563134928025
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.216275540404257,
+            "issued": 2.995100986388292,
+            "measured": 0.4578785778263837,
+            "rates": 27.66512186802121,
+            "travel": 2.5437563134928025
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.216275540404257,
+            "issued": 2.995100986388292,
+            "measured": 0.4578785778263837,
+            "rates": 27.66512186802121,
+            "travel": 2.5437563134928025
+          }
+        }
+      },
+      {
+        "id": 8139,
+        "leg": 6,
+        "game": 14,
+        "gain": 0.9163106599089056,
+        "n": 345,
+        "supported": true,
+        "choice": {
+          "online": 3,
+          "tied": 3,
+          "swapped": 3,
+          "fixed": 3,
+          "cold": 2
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.6229611828132493,
+            "issued": 3.1855163848651697,
+            "measured": 0.4234142150606645,
+            "rates": 30.690721405488535,
+            "travel": 2.7956221745953105
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.6050485428555484,
+            "issued": 3.110765292490802,
+            "measured": 0.4025439607080671,
+            "rates": 30.259308677410985,
+            "travel": 2.7561787432024545
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.28931601282676345,
+            "issued": 3.255920404771833,
+            "measured": 0.42579513112297507,
+            "rates": 30.669837740761682,
+            "travel": 2.797925464541649
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.24840865362848327,
+            "issued": 3.1526275969354707,
+            "measured": 0.4131549681035501,
+            "rates": 30.24866245109925,
+            "travel": 2.761415904202928
+          },
+          "raw": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              false,
+              false
+            ],
+            "contact": true,
+            "optical": 6.3944629027290745,
+            "issued": 3.300103158621915,
+            "measured": 0.4119892697492732,
+            "rates": 34.43539235523829,
+            "travel": 3.042747523721383
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.24840865362848327,
+            "issued": 3.1526275969354707,
+            "measured": 0.4131549681035501,
+            "rates": 30.24866245109925,
+            "travel": 2.761415904202928
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.24840865362848327,
+            "issued": 3.1526275969354707,
+            "measured": 0.4131549681035501,
+            "rates": 30.24866245109925,
+            "travel": 2.761415904202928
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.24840865362848327,
+            "issued": 3.1526275969354707,
+            "measured": 0.4131549681035501,
+            "rates": 30.24866245109925,
+            "travel": 2.761415904202928
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.24840865362848327,
+            "issued": 3.1526275969354707,
+            "measured": 0.4131549681035501,
+            "rates": 30.24866245109925,
+            "travel": 2.761415904202928
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.28931601282676345,
+            "issued": 3.255920404771833,
+            "measured": 0.42579513112297507,
+            "rates": 30.669837740761682,
+            "travel": 2.797925464541649
+          }
+        }
+      },
+      {
+        "id": 3507,
+        "leg": 4,
+        "game": 17,
+        "gain": 0.9239804071063089,
+        "n": 361,
+        "supported": true,
+        "choice": {
+          "online": 2,
+          "tied": 3,
+          "swapped": 1,
+          "fixed": 2,
+          "cold": 2
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.3113519748060194,
+            "issued": 2.492515434037803,
+            "measured": 0.2992251124471155,
+            "rates": 25.56779357660718,
+            "travel": 2.2420099372022975
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.3018767878427097,
+            "issued": 2.4707268191607707,
+            "measured": 0.2975327093397692,
+            "rates": 25.42776677372542,
+            "travel": 2.2315548631659454
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.17773891902344405,
+            "issued": 2.5315442553352745,
+            "measured": 0.2760377493717663,
+            "rates": 25.559444823454232,
+            "travel": 2.222143605284976
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.16056358914226676,
+            "issued": 2.4919922207045326,
+            "measured": 0.27702572025653477,
+            "rates": 25.420476654205643,
+            "travel": 2.2117409791147113
+          },
+          "raw": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 4.310956275811445,
+            "issued": 2.526583322012386,
+            "measured": 0.2969815964459186,
+            "rates": 27.14066759691066,
+            "travel": 2.365923310142788
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.17773891902344405,
+            "issued": 2.5315442553352745,
+            "measured": 0.2760377493717663,
+            "rates": 25.559444823454232,
+            "travel": 2.222143605284976
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.16056358914226676,
+            "issued": 2.4919922207045326,
+            "measured": 0.27702572025653477,
+            "rates": 25.420476654205643,
+            "travel": 2.2117409791147113
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.3018767878427097,
+            "issued": 2.4707268191607707,
+            "measured": 0.2975327093397692,
+            "rates": 25.42776677372542,
+            "travel": 2.2315548631659454
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.17773891902344405,
+            "issued": 2.5315442553352745,
+            "measured": 0.2760377493717663,
+            "rates": 25.559444823454232,
+            "travel": 2.222143605284976
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.17773891902344405,
+            "issued": 2.5315442553352745,
+            "measured": 0.2760377493717663,
+            "rates": 25.559444823454232,
+            "travel": 2.222143605284976
+          }
+        }
+      },
+      {
+        "id": 3507,
+        "leg": 6,
+        "game": 17,
+        "gain": 0.925979692662251,
+        "n": 363,
+        "supported": true,
+        "choice": {
+          "online": 0,
+          "tied": 0,
+          "swapped": 0,
+          "fixed": 3,
+          "cold": 2
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.6307792603468401,
+            "issued": 2.9335586492948185,
+            "measured": 0.33994379454152157,
+            "rates": 26.51394237998627,
+            "travel": 2.3273689177459507
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.6245845518044749,
+            "issued": 2.9286574389602986,
+            "measured": 0.338820440344147,
+            "rates": 26.463865651046248,
+            "travel": 2.319056084339593
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.49122160029666073,
+            "issued": 2.9338341397513172,
+            "measured": 0.33752892396752904,
+            "rates": 26.501388203576262,
+            "travel": 2.324243661070826
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.483241189952908,
+            "issued": 2.926345626535743,
+            "measured": 0.33843873557466503,
+            "rates": 26.451358106633027,
+            "travel": 2.315504985968217
+          },
+          "raw": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 2.5737141913052692,
+            "issued": 3.1016281164720567,
+            "measured": 0.4067472096997521,
+            "rates": 27.917462219646943,
+            "travel": 2.505635622212115
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.6307792603468401,
+            "issued": 2.9335586492948185,
+            "measured": 0.33994379454152157,
+            "rates": 26.51394237998627,
+            "travel": 2.3273689177459507
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.6307792603468401,
+            "issued": 2.9335586492948185,
+            "measured": 0.33994379454152157,
+            "rates": 26.51394237998627,
+            "travel": 2.3273689177459507
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.6307792603468401,
+            "issued": 2.9335586492948185,
+            "measured": 0.33994379454152157,
+            "rates": 26.51394237998627,
+            "travel": 2.3273689177459507
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.483241189952908,
+            "issued": 2.926345626535743,
+            "measured": 0.33843873557466503,
+            "rates": 26.451358106633027,
+            "travel": 2.315504985968217
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 0.49122160029666073,
+            "issued": 2.9338341397513172,
+            "measured": 0.33752892396752904,
+            "rates": 26.501388203576262,
+            "travel": 2.324243661070826
+          }
+        }
+      },
+      {
+        "id": 6399,
+        "leg": 5,
+        "game": 18,
+        "gain": 0.9283752393249892,
+        "n": 372,
+        "supported": true,
+        "choice": {
+          "online": 3,
+          "tied": 3,
+          "swapped": 3,
+          "fixed": 3,
+          "cold": 3
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.182297782104326,
+            "issued": 3.000715322062458,
+            "measured": 0.3502138711349603,
+            "rates": 31.321601517552857,
+            "travel": 2.733176667742576
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.1798100086635017,
+            "issued": 3.006974863176945,
+            "measured": 0.35032045119787064,
+            "rates": 31.28211877090105,
+            "travel": 2.7296993394562667
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.130800902397589,
+            "issued": 2.9967778375888985,
+            "measured": 0.3502032760912661,
+            "rates": 31.315576188535474,
+            "travel": 2.7330733847393525
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.1281995797893942,
+            "issued": 3.0030465830872157,
+            "measured": 0.35035358402032946,
+            "rates": 31.276123247931718,
+            "travel": 2.729436457514544
+          },
+          "raw": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.8953169867106876,
+            "issued": 3.0121764750414357,
+            "measured": 0.3667619510438312,
+            "rates": 32.01742981481241,
+            "travel": 2.794498897298975
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.1281995797893942,
+            "issued": 3.0030465830872157,
+            "measured": 0.35035358402032946,
+            "rates": 31.276123247931718,
+            "travel": 2.729436457514544
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.1281995797893942,
+            "issued": 3.0030465830872157,
+            "measured": 0.35035358402032946,
+            "rates": 31.276123247931718,
+            "travel": 2.729436457514544
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.1281995797893942,
+            "issued": 3.0030465830872157,
+            "measured": 0.35035358402032946,
+            "rates": 31.276123247931718,
+            "travel": 2.729436457514544
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.1281995797893942,
+            "issued": 3.0030465830872157,
+            "measured": 0.35035358402032946,
+            "rates": 31.276123247931718,
+            "travel": 2.729436457514544
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.1281995797893942,
+            "issued": 3.0030465830872157,
+            "measured": 0.35035358402032946,
+            "rates": 31.276123247931718,
+            "travel": 2.729436457514544
+          }
+        }
+      },
+      {
+        "id": 6399,
+        "leg": 8,
+        "game": 18,
+        "gain": 0.9307829158799705,
+        "n": 375,
+        "supported": true,
+        "choice": {
+          "online": 2,
+          "tied": 3,
+          "swapped": 1,
+          "fixed": 2,
+          "cold": 2
+        },
+        "detail": {
+          "rolling": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              true,
+              false
+            ],
+            "contact": true,
+            "optical": 1.5516525362541276,
+            "issued": 2.3709559178448356,
+            "measured": 0.26065980008995804,
+            "rates": 34.58378653804033,
+            "travel": 2.8704298655990756
+          },
+          "lookup": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              true,
+              false
+            ],
+            "contact": true,
+            "optical": 1.5756495989538772,
+            "issued": 2.390074055646616,
+            "measured": 0.2677635504168583,
+            "rates": 34.3539452955966,
+            "travel": 2.8458896405989655
+          },
+          "phase": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              true,
+              false
+            ],
+            "contact": true,
+            "optical": 1.3676367306890949,
+            "issued": 2.371509768535991,
+            "measured": 0.2598765523425689,
+            "rates": 34.70965846602648,
+            "travel": 2.8803725446131194
+          },
+          "unit": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              true,
+              false
+            ],
+            "contact": true,
+            "optical": 1.3948033167976064,
+            "issued": 2.389235110995241,
+            "measured": 0.2626331371910049,
+            "rates": 34.473826911846885,
+            "travel": 2.86112503780731
+          },
+          "raw": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              true,
+              false
+            ],
+            "contact": true,
+            "optical": 4.184533298657769,
+            "issued": 2.2455653047138284,
+            "measured": 0.2522073427604332,
+            "rates": 35.628309905377264,
+            "travel": 2.919344372376173
+          },
+          "online": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              true,
+              false
+            ],
+            "contact": true,
+            "optical": 1.3676367306890949,
+            "issued": 2.371509768535991,
+            "measured": 0.2598765523425689,
+            "rates": 34.70965846602648,
+            "travel": 2.8803725446131194
+          },
+          "tied": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              true,
+              false
+            ],
+            "contact": true,
+            "optical": 1.3948033167976064,
+            "issued": 2.389235110995241,
+            "measured": 0.2626331371910049,
+            "rates": 34.473826911846885,
+            "travel": 2.86112503780731
+          },
+          "swapped": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              true,
+              false
+            ],
+            "contact": true,
+            "optical": 1.5756495989538772,
+            "issued": 2.390074055646616,
+            "measured": 0.2677635504168583,
+            "rates": 34.3539452955966,
+            "travel": 2.8458896405989655
+          },
+          "fixed": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              true,
+              false
+            ],
+            "contact": true,
+            "optical": 1.3676367306890949,
+            "issued": 2.371509768535991,
+            "measured": 0.2598765523425689,
+            "rates": 34.70965846602648,
+            "travel": 2.8803725446131194
+          },
+          "cold": {
+            "legal": false,
+            "stable": false,
+            "award": [
+              false,
+              true,
+              false
+            ],
+            "contact": true,
+            "optical": 1.3676367306890949,
+            "issued": 2.371509768535991,
+            "measured": 0.2598765523425689,
+            "rates": 34.70965846602648,
+            "travel": 2.8803725446131194
+          }
+        }
+      },
+      {
+        "id": 7377,
+        "leg": 2,
+        "game": 21,
+        "gain": 0.9391298745184532,
+        "n": 397,
+        "supported": true,
+        "choice": {
+          "online": 3,
+          "tied": 3,
+          "swapped": 3,
+          "fixed": 3,
+          "cold": 2
+        },
+        "detail": {
+          "rolling": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.214174245303157,
+            "issued": 3.281786969720475,
+            "measured": 0.40336581558040996,
+            "rates": 28.949389636530654,
+            "travel": 2.5643949337788063
+          },
+          "lookup": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.2093416548846914,
+            "issued": 3.244062889501919,
+            "measured": 0.4004490322566572,
+            "rates": 28.765020650568758,
+            "travel": 2.5466244224680183
+          },
+          "phase": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.120091479200241,
+            "issued": 3.2910304945048354,
+            "measured": 0.40463550179103536,
+            "rates": 28.94612769767592,
+            "travel": 2.560832152763496
+          },
+          "unit": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.1148511389682199,
+            "issued": 3.2489384311517453,
+            "measured": 0.40099524851452034,
+            "rates": 28.76992231684457,
+            "travel": 2.5439044026565503
+          },
+          "raw": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 2.7585533105251874,
+            "issued": 3.3672244122886976,
+            "measured": 0.431489158108436,
+            "rates": 30.083051892433225,
+            "travel": 2.675653911760481
+          },
+          "online": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.1148511389682199,
+            "issued": 3.2489384311517453,
+            "measured": 0.40099524851452034,
+            "rates": 28.76992231684457,
+            "travel": 2.5439044026565503
+          },
+          "tied": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.1148511389682199,
+            "issued": 3.2489384311517453,
+            "measured": 0.40099524851452034,
+            "rates": 28.76992231684457,
+            "travel": 2.5439044026565503
+          },
+          "swapped": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.1148511389682199,
+            "issued": 3.2489384311517453,
+            "measured": 0.40099524851452034,
+            "rates": 28.76992231684457,
+            "travel": 2.5439044026565503
+          },
+          "fixed": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.1148511389682199,
+            "issued": 3.2489384311517453,
+            "measured": 0.40099524851452034,
+            "rates": 28.76992231684457,
+            "travel": 2.5439044026565503
+          },
+          "cold": {
+            "legal": true,
+            "stable": true,
+            "award": [
+              true,
+              true,
+              true
+            ],
+            "contact": true,
+            "optical": 1.120091479200241,
+            "issued": 3.2910304945048354,
+            "measured": 0.40463550179103536,
+            "rates": 28.94612769767592,
+            "travel": 2.560832152763496
+          }
+        }
+      }
+    ]
+  },
+  "pins": {
+    "artifacts/cl1566_motion_witness/trials.json.gz": "eff387eb2edee1fb8c33c643d3e12ba1ea195524ec524a7be866f95adc49eb9c",
+    "scripts/continual/motion_witness_score.py": "3922dd1b720fe226d7b6a69f3939b35db76dd2eb06bc9e5c57f84125764b9805",
+    "scripts/continual/motion_witness.py": "595071def9b1f9142f8ec6e519d27e13ecd9bbc495f1e242a74814c56d300e13",
+    "scripts/continual/optical_channels_score.py": "98c3d774e4d1570b4fa8c555f495d21e4d632c4824fab7d13d25bb0535222f41",
+    "scripts/continual/optical_channels.py": "e7992e928a2decd38ad553cc971a3f91c8f6ceb019b0273bce82b3c263b3ef75",
+    "scripts/continual/signed_response_archive.py": "4f011f12ba2dfcde5858291990c174acf8bd37121ed97aa6e0f10ceee501fe84"
+  },
+  "native_cpu": 31.603770962,
+  "score_cpu": 0.146105857
+}

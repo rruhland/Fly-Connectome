@@ -1,0 +1,15 @@
+# CL1563 · Reserve travel on the joint that can lift soonest
+
+Before running, use the two CL1555 installations where the zero player's negative pitch origin removes upward range. They had no powered pairs on the combined law. This is a selected development screen. The other two setups had positive origins with full travel for upward motion. No new qualification or hardware trial.
+
+## Mechanism
+
+On every empty preparation interval, first compute the ordinary CL1170 target. Keep the sum of the three requested pitches, pan and roll. When all pitches are nonpositive, assign the necessary negative offset first to the axis with the smallest product of nominal vertical leverage at Ready (CL1071 lengths) and the sum of the first three public encoder response taps (CL1389). Continue to the next weakest until the required sum is reached. Respect the ±18 count origin and 30 counts from last request on each preparation interval. If impossible or the usual target has a positive pitch, keep the usual target. This maximizes a linear estimate of usable short-lag upward displacement under both active limits, before accounting for posture and the actual stroke. It may shift the face center or worsen dynamic leveling. The readout gets only the usual camera estimate, previous references and the response from preceding releases. There is no change to CL1555 during the active interval.
+
+## Controls and falsifier
+
+Replay groups 1 and 2, CL1555 combined law, uniform exposures with irregular stamps, offers 0–5 then held control. Use the original zero archive, new assignment using the learned response, the same new assignment freezing only its response to the initial prior, and one exchanging shoulder and elbow response estimates. Each has its own active feedback, ongoing ordinary camera and arm learning and an uninterrupted movement history within installation. Retain the usual first impact exclusion, consecutive lift >50 mm/s and rise ≥45 mm before expiry. All misses and ungranted releases count. Keep first releases separate from later learning.
+
+Advance only with more powered hits and pairs over original, no displaced scores against it and no increase in measured rapid reversals. Reject any hold grant. Attribute score benefit to this use of prior arm learning only with more hits over both the frozen and exchanged assignments after the first release, without losing a previous powered run against frozen. Report every arm regardless. Inspect preparation travel, wrist pitch, face inclination at release, clearance in the existing nominal CAD fixture, detector coverage, rise, contact radius, issued and measured motion on matched intervals, and motion after the final active write. Compare the claimed displacement advantage to realized motion. Do not infer physical clearance or true restitution.
+
+Generate one numerical thread, budget 270 CPU seconds with a stop between histories if the next run is likely to exceed this. Score independently by reconstructing public pitch actions, preparation targets and actuator readings, and checking simulated impacts. No sealed data or changes to standard players.
