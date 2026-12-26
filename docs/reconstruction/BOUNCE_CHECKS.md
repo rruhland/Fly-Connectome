@@ -4,7 +4,13 @@ These checks work from saved files on the `table-tennis` branch. They have no mo
 
 ## Start with one folder
 
-From the repository root, use Python 3.12 with NumPy and OpenCV. Try the single-picture check with a simulated paddle first.
+The offline review needs only Python 3.12, NumPy and OpenCV in a checkout of this branch. The default project install omits OpenCV. In a fresh Python 3.12 virtual environment, run the following from the repository root.
+
+```sh
+python -m pip install numpy opencv-python-headless
+```
+
+Skip installation if NumPy and `cv2` already work. The clean environment check used NumPy 2.5.5 and opencv-python-headless 5.1.0.95. Try the single-picture check with a simulated paddle first.
 
 ```sh
 python -m scripts.continual.frame_fit artifacts/cl1200_frame_fit/0-original-empty.png
