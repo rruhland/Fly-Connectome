@@ -82,6 +82,19 @@ Replace the sample with one or more saved clips from one setup in chronological 
 
 The fit assumes evenly spaced frames. For irregular recordings, add a file beside each clip with the full name plus `.times.txt`, for example `drop.mp4.times.txt`. Use one increasing timestamp per decoded frame in a consistent unit. For a folder called `drop`, put `drop.times.txt` beside the folder. The tool compares the original estimate with the most recent and average observations from earlier clips in this command. It never writes to the player. **Use only with independent knowledge that the paddle was still.** A moving paddle can produce a plausible but incorrect estimate.
 
+## Check the initial lift from recorded commands
+
+For a saved [Desk 65 joint log](#carry-motion-experience-across-saved-recordings), check how much the arm moved in the first five read intervals. This review needs NumPy only. Use a single arm, the same command cadence and at least six readings per activation including a zero reference.
+
+```sh
+python -m scripts.continual.opening_replay path/to/export/readings.csv
+python -m scripts.continual.opening_replay path/to/later/readings.csv --resume session-1.json
+```
+
+The table shows the third read after the start, usually about 100 ms. **Requested** is the preceding target. **Initial** uses the simulation prior. **Adapted** uses the arm response learned from earlier activations and an optional saved arm profile from `offline_ready`, `setup_review` or `arm_profile`. **Similar** uses earlier commands in this file. **Inferred** converts actual encoder readings to approximate lift using the same local geometry. Predictions use the recorded commands up to the preceding read. They do not require knowing the next encoder readings. Use `--json` for individual joints and the first five intervals.
+
+Use a profile from strictly earlier data. This command leaves the file unchanged. The [archived comparison](../../artifacts/cl1239_opening_replay/README.md) found smaller lift error after carrying calibration across attempts. Motion after a reversal and flex at the blade need separate evidence. This review cannot determine contact or authorize an action.
+
 ## Earlier motion-only profiles
 
 The older `setup_review` command below still handles pictures and joint logs with its own motion profile format. Keep using the same command for each saved profile.

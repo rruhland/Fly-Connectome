@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1233
+## Current checkpoint · December 26 · CL1239
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). No hardware access, motor changes, private material, live launcher or sealed evaluation. Preserve standard players and all identity, clearance and stop checks.
+
+- **Physical logs.** [Opening replay](BOUNCE_CHECKS.md#check-the-initial-lift-from-recorded-commands) accepts readings.csv with an optional earlier arm profile. [CL1239](../../artifacts/cl1239_opening_replay/README.md) on Desk 65 activations 51–58 reduced modeled lift MAE over the first five reads from 3.63 to .88 mm using the earlier logs. Reset at 51 gave 1.81 mm. Given preceding issued commands only, measured against encoders, no change to actual hardware. No gain in timing to 5 mm.
+- **Forecast.** [CL1234](../../artifacts/cl1234_fourth_margin/README.md) seven of nine simulated strong fourth lifts feasible early vs two on confirmation, zero of four on medium. [CL1235](../../artifacts/cl1235_cue_lessons/README.md) learned from later optical revisions, median fourth error 30 to 16 ms. [CL1236](../../artifacts/cl1236_cue_play/README.md) smaller model regained fourth hits in three rooms with actual pitch command travel. [CL1237](../../artifacts/cl1237_revision_audit/README.md) 31 of 46 lessons followed contacts below powered thresholds. Most timing gain came from earlier practice.
+- **Transfer.** [CL1238](../../artifacts/cl1238_compact_transfer/README.md) four new rooms, changed camera age and grip, .695 and .805. Updating compact timing and joint response separately added a net hit over each freeze. One four-hit run, 45 vs 46 powered hits and more rapid turns vs uncorrected. Median one. Reject timing correction as default.
+- **Next.** Move beyond deadline-only interventions. Test whether learned arm response transfers from opening to reversal, particularly on Desk 65 and the new CL1238 motions. Compare against matched command-history and frozen controls. Account for motion that arrives late, changes retained across drops and independent blade vibration. Keep actual play and table skill retention separate from forecasting.
+
+## Previous checkpoint · December 26 · CL1233
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Saved material and public simulation only. Preserve standard players, identity, clearance, independent stop and final reserve. No device, hardware changes or live launcher.
 

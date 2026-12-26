@@ -1,0 +1,3 @@
+# CL1237 · When is the timing lesson useful?
+
+Evaluate timing on identical public histories, first CL1232 fresh and then CL1236 continual. Re-evaluate the forecast before accepting each delayed example. Compare retained weights with updating them within each drop, updating across drops, and starting from zero on that installation. Test motion history and compact inputs. Count all matched provisional approaches, fourth after a powered pair, and first offers separately. Report missed associations and lessons obtained after failed hits. Inspect gains outside the best room. Differences between these two rosters are descriptive only since they share releases. Avoid treating correlated camera frames as independent trials. No change to the player.

@@ -1,0 +1,5 @@
+# CL1239 · What part of the initial lift reaches the real arm?
+
+Review all 18 published Desk 65 joint histories chronologically. Reconstruct the first five measured displacements from commands alone after the initial encoder reference. At read i, use commands through i−1 only. Withhold the next measured position and delay all adaptation until the end of the attempt. Compare the CL952 varied prior, its ordinary online command-response updates, and a memory of residuals from earlier similar command prefixes. Also test forgetting prior activations before 51. No live connection, simulator-assisted outcome or actuator changes.
+
+Report absolute per-axis and modeled lift errors at each step, particularly reads three and five, plus time to five mm in the first five intervals with failures explicit. Use the Ready tangent for all lift values. Evaluate on 51–58, looking for at least ten percent lower lift error over the five steps and outside the best attempt, with prediction errors by axis and response changes reported separately. These development logs have no measurement of paddle flex. Never infer that these estimates can authorize motion or locate a collision.
