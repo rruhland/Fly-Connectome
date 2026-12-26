@@ -1,0 +1,5 @@
+# CL1448 · Can late deceleration preserve powered play?
+
+Test the CL1447 exploratory lateral cue during feedback. When any delivered table point in the current drop has |y| > .076 m, decelerate pitch in the renewed portion only. Reduce the last command step toward zero by up to four counts per exchange and hold the resulting relative target. Leave the original opening, nonrenewed readout, other axes, absolute clipping, expiry, activation, camera observations, profile updates and event handling as in CL1442. The projection is relative to the stationary blade. It is a proxy, not guaranteed evidence of departure. Never use physical contacts for control.
+
+Compare against CL1442 on both sets of development surfaces. Check each first offer through the first intervention. Require no displacement of powered scores and fewer rapid issued and measured reversals in paired times on both panels. Report tail motion even where a held reference makes it look favorable. Compare to the original single-period baselines too. If the online pilot is promising, test the frozen condition. No promotion or real motion based on this diagnostic.

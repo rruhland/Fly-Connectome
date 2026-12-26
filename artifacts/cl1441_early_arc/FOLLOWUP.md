@@ -1,0 +1,3 @@
+# CL1441 · Check the simpler plane on a separate history
+
+After seeing the CL1434 and CL1420 results, the primary command-based method failed on CL1434 vision speed. The predeclared static-plane comparator had both lower error on that history and earlier predicted warnings on CL1420. Freeze all methods and thresholds. Apply the same timing and speed gates to static on the disjoint CL1419 vision history, reporting all missed and unpowered offers. This is a secondary test selected after inspecting the other panels. Also count every warning passing only the predicted deadline, including those with no subsequent pair, and quantify any overlap with false warnings. This addresses optimism from grading only timely successes. Keep the original decision unchanged.

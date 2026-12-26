@@ -1,0 +1,3 @@
+# CL1446 · Does practice recover the lost smoothness?
+
+Follow up the increased rapid turns in CL1442 with the other CL1438 motor trained before any active comparison. Same CL1442 rules, online arm updates, renewal cues, activation, camera observations, hard limits and release cadence. Replace only the post-renewal joint readout. Compare both panels to CL1442 online and to the earlier single-period player. First compare the joint readouts with learning held common, no claim about benefit of updates. Require retained powered pairs, triples and total scores on each panel, with lower measured and issued rapid turns and no increased post-command travel versus CL1442 before pursuing a frozen comparison. No tuning. Count all losses and first offers.

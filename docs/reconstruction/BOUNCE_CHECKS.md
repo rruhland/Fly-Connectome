@@ -2,6 +2,16 @@
 
 These checks work from saved files on the `table-tennis` branch. They have no motor or camera connection. They cannot authorize a drop, motion or stop. The research player still needs simulation work before an attended trial.
 
+## Replay a saved Ready session and keep learned arm response
+
+[Download the offline reader](../../artifacts/cl1451_receipt_bundle/receipt-bundle.zip) and [try two simulated drops](../../artifacts/cl1451_receipt_bundle/README.md). Extract the archive and run `python replay.py example` from its folder with Python 3.10+ and NumPy. From this checkout the equivalent command is
+
+```sh
+python -m scripts.continual.receipt_identity artifacts/cl1300_ready_feedback/example
+```
+
+The [reader](../../artifacts/cl1450_receipt_identity/README.md) learns from recorded commands and encoders. Use an ordered set of numeric Ready v3 files from one arm and clock session. Keep saved histories outside the data directory. For the [original forecast reader](../../artifacts/cl1444_renew_stream/README.md), use `python -m scripts.continual.renew_stream artifacts/cl1300_ready_feedback/example`. Its saved profile uses an earlier format and a repeat can be counted twice after a clock offset. Both readers give relative pitch proposals without absolute hardware limits. Neither sends commands. These replays do not show what would have happened if the arm had moved differently.
+
 ## Check the empty paddle before a drop
 
 [Download the still-image reader with simulated examples](../../artifacts/cl1425_still_check/still-check.zip) and follow the [quick start](../../artifacts/cl1425_still_check/START.md). It needs only five stationary saved pictures from each camera. Use separate folders, raw 640 × 480 frames and an empty dark paddle with a red rim. Leave wrist pictures in camera orientation. From this checkout you can run
