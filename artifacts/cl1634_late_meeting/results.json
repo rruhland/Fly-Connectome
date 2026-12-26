@@ -1,0 +1,2075 @@
+{
+  "n": 12,
+  "eligible": 6,
+  "protected": 5,
+  "misses": 6,
+  "scores": {
+    "original": {
+      "hit": 6,
+      "by_height": [
+        5,
+        8,
+        9
+      ],
+      "legal": 5,
+      "legal_saves": [],
+      "legal_losses": [],
+      "stable": 5,
+      "stable_saves": [],
+      "stable_losses": []
+    },
+    "selected": {
+      "hit": 8,
+      "by_height": [
+        5,
+        7,
+        7
+      ],
+      "legal": 5,
+      "legal_saves": [],
+      "legal_losses": [],
+      "stable": 5,
+      "stable_saves": [],
+      "stable_losses": []
+    },
+    "ungated": {
+      "hit": 7,
+      "by_height": [
+        5,
+        6,
+        6
+      ],
+      "legal": 5,
+      "legal_saves": [],
+      "legal_losses": [],
+      "stable": 5,
+      "stable_saves": [],
+      "stable_losses": []
+    }
+  },
+  "diagnostic": {
+    "touches": [
+      13551,
+      11294,
+      10669,
+      10318,
+      11882
+    ],
+    "wins": [],
+    "stable": []
+  },
+  "details": [
+    {
+      "id": 13551,
+      "offset": 0,
+      "panel": 914,
+      "public_gap_mm": 60.3371884054774,
+      "original": {
+        "index": 0,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          true,
+          true
+        ]
+      },
+      "selected": {
+        "index": 18,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          true,
+          true
+        ]
+      },
+      "ungated": {
+        "index": 18,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          true,
+          true
+        ]
+      },
+      "available": {
+        "touches": 7,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "usual": {
+        "touches": 4,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "reverse": {
+        "touches": 3,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "eligible": true,
+      "model_motion": {
+        "interval": 48,
+        "index": 18,
+        "before": {
+          "command_variation": [
+            0.972360620566834,
+            0.6065598924326897,
+            0.4012640678251997,
+            1.0809790873393894,
+            0.35835307077852113
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "velocity_variation": [
+            5.839145585687884,
+            3.754914294112486,
+            2.4607737997314594,
+            6.350010245754254,
+            1.9308439600339449
+          ],
+          "encoder_turns": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "peak_speed": [
+            2.663255836836975,
+            1.8767831265396495,
+            1.0681933977563052,
+            2.8966827273146833,
+            0.9527975753620299
+          ],
+          "speed_rms": 1.399020914816923,
+          "jerk_per_speed": 313.2544859455994
+        },
+        "after": {
+          "command_variation": [
+            0.7571367796854195,
+            0.7098891103506548,
+            0.4415399026558204,
+            1.0028659967460356,
+            0.37896225488941127
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "velocity_variation": [
+            4.046389318757594,
+            3.415498534567758,
+            2.567601039406089,
+            6.011019793998364,
+            1.8228616256270773
+          ],
+          "encoder_turns": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "peak_speed": [
+            2.0165823390645277,
+            1.7436922033495406,
+            1.2554316469088844,
+            2.8867720562151877,
+            0.9527975753620299
+          ],
+          "speed_rms": 1.3200739367366787,
+          "jerk_per_speed": 298.6070892538397
+        }
+      },
+      "checked_ticks": 46,
+      "model_cpu": 0.28481093399999935,
+      "direct": {
+        "index": 0,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          true,
+          true
+        ]
+      },
+      "negated": {
+        "index": 0,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": 13551,
+      "offset": 6,
+      "panel": 914,
+      "public_gap_mm": 30.509468162779367,
+      "original": {
+        "index": 0,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      },
+      "selected": {
+        "index": 0,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      },
+      "ungated": {
+        "index": 20,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      },
+      "available": {
+        "touches": 46,
+        "wins": 21,
+        "stable": 15,
+        "first_win": 20,
+        "first_stable": 20
+      },
+      "usual": {
+        "touches": 36,
+        "wins": 21,
+        "stable": 15,
+        "first_win": 20,
+        "first_stable": 20
+      },
+      "reverse": {
+        "touches": 10,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "eligible": false,
+      "model_motion": {
+        "interval": 72,
+        "index": 20,
+        "before": {
+          "command_variation": [
+            0.13518790652145532,
+            0.5246450008259338,
+            0.3893325204400051,
+            1.6265444390167252,
+            0.040530029900147466
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "velocity_variation": [
+            0.7985403176972499,
+            7.924734109733462,
+            3.7219310854356946,
+            10.990415354718092,
+            0.22716775503748288
+          ],
+          "encoder_turns": [
+            0,
+            3,
+            2,
+            3,
+            0
+          ],
+          "peak_speed": [
+            0.3606146010123984,
+            1.741459669717278,
+            1.0342461438319495,
+            2.5530804455770717,
+            0.10701087279366028
+          ],
+          "speed_rms": 0.532854533687295,
+          "jerk_per_speed": 1182.0984025852438
+        },
+        "after": {
+          "command_variation": [
+            0.14092344186605582,
+            0.4231237197167063,
+            0.6749344984429908,
+            1.792124703102491,
+            0.05170348313347037
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "velocity_variation": [
+            0.8448455807067687,
+            7.308689495498584,
+            5.236889386827794,
+            12.720545223634588,
+            0.2778850444028813
+          ],
+          "encoder_turns": [
+            0,
+            3,
+            2,
+            4,
+            0
+          ],
+          "peak_speed": [
+            0.3785502813692507,
+            1.670518405198158,
+            1.827213869780997,
+            2.738525566953829,
+            0.11231953877927747
+          ],
+          "speed_rms": 0.5878672818590679,
+          "jerk_per_speed": 1439.4407305469524
+        }
+      },
+      "checked_ticks": 38,
+      "model_cpu": 0.240477005999999,
+      "direct": {
+        "index": 0,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      },
+      "negated": {
+        "index": 0,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": 12062,
+      "offset": 0,
+      "panel": 1102,
+      "public_gap_mm": 103.71638377564955,
+      "original": {
+        "index": 0,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          false
+        ]
+      },
+      "selected": {
+        "index": 30,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          false
+        ]
+      },
+      "ungated": {
+        "index": 30,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          false
+        ]
+      },
+      "available": {
+        "touches": 0,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "usual": {
+        "touches": 0,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "reverse": {
+        "touches": 0,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "eligible": true,
+      "model_motion": {
+        "interval": 42,
+        "index": 30,
+        "before": {
+          "command_variation": [
+            0.9653183377819992,
+            0.5964197294970917,
+            0.3236479113553669,
+            1.1633492933374685,
+            0.92447831379071
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "velocity_variation": [
+            5.948049445317846,
+            5.750300832361221,
+            2.2271225850121157,
+            9.008626424367895,
+            5.625668732092675
+          ],
+          "encoder_turns": [
+            0,
+            1,
+            0,
+            2,
+            0
+          ],
+          "peak_speed": [
+            2.7968890415103553,
+            1.8190424494917479,
+            0.8779883310616743,
+            2.984965083446336,
+            2.6994976071379773
+          ],
+          "speed_rms": 1.8491773181265103,
+          "jerk_per_speed": 505.77082599006627
+        },
+        "after": {
+          "command_variation": [
+            1.6000000000000094,
+            0.8913504897397164,
+            1.2426226853279099,
+            1.524151774276459,
+            1.3945320991647867
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "velocity_variation": [
+            2.9880720695172864,
+            4.079496946683467,
+            7.487016684722252,
+            8.649772158566071,
+            7.346474526115485
+          ],
+          "encoder_turns": [
+            0,
+            0,
+            4,
+            2,
+            2
+          ],
+          "peak_speed": [
+            2.9110828274938694,
+            2.1268914545002238,
+            2.0091794950411757,
+            3.1139472161429085,
+            2.721656463040567
+          ],
+          "speed_rms": 2.1597330910410095,
+          "jerk_per_speed": 617.6272476461706
+        }
+      },
+      "checked_ticks": 42,
+      "model_cpu": 0.35454235899999276,
+      "direct": {
+        "index": 0,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          false
+        ]
+      },
+      "negated": {
+        "index": 0,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "id": 12062,
+      "offset": 6,
+      "panel": 1102,
+      "public_gap_mm": 53.53122767853819,
+      "original": {
+        "index": 0,
+        "hit": true,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          true,
+          true
+        ]
+      },
+      "selected": {
+        "index": 0,
+        "hit": true,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          true,
+          true
+        ]
+      },
+      "ungated": {
+        "index": 30,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          false
+        ]
+      },
+      "available": {
+        "touches": 25,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "usual": {
+        "touches": 0,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "reverse": {
+        "touches": 25,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "eligible": false,
+      "model_motion": {
+        "interval": 41,
+        "index": 30,
+        "before": {
+          "command_variation": [
+            0.863868841496951,
+            0.6098340279767128,
+            0.3962644619759865,
+            1.6032578768573833,
+            0.6623586701707602
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "velocity_variation": [
+            5.842591390604881,
+            4.101011531806524,
+            2.5734417351504213,
+            11.242539068221156,
+            3.7989714419747433
+          ],
+          "encoder_turns": [
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "peak_speed": [
+            2.26367554588802,
+            2.064276126735516,
+            1.058043744860857,
+            2.9496512478544656,
+            1.805775176911022
+          ],
+          "speed_rms": 1.7121927227858316,
+          "jerk_per_speed": 530.2167990730302
+        },
+        "after": {
+          "command_variation": [
+            1.600000000000006,
+            1.5913666604086607,
+            1.2965187293483058,
+            1.4079562663064624,
+            1.0855032489579768
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "velocity_variation": [
+            2.9299223604399125,
+            3.411753930145631,
+            5.431331116953664,
+            7.30928567557654,
+            5.7862371664015395
+          ],
+          "encoder_turns": [
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "peak_speed": [
+            2.929922387753887,
+            2.0997297092001133,
+            1.986675150223416,
+            3.1196873824613784,
+            2.7207521581517558
+          ],
+          "speed_rms": 2.1254245401134324,
+          "jerk_per_speed": 326.71457591017133
+        }
+      },
+      "checked_ticks": 46,
+      "model_cpu": 0.23910939900000017,
+      "direct": {
+        "index": 0,
+        "hit": true,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          true,
+          true
+        ]
+      },
+      "negated": {
+        "index": 0,
+        "hit": true,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": 11294,
+      "offset": 0,
+      "panel": 914,
+      "public_gap_mm": 119.02478922757193,
+      "original": {
+        "index": 0,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          true
+        ]
+      },
+      "selected": {
+        "index": 27,
+        "hit": true,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          false
+        ]
+      },
+      "ungated": {
+        "index": 27,
+        "hit": true,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          false
+        ]
+      },
+      "available": {
+        "touches": 44,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "usual": {
+        "touches": 20,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "reverse": {
+        "touches": 24,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "eligible": true,
+      "model_motion": {
+        "interval": 45,
+        "index": 27,
+        "before": {
+          "command_variation": [
+            0.9060054723761204,
+            0.5715406859686077,
+            0.3339876913488507,
+            1.2116383925610976,
+            0.7488582972009441
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "velocity_variation": [
+            6.241441386961825,
+            6.051611774609652,
+            2.4298012816341563,
+            9.671819645699095,
+            4.622717367131288
+          ],
+          "encoder_turns": [
+            0,
+            1,
+            0,
+            3,
+            0
+          ],
+          "peak_speed": [
+            2.565714334756114,
+            1.783184679329659,
+            0.9132103663283164,
+            3.0062023439677175,
+            2.2063307591440173
+          ],
+          "speed_rms": 1.729865389045888,
+          "jerk_per_speed": 480.6566427649202
+        },
+        "after": {
+          "command_variation": [
+            1.5097221263851568,
+            0.9722683627259808,
+            0.3307273142710966,
+            1.32956052280014,
+            1.1670415142336457
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "velocity_variation": [
+            2.9801692841455463,
+            4.494142354902051,
+            2.404036807748664,
+            8.73910838047598,
+            8.500668570479462
+          ],
+          "encoder_turns": [
+            0,
+            0,
+            0,
+            3,
+            2
+          ],
+          "peak_speed": [
+            2.8733013817562014,
+            1.8937911180296574,
+            0.8615654303983344,
+            2.976916453651678,
+            2.721056592467632
+          ],
+          "speed_rms": 2.0902803197826296,
+          "jerk_per_speed": 585.9144463833168
+        }
+      },
+      "checked_ticks": 45,
+      "model_cpu": 0.24343709299999716,
+      "direct": {
+        "index": 0,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          true
+        ]
+      },
+      "negated": {
+        "index": 0,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "id": 11294,
+      "offset": 6,
+      "panel": 914,
+      "public_gap_mm": 22.967793187248652,
+      "original": {
+        "index": 0,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      },
+      "selected": {
+        "index": 0,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      },
+      "ungated": {
+        "index": 20,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      },
+      "available": {
+        "touches": 58,
+        "wins": 29,
+        "stable": 27,
+        "first_win": 20,
+        "first_stable": 20
+      },
+      "usual": {
+        "touches": 36,
+        "wins": 29,
+        "stable": 27,
+        "first_win": 20,
+        "first_stable": 20
+      },
+      "reverse": {
+        "touches": 22,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "eligible": false,
+      "model_motion": {
+        "interval": 70,
+        "index": 20,
+        "before": {
+          "command_variation": [
+            0.6761127177820546,
+            0.033095971769962866,
+            0.3148293352428107,
+            1.4481958623269533,
+            0.46534846941001723
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "velocity_variation": [
+            4.01187302266124,
+            1.1366083506637459,
+            2.2332737361994015,
+            9.75024642284048,
+            2.530149351322244
+          ],
+          "encoder_turns": [
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "peak_speed": [
+            1.812769461261251,
+            0.12928844856160193,
+            0.8602261322119809,
+            2.581320211498892,
+            1.2152941530493577
+          ],
+          "speed_rms": 0.5167080441211248,
+          "jerk_per_speed": 1107.258867337528
+        },
+        "after": {
+          "command_variation": [
+            0.5602010368042397,
+            0.00018176251531579841,
+            0.5763344383165913,
+            1.7365954550464628,
+            0.1942781146113997
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "velocity_variation": [
+            3.2291110110233965,
+            0.21917530945911867,
+            4.012673552564987,
+            11.909094310547793,
+            1.0630481004585257
+          ],
+          "encoder_turns": [
+            0,
+            0,
+            1,
+            4,
+            0
+          ],
+          "peak_speed": [
+            1.4799914597600983,
+            0.02744556250558805,
+            1.7106036871465502,
+            2.723909460541849,
+            0.5054151785647054
+          ],
+          "speed_rms": 0.5623233973726747,
+          "jerk_per_speed": 1082.6238552378402
+        }
+      },
+      "checked_ticks": 31,
+      "model_cpu": 0.2766522240000029,
+      "direct": {
+        "index": 0,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      },
+      "negated": {
+        "index": 0,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": 10669,
+      "offset": 0,
+      "panel": 1102,
+      "public_gap_mm": 71.3947673440146,
+      "original": {
+        "index": 0,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          true,
+          true
+        ]
+      },
+      "selected": {
+        "index": 28,
+        "hit": true,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          false
+        ]
+      },
+      "ungated": {
+        "index": 28,
+        "hit": true,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          false
+        ]
+      },
+      "available": {
+        "touches": 58,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "usual": {
+        "touches": 29,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "reverse": {
+        "touches": 29,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "eligible": true,
+      "model_motion": {
+        "interval": 45,
+        "index": 28,
+        "before": {
+          "command_variation": [
+            0.9767462081594684,
+            0.5692254015292718,
+            0.36075081550435983,
+            1.291051064465105,
+            0.771546496112549
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "velocity_variation": [
+            6.532630363005675,
+            6.263421702465424,
+            2.6281529067750586,
+            10.410384553494843,
+            4.742745781412889
+          ],
+          "encoder_turns": [
+            1,
+            1,
+            1,
+            4,
+            0
+          ],
+          "peak_speed": [
+            2.6292390773279584,
+            1.8384909151838147,
+            0.96607754245988,
+            3.04681644905679,
+            2.2621808829482504
+          ],
+          "speed_rms": 1.7478897598161658,
+          "jerk_per_speed": 469.29277200912156
+        },
+        "after": {
+          "command_variation": [
+            1.5893291541353805,
+            0.8114256938795408,
+            0.5708888400557558,
+            1.3324769403683456,
+            1.2523633788374007
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "velocity_variation": [
+            3.170436338197779,
+            5.116736570256524,
+            3.6979925866644336,
+            10.575499915251426,
+            7.224800792282662
+          ],
+          "encoder_turns": [
+            0,
+            1,
+            1,
+            3,
+            3
+          ],
+          "peak_speed": [
+            2.8646600977934167,
+            2.1330845969631196,
+            1.4948930581664532,
+            3.0582973877516957,
+            2.721211466954774
+          ],
+          "speed_rms": 2.078447124616814,
+          "jerk_per_speed": 552.7416560678395
+        }
+      },
+      "checked_ticks": 45,
+      "model_cpu": 0.2752867200000111,
+      "direct": {
+        "index": 0,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          true,
+          true
+        ]
+      },
+      "negated": {
+        "index": 0,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": 10669,
+      "offset": 6,
+      "panel": 1102,
+      "public_gap_mm": 2.703637716019235,
+      "original": {
+        "index": 0,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      },
+      "selected": {
+        "index": 0,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      },
+      "ungated": {
+        "index": 20,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      },
+      "available": {
+        "touches": 48,
+        "wins": 36,
+        "stable": 24,
+        "first_win": 20,
+        "first_stable": 20
+      },
+      "usual": {
+        "touches": 36,
+        "wins": 36,
+        "stable": 24,
+        "first_win": 20,
+        "first_stable": 20
+      },
+      "reverse": {
+        "touches": 12,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "eligible": false,
+      "model_motion": {
+        "interval": 72,
+        "index": 20,
+        "before": {
+          "command_variation": [
+            0.9030118430315608,
+            0.5825423969471927,
+            0.31273589963629433,
+            1.1549159848775146,
+            0.44202346321187713
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "velocity_variation": [
+            5.814855657693367,
+            8.100854276492758,
+            2.7649524120840274,
+            7.0493428141130865,
+            2.471392865051432
+          ],
+          "encoder_turns": [
+            1,
+            2,
+            2,
+            1,
+            0
+          ],
+          "peak_speed": [
+            2.4469630679868026,
+            1.8406157569718218,
+            0.8432244220635132,
+            1.7426589342955356,
+            1.1754757460404264
+          ],
+          "speed_rms": 0.7391871760077245,
+          "jerk_per_speed": 718.9616933599173
+        },
+        "after": {
+          "command_variation": [
+            0.7128585703601108,
+            0.8498842414613414,
+            0.652020672046739,
+            0.5341726777397492,
+            0.44202346321187647
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "velocity_variation": [
+            4.479737546185121,
+            7.896441229300719,
+            5.125879577913253,
+            3.916866853596539,
+            2.428623140936717
+          ],
+          "encoder_turns": [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "peak_speed": [
+            1.8790893246941676,
+            1.9905950656048121,
+            1.7875187723400687,
+            1.426912326427261,
+            1.1754757460404264
+          ],
+          "speed_rms": 0.744671163693316,
+          "jerk_per_speed": 700.0203239165435
+        }
+      },
+      "checked_ticks": 40,
+      "model_cpu": 0.28196738600000515,
+      "direct": {
+        "index": 0,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      },
+      "negated": {
+        "index": 0,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": 10318,
+      "offset": 0,
+      "panel": 914,
+      "public_gap_mm": 129.93134282031718,
+      "original": {
+        "index": 0,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          false
+        ]
+      },
+      "selected": {
+        "index": 25,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          false
+        ]
+      },
+      "ungated": {
+        "index": 25,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          false
+        ]
+      },
+      "available": {
+        "touches": 6,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "usual": {
+        "touches": 0,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "reverse": {
+        "touches": 6,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "eligible": true,
+      "model_motion": {
+        "interval": 30,
+        "index": 25,
+        "before": {
+          "command_variation": [
+            0.9177039330150875,
+            0.02161140813984928,
+            0.03374714617277751,
+            1.5662236824183373,
+            0.9712895184924308
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "velocity_variation": [
+            4.153695369515863,
+            0.17847912735852844,
+            0.30718013429497315,
+            5.873223648824526,
+            4.974086947518588
+          ],
+          "encoder_turns": [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "peak_speed": [
+            2.6865740803998683,
+            0.08343912758481231,
+            0.11541928809551738,
+            2.445216387960314,
+            1.5820449515123447
+          ],
+          "speed_rms": 1.1632732155892231,
+          "jerk_per_speed": 509.3684854734364
+        },
+        "after": {
+          "command_variation": [
+            1.5221530535640087,
+            5.1241062675007224e-15,
+            6.072065926988356e-11,
+            2.220228746395209,
+            1.0109378907582451
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "velocity_variation": [
+            4.262635894903337,
+            0.062405433652243936,
+            0.1085200948680276,
+            7.850888283155887,
+            5.093197362986322
+          ],
+          "encoder_turns": [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "peak_speed": [
+            2.63323593600012,
+            0.00838874333040529,
+            0.017096360327881754,
+            2.515502640360663,
+            1.5820449515123447
+          ],
+          "speed_rms": 1.2655033911242886,
+          "jerk_per_speed": 487.93477943307556
+        }
+      },
+      "checked_ticks": 30,
+      "model_cpu": 0.29585954399999537,
+      "direct": {
+        "index": 0,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          false
+        ]
+      },
+      "negated": {
+        "index": 0,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "id": 10318,
+      "offset": 6,
+      "panel": 914,
+      "public_gap_mm": 7.5824063625519775,
+      "original": {
+        "index": 0,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      },
+      "selected": {
+        "index": 0,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      },
+      "ungated": {
+        "index": 20,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      },
+      "available": {
+        "touches": 70,
+        "wins": 34,
+        "stable": 34,
+        "first_win": 20,
+        "first_stable": 20
+      },
+      "usual": {
+        "touches": 36,
+        "wins": 34,
+        "stable": 34,
+        "first_win": 20,
+        "first_stable": 20
+      },
+      "reverse": {
+        "touches": 34,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "eligible": false,
+      "model_motion": {
+        "interval": 70,
+        "index": 20,
+        "before": {
+          "command_variation": [
+            0.3109692922425539,
+            0.3876636289710979,
+            0.20061974305253163,
+            1.276212579504642,
+            0.17955131162937094
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "velocity_variation": [
+            1.840343043149938,
+            3.503470951888561,
+            1.5983728827461707,
+            8.422266384794767,
+            0.9918665322526632
+          ],
+          "encoder_turns": [
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          "peak_speed": [
+            0.8193727507180631,
+            1.3129850101570684,
+            0.5359516465958203,
+            2.512408894040936,
+            0.46664419023455084
+          ],
+          "speed_rms": 0.4467162227533251,
+          "jerk_per_speed": 1291.5562848482
+        },
+        "after": {
+          "command_variation": [
+            0.27683855133188107,
+            0.7176310465913749,
+            0.5935359933487672,
+            0.5575604984837906,
+            0.1823821480478839
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "velocity_variation": [
+            1.6444300616345127,
+            8.158532484063196,
+            4.272422506528559,
+            3.58081393696442,
+            1.0024498267190096
+          ],
+          "encoder_turns": [
+            0,
+            3,
+            1,
+            1,
+            0
+          ],
+          "peak_speed": [
+            0.728640009829763,
+            1.9441486360197047,
+            1.6330438457461804,
+            0.7844497627281477,
+            0.4742454741187063
+          ],
+          "speed_rms": 0.41855181897794236,
+          "jerk_per_speed": 1071.8476449641375
+        }
+      },
+      "checked_ticks": 34,
+      "model_cpu": 0.2609676320000034,
+      "direct": {
+        "index": 0,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      },
+      "negated": {
+        "index": 0,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": 11882,
+      "offset": 0,
+      "panel": 1102,
+      "public_gap_mm": 130.68556809653603,
+      "original": {
+        "index": 0,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          false
+        ]
+      },
+      "selected": {
+        "index": 6,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          false
+        ]
+      },
+      "ungated": {
+        "index": 6,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          false
+        ]
+      },
+      "available": {
+        "touches": 14,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "usual": {
+        "touches": 14,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "reverse": {
+        "touches": 0,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "eligible": true,
+      "model_motion": {
+        "interval": 34,
+        "index": 6,
+        "before": {
+          "command_variation": [
+            0.7959815673676486,
+            0.039158076355240753,
+            0.1932820080799023,
+            0.7599363835838234,
+            1.1488544698275385
+          ],
+          "command_turns": [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "velocity_variation": [
+            2.6978368847242784,
+            0.28322380124455204,
+            1.3486590296205003,
+            5.060627078692933,
+            6.601092979303361
+          ],
+          "encoder_turns": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "peak_speed": [
+            2.697836936721676,
+            0.14188027518581503,
+            0.416101341804036,
+            2.4520707975621026,
+            2.3991810791420565
+          ],
+          "speed_rms": 1.5746818918244836,
+          "jerk_per_speed": 307.03109667312845
+        },
+        "after": {
+          "command_variation": [
+            1.6000000000000134,
+            0.004278975677277726,
+            0.04613505500954918,
+            1.0002535982918304,
+            1.0360838856292303
+          ],
+          "command_turns": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "velocity_variation": [
+            2.703136870392071,
+            0.03541369226139679,
+            0.459892389075911,
+            5.8264266737272195,
+            5.951357595390372
+          ],
+          "encoder_turns": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "peak_speed": [
+            2.7031369223894686,
+            0.007440829013378725,
+            0.09831908558286528,
+            2.612623955025226,
+            2.7032751324441495
+          ],
+          "speed_rms": 1.7375289495223314,
+          "jerk_per_speed": 244.49344559056388
+        }
+      },
+      "checked_ticks": 34,
+      "model_cpu": 0.40059770700000286,
+      "direct": {
+        "index": 0,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          false
+        ]
+      },
+      "negated": {
+        "index": 0,
+        "hit": false,
+        "legal": false,
+        "stable": false,
+        "wins": [
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "id": 11882,
+      "offset": 6,
+      "panel": 1102,
+      "public_gap_mm": 2.5901874506984033,
+      "original": {
+        "index": 0,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      },
+      "selected": {
+        "index": 0,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      },
+      "ungated": {
+        "index": 19,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      },
+      "available": {
+        "touches": 66,
+        "wins": 18,
+        "stable": 14,
+        "first_win": 19,
+        "first_stable": 19
+      },
+      "usual": {
+        "touches": 36,
+        "wins": 18,
+        "stable": 14,
+        "first_win": 19,
+        "first_stable": 19
+      },
+      "reverse": {
+        "touches": 30,
+        "wins": 0,
+        "stable": 0,
+        "first_win": null,
+        "first_stable": null
+      },
+      "eligible": false,
+      "model_motion": {
+        "interval": 72,
+        "index": 19,
+        "before": {
+          "command_variation": [
+            0.6342301855146544,
+            0.6105137031562585,
+            0.37711255865579074,
+            1.2374574214078025,
+            0.308342107802583
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "velocity_variation": [
+            3.9191891035385815,
+            8.785710261573227,
+            3.6393887028167393,
+            7.893157523516152,
+            1.7182536528664416
+          ],
+          "encoder_turns": [
+            0,
+            1,
+            1,
+            2,
+            0
+          ],
+          "peak_speed": [
+            1.684885845863684,
+            1.9526116719764142,
+            1.0093685874336167,
+            1.7348347519904062,
+            0.8205152935440974
+          ],
+          "speed_rms": 0.717769543968264,
+          "jerk_per_speed": 714.409760905445
+        },
+        "after": {
+          "command_variation": [
+            0.4472705929226549,
+            0.9133630391070344,
+            0.6608562238390288,
+            0.6325683818298403,
+            0.30834210780257787
+          ],
+          "command_turns": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "velocity_variation": [
+            2.7755615162053267,
+            9.14246089352594,
+            5.510875255151175,
+            4.7248350808535795,
+            1.688791870832147
+          ],
+          "encoder_turns": [
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          "peak_speed": [
+            1.1729723251661295,
+            2.0807008829292117,
+            1.789336444092049,
+            1.7348347519904062,
+            0.8205152935440974
+          ],
+          "speed_rms": 0.7290764004487789,
+          "jerk_per_speed": 690.6640526513639
+        }
+      },
+      "checked_ticks": 40,
+      "model_cpu": 0.323522165,
+      "direct": {
+        "index": 0,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      },
+      "negated": {
+        "index": 0,
+        "hit": true,
+        "legal": true,
+        "stable": true,
+        "wins": [
+          true,
+          true,
+          true
+        ]
+      }
+    }
+  ],
+  "native_cpu": 107.47066334899999,
+  "score_cpu": 0.676107789,
+  "pins": {
+    "scripts/continual/late_meeting_native.py": "0089e96240c206978bedd402010b8f64971bf016b2e753b33adba673e092ad75",
+    "scripts/continual/late_meeting_score.py": "361799b6bf7a2a1158703768a95408533c8a9a9ba560acee678e35417d70f8d7",
+    "artifacts/cl1623_table_context/trials.json.gz": "3323509b96cd32a0e6c7bed40702c326b85bbc667499cd1d30c50a5002b4f855",
+    "artifacts/cl1634_late_meeting/trials.json.gz": "c5f67888cacc316a29aad43dc878dd0caf06b9a9f1661058ce728e7a42a1321f"
+  }
+}
