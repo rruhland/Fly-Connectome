@@ -1,0 +1,5 @@
+# CL1154 · Separate learning for paddle orientation and upward speed
+
+Repeat CL1148 blade with two estimators of the command response. Update both at each read, including preparation, without resetting. Use the three-exchange estimator for the tilt constraint and the original one-exchange fit for speed. Compare using the longer fit for both outputs. Preserve limits, clocks, release checks, optical learning and all other joint control. Verify estimates through the entire history, reconstruct both parts of each readout and replay the actuator.
+
+Compare with CL1148 blade and both CL1152 controls. Require more total active hits after omitting the strongest installation, no lost seconds, pairs, through-fourth runs or starts, no additional unsettled preparations and jerk per speed and rapid turns within 10%. Report first attempts and interrupted holds separately. On failure, check whether any gains result from altered sideways behavior on 114802, 114825 and 114805, 114823, 114831. Simulation only.

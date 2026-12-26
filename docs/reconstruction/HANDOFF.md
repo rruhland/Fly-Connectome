@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1152
+## Current checkpoint · December 26 · CL1158
+
+**Active.** Practical transfer and continual learning under the [open objective](PLUG_AND_PLAY.md). Work only on table-tennis. Published recordings and simulation only. No live launcher, hardware, private data or motor changes.
+
+- [CL1157](../../artifacts/cl1157_pose_budget/README.md) is the strongest new simulation candidate. On the four repeated CL1148 installations, giving the arm more room to align to the grip before release raised powered hits from 31 to 37. Separately remembering the lateral velocity of prior drops added three more. Powered second contacts rose from 24 to 28 of 32, edge exits fell from 23 to ten and best run rose from two to four. All four first offers lifted in every condition. Median one. Three combined trajectories open at two seconds. Combined gained on all four setups overall but lost pairs 114805 and 114807 and introduced three preparation flags. No promotion. [CL1155](../../artifacts/cl1155_pose_room/README.md) identifies a confound from restricting return distance.
+- [CL1153](../../artifacts/cl1153_response_span/README.md) improved three-read forecasts including on Desk 65 recordings. [CL1154](../../artifacts/cl1154_span_play/README.md) tied the original at 31 hits using two different ways of applying the longer fit. Keep the ordinary joint update.
+- [CL1156](../../artifacts/cl1156_hold_forecast/README.md) adds a saved log diagnostic. Run `python -m scripts.continual.hold_forecast` with the published real-bouncing object. Missed seven of nine larger movements. Keep offline. [CL1158](../../artifacts/cl1158_hold_reality/README.md) reproduced peak movement within one count using the range of six simulations on 29 comparison windows, but wrist direction or magnitude missed by more than one count four times. Keep checking signed residuals. [CL1151](../../artifacts/cl1151_level_view/README.md) remains the saved image check. Hand clearance, visual identity, real motion and table retention remain unqualified for this candidate.
+- **Next, test whether remembering the dropper survives a change of person or technique.** Use fresh installations and a switch and return in release bias independent of grip or camera changes. Preserve whole histories. Compare CL1157 both vs wide alone and original, count first drops after switches separately, and test the cost of stale memory. Record signed joint residuals and preparation travel alongside powered runs. Check whether the new flags precede any useful change in alignment. Keep the original speed and displacement limits and all held trials. Distinguish any gain from ongoing joint learning by freezing that memory after setup on matched cases.
+
+## Previous checkpoint · December 26 · CL1152
 
 **Active.** Prioritize practical transfer and continual learning under the [open objective](PLUG_AND_PLAY.md). Work only on table-tennis. Published data and simulation only. No hardware, live launcher, private data or motor settings.
 
