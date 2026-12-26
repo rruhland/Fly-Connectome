@@ -2,6 +2,18 @@
 
 These checks work from saved files on the `table-tennis` branch. They have no motor or camera connection. They cannot authorize a drop, motion or stop. The research player still needs simulation work before an attended trial.
 
+## Replay the return to Ready
+
+With NumPy installed, compare proposed pitch commands to the recorded ones on two simulated example drops.
+
+```sh
+python -m scripts.continual.ready_return artifacts/cl1300_ready_feedback/example
+```
+
+For a saved session use a folder containing only numeric Ready v3 drop JSON files in timestamp filename order from one clock session. Include camera marks, the resting blade survey, wrist availability times in `onset.wrist` and the original exchanges. This check needs the JSON records. Use `--json` for the individual increments in encoder counts, or `--delay-ms` for a **previously** estimated camera age between 20 and 80 ms. The default is 40 ms. The held `home` reference may already include trim. If absent, the reader centers at activation.
+
+The reader reconstructs a single next shoulder, elbow and wrist pitch change at a time for the first 600 ms after recorded activation. Each proposal starts from the recorded command history. The arm response estimate and the rebound observed after a second low carry to subsequent drops within this invocation. `same as recorded` counts exact matches across all three axes. A recording made with another controller can legitimately differ. No proposal is sent anywhere. See [simulation and calibration limits](../../artifacts/cl1387_ready_return/README.md).
+
 ## Forecast the next rise
 
 With NumPy installed, replay the two simulated examples from the repository root.

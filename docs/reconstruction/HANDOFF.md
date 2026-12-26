@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1384
+## Current checkpoint · December 26 · CL1388
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public records and simulation only. Preserve pinned studies, existing players, motion limits, real-bouncing and sealed evaluations. No hardware, live launcher or private data. No physical or table score this pass.
+
+- **Recovery.** [CL1385](../../artifacts/cl1385_return_drive/README.md) learned a continuous blend into recovery. [CL1386](../../artifacts/cl1386_return_play/README.md) matched all 40 previous powered hits while reducing rapid reversals 32% at 6% lower speed. Early recovery cost every pair.
+- **Practical replay.** [CL1387](../../artifacts/cl1387_ready_return/README.md) added a [Ready v3 offline check](BOUNCE_CHECKS.md#replay-the-return-to-ready). Exact 558/558 early pitch decisions on simulated records with supplied public setup state. With activation reference and default delay learning from previous movements cut mean error from 1.643 to .913 counts. The recorded home may already include trim. These one-step proposals cannot establish outcomes.
+- **Regression.** [CL1388](../../artifacts/cl1388_return_check/README.md) repeated the residual movement reduction on fresh histories, .878 vs 1.273 degrees after expiry. 26 hits vs 27 neutral and 28 previous. Both losses were thirds after a switch to a stronger rebound. No motor got a triple or a pair on .555. Keep earlier players.
+- **Next.** Prioritize the missing setup information. Measure actual play from just the references and timing available in a Ready session. Separate missing pre-alignment pose, initial body estimate and uncertain frame age. Test whether current ball and blade motion can correct stale timing and surface expectations early enough to matter. Compare first drops and later attempts against frozen and prepared controls. Include 138821 and 138833 as regressions. Keep the post-command motion measurement. Do not optimize one-step agreement at the expense of powered strikes.
+
+## Earlier checkpoint · December 26 · CL1384
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and public records only. Preserve earlier players, limits, historical pins, real-bouncing and sealed evaluations. No live launcher, hardware or private files. No new physical or table score.
 
