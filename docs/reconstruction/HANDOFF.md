@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1292
+## Current checkpoint · December 26 · CL1296
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and public saved records only. Keep earlier players and pins, independent release and safety limits, sealed evaluations and real-bouncing unchanged. No hardware, private recordings or live launcher.
+
+- **Realistic challenge.** [CL1293](../../artifacts/cl1293_sliding_drop/README.md) hypothetical spin and tangential impulse plus shorter flights. Five of eight Desk 65 activations covered in time, projected rise and drift vs zero before. Four with adjacent frames. Only one powered return in 32 for the old player. [CL1294](../../artifacts/cl1294_sliding_impact/README.md) found 16 feasible single lifts using privileged search and 13 preserving the initial contact. No pairs. New fast simulator matched 278 host contacts.
+- **Direct feedback.** [CL1295](../../artifacts/cl1295_sliding_skill/README.md) learned a six by three motor readout from simulation reward without gradients, cross-tested on excluded rooms with full sensor and motor learning. One to nine powered returns, fast arm turns 2.81 to .88/s, one extra early stop. All wins on .56 and none on .46 or the first attempt. No consecutive pair. Retained five camera matches.
+- **Continual learning.** [CL1296](../../artifacts/cl1296_sliding_switch/README.md) uses a common matrix with a .55 desk hypothesis, four fresh simulated setups and new releases. Online 21/32 powered second contacts, 24 hits, three consecutive pairs, median one, fast turns 1.94/s vs previous 14, 18, four, zero and 3.27/s. No sustained warning online. Fixed .55 tied 24 with only one pair but less rapid motion. Online gained three later hits and lost three at exchanges. Only two camera matches to eight real activations here. Keep as a research candidate. No deployment or table-play advance.
+- **Next.** Target the weak second-to-third transition and stale early forecast. Identify whether a second lift is physically achievable at the observed short intervals with smooth bounded movements and measured reversal disturbance. Consider learning the reachable rise and lateral cost of a movement across balls instead of predicting one contact time. Compare fixed short, updated and broad estimates on common observations before another full run. Check first attempts and stale memory under returning settings, actual weak and strong retention, motion after expiry and both directions of ringing. Preserve the [offline Ready reader](BOUNCE_CHECKS.md#review-a-session). Require evidence on real-like views and later withheld sessions before claiming real transfer.
+
+## Previous checkpoint · December 26 · CL1292
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public records and simulation only. Preserve standard players, hardware settings, independent limits, sealed trials, historical pins and real-bouncing read-only. No hardware, private recordings or live launcher.
 
