@@ -1,0 +1,3 @@
+# CL1226 · Can a calibration designed for static clips survive the original detector?
+
+Use the exact CL1225 height estimate without tuning on archived public camera marks. Compare to CL1132 on the same 21 missed starts and 16 held cases. Separately include CL1188 high and low releases with difficult framing and CL1199 guided, with no overlap claim. Classify stationary histories using issued references and authorization logs in the evaluator only. Count how often moving histories might receive an apparent estimate if mistakenly supplied. Do not interpret a moving clip as physical restitution. Require no held estimates, 75 percent coverage, error under .045 median and report matched failures, including where one method abstains.

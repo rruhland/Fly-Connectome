@@ -42,6 +42,20 @@ python -m scripts.continual.offline_ready path/to/later --resume session-1.json 
 
 Add `--new-view` on a later run if the camera setup or ball changed. This clears the camera lessons while keeping arm experience. For a different arm or command cadence start a new profile. Keep profiles local. They include recent joint examples, fingerprints and optical statistics. The [resume test](../../artifacts/cl1218_offline_ready/README.md) matched uninterrupted replay exactly. On the archived recordings the first estimate still missed by about 100 ms. No live controller reads these profiles.
 
+## Check a saved stationary-paddle clip
+
+For a rough rebound estimate without CSV logs, use an existing 640 × 480 color video or a folder of original camera stills in filename order. The camera and paddle must be stationary throughout. Include one orange ball held above the center of a dark paddle with a red rim for at least five clear frames before release. The recording should show one fall, the rebound, the first peak and the start of the next descent. Use the upright side view. Do not use active arm footage. The tool cannot reliably detect an arm that moved.
+
+Try the two simulated clips included with this checkout. They need no separate recording, camera, motor or Python simulator.
+
+```sh
+python -m scripts.continual.passive_view artifacts/cl1225_passive_view/side-0.mp4 artifacts/cl1225_passive_view/side-1.mp4
+```
+
+For other saved clips, replace the two paths with local MP4, MOV, AVI or MKV files or folders of JPEG, PNG or BMP frames. Video decoding depends on the installed OpenCV build. Use one setup per command, clips in chronological order. Add `--json` for a machine-readable report. Observations carry across the listed clips only. A new invocation starts fresh.
+
+Check the reported low and peak frame numbers against the recording. Heights are in held ball radii above an estimated contact point. Apparent rebound is the square root of the fraction of drop height regained. For example, .6 corresponds to a rise of about 36 percent. The pooled estimate averages those fractions before taking the square root. The last clip may be more useful after something changes. A missed estimate leaves the history intact. Tilt, perspective, spin and deflection can change the result. Do not use it as a material coefficient, a hardware readiness decision or a command. No learner profile is modified. See [results](../../artifacts/cl1225_passive_view/README.md) and [failure cases](../../artifacts/cl1226_passive_challenge/README.md).
+
 ## Earlier motion-only profiles
 
 The older `setup_review` command below still handles pictures and joint logs with its own motion profile format. Keep using the same command for each saved profile.

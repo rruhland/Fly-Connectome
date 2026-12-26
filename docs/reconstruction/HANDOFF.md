@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1221
+## Current checkpoint · December 26 · CL1226
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Keep original player, identity checks, clearance, independent stop and final reserve. Public simulation and archived logs only. No device, live launcher, private data or motor changes.
+
+- **Short flights.** [CL1222](../../artifacts/cl1222_joint_margin/README.md) found no joint speed margin at first optical confirmation on seven changing weak seconds, holding collision times fixed. [CL1223](../../artifacts/cl1223_lift_duration/README.md) averaged velocity over three reads. 34 vs 31 powered hits over 32 drops with rapid turns 2.96 to 2.78/s. All gains on strong response. Lost two prior seconds and a first pair. Reject.
+- **Paired physical diagnostic.** [CL1224](../../artifacts/cl1224_paired_reach/README.md) tested 588 bounded synchronized movements on each identical authorized state. Possible pairs on 0, 20 and 29 starts of 31 at .57, .66 and .76. Only 12 of 20 had a common motion at both higher levels. Existence only. No proof of impossibility or controller results. One cut already had an impact.
+- **Practical check.** [Saved clip review](BOUNCE_CHECKS.md#check-a-saved-stationary-paddle-clip) takes fixed side footage without logs. [CL1225](../../artifacts/cl1225_passive_view/README.md) 48/48 simulated passive estimates, median error .020, 0/24 negative cases. After one unseen change the latest observation beat pooling on the next peak. [CL1226](../../artifacts/cl1226_passive_challenge/README.md) 18/38 denied starts on archived detector histories. 30/186 activated clips also gave estimates. Require independent evidence of stillness before any use beyond offline review. No actual static hardware recording tested.
+- **Next.** Exploit the .66 opportunities to test whether an earlier observed movement can improve the next direct joint decision. Test separate stable and recent experience against one another, including changed and restored conditions. Keep .57 as a stress test. Consider offline learning from varied successful and failed physical branches with public inputs only, no scripted retrieval in the player. Verify effects on behavior, displaced wins, cadence and measured turns before larger tests. Test transfer from passive observations only as separately labeled calibration, with a zero-extra-drop control. No table or hardware requalification yet.
+
+## Previous checkpoint · December 26 · CL1221
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public simulation and saved recordings only. Preserve the standard players, camera identity checks, clearance, independent stop and final reserve. No live launcher, hardware, private data or motor changes. Keep [offline review](BOUNCE_CHECKS.md) defaults.
 

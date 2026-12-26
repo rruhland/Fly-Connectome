@@ -1,0 +1,5 @@
+# CL1223 · A longer lift on the way to contact two
+
+The CL1222 margins suggest little room after the second hit. Test lifting earlier by targeting mean upward speed over three exchanges ending at the predicted second arrival. The pitch target stays at arrival. A low available rise triggers the change if a paddle moving at the existing steady demand limit would fall short of the original 160 mm height goal. Use only measured approach, estimated response and the current joint model. No future commands or search. Keep the opening itself unchanged.
+
+Compare beginning after the first predicted deadline to waiting for a confirmed optical response. Before confirmation use the last optical lesson or the original public estimate. Compare both to CL1219 carry on the same changing histories. Report movement, rise, active seconds, pairs and triples on the 32 drops including first attempts and four held cases. Check retained strong contacts, weak pairs, improvement outside the best setup, matched turns and jerk within 10 percent and no new preparation warnings. Require actual additional weak pairs before considering a new installation test. No hardware change.
