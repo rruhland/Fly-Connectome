@@ -2,6 +2,39 @@
 
 These checks work from saved files on the `table-tennis` branch. They have no motor or camera connection. They cannot authorize a drop, motion or stop. The research player still needs simulation work before an attended trial.
 
+## Start with one folder
+
+From the repository root, use Python 3.12 with NumPy and OpenCV. Try the single-picture check with a simulated paddle first.
+
+```sh
+python -m scripts.continual.frame_fit artifacts/cl1200_frame_fit/0-original-empty.png
+```
+
+Compare the [initial view](../../artifacts/cl1200_frame_fit/0-original-high.png) to the [adjusted view](../../artifacts/cl1200_frame_fit/0-fit-high.png) with the ball held high. Neither picture of the ball went into the recommendation.
+
+For your own saved data, put any combination of these inputs in one local folder.
+
+| Folder contents | What you get |
+|---|---|
+| `empty.png` | A rough direction and distance for repositioning the external camera from one 640 × 480 picture of the stationary paddle without a ball. Assumes a dark face with red rim, 152 mm across, and 540 px focal length. Distance is along the viewing axis. |
+| `side/` and `wrist/` | Visibility checks on consecutive pictures of the same stationary hold. Keep both sets in camera orientation. See [image requirements](#check-the-two-views). |
+| `readings.csv` | A replay of Desk 65 joint measurements, with the next movement predicted before each update. See [recording format](#carry-motion-experience-across-saved-recordings). |
+
+```sh
+python -m scripts.continual.setup_review path/to/export
+```
+
+Add `--json` for details. Camera suggestions are for human review. Lens, paddle size, occlusion and tilt affect the estimates. Inspect the hand and paddle at both low and high positions. The tool cannot determine synchronization or calibrate the physical setup. [Wider framing helped visibility](../../artifacts/cl1200_frame_fit/README.md) but [did not improve simulated play over angle advice alone](../../artifacts/cl1201_distance_play/README.md).
+
+To keep learning from motion, use two chronological, nonoverlapping folders containing `readings.csv` from the same arm at the same cadence.
+
+```sh
+python -m scripts.continual.setup_review path/to/export --save arm-1.json
+python -m scripts.continual.setup_review path/to/later --resume arm-1.json --save arm-2.json
+```
+
+Use a new output filename each time. The review can import the earlier `arm_profile` format. Continue using `setup_review` for its saved files. They include up to 512 recent movement examples and a fingerprint per activation. Keep them local. No upload occurs. The [replay](../../artifacts/cl1203_setup_review/README.md) showed smaller average errors but missed every abrupt turn during a hold. No live controller reads this memory.
+
 ## Check the two views
 
 Use Python 3.12 with NumPy and OpenCV from the repository root. The example is one simulated image per camera. It shows how a wrist view can see the ball while the external detector loses it.
@@ -44,7 +77,7 @@ python -m scripts.continual.camera_margin path/to/export --lag-ms 40
 
 ## Carry motion experience across saved recordings
 
-Use two chronological, nonoverlapping Desk 65 `readings.csv` exports from the same arm and cadence. A profile stores 24 coefficients, their covariance, update counts and a fingerprint per activation. Keep the exports and profiles local. The examples assume a new destination filename each time.
+For the smaller linear profile without recent examples, use two chronological, nonoverlapping Desk 65 `readings.csv` exports from the same arm and cadence. A profile stores 24 coefficients, their covariance, update counts and a fingerprint per activation. Keep the exports and profiles local. The examples assume a new destination filename each time.
 
 ```sh
 python -m scripts.continual.arm_profile earlier/readings.csv --save arm-1.json

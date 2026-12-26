@@ -1,0 +1,5 @@
+# CL1203 · One offline setup review with bounded continual memory
+
+Package the visibility and response checks for an explicitly supplied local directory. Never connect to cameras or motors or grant motion. Store the CL1194 profile plus the most recent 512 signed joint examples. The stored file includes fragments of recorded movement and stays local. On each new public reading, finish the prediction made on the previous command, learn, then predict for the pending command. Recompute neighboring residuals with the current linear model as in CL1202. Clear transient state across disconnected recordings. Report linear and corrected errors and reversal misses.
+
+Process all published Desk 65 recordings. Verify every prediction after saving at activation 50 and loading again on 51 against a separate full history computation. Match the CL1202 metrics. Check bounded eviction, malformed inputs, overlap and no overwriting. Measure prediction and update time over all readings and separately after filling the buffer. These timings exclude setup, camera and IO costs. No claim of hardware latency, motion quality or contact improvement.
