@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1248
+## Current checkpoint · December 26 · CL1252
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public simulation and saved records only. Preserve standard players, safety checks and sealed tests. No hardware, live launcher, private records or motor changes.
+
+- **First use.** [CL1250](../../artifacts/cl1250_clip_transfer/README.md) one earlier simulated stationary drop in another view reduced first second-contact timing error about 15 ms in both panels. The approximate match missed the robustness bar. [CL1251](../../artifacts/cl1251_clip_play/README.md) this prior plus online rebound learning achieved 19 powered pairs in 32 vs 16 either alone and 14 population. Median two, best three. Lost a prior pair and second vs population. Additional experience associated by the experimenter. No setup requirement or promotion.
+- **Continual adaptation.** [CL1249](../../artifacts/cl1249_arm_cycle/README.md) during a simulated response change and restoration, one fit updated in play earned 17 pairs and 49 hits vs 14 and 43 frozen after setup. Retained fits with remembered probabilities identified 32 of 32 but earned 14 pairs. [CL1252](../../artifacts/cl1252_changed_travel/README.md) on identical command histories recall reduced joint error 43% but estimated lift error just .20 mm.
+- **Next.** Challenge clip transfer on unfamiliar combinations with a mismatched clip control and a no-extra-practice learner using its own first rise. Separate better timing from lucky trajectory changes. Inspect edge loss (22/32 combined) and forecast errors at contact. Prioritize sustained play and smooth control over further gains on model fit alone. Keep true physical calibration and automatic startup distinct from the existing simulated camera guidance and calibration sequence.
+
+## Previous checkpoint · December 26 · CL1248
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public simulation and saved records only. No hardware, private data, live launcher, motor-setting changes or sealed evaluation. Preserve the standard players and independent safety checks.
 

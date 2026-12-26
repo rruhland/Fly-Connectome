@@ -1,0 +1,5 @@
+# CL1252 · Did the learned motion improve under changing response?
+
+Use the four CL1249 simulated rooms. Freeze the commands delivered by each of the four policies in turn. Compare separate conditioned response memories (recall and fresh), ordinary updates to one fit, and freezing after the first preparation. Recompute the response choice independently from the public preparation measurements. Update through the current encoder reading and validate the matching model against logged readouts. Condition all forecasts on the same three subsequent executed commands. No subsequent encoder enters the prediction. These are retrospective movement errors, not playable commands.
+
+Score mean absolute three-interval travel error per joint and projected lift error in mm using the local Ready tangent. Use active readouts with three remaining intervals, equal weight per eligible offer. Contrast original, changed and restored response, and individual command sources. Check recall vs single outside its best room and per source before crediting a lift improvement. Sessions are reused, not independent replication. No direct paddle measurement or hardware claim.
