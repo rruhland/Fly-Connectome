@@ -1,0 +1,3 @@
+# CL1333 · Where does the next impact go?
+
+Use all CL1330 updating histories, including activation failures in counts. Verify physical replay on original and edited commands before diagnosis. Measure the direction and size of the ball and paddle displacements at each crossing, including the first missed edge. Attribute exits conditionally by reissuing the same commands with initial spin removed, grip angle leveled, side commands held and pitch motion held separately. Inspect third contact, powered pairs and displaced wins as well as first lift. Check whether causal smooth changes to pan and roll alone have enough authority to recover losses before training a centering policy. Truth is offline only. These changes do not replay cameras or learning.

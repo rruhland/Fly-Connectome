@@ -1,0 +1,1 @@
+After inspecting nominal contacts, 15 of 17 powered returns reached the paddle again. Before searching, add CL1324's pitch-only teacher with ±60 mm/s impact uncertainty from activation and after second impact. Track both nominal pairs and pairs surviving all three perturbations. Hold the original expiry.

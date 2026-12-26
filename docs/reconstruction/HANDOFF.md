@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1332
+## Current checkpoint · December 26 · CL1337
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and public records only. Keep CL1296, earlier players, pins, independent release and motion limits, real-bouncing and sealed evaluations intact. No live launcher, hardware or private files. No new table or physical score.
+
+- **Practical motor gain.** [CL1333](../../artifacts/cl1333_lift_exit/README.md) found 15 of 17 strong hits on CL1330 still reached the blade again. Median third rise only 10.9 mm. A teacher found two nominal pairs and none robust. [CL1334](../../artifacts/cl1334_follow_energy/README.md) trained the same response-conditioned function for immediate and delayed credit. [CL1335](../../artifacts/cl1335_lift_choice/README.md) learned the mix. On CL1296 full feedback, carried opening scored 29 powered returns and six pairs vs 24 and three, with 66% fewer rapid reversals. Using .55 until the current camera revision scored 31 and five. Keep the camera revision and this fixed opening comparison.
+- **Changing arms.** [CL1336](../../artifacts/cl1336_changing_arm/README.md) repeated gains on fresh development combinations with the CL1249 evaluator. Updating the pitch motor's body input scored 28 hits and eight pairs vs 24 and six for CL1296, with rapid reversals down 59% and median jerk per speed down 21% at higher speed. Initial calibrated response scored 31 and nine. Three missed activations in every player, no held activations or sustained warnings. No triple. No pair on the lower .575 surface. [CL1337](../../artifacts/cl1337_reuse_response/README.md) reassigned calibrated joint responses from ordinary preparation. Better prediction on the changed body, worse on restoration. Two lost pairs vs initial. These controls only change the body input to the new readout. Underlying learning remains active.
+- **Next.** Keep CL1336 initial as a candidate and preserve CL1296 as the reference. Check whether the arm exchange, changing grip and spin or their interaction actually caused the losses on 4–6. Verify the current motor against its actual plant before conditional tests. Use a short independent control to measure how much a perfect body estimate could help at the current readout. If little, change what is learned. Test training through unknown arm changes, using previous observations to infer how action affects energy and drift. Recheck the shorter, weaker CL1330 conditions in full feedback. Include real-image similarity, first attempts, gentle motion and retained skills. Seek useful behavior under current real constraints before more predictor variants.
+
+## Previous checkpoint · December 26 · CL1332
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public recordings and simulation only. Preserve prior players, pins, independent motion and release limits, real-bouncing and reserved evaluations. No live launcher, hardware or private files. Keep CL1296 as reference. No new table or physical score.
 
