@@ -1,0 +1,3 @@
+# CL1341 · How much of the lift gain comes from online experience?
+
+Compare CL1336 first-response and CL1339 against the same controllers without access to previous flight lessons for preparing pitch. Keep wrist-image correction from the first calibration, all other learning, current cameras, motor, stop and movement limits. Require identical first traces. Count early, changed and restored powered contacts, lost wins, lateral speed, third contacts, motion, held controls, missed starts and warnings on both complete panels. No claim of a fully frozen policy. Check positive and negative contributions of adaptation, including the actual estimate at the next offer.

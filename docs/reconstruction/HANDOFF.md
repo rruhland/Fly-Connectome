@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1337
+## Current checkpoint · December 26 · CL1341
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public records and simulation only. Preserve previous players, pins, independent release and motion limits, real-bouncing and sealed evaluations. No live launcher, hardware or private files. No new physical or table score.
+
+- **Practical test.** [CL1339](../../artifacts/cl1339_short_follow/README.md) applied CL1336 initial response to four short-drop rooms. 19 powered hits including one pair vs 12 and no pairs for CL1296. Rapid reversals down 49% and jerk per speed down 27% at higher speed. Activated on all 32 releases, no false starts on holds. Still only two hits on 16 weaker drops and two on four first drops. Six of eight public recorded flights had a visual match.
+- **Learning.** [CL1341](../../artifacts/cl1341_drift_memory/README.md) removed past flight evidence from pitch preparation alone. Restoring it reduced mean absolute sideways velocity by 22% on the arm exchange and 34% on the short panel. Powered pairs went from five to nine and zero to one. Total hits from 27 to 31 and 19 to 19. Identical first traces. Lost two hits during the arm and grip change, gained four when restored. No triples.
+- **Where to intervene.** [CL1338](../../artifacts/cl1338_exchange_effect/README.md) found only one net extra hit giving this motor the true early step response. Spin, grip and body effects interacted. [CL1340](../../artifacts/cl1340_drift_window/README.md) found 13 extra robust hits editing pitch at activation vs four when the camera measured drift. No robust lower pairs.
+- **Next.** Test how well the public optical history predicts lateral error across recorded drops. Separate launch bias and spin from reusable grip corrections where the evidence allows. Retain the first calibration comparison. Seek better behavior on abrupt changes and weak first drops while preserving the restored gains. Compare full histories, displaced wins, motion and real optical support before promotion. CL1336 initial and CL1339 remain candidates alongside CL1296.
+
+## Previous checkpoint · December 26 · CL1337
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and public records only. Keep CL1296, earlier players, pins, independent release and motion limits, real-bouncing and sealed evaluations intact. No live launcher, hardware or private files. No new table or physical score.
 
