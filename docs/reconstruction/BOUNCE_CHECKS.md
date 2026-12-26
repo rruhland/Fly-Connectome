@@ -197,3 +197,15 @@ The last command replays the later file from the **earlier** profile and leaves 
 - A turn is two consecutive opposite movements of at least two encoder counts each after rounding. A missed turn while all targets stayed fixed can reveal settling motion hidden by the commanded pose. A quiet report cannot establish stillness. The logs end near the last writes.
 
 [Saved profile results](../../artifacts/cl1194_arm_profile/README.md) show better early forecasts from prior recordings. [Reversal results](../../artifacts/cl1195_profile_turns/README.md) show misses on five of six abrupt shoulder turns including all three on unchanged targets.
+
+## Check how visual experience carries across drops
+
+For a saved Desk 65 format `optical.csv` from one camera setup in chronological order, run the following from the repository root.
+
+```sh
+python -m scripts.continual.camera_future path/to/export/optical.csv
+```
+
+This review needs Python and NumPy only. It makes a prediction after three usable consecutive side marks. The prediction is due 100 ms later by host frame stamp. Only later delivered marks within 20 ms of that time can teach the predictor. Each row reports mean absolute lateral and vertical error in held ball radii. Lower values are better. **Linear** extrapolates the current track. **Frozen** adds a correction learned from simulation. **Online** continues learning that correction from your earlier readings in the same file. The prior column counts earlier lessons. No experience is written to disk. Add `--json` for the graded predictions and their read times.
+
+Use the scored and issued counts together. A lost track can leave the most important moments unscored. These are predictions of apparent image position. Camera latency, tilt and paddle motion can move the visible low away from physical contact. The review never connects to devices. Start a new invocation for a different setup. [Saved recordings](../../artifacts/cl1255_camera_future/README.md) showed improved later predictions and [switching setups](../../artifacts/cl1256_camera_return/README.md) showed that the learned correction can carry over poorly.

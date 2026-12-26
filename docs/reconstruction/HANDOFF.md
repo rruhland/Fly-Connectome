@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1252
+## Current checkpoint · December 26 · CL1259
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public simulation and saved records only. Preserve standard players, safety checks and sealed tests. No hardware, live launcher, private records or motor changes.
+
+- **Plug and play.** [CL1253](../../artifacts/cl1253_drop_start/README.md) four recombined setups. A matched clip earned 18 pairs vs 17 with a wrong clip or a balanced no-clip prior. Balanced online 49 hits vs 46 keeping the same opening response fixed. Median two and best four. No extra recording requirement. [CL1254](../../artifacts/cl1254_side_future/README.md) all 20 balanced edge misses mainly along the handle. [CL1259](../../artifacts/cl1259_edge_track/README.md) keeping a separate lateral track increased visibility of early exits from 3/11 to 8/11. Both after powered pairs now visible.
+- **Real traces.** [Camera review](BOUNCE_CHECKS.md#check-how-visual-experience-carries-across-drops) predicts image offsets 100 ms ahead and updates from delivered observations. [CL1255](../../artifacts/cl1255_camera_future/README.md) on 115 later Desk labels, MAE .470 / 1.569 vs .729 / 2.195 held radii frozen. [CL1256](../../artifacts/cl1256_camera_return/README.md) lateral gain at second visible low but worse vertical than reset. Old simulator ability degraded on return. [CL1257](../../artifacts/cl1257_camera_context/README.md) appearance and [CL1258](../../artifacts/cl1258_camera_credit/README.md) predictive weighting recovered most of that ability at the cost of real accuracy. No motor or physical contact claim.
+- **Next.** Test a bounded direct response to lateral motion. Check when the player can change direction at the preceding collision, where desired angle and delivered angle differ, and whether removing vertical coupling buys usable joint travel. Use CL1253 balanced as reference. Do not chase an already missed ball. Verify retained powered contacts, matched motion and high starts before promotion. For continual vision, learn setup cues from the persistent relation of the face to joints and camera instead of individual launch motion. Keep prior skills available during changes.
+
+## Previous checkpoint · December 26 · CL1252
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public simulation and saved records only. Preserve standard players, safety checks and sealed tests. No hardware, live launcher, private records or motor changes.
 
