@@ -1,0 +1,241 @@
+{
+  "summary": {
+    "predicted": {
+      "median_drive": [
+        0.07551633835155971,
+        -0.08247627141270364
+      ],
+      "median_loft": [
+        0.10754935111494746,
+        0.09943025636004865
+      ],
+      "median_center": [
+        1.4378860192087939,
+        1.6994514087123511
+      ],
+      "correct_sign": [
+        24,
+        24
+      ],
+      "speed": [
+        20,
+        24
+      ],
+      "loft": [
+        24,
+        24
+      ],
+      "center": [
+        24,
+        24
+      ],
+      "protected": [
+        20,
+        24
+      ],
+      "paired": 20
+    },
+    "measured": {
+      "median_drive": [
+        0.06287529305647638,
+        -0.08340696054470478
+      ],
+      "median_loft": [
+        0.23261304859572718,
+        0.1395063133804646
+      ],
+      "median_center": [
+        2.2046047242722833,
+        1.7759326210501283
+      ],
+      "correct_sign": [
+        24,
+        24
+      ],
+      "speed": [
+        18,
+        21
+      ],
+      "loft": [
+        23,
+        24
+      ],
+      "center": [
+        20,
+        22
+      ],
+      "protected": [
+        15,
+        19
+      ],
+      "paired": 13
+    },
+    "scores": {
+      "unchanged": {
+        "legal": [
+          21,
+          17,
+          20
+        ],
+        "stable": 16,
+        "saves": [
+          0,
+          0,
+          0
+        ],
+        "losses": [
+          0,
+          0,
+          0
+        ],
+        "stable_new": 0,
+        "stable_lost": 0,
+        "sustained_save": 0
+      },
+      "positive": {
+        "legal": [
+          21,
+          17,
+          20
+        ],
+        "stable": 16,
+        "saves": [
+          0,
+          0,
+          0
+        ],
+        "losses": [
+          0,
+          0,
+          0
+        ],
+        "stable_new": 0,
+        "stable_lost": 0,
+        "sustained_save": 0
+      },
+      "negative": {
+        "legal": [
+          19,
+          19,
+          19
+        ],
+        "stable": 16,
+        "saves": [
+          0,
+          2,
+          0
+        ],
+        "losses": [
+          2,
+          0,
+          1
+        ],
+        "stable_new": 1,
+        "stable_lost": 1,
+        "sustained_save": 0
+      },
+      "guarded": {
+        "legal": [
+          21,
+          17,
+          20
+        ],
+        "stable": 16,
+        "saves": [
+          0,
+          0,
+          0
+        ],
+        "losses": [
+          0,
+          0,
+          0
+        ],
+        "stable_new": 0,
+        "stable_lost": 0,
+        "sustained_save": 0
+      }
+    },
+    "predicted_and_delivered": [
+      14,
+      19
+    ],
+    "reference_offset_rad": {
+      "ref_at": [
+        0.004844215944097744,
+        0.006531064213517167,
+        0.016085970162462545
+      ],
+      "ref_end": [
+        0.004844215944097744,
+        0.006531064213517167,
+        0.016085970162462545
+      ]
+    },
+    "high_lag": 3,
+    "high_delivery": {
+      "median_drive": [
+        0.07437500517899137,
+        -0.07054484150241996
+      ],
+      "median_loft": [
+        0.19303040515637981,
+        0.2080035031634031
+      ],
+      "median_center": [
+        1.4123274675885134,
+        1.333319262627203
+      ],
+      "correct_sign": [
+        3,
+        3
+      ],
+      "speed": [
+        2,
+        3
+      ],
+      "loft": [
+        3,
+        3
+      ],
+      "center": [
+        3,
+        3
+      ],
+      "protected": [
+        2,
+        3
+      ],
+      "paired": 2
+    },
+    "contacts": [
+      22,
+      22,
+      22
+    ],
+    "passes": false
+  },
+  "exploratory_public_faults": {
+    "7278": {
+      "read": 28.97741490185861,
+      "offset_mm": 168.46185334841388,
+      "forward_six_later": -2.785766037829213
+    },
+    "13492": {
+      "read": 32.72487609853476,
+      "offset_mm": 202.96498418635312,
+      "forward_six_later": -2.3259555743568123
+    },
+    "12507": {
+      "read": 25.442421548677693,
+      "offset_mm": 95.04997955291275,
+      "forward_six_later": -2.237684446307572
+    }
+  },
+  "pins": {
+    "artifacts/cl1543_local_drive_play/trials.json.gz": "f2d8bb86fcb15a9d9a4a65e8dc488d80720e08f7dde6f17394fd66858b37551c",
+    "scripts/continual/local_drive_play_score.py": "3a53578a37a3185f032adff4dfaaaeee5defc3efecf11b00eecfcc879358d3a1"
+  },
+  "native_cpu": 33.93246,
+  "score_cpu": 1.194645563
+}

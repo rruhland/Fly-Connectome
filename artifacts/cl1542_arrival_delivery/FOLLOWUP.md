@@ -1,0 +1,3 @@
+# Counterargument after the arm replay
+
+The TT24 waveforms missed speed and tilted the blade. In the CL1538 linearized model, can a different legal periodic motion in the same selected period deliver lift while keeping pitch within ±1° throughout the half-read contact window? Add the predicted sum of pitch offsets as a linear constraint. Solve first for the nominal filtered response and then demand one common waveform and phase for nominal plus the two public Desk 65 responses, retaining the same favorable flex law. Assume the reference is exactly level at zero increment. This is an assisted sensitivity check of authority. It does not change the CL1538 selections or publish new movements for the player.

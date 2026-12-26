@@ -1,0 +1,23 @@
+# CL1539 · Learn the remaining response on a shared approach
+
+Locked before fitting or inspecting branch effects. The [CL1531](../cl1531_signed_response_state/README.md) full-stroke extrapolation broke down at large shoulder lag. A response measured again each interval might support a choice near arrival even if a long rollout fails. The key test is to predict from the *common* prefix before any intervention. Do not refresh a prediction with the altered arm's later encoders.
+
+## Training, replay and history
+
+Acquire the prior on all valid CL632 branch movements on games 12–23 as in CL1531. Test on the 56 approaches of games 0–11 using the three CL629 four-command probes starting 12, 8 and 4 reads before rounded public arrival. The probes and their public encoders were previously archived in assisted development trials. Launches overlap other studies, but every reply of a test launch stays out of prior acquisition. Verify against CL486 and check the centered and signed proposed commands, actual limits, tape lengths and identical prefixes up to every decision. CL629 used the historical inverse to propose the probe. Treat it only as a fixed intervention library, never a source of online instructions or labels. No new simulation, reward optimization, deployment or qualification.
+
+Process games, legs and reads in order. Each decision sees the new encoder and all earlier measurements on the unchanged arm. Write only this arm to memory and only once, through the last read before rounded arrival. Never write from the alternative branches. All three four-step trajectories are predicted without correction from that decision's shared state. Later probes start anew from their own real shared prefix. The offline choice evaluation cannot establish a causal effect on following cues. Use CL629 depth zero only to assess legal outcomes, because earlier probes continued under a policy trained on outcomes of this same archive.
+
+## Mechanism and controls
+
+In stride units, predict each axis's change of speed from its latest speed and the position error after extrapolating that speed one step to the next applied reference. A bilinear table saturates at the boundary of its grid on both inputs. Speed knots −1, −.5, 0, .5, 1. Error knots 0, ±.25, ±.5, ±1 and ±2. Fit the acceleration table with ridge .1. Limit predicted speed to the prior training range. After each read, use normalized least mean squares to write a quarter of the fresh prediction residual to the active weights with .01 in the denominator. No backpropagation.
+
+Compare persistent updates, the frozen acquired table at the same refreshed state, resetting the learned change at every cue and moving updates to the next joint's table. Include a per-joint CL1526 command filter applied to the recent center history and clipped edits. A prediction of zero change measures the effect size. No sweep or refitting after scoring.
+
+## Test and decision
+
+The four-read decision is primary. Measure the last two reads of its planned action with CL1526's incoming forecast, point speed including rotation, loft and center mismatch. Score odd half-difference and even midpoint shift relative to center, with equal weight per launch. Compare balanced signs. At all three decisions measure the odd change of joint displacement and final encoder speed. Report the subset with current positive shoulder lag of at least one stride and also above 3.46 strides, the previous training limit for a slightly different lag definition. These subset sizes were checked from the common prefix before locking. Separate first legs from returns and report intervals after a previous high-lag cue as a check of retained learning on ordinary motions.
+
+Choose the largest predicted speed gain among signed alternatives if its mean gain is at least .05 m/s, absolute loft change at most .5° and absolute change in the center mismatch at most 3 mm on both reads. Otherwise keep center. Count how many selected movements meet those same requirements on measured encoders, how many are available in hindsight, plus nominal saves, losses and lost openings. Also score the unguarded fastest predicted option including center, to expose insufficient authority from the library. Report legal effects only on recorded isolated decisions. The original CL629 legal marginals are public.
+
+Require at least 10% lower odd speed and loft error than the per-axis command filter and the frozen table, both still better after omitting any one launch. Require improved high-lag joint velocity error vs frozen, both balanced signs above .5, at least two more delivered guarded gains than frozen, and no net legal loss. Otherwise stop this updating method. A pass would warrant a fresh active trial with deployable proposals.
