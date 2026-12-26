@@ -1,0 +1,5 @@
+# CL1173 · Does an immediate reversal when a flight prediction expires cause jitter?
+
+On the unchanged 18-count CL1170 wide controller, a missing or expired flight estimate requests a partial return to the local origin. It can briefly reverse the last pitch increments before another lift. For the first exchange without a readout after an active prediction, if the return would immediately reverse that axis, retain its previous command for that exchange. Resume regular control on the next exchange. Preserve the delivered command in both response learners. Never change a readout, the roll correction, caps, stop handling or the release checks.
+
+Compare to wide, and separately freeze the motor estimates after the first preparation with the same gap rule. Require at least 10% fewer measured rapid turns on matched windows, fewer issued rapid turns, jerk per speed within 10%, no losses in total powered hits, seconds, pairs or triples, no new missed starts or sustained preparation flags, and inactive holds. Reproduce the command changes and incoming joint response from public histories. Simulation on repeated installations. Do not infer a real vibration change.

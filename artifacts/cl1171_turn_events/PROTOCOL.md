@@ -1,0 +1,3 @@
+# CL1171 · Which rapid direction changes reach the simulated arm?
+
+Replay CL1167 vs CL1164 on matched measured windows and compare to CL1170 when available. Keep the original rapid-turn definition (two reversals within three 30 Hz intervals after filtering speeds at or below 3°/s). Separate issued and measured counts. For each measured event, locate the joint, contact phase, preceding three writes, and whether a matching command turn occurred within four ticks, including the measured tick. Check totals against the independent paired-motion score. Do not infer causality from timing. Report exposure, not just counts. No movement or policy changes.

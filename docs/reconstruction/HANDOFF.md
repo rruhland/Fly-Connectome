@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1169
+## Current checkpoint · December 26 · CL1173
+
+**Active.** Work on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and published archives only. No hardware, launcher, private data or motor settings. Keep all identity, clearance and stop protections.
+
+- [CL1170](../../artifacts/cl1170_grip_switch/README.md) introduced independent grip changes and restoration, release shifts and camera age changes. The original 45-count return could run out of time on remount. Restrict travel to 30 counts per joint for 30 exchanges, retaining speed limits. All preparations finished. The full episode timing test found inherited offsets in CL1164–69, giving actual side ages 20–65 ms. The new panel removes the inherited shift and verifies 34–60 ms. Do not change historical results.
+- The 18-count wide control led the 26-count grip control 26 hits to 20, four pairs to three, median one to zero, with zero vs six sustained preparation flags. At 26, ongoing flight associations reduced mounting error 2.74° to .97° vs anchor and improved hits 12 to 20. Freezing the motor response after setup tied 20. After grip changes or restoration, grip estimated the mount to .83° but its commanded alignment left 4.00° of residual pitch. The weakest rebound earned zero hits across all four controls. [CL1171](../../artifacts/cl1171_turn_events/README.md) locates rapid measured reversals. Most occurred after the second contact. The same-axis matching window includes simultaneous commands issued after the measurement. Do not infer causality.
+- [CL1172](../../artifacts/cl1172_alignment_share/README.md) shared the preparation pitch across available joints at the 18-count limit. First after switches 3 to 4 powered hits, total 26 to 27 vs wide and 21 with motor frozen after startup. All extra hits vs wide on 117013. Cold reference error improved without extra hits. Lost the triple on 117029 and added three preparation flags. [CL1173](../../artifacts/cl1173_quiet_gap/README.md) deferred a reversal for one exchange when a forecast expired. Matched rapid measured turns fell 67 to 58 but lost two hits and two triples with three new preparation flags. Neither qualifies.
+- **Next, make Ready depend on observed settling.** First evaluate on saved encoder histories whether the learner can predict when paddle movement has subsided after a new mounting correction. Include signed residuals and timing on published Desk 65, and avoid treating an unchanged reference as stationary. Compare an adaptive finish to an equal-duration static control, with bounded extra time, held descents and missed offers visible. Use actual measured approach and paddle response on the first release, not just target pitch. Keep CL1170 wide, independent grip and motor controls and the weak rebounds. Validate on unseen mount and camera changes. Revisit active first-contact energy before more gap filters. No hardware or table retention qualification here.
+
+## Previous checkpoint · December 26 · CL1169
 
 **Active.** Work on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public archive and simulation only. No hardware, live launcher, private data or motor changes.
 
