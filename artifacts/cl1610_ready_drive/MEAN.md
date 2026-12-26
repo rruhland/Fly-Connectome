@@ -1,0 +1,5 @@
+# CL1610 · Test a generic practiced response
+
+Follow-up after both replays. Ready scored 73 vs 68 frozen table on the fixed preparations but tied exchanging the shoulder and elbow estimates. A table prior may be a weak comparator for a practiced response.
+
+Use the unweighted mean of the 112 preparation estimates saved before the CL1610 screen. Replace the response input by that single vector for every decision, including first attempts. No test preparation, actuator, previous release or current encoder information enters that input. Keep fitted readout, release histories, contacts and grading fixed. Use the original alternating roster, nominal and the three persistent stress signs. Verify frozen table commands and outcomes on every reissue. Compare paired hits and displacements to Ready and the frozen input, floor and movement. Also compare to the own-return replay of Ready under nominal signs. This constant policy has identical active behavior under either preparation while the final target is held fixed. This is an explanatory control added after observing development outcomes.

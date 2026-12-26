@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Ready drop review</title>
+<style>
+body { margin: 4vw auto; max-width: 1160px; font: 16px/1.45 system-ui; padding: 0 18px; color: #1f3435 }
+h1 { margin-bottom: 4px } p { max-width: 82ch } section { overflow-x: auto; margin: 2rem 0 }
+table { border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums }
+th,td { padding: .8em; text-align: left; border-bottom: 1px solid #c3d4d2 }
+th { background: #104d4b; color: white; white-space: nowrap }
+td:last-child { min-width: 18em } tbody tr:nth-child(even) { background: #edf5f4 }
+strong { color: #146864 } @media print { section { overflow: visible } table { font-size: 10px } }
+</style>
+<main><strong>SO-101 / Offline review</strong><h1>Ready drops</h1><p>Offline pitch comparison only. Uses the logged release and actual past receipts. No device access, release detection, stop decision or safety assessment.</p>
+<section><table><thead><tr><th>Drop</th><th>Memory</th><th>Supported / reads</th><th>Opening</th><th>Compared</th><th>Limited</th><th>Match</th><th>Changed</th><th>Observations</th></tr></thead><tbody><tr><td>1</td><td>learned</td><td>19 / 56</td><td>7</td><td>19</td><td>0</td><td>19</td><td>0</td><td>missing point at 633 ms · 0.967° later encoder motion · 1 terminal frame excluded</td></tr><tr><td>2</td><td>learned</td><td>12 / 55</td><td>7</td><td>12</td><td>0</td><td>12</td><td>5</td><td>missing point at 400 ms · 0.615° later encoder motion · first difference at 33 ms · 1 terminal frame excluded</td></tr><tr><td>3</td><td>interrupted</td><td>11 / 54</td><td>7</td><td>11</td><td>0</td><td>11</td><td>6</td><td>missing point at 367 ms · 0.879° later encoder motion · first difference at 33 ms · timing discontinuity</td></tr></tbody></table></section>
+<h2>Reading the columns</h2><p>Each comparison uses the three pitch joints. Opening is the largest recorded first step in nominal encoder counts. The practiced step limit is eight.</p><p>Support ends at the first missing, unknown or stale side position or logged hold. No wrist fallback is assumed. Later encoder motion spans up to three further readings.</p><p>Compared counts decisions before that cutoff. Limited counts proposals changed by the recorded travel bounds. Match counts agreement with the logged increment.</p><p>Changed counts decisions that differ when arm learning is frozen on the same recorded history. Learning uses actual past receipts. More differences or matches do not demonstrate better bouncing.</p></main></html>
