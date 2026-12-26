@@ -23,6 +23,23 @@ python -m scripts.continual.image_shift artifacts/cl1300_ready_feedback/example
 
 Look at `summary.mae` for the average error in held ball radii on later usable attempts. Lower is better. If `mean` beats `still`, earlier releases helped predict the horizontal position at the second visible low. Check `usable` against `attempts`. Skipped releases can be the hardest ones. The [Desk 65 result](../../artifacts/cl1413_image_shift/README.md) reversed in simulation. This is a check of camera evidence only. It cannot establish contact, estimate true spin or select a physical adjustment.
 
+## Replay the optical lessons a Ready session could supply
+
+For one chronological folder of non-demo numeric Ready v3 files, use the following from the checkout. The example has two simulated attempts.
+
+```sh
+python -m scripts.continual.tilt_record artifacts/cl1300_ready_feedback/example
+```
+
+The reader uses each completed flight to update its estimate for the next attempt. It assumes a fixed camera and grip throughout that folder. The prior starts at zero relative to the first saved activation reference. `observed` combines changes from the person releasing the ball, the mounting angle, optics, contact and arm motion. A positive or negative residual does **not** specify a physical adjustment.
+
+- `full` indicates that two lows were identifiable in the side image. A partial flight can also provide a lesson.
+- `incoming_fit` means the approach was measurable. If false, the estimate includes uncorrected incoming motion.
+- `pose_fit` means the reader could interpolate joint pitch at forecast contact. Otherwise the reference at activation stands in for it.
+- `inactive` and `no lesson` leave the learned examples unchanged.
+
+The public Desk 65 CSVs lack required fields. See [reconstruction errors and limitations](../../artifacts/cl1415_tilt_record/README.md). Keep using the original recorded commands and references. This tool never prepares or commands the arm.
+
 ## Carry arm memory between saved sessions
 
 Download the [offline replay kit](../../artifacts/cl1392_ready_kit/ready-replay.zip) and follow the [quick start](../../artifacts/cl1392_ready_kit/START.md) to try two simulated drops. The reader takes the recorded camera marks and encoder readings one exchange at a time. After each attempt it updates its estimate of how the arm responded. Keep separate profiles for different arms and cadences.

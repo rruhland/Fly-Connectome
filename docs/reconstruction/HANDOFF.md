@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1413
+## Current checkpoint · December 26 · CL1418
+
+**Active.** Continue only on table-tennis under the [open objective](PLUG_AND_PLAY.md). Keep the reference players, historical files, hard limits, real-bouncing and sealed tests unchanged. No device, live launcher, private recordings or new table or physical result.
+
+- **Continual learning.** [CL1414](../../artifacts/cl1414_fixed_handle/README.md) broke the link between grip and release changes on four new simulated setups. Visual preparation with ongoing arm learning scored 32 vs 29 adding flight persistence, equal weights 30 and mean 23. The flight correction reduced drift but increased measured rapid reversals. No evidence to promote it. [CL1415](../../artifacts/cl1415_tilt_record/README.md) recovered all 122 available lessons from simulated Ready v3 exports at .16° mean error. [Offline reader](BOUNCE_CHECKS.md#replay-the-optical-lessons-a-ready-session-could-supply). Missing wrist alignment mattered much more when the grip changed.
+- **Startup.** [CL1416](../../artifacts/cl1416_still_start/README.md) removed the initial motion and lost two of three scoring starts. [CL1417](../../artifacts/cl1417_wrist_prior/README.md) learned a stationary estimate from 88 earlier public calibration outcomes. [CL1418](../../artifacts/cl1418_wrist_start/README.md) recovered three of four scoring starts and 32 powered hits in 32 offers with visual preparation and ongoing joint learning. Equivalent active 32, stationary zero 26. Prior flight corrections reduced this to 26 vs 29 and 21 respectively. Five stationary wrist images replace the probe, saving 109 intervals. Actual alignment and external camera re-aiming remain. Median one and all six vision pairs in one room. Issued rapid reversals worsened vs active. No real verification.
+- **Next.** Prioritize practical independence from camera placement. Test the passive wrist start on new development installations without the CL1199 camera intervention. Quantify the physical importance of the three applied adjustments (7.93°, 8.44° and 1.07° on CL1414) and the failures of stationary wrist estimates with tilted lenses. Keep holds, opening opportunity, pairs, reversals, hardware image coverage and post-command travel. Test identical ongoing vs frozen joint profiles and calibration transfer vs zero. Investigate the difference between learning to reduce drift and learning to earn hits without sacrificing restoration. Preserve active skill retention checks in table play. No more tuning of the existing four fixed setups.
+
+## Earlier checkpoint · December 26 · CL1413
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Development simulation and public recordings only. Keep hard limits, reference players, pinned studies, real-bouncing and sealed evaluations intact. No device, live launcher, private data or new physical or table result.
 
