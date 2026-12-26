@@ -1,0 +1,5 @@
+# CL1183 · Extended visual estimate before the first drop
+
+Use CL1182 extended, the lowest overall estimation error, in place of CL1181's initial estimate. Same 18-count pitch envelope, two preparation intervals and observations. No additional probing. Three arms with ongoing joint updates. Range uses drive and the updated grip association, anchor uses drive with the initial relative grip only, passive uses the wide controller that aims at the second bounce. All estimate the grip from the same self-observed motion. Compare to CL1181 align with the narrower estimate and its wait control. Repeated four simulated setups.
+
+Require better cold pitch and more first drops reaching a second contact, more powered seconds and total hit gain surviving best installation removal against align. No additional missed starts or motion flags, held descents inactive, no powered first, second, pair or triple losses and matched rapid turns and jerk within 10%. Compare the effect of carried grip learning vs anchor separately. Report all controls including passive and compare its hits descriptively to CL1178 wide. Keep the cost of the longer preparation explicit. Development only.

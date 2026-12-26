@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1178
+## Current checkpoint · December 26 · CL1183
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public archives and simulation only. No hardware, private data, launcher or motor setting changes. Preserve clearance, identity and stop protections.
+
+- **The best practical lead is the initial grip estimate.** [CL1182](../../artifacts/cl1182_grip_range/README.md) found the camera estimate clipped at ±3°. Allowing ±8° on the same fit improved initial error 1.26° to .57° on 32 archived simulated calibrations. It extrapolates beyond ±4° practice. No added calibration moves or increase in joint limits. [CL1181](../../artifacts/cl1181_ready_span/README.md) found that return from the preceding pose sometimes prevented any correction. A second 30-exchange preparation interval improved alignment vs equal waiting but added motion flags and tied on hits.
+- [CL1183](../../artifacts/cl1183_range_play/README.md) isolates the visual change at two seconds. Mean first-drop tilt error 2.55° to .99°, first drops reaching a second contact zero to three of four. Hits 14 to 15. Removing prior flight associations improved this to 17. The controller aiming at the second bounce reached 30 second contacts and 19 powered hits vs original one-second wide 25 and 16. Four powered hits across three first drops vs zero. Median .5 and best two. Matched rapid turns fell 2.05 to 1.73/s. Four sustained preparation flags vs eight included a new flag, three prior powered seconds and a pair were displaced, and one missed start persisted. Replayed development setups. No hardware, table retention or general learning qualification.
+- [CL1179](../../artifacts/cl1179_launch_update/README.md) found the table tool response improved opening speed estimates but contributed under 1 ms to the provisional second clock vs the original. [CL1180](../../artifacts/cl1180_launch_play/README.md) lost three hits in play. Stop that timing intervention.
+- **Next, isolate what transfers on unfamiliar installations.** Prefer the second-bounce motor as a candidate. Compare extended vs limited initial estimates with the same preparation time, then equal waiting vs an extra alignment step. Include both smaller mounts and larger changes, independent camera ages and drift, weak rebounds, held descents and the extra time cost. Separate first offers from later ones. Test frozen joint response and the initial grip with relative wrist observations vs continual flight corrections. Investigate the sign of flight feedback during active impacts before pooling it with evidence from passive ones. Require retained lifts and low measured movement before release. Preserve archived controls and the final reserve.
+
+## Previous checkpoint · December 26 · CL1178
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and published archives only. No hardware, launcher, motor setting or private data changes. Preserve clearance, identity and stop protections.
 

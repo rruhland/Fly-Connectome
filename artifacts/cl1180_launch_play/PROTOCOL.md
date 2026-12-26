@@ -1,0 +1,5 @@
+# CL1180 · Does the revised time improve recovery?
+
+Repeat CL1178 drive with fresher frames. At the first public readout after the last predicted incoming time passes, replace only the provisional second deadline, once. Use the latest incoming speed, time, carried ball prior and CL1179 table-filtered paddle velocity. Keep existing effort, preparation, limits, release and loss checks and the optical switch. Compare the same calculation without the paddle contribution, the untouched drive and wide, and joint learning frozen after startup. Use a single command at each exchange without sequences or hidden labels.
+
+Require an increase in powered seconds, hits after omitting the best installation and no displaced first hits, seconds, pairs or triples against drive. Require clean starts and holds, no new preparation flags and matched rapid turns and jerk per speed within 10%. Check the competing time-only and frozen controls separately. Keep all 32 drops and four held descents per method. Small clock gains on CL1179 warrant one pilot only. If unsuccessful, prioritize lateral losses and ability to deliver speed across uncertain times.
