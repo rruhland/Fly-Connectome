@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1127
+## Current checkpoint · December 26 · CL1132
+
+**Active.** Prioritize practical transfer and continual learning under the [open objective](PLUG_AND_PLAY.md). Work only on table-tennis. Published logs and simulation only. No hardware, live launcher, private data or motor settings.
+
+- Run `python -m scripts.continual.arc_axis` from the repository root for a streaming replay of the published side-camera log. [CL1129](../../artifacts/cl1129_image_shear/README.md) learned vertical mixing from the visible arcs of earlier drops. Later error .61 vs .83 raw and 1.10 previous online on seven recorded activations. [CL1131](../../artifacts/cl1131_fall_axis/README.md) used the first fall too. Improved simulated first positions and camera rotation recovery but barely changed the first recording. [CL1130](../../artifacts/cl1130_arc_axis/README.md) put the arc coefficient directly in the steering observer and lost a hit. Keep the forecast separate from instantaneous velocity.
+- [CL1128](../../artifacts/cl1128_changed_ball/README.md) recalled similar optical measurements after unannounced ball changes. First post-lesson rebound error .015 vs .099 averaging all history. Latest alone .014. Total active hits 32 vs 34 fixed shared and 32 averaging. No clear benefit from old lessons on restoration. [CL1132](../../artifacts/cl1132_quiet_rebound/README.md) recovered 15 optical lessons on 21 archived misses. In closed-loop replay mean timing error on two next activations fell from 54 to 13 ms with no extra hits and one new settling flag. No change to hand checks. Preserve all controls.
+- Next, separate model accuracy from what the body can physically deliver. Test whether the commanded motion achieves enough upward velocity over a plausible interval of arrival times, while retaining horizontal placement and recovery. Compare matched histories where better timing still failed (112816 and 112823) against a strong shared prior. Use public evidence to estimate motion and simulator outcomes only to grade. Require actual sustained wins on new offers. No new table or physical qualification.
+
+## Previous checkpoint · December 26 · CL1127
 
 **Active.** Focus on practical transfer and continual learning under the [open objective](PLUG_AND_PLAY.md). Work only on table-tennis. Published data and simulation only. No hardware, live launcher, private data or motor settings.
 
