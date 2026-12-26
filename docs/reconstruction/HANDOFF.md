@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1123
+## Current checkpoint · December 26 · CL1127
+
+**Active.** Focus on practical transfer and continual learning under the [open objective](PLUG_AND_PLAY.md). Work only on table-tennis. Published data and simulation only. No hardware, live launcher, private data or motor settings.
+
+- [CL1126](../../artifacts/cl1126_restart_law/README.md) reloaded one learned optical rebound estimate after fresh calibration. First active second strikes rose from 3/8 cold to 5/8. Both other-desk controls tied local memory on first success. Local gained a later hit as well, with one additional preparation flag before a held descent. No held activations. Study when an old estimate should change after a surprise and when to reuse it on return. Compare a strong shared prior against local learning at the same exposure. Require active hits and recovery alongside timing.
+- [CL1124](../../artifacts/cl1124_setup_transfer/README.md) repeated the centered calibration on four new simulated installations. Cleared three initial vibration flags but first hits tied at 2/4. Startup jerk rose 23%, age estimates deteriorated and two later flags appeared. Original updating won 11 pairs vs 10 centered. Rebound learning itself gained five active hits centered and lost one under the original. Keep original as comparator.
+- [CL1125](../../artifacts/cl1125_departure_clock/README.md) accounted for ten missed releases with missing edge or descent evidence and broken wrist tracks. No consistent benefit from learning camera onset differences. Preserve release checks and investigate visibility. A denial is never permission.
+- [CL1127](../../artifacts/cl1127_return_track/README.md) adds a read-only tool. Run `python -m scripts.continual.return_track` to compare projected and learned return positions on eight published real activations. The learned correction improved all three simulated panels and hurt the real recording. Include the overshoot on 54 when testing whether uncertainty should influence adaptation. The camera target is a visible low. No new real contacts or table retention evidence.
+
+## Previous checkpoint · December 26 · CL1123
 
 **Active.** Prioritize practical setup and continual learning under the [open objective](PLUG_AND_PLAY.md). Work only on table-tennis. No hardware, live launcher, private data or motor settings.
 

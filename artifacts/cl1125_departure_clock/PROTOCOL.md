@@ -1,0 +1,5 @@
+# CL1125 · Learn when the other camera usually sees departure
+
+Explain the six CL1096 missed releases using the unchanged camera decisions. On CL1096 and CL1124 carry histories, compare the signed difference between the first observed wrist and side departures at apparent clearance. Use only complete unbroken tracks. Predict the observed difference from equal timestamps, setup-measured latency difference, freezing the first observed difference, and accumulating earlier differences with one setup observation of prior weight. No action or permission changes. Evaluate all eligible earlier offers regardless of outcome. Ground truth held labels are used only in the report.
+
+Report per-setup coverage and later absolute error, with first-offer and denial breakdown. Seek a lower later error than all alternatives on CL1124 both original and centered, without worsening CL1096. Keep the same 60 ms disagreement as a diagnostic only. A timing discrepancy cannot distinguish human support from a real release. Check that every denied trial retained the original joint targets.
