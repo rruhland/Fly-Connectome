@@ -1,0 +1,15 @@
+# CL1498 · Do ordinary movements restrict the practiced striking rate?
+
+Lock before practice. The weaker-rebound bank in [CL1493](../cl1493_interactive_credit/README.md) produced 24 legal returns at medium racket damping and eight opening wins. Just five were legal at all three initial heights and no opening survived both perturbations. A cap estimated from ordinary joint movement may prevent practicing a stronger stroke. Test a single change.
+
+## Offline practice
+
+Keep the CL1493 modified impulse ratio of 1.527 and the same 2,216 CL908 inputs. The teacher's initial velocity u uses each joint's measured CL488 95th percentile cap. Change only the final velocity v in the teacher endpoints to multiply its five normalized coordinates by .8 times the per-axis interface stride. Check the stride against the evaluation interface. Use the original CL488 cap for the .42 (v − u) / cap term. Keep normalized .23 z and the original normalized solver starts. Changing the parameterization therefore changes initial physical terminal rates and penalty per physical unit of v. No higher deployed limit, teacher at issue time, backpropagation or change to the physical model.
+
+## Behavioral test
+
+Use all 93 CL1493 archived public opportunities from 24 development starts, in original order. Reissue the original stock-trained bank, the CL1493 lower-rebound bank and its expanded terminal-rate counterpart. Compare both materials (learner racket damping 25 and 135). Two queued writes, six-interval transition, no optical revision. Use nominal and ±1 mm initial ball heights with unchanged full commands. Verify original issued hashes, lengths, contacts, exits and grades for both old actions under both materials. Recompute old paired movement summaries at their original common windows. Confirm nominal callbacks by independent native tape replay. Stop after 180 cumulative generator CPU seconds before the next case and disclose omissions.
+
+Record contacts, legal replies, wins gained and displaced against the weaker-rebound CL1493 bank, first six games, all-height wins, openings, and gains excluding the best launch. Check distinct launches per half. Compare paired exit velocity changes for readable contacts and whether retrieved rates exceed old caps. Report issued and measured travel, turns, RMS speed and jerk per speed across all five joints at matched elapsed durations per pair. Use CL1475 movement definitions. No adaptive choice or complete-game claim.
+
+Only advance the new bank as a candidate for the medium response if it adds at least two all-height opening wins with gains in both halves, strictly improves nominal and all-height counts after excluding the best launch in each comparison, and preserves at least eight nominal opening wins. Require no more than 10% increase in mean issued or measured turns or jerk/speed vs CL1493's medium-trained action on medium damping. Treat stock displacement as the cost of a wrong choice. No alternative fitting or timing search after the result.

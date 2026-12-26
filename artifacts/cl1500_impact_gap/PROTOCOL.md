@@ -1,0 +1,7 @@
+# CL1500 · Retrospective audit of the first table contact
+
+Exploratory. Examined the six CL1497 medium openings, including positions, velocity changes and public traces, before writing this audit. Include **all** first approaches of the two constant banks, also the six stock openings in the same schedule. Compare within launch for each bank. The two material groups use different launches. No new simulation, learning or significance claim.
+
+Measure the public CL882 arrival time relative to the forecast reference plane, normal drive and jump ratio. Resolve the part of the observed velocity difference unexplained by .9 tangential retention into the plane at arrival. Inspect center motion over the three earlier and later 60 Hz exchanges. Shift the estimated impact by one exchange either way, keeping packet identities, re-estimating face orientation and propagating ball velocity estimates to that time. A sensitivity check only. Compare with the grading event clock, inbound and departure velocities, position, realized outcome and a gravity-only upper envelope on net height at unchanged forward and upward speed magnitude. Neither simulation labels nor future readings were available to the historical player.
+
+After the initial ±1-read calculation, the maximum public timing difference from grading was .238 exchange. Also report ±.25 reads as a data-dependent smaller stress. Distinguish a peak in a later indexed velocity sample from an interval entirely after estimated arrival, since each difference spans an exchange.
