@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1280
+## Current checkpoint · December 26 · CL1287
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public records and simulation only. Preserve standard players, hardware limits, sealed evaluations and historical pins. No hardware, private recordings, live launcher or motor setting changes.
+
+- **Practical transfer.** [Two offline readers](BOUNCE_CHECKS.md#check-interrupted-tracks) can estimate missing marks without a new probe motion. [CL1284](../../artifacts/cl1284_face_gap/README.md) estimated the side paddle center through 260 ms synthetic gaps on five simulated panels. Later mean distance 1.81–2.52 px vs 9.85–13.98 holding the last center. [CL1285](../../artifacts/cl1285_view_return/README.md) retrieving by rest image helped after A B A B switches but lost slightly on four single histories. Retain single session by default. Real paddle center coordinates unavailable here.
+- **Continual learning on real records.** [CL1286](../../artifacts/cl1286_ball_gap/README.md) masked two ball-to-paddle readings out of seven. Later Desk 65 horizontal MAE .194 vs .354 reset and .309 frozen. Cold .204 and better vertically. [CL1287](../../artifacts/cl1287_axis_trust/README.md) checked all seven placements. Carried horizontal error beat reset every time. Confidence from visible errors helped height but cost horizontal accuracy. The same eight real recordings are development data. No fresh deployment or game gains.
+- **Movement.** [CL1281](../../artifacts/cl1281_range_policy/README.md) common direct pitch increments retained 11 weak pairs with one displaced and no triples. [CL1282](../../artifacts/cl1282_range_library/README.md) local policies achieved 10 triples on 14 own training starts vs no pairs transferring by nearest cues. [CL1283](../../artifacts/cl1283_motor_order/README.md) assigning movements by learned shoulder and elbow response produced 10 pairs and one triple vs seven pairs and zero by fixed identity. Lost one earlier pair and no triple on the alternate actuator. Stop this pitch family. All are partial motor replays with archived pan and roll. Keep CL1253 and CL1272.
+- **Next.** Move from pixel recovery to practical behavior. Test if public observation gaps actually change the player’s decisions and which gaps cost a powered return. Separate obscured paddle, missing ball and complete delivery stalls. Compare verified reacquisition, forecast used as uncertain context and untouched behavior at matched exposure. Never let an estimate satisfy real observation, release or safety checks. Check realistic motion after reversal, retained wins on clean views and restored performance when switching setups. Keep ordinary activation and avoid extra calibration gestures.
+
+## Previous checkpoint · December 26 · CL1280
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Simulation and public saved records only. Preserve standard players, hardware limits, sealed evaluations and historical pins. No hardware, private recordings, live launcher or motor setting changes.
 

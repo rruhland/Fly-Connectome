@@ -23,6 +23,24 @@ The reader processes the original timestamp filenames in order. Use a separate i
 
 [Validation and limits](../../artifacts/cl1280_paddle_future/README.md) cover simulated logs and a separate replay of public joint data. Image error does not indicate contact, safety or readiness for real motion.
 
+## Check interrupted tracks
+
+These two offline tools estimate what went missing and separately test themselves by hiding observations that were originally visible. Both use Python and NumPy. Only a visible, unmasked measurement teaches the model. No interpolated positions are saved as measurements. Neither tool can validate a motor action.
+
+**Paddle center from Ready logs.** Use the same version 3 drop files as above. During the first 600 ms the reader uses the resting center, timed encoder measurements and references to estimate a missing paddle center even if the ball is also hidden. It needs three pre-activation face detections in the last 300 ms. A missing camera frame with no timestamp gives no query. Each run should cover one session. For a simulated example run
+
+```sh
+python -m scripts.continual.face_gap artifacts/cl1280_paddle_future/sample-1.json artifacts/cl1280_paddle_future/sample-2.json
+```
+
+**Ball position relative to the paddle.** Use a Desk 65 optical CSV in the [camera log format](#check-what-the-camera-learned-from-earlier-drops). There must be at least two previous usable paired observations and a recent measurement within 120 ms. The reader reports lateral and vertical errors separately in held ball radii. It cannot reconstruct the ball from the paddle alone.
+
+```sh
+python -m scripts.continual.ball_gap /path/to/optical.csv
+```
+
+With either command, add `--json` to include estimates for naturally missing marks. Only the artificial gaps have a known reference for scoring. For the paddle the test removes 260 ms of visible centers at a time. For the ball it removes two marks out of seven after initialization. Compare Online against Reset and Frozen on later drops. The [paddle benchmark](../../artifacts/cl1284_face_gap/README.md) uses simulation. The [relative ball benchmark](../../artifacts/cl1286_ball_gap/README.md) includes replays of public real-arm data. Height estimates remained unreliable during longer losses.
+
 ## Start with one folder
 
 The offline review needs only Python 3.12, NumPy and OpenCV in a checkout of this branch. The default project install omits OpenCV. In a fresh Python 3.12 virtual environment, run the following from the repository root.
