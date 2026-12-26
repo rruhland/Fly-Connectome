@@ -1,6 +1,15 @@
 # M1B research handoff
 
-## Current checkpoint · December 26 · CL1302
+## Current checkpoint · December 26 · CL1306
+
+**Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public records and simulation only. Preserve players, history pins, independent motion and release limits, real-bouncing and sealed evaluations. No hardware or private recordings. No live launcher.
+
+- **Offline Ready fix.** [Updated ZIP](../../artifacts/cl1306_ready_history/ready-history.zip) · [CL1306](../../artifacts/cl1306_ready_history/README.md). Preserve measured encoder history around activation so a late camera cannot substitute a later rebound for a missing first lesson. Given the controller’s per-drop delay, full-weight pitch matches improved from 340 to 364 of 364 across three simulation panels. Fixed 40 ms still matches only 241. This is conditional replay. No change to live control.
+- **Simulated visual calibration.** [CL1303](../../artifacts/cl1303_bracket_clock/README.md) added a gripper and camera housing inspired by the user's photo. [Example](../../artifacts/cl1303_bracket_clock/view-0.jpg). A lens detector read apparent camera delay to 1 ms on 28 measurable drops. A flexing racket biased it by about 30 ms. The visibility and rigidity of this lens are assumptions. There are no real test frames.
+- **What reached the motor.** [CL1304](../../artifacts/cl1304_bracket_play/README.md) updated lag on 13/32 existing preparations. Exactly the same wins and slightly more rapid reversals. [CL1305](../../artifacts/cl1305_lens_memory/README.md) updated after active motion, with larger delay changes and a visible housing throughout play. Mean delay error on 20 stable repeats fell from 21.05 to 2.60 ms but rose on switches. Two gained hits in one room cost two in others, 21 hits each. Stop changing camera lag. Keep [CL1296](../../artifacts/cl1296_sliding_switch/README.md) for the mixed short-flight setting and the existing offline [Ready tools](BOUNCE_CHECKS.md).
+- **Next.** Use the difference between simultaneous rigid lens and blade motion to learn about vibration separately from perspective, actuator changes and image delay. Compare to [CL1274](../../artifacts/cl1274_contact_motion/README.md) and the failed startup replacement in [CL1276](../../artifacts/cl1276_fitted_play/README.md). Require forward predictions of the effect of actual commands to improve over the best existing fit with realistic missing and misleading features. Prefer direct continuous movement with enough follow-through to power another hit, without an increase in jerk or new warnings. Test whether online experience changes actual returns, account for displaced wins, and abandon the cue if unhelpful. Do not rely on the bracket being visible in real life.
+
+## Previous checkpoint · December 26 · CL1302
 
 **Active.** Continue on table-tennis under the [open objective](PLUG_AND_PLAY.md). Public records and simulation only. Preserve players, history pins, independent motion and release limits, real-bouncing and sealed evaluations. No hardware or private recordings. No live launcher.
 

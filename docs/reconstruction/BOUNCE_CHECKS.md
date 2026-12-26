@@ -4,13 +4,13 @@ These checks work from saved files on the `table-tennis` branch. They have no mo
 
 ## Replay the short-flight learner
 
-[Download the standalone reader with examples](../../artifacts/cl1300_ready_feedback/ready-feedback.zip) or read the [quick start](../../artifacts/cl1300_ready_feedback/START.md). This uses only Python 3.10 or newer. From the repository, try
+[Download the standalone reader with examples](../../artifacts/cl1306_ready_history/ready-history.zip) or read the [quick start](../../artifacts/cl1306_ready_history/START.md). This uses only Python 3.10 or newer. From the repository, try
 
 ```sh
-python scripts/continual/ready_feedback.py artifacts/cl1300_ready_feedback/example
+python scripts/continual/ready_history.py artifacts/cl1300_ready_feedback/example
 ```
 
-Replace the example folder with a single session of original numeric Ready v3 drop JSON files in timestamp filename order. The reader uses the saved activation and recorded reference history. It shows the carried optical estimate, the predicted next arrival, how often the short-flight expert could contribute and what the observation taught. See the [simulation validation](../../artifacts/cl1300_ready_feedback/README.md). This is a partial controller replay. It cannot run the arm, infer release, verify physical contact or establish safety. The public paired CSV export is missing fields. Use the next report for that format.
+Replace the example folder with a single session of original numeric Ready v3 drop JSON files in timestamp filename order. The reader uses the saved activation and recorded reference history. It keeps up to 250 ms of prior joint readings to account for late activation. If the first inferred crossing lacks the necessary encoder samples, it skips the lesson. It shows the carried optical estimate, the predicted next arrival, how often the short-flight expert could contribute and what the observation taught. See the [simulation validation](../../artifacts/cl1306_ready_history/README.md). This is a partial controller replay. It cannot run the arm, infer release, verify physical contact or establish safety. The public paired CSV export is missing fields. Use the next report for that format.
 
 ## Review a session
 
