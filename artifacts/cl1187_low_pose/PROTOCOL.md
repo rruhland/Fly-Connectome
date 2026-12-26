@@ -1,0 +1,5 @@
+# CL1187 · Can we observe the change in joint pitch near a real bounce?
+
+Pair Desk 65 optical and encoder logs by activation and read. At the first two visible low points in the side view, estimate the change in the three pitch axes since activation, assuming 20, 40 and 60 ms of unobserved delay before the frame stamp. Compare to no motion and to the most recent target selected strictly before that time. Report sensitivity over that range expanded on each side by half the local frame interval. Include intervening joint samples. Never extrapolate past the recording. Keep missing lows and intervals visible. Retrospective only. A low can bracket a contact but cannot establish it, the mounting angle, blade flex or an exposure timestamp.
+
+Apply the same procedure to CL1184 full and CL1183 range, including all unavailable observations. Use simulated first contact only for scoring absolute encoder interpolation error against the first optical forecast, a static assumption and a 40 ms correction to the visible low. Check transport between passive and actively driven openings. No parameter selection, motor changes or estimates of real success.
