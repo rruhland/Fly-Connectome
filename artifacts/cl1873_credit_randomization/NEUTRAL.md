@@ -1,0 +1,3 @@
+# Exploratory after opening validation
+
+The sole Ready gain vs frozen on CL1872 followed two optically measured counts of two, exactly the GP's global prior mean. Neither offer showed an actual action difference. Replace all eligible online measurements by that constant, preserving selected actions and missingness and recomputing later choices. Repeat on Ready and full for both panels. Compare decisions and physical consequences with correct, wrong and frozen. This probe tests for reliance on actual reward values, not whether conditioning the GP had an effect. Retain the original decision rules.
