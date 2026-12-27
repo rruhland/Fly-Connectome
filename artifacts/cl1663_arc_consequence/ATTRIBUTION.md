@@ -1,0 +1,3 @@
+# Which changes came from the current recall?
+
+Supplement after seeing identical CL1663 powered scores for carry, reset and sign reversal. Whole policies can differ before the new release supplies any forecast. For each original reset history, fork just this offer from the exact same body posterior. Feed the carried optical estimates instead. Also compare the ordinary cumulative history and a fork that uses the carried body but reset optical forecast. Reissue the original conditions and scores, log first differing ticks versus reset, magnitude and any gained or lost scores. A difference must follow a changed optical input under equal initial body. Use all 72 replay cases. Keep all stored histories, stops and permissions fixed. Diagnostic only.
