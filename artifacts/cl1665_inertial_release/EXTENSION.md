@@ -1,0 +1,5 @@
+# CL1665 · Completing the development roster
+
+Lock before second-half play. First-half observations through index 7 show one gain on the first start and losses on the longest original start. Test retention separately on indices 12–23 of CL914 carry in original order. This is a follow-up chosen after those observations. The first-half test and threshold stand. Report its results separately and show the combined ledger.
+
+Keep the original protocol, motor and both interventions. Resume the updating arm's sufficient statistics from all its own previous public observations. Restore the starting optical memory from each game's archived original predecessors as before. No fitting on the second half in advance. End each game on arm fault. The second half has more ordinary returns. Allow up to 350 further CPU seconds for this extension, avoid launching another pair after 315 or game after 334. Reissue all public actions offline. Use remaining native time through 346 CPU seconds to replay changed scores first. Report missing starts and any unequal completion. Compare only complete triples.

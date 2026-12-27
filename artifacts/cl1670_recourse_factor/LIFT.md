@@ -1,0 +1,3 @@
+# CL1670 · Supplementary mechanical attribution
+
+After the factorial identified a third-contact speed threshold crossing on 165219, decompose modeled lift on the already generated carry and fixed tapes. Separate vertical kinematic center velocity, vertical flex contribution, correction for projecting translation onto the actual normal, and the remaining rotation term at the contact location. Verify time, radius, height and summed lift against the earlier records for all available nominal impacts. No movement selection or parameter change. These are contributions to apparent speed at contact, not independent physical effects.

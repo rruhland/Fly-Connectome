@@ -1,0 +1,3 @@
+# CL1666 · Characterize the frozen joint choices
+
+After the first seven Gentle .78 pair successes under simultaneous timing and recoil variation, apply the same retrospective one rad/s precision checks used for the main tapes to all joint winners. No reselection. Record separate nominal and delayed first requests and simulated encoder movement along the CL1590 Desk tangent at 100 and 200 ms after permission. Compare the nominal opening of the seven Gentle successes to the original pitch tape and previously reported Desk behavior. Quantify how often reapplying the bounds changes the shifted request.

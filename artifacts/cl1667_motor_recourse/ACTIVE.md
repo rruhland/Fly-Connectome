@@ -1,0 +1,3 @@
+# CL1667 · Coupled follow-up
+
+Fixed films gave 83 → 86 hits on CL1555 including arm and law changes, 22 → 24 on CL1652. Opening alone matched total gains, with fixed response scoring 73 and 26 respectively. Before active tests, retain every CL1652 offer including the held controls. Reuse the verified CL1658 carrier. Render consequences of the flexible motor, flexible opening with unmodified follow-up, and flexible control with reset and fixed response, on all four setups. Test interactions with personal response memory, observed benefits, displacement of previous wins, rapid reversals and travel after stop. Compare to fixed streams. A single development panel cannot qualify a motor.
