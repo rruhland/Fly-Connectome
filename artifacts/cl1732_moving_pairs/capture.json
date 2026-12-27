@@ -1,0 +1,204 @@
+{
+  "order": [
+    [
+      160.0,
+      16,
+      {
+        "160": 1
+      }
+    ],
+    [
+      173.2,
+      21,
+      {
+        "250": 2,
+        "352": 3,
+        "644": 6,
+        "744": 7,
+        "866": 8
+      }
+    ],
+    [
+      186.0,
+      17,
+      {
+        "186": 1
+      }
+    ],
+    [
+      222.0,
+      10,
+      {
+        "348": 3,
+        "444": 4
+      }
+    ],
+    [
+      237.0,
+      19,
+      {
+        "158": 1,
+        "474": 4
+      }
+    ],
+    [
+      266.0,
+      3,
+      {
+        "266": 2
+      }
+    ],
+    [
+      270.0,
+      23,
+      {
+        "232": 2,
+        "612": 6,
+        "810": 8
+      }
+    ],
+    [
+      275.0,
+      18,
+      {
+        "426": 3,
+        "550": 4
+      }
+    ],
+    [
+      290.0,
+      14,
+      {
+        "160": 1,
+        "580": 5
+      }
+    ],
+    [
+      348.0,
+      9,
+      {
+        "348": 3
+      }
+    ],
+    [
+      376.0,
+      8,
+      {
+        "376": 3
+      }
+    ],
+    [
+      378.0,
+      22,
+      {
+        "378": 3
+      }
+    ],
+    [
+      406.0,
+      1,
+      {
+        "714": 7,
+        "812": 8
+      }
+    ],
+    [
+      454.0,
+      6,
+      {
+        "454": 4
+      }
+    ],
+    [
+      456.0,
+      0,
+      {
+        "456": 4
+      }
+    ],
+    [
+      477.0,
+      5,
+      {
+        "562": 5,
+        "954": 9,
+        "1046": 10,
+        "1908": 18
+      }
+    ],
+    [
+      516.0,
+      4,
+      {
+        "282": 2,
+        "1032": 9
+      }
+    ],
+    [
+      532.0,
+      12,
+      {
+        "768": 6,
+        "876": 7,
+        "1638": 14,
+        "2128": 19
+      }
+    ],
+    [
+      544.0,
+      7,
+      {
+        "682": 6,
+        "1088": 10
+      }
+    ],
+    [
+      588.0,
+      11,
+      {
+        "588": 5
+      }
+    ],
+    [
+      602.0,
+      20,
+      {
+        "602": 5
+      }
+    ],
+    [
+      1108.0,
+      13,
+      {
+        "1108": 10
+      }
+    ],
+    [
+      1502.0,
+      15,
+      {
+        "1502": 14
+      }
+    ]
+  ],
+  "cpu": 92.03522557,
+  "pins": {
+    "scripts/continual/early_motion.py": "70c4df0f22c2083227e527f2a061b7a511417447ddb73b1251935bf541c15e50",
+    "scripts/continual/live_stand.py": "7665c358d52e8ea7acd81cb6696add41768972a8a12febbdab54d29d5c994314",
+    "scripts/continual/moving_pairs_capture.py": "b67c4276b9e8217bbb879f1158e6be6c1988bc5c6229a3e18046e5465339fc81",
+    "scripts/continual/opening.py": "f156e5eee01bf497abd7e289e9ea599a98c1d28d5489dbbd4406f2d8ae812517",
+    "scripts/experimental/tt1020_referee_cache.py": "b2d374ceb6d1f8f14544506176e2dabe942ffd621b2fd8c4a7234f4fe8d2811e",
+    "scripts/experimental/tt1105_replay_physics.py": "b4a1f36938008d9066839fffa7c6895cdda81a3e4cf4bc4e07f8b2b1a89ae855",
+    "scripts/experimental/tt1187_switch_games.py": "3d909ecc289045086d144a4202ebf2b3593b74dbce86a20bdaaaaa242d54882a",
+    "scripts/experimental/tt1188_switch_witness.py": "8917aeecadcaa9bbf57b2433c0669f5827025eaceb424e7bc0e0f0d1a78453cf",
+    "scripts/experimental/tt1432_long_cut.py": "7845f438baf2ca8d99d7f35dd791313f9f9938c2676cf96d6b84c6105e90569a",
+    "scripts/experimental/tt2260_low_after_high.py": "f1d5a565650ecf9ac4b7e3a222695c3f0c1275683fed4bd659d47b397762b9fd",
+    "scripts/experimental/tt462_streak_witness.py": "8c8d2aa46bc89eb8ef42d939f18092fee5d534c0efc5df6c6b65a6534af2bfeb",
+    "scripts/experimental/tt510_court_runtime.py": "1334b81f4d0d6594e51ee745cb61239e4012758af5bd1be6891ee13dd4204963",
+    "artifacts/cl1731_paired_endings/practice.json.gz": "84aae838432e7d7a7fbe72555f54e366a1d2b7a7ffc4ffc8a3db79dcb853ee41",
+    "artifacts/cl1732_moving_pairs/PROTOCOL.md": "344a1bafb413e26b04e4a779e607640d46ade0ef20984ab3aff1fba02ddc05e3",
+    "artifacts/cl1732_moving_pairs/cuts.npz": "746cbea701169122460d8e88da85b18ccfa22824b6d65e709a27f6e5400ba518",
+    "artifacts/cl909_intercept_games/carry/live-3.json.gz": "6f9a2f1e228a675489a8a7e4cef39c375df269099e0f7f0106107d296ff064e9",
+    "artifacts/tt476_teacher_capacity/protocol.json": "36eda8a5dfb30bc9a69f0173a83c4de54499d5ebdec05791fac5aac55f63b7a8"
+  }
+}

@@ -1,0 +1,7 @@
+# CL1743 · Which part of rebound direction belongs to this drop?
+
+The observed descent in CL1742 did not separate persistent paddle error from launch variation. Use a crossed mechanical diagnosis to find out how much of this conclusion concerns the learner, the input and the underlying task.
+
+For each of the CL1741 histories, hold the arm, recorded commands, position at release, material, height and deadline fixed. Cross the six initial horizontal velocities with the six spins actually drawn on that setup. Keep the same velocity origin when changing velocity. Reproduce the diagonal source case. Do this separately for prior and both, including no starts.
+
+Decompose variance in the actual first departure into original drop context and the velocity, spin and interaction contributions within a fixed context. Compare setup variation to residual variation in those contexts. Also report lift counts and retention under the same changes. Measure a possible ceiling for predicting the first departure with perfect velocity but no spin, or vice versa, given the experimental mixture and exact context. If spin dominates remaining variation, test whether neutralizing spin in the simulator explains lost repeatability before spending more on release velocity. These are sensitivity checks using a physics intervention with fixed commands and stale images, outside the controller. Do not fit a learner, select a controller or count these as independent launches.

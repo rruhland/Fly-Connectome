@@ -1,0 +1,3 @@
+## What if the camera delivers fewer images?
+
+Supplement after full native exports passed. On each of 24 prior trajectories, retain alternate sampled frames and each of the two possible two-of-three schedules that include the last table mark at activation. Reference slot zero to that mark. Filter marks, stamps, wrist availability and outlines together. Do not move activation, synthesize new blurs or change posture. Compare reported support to the complete numeric input, drift direction and apparent blade-minus-gravity changes. This is a missing-data check, not a replay at a new camera cadence or measurement of real dropout frequency.

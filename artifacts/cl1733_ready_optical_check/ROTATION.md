@@ -1,0 +1,3 @@
+## Supplemental sensitivity after checking numerical parity
+
+Ready marks and table outlines may share any registered image coordinates, unlike the explicit leveling used by the simulator. Rotate the common coordinates of the simulation export in either direction by 10° about the blade survey center. Rotate the outline covariance with each mark and leave wrist clock, sensor visibility, timing and sizes unchanged. Test support, sign changes, and absolute difference on each paired drop. The gravity angle should change by the applied rotation, while the blade-minus-gravity estimate should remain similar. The equal-height drift may depend on the choice of image axes. Do not change acceptance criteria.

@@ -1,0 +1,5 @@
+# Checks after scoring
+
+The online direct rule saved one return and matched frozen awards. Test the fragility of this evidence to deleting each practice launch from award memory only. Keep the preparation itself and initial speed estimates fixed. Recompute the learner's subsequent choices with its own awards on the same tests. Count preservation of the rescue, losses elsewhere, and nominal and stable totals. Do not vary parameters or introduce another actor.
+
+Single-call process CPU times often returned zero. Repeat the direct choice on the 228 public inputs outside the native run. Reconstruct prior motion from the archived approach estimates, require exact agreement of proposed commands and online choices on all warnings, and time cue-to-choice wall latency including the original gap, local projection when applicable, and probability readout. Report warning versus non-warning latencies, exclude file reading, earlier preparation, issuing the original movement and camera latency. No new physics or scoring interventions.
