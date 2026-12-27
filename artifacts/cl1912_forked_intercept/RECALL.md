@@ -1,0 +1,7 @@
+# Retrieve movements at recovery and verify in responsive exchange
+
+The 50/50 primary preparation gave one fully successful pair. The same original and alternate proposals mixed at 75/25 earned both legal landings at all three heights on 2/7 and 4/3, plus the original on 8/3. Recheck that single post hoc weight. This is rehearsal. No branch choice from future data.
+
+Fit three examples. Retrieve at the original public recovery signal plus four reads by nearest encoder reference and outgoing optical packet. Scale reference differences in radians by [.75,.45,.45,.45,.6] and optical coordinates by [.2,.4,.25,.6,.8,1.2]. Use maximum distance 1.5. Reconstruct the positive/negative branch label from the first inward public practice estimate. Emit shared rates until that estimate on replay. Run the six historical exchanges with the original assisted tracker and physical partner to the immediate award or failure. Stop before later rally changes. Verify the common prefix and the realized inbound trajectory against CL1905. Fixed previous public commands and recovery trigger as in CL1905, no changes to surrounding controls.
+
+Recheck all six at 21 heights and both resolutions with recorded optics. Include both wrong labels and a four-read delay at nominal. Check all other CL1905 recovery keys for potential displacement and simulate any accepted by the same gate. Check withholding the same history, with and without gate. Separate gains that require the three demonstrations from performance on the other histories. No general player or future prediction claim.

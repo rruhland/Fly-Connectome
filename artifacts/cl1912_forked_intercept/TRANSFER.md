@@ -1,0 +1,5 @@
+# Small physical changes without more practice
+
+The selected common preparation returned five of six in responsive play. The recovery gate also displaced six of 22 earlier wins. Test for overfitting on six new physical responses at the same public decision. Move only the requested lateral target 20 mm toward the middle in all six conditions. The physical partner may respond differently and nonlinearly. Hold the learned bank, recovery signal, observation rule and posture mix fixed. Re-observe from serve and end at that one award or fault, without further training. Compare actual bounce displacement, first inward choice and award. Require at least four wins for evidence beyond practiced responses. Do not promote regardless of the count because prior wins were displaced.
+
+The in-memory 'same' flags from the earlier exchange runner compare tuple-valued raw simulator events with list-valued records. All 12 events matched after serialization. Verify the corrected comparison from both saved JSON files, keeping the original output unchanged.

@@ -1,0 +1,3 @@
+# CL1911 · Freeze a single shared readout before inspecting transfer
+
+Select the optimizer with the greater mean of its three practice scores at its chosen candidate. Ties prefer later evidence (two observed lows). Freeze the weights, required low count and CL1908 rehearsal base. Report both fits. This supplement was written after training began and before reading either optimizer's scores. For the selector diagnostic compare choosing the shared rate vs rehearsal separately and jointly by matched initial release. Restrict to no losses at either threshold across 13 shifts and then to the motion criteria. Distinguish strict choice conflicts from effects that occur only on one law. A prior law label is only an information ceiling, not available to any readout.

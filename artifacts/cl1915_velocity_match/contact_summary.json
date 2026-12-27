@@ -1,0 +1,996 @@
+{
+  "base": {
+    "soft": {
+      "observed": {
+        "n": 3,
+        "high": 1,
+        "floor": 2,
+        "strong": 0,
+        "reach": [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "omit": 0,
+        "saved": [
+          0,
+          0
+        ],
+        "lost": [
+          0,
+          0
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 11,
+          "speed": 160.021926444522,
+          "rise": 41.56694862621893,
+          "time_change": 0.0,
+          "slower": 0,
+          "faster": 0
+        }
+      },
+      "impulse": {
+        "n": 11,
+        "high": 8,
+        "floor": 10,
+        "strong": 5,
+        "reach": [
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          0,
+          3,
+          1,
+          4
+        ],
+        "omit": 4,
+        "saved": [
+          8,
+          0
+        ],
+        "lost": [
+          0,
+          0
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 11,
+          "speed": 243.06458942322243,
+          "rise": 54.024266545551946,
+          "time_change": 0.0,
+          "slower": 0,
+          "faster": 11
+        }
+      },
+      "rigid": {
+        "n": 7,
+        "high": 2,
+        "floor": 5,
+        "strong": 2,
+        "reach": [
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          0,
+          2,
+          0,
+          2
+        ],
+        "omit": 2,
+        "saved": [
+          4,
+          0
+        ],
+        "lost": [
+          0,
+          0
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 11,
+          "speed": 233.79449357396265,
+          "rise": 46.993159899255566,
+          "time_change": 15.000000000000004,
+          "slower": 0,
+          "faster": 11
+        }
+      },
+      "settled": {
+        "n": 2,
+        "high": 1,
+        "floor": 1,
+        "strong": 1,
+        "reach": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          -1,
+          0,
+          0,
+          0
+        ],
+        "omit": -1,
+        "saved": [
+          0,
+          0
+        ],
+        "lost": [
+          1,
+          0
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 11,
+          "speed": 157.45022907892155,
+          "rise": 41.0776550561314,
+          "time_change": 0.45454545454546,
+          "slower": 6,
+          "faster": 5
+        }
+      }
+    },
+    "firm": {
+      "observed": {
+        "n": 13,
+        "high": 12,
+        "floor": 13,
+        "strong": 11,
+        "reach": [
+          12,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "omit": 0,
+        "saved": [
+          0,
+          0
+        ],
+        "lost": [
+          0,
+          0
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 12,
+          "speed": 235.80014033436922,
+          "rise": 69.16876795167511,
+          "time_change": 0.0,
+          "slower": 0,
+          "faster": 0
+        }
+      },
+      "impulse": {
+        "n": 12,
+        "high": 11,
+        "floor": 12,
+        "strong": 11,
+        "reach": [
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          0,
+          0,
+          0,
+          -1
+        ],
+        "omit": -1,
+        "saved": [
+          0,
+          0
+        ],
+        "lost": [
+          0,
+          1
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 12,
+          "speed": 243.6652152824379,
+          "rise": 70.63997306744261,
+          "time_change": 0.0,
+          "slower": 4,
+          "faster": 8
+        }
+      },
+      "rigid": {
+        "n": 13,
+        "high": 13,
+        "floor": 12,
+        "strong": 12,
+        "reach": [
+          12,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "omit": 0,
+        "saved": [
+          0,
+          0
+        ],
+        "lost": [
+          0,
+          0
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 12,
+          "speed": 250.37814809362547,
+          "rise": 65.46698477032572,
+          "time_change": 10.972222222222225,
+          "slower": 4,
+          "faster": 8
+        }
+      },
+      "settled": {
+        "n": 12,
+        "high": 12,
+        "floor": 12,
+        "strong": 12,
+        "reach": [
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          0,
+          0,
+          0,
+          -1
+        ],
+        "omit": -1,
+        "saved": [
+          0,
+          0
+        ],
+        "lost": [
+          0,
+          1
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 12,
+          "speed": 230.43528174205267,
+          "rise": 67.99643046181853,
+          "time_change": 0.416666666666667,
+          "slower": 6,
+          "faster": 6
+        }
+      }
+    }
+  },
+  "recent": {
+    "soft": {
+      "observed": {
+        "n": 0,
+        "high": 0,
+        "floor": 0,
+        "strong": 0,
+        "reach": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "omit": 0,
+        "saved": [
+          0,
+          0
+        ],
+        "lost": [
+          0,
+          0
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 11,
+          "speed": 88.09118874495904,
+          "rise": 33.80346474942018,
+          "time_change": 0.0,
+          "slower": 0,
+          "faster": 0
+        }
+      },
+      "impulse": {
+        "n": 7,
+        "high": 2,
+        "floor": 6,
+        "strong": 1,
+        "reach": [
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          2,
+          2,
+          0,
+          3
+        ],
+        "omit": 4,
+        "saved": [
+          7,
+          0
+        ],
+        "lost": [
+          0,
+          0
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 11,
+          "speed": 179.72826796047423,
+          "rise": 46.45042092265863,
+          "time_change": 0.0,
+          "slower": 0,
+          "faster": 11
+        }
+      },
+      "rigid": {
+        "n": 2,
+        "high": 0,
+        "floor": 0,
+        "strong": 0,
+        "reach": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "omit": 1,
+        "saved": [
+          2,
+          0
+        ],
+        "lost": [
+          0,
+          0
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 11,
+          "speed": 173.176128530359,
+          "rise": 40.713988957057865,
+          "time_change": 13.818181818181841,
+          "slower": 0,
+          "faster": 11
+        }
+      },
+      "settled": {
+        "n": 0,
+        "high": 0,
+        "floor": 0,
+        "strong": 0,
+        "reach": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "omit": 0,
+        "saved": [
+          0,
+          0
+        ],
+        "lost": [
+          0,
+          0
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 11,
+          "speed": 90.28072661316799,
+          "rise": 33.84400923013891,
+          "time_change": 0.1818181818181921,
+          "slower": 6,
+          "faster": 5
+        }
+      }
+    },
+    "firm": {
+      "observed": {
+        "n": 15,
+        "high": 10,
+        "floor": 14,
+        "strong": 8,
+        "reach": [
+          11,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "omit": 0,
+        "saved": [
+          0,
+          0
+        ],
+        "lost": [
+          0,
+          0
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 12,
+          "speed": 131.60730352157677,
+          "rise": 54.52543178662742,
+          "time_change": 0.0,
+          "slower": 0,
+          "faster": 0
+        }
+      },
+      "impulse": {
+        "n": 13,
+        "high": 5,
+        "floor": 6,
+        "strong": 2,
+        "reach": [
+          10,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          -3,
+          2,
+          -1,
+          0
+        ],
+        "omit": -4,
+        "saved": [
+          0,
+          2
+        ],
+        "lost": [
+          1,
+          3
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 12,
+          "speed": 108.08131270621429,
+          "rise": 50.82316359897757,
+          "time_change": 0.0,
+          "slower": 9,
+          "faster": 3
+        }
+      },
+      "rigid": {
+        "n": 11,
+        "high": 7,
+        "floor": 5,
+        "strong": 5,
+        "reach": [
+          10,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          -3,
+          0,
+          0,
+          -1
+        ],
+        "omit": -4,
+        "saved": [
+          0,
+          0
+        ],
+        "lost": [
+          1,
+          3
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 12,
+          "speed": 141.73012972390438,
+          "rise": 51.45620731371478,
+          "time_change": 9.194444444444445,
+          "slower": 5,
+          "faster": 7
+        }
+      },
+      "settled": {
+        "n": 13,
+        "high": 8,
+        "floor": 11,
+        "strong": 6,
+        "reach": [
+          11,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          -2,
+          0,
+          1,
+          -1
+        ],
+        "omit": -3,
+        "saved": [
+          1,
+          0
+        ],
+        "lost": [
+          1,
+          2
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 12,
+          "speed": 132.88070983209528,
+          "rise": 54.69576381179682,
+          "time_change": 0.27777777777777496,
+          "slower": 6,
+          "faster": 6
+        }
+      }
+    }
+  },
+  "rehearsal": {
+    "soft": {
+      "observed": {
+        "n": 1,
+        "high": 0,
+        "floor": 0,
+        "strong": 0,
+        "reach": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "omit": 0,
+        "saved": [
+          0,
+          0
+        ],
+        "lost": [
+          0,
+          0
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 11,
+          "speed": 95.58801041940583,
+          "rise": 34.81999908778644,
+          "time_change": 0.0,
+          "slower": 0,
+          "faster": 0
+        }
+      },
+      "impulse": {
+        "n": 10,
+        "high": 8,
+        "floor": 8,
+        "strong": 5,
+        "reach": [
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          1,
+          3,
+          1,
+          4
+        ],
+        "omit": 5,
+        "saved": [
+          9,
+          0
+        ],
+        "lost": [
+          0,
+          0
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 11,
+          "speed": 211.2719654211605,
+          "rise": 51.27799012684308,
+          "time_change": 0.0,
+          "slower": 0,
+          "faster": 11
+        }
+      },
+      "rigid": {
+        "n": 4,
+        "high": 1,
+        "floor": 1,
+        "strong": 0,
+        "reach": [
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          1,
+          2,
+          0,
+          0
+        ],
+        "omit": 1,
+        "saved": [
+          3,
+          0
+        ],
+        "lost": [
+          0,
+          0
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 11,
+          "speed": 186.92325194102972,
+          "rise": 42.83439128929911,
+          "time_change": 13.93939393939394,
+          "slower": 0,
+          "faster": 11
+        }
+      },
+      "settled": {
+        "n": 0,
+        "high": 0,
+        "floor": 0,
+        "strong": 0,
+        "reach": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          -1,
+          0,
+          0,
+          0
+        ],
+        "omit": -1,
+        "saved": [
+          0,
+          0
+        ],
+        "lost": [
+          1,
+          0
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 11,
+          "speed": 96.05602219921839,
+          "rise": 34.49799663912135,
+          "time_change": 0.75757575757576,
+          "slower": 6,
+          "faster": 5
+        }
+      }
+    },
+    "firm": {
+      "observed": {
+        "n": 15,
+        "high": 11,
+        "floor": 13,
+        "strong": 10,
+        "reach": [
+          12,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "omit": 0,
+        "saved": [
+          0,
+          0
+        ],
+        "lost": [
+          0,
+          0
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 12,
+          "speed": 162.7538872532296,
+          "rise": 59.71749645081594,
+          "time_change": 0.0,
+          "slower": 0,
+          "faster": 0
+        }
+      },
+      "impulse": {
+        "n": 13,
+        "high": 12,
+        "floor": 12,
+        "strong": 10,
+        "reach": [
+          11,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          -2,
+          1,
+          -1,
+          0
+        ],
+        "omit": -3,
+        "saved": [
+          0,
+          1
+        ],
+        "lost": [
+          1,
+          2
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 12,
+          "speed": 168.57745474223063,
+          "rise": 60.81802455241716,
+          "time_change": 0.0,
+          "slower": 6,
+          "faster": 6
+        }
+      },
+      "rigid": {
+        "n": 12,
+        "high": 12,
+        "floor": 10,
+        "strong": 7,
+        "reach": [
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          -2,
+          0,
+          0,
+          -1
+        ],
+        "omit": -3,
+        "saved": [
+          0,
+          0
+        ],
+        "lost": [
+          0,
+          3
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 12,
+          "speed": 198.61227259344184,
+          "rise": 60.61025995707653,
+          "time_change": 9.861111111111112,
+          "slower": 3,
+          "faster": 9
+        }
+      },
+      "settled": {
+        "n": 13,
+        "high": 11,
+        "floor": 12,
+        "strong": 9,
+        "reach": [
+          12,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "by_history": [
+          -2,
+          0,
+          0,
+          0
+        ],
+        "omit": -2,
+        "saved": [
+          0,
+          0
+        ],
+        "lost": [
+          0,
+          2
+        ],
+        "missing": 0,
+        "contact": {
+          "n": 12,
+          "speed": 162.0072422524609,
+          "rise": 59.273742315956326,
+          "time_change": 0.6944444444444373,
+          "slower": 6,
+          "faster": 6
+        }
+      }
+    }
+  },
+  "predictions": {
+    "n": 20,
+    "zero": 77.20853792052876,
+    "mae": [
+      84.78695373127925,
+      31.569665778088172
+    ],
+    "reverse": [
+      184.64854741947119,
+      131.1280490079004
+    ],
+    "sign": [
+      15,
+      17
+    ]
+  }
+}
