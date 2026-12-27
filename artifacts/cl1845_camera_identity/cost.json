@@ -1,0 +1,13 @@
+{
+  "cpu_seconds": {
+    "build": 1.353328,
+    "build_bundle": 0.621215,
+    "build_figure": 0.129636,
+    "verify": 1.325648,
+    "verify_figure": 0.235957,
+    "tests": 2.356076,
+    "total": 6.02186
+  },
+  "method": "Single worker resource.RUSAGE_CHILDREN user plus system for final build, bundle, figure, verification and 43 tests including isolated smoke tests. Excludes exploration, earlier drafts, historical simulations and figure preview.",
+  "workers": 1
+}
