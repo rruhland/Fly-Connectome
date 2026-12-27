@@ -1,0 +1,5066 @@
+{
+  "radius": {
+    "global": {
+      "better": 8,
+      "worse": 0,
+      "without_best": 0.21620003792027004,
+      "passed": false
+    },
+    "bottom": {
+      "better": 8,
+      "worse": 0,
+      "without_best": 0.5151394025939453,
+      "passed": true
+    }
+  },
+  "wrist": {
+    "global": {
+      "better": 0,
+      "worse": 0,
+      "without_best": 0.0,
+      "passed": false
+    },
+    "bottom": {
+      "better": 0,
+      "worse": 0,
+      "without_best": 0.0,
+      "passed": false
+    }
+  },
+  "size_pass": false,
+  "wrist_pass": false,
+  "panels": {
+    "all": {
+      "desk": {
+        "total": 225,
+        "early": 39,
+        "common": 39,
+        "visible": 39,
+        "large": 7,
+        "oversized": 12,
+        "size_disagree": 0,
+        "size_changed": 12,
+        "side_changed": 17,
+        "gap_visible": 215,
+        "wrist_changed": 55,
+        "wrist_seen": 164,
+        "wrist_mismatch": 0,
+        "late": 92,
+        "late_seen": 45,
+        "late_mismatch": 0,
+        "ratio_delta": {
+          "n": 39,
+          "mean": 0.4168883860597939,
+          "median": 0.3760395966369705,
+          "maximum": 0.8988992014195056
+        },
+        "gap_delta": {
+          "n": 203,
+          "mean": 0.377458407311597,
+          "median": 0.3469969646404425,
+          "maximum": 0.9476497683569765
+        },
+        "radius_abs": {
+          "n": 39,
+          "mean": 0.0,
+          "median": 0.0,
+          "maximum": 0.0
+        },
+        "timing": [
+          {
+            "seen": 8,
+            "paired": 8,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          },
+          {
+            "seen": 8,
+            "paired": 8,
+            "low_changed": 1,
+            "read_changed": 1,
+            "max_read_ms": 32.95999999999999
+          }
+        ],
+        "attempt_mae": 0.0,
+        "attempt_late": 0.0
+      },
+      "global": {
+        "total": 225,
+        "early": 39,
+        "common": 39,
+        "visible": 39,
+        "large": 0,
+        "oversized": 0,
+        "size_disagree": 12,
+        "size_changed": 0,
+        "side_changed": 0,
+        "gap_visible": 204,
+        "wrist_changed": 0,
+        "wrist_seen": 201,
+        "wrist_mismatch": 55,
+        "late": 92,
+        "late_seen": 68,
+        "late_mismatch": 41,
+        "ratio_delta": {
+          "n": 39,
+          "mean": 0.0,
+          "median": 0.0,
+          "maximum": 0.0
+        },
+        "gap_delta": {
+          "n": 204,
+          "mean": 0.0,
+          "median": 0.0,
+          "maximum": 0.0
+        },
+        "radius_abs": {
+          "n": 39,
+          "mean": 0.4168883860597939,
+          "median": 0.3760395966369705,
+          "maximum": 0.8988992014195056
+        },
+        "timing": [
+          {
+            "seen": 8,
+            "paired": 8,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          },
+          {
+            "seen": 8,
+            "paired": 8,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          }
+        ],
+        "attempt_mae": 0.4173021579280488,
+        "attempt_late": 0.40905448717948717
+      },
+      "top": {
+        "total": 225,
+        "early": 39,
+        "common": 39,
+        "visible": 39,
+        "large": 0,
+        "oversized": 0,
+        "size_disagree": 12,
+        "size_changed": 0,
+        "side_changed": 4,
+        "gap_visible": 200,
+        "wrist_changed": 0,
+        "wrist_seen": 201,
+        "wrist_mismatch": 55,
+        "late": 92,
+        "late_seen": 68,
+        "late_mismatch": 41,
+        "ratio_delta": {
+          "n": 39,
+          "mean": 0.039946061414066876,
+          "median": 0.03830647591781122,
+          "maximum": 0.09934944405200519
+        },
+        "gap_delta": {
+          "n": 200,
+          "mean": 0.08601375848826537,
+          "median": 0.04463363266969694,
+          "maximum": 0.9208351825438785
+        },
+        "radius_abs": {
+          "n": 39,
+          "mean": 0.3831812181471293,
+          "median": 0.3493079799479818,
+          "maximum": 0.7995497573675004
+        },
+        "timing": [
+          {
+            "seen": 8,
+            "paired": 8,
+            "low_changed": 1,
+            "read_changed": 1,
+            "max_read_ms": 33.22000000000001
+          },
+          {
+            "seen": 8,
+            "paired": 8,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          }
+        ],
+        "attempt_mae": 0.3834379067890788,
+        "attempt_late": 0.40905448717948717
+      },
+      "bottom": {
+        "total": 225,
+        "early": 39,
+        "common": 39,
+        "visible": 39,
+        "large": 0,
+        "oversized": 0,
+        "size_disagree": 11,
+        "size_changed": 1,
+        "side_changed": 1,
+        "gap_visible": 205,
+        "wrist_changed": 0,
+        "wrist_seen": 201,
+        "wrist_mismatch": 55,
+        "late": 92,
+        "late_seen": 68,
+        "late_mismatch": 41,
+        "ratio_delta": {
+          "n": 39,
+          "mean": 0.05053434760135219,
+          "median": 0.05112668926861075,
+          "maximum": 0.11475423063854906
+        },
+        "gap_delta": {
+          "n": 204,
+          "mean": 0.09579285833714324,
+          "median": 0.0490210006145117,
+          "maximum": 0.8917645652106985
+        },
+        "radius_abs": {
+          "n": 39,
+          "mean": 0.4640854496621371,
+          "median": 0.4261273441710455,
+          "maximum": 0.9865967961216168
+        },
+        "timing": [
+          {
+            "seen": 8,
+            "paired": 8,
+            "low_changed": 1,
+            "read_changed": 1,
+            "max_read_ms": 33.509999999999984
+          },
+          {
+            "seen": 8,
+            "paired": 8,
+            "low_changed": 1,
+            "read_changed": 1,
+            "max_read_ms": 100.38000000000002
+          }
+        ],
+        "attempt_mae": 0.4644644180024123,
+        "attempt_late": 0.40905448717948717
+      },
+      "global_corrected": {
+        "total": 225,
+        "early": 39,
+        "common": 39,
+        "visible": 39,
+        "large": 8,
+        "oversized": 14,
+        "size_disagree": 4,
+        "size_changed": 14,
+        "side_changed": 0,
+        "gap_visible": 204,
+        "wrist_changed": 0,
+        "wrist_seen": 201,
+        "wrist_mismatch": 55,
+        "late": 92,
+        "late_seen": 68,
+        "late_mismatch": 41,
+        "ratio_delta": {
+          "n": 39,
+          "mean": 0.4194924808160357,
+          "median": 0.38548491793211204,
+          "maximum": 0.8813970580323476
+        },
+        "gap_delta": {
+          "n": 204,
+          "mean": 0.0,
+          "median": 0.0,
+          "maximum": 0.0
+        },
+        "radius_abs": {
+          "n": 39,
+          "mean": 0.07438968797663353,
+          "median": 0.05123712648604051,
+          "maximum": 0.3192082481711136
+        },
+        "timing": [
+          {
+            "seen": 8,
+            "paired": 8,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          },
+          {
+            "seen": 8,
+            "paired": 8,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          }
+        ],
+        "attempt_mae": 0.07365038426405579,
+        "attempt_late": 0.40905448717948717
+      },
+      "top_corrected": {
+        "total": 225,
+        "early": 39,
+        "common": 39,
+        "visible": 39,
+        "large": 8,
+        "oversized": 11,
+        "size_disagree": 3,
+        "size_changed": 11,
+        "side_changed": 4,
+        "gap_visible": 200,
+        "wrist_changed": 0,
+        "wrist_seen": 201,
+        "wrist_mismatch": 55,
+        "late": 92,
+        "late_seen": 68,
+        "late_mismatch": 41,
+        "ratio_delta": {
+          "n": 39,
+          "mean": 0.4152995437311338,
+          "median": 0.39413139160752253,
+          "maximum": 0.7744489319294691
+        },
+        "gap_delta": {
+          "n": 200,
+          "mean": 0.08601375848826537,
+          "median": 0.04463363266969694,
+          "maximum": 0.9208351825438785
+        },
+        "radius_abs": {
+          "n": 39,
+          "mean": 0.0821585603250097,
+          "median": 0.06475516723219221,
+          "maximum": 0.2534134153253489
+        },
+        "timing": [
+          {
+            "seen": 8,
+            "paired": 8,
+            "low_changed": 1,
+            "read_changed": 1,
+            "max_read_ms": 33.22000000000001
+          },
+          {
+            "seen": 8,
+            "paired": 8,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          }
+        ],
+        "attempt_mae": 0.08303955881335194,
+        "attempt_late": 0.40905448717948717
+      },
+      "bottom_corrected": {
+        "total": 225,
+        "early": 39,
+        "common": 39,
+        "visible": 39,
+        "large": 7,
+        "oversized": 8,
+        "size_disagree": 10,
+        "size_changed": 8,
+        "side_changed": 1,
+        "gap_visible": 205,
+        "wrist_changed": 0,
+        "wrist_seen": 201,
+        "wrist_mismatch": 55,
+        "late": 92,
+        "late_seen": 68,
+        "late_mismatch": 41,
+        "ratio_delta": {
+          "n": 39,
+          "mean": 0.3916414002192714,
+          "median": 0.3778524686276733,
+          "maximum": 0.6544955852781752
+        },
+        "gap_delta": {
+          "n": 204,
+          "mean": 0.09579285833714324,
+          "median": 0.0490210006145117,
+          "maximum": 0.8917645652106985
+        },
+        "radius_abs": {
+          "n": 39,
+          "mean": 0.10357547761269253,
+          "median": 0.08337856823152423,
+          "maximum": 0.35302801483371304
+        },
+        "timing": [
+          {
+            "seen": 8,
+            "paired": 8,
+            "low_changed": 1,
+            "read_changed": 1,
+            "max_read_ms": 33.509999999999984
+          },
+          {
+            "seen": 8,
+            "paired": 8,
+            "low_changed": 1,
+            "read_changed": 1,
+            "max_read_ms": 100.38000000000002
+          }
+        ],
+        "attempt_mae": 0.1035731607267245,
+        "attempt_late": 0.40905448717948717
+      }
+    },
+    "first": {
+      "desk": {
+        "total": 119,
+        "early": 19,
+        "common": 19,
+        "visible": 19,
+        "large": 4,
+        "oversized": 8,
+        "size_disagree": 0,
+        "size_changed": 8,
+        "side_changed": 9,
+        "gap_visible": 118,
+        "wrist_changed": 28,
+        "wrist_seen": 93,
+        "wrist_mismatch": 0,
+        "late": 53,
+        "late_seen": 31,
+        "late_mismatch": 0,
+        "ratio_delta": {
+          "n": 19,
+          "mean": 0.46525897066917554,
+          "median": 0.49350699610251436,
+          "maximum": 0.8988992014195056
+        },
+        "gap_delta": {
+          "n": 109,
+          "mean": 0.43099520347050146,
+          "median": 0.36429942603311405,
+          "maximum": 0.9476497683569765
+        },
+        "radius_abs": {
+          "n": 19,
+          "mean": 0.0,
+          "median": 0.0,
+          "maximum": 0.0
+        },
+        "timing": [
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          },
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          }
+        ],
+        "attempt_mae": 0.0,
+        "attempt_late": 0.0
+      },
+      "global": {
+        "total": 119,
+        "early": 19,
+        "common": 19,
+        "visible": 19,
+        "large": 0,
+        "oversized": 0,
+        "size_disagree": 8,
+        "size_changed": 0,
+        "side_changed": 0,
+        "gap_visible": 110,
+        "wrist_changed": 0,
+        "wrist_seen": 107,
+        "wrist_mismatch": 28,
+        "late": 53,
+        "late_seen": 41,
+        "late_mismatch": 24,
+        "ratio_delta": {
+          "n": 19,
+          "mean": 0.0,
+          "median": 0.0,
+          "maximum": 0.0
+        },
+        "gap_delta": {
+          "n": 110,
+          "mean": 0.0,
+          "median": 0.0,
+          "maximum": 0.0
+        },
+        "radius_abs": {
+          "n": 19,
+          "mean": 0.46525897066917554,
+          "median": 0.49350699610251436,
+          "maximum": 0.8988992014195056
+        },
+        "timing": [
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          },
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          }
+        ],
+        "attempt_mae": 0.4636679851752164,
+        "attempt_late": 0.441025641025641
+      },
+      "top": {
+        "total": 119,
+        "early": 19,
+        "common": 19,
+        "visible": 19,
+        "large": 0,
+        "oversized": 0,
+        "size_disagree": 8,
+        "size_changed": 0,
+        "side_changed": 3,
+        "gap_visible": 107,
+        "wrist_changed": 0,
+        "wrist_seen": 107,
+        "wrist_mismatch": 28,
+        "late": 53,
+        "late_seen": 41,
+        "late_mismatch": 24,
+        "ratio_delta": {
+          "n": 19,
+          "mean": 0.04713142948153224,
+          "median": 0.044295840065602166,
+          "maximum": 0.09934944405200519
+        },
+        "gap_delta": {
+          "n": 107,
+          "mean": 0.11165234785782296,
+          "median": 0.05194751968000766,
+          "maximum": 0.9208351825438785
+        },
+        "radius_abs": {
+          "n": 19,
+          "mean": 0.4201318291117272,
+          "median": 0.43880689327814204,
+          "maximum": 0.7995497573675004
+        },
+        "timing": [
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          },
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          }
+        ],
+        "attempt_mae": 0.41879767584739636,
+        "attempt_late": 0.441025641025641
+      },
+      "bottom": {
+        "total": 119,
+        "early": 19,
+        "common": 19,
+        "visible": 19,
+        "large": 0,
+        "oversized": 0,
+        "size_disagree": 7,
+        "size_changed": 1,
+        "side_changed": 1,
+        "gap_visible": 111,
+        "wrist_changed": 0,
+        "wrist_seen": 107,
+        "wrist_mismatch": 28,
+        "late": 53,
+        "late_seen": 41,
+        "late_mismatch": 24,
+        "ratio_delta": {
+          "n": 19,
+          "mean": 0.05873062848904492,
+          "median": 0.05944271619490227,
+          "maximum": 0.11475423063854906
+        },
+        "gap_delta": {
+          "n": 110,
+          "mean": 0.120315577157319,
+          "median": 0.05975028468726057,
+          "maximum": 0.8917645652106985
+        },
+        "radius_abs": {
+          "n": 19,
+          "mean": 0.5239895991582205,
+          "median": 0.5633214921349075,
+          "maximum": 0.9865967961216168
+        },
+        "timing": [
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          },
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          }
+        ],
+        "attempt_mae": 0.5217523283639666,
+        "attempt_late": 0.441025641025641
+      },
+      "global_corrected": {
+        "total": 119,
+        "early": 19,
+        "common": 19,
+        "visible": 19,
+        "large": 4,
+        "oversized": 8,
+        "size_disagree": 0,
+        "size_changed": 8,
+        "side_changed": 0,
+        "gap_visible": 110,
+        "wrist_changed": 0,
+        "wrist_seen": 107,
+        "wrist_mismatch": 28,
+        "late": 53,
+        "late_seen": 41,
+        "late_mismatch": 24,
+        "ratio_delta": {
+          "n": 19,
+          "mean": 0.4532536588315569,
+          "median": 0.42834872374483224,
+          "maximum": 0.8813970580323476
+        },
+        "gap_delta": {
+          "n": 110,
+          "mean": 0.0,
+          "median": 0.0,
+          "maximum": 0.0
+        },
+        "radius_abs": {
+          "n": 19,
+          "mean": 0.029250393720467272,
+          "median": 0.01922509484379642,
+          "maximum": 0.07456942047024073
+        },
+        "timing": [
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          },
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          }
+        ],
+        "attempt_mae": 0.030028751008120108,
+        "attempt_late": 0.441025641025641
+      },
+      "top_corrected": {
+        "total": 119,
+        "early": 19,
+        "common": 19,
+        "visible": 19,
+        "large": 4,
+        "oversized": 7,
+        "size_disagree": 1,
+        "size_changed": 7,
+        "side_changed": 3,
+        "gap_visible": 107,
+        "wrist_changed": 0,
+        "wrist_seen": 107,
+        "wrist_mismatch": 28,
+        "late": 53,
+        "late_seen": 41,
+        "late_mismatch": 24,
+        "ratio_delta": {
+          "n": 19,
+          "mean": 0.44354005565434124,
+          "median": 0.415954280340574,
+          "maximum": 0.7744489319294691
+        },
+        "gap_delta": {
+          "n": 107,
+          "mean": 0.11165234785782296,
+          "median": 0.05194751968000766,
+          "maximum": 0.9208351825438785
+        },
+        "radius_abs": {
+          "n": 19,
+          "mean": 0.0749663026823465,
+          "median": 0.06505236290805794,
+          "maximum": 0.2201066243506602
+        },
+        "timing": [
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          },
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          }
+        ],
+        "attempt_mae": 0.07708791254116411,
+        "attempt_late": 0.441025641025641
+      },
+      "bottom_corrected": {
+        "total": 119,
+        "early": 19,
+        "common": 19,
+        "visible": 19,
+        "large": 3,
+        "oversized": 3,
+        "size_disagree": 5,
+        "size_changed": 3,
+        "side_changed": 1,
+        "gap_visible": 111,
+        "wrist_changed": 0,
+        "wrist_seen": 107,
+        "wrist_mismatch": 28,
+        "late": 53,
+        "late_seen": 41,
+        "late_mismatch": 24,
+        "ratio_delta": {
+          "n": 19,
+          "mean": 0.4070603534542858,
+          "median": 0.39573208122804626,
+          "maximum": 0.6544955852781752
+        },
+        "gap_delta": {
+          "n": 110,
+          "mean": 0.120315577157319,
+          "median": 0.05975028468726057,
+          "maximum": 0.8917645652106985
+        },
+        "radius_abs": {
+          "n": 19,
+          "mean": 0.09587846493008552,
+          "median": 0.06988668433255785,
+          "maximum": 0.35302801483371304
+        },
+        "timing": [
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          },
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          }
+        ],
+        "attempt_mae": 0.09625868179227978,
+        "attempt_late": 0.441025641025641
+      }
+    },
+    "later": {
+      "desk": {
+        "total": 106,
+        "early": 20,
+        "common": 20,
+        "visible": 20,
+        "large": 3,
+        "oversized": 4,
+        "size_disagree": 0,
+        "size_changed": 4,
+        "side_changed": 8,
+        "gap_visible": 97,
+        "wrist_changed": 27,
+        "wrist_seen": 71,
+        "wrist_mismatch": 0,
+        "late": 39,
+        "late_seen": 14,
+        "late_mismatch": 0,
+        "ratio_delta": {
+          "n": 20,
+          "mean": 0.3709363306808813,
+          "median": 0.3339707921419491,
+          "maximum": 0.7222262840785154
+        },
+        "gap_delta": {
+          "n": 94,
+          "mean": 0.31537850538265466,
+          "median": 0.3167277935211483,
+          "maximum": 0.6624593330188095
+        },
+        "radius_abs": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "maximum": 0.0
+        },
+        "timing": [
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          },
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 1,
+            "read_changed": 1,
+            "max_read_ms": 32.95999999999999
+          }
+        ],
+        "attempt_mae": 0.0,
+        "attempt_late": 0.0
+      },
+      "global": {
+        "total": 106,
+        "early": 20,
+        "common": 20,
+        "visible": 20,
+        "large": 0,
+        "oversized": 0,
+        "size_disagree": 4,
+        "size_changed": 0,
+        "side_changed": 0,
+        "gap_visible": 94,
+        "wrist_changed": 0,
+        "wrist_seen": 94,
+        "wrist_mismatch": 27,
+        "late": 39,
+        "late_seen": 27,
+        "late_mismatch": 17,
+        "ratio_delta": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "maximum": 0.0
+        },
+        "gap_delta": {
+          "n": 94,
+          "mean": 0.0,
+          "median": 0.0,
+          "maximum": 0.0
+        },
+        "radius_abs": {
+          "n": 20,
+          "mean": 0.3709363306808813,
+          "median": 0.3339707921419491,
+          "maximum": 0.7222262840785154
+        },
+        "timing": [
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          },
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          }
+        ],
+        "attempt_mae": 0.3709363306808813,
+        "attempt_late": 0.3770833333333333
+      },
+      "top": {
+        "total": 106,
+        "early": 20,
+        "common": 20,
+        "visible": 20,
+        "large": 0,
+        "oversized": 0,
+        "size_disagree": 4,
+        "size_changed": 0,
+        "side_changed": 1,
+        "gap_visible": 93,
+        "wrist_changed": 0,
+        "wrist_seen": 94,
+        "wrist_mismatch": 27,
+        "late": 39,
+        "late_seen": 27,
+        "late_mismatch": 17,
+        "ratio_delta": {
+          "n": 20,
+          "mean": 0.03311996174997478,
+          "median": 0.031305327779248215,
+          "maximum": 0.06401108777352449
+        },
+        "gap_delta": {
+          "n": 93,
+          "mean": 0.05651559652544103,
+          "median": 0.032055394930023295,
+          "maximum": 0.5855129948356416
+        },
+        "radius_abs": {
+          "n": 20,
+          "mean": 0.34807813773076124,
+          "median": 0.3284235514662513,
+          "maximum": 0.663274623278254
+        },
+        "timing": [
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 1,
+            "read_changed": 1,
+            "max_read_ms": 33.22000000000001
+          },
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          }
+        ],
+        "attempt_mae": 0.34807813773076124,
+        "attempt_late": 0.3770833333333333
+      },
+      "bottom": {
+        "total": 106,
+        "early": 20,
+        "common": 20,
+        "visible": 20,
+        "large": 0,
+        "oversized": 0,
+        "size_disagree": 4,
+        "size_changed": 0,
+        "side_changed": 0,
+        "gap_visible": 94,
+        "wrist_changed": 0,
+        "wrist_seen": 94,
+        "wrist_mismatch": 27,
+        "late": 39,
+        "late_seen": 27,
+        "late_mismatch": 17,
+        "ratio_delta": {
+          "n": 20,
+          "mean": 0.04274788075804409,
+          "median": 0.046028437636056074,
+          "maximum": 0.09550470090801866
+        },
+        "gap_delta": {
+          "n": 94,
+          "mean": 0.0670960597177886,
+          "median": 0.03695287741321762,
+          "maximum": 0.6345218138375301
+        },
+        "radius_abs": {
+          "n": 20,
+          "mean": 0.40717650764085794,
+          "median": 0.34527172325947275,
+          "maximum": 0.8001961194207841
+        },
+        "timing": [
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 1,
+            "read_changed": 1,
+            "max_read_ms": 33.509999999999984
+          },
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 1,
+            "read_changed": 1,
+            "max_read_ms": 100.38000000000002
+          }
+        ],
+        "attempt_mae": 0.40717650764085794,
+        "attempt_late": 0.3770833333333333
+      },
+      "global_corrected": {
+        "total": 106,
+        "early": 20,
+        "common": 20,
+        "visible": 20,
+        "large": 4,
+        "oversized": 6,
+        "size_disagree": 4,
+        "size_changed": 6,
+        "side_changed": 0,
+        "gap_visible": 94,
+        "wrist_changed": 0,
+        "wrist_seen": 94,
+        "wrist_mismatch": 27,
+        "late": 39,
+        "late_seen": 27,
+        "late_mismatch": 17,
+        "ratio_delta": {
+          "n": 20,
+          "mean": 0.38741936170129054,
+          "median": 0.3506515068430731,
+          "maximum": 0.6424278490129671
+        },
+        "gap_delta": {
+          "n": 94,
+          "mean": 0.0,
+          "median": 0.0,
+          "maximum": 0.0
+        },
+        "radius_abs": {
+          "n": 20,
+          "mean": 0.11727201751999147,
+          "median": 0.09731362281313449,
+          "maximum": 0.3192082481711136
+        },
+        "timing": [
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          },
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          }
+        ],
+        "attempt_mae": 0.11727201751999147,
+        "attempt_late": 0.3770833333333333
+      },
+      "top_corrected": {
+        "total": 106,
+        "early": 20,
+        "common": 20,
+        "visible": 20,
+        "large": 4,
+        "oversized": 4,
+        "size_disagree": 2,
+        "size_changed": 4,
+        "side_changed": 1,
+        "gap_visible": 93,
+        "wrist_changed": 0,
+        "wrist_seen": 94,
+        "wrist_mismatch": 27,
+        "late": 39,
+        "late_seen": 27,
+        "late_mismatch": 17,
+        "ratio_delta": {
+          "n": 20,
+          "mean": 0.38847105740408683,
+          "median": 0.33982660902790934,
+          "maximum": 0.7567840223963815
+        },
+        "gap_delta": {
+          "n": 93,
+          "mean": 0.05651559652544103,
+          "median": 0.032055394930023295,
+          "maximum": 0.5855129948356416
+        },
+        "radius_abs": {
+          "n": 20,
+          "mean": 0.08899120508553976,
+          "median": 0.061524697454132804,
+          "maximum": 0.2534134153253489
+        },
+        "timing": [
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 1,
+            "read_changed": 1,
+            "max_read_ms": 33.22000000000001
+          },
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 0,
+            "read_changed": 0,
+            "max_read_ms": 0.0
+          }
+        ],
+        "attempt_mae": 0.08899120508553976,
+        "attempt_late": 0.3770833333333333
+      },
+      "bottom_corrected": {
+        "total": 106,
+        "early": 20,
+        "common": 20,
+        "visible": 20,
+        "large": 4,
+        "oversized": 5,
+        "size_disagree": 5,
+        "size_changed": 5,
+        "side_changed": 0,
+        "gap_visible": 94,
+        "wrist_changed": 0,
+        "wrist_seen": 94,
+        "wrist_mismatch": 27,
+        "late": 39,
+        "late_seen": 27,
+        "late_mismatch": 17,
+        "ratio_delta": {
+          "n": 20,
+          "mean": 0.3769933946460077,
+          "median": 0.3369287348863224,
+          "maximum": 0.6431026670512938
+        },
+        "gap_delta": {
+          "n": 94,
+          "mean": 0.0670960597177886,
+          "median": 0.03695287741321762,
+          "maximum": 0.6345218138375301
+        },
+        "radius_abs": {
+          "n": 20,
+          "mean": 0.1108876396611692,
+          "median": 0.10151589851271592,
+          "maximum": 0.2545366977196535
+        },
+        "timing": [
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 1,
+            "read_changed": 1,
+            "max_read_ms": 33.509999999999984
+          },
+          {
+            "seen": 4,
+            "paired": 4,
+            "low_changed": 1,
+            "read_changed": 1,
+            "max_read_ms": 100.38000000000002
+          }
+        ],
+        "attempt_mae": 0.1108876396611692,
+        "attempt_late": 0.3770833333333333
+      }
+    }
+  },
+  "by_id": {
+    "51": {
+      "desk": {
+        "total": 31,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "large": true,
+        "oversized": 2,
+        "size_disagree": 0,
+        "size_changed": 2,
+        "ratio_delta": [
+          0.24917542392670022,
+          0.4976957718072865,
+          0.6902356822334096,
+          0.6312148052803824,
+          0.26597920344108106
+        ],
+        "side_changed": 2,
+        "gap_delta": [
+          0.6740328000053069,
+          0.6675557700337045,
+          0.6800112278064017,
+          0.6282716845068297,
+          0.5205077435471281,
+          0.359333525498013,
+          0.001524977306901043,
+          0.2933009316364057,
+          0.3264777779268826,
+          0.3281683772251447,
+          0.3610669551735013,
+          0.40156517990788165,
+          0.29735916928135264,
+          0.6069702213929744,
+          0.6340672040530413,
+          0.36429942603311405,
+          0.21058887065691945,
+          0.23521752623725067,
+          0.11756365562428228,
+          0.2075952268775012,
+          0.234660360581602,
+          0.4571594458670274,
+          0.5101061487749512,
+          0.4279914401963413,
+          0.27783585340831757,
+          0.16198347569451865,
+          0.03514155904646049,
+          0.11118593492331852,
+          0.06550253378011917
+        ],
+        "gap_visible": 31,
+        "wrist_changed": 11,
+        "wrist_seen": 22,
+        "wrist_mismatch": 0,
+        "late": 15,
+        "late_seen": 6,
+        "late_mismatch": 0,
+        "lows": [
+          [
+            0.11118,
+            0.16686
+          ],
+          [
+            0.30311,
+            0.36694
+          ]
+        ]
+      },
+      "global": {
+        "total": 31,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.24917542392670022,
+          0.4976957718072865,
+          0.6902356822334096,
+          0.6312148052803824,
+          0.26597920344108106
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 2,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_visible": 29,
+        "wrist_changed": 0,
+        "wrist_seen": 29,
+        "wrist_mismatch": 11,
+        "late": 15,
+        "late_seen": 13,
+        "late_mismatch": 11,
+        "lows": [
+          [
+            0.11118,
+            0.16686
+          ],
+          [
+            0.30311,
+            0.36694
+          ]
+        ]
+      },
+      "top": {
+        "total": 31,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.22254515436166833,
+          0.4434880882349691,
+          0.613272899695453,
+          0.5721673495542489,
+          0.28501993871987796
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 2,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.026630269565031894,
+          0.05420768357231742,
+          0.07696278253795663,
+          0.05904745572613357,
+          0.019040735278796905
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.02504934871142339,
+          0.10063417096547944,
+          0.16275231189420047,
+          0.2891877218078598,
+          0.1579439627122019,
+          0.15515939582778726,
+          0.005132039993681392,
+          0.010715150598345158,
+          0.049592354779249614,
+          0.08290931954139946,
+          0.08712270023440505,
+          0.09933591350978688,
+          0.017801406365802963,
+          0.02645560898946364,
+          0.008449632571919219,
+          0.004645391982396552,
+          0.022181238467367637,
+          0.010443237610316514,
+          0.02022956393647024,
+          0.02672371011317387,
+          0.027007058694157093,
+          0.04494315093253498,
+          0.03316830205374155,
+          0.01226022626863904,
+          0.005471295917997665,
+          0.01588403861376897,
+          0.13685101150766898,
+          0.2836319295641424,
+          0.9075350099745139
+        ],
+        "gap_visible": 29,
+        "wrist_changed": 0,
+        "wrist_seen": 29,
+        "wrist_mismatch": 11,
+        "late": 15,
+        "late_seen": 13,
+        "late_mismatch": 11,
+        "lows": [
+          [
+            0.11118,
+            0.16686
+          ],
+          [
+            0.30311,
+            0.36694
+          ]
+        ]
+      },
+      "bottom": {
+        "total": 31,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.3115903098942455,
+          0.5633214921349075,
+          0.7580134219402138,
+          0.731294129481117,
+          0.268362312833734
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 2,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.0624148859675453,
+          0.06562572032762093,
+          0.06777773970680423,
+          0.10007932420073462,
+          0.00238310939265296
+        ],
+        "side_changed": 1,
+        "gap_delta": [
+          0.05099861505729031,
+          0.11169080107566032,
+          0.28690600335808014,
+          0.3199259603587752,
+          0.14954388437641875,
+          0.23010827205143114,
+          0.025135433313940858,
+          0.04347050068428615,
+          0.04687322489896317,
+          0.07035176785594421,
+          0.09861165928933646,
+          0.09886197171289535,
+          0.028449214027860714,
+          0.021689507970325206,
+          0.009603356838882249,
+          0.007504290221015841,
+          0.014349127914990323,
+          0.002208340061653491,
+          0.025243436136288988,
+          0.023289220362512797,
+          0.03311239471040861,
+          0.032085732587384674,
+          0.06002161555373309,
+          0.027999414038317905,
+          0.004132060920884417,
+          0.00039897513196734957,
+          0.0701916695545815,
+          0.21632965316272545,
+          0.4492155036806551
+        ],
+        "gap_visible": 30,
+        "wrist_changed": 0,
+        "wrist_seen": 29,
+        "wrist_mismatch": 11,
+        "late": 15,
+        "late_seen": 13,
+        "late_mismatch": 11,
+        "lows": [
+          [
+            0.11118,
+            0.16686
+          ],
+          [
+            0.30311,
+            0.36694
+          ]
+        ]
+      },
+      "global_corrected": {
+        "total": 31,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.07061555233504002,
+          0.06934704806245429,
+          0.013259186263719247,
+          0.00685997009563577,
+          0.04023862218094143
+        ],
+        "large": true,
+        "oversized": 2,
+        "size_disagree": 0,
+        "size_changed": 2,
+        "ratio_delta": [
+          0.1785598715916602,
+          0.42834872374483224,
+          0.6769764959696903,
+          0.6380747753760182,
+          0.22574058126013963
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_visible": 29,
+        "wrist_changed": 0,
+        "wrist_seen": 29,
+        "wrist_mismatch": 11,
+        "late": 15,
+        "late_seen": 13,
+        "late_mismatch": 11,
+        "lows": [
+          [
+            0.11118,
+            0.16686
+          ],
+          [
+            0.30311,
+            0.36694
+          ]
+        ]
+      },
+      "top_corrected": {
+        "total": 31,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.11322002794621744,
+          0.0817414914667125,
+          0.03889056395962909,
+          0.14323412664908663,
+          0.06846697721395723
+        ],
+        "large": true,
+        "oversized": 2,
+        "size_disagree": 0,
+        "size_changed": 2,
+        "ratio_delta": [
+          0.13595539598048278,
+          0.415954280340574,
+          0.7291262461930387,
+          0.7744489319294691,
+          0.19751222622712383
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.02504934871142339,
+          0.10063417096547944,
+          0.16275231189420047,
+          0.2891877218078598,
+          0.1579439627122019,
+          0.15515939582778726,
+          0.005132039993681392,
+          0.010715150598345158,
+          0.049592354779249614,
+          0.08290931954139946,
+          0.08712270023440505,
+          0.09933591350978688,
+          0.017801406365802963,
+          0.02645560898946364,
+          0.008449632571919219,
+          0.004645391982396552,
+          0.022181238467367637,
+          0.010443237610316514,
+          0.02022956393647024,
+          0.02672371011317387,
+          0.027007058694157093,
+          0.04494315093253498,
+          0.03316830205374155,
+          0.01226022626863904,
+          0.005471295917997665,
+          0.01588403861376897,
+          0.13685101150766898,
+          0.2836319295641424,
+          0.9075350099745139
+        ],
+        "gap_visible": 29,
+        "wrist_changed": 0,
+        "wrist_seen": 29,
+        "wrist_mismatch": 11,
+        "late": 15,
+        "late_seen": 13,
+        "late_mismatch": 11,
+        "lows": [
+          [
+            0.11118,
+            0.16686
+          ],
+          [
+            0.30311,
+            0.36694
+          ]
+        ]
+      },
+      "bottom_corrected": {
+        "total": 31,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.15975523468748132,
+          0.10196369057924026,
+          0.051985555716672405,
+          0.06988668433255785,
+          0.04028786883254343
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 2,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.0894201892392189,
+          0.39573208122804626,
+          0.6382501265167372,
+          0.5613281209478246,
+          0.22569133460853763
+        ],
+        "side_changed": 1,
+        "gap_delta": [
+          0.05099861505729031,
+          0.11169080107566032,
+          0.28690600335808014,
+          0.3199259603587752,
+          0.14954388437641875,
+          0.23010827205143114,
+          0.025135433313940858,
+          0.04347050068428615,
+          0.04687322489896317,
+          0.07035176785594421,
+          0.09861165928933646,
+          0.09886197171289535,
+          0.028449214027860714,
+          0.021689507970325206,
+          0.009603356838882249,
+          0.007504290221015841,
+          0.014349127914990323,
+          0.002208340061653491,
+          0.025243436136288988,
+          0.023289220362512797,
+          0.03311239471040861,
+          0.032085732587384674,
+          0.06002161555373309,
+          0.027999414038317905,
+          0.004132060920884417,
+          0.00039897513196734957,
+          0.0701916695545815,
+          0.21632965316272545,
+          0.4492155036806551
+        ],
+        "gap_visible": 30,
+        "wrist_changed": 0,
+        "wrist_seen": 29,
+        "wrist_mismatch": 11,
+        "late": 15,
+        "late_seen": 13,
+        "late_mismatch": 11,
+        "lows": [
+          [
+            0.11118,
+            0.16686
+          ],
+          [
+            0.30311,
+            0.36694
+          ]
+        ]
+      }
+    },
+    "52": {
+      "desk": {
+        "total": 27,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "large": true,
+        "oversized": 2,
+        "size_disagree": 0,
+        "size_changed": 2,
+        "ratio_delta": [
+          0.15806794195720264,
+          0.4207495289846852,
+          0.6866036130384754,
+          0.7109750009675889,
+          0.3760395966369705
+        ],
+        "side_changed": 3,
+        "gap_delta": [
+          0.6115510911742827,
+          0.6430768657189638,
+          0.6770071926105832,
+          0.6412384009072927,
+          0.6255245452753204,
+          0.5642765813021375,
+          0.41792951671088385,
+          0.18902095855567014,
+          0.2587746380135827,
+          0.33937655731834226,
+          0.4276869372088239,
+          0.5344121746212682,
+          0.6439696964465966,
+          0.6915449286810711,
+          0.6447800042904763,
+          0.2973553439069021,
+          0.42057592485728423,
+          0.35391022091898616,
+          0.1108572652978197,
+          0.10408237035578605,
+          0.1764625134257013,
+          0.25997805823964104,
+          0.17183880477806035,
+          0.24554441429775764
+        ],
+        "gap_visible": 27,
+        "wrist_changed": 4,
+        "wrist_seen": 24,
+        "wrist_mismatch": 0,
+        "late": 10,
+        "late_seen": 7,
+        "late_mismatch": 0,
+        "lows": [
+          [
+            0.11712,
+            0.16663999999999998
+          ],
+          [
+            0.38911,
+            0.43341
+          ]
+        ]
+      },
+      "global": {
+        "total": 27,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.15806794195720264,
+          0.4207495289846852,
+          0.6866036130384754,
+          0.7109750009675889,
+          0.3760395966369705
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 2,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_visible": 24,
+        "wrist_changed": 0,
+        "wrist_seen": 22,
+        "wrist_mismatch": 4,
+        "late": 10,
+        "late_seen": 5,
+        "late_mismatch": 4,
+        "lows": [
+          [
+            0.11712,
+            0.16663999999999998
+          ],
+          [
+            0.38911,
+            0.43341
+          ]
+        ]
+      },
+      "top": {
+        "total": 27,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.1302915189510243,
+          0.37645368891908304,
+          0.6093188220512877,
+          0.6365334181079736,
+          0.3737618439036543
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 2,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.02777642300617833,
+          0.044295840065602166,
+          0.07728479098718766,
+          0.07444158285961533,
+          0.0022777527333162073
+        ],
+        "side_changed": 1,
+        "gap_delta": [
+          0.009190894125453042,
+          0.011060632945600446,
+          0.059409781826946784,
+          0.18630132324923032,
+          0.27688678084000884,
+          0.22221927004473407,
+          0.17586679988301546,
+          0.03027087106679094,
+          0.03639961849427875,
+          0.0600867946241701,
+          0.0865596493501517,
+          0.05489657527553771,
+          0.009345194504517984,
+          0.017382812600867048,
+          0.05014603247096705,
+          0.002550251213597754,
+          0.05024020342396418,
+          0.015363863723435678,
+          0.04588161539673252,
+          0.031543451512697995,
+          0.07075038247064802,
+          0.25629770180567857,
+          0.6968561441155758
+        ],
+        "gap_visible": 23,
+        "wrist_changed": 0,
+        "wrist_seen": 22,
+        "wrist_mismatch": 4,
+        "late": 10,
+        "late_seen": 5,
+        "late_mismatch": 4,
+        "lows": [
+          [
+            0.11712,
+            0.16663999999999998
+          ],
+          [
+            0.38911,
+            0.43341
+          ]
+        ]
+      },
+      "bottom": {
+        "total": 27,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.20252820950191786,
+          0.47892889111021175,
+          0.7607643965138238,
+          0.7704177171624912,
+          0.38238435945421
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 2,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.044460267544715215,
+          0.058179362125526546,
+          0.07416078347534838,
+          0.05944271619490227,
+          0.006344762817239502
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.010143738734324614,
+          0.0006544244943071931,
+          0.1135797136678729,
+          0.2757236423124496,
+          0.3231756219794324,
+          0.19433639618468757,
+          0.13276322759969883,
+          0.04637283144885229,
+          0.05843180375426815,
+          0.06487233339100396,
+          0.10024179801431998,
+          0.06646178636794176,
+          0.022481406157393913,
+          0.009594620271916376,
+          0.03839247947256963,
+          0.06077207919429095,
+          0.0487181972106594,
+          0.000696101503911084,
+          0.04242146916431122,
+          0.028873577737184908,
+          0.052518122422137825,
+          0.13556544974158555,
+          0.33734962298594406,
+          0.8917645652106985
+        ],
+        "gap_visible": 24,
+        "wrist_changed": 0,
+        "wrist_seen": 22,
+        "wrist_mismatch": 4,
+        "late": 10,
+        "late_seen": 5,
+        "late_mismatch": 4,
+        "lows": [
+          [
+            0.11712,
+            0.16663999999999998
+          ],
+          [
+            0.38911,
+            0.43341
+          ]
+        ]
+      },
+      "global_corrected": {
+        "total": 27,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.0034247113440728505,
+          0.03526461105257317,
+          0.01922509484379642,
+          0.013863310976147902,
+          0.02651718764750477
+        ],
+        "large": true,
+        "oversized": 2,
+        "size_disagree": 0,
+        "size_changed": 2,
+        "ratio_delta": [
+          0.1546432306131298,
+          0.38548491793211204,
+          0.667378518194679,
+          0.697111689991441,
+          0.34952240898946574
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_visible": 24,
+        "wrist_changed": 0,
+        "wrist_seen": 22,
+        "wrist_mismatch": 4,
+        "late": 10,
+        "late_seen": 5,
+        "late_mismatch": 4,
+        "lows": [
+          [
+            0.11712,
+            0.16663999999999998
+          ],
+          [
+            0.38911,
+            0.43341
+          ]
+        ]
+      },
+      "top_corrected": {
+        "total": 27,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.05834240142558378,
+          0.04877118243135459,
+          0.037967233450963755,
+          0.0350931602865856,
+          0.07350354994659658
+        ],
+        "large": true,
+        "oversized": 2,
+        "size_disagree": 0,
+        "size_changed": 2,
+        "ratio_delta": [
+          0.09972554053161886,
+          0.3719783465533306,
+          0.6486363795875116,
+          0.7460681612541745,
+          0.3025360466903739
+        ],
+        "side_changed": 1,
+        "gap_delta": [
+          0.009190894125453042,
+          0.011060632945600446,
+          0.059409781826946784,
+          0.18630132324923032,
+          0.27688678084000884,
+          0.22221927004473407,
+          0.17586679988301546,
+          0.03027087106679094,
+          0.03639961849427875,
+          0.0600867946241701,
+          0.0865596493501517,
+          0.05489657527553771,
+          0.009345194504517984,
+          0.017382812600867048,
+          0.05014603247096705,
+          0.002550251213597754,
+          0.05024020342396418,
+          0.015363863723435678,
+          0.04588161539673252,
+          0.031543451512697995,
+          0.07075038247064802,
+          0.25629770180567857,
+          0.6968561441155758
+        ],
+        "gap_visible": 23,
+        "wrist_changed": 0,
+        "wrist_seen": 22,
+        "wrist_mismatch": 4,
+        "late": 10,
+        "late_seen": 5,
+        "late_mismatch": 4,
+        "lows": [
+          [
+            0.11712,
+            0.16663999999999998
+          ],
+          [
+            0.38911,
+            0.43341
+          ]
+        ]
+      },
+      "bottom_corrected": {
+        "total": 27,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.059182211479809954,
+          0.09450987399165212,
+          0.12182176239022491,
+          0.056479415689413726,
+          0.00034411653162025324
+        ],
+        "large": true,
+        "oversized": 1,
+        "size_disagree": 1,
+        "size_changed": 1,
+        "ratio_delta": [
+          0.09888573047739269,
+          0.3262396549930331,
+          0.5647818506482505,
+          0.6544955852781752,
+          0.37638371316859076
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.010143738734324614,
+          0.0006544244943071931,
+          0.1135797136678729,
+          0.2757236423124496,
+          0.3231756219794324,
+          0.19433639618468757,
+          0.13276322759969883,
+          0.04637283144885229,
+          0.05843180375426815,
+          0.06487233339100396,
+          0.10024179801431998,
+          0.06646178636794176,
+          0.022481406157393913,
+          0.009594620271916376,
+          0.03839247947256963,
+          0.06077207919429095,
+          0.0487181972106594,
+          0.000696101503911084,
+          0.04242146916431122,
+          0.028873577737184908,
+          0.052518122422137825,
+          0.13556544974158555,
+          0.33734962298594406,
+          0.8917645652106985
+        ],
+        "gap_visible": 24,
+        "wrist_changed": 0,
+        "wrist_seen": 22,
+        "wrist_mismatch": 4,
+        "late": 10,
+        "late_seen": 5,
+        "late_mismatch": 4,
+        "lows": [
+          [
+            0.11712,
+            0.16663999999999998
+          ],
+          [
+            0.38911,
+            0.43341
+          ]
+        ]
+      }
+    },
+    "53": {
+      "desk": {
+        "total": 32,
+        "early": 4,
+        "common": 4,
+        "visible": 4,
+        "radius_abs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "large": true,
+        "oversized": 2,
+        "size_disagree": 0,
+        "size_changed": 2,
+        "ratio_delta": [
+          0.09794941325658268,
+          0.29447390039614907,
+          0.6110539245280059,
+          0.7302798049792321
+        ],
+        "side_changed": 2,
+        "gap_delta": [
+          0.7688988789041478,
+          0.7815988760264734,
+          0.7944959192848771,
+          0.7624731347458855,
+          0.7356470409847429,
+          0.6382131365682584,
+          0.4803992429737498,
+          0.21889867834560173,
+          0.2803549805306602,
+          0.41474698833266466,
+          0.6420820914297165,
+          0.727067651945001,
+          0.7809959841019811,
+          0.7096476359110602,
+          0.4616156432421854,
+          0.2954255498783829,
+          0.39485002894831744,
+          0.29758710468136096,
+          0.21416999314995389,
+          0.09113500992468704,
+          0.338210291929389,
+          0.3620706199550643,
+          0.30546640449375495,
+          0.3382745353961204,
+          0.2803824074847948,
+          0.30085671750785725,
+          0.31939657289878454,
+          0.14087722957612292,
+          0.10111221307151652
+        ],
+        "gap_visible": 31,
+        "wrist_changed": 10,
+        "wrist_seen": 22,
+        "wrist_mismatch": 0,
+        "late": 15,
+        "late_seen": 9,
+        "late_mismatch": 0,
+        "lows": [
+          [
+            0.13307,
+            0.20013999999999998
+          ],
+          [
+            0.42133,
+            0.46663
+          ]
+        ]
+      },
+      "global": {
+        "total": 32,
+        "early": 4,
+        "common": 4,
+        "visible": 4,
+        "radius_abs": [
+          0.09794941325658268,
+          0.29447390039614907,
+          0.6110539245280059,
+          0.7302798049792321
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 2,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_visible": 30,
+        "wrist_changed": 0,
+        "wrist_seen": 30,
+        "wrist_mismatch": 10,
+        "late": 15,
+        "late_seen": 13,
+        "late_mismatch": 6,
+        "lows": [
+          [
+            0.13307,
+            0.20013999999999998
+          ],
+          [
+            0.42133,
+            0.46663
+          ]
+        ]
+      },
+      "top": {
+        "total": 32,
+        "early": 4,
+        "common": 4,
+        "visible": 4,
+        "radius_abs": [
+          0.06856737819431535,
+          0.24428280619082898,
+          0.570654744966391,
+          0.6902901259489082
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 2,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.02938203506226733,
+          0.050191094205320086,
+          0.04039917956161487,
+          0.03998967903032391
+        ],
+        "side_changed": 1,
+        "gap_delta": [
+          0.009350125762981776,
+          0.04559845527424322,
+          0.12432559573096746,
+          0.2327944149039265,
+          0.31169769982769147,
+          0.20512337730650287,
+          0.11081248421568013,
+          0.05194751968000766,
+          0.006502247183353127,
+          0.0715901441046416,
+          0.09310681984111824,
+          0.08033571689324237,
+          0.009350125762981776,
+          0.039188998479777304,
+          0.022320020323661538,
+          0.046724836232233447,
+          0.04856932043710871,
+          0.041498378260165225,
+          0.003223443746855459,
+          0.06378065334088934,
+          0.025615180032098506,
+          0.011362576298928229,
+          0.04717023009889498,
+          0.03425884066476781,
+          0.026670788659581612,
+          0.03462119499696714,
+          0.07955942306349584,
+          0.24763773168906672,
+          0.8111163327055908
+        ],
+        "gap_visible": 29,
+        "wrist_changed": 0,
+        "wrist_seen": 30,
+        "wrist_mismatch": 10,
+        "late": 15,
+        "late_seen": 13,
+        "late_mismatch": 6,
+        "lows": [
+          [
+            0.13307,
+            0.20013999999999998
+          ],
+          [
+            0.42133,
+            0.46663
+          ]
+        ]
+      },
+      "bottom": {
+        "total": 32,
+        "early": 4,
+        "common": 4,
+        "visible": 4,
+        "radius_abs": [
+          0.14659012748330913,
+          0.3606968850406337,
+          0.6465134529980778,
+          0.7631762675705513
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 2,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.048640714226726445,
+          0.06622298464448462,
+          0.035459528470071944,
+          0.032896462591319287
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.015111622553687809,
+          0.0684186000668241,
+          0.1977026625450069,
+          0.3331571286123811,
+          0.3903285899149296,
+          0.1715043185095242,
+          0.08920710715830094,
+          0.04578497968309181,
+          0.0323791275664842,
+          0.07224942768128173,
+          0.10067474105007168,
+          0.06890708641917342,
+          0.01446083165670764,
+          0.03579633022708606,
+          0.03939030644211039,
+          0.07785207990795984,
+          0.0417424641644939,
+          0.054670209870560704,
+          0.0028220859969545486,
+          0.05947895382078805,
+          0.04872910863221036,
+          0.01402109957648734,
+          0.04418583955730959,
+          0.04879453371996856,
+          0.020147152505230692,
+          0.035739712362679255,
+          0.0629137709280932,
+          0.11369999530039308,
+          0.33327665521501637,
+          0.7699350144860997
+        ],
+        "gap_visible": 30,
+        "wrist_changed": 0,
+        "wrist_seen": 30,
+        "wrist_mismatch": 10,
+        "late": 15,
+        "late_seen": 13,
+        "late_mismatch": 6,
+        "lows": [
+          [
+            0.13307,
+            0.20013999999999998
+          ],
+          [
+            0.42133,
+            0.46663
+          ]
+        ]
+      },
+      "global_corrected": {
+        "total": 32,
+        "early": 4,
+        "common": 4,
+        "visible": 4,
+        "radius_abs": [
+          0.02305074522140882,
+          0.06857427564418361,
+          0.013075716558262895,
+          0.07456942047024073
+        ],
+        "large": true,
+        "oversized": 2,
+        "size_disagree": 0,
+        "size_changed": 2,
+        "ratio_delta": [
+          0.1210001584779915,
+          0.3630481760403327,
+          0.6241296410862688,
+          0.6557103845089913
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_visible": 30,
+        "wrist_changed": 0,
+        "wrist_seen": 30,
+        "wrist_mismatch": 10,
+        "late": 15,
+        "late_seen": 13,
+        "late_mismatch": 6,
+        "lows": [
+          [
+            0.13307,
+            0.20013999999999998
+          ],
+          [
+            0.42133,
+            0.46663
+          ]
+        ]
+      },
+      "top_corrected": {
+        "total": 32,
+        "early": 4,
+        "common": 4,
+        "visible": 4,
+        "radius_abs": [
+          0.05718283597172302,
+          0.09965749121137346,
+          0.09264704790103884,
+          0.2201066243506602
+        ],
+        "large": true,
+        "oversized": 1,
+        "size_disagree": 1,
+        "size_changed": 1,
+        "ratio_delta": [
+          0.1551322492283057,
+          0.39413139160752253,
+          0.7037009724290447,
+          0.5101731806285719
+        ],
+        "side_changed": 1,
+        "gap_delta": [
+          0.009350125762981776,
+          0.04559845527424322,
+          0.12432559573096746,
+          0.2327944149039265,
+          0.31169769982769147,
+          0.20512337730650287,
+          0.11081248421568013,
+          0.05194751968000766,
+          0.006502247183353127,
+          0.0715901441046416,
+          0.09310681984111824,
+          0.08033571689324237,
+          0.009350125762981776,
+          0.039188998479777304,
+          0.022320020323661538,
+          0.046724836232233447,
+          0.04856932043710871,
+          0.041498378260165225,
+          0.003223443746855459,
+          0.06378065334088934,
+          0.025615180032098506,
+          0.011362576298928229,
+          0.04717023009889498,
+          0.03425884066476781,
+          0.026670788659581612,
+          0.03462119499696714,
+          0.07955942306349584,
+          0.24763773168906672,
+          0.8111163327055908
+        ],
+        "gap_visible": 29,
+        "wrist_changed": 0,
+        "wrist_seen": 30,
+        "wrist_mismatch": 10,
+        "late": 15,
+        "late_seen": 13,
+        "late_mismatch": 6,
+        "lows": [
+          [
+            0.13307,
+            0.20013999999999998
+          ],
+          [
+            0.42133,
+            0.46663
+          ]
+        ]
+      },
+      "bottom_corrected": {
+        "total": 32,
+        "early": 4,
+        "common": 4,
+        "visible": 4,
+        "radius_abs": [
+          0.12681829141782197,
+          0.08337856823152423,
+          0.01067963911232539,
+          0.19305470993421148
+        ],
+        "large": true,
+        "oversized": 1,
+        "size_disagree": 1,
+        "size_changed": 1,
+        "ratio_delta": [
+          0.22476770467440466,
+          0.3778524686276733,
+          0.6217335636403313,
+          0.5372250950450206
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.015111622553687809,
+          0.0684186000668241,
+          0.1977026625450069,
+          0.3331571286123811,
+          0.3903285899149296,
+          0.1715043185095242,
+          0.08920710715830094,
+          0.04578497968309181,
+          0.0323791275664842,
+          0.07224942768128173,
+          0.10067474105007168,
+          0.06890708641917342,
+          0.01446083165670764,
+          0.03579633022708606,
+          0.03939030644211039,
+          0.07785207990795984,
+          0.0417424641644939,
+          0.054670209870560704,
+          0.0028220859969545486,
+          0.05947895382078805,
+          0.04872910863221036,
+          0.01402109957648734,
+          0.04418583955730959,
+          0.04879453371996856,
+          0.020147152505230692,
+          0.035739712362679255,
+          0.0629137709280932,
+          0.11369999530039308,
+          0.33327665521501637,
+          0.7699350144860997
+        ],
+        "gap_visible": 30,
+        "wrist_changed": 0,
+        "wrist_seen": 30,
+        "wrist_mismatch": 10,
+        "late": 15,
+        "late_seen": 13,
+        "late_mismatch": 6,
+        "lows": [
+          [
+            0.13307,
+            0.20013999999999998
+          ],
+          [
+            0.42133,
+            0.46663
+          ]
+        ]
+      }
+    },
+    "54": {
+      "desk": {
+        "total": 29,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "large": true,
+        "oversized": 2,
+        "size_disagree": 0,
+        "size_changed": 2,
+        "ratio_delta": [
+          0.03212985719617256,
+          0.26412878663971173,
+          0.49350699610251436,
+          0.8988992014195056,
+          0.730761989922679
+        ],
+        "side_changed": 2,
+        "gap_delta": [
+          0.9057024394738029,
+          0.9476497683569765,
+          0.9166322176884414,
+          0.8907257318957118,
+          0.8125640906724527,
+          0.6154471859695567,
+          0.2511016263556307,
+          0.1700697266347393,
+          0.49914747695586836,
+          0.6548563492184671,
+          0.7444109152684106,
+          0.8070014701522581,
+          0.8000543097401467,
+          0.7404815684901704,
+          0.6789768634231521,
+          0.4912629378660336,
+          0.12101046491640033,
+          0.44386713788960686,
+          0.46177953671931693,
+          0.26783396188606545,
+          0.034741829036064376,
+          0.1837168463831207,
+          0.26536880408555774,
+          0.35446665514956965,
+          0.35052474706234465,
+          0.24832284462194054,
+          0.09598910223331103
+        ],
+        "gap_visible": 29,
+        "wrist_changed": 3,
+        "wrist_seen": 25,
+        "wrist_mismatch": 0,
+        "late": 13,
+        "late_seen": 9,
+        "late_mismatch": 0,
+        "lows": [
+          [
+            0.14869,
+            0.19967
+          ],
+          [
+            0.4527,
+            0.50045
+          ]
+        ]
+      },
+      "global": {
+        "total": 29,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.03212985719617256,
+          0.26412878663971173,
+          0.49350699610251436,
+          0.8988992014195056,
+          0.730761989922679
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 2,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_visible": 27,
+        "wrist_changed": 0,
+        "wrist_seen": 26,
+        "wrist_mismatch": 3,
+        "late": 13,
+        "late_seen": 10,
+        "late_mismatch": 3,
+        "lows": [
+          [
+            0.14869,
+            0.19967
+          ],
+          [
+            0.4527,
+            0.50045
+          ]
+        ]
+      },
+      "top": {
+        "total": 29,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.0010041811506033005,
+          0.21290987438806064,
+          0.43880689327814204,
+          0.7995497573675004,
+          0.6935862691388266
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 2,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.03112567604556926,
+          0.051218912251651094,
+          0.05470010282437232,
+          0.09934944405200519,
+          0.03717572078385245
+        ],
+        "side_changed": 1,
+        "gap_delta": [
+          0.0056927538188169535,
+          0.07522244077950191,
+          0.23193275962833937,
+          0.3704477730112288,
+          0.39258136668397015,
+          0.20912532915410242,
+          0.10125043767566266,
+          0.06412311925686964,
+          0.006709733841395504,
+          0.11892021268464692,
+          0.13525414124928226,
+          0.06412374173890356,
+          0.03106309844635824,
+          0.0770383764923519,
+          0.07539315647724809,
+          0.12243474624699191,
+          0.0006287068540502538,
+          0.06007200618146369,
+          0.014528730666867329,
+          0.0809139496342508,
+          0.02404897089047764,
+          0.012920237091752051,
+          0.06924614639432947,
+          0.14619239554569197,
+          0.3155261831767079,
+          0.9208351825438785
+        ],
+        "gap_visible": 26,
+        "wrist_changed": 0,
+        "wrist_seen": 26,
+        "wrist_mismatch": 3,
+        "late": 13,
+        "late_seen": 10,
+        "late_mismatch": 3,
+        "lows": [
+          [
+            0.14869,
+            0.19967
+          ],
+          [
+            0.4527,
+            0.50045
+          ]
+        ]
+      },
+      "bottom": {
+        "total": 29,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.0782683117573858,
+          0.3179053600568861,
+          0.5829337223896279,
+          0.9865967961216168,
+          0.8455162205612281
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 1,
+        "size_changed": 1,
+        "ratio_delta": [
+          0.04613845456121324,
+          0.053776573417174345,
+          0.08942672628711357,
+          0.08769759470211114,
+          0.11475423063854906
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.025332684464501654,
+          0.15616377962323646,
+          0.35353431367320454,
+          0.4471655712562175,
+          0.437260014653738,
+          0.1792461915358654,
+          0.2396530930514671,
+          0.0016844363832282383,
+          0.0161422040982524,
+          0.11373867223601763,
+          0.12533115514986015,
+          0.043784763769355806,
+          0.04504155499542328,
+          0.07524127086102173,
+          0.08130237842328825,
+          0.10781513320320268,
+          0.017661060260512507,
+          0.07852486358885935,
+          0.0014030745039894654,
+          0.06867968774365063,
+          0.039286086111710805,
+          0.0078009448464946285,
+          0.055585155682458476,
+          0.12083247749221426,
+          0.19642296077414917,
+          0.37095696331480577,
+          0.8118348435484855
+        ],
+        "gap_visible": 27,
+        "wrist_changed": 0,
+        "wrist_seen": 26,
+        "wrist_mismatch": 3,
+        "late": 13,
+        "late_seen": 10,
+        "late_mismatch": 3,
+        "lows": [
+          [
+            0.14869,
+            0.19967
+          ],
+          [
+            0.4527,
+            0.50045
+          ]
+        ]
+      },
+      "global_corrected": {
+        "total": 29,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.03029782723655783,
+          0.01441692723251009,
+          0.007552815898502763,
+          0.017502143387158053,
+          0.00810231423816754
+        ],
+        "large": true,
+        "oversized": 2,
+        "size_disagree": 0,
+        "size_changed": 2,
+        "ratio_delta": [
+          0.06242768443273039,
+          0.2785457138722218,
+          0.5010598120010171,
+          0.8813970580323476,
+          0.7226596756845115
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_visible": 27,
+        "wrist_changed": 0,
+        "wrist_seen": 26,
+        "wrist_mismatch": 3,
+        "late": 13,
+        "late_seen": 10,
+        "late_mismatch": 3,
+        "lows": [
+          [
+            0.14869,
+            0.19967
+          ],
+          [
+            0.4527,
+            0.50045
+          ]
+        ]
+      },
+      "top_corrected": {
+        "total": 29,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.01970154379698541,
+          0.06505236290805794,
+          0.020824892889383495,
+          0.1316361731861284,
+          0.018320063972545375
+        ],
+        "large": true,
+        "oversized": 2,
+        "size_disagree": 0,
+        "size_changed": 2,
+        "ratio_delta": [
+          0.012428313399187152,
+          0.1990764237316538,
+          0.5143318889918979,
+          0.7672630282333772,
+          0.7490820538952244
+        ],
+        "side_changed": 1,
+        "gap_delta": [
+          0.0056927538188169535,
+          0.07522244077950191,
+          0.23193275962833937,
+          0.3704477730112288,
+          0.39258136668397015,
+          0.20912532915410242,
+          0.10125043767566266,
+          0.06412311925686964,
+          0.006709733841395504,
+          0.11892021268464692,
+          0.13525414124928226,
+          0.06412374173890356,
+          0.03106309844635824,
+          0.0770383764923519,
+          0.07539315647724809,
+          0.12243474624699191,
+          0.0006287068540502538,
+          0.06007200618146369,
+          0.014528730666867329,
+          0.0809139496342508,
+          0.02404897089047764,
+          0.012920237091752051,
+          0.06924614639432947,
+          0.14619239554569197,
+          0.3155261831767079,
+          0.9208351825438785
+        ],
+        "gap_visible": 26,
+        "wrist_changed": 0,
+        "wrist_seen": 26,
+        "wrist_mismatch": 3,
+        "late": 13,
+        "late_seen": 10,
+        "late_mismatch": 3,
+        "lows": [
+          [
+            0.14869,
+            0.19967
+          ],
+          [
+            0.4527,
+            0.50045
+          ]
+        ]
+      },
+      "bottom_corrected": {
+        "total": 29,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.06246759311105421,
+          0.037758694741512056,
+          0.036511650148501884,
+          0.35302801483371304,
+          0.1617772579097445
+        ],
+        "large": true,
+        "oversized": 1,
+        "size_disagree": 1,
+        "size_changed": 1,
+        "ratio_delta": [
+          0.09459745030722677,
+          0.3018874813812238,
+          0.5300186462510162,
+          0.5458711865857926,
+          0.5689847320129345
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.025332684464501654,
+          0.15616377962323646,
+          0.35353431367320454,
+          0.4471655712562175,
+          0.437260014653738,
+          0.1792461915358654,
+          0.2396530930514671,
+          0.0016844363832282383,
+          0.0161422040982524,
+          0.11373867223601763,
+          0.12533115514986015,
+          0.043784763769355806,
+          0.04504155499542328,
+          0.07524127086102173,
+          0.08130237842328825,
+          0.10781513320320268,
+          0.017661060260512507,
+          0.07852486358885935,
+          0.0014030745039894654,
+          0.06867968774365063,
+          0.039286086111710805,
+          0.0078009448464946285,
+          0.055585155682458476,
+          0.12083247749221426,
+          0.19642296077414917,
+          0.37095696331480577,
+          0.8118348435484855
+        ],
+        "gap_visible": 27,
+        "wrist_changed": 0,
+        "wrist_seen": 26,
+        "wrist_mismatch": 3,
+        "late": 13,
+        "late_seen": 10,
+        "late_mismatch": 3,
+        "lows": [
+          [
+            0.14869,
+            0.19967
+          ],
+          [
+            0.4527,
+            0.50045
+          ]
+        ]
+      }
+    },
+    "55": {
+      "desk": {
+        "total": 20,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "large": true,
+        "oversized": 1,
+        "size_disagree": 0,
+        "size_changed": 1,
+        "ratio_delta": [
+          0.2263211416266281,
+          0.47305549001552916,
+          0.6574337912196705,
+          0.3278811137602554,
+          0.31899242022980956
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.49628169201081995,
+          0.48269462821946085,
+          0.5069586782232509,
+          0.4353668294615858,
+          0.3469969646404425,
+          0.04043867203491436,
+          0.3147154457251755,
+          0.2589376080094108,
+          0.17178411809269978,
+          0.036678576598031754,
+          0.23789295480165684,
+          0.48357792167483193,
+          0.6558811325942631,
+          0.6624593330188095,
+          0.5101913932918722,
+          0.24563771341070795,
+          0.2464802946068565,
+          0.022905955026389035,
+          0.09553924289008986,
+          0.00985243377279521
+        ],
+        "gap_visible": 20,
+        "wrist_changed": 1,
+        "wrist_seen": 19,
+        "wrist_mismatch": 0,
+        "late": 4,
+        "late_seen": 3,
+        "late_mismatch": 0,
+        "lows": [
+          [
+            0.07903,
+            0.13347
+          ],
+          [
+            0.20695,
+            0.26675
+          ]
+        ]
+      },
+      "global": {
+        "total": 20,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.2263211416266281,
+          0.47305549001552916,
+          0.6574337912196705,
+          0.3278811137602554,
+          0.31899242022980956
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 1,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_visible": 20,
+        "wrist_changed": 0,
+        "wrist_seen": 20,
+        "wrist_mismatch": 1,
+        "late": 4,
+        "late_seen": 4,
+        "late_mismatch": 1,
+        "lows": [
+          [
+            0.07903,
+            0.13347
+          ],
+          [
+            0.23896,
+            0.29971
+          ]
+        ]
+      },
+      "top": {
+        "total": 20,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.19495901113048975,
+          0.4178834666713397,
+          0.6093931702392106,
+          0.32802333812357287,
+          0.3288237648089297
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 1,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.03136213049613834,
+          0.05517202334418947,
+          0.048040620980459914,
+          0.0001422243633174558,
+          0.00983134457912016
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.025140455117584892,
+          0.07160975838387884,
+          0.11445286674910893,
+          0.08657774514012662,
+          0.14662799784704594,
+          0.011500716484729612,
+          0.03760957818644073,
+          0.05751650312523715,
+          0.1163870957770432,
+          0.0978652700486311,
+          0.0030066472598544447,
+          0.00787516761874274,
+          0.010707385407140002,
+          0.013000809939259561,
+          0.023847738923564954,
+          0.019006352038014818,
+          0.0026797535096425573,
+          0.011650596623166587,
+          0.04289156099618929,
+          0.046468011196136416
+        ],
+        "gap_visible": 20,
+        "wrist_changed": 0,
+        "wrist_seen": 20,
+        "wrist_mismatch": 1,
+        "late": 4,
+        "late_seen": 4,
+        "late_mismatch": 1,
+        "lows": [
+          [
+            0.07903,
+            0.13347
+          ],
+          [
+            0.23896,
+            0.29971
+          ]
+        ]
+      },
+      "bottom": {
+        "total": 20,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.2837673829053414,
+          0.5241821792841399,
+          0.7126106697735909,
+          0.33589678911275456,
+          0.30454946079224
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 1,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.05744624127871334,
+          0.05112668926861075,
+          0.055176878553920394,
+          0.008015675352499141,
+          0.014442959437569569
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.032254593412710975,
+          0.07390964326679494,
+          0.14820561551111222,
+          0.06662365964052874,
+          0.16032394153181517,
+          0.005453828140887573,
+          0.05507707466515699,
+          0.04818904864784512,
+          0.11164649036389074,
+          0.11314012346762548,
+          0.014238613151524415,
+          0.008777032589682765,
+          0.014472477850292709,
+          0.010107864853391657,
+          0.01592347263878291,
+          0.01706824679960417,
+          0.01399441189148476,
+          0.026271662541737406,
+          0.023803808538160887,
+          0.0505755022314085
+        ],
+        "gap_visible": 20,
+        "wrist_changed": 0,
+        "wrist_seen": 20,
+        "wrist_mismatch": 1,
+        "late": 4,
+        "late_seen": 4,
+        "late_mismatch": 1,
+        "lows": [
+          [
+            0.07903,
+            0.13347
+          ],
+          [
+            0.23896,
+            0.29971
+          ]
+        ]
+      },
+      "global_corrected": {
+        "total": 20,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.06756857390705573,
+          0.13213668931703215,
+          0.0950276055673589,
+          0.10226193810699047,
+          0.03848256689784013
+        ],
+        "large": true,
+        "oversized": 2,
+        "size_disagree": 1,
+        "size_changed": 2,
+        "ratio_delta": [
+          0.15875256771957236,
+          0.6051921793325613,
+          0.5624061856523116,
+          0.22561917565326495,
+          0.3574749871276497
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_visible": 20,
+        "wrist_changed": 0,
+        "wrist_seen": 20,
+        "wrist_mismatch": 1,
+        "late": 4,
+        "late_seen": 4,
+        "late_mismatch": 1,
+        "lows": [
+          [
+            0.07903,
+            0.13347
+          ],
+          [
+            0.23896,
+            0.29971
+          ]
+        ]
+      },
+      "top_corrected": {
+        "total": 20,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.058294227676073396,
+          0.06475516723219221,
+          0.04043086178893218,
+          0.10068654573189617,
+          0.022164917863977784
+        ],
+        "large": true,
+        "oversized": 1,
+        "size_disagree": 0,
+        "size_changed": 1,
+        "ratio_delta": [
+          0.1680269139505547,
+          0.5378106572477214,
+          0.6170029294307383,
+          0.22719456802835925,
+          0.34115733809378734
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.025140455117584892,
+          0.07160975838387884,
+          0.11445286674910893,
+          0.08657774514012662,
+          0.14662799784704594,
+          0.011500716484729612,
+          0.03760957818644073,
+          0.05751650312523715,
+          0.1163870957770432,
+          0.0978652700486311,
+          0.0030066472598544447,
+          0.00787516761874274,
+          0.010707385407140002,
+          0.013000809939259561,
+          0.023847738923564954,
+          0.019006352038014818,
+          0.0026797535096425573,
+          0.011650596623166587,
+          0.04289156099618929,
+          0.046468011196136416
+        ],
+        "gap_visible": 20,
+        "wrist_changed": 0,
+        "wrist_seen": 20,
+        "wrist_mismatch": 1,
+        "late": 4,
+        "late_seen": 4,
+        "late_mismatch": 1,
+        "lows": [
+          [
+            0.07903,
+            0.13347
+          ],
+          [
+            0.23896,
+            0.29971
+          ]
+        ]
+      },
+      "bottom_corrected": {
+        "total": 20,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.06230369963381399,
+          0.10704159358347076,
+          0.09875506348809426,
+          0.10427673353733757,
+          0.004945662470470458
+        ],
+        "large": true,
+        "oversized": 2,
+        "size_disagree": 1,
+        "size_changed": 2,
+        "ratio_delta": [
+          0.1640174419928141,
+          0.5800970835989999,
+          0.5586787277315762,
+          0.22360438022291784,
+          0.32393808270028
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.032254593412710975,
+          0.07390964326679494,
+          0.14820561551111222,
+          0.06662365964052874,
+          0.16032394153181517,
+          0.005453828140887573,
+          0.05507707466515699,
+          0.04818904864784512,
+          0.11164649036389074,
+          0.11314012346762548,
+          0.014238613151524415,
+          0.008777032589682765,
+          0.014472477850292709,
+          0.010107864853391657,
+          0.01592347263878291,
+          0.01706824679960417,
+          0.01399441189148476,
+          0.026271662541737406,
+          0.023803808538160887,
+          0.0505755022314085
+        ],
+        "gap_visible": 20,
+        "wrist_changed": 0,
+        "wrist_seen": 20,
+        "wrist_mismatch": 1,
+        "late": 4,
+        "late_seen": 4,
+        "late_mismatch": 1,
+        "lows": [
+          [
+            0.07903,
+            0.13347
+          ],
+          [
+            0.23896,
+            0.29971
+          ]
+        ]
+      }
+    },
+    "56": {
+      "desk": {
+        "total": 33,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 0,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.17014080880871085,
+          0.31173455402376793,
+          0.34123134627968577,
+          0.17218301995477514,
+          0.10991514255470014
+        ],
+        "side_changed": 2,
+        "gap_delta": [
+          0.4566300884957677,
+          0.4680198272484093,
+          0.47651250515474786,
+          0.4352590524358524,
+          0.3834948819772981,
+          0.20556633370155897,
+          0.17907243627590663,
+          0.3247894727995124,
+          0.2995055731600078,
+          0.353374162622734,
+          0.3171061999572209,
+          0.18329317970760495,
+          0.41700197180117593,
+          0.30598740500480415,
+          0.22231762870046912,
+          0.12048350302806154,
+          0.05701691192951097,
+          0.09691778199205947,
+          0.19183344615306486,
+          0.41901649751515757,
+          0.46516992118922273,
+          0.3952672364943127,
+          0.2886046097937446,
+          0.12757253759455656,
+          0.027132162770669876,
+          0.011066314955593515,
+          0.01286006809006146,
+          0.09721927537039957,
+          0.1600869657742131,
+          0.3529931572823162
+        ],
+        "gap_visible": 32,
+        "wrist_changed": 15,
+        "wrist_seen": 15,
+        "wrist_mismatch": 0,
+        "late": 16,
+        "late_seen": 3,
+        "late_mismatch": 0,
+        "lows": [
+          [
+            0.08456,
+            0.13259
+          ],
+          [
+            0.26030000000000003,
+            0.29947
+          ]
+        ]
+      },
+      "global": {
+        "total": 33,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.17014080880871085,
+          0.31173455402376793,
+          0.34123134627968577,
+          0.17218301995477514,
+          0.10991514255470014
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 0,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_visible": 30,
+        "wrist_changed": 0,
+        "wrist_seen": 30,
+        "wrist_mismatch": 15,
+        "late": 16,
+        "late_seen": 13,
+        "late_mismatch": 10,
+        "lows": [
+          [
+            0.08456,
+            0.13259
+          ],
+          [
+            0.26030000000000003,
+            0.29947
+          ]
+        ]
+      },
+      "top": {
+        "total": 33,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.13183433289089963,
+          0.26566418949866066,
+          0.31454741601360825,
+          0.19820449892398861,
+          0.12425394173763948
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 0,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.03830647591781122,
+          0.046070364525107266,
+          0.026683930266077516,
+          0.026021478969213474,
+          0.014338799182939344
+        ],
+        "side_changed": 1,
+        "gap_delta": [
+          0.004424515143909957,
+          0.030105602311857105,
+          0.06610947941986112,
+          0.09053363147817262,
+          0.05915556035810354,
+          0.0746601332475687,
+          0.053816498710631766,
+          0.028325699350220113,
+          0.025105045845817298,
+          0.07063819979170827,
+          0.12856077282547806,
+          0.01903913655255618,
+          0.0005022562539021003,
+          0.009860015170031433,
+          3.75397715544068e-05,
+          0.009690438960595404,
+          0.0009294329646951649,
+          0.0282661535056854,
+          0.044324114406858905,
+          0.04016367213871108,
+          0.0025656492145204046,
+          0.004405098020692777,
+          0.022069502249424278,
+          0.02298857941506982,
+          0.023189223021654493,
+          0.020894119057302984,
+          0.08460170033511494,
+          0.21219161699969974,
+          0.5855129948356416
+        ],
+        "gap_visible": 29,
+        "wrist_changed": 0,
+        "wrist_seen": 30,
+        "wrist_mismatch": 15,
+        "late": 16,
+        "late_seen": 13,
+        "late_mismatch": 10,
+        "lows": [
+          [
+            0.05248,
+            0.09937
+          ],
+          [
+            0.26030000000000003,
+            0.29947
+          ]
+        ]
+      },
+      "bottom": {
+        "total": 33,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.20987209111426086,
+          0.35464665740619095,
+          0.4316086716175612,
+          0.16472995460576756,
+          0.09498196553271476
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 0,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.03973128230555001,
+          0.04291210338242302,
+          0.09037732533787546,
+          0.0074530653490075816,
+          0.014933177021985378
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.011821144615035806,
+          0.03569255589907794,
+          0.08732786443490337,
+          0.10809900837849273,
+          0.03043892959376482,
+          0.20895154637207858,
+          0.031513990982593665,
+          0.05387086665564178,
+          0.02324488544154546,
+          0.061602765120995606,
+          0.12137125933534332,
+          0.06354188849301967,
+          0.014601676659833585,
+          0.012437314658482412,
+          0.005397960254566181,
+          0.0038109340502261446,
+          0.0027352254239565443,
+          0.027936062410981677,
+          0.04502313084270204,
+          0.04590337376191189,
+          0.020945898052550538,
+          0.0008414086727740466,
+          0.02261059274976207,
+          0.00130871410488409,
+          0.03514499302433394,
+          0.006509914177509235,
+          0.07177474873739387,
+          0.15460172401039612,
+          0.2850304240894326,
+          0.6345218138375301
+        ],
+        "gap_visible": 30,
+        "wrist_changed": 0,
+        "wrist_seen": 30,
+        "wrist_mismatch": 15,
+        "late": 16,
+        "late_seen": 13,
+        "late_mismatch": 10,
+        "lows": [
+          [
+            0.08456,
+            0.13259
+          ],
+          [
+            0.35651,
+            0.39985000000000004
+          ]
+        ]
+      },
+      "global_corrected": {
+        "total": 33,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.17368721774978568,
+          0.3192082481711136,
+          0.10897664333850421,
+          0.0012018213292515068,
+          0.19873794758269514
+        ],
+        "large": true,
+        "oversized": 1,
+        "size_disagree": 1,
+        "size_changed": 1,
+        "ratio_delta": [
+          0.34382802655849654,
+          0.6309428021948815,
+          0.45020798961819,
+          0.17338484128402665,
+          0.3086530901373953
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_visible": 30,
+        "wrist_changed": 0,
+        "wrist_seen": 30,
+        "wrist_mismatch": 15,
+        "late": 16,
+        "late_seen": 13,
+        "late_mismatch": 10,
+        "lows": [
+          [
+            0.08456,
+            0.13259
+          ],
+          [
+            0.26030000000000003,
+            0.29947
+          ]
+        ]
+      },
+      "top_corrected": {
+        "total": 33,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.12556444541435918,
+          0.2534134153253489,
+          0.09505310417851054,
+          0.008670243161255975,
+          0.2285807374073312
+        ],
+        "large": true,
+        "oversized": 1,
+        "size_disagree": 1,
+        "size_changed": 1,
+        "ratio_delta": [
+          0.29570525422307004,
+          0.5651479693491168,
+          0.4362844504581963,
+          0.16351277679351917,
+          0.33849587996203134
+        ],
+        "side_changed": 1,
+        "gap_delta": [
+          0.004424515143909957,
+          0.030105602311857105,
+          0.06610947941986112,
+          0.09053363147817262,
+          0.05915556035810354,
+          0.0746601332475687,
+          0.053816498710631766,
+          0.028325699350220113,
+          0.025105045845817298,
+          0.07063819979170827,
+          0.12856077282547806,
+          0.01903913655255618,
+          0.0005022562539021003,
+          0.009860015170031433,
+          3.75397715544068e-05,
+          0.009690438960595404,
+          0.0009294329646951649,
+          0.0282661535056854,
+          0.044324114406858905,
+          0.04016367213871108,
+          0.0025656492145204046,
+          0.004405098020692777,
+          0.022069502249424278,
+          0.02298857941506982,
+          0.023189223021654493,
+          0.020894119057302984,
+          0.08460170033511494,
+          0.21219161699969974,
+          0.5855129948356416
+        ],
+        "gap_visible": 29,
+        "wrist_changed": 0,
+        "wrist_seen": 30,
+        "wrist_mismatch": 15,
+        "late": 16,
+        "late_seen": 13,
+        "late_mismatch": 10,
+        "lows": [
+          [
+            0.05248,
+            0.09937
+          ],
+          [
+            0.26030000000000003,
+            0.29947
+          ]
+        ]
+      },
+      "bottom_corrected": {
+        "total": 33,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.1514647991655993,
+          0.2545366977196535,
+          0.16190489009102427,
+          0.0012707791673121083,
+          0.2147343112031761
+        ],
+        "large": true,
+        "oversized": 1,
+        "size_disagree": 1,
+        "size_changed": 1,
+        "ratio_delta": [
+          0.32160560797431015,
+          0.5662712517434214,
+          0.50313623637071,
+          0.17345379912208725,
+          0.32464945375787624
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.011821144615035806,
+          0.03569255589907794,
+          0.08732786443490337,
+          0.10809900837849273,
+          0.03043892959376482,
+          0.20895154637207858,
+          0.031513990982593665,
+          0.05387086665564178,
+          0.02324488544154546,
+          0.061602765120995606,
+          0.12137125933534332,
+          0.06354188849301967,
+          0.014601676659833585,
+          0.012437314658482412,
+          0.005397960254566181,
+          0.0038109340502261446,
+          0.0027352254239565443,
+          0.027936062410981677,
+          0.04502313084270204,
+          0.04590337376191189,
+          0.020945898052550538,
+          0.0008414086727740466,
+          0.02261059274976207,
+          0.00130871410488409,
+          0.03514499302433394,
+          0.006509914177509235,
+          0.07177474873739387,
+          0.15460172401039612,
+          0.2850304240894326,
+          0.6345218138375301
+        ],
+        "gap_visible": 30,
+        "wrist_changed": 0,
+        "wrist_seen": 30,
+        "wrist_mismatch": 15,
+        "late": 16,
+        "late_seen": 13,
+        "late_mismatch": 10,
+        "lows": [
+          [
+            0.08456,
+            0.13259
+          ],
+          [
+            0.35651,
+            0.39985000000000004
+          ]
+        ]
+      }
+    },
+    "57": {
+      "desk": {
+        "total": 27,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "large": true,
+        "oversized": 2,
+        "size_disagree": 0,
+        "size_changed": 2,
+        "ratio_delta": [
+          0.4185971328221778,
+          0.7222262840785154,
+          0.6434028014580002,
+          0.44242198134773214,
+          0.34006047052364274
+        ],
+        "side_changed": 6,
+        "gap_delta": [
+          0.596012551234006,
+          0.5983720037734912,
+          0.5835069514028888,
+          0.5500149080313035,
+          0.45381077052446095,
+          0.1526737337244639,
+          0.2663012355169876,
+          0.3714567634831254,
+          0.3279191248620026,
+          0.23711664632160323,
+          0.19197959593953273,
+          0.3054921162479274,
+          0.5560024360268376,
+          0.5075948907991481,
+          0.3327062400768033,
+          0.270688950055755,
+          0.20291156076516637,
+          0.19914645390267216
+        ],
+        "gap_visible": 19,
+        "wrist_changed": 6,
+        "wrist_seen": 16,
+        "wrist_mismatch": 0,
+        "late": 10,
+        "late_seen": 2,
+        "late_mismatch": 0,
+        "lows": [
+          [
+            0.05292,
+            0.09972
+          ],
+          [
+            0.26091000000000003,
+            0.29946
+          ]
+        ]
+      },
+      "global": {
+        "total": 27,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.4185971328221778,
+          0.7222262840785154,
+          0.6434028014580002,
+          0.44242198134773214,
+          0.34006047052364274
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 2,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_visible": 18,
+        "wrist_changed": 0,
+        "wrist_seen": 18,
+        "wrist_mismatch": 6,
+        "late": 10,
+        "late_seen": 1,
+        "late_mismatch": 3,
+        "lows": [
+          [
+            0.05292,
+            0.09972
+          ],
+          [
+            0.26091000000000003,
+            0.29946
+          ]
+        ]
+      },
+      "top": {
+        "total": 27,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.3600504663602818,
+          0.6582151963049909,
+          0.6208862690810003,
+          0.4762928379067284,
+          0.34868706831283713
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 2,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.05854666646189599,
+          0.06401108777352449,
+          0.02251653237699991,
+          0.03387085655899624,
+          0.00862659778919439
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.020857312947137885,
+          0.09398597415255239,
+          0.17373792821329026,
+          0.2061915196038333,
+          0.016297783529668486,
+          0.048441842381035105,
+          0.09920134162565208,
+          0.0012061536547225415,
+          0.059238388509895046,
+          0.11073846354039185,
+          0.11452448137494065,
+          0.009516206989541365,
+          0.002684747106323604,
+          0.014307566046372289,
+          0.04152596453258739,
+          0.027300258331286464,
+          0.002395679528415462,
+          0.017320709881967655
+        ],
+        "gap_visible": 18,
+        "wrist_changed": 0,
+        "wrist_seen": 18,
+        "wrist_mismatch": 6,
+        "late": 10,
+        "late_seen": 1,
+        "late_mismatch": 3,
+        "lows": [
+          [
+            0.05292,
+            0.09972
+          ],
+          [
+            0.26091000000000003,
+            0.29946
+          ]
+        ]
+      },
+      "bottom": {
+        "total": 27,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.4938428357535882,
+          0.772224834028599,
+          0.7389075023660189,
+          0.4261273441710455,
+          0.3281072715282177
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 2,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.07524570293141042,
+          0.04999854995008357,
+          0.09550470090801866,
+          0.016294637176686666,
+          0.011953198995425018
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.039646065981125744,
+          0.13707750822213072,
+          0.23643489517744953,
+          0.22636485517359706,
+          0.008333076416245255,
+          0.19544165916786493,
+          0.05687980172377749,
+          0.02470376637043037,
+          0.053379014286899285,
+          0.10793732196685735,
+          0.11198810523780844,
+          0.033992300665867115,
+          0.012483626373376744,
+          0.0086438880155002,
+          0.038213198927357306,
+          0.02416784019722895,
+          0.004813103078178171,
+          0.011645258927805324
+        ],
+        "gap_visible": 18,
+        "wrist_changed": 0,
+        "wrist_seen": 18,
+        "wrist_mismatch": 6,
+        "late": 10,
+        "late_seen": 1,
+        "late_mismatch": 3,
+        "lows": [
+          [
+            0.08503,
+            0.13323
+          ],
+          [
+            0.26091000000000003,
+            0.29946
+          ]
+        ]
+      },
+      "global_corrected": {
+        "total": 27,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.0038823204379665466,
+          0.07979843506554829,
+          0.20134746461382735,
+          0.28177559862991175,
+          0.008945105415609556
+        ],
+        "large": true,
+        "oversized": 1,
+        "size_disagree": 1,
+        "size_changed": 1,
+        "ratio_delta": [
+          0.42247945326014436,
+          0.6424278490129671,
+          0.44205533684417286,
+          0.1606463827178204,
+          0.3311153651080332
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_visible": 18,
+        "wrist_changed": 0,
+        "wrist_seen": 18,
+        "wrist_mismatch": 6,
+        "late": 10,
+        "late_seen": 1,
+        "late_mismatch": 3,
+        "lows": [
+          [
+            0.05292,
+            0.09972
+          ],
+          [
+            0.26091000000000003,
+            0.29946
+          ]
+        ]
+      },
+      "top_corrected": {
+        "total": 27,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.021128187521282316,
+          0.03455773831786613,
+          0.16926988309350888,
+          0.22969258789391178,
+          0.016633630205425298
+        ],
+        "large": true,
+        "oversized": 1,
+        "size_disagree": 1,
+        "size_changed": 1,
+        "ratio_delta": [
+          0.4397253203434601,
+          0.7567840223963815,
+          0.47413291836449134,
+          0.21272939345382036,
+          0.32342684031821745
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.020857312947137885,
+          0.09398597415255239,
+          0.17373792821329026,
+          0.2061915196038333,
+          0.016297783529668486,
+          0.048441842381035105,
+          0.09920134162565208,
+          0.0012061536547225415,
+          0.059238388509895046,
+          0.11073846354039185,
+          0.11452448137494065,
+          0.009516206989541365,
+          0.002684747106323604,
+          0.014307566046372289,
+          0.04152596453258739,
+          0.027300258331286464,
+          0.002395679528415462,
+          0.017320709881967655
+        ],
+        "gap_visible": 18,
+        "wrist_changed": 0,
+        "wrist_seen": 18,
+        "wrist_mismatch": 6,
+        "late": 10,
+        "late_seen": 1,
+        "late_mismatch": 3,
+        "lows": [
+          [
+            0.05292,
+            0.09972
+          ],
+          [
+            0.26091000000000003,
+            0.29946
+          ]
+        ]
+      },
+      "bottom_corrected": {
+        "total": 27,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.014374769262195164,
+          0.0791236170272216,
+          0.21190235468909502,
+          0.23865679453454214,
+          0.009147545491125841
+        ],
+        "large": true,
+        "oversized": 1,
+        "size_disagree": 1,
+        "size_changed": 1,
+        "ratio_delta": [
+          0.432971902084373,
+          0.6431026670512938,
+          0.4315004467689052,
+          0.20376518681319,
+          0.3492080160147686
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.039646065981125744,
+          0.13707750822213072,
+          0.23643489517744953,
+          0.22636485517359706,
+          0.008333076416245255,
+          0.19544165916786493,
+          0.05687980172377749,
+          0.02470376637043037,
+          0.053379014286899285,
+          0.10793732196685735,
+          0.11198810523780844,
+          0.033992300665867115,
+          0.012483626373376744,
+          0.0086438880155002,
+          0.038213198927357306,
+          0.02416784019722895,
+          0.004813103078178171,
+          0.011645258927805324
+        ],
+        "gap_visible": 18,
+        "wrist_changed": 0,
+        "wrist_seen": 18,
+        "wrist_mismatch": 6,
+        "late": 10,
+        "late_seen": 1,
+        "late_mismatch": 3,
+        "lows": [
+          [
+            0.08503,
+            0.13323
+          ],
+          [
+            0.26091000000000003,
+            0.29946
+          ]
+        ]
+      }
+    },
+    "58": {
+      "desk": {
+        "total": 26,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "large": true,
+        "oversized": 1,
+        "size_disagree": 0,
+        "size_changed": 1,
+        "ratio_delta": [
+          0.1006769644944202,
+          0.23780837364404972,
+          0.4042792079744769,
+          0.7190052253230185,
+          0.28135934347805913
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.5032885210926406,
+          0.5065071082956241,
+          0.5336259017642551,
+          0.5297789169630835,
+          0.5000618363871681,
+          0.46549552331391286,
+          0.2942736982571197,
+          0.016710980677341336,
+          0.284429726009817,
+          0.40201655208443476,
+          0.480028808450097,
+          0.5321246358179588,
+          0.5087262393450716,
+          0.4064000573142139,
+          0.07807453571524126,
+          0.3308015172731835,
+          0.31634938708507576,
+          0.2118924447787962,
+          0.02612707973930628,
+          0.23885610359018017,
+          0.37045221741865664,
+          0.30348515523700215,
+          0.35351229669594264,
+          0.3244214838679442,
+          0.269399080670026,
+          0.04259006835719048
+        ],
+        "gap_visible": 26,
+        "wrist_changed": 5,
+        "wrist_seen": 21,
+        "wrist_mismatch": 0,
+        "late": 9,
+        "late_seen": 6,
+        "late_mismatch": 0,
+        "lows": [
+          [
+            0.11671,
+            0.19909000000000002
+          ],
+          [
+            0.35669,
+            0.39944
+          ]
+        ]
+      },
+      "global": {
+        "total": 26,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.1006769644944202,
+          0.23780837364404972,
+          0.4042792079744769,
+          0.7190052253230185,
+          0.28135934347805913
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 1,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_visible": 26,
+        "wrist_changed": 0,
+        "wrist_seen": 26,
+        "wrist_mismatch": 5,
+        "late": 9,
+        "late_seen": 9,
+        "late_mismatch": 3,
+        "lows": [
+          [
+            0.11671,
+            0.19909000000000002
+          ],
+          [
+            0.35669,
+            0.39944
+          ]
+        ]
+      },
+      "top": {
+        "total": 26,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.07355560476929401,
+          0.20655984858169163,
+          0.3493079799479818,
+          0.663274623278254,
+          0.2911457300338257
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 1,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.027121359725126193,
+          0.03124852506235809,
+          0.05497122802649512,
+          0.05573060204476443,
+          0.00978638655576658
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.003045783880343933,
+          0.011899282881637774,
+          0.045214314129040645,
+          0.11638473154606288,
+          0.139603362551056,
+          0.08255734950222049,
+          0.1547466756011069,
+          0.015046120876354596,
+          0.04396948191758865,
+          0.007317090268754711,
+          0.016166727329372854,
+          0.004060830621531508,
+          0.029836066354489876,
+          0.12105124319705274,
+          0.008695803090329912,
+          0.06351605099583768,
+          0.012067277301073709,
+          0.097857714806457,
+          0.032055394930023295,
+          0.0016091419486177205,
+          0.05743993099785705,
+          0.04164588094378474,
+          0.04083873534235816,
+          0.07526278722074664,
+          0.23057845541488514,
+          0.034923529539239495
+        ],
+        "gap_visible": 26,
+        "wrist_changed": 0,
+        "wrist_seen": 26,
+        "wrist_mismatch": 5,
+        "late": 9,
+        "late_seen": 9,
+        "late_mismatch": 3,
+        "lows": [
+          [
+            0.11671,
+            0.19909000000000002
+          ],
+          [
+            0.35669,
+            0.39944
+          ]
+        ]
+      },
+      "bottom": {
+        "total": 26,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.1386513174610311,
+          0.289460181596192,
+          0.45342397986416605,
+          0.8001961194207841,
+          0.285742944482954
+        ],
+        "large": false,
+        "oversized": 0,
+        "size_disagree": 1,
+        "size_changed": 0,
+        "ratio_delta": [
+          0.03797435296661089,
+          0.051651807952142303,
+          0.04914477188968913,
+          0.08119089409776559,
+          0.004383601004894877
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.006589758107979904,
+          0.02232909733579902,
+          0.06469136827510624,
+          0.14913785042500471,
+          0.17508558617485548,
+          0.06206911055564035,
+          0.21247625214971588,
+          0.03529942509843664,
+          0.04525679547648309,
+          0.0033109704734757273,
+          0.01488778130861057,
+          0.009524189365478719,
+          0.0179219793669243,
+          0.11567542177511081,
+          0.024860599449363807,
+          0.08355308654002513,
+          0.003932742922421628,
+          0.0802640003970505,
+          0.062006032191254556,
+          0.009822202454362383,
+          0.04924746750905484,
+          0.06989597699371697,
+          0.021335934925111655,
+          0.06027717008165989,
+          0.12000594458723074,
+          0.21675785704659756
+        ],
+        "gap_visible": 26,
+        "wrist_changed": 0,
+        "wrist_seen": 26,
+        "wrist_mismatch": 5,
+        "late": 9,
+        "late_seen": 9,
+        "late_mismatch": 3,
+        "lows": [
+          [
+            0.11671,
+            0.19909000000000002
+          ],
+          [
+            0.35669,
+            0.39944
+          ]
+        ]
+      },
+      "global_corrected": {
+        "total": 26,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.05123712648604051,
+          0.09752499018048155,
+          0.21247491391329643,
+          0.09710225544578743,
+          0.07406288824373264
+        ],
+        "large": true,
+        "oversized": 2,
+        "size_disagree": 1,
+        "size_changed": 2,
+        "ratio_delta": [
+          0.15191409098046071,
+          0.33533336382453127,
+          0.6167541218877733,
+          0.621902969877231,
+          0.2072964552343265
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_visible": 26,
+        "wrist_changed": 0,
+        "wrist_seen": 26,
+        "wrist_mismatch": 5,
+        "late": 9,
+        "late_seen": 9,
+        "late_mismatch": 3,
+        "lows": [
+          [
+            0.11671,
+            0.19909000000000002
+          ],
+          [
+            0.35669,
+            0.39944
+          ]
+        ]
+      },
+      "top_corrected": {
+        "total": 26,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.024550127314301173,
+          0.03594941647952998,
+          0.14226813871255084,
+          0.01727392232020275,
+          0.09088680407233851
+        ],
+        "large": true,
+        "oversized": 1,
+        "size_disagree": 0,
+        "size_changed": 1,
+        "ratio_delta": [
+          0.12522709180872138,
+          0.2737577901235797,
+          0.5465473466870278,
+          0.7362791476432212,
+          0.19047253940572062
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.003045783880343933,
+          0.011899282881637774,
+          0.045214314129040645,
+          0.11638473154606288,
+          0.139603362551056,
+          0.08255734950222049,
+          0.1547466756011069,
+          0.015046120876354596,
+          0.04396948191758865,
+          0.007317090268754711,
+          0.016166727329372854,
+          0.004060830621531508,
+          0.029836066354489876,
+          0.12105124319705274,
+          0.008695803090329912,
+          0.06351605099583768,
+          0.012067277301073709,
+          0.097857714806457,
+          0.032055394930023295,
+          0.0016091419486177205,
+          0.05743993099785705,
+          0.04164588094378474,
+          0.04083873534235816,
+          0.07526278722074664,
+          0.23057845541488514,
+          0.034923529539239495
+        ],
+        "gap_visible": 26,
+        "wrist_changed": 0,
+        "wrist_seen": 26,
+        "wrist_mismatch": 5,
+        "late": 9,
+        "late_seen": 9,
+        "late_mismatch": 3,
+        "lows": [
+          [
+            0.11671,
+            0.19909000000000002
+          ],
+          [
+            0.35669,
+            0.39944
+          ]
+        ]
+      },
+      "bottom_corrected": {
+        "total": 26,
+        "early": 5,
+        "common": 5,
+        "visible": 5,
+        "radius_abs": [
+          0.022439715045193598,
+          0.05146095720881272,
+          0.1761253158549223,
+          0.19486363252740402,
+          0.05842386152291934
+        ],
+        "large": true,
+        "oversized": 1,
+        "size_disagree": 2,
+        "size_changed": 1,
+        "ratio_delta": [
+          0.1231166795396138,
+          0.28926933085286244,
+          0.5804045238293992,
+          0.5241415927956145,
+          0.2229354819551398
+        ],
+        "side_changed": 0,
+        "gap_delta": [
+          0.006589758107979904,
+          0.02232909733579902,
+          0.06469136827510624,
+          0.14913785042500471,
+          0.17508558617485548,
+          0.06206911055564035,
+          0.21247625214971588,
+          0.03529942509843664,
+          0.04525679547648309,
+          0.0033109704734757273,
+          0.01488778130861057,
+          0.009524189365478719,
+          0.0179219793669243,
+          0.11567542177511081,
+          0.024860599449363807,
+          0.08355308654002513,
+          0.003932742922421628,
+          0.0802640003970505,
+          0.062006032191254556,
+          0.009822202454362383,
+          0.04924746750905484,
+          0.06989597699371697,
+          0.021335934925111655,
+          0.06027717008165989,
+          0.12000594458723074,
+          0.21675785704659756
+        ],
+        "gap_visible": 26,
+        "wrist_changed": 0,
+        "wrist_seen": 26,
+        "wrist_mismatch": 5,
+        "late": 9,
+        "late_seen": 9,
+        "late_mismatch": 3,
+        "lows": [
+          [
+            0.11671,
+            0.19909000000000002
+          ],
+          [
+            0.35669,
+            0.39944
+          ]
+        ]
+      }
+    }
+  },
+  "files": {
+    "row_exposure_score.py": "a934988166063c2f991ec59ee9076deb70e8da610757b4eed093048b524fc7ec",
+    "views.json.gz": "73114172a5d52faaba16c976e374551442249af175a23454969e9c00dd28c240",
+    "sensor_residual.py": "8679ec2fe41392eac288ced7e153c36439215fc51c7657fd41f016e20d4bb13c"
+  }
+}

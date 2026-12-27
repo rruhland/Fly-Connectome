@@ -1,0 +1,3 @@
+# CL1706 · Value of deliberate alternation
+
+The easiest relaxed schedules use nearly equal times. To bound any potential reduction in required restitution, take the smallest equal-flight certificate on each setup and use that exact schedule to bracket a feasible relaxation threshold by bisection. Reexpress the primal using launch speeds and ballistic height closure. Use 17 bisections from the necessary lower bound to one. Count an upper bound only with a verified feasible margin and retain the commands for inspection. Subtract the global lower bound from [the supplement](MARGIN.md). This gives an upper bound on possible advantage for all alternatives within the same relaxation. It does not bound the gains from alternation under other constraints.

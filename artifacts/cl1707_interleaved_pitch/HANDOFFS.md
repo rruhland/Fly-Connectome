@@ -1,0 +1,7 @@
+# CL1707 · Where did the prediction loss enter?
+
+This diagnostic follows inspection of the primary results. It creates no new controller or native trial. The combined observer had higher error than table only when predicting the same movements. That difference could accumulate as each actor receives different feedback. Hold the combined actor's history fixed and read the actual observer moments at each handoff. No predicted error here enters an update.
+
+For each block evaluate prediction of all CL1609 full table movements in that block just before and just after adding its six bounce episodes. These probes contain no outcomes and use the same aligned 30 Hz reference and encoder intervals as the original scoring. On the other handoff evaluate the following six bounce episodes just before and just after the preceding block's table updates. Only three such comparisons exist. Report mean absolute error in counts, first averaging each movement and then the group. Keep each tested state fixed over the entire target group.
+
+Check the number of update intervals and total squared pitch command increments in degrees for both tasks. Report paired changes by block regardless of sign. This is an attribution diagnostic involving distinct simulated plants, angular ranges, reference timing within each 30 Hz interval and selected histories. It cannot establish a general cause of interference or a new benefit to returns.
