@@ -1,6 +1,18 @@
 # M1B research handoff
 
-## Current checkpoint · December 27 · CL1919
+## Current checkpoint · December 27 · CL1924
+
+**Active on table-tennis in extra research mode.** [Short objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 210 regression tests passed. No hardware, settings, permissions, safety, standard player, live launcher or sealed changes. [CL1790](../../artifacts/cl1790_fresh_effort/README.md) median five remains the latest complete native table panel. Bounce development with prior practice. No evidence yet for zero-shot bounce acquisition or between-task retention.
+
+**Table.** [CL1920](../../artifacts/cl1920_reach_tolerance/README.md) checks three practiced recoveries over 48 new variations. All distinct but tightly clustered. 20 legal returns unchanged, 23 retiming, 31 full feedback, 31 conditional spatial correction. No earlier wins lost. Camera foot failures rose from two to five. Public assisted forecasts. The gate did not improve on full feedback in this set. Test recognition from recent public movement and continuation into normal play.
+
+**Before the next contact.** [CL1921](../../artifacts/cl1921_contact_response/README.md) forecasting the planned movement improved later blade speed error from 64.5 to 25.6 mm/s in one condition. Under an unexpected blade change 96.9 vs rigid 49.7. No contribution to CL1916 choices. [CL1922](../../artifacts/cl1922_joint_echo/README.md) individual retrospectively fitted motors powered four or even five lifts, but carrying the previous fit gave no fourth. Lagged direct readout tied 78 in mechanical reissue. Late observed trigger failed to transfer. Need ordinary recognition with enough movement authority.
+
+**Across drops.** [CL1923](../../artifacts/cl1923_contrast_filter/README.md) prior supervised optical discrimination, chosen evidence only. On CL1916 steady 84 vs 82 earlier memory and 83 latest. After unannounced material switches 79 vs 76 earlier and 81 latest. Even knowing the true previous law scores 79. Better recognition after a change cannot rescue the first changed drop by itself. [CL1924](../../artifacts/cl1924_joint_surplus/README.md) coupling reward on the weakest response scored 80 powers in 48 CL1916 reissues vs 81 independent and 78 earlier mixed. Independent kept all openings with seven triples, six earlier rehearsal pairs displaced. High motion cost.
+
+**In progress.** Challenge CL1923 with different blade vibrations and the independent CL1924 movement on fresh responsive histories. Test an early learned preparation on softer rebounds and measure the consequences on subsequent lifts. Separate the source of any gains from practice with updates frozen, retained beliefs, current evidence and incorrect association. Check camera visibility and actuator constraints before new experiments.
+
+## Earlier checkpoint · December 27 · CL1919
 
 **Active on table-tennis with extra research mode.** [Short objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 177 regression tests passed. No hardware, settings, safety, permission, standard player, live launcher or sealed changes. No evidence of table-only acquisition or between-task retention. [CL1790](../../artifacts/cl1790_fresh_effort/README.md) median five remains the latest complete native table panel. See [CL1916](../../artifacts/cl1916_recognize_motion/README.md) and [history chart](../../artifacts/cl1916_recognize_motion/history.png) for cross-drop movement selection. 82 vs 75/78 steady with six triples and higher movement costs, 76 vs 75/78 after changes. Prior bounce practice. No fourth power in that experiment.
 
