@@ -1,0 +1,950 @@
+{
+  "stats": {
+    "base": {
+      "legal": 156,
+      "contacts": 166,
+      "stable": 146,
+      "heights": [
+        156,
+        152,
+        162
+      ],
+      "control": {
+        "net": 0,
+        "gains": 0,
+        "losses": 0,
+        "omit": 0,
+        "by_game": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed": [],
+        "early": 0,
+        "combined": 0
+      },
+      "changes": 0,
+      "motion": {
+        "issued": {
+          "ticks": 2102,
+          "turns": [
+            0,
+            0,
+            1,
+            53,
+            23
+          ],
+          "rapid": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "variation": [
+            33.99057997702774,
+            13.99037289233956,
+            10.828689949285936,
+            57.71273463361483,
+            31.24974091990834
+          ],
+          "per_sec": 4.218043340785244,
+          "rapid_rate": 0.0,
+          "rms": 0.26302817512602655,
+          "jerk": 411.1877468631127,
+          "absolute": 108.15396269158708
+        },
+        "measured": {
+          "ticks": 2102,
+          "turns": [
+            16,
+            21,
+            15,
+            82,
+            22
+          ],
+          "rapid": [
+            4,
+            3,
+            3,
+            21,
+            1
+          ],
+          "variation": [
+            236.38599910026016,
+            149.65237179962017,
+            85.32902048025942,
+            390.7111625725616,
+            189.45626127043067
+          ],
+          "per_sec": 30.01526589599806,
+          "rapid_rate": 0.9134157944814463,
+          "rms": 1.370932626554313,
+          "jerk": 523.3301289754742,
+          "absolute": 717.4503482713542
+        }
+      }
+    },
+    "fresh": {
+      "legal": 156,
+      "contacts": 168,
+      "stable": 147,
+      "heights": [
+        156,
+        155,
+        162
+      ],
+      "control": {
+        "net": 0,
+        "gains": 1,
+        "losses": 1,
+        "omit": -1,
+        "by_game": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "changed": [
+          {
+            "i": 19,
+            "j": 7,
+            "direction": -1,
+            "counts": [
+              8,
+              7
+            ]
+          },
+          {
+            "i": 23,
+            "j": 9,
+            "direction": 1,
+            "counts": [
+              2,
+              9
+            ]
+          }
+        ],
+        "early": 0,
+        "combined": 3
+      },
+      "changes": 29,
+      "motion": {
+        "issued": {
+          "ticks": 2102,
+          "turns": [
+            0,
+            10,
+            13,
+            61,
+            24
+          ],
+          "rapid": [
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          "variation": [
+            37.51291901078612,
+            15.941582934704677,
+            12.090137251767384,
+            62.50148887726711,
+            33.88008668411742
+          ],
+          "per_sec": 4.622061315660591,
+          "rapid_rate": 0.08563273073263558,
+          "rms": 0.2657189787611404,
+          "jerk": 426.0059020168103,
+          "absolute": 113.19785323012529
+        },
+        "measured": {
+          "ticks": 2102,
+          "turns": [
+            18,
+            19,
+            18,
+            88,
+            20
+          ],
+          "rapid": [
+            7,
+            3,
+            4,
+            21,
+            0
+          ],
+          "variation": [
+            244.10712642466584,
+            149.17570661834827,
+            88.40324082357513,
+            414.4596097578213,
+            202.651085150381
+          ],
+          "per_sec": 31.364322610127253,
+          "rapid_rate": 0.9990485252140818,
+          "rms": 1.3775567805954767,
+          "jerk": 536.5067167458645,
+          "absolute": 739.0684654882825
+        }
+      },
+      "mae": [
+        0.003523926549683488,
+        0.012987139760181484,
+        0.002810345628103857,
+        0.014951205584291177,
+        0.034831509555514645,
+        0.07526545172218166
+      ],
+      "below": 2
+    },
+    "stalled": {
+      "legal": 145,
+      "contacts": 155,
+      "stable": 133,
+      "heights": [
+        145,
+        141,
+        152
+      ],
+      "control": {
+        "net": -11,
+        "gains": 1,
+        "losses": 12,
+        "omit": -12,
+        "by_game": [
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          -1,
+          0,
+          -1,
+          -2,
+          0,
+          0,
+          -2,
+          0,
+          -1,
+          0,
+          1
+        ],
+        "changed": [
+          {
+            "i": 3,
+            "j": 4,
+            "direction": -1,
+            "counts": [
+              9,
+              4
+            ]
+          },
+          {
+            "i": 6,
+            "j": 13,
+            "direction": -1,
+            "counts": [
+              9,
+              0
+            ]
+          },
+          {
+            "i": 6,
+            "j": 16,
+            "direction": -1,
+            "counts": [
+              9,
+              0
+            ]
+          },
+          {
+            "i": 10,
+            "j": 4,
+            "direction": -1,
+            "counts": [
+              9,
+              6
+            ]
+          },
+          {
+            "i": 11,
+            "j": 6,
+            "direction": -1,
+            "counts": [
+              9,
+              0
+            ]
+          },
+          {
+            "i": 13,
+            "j": 3,
+            "direction": -1,
+            "counts": [
+              9,
+              0
+            ]
+          },
+          {
+            "i": 15,
+            "j": 5,
+            "direction": -1,
+            "counts": [
+              9,
+              0
+            ]
+          },
+          {
+            "i": 16,
+            "j": 2,
+            "direction": -1,
+            "counts": [
+              9,
+              0
+            ]
+          },
+          {
+            "i": 16,
+            "j": 9,
+            "direction": -1,
+            "counts": [
+              6,
+              0
+            ]
+          },
+          {
+            "i": 19,
+            "j": 1,
+            "direction": -1,
+            "counts": [
+              7,
+              0
+            ]
+          },
+          {
+            "i": 19,
+            "j": 2,
+            "direction": -1,
+            "counts": [
+              9,
+              0
+            ]
+          },
+          {
+            "i": 21,
+            "j": 6,
+            "direction": -1,
+            "counts": [
+              9,
+              0
+            ]
+          },
+          {
+            "i": 23,
+            "j": 9,
+            "direction": 1,
+            "counts": [
+              2,
+              9
+            ]
+          }
+        ],
+        "early": -1,
+        "combined": -32
+      },
+      "changes": 41,
+      "motion": {
+        "issued": {
+          "ticks": 2102,
+          "turns": [
+            2,
+            43,
+            31,
+            67,
+            26
+          ],
+          "rapid": [
+            1,
+            8,
+            5,
+            9,
+            1
+          ],
+          "variation": [
+            47.58201384988669,
+            30.71189705838327,
+            19.780222341140565,
+            71.44710208055324,
+            42.67656201079341
+          ],
+          "per_sec": 6.0570256139131455,
+          "rapid_rate": 0.6850618458610847,
+          "rms": 0.27123387532558785,
+          "jerk": 560.5332453847101,
+          "absolute": 152.0356043945236
+        },
+        "measured": {
+          "ticks": 2102,
+          "turns": [
+            22,
+            40,
+            20,
+            93,
+            27
+          ],
+          "rapid": [
+            6,
+            5,
+            2,
+            26,
+            4
+          ],
+          "variation": [
+            274.4344335387232,
+            211.92856668153132,
+            131.34083772684102,
+            449.3398915664827,
+            239.77903925346482
+          ],
+          "per_sec": 37.302267424368495,
+          "rapid_rate": 1.2274024738344433,
+          "rms": 1.3976572746451759,
+          "jerk": 626.2107029376659,
+          "absolute": 875.227944421498
+        }
+      },
+      "mae": [
+        0.0034024407199847624,
+        0.0724039259970013,
+        0.0035268245841232637,
+        0.013256910205298952,
+        0.03930906591700587,
+        0.3097365943514997
+      ],
+      "below": 11
+    },
+    "early": {
+      "legal": 157,
+      "contacts": 167,
+      "stable": 147,
+      "heights": [
+        157,
+        154,
+        162
+      ],
+      "control": {
+        "net": 1,
+        "gains": 1,
+        "losses": 0,
+        "omit": 0,
+        "by_game": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "changed": [
+          {
+            "i": 23,
+            "j": 9,
+            "direction": 1,
+            "counts": [
+              2,
+              9
+            ]
+          }
+        ],
+        "early": 0,
+        "combined": 3
+      },
+      "changes": 26,
+      "motion": {
+        "issued": {
+          "ticks": 2102,
+          "turns": [
+            0,
+            8,
+            13,
+            59,
+            24
+          ],
+          "rapid": [
+            0,
+            0,
+            0,
+            4,
+            0
+          ],
+          "variation": [
+            36.601841538482105,
+            15.120107032037444,
+            11.361356807538268,
+            61.400697450167485,
+            32.84919492700174
+          ],
+          "per_sec": 4.490957119559288,
+          "rapid_rate": 0.11417697431018078,
+          "rms": 0.2652026970490712,
+          "jerk": 425.207731546434,
+          "absolute": 112.76623721223172
+        },
+        "measured": {
+          "ticks": 2102,
+          "turns": [
+            17,
+            21,
+            18,
+            82,
+            20
+          ],
+          "rapid": [
+            4,
+            3,
+            3,
+            19,
+            0
+          ],
+          "variation": [
+            242.89564019391142,
+            147.33061150606162,
+            85.77200165187406,
+            404.3659062575859,
+            197.28822538294352
+          ],
+          "per_sec": 30.760772169144904,
+          "rapid_rate": 0.8277830637488106,
+          "rms": 1.3754073374120035,
+          "jerk": 527.7433939289924,
+          "absolute": 725.8621362806496
+        }
+      },
+      "mae": [
+        0.005814616949071735,
+        0.018881146962373477,
+        0.0062926137499098875,
+        0.01680454486380546,
+        0.05617418417538282,
+        0.10631596356802493
+      ],
+      "below": 0
+    },
+    "hindsight": {
+      "legal": 157,
+      "contacts": 166,
+      "stable": 147,
+      "heights": [
+        157,
+        154,
+        162
+      ],
+      "control": {
+        "net": 1,
+        "gains": 1,
+        "losses": 0,
+        "omit": 0,
+        "by_game": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "changed": [
+          {
+            "i": 23,
+            "j": 9,
+            "direction": 1,
+            "counts": [
+              2,
+              9
+            ]
+          }
+        ],
+        "early": 0,
+        "combined": 3
+      },
+      "changes": 30,
+      "motion": {
+        "issued": {
+          "ticks": 2102,
+          "turns": [
+            0,
+            10,
+            13,
+            59,
+            24
+          ],
+          "rapid": [
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          "variation": [
+            37.11086987073251,
+            15.719335260752127,
+            12.158054273743982,
+            61.50138034826307,
+            33.460303153570486
+          ],
+          "per_sec": 4.56565013055363,
+          "rapid_rate": 0.08563273073263558,
+          "rms": 0.26545501876613414,
+          "jerk": 424.91093495807485,
+          "absolute": 112.79474021323136
+        },
+        "measured": {
+          "ticks": 2102,
+          "turns": [
+            16,
+            20,
+            18,
+            94,
+            21
+          ],
+          "rapid": [
+            4,
+            3,
+            4,
+            26,
+            1
+          ],
+          "variation": [
+            242.5947483490524,
+            147.71918670657993,
+            88.27248594933162,
+            407.22454960022105,
+            201.1374359204216
+          ],
+          "per_sec": 31.026120072091533,
+          "rapid_rate": 1.0846812559467174,
+          "rms": 1.3767342767445325,
+          "jerk": 529.2407359798499,
+          "absolute": 728.6238618729627
+        }
+      },
+      "mae": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "below": 0
+    }
+  },
+  "gates": {
+    "coverage": true,
+    "protect": false,
+    "gain": false,
+    "omit": false,
+    "early_error": true,
+    "early_awards": false,
+    "stalled_error": true,
+    "stalled_awards": true,
+    "rapid_rate": false,
+    "jerk": false
+  },
+  "advance": false,
+  "n": 180,
+  "eligible": 148,
+  "active": 54,
+  "delays": [
+    0,
+    148
+  ],
+  "reissued": 750,
+  "cpu": 2.329521821,
+  "pins": {
+    "scripts/continual/after_bounce.py": "7b5daa2c8106cf395ce5bc00a62ddd2295451441ee92d1d79cec1fd0d0b4710c",
+    "scripts/continual/after_bounce_capture.py": "e7f2b3b30a551ecdb39c749f5e06e2140456b22ede7968a6c4ccffc914fba9ab",
+    "scripts/continual/after_bounce_innovation.py": "88845e792b89d76424f58361d19eccd52173863661f20692ca4490b89db1fed6",
+    "scripts/continual/after_bounce_native.py": "5871947fe33c92e4958826c17138526f11fbe8d2ffe01d7cd35177567a5c2492",
+    "scripts/continual/after_bounce_score.py": "7b17969467f7e4ac0c051b4656e3e8d796e5aa69c02102df453fc95f05b2344a",
+    "scripts/continual/arrival_clock.py": "8bdf04a098493bb36956562bdccdfa387c8676253e920aebcc238e3ef9916bf5",
+    "scripts/continual/free_intercept.py": "30a07c1c0dcd6367d8bef95c1b545696e30e8e741ecfa70703bc1bbb3ce67ae4",
+    "scripts/continual/rally_reuse_screen.py": "f723c0c4a7a296de4f8631fd019f33fe6db88c44584c11de51922ce22c01ee45",
+    "scripts/continual/table_horizon.py": "a25aef634be16a7447f4398e60aa5398cd445d29d1c8b30d39caa2b0ee54e604",
+    "artifacts/cl159_signed_gap/observations.npz": "2a24e28816108e27f83a96a9ae45d8942ff3c396ea49fe7c8b8dc8726b234834",
+    "artifacts/cl1790_fresh_effort/PROTOCOL.md": "70f84c63c521487b6ea8aae12342c27c632247a1bb8eacfb555c295b6ae79365",
+    "artifacts/cl1790_fresh_effort/fixed-0.json.gz": "516c04524f41a302c252448aac2fee543fd6d8d7845a8d5fd28e12e8b54a8226",
+    "artifacts/cl1790_fresh_effort/fixed-1.json.gz": "3743c4a58015acd413bfdf25b911eeb9f9a2b2168265340e098c14eb2d35aa60",
+    "artifacts/cl1790_fresh_effort/fixed-10.json.gz": "bfaefffa0ae3ea8bfd32d995d70c211e9eb2ce836a1958bc74f19001645c5622",
+    "artifacts/cl1790_fresh_effort/fixed-11.json.gz": "b0db6d1b1c3811750cdcbf4a6df067ada5dc67d7458295b4e1b3048a38fefee6",
+    "artifacts/cl1790_fresh_effort/fixed-12.json.gz": "db5da1c918fc3dc7281a9cb1dc5112d8f3109d101a0486b67efbee6f7fd442a5",
+    "artifacts/cl1790_fresh_effort/fixed-13.json.gz": "792c100632d8d1ea55d441b878a83689db36cfcbeabef5e5f059b31f972e2bec",
+    "artifacts/cl1790_fresh_effort/fixed-14.json.gz": "c346106e0d1cdca95c90151462b78e627506eec3e9a873504a4dc15f5053b53c",
+    "artifacts/cl1790_fresh_effort/fixed-15.json.gz": "c57366e7936e5fd8ac153cc12c96ee0ffb1310e40575947f7df457d3028702d1",
+    "artifacts/cl1790_fresh_effort/fixed-16.json.gz": "811d621b6698ea9230d8816957af22c0495c43389a38c8d5b9fe5f8381dec7c9",
+    "artifacts/cl1790_fresh_effort/fixed-17.json.gz": "20f7e77305ffbfd290b7dd4d362043a99680ebcfec4dc17b92ff426f7dc3660b",
+    "artifacts/cl1790_fresh_effort/fixed-18.json.gz": "bb0beb5a2ba3c7db57ceaded773446dc7a0f21645e2360dd4ee10da94a511199",
+    "artifacts/cl1790_fresh_effort/fixed-19.json.gz": "8be53578aadc2bbd6800eaf5a4c259e8f09efd59825543f002819720b8445818",
+    "artifacts/cl1790_fresh_effort/fixed-2.json.gz": "7d1702b13a746ddca7e4a2f2655883b94866afdee45137f96e3bf0e75d8b931f",
+    "artifacts/cl1790_fresh_effort/fixed-20.json.gz": "6180eaad029f667862215a1e30a8ce51a4aea0cc745cc6e6b44078cd6c0c188f",
+    "artifacts/cl1790_fresh_effort/fixed-21.json.gz": "dd4542ac58c24b7483d97b3224c1207f7eadbbc069b5ffd53e4542681e76b89b",
+    "artifacts/cl1790_fresh_effort/fixed-22.json.gz": "2a469eb3d7adb6d8c35b9785d7873e0704074e743907cbae9ee59c4c845d46a1",
+    "artifacts/cl1790_fresh_effort/fixed-23.json.gz": "ea72b6f243e53275ba07b551c3c93686420b6b03fb2d72c4d2d2916a5bbf21f7",
+    "artifacts/cl1790_fresh_effort/fixed-3.json.gz": "3e56ce2c380a94a089fa85d12f99053cf5a039665becfd009a127645b05a6b8a",
+    "artifacts/cl1790_fresh_effort/fixed-4.json.gz": "79307a0e95e3ace3692bec073af9cb9e4f9095b9590ac33bf08d87da4e773fd2",
+    "artifacts/cl1790_fresh_effort/fixed-5.json.gz": "821a86113ed786ecde007b7a780ba9d2f57af6e3223327db5ad4dc3c64d3c992",
+    "artifacts/cl1790_fresh_effort/fixed-6.json.gz": "30c4e1baefbeaa2e2bf616e33e7c74fb7f483b0288bf6552c22c453d74c94e62",
+    "artifacts/cl1790_fresh_effort/fixed-7.json.gz": "fb08f5d90c708f32aa10dcc3cc752bf337d8ffb9ba924650adf60b88f154039f",
+    "artifacts/cl1790_fresh_effort/fixed-8.json.gz": "2a971a47a4c31124f2ebc133f97e278a26eb53c9dc252e04fe1c766ef75d4a08",
+    "artifacts/cl1790_fresh_effort/fixed-9.json.gz": "b4cf89905a029a14dc678ed4ed4218802faa9458fb342fdc457ae9bac1dfd544",
+    "artifacts/cl1790_fresh_effort/lock.json": "8f34279476213f4324639af554e2c3bb7588cb22483313e1c0cc915f2e7ca086",
+    "artifacts/cl1790_fresh_effort/original-0.json.gz": "505144fd470767936088e912bd02c08bf78310040d7aea0cf21cb0a533f8d530",
+    "artifacts/cl1790_fresh_effort/original-1.json.gz": "b24d96519534fe806d033ca671a986e16e094ee5039681e23c6fca6fd2aa1bd2",
+    "artifacts/cl1790_fresh_effort/original-10.json.gz": "a1ee883eb1d730c00b331a15666e25ab07675d906334041800246a54f0c67bec",
+    "artifacts/cl1790_fresh_effort/original-11.json.gz": "886ebaaaae7029a319b0e0e5eb50265b4833a6d3f2413f76d37b86c9ada8cbab",
+    "artifacts/cl1790_fresh_effort/original-12.json.gz": "a80315c9a7e9799028c120e8ccf88348db4cd8144ec67a65816e802694289227",
+    "artifacts/cl1790_fresh_effort/original-13.json.gz": "d86431abf22445c51a9d5fdd91185238383837e81a37c0d01822f7d42bc13b8c",
+    "artifacts/cl1790_fresh_effort/original-14.json.gz": "f08956e15f5f37fcd374a90714f3f22f80e082213b889a786db543fd14049588",
+    "artifacts/cl1790_fresh_effort/original-15.json.gz": "257a2df31ed2bc885dbc21c46e2b525f64244411ed283595e1217754f7b7036a",
+    "artifacts/cl1790_fresh_effort/original-16.json.gz": "0e48921b5bbff3bd463cdfdf0ec19295a7a8a291588922ea5f21e74d981a05f9",
+    "artifacts/cl1790_fresh_effort/original-17.json.gz": "d306cfc0d7a0e35e9b7f4318c3cf8b9b87a1584e0889113de05035bff833b5a9",
+    "artifacts/cl1790_fresh_effort/original-18.json.gz": "2231d74841ed571d9d2c28bff0d1f1747e6d7470b0ac7bc4d5e6f57321cf9f00",
+    "artifacts/cl1790_fresh_effort/original-19.json.gz": "b0d944de09842ada7af0408ebcb7b1718e93ec82408cf60192f0789a7bee2950",
+    "artifacts/cl1790_fresh_effort/original-2.json.gz": "674fc4e2a70d6c26445b929526fd6b1f9b5b2562c84a0b5da244731ede05c001",
+    "artifacts/cl1790_fresh_effort/original-20.json.gz": "f61468a3d18d34322ced98ff0f3526e924b470c4d04bd86dfeb4e7dae22f2df9",
+    "artifacts/cl1790_fresh_effort/original-21.json.gz": "1154f74695b1ce088efad350bed16474ead510c52cac10e398fe265f459298c8",
+    "artifacts/cl1790_fresh_effort/original-22.json.gz": "c8e627d0a911f648c0c308bc671c277c60b148bdb62cbeab928f7729e5af7e6b",
+    "artifacts/cl1790_fresh_effort/original-23.json.gz": "006320abaeab7048e280e93c22a55b59b2308cb84a958eaed1fcf05f5fbc3a1f",
+    "artifacts/cl1790_fresh_effort/original-3.json.gz": "9c18e6c718ddace0edc4e78a9180e624bb013750a665fce992bff0052f4d09ea",
+    "artifacts/cl1790_fresh_effort/original-4.json.gz": "7a822363e05636103f205e4c2d066199d843470bb4ddc6ebfdbd4a77dfe48f7e",
+    "artifacts/cl1790_fresh_effort/original-5.json.gz": "a66428c13b0f497b09ea7dd687c1423d6ac5072ed9fae78956e56a738b6a87b0",
+    "artifacts/cl1790_fresh_effort/original-6.json.gz": "b375ad9dd19c6c09fa4fbac0e445d48f0bd6878dfa186c6281f40bed821f96ba",
+    "artifacts/cl1790_fresh_effort/original-7.json.gz": "4106dadcb02b72c2a12163f392cd2e1866d718123361f4fd1315d6d8df009440",
+    "artifacts/cl1790_fresh_effort/original-8.json.gz": "91625ff5d2dc53ab8f75b930e3b622eb330a911036970f4d7fbab4b711a03f4b",
+    "artifacts/cl1790_fresh_effort/original-9.json.gz": "aa3ff386c091c285dd1826e20d72fc6f048da3a9e98722f9674ee903cba94aa9",
+    "artifacts/cl1790_fresh_effort/sources.json.gz": "ae1f9c7101da78e1ef9c56adbe207a2a7fb2664a4624db6f2b4e0553be3e3442",
+    "artifacts/cl1819_rally_advance/EXTENSION.md": "4f3ed3f0ca688f277d700c413b72c3cd6b5ad75a2a3d68759eec9f52a635b41b",
+    "artifacts/cl1819_rally_advance/PROTOCOL.md": "267def7054166674efe26d7b29b9f0893b74ca4728bf3766aeb876fb123de3a0",
+    "artifacts/cl1819_rally_advance/carry-0.json.gz": "603322cbab4d8dc676a452e234f862b5450804ba7f12f9ace05bb5d42d9e3351",
+    "artifacts/cl1819_rally_advance/carry-11.json.gz": "45c68a0c4dde8f217c6482786efdb27d371dceb6e68a2ab12ca170553b9c5f3e",
+    "artifacts/cl1819_rally_advance/carry-13.json.gz": "60b6dacb3ad554f882b9d090016dee27f1eed2cd8f13ee68eaf69e37c24965e3",
+    "artifacts/cl1819_rally_advance/carry-15.json.gz": "9bb34e549bbc2b730004f846e352cb31a3e66826808e496da5e4662556ce962f",
+    "artifacts/cl1819_rally_advance/carry-16.json.gz": "26eb29291e0886428711c2bbf3d61403ce0be76b1d9a5bc94b80cbefc3d9a00f",
+    "artifacts/cl1819_rally_advance/carry-17.json.gz": "d95cd5391b65075ce6cbb55303a5a0321bd43902b7067f14f66f921d61777fa0",
+    "artifacts/cl1819_rally_advance/carry-19.json.gz": "42d432080bbe3792f4f67b8268ef928ad5aa65fa9013550b0122b9682975cee8",
+    "artifacts/cl1819_rally_advance/carry-21.json.gz": "d26827224bb10c008500a0a87c031fc1fb35d1abd9939dbb42335cbd4b611394",
+    "artifacts/cl1819_rally_advance/carry-23.json.gz": "54bc56d42bc00db1e6a2b3d7a11a42bf75f5f760888e2744d426353d4ae7f538",
+    "artifacts/cl1819_rally_advance/carry-5.json.gz": "bcd93d284072cff8f19bca9161e76892566be44eafc7248614c5174d6156151d",
+    "artifacts/cl1819_rally_advance/carry-6.json.gz": "668e610817cc9862338ab3caec420b4b38239af9aba1c1a0c7e2c086d62da585",
+    "artifacts/cl1819_rally_advance/carry-7.json.gz": "93a6ae3c6177561c00d855962519ed948565f263bbfb2e2d144dae6213630fef",
+    "artifacts/cl1819_rally_advance/cutoff.json.gz": "59086dc2a1883c39f25da9b7f587a5679617d695416ff573302beb7e76fc3f26",
+    "artifacts/cl1819_rally_advance/frozen-11.json.gz": "fdc4b69ebda1c476975603f63c47cb0ab3376f0792b6060f04c92236191d9f99",
+    "artifacts/cl1819_rally_advance/frozen-13.json.gz": "cd886202a576088b5ffb36689a1e0fdea74f03768c6cc92600d80ad3a88801f9",
+    "artifacts/cl1819_rally_advance/frozen-15.json.gz": "8a1f86c272379fd5502f0af27468949264408270a459072ae760d64f7230ffba",
+    "artifacts/cl1819_rally_advance/frozen-16.json.gz": "267a2b1630bdaa1bf1bf8785e3a5524b4e69a53530c19e582e874b551d06fbd5",
+    "artifacts/cl1819_rally_advance/frozen-17.json.gz": "ecadca6329cadbbdd9411b2229cf680fc5e46ec541f9e02d6d7fa042b4ac1755",
+    "artifacts/cl1819_rally_advance/frozen-19.json.gz": "c7b1a7f5bbe46312a414149a9e32f061d73b999536f54d271c16f25208ed0706",
+    "artifacts/cl1819_rally_advance/frozen-21.json.gz": "7b808b1d990e004a295e147f9ff4b762685b4225deb6c4c98a36c43c14988878",
+    "artifacts/cl1819_rally_advance/frozen-23.json.gz": "6dc7d6e25f9b8be0ffd6a8c4aa5ab7dbc1a0fee4a28b38154930e6e62569dd81",
+    "artifacts/cl1819_rally_advance/frozen-6.json.gz": "cff16e42f1cb50a63671938af9bbc81898928b2c7699d7ab774ab1421b7199d8",
+    "artifacts/cl1819_rally_advance/frozen-7.json.gz": "e5164b15dbc17066c826978da7616911a0b0964eb347bff3ada1319a0c0b3298",
+    "artifacts/cl1819_rally_advance/raw-0.json.gz": "266e1969eacde9540d883907596dc3431f925233592e983d364f28f06cbfe2a2",
+    "artifacts/cl1819_rally_advance/raw-11.json.gz": "d961f3e36d1e03c400009809f37b00c4c1a48b5d9e66d000ed2e58c5b0419bb2",
+    "artifacts/cl1819_rally_advance/raw-13.json.gz": "7657a91702b110a8c820edd8dad42ade7c18392e9f40ac03d80352fe7b735557",
+    "artifacts/cl1819_rally_advance/raw-15.json.gz": "3d19bbeb15274311f89589da142c193e7967d46425e34b5c5a1db273447d9859",
+    "artifacts/cl1819_rally_advance/raw-16.json.gz": "3f846ba6b887cd4b6ec6fcaee34e9e974c6fb3e4451990d6a82c4ecc59050ec5",
+    "artifacts/cl1819_rally_advance/raw-17.json.gz": "2fd167f8dd138da97895eb4b30b5c9a364b1fe245cae186e043af063cddea1d3",
+    "artifacts/cl1819_rally_advance/raw-19.json.gz": "a89db916693674955e62892c826b6f78848986acc9fd9460d3fbbde73efd5fbe",
+    "artifacts/cl1819_rally_advance/raw-21.json.gz": "4ccb7f2e045a7db427f2def1b58ffd43212dcfa27223d8d9cae5a5c466a3ad0d",
+    "artifacts/cl1819_rally_advance/raw-23.json.gz": "04c3f97d3485c9e4cd014022da632257af4b979aeb5d4a652986884956e503ce",
+    "artifacts/cl1819_rally_advance/raw-5.json.gz": "f7131d6183377d4b813448ed12a2dad0e22978d30ded4190b84be0c81e787d09",
+    "artifacts/cl1819_rally_advance/raw-6.json.gz": "4545817f7f1c84a39c12e40b3011dc05aa270a58c4b8bfc24e8bf380938ee6d5",
+    "artifacts/cl1819_rally_advance/raw-7.json.gz": "eded67ba4dfa03e82abe49946fac2a453065167b5c49cfe7da40f0ab518ca54f",
+    "artifacts/cl1819_rally_advance/records.json.gz": "8a5f6cad0e7e36ede89db3014ed17f7fff7024056df0c923ae9a0256b533adcf",
+    "artifacts/cl1819_rally_advance/results.json": "23891b8350b6e7d9032a660344ff9518c63bea531f8688acbd3c2427aed7fba3",
+    "artifacts/cl1829_reply_effect/PROTOCOL.md": "0b54d97e38089ec8fc8ea91143fe6463bfc9e683d9b4662b9a39d77799a62143",
+    "artifacts/cl1829_reply_effect/games.json.gz": "8e93e8cf90d79cf741b9bb100ea8ec6641c1c8b37230f498c61d27287502b952",
+    "artifacts/cl1829_reply_effect/results.json": "46fd52c5ac8546e085fc0e0212e4d287e0c93d6d49b5c7acb65185492d10a73a",
+    "artifacts/cl1829_reply_effect/smooth-0.json.gz": "cdcb791e6b0357b11b6221d5f35954d32c643b2abde6e221aaa2e36c11277a45",
+    "artifacts/cl1829_reply_effect/smooth-11.json.gz": "cd2ab0d1070821f48216433109cc38d3cfef042c85d235859ab5546e3e52b99a",
+    "artifacts/cl1829_reply_effect/smooth-13.json.gz": "2118b50dd0f6af2b1783db9e4e1ff1a56251fd7339a307938c756ffd8016e65e",
+    "artifacts/cl1829_reply_effect/smooth-15.json.gz": "ceebd7ad45bb16d16112e08750b716c706a00104afdb589d8295a6a100865b6e",
+    "artifacts/cl1829_reply_effect/smooth-16.json.gz": "93dd642edaccb5259f897b5fe2c8cd297e2dbf306b5a0463ccca5f2cfb0ce2ab",
+    "artifacts/cl1829_reply_effect/smooth-17.json.gz": "6b3eba5b0a7f45cca7f3ba86f2ecf71a7a7a3fe85e647f8d49bc4fe38bf486ef",
+    "artifacts/cl1829_reply_effect/smooth-19.json.gz": "3dc67e9164f67cee35c46f7c9fd0f5ccc4400599f712b9275f7aa499aeb69a09",
+    "artifacts/cl1829_reply_effect/smooth-21.json.gz": "a0d759c034f030409f7aa4c02b3271859026de38c6d86cee5affbaba7fb45fda",
+    "artifacts/cl1829_reply_effect/smooth-23.json.gz": "8b4094ea2b64a8c0f857c72e18fe5444b5ad706ebc860e112972db9cb15326a3",
+    "artifacts/cl1829_reply_effect/smooth-5.json.gz": "173cd55cf6d4e36dd5fbbe47ca8e01130d8d3ba768f5a3c1b22a650e634a9189",
+    "artifacts/cl1829_reply_effect/smooth-6.json.gz": "b6ecf418c0fbe509296e5a180e1dcb8707f8625399019ba9af538e7d06a88762",
+    "artifacts/cl1829_reply_effect/smooth-7.json.gz": "31d5fb804d64d5547eed69bc06fb2779ace7ffb9320bec55a4dbd7f82c6b8585",
+    "artifacts/cl1837_after_bounce/DIRECT.md": "c0b32fd0d1ab30542407199d227760c38cd9706cc6cb912e75a989e63368d6c0",
+    "artifacts/cl1837_after_bounce/INNOVATION.md": "0dc1762caa51b4c9753752d1bc2b4d28c69c5fdf4f2c836bd1ee47943bed0c54",
+    "artifacts/cl1837_after_bounce/PROTOCOL.md": "318e8ab8e4d0e5cc88772460d759782e4588ae3d18911aa1dbfec0313ab07072",
+    "artifacts/cl1837_after_bounce/cuts.json": "a42099a7c0c51bae5157f41b3e6af695a3ce8f2d7cc99d8d531ca5d984469e4e",
+    "artifacts/cl1837_after_bounce/cuts.npz": "a77863397ebc621c87fdf91acdb47fd8c09a651a38f496a953a517ed05a41789",
+    "artifacts/cl1837_after_bounce/trials.json.gz": "08ff400f859f436a08d806aa37cb75fd48bba13a78dedfe8ea798e46ed63a841",
+    "artifacts/cl1837_after_bounce/wait.json.gz": "6fffebd9d2bf87e4f6644590de4287cd46d5debfe582467bbd22a119736dfdec",
+    "artifacts/cl908_intercept_memory/train-0.json": "bdfdbad6519f81854585e1485b7be198f2eb9bf91d24f9cede41d931de153683",
+    "artifacts/cl908_intercept_memory/train-0.npz": "d7d07fd5f90007db11025a07c471547400e913d88c8a358d1ac9725b139ecf46",
+    "artifacts/cl908_intercept_memory/train-1.json": "3a43451e5ba92f77309d2f8a9e232ae9ad4602e546e5f385e22230ed101e9d15",
+    "artifacts/cl908_intercept_memory/train-1.npz": "379cf7d1e79554e100563a35130b97a6e92945c8ac5b708ae30244bdbdf46722",
+    "artifacts/cl908_intercept_memory/train-2.json": "a06ff76944911970d6ae9d68de43668190c694639f500196ee4125a841a7f0a1",
+    "artifacts/cl908_intercept_memory/train-2.npz": "7a25495230aba9067e20681716ec2e41a6d733feb4d55044ccbb49be1e263caf",
+    "artifacts/cl908_intercept_memory/train-3.json": "6b770cbc5001416cedac00537018aa7bdb89130f2c557c5e68bde939435e6b97",
+    "artifacts/cl908_intercept_memory/train-3.npz": "e13427856057aa5a093b63f1f970c52aa926a2c7ec704fc08ae750ab3545c3d4",
+    "artifacts/cl909_intercept_games/carry/live-3.json.gz": "6f9a2f1e228a675489a8a7e4cef39c375df269099e0f7f0106107d296ff064e9",
+    "artifacts/tt1065_rotary_transfer/table_tennis.npz": "d4d2b0a483a6e5429199031f186057379b696389c32ae41e30de0d033fbd4bae",
+    "artifacts/tt2433_cl1790_roster/allocation.json": "adecf37c9195eb1e229e8f08e9c980f0a614b361d0db54f92b72042e499399be",
+    "artifacts/tt476_teacher_capacity/protocol.json": "36eda8a5dfb30bc9a69f0173a83c4de54499d5ebdec05791fac5aac55f63b7a8",
+    "scripts/continual/advance.py": "8fe227779e6ee3ea80695fd683ffac9b74d01fc80f0d992a830056d67fc13b0b",
+    "scripts/continual/braking_credit.py": "f74e90f1f1aaab42eb819ce431fc5d5dde0d516a71bcaa3a8b11f0bb0ba114be",
+    "scripts/continual/center_panel.py": "7ac293f7b4a871d2f5f3c1038e3d095c16452cba4e96ec143a2d9ab29d5e629e",
+    "scripts/continual/center_panel_score.py": "7812fbb5e6e2dd7aff303be73a903a47b1966e397393f5195106fbc7c763243a",
+    "scripts/continual/delivery_audit.py": "f8280980eda7abe11c1fbc3fa18e7e860af50f48aa44cdfe53c199affbb69349",
+    "scripts/continual/early_motion.py": "70c4df0f22c2083227e527f2a061b7a511417447ddb73b1251935bf541c15e50",
+    "scripts/continual/feedback_forks.py": "d7d67bdd1e6a710873bf8648305c45b4d8950fd22188da0de5996178777aec8a",
+    "scripts/continual/forecast_competition.py": "d5fc215a2e8490ab049ee9400449c4cd5d7cc23673afd0f7a04728c6eb89bd96",
+    "scripts/continual/fresh_effort.py": "9377734a8d5d1b5f2d62f9e538ea1ac6cf582f050f49212fb336443e2c80461f",
+    "scripts/continual/fresh_revision.py": "1335136c79d388f7b57a4ee5ca0c86231cd5095a045868cd05c45e5605d67400",
+    "scripts/continual/intercept_games.py": "0b1e693238961a3fe78ec99d38f247c3ed4761fbf4867dca482ed072c1251eda",
+    "scripts/continual/intercept_memory.py": "7d454f2ac0760fa37f1f81254aee3a1d6e69f070967948d55f45b5e4ffd9cf78",
+    "scripts/continual/intercept_memory_trials.py": "d4fb5717a69ca08457f92898210322b31e3cdf20c24b654eef4bb2769bd0ee0c",
+    "scripts/continual/joint_pace.py": "ad6ef171f337bfb2eb7a423847065c5e96605ae95a6ea641cd77af876d0f5d06",
+    "scripts/continual/late_meeting.py": "9c2bb1126ba7b0a00d0b2698a189dbea3dc77182957348b02052c433c72aaa5b",
+    "scripts/continual/late_meeting_drive.py": "7d1248b70965507542f52d54697760ced5bcdee5d0e9e75b79003d2e9d178ea8",
+    "scripts/continual/live_revision.py": "2e7d049357a3c5982ed6c29191c9c212b10ce18cdd86eb91268a8961ccdf090e",
+    "scripts/continual/live_stand.py": "7665c358d52e8ea7acd81cb6696add41768972a8a12febbdab54d29d5c994314",
+    "scripts/continual/local_effects.py": "e4571ddba70313620473076e1c6136be2abb0740a24a7ec7f9e912ca9768daef",
+    "scripts/continual/mount_access.py": "8be33dbe6ecea62f4c9087478845d7bc504f0e33052b6511eb76bdc04bc673d0",
+    "scripts/continual/opening.py": "f156e5eee01bf497abd7e289e9ea599a98c1d28d5489dbbd4406f2d8ae812517",
+    "scripts/continual/pace_games.py": "b6dea308cf1f302b63c810640d36012513c254238fa691e695e82917dc86fe92",
+    "scripts/continual/packet_calibration.py": "3fcaf97f146948373f0ba5b84fd599ce48ef0f6cff221ea97c775224a53f5add",
+    "scripts/continual/packet_revision.py": "833712a824b97526175b849c258336e50c6d383d49e581ff8d88e04d7267ed6d",
+    "scripts/continual/rally_advance.py": "b2774b8d77e0caf6eeb18a2e7fe6b4804618aecbb40a9bd9ec25cbb33ead32f6",
+    "scripts/continual/rally_advance_finish.py": "66ec5aefa8e2a9a7c8ed0d2b59dee421d1ad3d814e5625e25c0372b2170c49d4",
+    "scripts/continual/rally_advance_native.py": "edbdeedd31377ee320bc1db51926d628ec33636c7aebf82991790ec45649f824",
+    "scripts/continual/rally_advance_placement.py": "e7b0ac1a7dd7700937052849a92c88a62e64ba61f092bebf957641a84288f6e7",
+    "scripts/continual/rally_advance_score.py": "33e9fb6598da361fbad5bf85abae65ff78894ab22671cd3bb1e20070bc4dc086",
+    "scripts/continual/rally_reuse.py": "dc65dba4a32b5ef747e3e8e2c62d17ef8ae578f40ef62c9c6896650306d7bc52",
+    "scripts/continual/rally_reuse_native.py": "260d76a93c3451a77461a645fba792faa15f17b7bc76dc8e37260de4d995d7d5",
+    "scripts/continual/rally_reuse_score.py": "310b044ee1ccea91664b9ca99b27667b822033b76805b71abff48b8ef046ffc4",
+    "scripts/continual/range_trials.py": "ee7c32a01ded4df00c6584c7a6a1a3d9d9f4c89bed06f9d846886d896f2949c3",
+    "scripts/continual/reply_effect_games.py": "819cdb284d81977b7fbb60642be2d739f1ff72bd04adf4b4bc17d63e4b062341",
+    "scripts/continual/reply_effect_score.py": "d113e77a4b4dc74d09d6cb9b02d91195da1f175237096a76cda0fcaeebea9747",
+    "scripts/continual/reply_effect_smooth.py": "0ed8deff2e55dbc28b40cccbb9d80f0b13cd3eba8e2fde3f194032966bdbd2e2",
+    "scripts/continual/reply_value.py": "80f1ff806e8cfce9572914609702eca4a98c2476524ee705af0b7c979b955eb0",
+    "scripts/continual/stroke_replication_score.py": "3bcd767724da96a6c8cc12586c1a7d4d2bb70015eea558e3f5f925db96a8a9cd",
+    "scripts/continual/timing_motion.py": "899b0bf0659c353a8c0f550aac8d48883aaf22064c05ea37952b9c8d26448a5f",
+    "scripts/continual/unassisted.py": "6b0a535b82db3e09082daacc0a623c5cfbaccf5507e21b029096eb0716efa2f4",
+    "scripts/continual/unassisted_score.py": "d02ba7d91169fafc21c31758736b4d7ecfcd82cf5a2167a2ea9adee6987b576e",
+    "scripts/experimental/tt1020_referee_cache.py": "b2d374ceb6d1f8f14544506176e2dabe942ffd621b2fd8c4a7234f4fe8d2811e",
+    "scripts/experimental/tt1035_teacher_feedback.py": "160adac54a456a87579e58cd70e6fa27f54b7c3cc08279f5a339556be770763d",
+    "scripts/experimental/tt1065_rotary_transfer.py": "38fee8e2ad7b633c39d5f30935a9d67efbf0dbd0b65382d6719730869c6a44b8",
+    "scripts/experimental/tt1105_replay_physics.py": "b4a1f36938008d9066839fffa7c6895cdda81a3e4cf4bc4e07f8b2b1a89ae855",
+    "scripts/experimental/tt1187_switch_games.py": "3d909ecc289045086d144a4202ebf2b3593b74dbce86a20bdaaaaa242d54882a",
+    "scripts/experimental/tt1188_switch_witness.py": "8917aeecadcaa9bbf57b2433c0669f5827025eaceb424e7bc0e0f0d1a78453cf",
+    "scripts/experimental/tt1432_long_cut.py": "7845f438baf2ca8d99d7f35dd791313f9f9938c2676cf96d6b84c6105e90569a",
+    "scripts/experimental/tt2230_postbounce_authority.py": "70028428dcccb906182a520d41b144a4f00dd1b06a3cceadda181b100d80ba30",
+    "scripts/experimental/tt2260_low_after_high.py": "f1d5a565650ecf9ac4b7e3a222695c3f0c1275683fed4bd659d47b397762b9fd",
+    "scripts/experimental/tt2310_rapid_practice.py": "286220d1a9db36a0fdfb915fee7b08cbbc448bdf9a11db8238fed47f1dcee0ec",
+    "scripts/experimental/tt29_rally_rollout.cpp": "7a9b5b7b259da428d5df40e2b6b91352a403017912ec0073fc69bfe4428db515",
+    "scripts/experimental/tt452_dyna_course.py": "76b766af2bd0f409ce512202ac25ba0927b7fb02b49ebf4c8327372dfd8b84f6",
+    "scripts/experimental/tt462_streak_match.py": "0ce39cf708f15c3077fe616eb41ec79f9118899cc5c06ec7d8bf82c5f49f7c11",
+    "scripts/experimental/tt462_streak_witness.py": "8c8d2aa46bc89eb8ef42d939f18092fee5d534c0efc5df6c6b65a6534af2bfeb",
+    "scripts/experimental/tt510_court_runtime.py": "1334b81f4d0d6594e51ee745cb61239e4012758af5bd1be6891ee13dd4204963",
+    "scripts/experimental/tt516_practice_corpus.py": "5b6b59d3af72b1af3b2738ae70835efaed24a6eac75ed8136ce4611ccdc60186",
+    "scripts/experimental/tt546_install.py": "bb7024e869da0dd7cf81c3d1baa3a0e59ff13b3e6e660af167bc0097f4cb1e50",
+    "scripts/experimental/tt546_public_roi.py": "1e95613280561a34dc20de32eacf182629cf3370ce660b57846f3def50fb3fce",
+    "scripts/experimental/tt546_roi_pixels.cpp": "42bd5877d8420772fc8bd78dab6395b5b7e80fba228898ab18f8617a22aa08fb",
+    "scripts/experimental/tt549_signed_onset.py": "0c1e4bd43fa60cf79374b22c591b4be1736789106cd31cf47ab7accfe3cec27c",
+    "scripts/experimental/tt656_feedback_rollout.py": "18a2c420ad16a7d574c492ba5961d95b4400718141625144ff4622c22eceecab",
+    "scripts/experimental/tt948_practice_award.py": "480bf2c291e16f2ad7e83b0efab6fc15ba4a7b47dbfe8d5a0f0b905dfaab3d82",
+    "scripts/experimental/tt951_full_window_coach.py": "0defb1b22da10d9b8fbe6b79120c9302f78464e743e6d3a06196b847110d353e"
+  },
+  "active_cpu": 40.980932853
+}

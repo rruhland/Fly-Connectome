@@ -1,0 +1,5 @@
+# A new movement without a close precedent
+
+After seeing the first-pass results. On the first Desk command, the scale-relative forecast predicted −121.4 wrist counts vs 0 recorded. Its neighbor weights must sum to one even when all matches are poor. Absolute distance alone still predicted −56.2. Test one extra candidate for previously unseen movement. Give the last-velocity prediction the same unnormalized weight as one neighbor at squared distance .25. This equals .5 relative feature units or six counts in the unscaled twelve-count coordinates without other differences. Preserve the seven-neighbor distance weighting, all earlier examples and chronological feedback.
+
+Compare with the same mass placed on zero displacement and a local-only version with no cross-task transfer. No performance tuning on these histories. Record changes on the first movement and later reads of each source, on the largest errors in later activations and relative to local-only learning. The benefit must include both the first changed movement and later activation for a practical claim. Report the actual contribution by history. Preserve CL1842's failure result.
