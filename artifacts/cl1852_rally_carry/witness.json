@@ -1,0 +1,930 @@
+{
+  "order": [
+    "624-0-carry",
+    "651-0-carry",
+    "624-1-carry",
+    "651-1-carry",
+    "624-2-carry",
+    "651-2-carry",
+    "624-3-carry",
+    "651-3-carry",
+    "624-4-carry",
+    "651-4-carry",
+    "624-5-carry",
+    "651-5-carry",
+    "624-6-carry",
+    "651-6-carry",
+    "624-2-reset",
+    "624-5-cold",
+    "624-5-reset",
+    "624-7-reset",
+    "624-2-fixed",
+    "624-5-miss",
+    "624-7-carry",
+    "651-6-reset",
+    "624-2-miss",
+    "651-6-cold",
+    "624-5-fixed",
+    "651-6-fixed",
+    "651-6-miss",
+    "624-2-cold",
+    "624-7-fixed",
+    "651-0-miss",
+    "651-0-cold",
+    "651-0-fixed"
+  ],
+  "eligible": {
+    "624-0-carry": 3,
+    "651-0-carry": 3,
+    "624-1-carry": 1,
+    "651-1-carry": 4,
+    "624-2-carry": 4,
+    "651-2-carry": 2,
+    "624-3-carry": 2,
+    "651-3-carry": 4,
+    "624-4-carry": 8,
+    "651-4-carry": 1,
+    "624-5-carry": 20,
+    "651-5-carry": 3,
+    "624-6-carry": 2,
+    "651-6-carry": 8
+  },
+  "games": {
+    "624-0-carry": [
+      {
+        "steps": 412,
+        "contacts": 8,
+        "count": {
+          "opening": 0,
+          "peak": 3,
+          "closing": 3,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "071764196ec0e6048df47e8ac52f1087fbc07f6bbbdff0ae3fda3fa7b14ffbc0",
+        "events": "9cadbb0480b1cb8784dd09f3522cf1a723f8b1cd036991e7a76306c3677fe49d"
+      }
+    ],
+    "651-0-carry": [
+      {
+        "steps": 473,
+        "contacts": 8,
+        "count": {
+          "opening": 0,
+          "peak": 3,
+          "closing": 3,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "ba4af80babea43c1fc99a003d4a83a34c88e2ee5cc5ea87e85f229b24ea08191",
+        "events": "54b50f4022c14c4e88f8c1dbb76e936b024e7df86e3ec49071538ce327eb5310"
+      }
+    ],
+    "624-1-carry": [
+      {
+        "steps": 257,
+        "contacts": 4,
+        "count": {
+          "opening": 0,
+          "peak": 1,
+          "closing": 1,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "8de4f4f4def1fe029fca323e4e44f31cc0e4edab91cd0a16e344b488f17c2546",
+        "events": "46d7eca48379caf07decf37ce20f91f5e2e6ee467ec32a17b64fc477410bdb2b"
+      }
+    ],
+    "651-1-carry": [
+      {
+        "steps": 514,
+        "contacts": 10,
+        "count": {
+          "opening": 0,
+          "peak": 4,
+          "closing": 4,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "8a7b443736d95a927bc49133f082da6d42e38e1cfcbb05614c2d4dd84f46fc49",
+        "events": "d90d2fed6a6cbae73cc4126a5a9e3b4dbb5db16ece994e302987c4912f098f00"
+      }
+    ],
+    "624-2-carry": [
+      {
+        "steps": 552,
+        "contacts": 10,
+        "count": {
+          "opening": 0,
+          "peak": 4,
+          "closing": 4,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "849a36c7ccc73e5465355b605584319ad66ad1bffd3bed0dfc03279b6b2f2938",
+        "events": "4ab528bc4a2255e72b9fcc55c8d710de413a7fae178e2ff4846f4d0ca2e691ec"
+      }
+    ],
+    "651-2-carry": [
+      {
+        "steps": 311,
+        "contacts": 6,
+        "count": {
+          "opening": 0,
+          "peak": 2,
+          "closing": 2,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "cf3081a15c70c6e0b4d67d4f3881fad3b0593d8718c2e005136f1a13205d175b",
+        "events": "7138b3a48a06ddfa20f7503e3def894fe52fe66e726508acb90c006d0660d0c8"
+      }
+    ],
+    "624-3-carry": [
+      {
+        "steps": 370,
+        "contacts": 5,
+        "count": {
+          "opening": 0,
+          "peak": 2,
+          "closing": 2,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "d6dc75482aa7292be7427e951cb4c7c9e0b5610965f6034d02d9106ab23fac67",
+        "events": "359e73c8346d54984e99365cb3584904109bf1c5b3a4a56ea5399888d48a9a0c"
+      }
+    ],
+    "651-3-carry": [
+      {
+        "steps": 525,
+        "contacts": 9,
+        "count": {
+          "opening": 0,
+          "peak": 4,
+          "closing": 4,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "320f9e0eb87713ce97e89899f63f2fd7775f1133860521ff5b601feb77911ba1",
+        "events": "e9c76c579298360e967f2a405eda4eba038e775d5345141f11fcde1dbf3ad834"
+      }
+    ],
+    "624-4-carry": [
+      {
+        "steps": 1025,
+        "contacts": 18,
+        "count": {
+          "opening": 0,
+          "peak": 8,
+          "closing": 8,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "204ab127d0b70956a9302375fadeac16f0fc2d5c6727a116fe781db7bce72dc9",
+        "events": "a644bfdc9deb4ee7c38e3868ae8272a55e857c24c08ba251512239ab89976b1a"
+      }
+    ],
+    "651-4-carry": [
+      {
+        "steps": 197,
+        "contacts": 3,
+        "count": {
+          "opening": 0,
+          "peak": 1,
+          "closing": 1,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "bdb55925070ef7140ab0ac78fae1e2b26b98f385c18972843040e889419e33b3",
+        "events": "12ff2ff7e6b76e0733975c70ddcf14be8ca67d17c03f7b88228f501b9a6a4aae"
+      }
+    ],
+    "624-5-carry": [
+      {
+        "steps": 63,
+        "contacts": 0,
+        "count": {
+          "opening": 0,
+          "peak": 0,
+          "closing": 0,
+          "next_opening": 0,
+          "own_received_fault": false,
+          "legitimate_opponent_miss": true,
+          "no_delivery": true,
+          "unresolved": false,
+          "reason": "no_playable_feed"
+        },
+        "placements": "7bdf15bb9d2ecef11732d6ce37ce273def45e3f02fba89285e8b2be2bb4bd820",
+        "events": "8ad750026d80391862ee21e8a6f68e740bcb349267916f76dc4809f8948e8e1b"
+      },
+      {
+        "steps": 2242,
+        "contacts": 41,
+        "count": {
+          "opening": 0,
+          "peak": 20,
+          "closing": 20,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "0b57b29cb3ce46f92b54b7884f389aba9a064ed0dc77654e9f5a3bd232cfa604",
+        "events": "f5b3a3c16c725421099a365e087fa7c8399d7b84861c07e93ec9ce5d6fa9fd8a"
+      }
+    ],
+    "651-5-carry": [
+      {
+        "steps": 411,
+        "contacts": 7,
+        "count": {
+          "opening": 0,
+          "peak": 3,
+          "closing": 3,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "f7151006731e5c3b3154ebc4c6a6a700f3fa4c174e6c78e782056dbb5b301b54",
+        "events": "ed44afb79db5a56758d4c1e235613a198ade625058c93c5bd3dc8214c035d2c5"
+      }
+    ],
+    "624-6-carry": [
+      {
+        "steps": 46,
+        "contacts": 0,
+        "count": {
+          "opening": 0,
+          "peak": 0,
+          "closing": 0,
+          "next_opening": 0,
+          "own_received_fault": false,
+          "legitimate_opponent_miss": true,
+          "no_delivery": true,
+          "unresolved": false,
+          "reason": "no_playable_feed"
+        },
+        "placements": "053e6b1415ede801f8c28a2a7dcec1203de55a64666fa8a1658a07696785ea40",
+        "events": "c6189801423d0c0b0b900196de1d30b1cccc1864d9547367f138d5d05edace32"
+      },
+      {
+        "steps": 324,
+        "contacts": 6,
+        "count": {
+          "opening": 0,
+          "peak": 2,
+          "closing": 2,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "c1c23a539ac38a4229181f2ef908f240de2c620f92a31bba6d58c72f0b0c5294",
+        "events": "d64698db2e7f26f950c8339354cb1591a904328c97ed50af34a2af5ee85b9f75"
+      }
+    ],
+    "651-6-carry": [
+      {
+        "steps": 971,
+        "contacts": 17,
+        "count": {
+          "opening": 0,
+          "peak": 8,
+          "closing": 8,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "967ea89eed9f34035459ce555f357fe30000ec57742180ce306f8a85cf9ac8a5",
+        "events": "4c30ef6d96453ac4f45c15d8f64367ab2d3f21a52c2e7d1d10ee6427a086f488"
+      }
+    ],
+    "624-2-reset": [
+      {
+        "steps": 2141,
+        "contacts": 41,
+        "count": {
+          "opening": 0,
+          "peak": 20,
+          "closing": 20,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "46eed5d84fbec8904961f94a0ffb9966d16d05f6a7e4fd27f77a3cff7a6da81e",
+        "events": "c41e3c5f28278e6b49ce658a6450c2a90aa222f937494eb389e5329a46425858"
+      }
+    ]
+  },
+  "metadata": [
+    {
+      "key": "624-0-carry",
+      "index": 0,
+      "at": 144,
+      "j": 1,
+      "leg": 1
+    },
+    {
+      "key": "624-0-carry",
+      "index": 0,
+      "at": 257,
+      "j": 2,
+      "leg": 2
+    },
+    {
+      "key": "624-0-carry",
+      "index": 0,
+      "at": 377,
+      "j": 3,
+      "leg": 3
+    },
+    {
+      "key": "651-0-carry",
+      "index": 0,
+      "at": 188,
+      "j": 1,
+      "leg": 1
+    },
+    {
+      "key": "651-0-carry",
+      "index": 0,
+      "at": 272,
+      "j": 2,
+      "leg": 2
+    },
+    {
+      "key": "651-0-carry",
+      "index": 0,
+      "at": 382,
+      "j": 3,
+      "leg": 3
+    },
+    {
+      "key": "624-1-carry",
+      "index": 0,
+      "at": 171,
+      "j": 1,
+      "leg": 1
+    },
+    {
+      "key": "651-1-carry",
+      "index": 0,
+      "at": 181,
+      "j": 1,
+      "leg": 1
+    },
+    {
+      "key": "651-1-carry",
+      "index": 0,
+      "at": 298,
+      "j": 2,
+      "leg": 2
+    },
+    {
+      "key": "651-1-carry",
+      "index": 0,
+      "at": 389,
+      "j": 3,
+      "leg": 3
+    },
+    {
+      "key": "651-1-carry",
+      "index": 0,
+      "at": 471,
+      "j": 4,
+      "leg": 4
+    },
+    {
+      "key": "624-2-carry",
+      "index": 0,
+      "at": 151,
+      "j": 1,
+      "leg": 1
+    },
+    {
+      "key": "624-2-carry",
+      "index": 0,
+      "at": 248,
+      "j": 2,
+      "leg": 2
+    },
+    {
+      "key": "624-2-carry",
+      "index": 0,
+      "at": 339,
+      "j": 3,
+      "leg": 3
+    },
+    {
+      "key": "624-2-carry",
+      "index": 0,
+      "at": 458,
+      "j": 4,
+      "leg": 4
+    },
+    {
+      "key": "651-2-carry",
+      "index": 0,
+      "at": 171,
+      "j": 1,
+      "leg": 1
+    },
+    {
+      "key": "651-2-carry",
+      "index": 0,
+      "at": 265,
+      "j": 2,
+      "leg": 2
+    },
+    {
+      "key": "624-3-carry",
+      "index": 0,
+      "at": 184,
+      "j": 1,
+      "leg": 1
+    },
+    {
+      "key": "624-3-carry",
+      "index": 0,
+      "at": 306,
+      "j": 2,
+      "leg": 2
+    },
+    {
+      "key": "651-3-carry",
+      "index": 0,
+      "at": 162,
+      "j": 1,
+      "leg": 1
+    },
+    {
+      "key": "651-3-carry",
+      "index": 0,
+      "at": 267,
+      "j": 2,
+      "leg": 2
+    },
+    {
+      "key": "651-3-carry",
+      "index": 0,
+      "at": 350,
+      "j": 3,
+      "leg": 3
+    },
+    {
+      "key": "651-3-carry",
+      "index": 0,
+      "at": 456,
+      "j": 4,
+      "leg": 4
+    },
+    {
+      "key": "624-4-carry",
+      "index": 0,
+      "at": 168,
+      "j": 1,
+      "leg": 1
+    },
+    {
+      "key": "624-4-carry",
+      "index": 0,
+      "at": 281,
+      "j": 2,
+      "leg": 2
+    },
+    {
+      "key": "624-4-carry",
+      "index": 0,
+      "at": 394,
+      "j": 3,
+      "leg": 3
+    },
+    {
+      "key": "624-4-carry",
+      "index": 0,
+      "at": 497,
+      "j": 4,
+      "leg": 4
+    },
+    {
+      "key": "624-4-carry",
+      "index": 0,
+      "at": 612,
+      "j": 5,
+      "leg": 5
+    },
+    {
+      "key": "624-4-carry",
+      "index": 0,
+      "at": 730,
+      "j": 6,
+      "leg": 6
+    },
+    {
+      "key": "624-4-carry",
+      "index": 0,
+      "at": 823,
+      "j": 7,
+      "leg": 7
+    },
+    {
+      "key": "624-4-carry",
+      "index": 0,
+      "at": 934,
+      "j": 8,
+      "leg": 8
+    },
+    {
+      "key": "651-4-carry",
+      "index": 0,
+      "at": 148,
+      "j": 1,
+      "leg": 1
+    },
+    {
+      "key": "624-5-carry",
+      "index": 1,
+      "at": 168,
+      "j": 1,
+      "leg": 1
+    },
+    {
+      "key": "624-5-carry",
+      "index": 1,
+      "at": 287,
+      "j": 2,
+      "leg": 2
+    },
+    {
+      "key": "624-5-carry",
+      "index": 1,
+      "at": 397,
+      "j": 3,
+      "leg": 3
+    },
+    {
+      "key": "624-5-carry",
+      "index": 1,
+      "at": 489,
+      "j": 4,
+      "leg": 4
+    },
+    {
+      "key": "624-5-carry",
+      "index": 1,
+      "at": 606,
+      "j": 5,
+      "leg": 5
+    },
+    {
+      "key": "624-5-carry",
+      "index": 1,
+      "at": 694,
+      "j": 6,
+      "leg": 6
+    },
+    {
+      "key": "624-5-carry",
+      "index": 1,
+      "at": 778,
+      "j": 7,
+      "leg": 7
+    },
+    {
+      "key": "624-5-carry",
+      "index": 1,
+      "at": 900,
+      "j": 8,
+      "leg": 8
+    },
+    {
+      "key": "624-5-carry",
+      "index": 1,
+      "at": 1022,
+      "j": 9,
+      "leg": 9
+    },
+    {
+      "key": "624-5-carry",
+      "index": 1,
+      "at": 1131,
+      "j": 10,
+      "leg": 10
+    },
+    {
+      "key": "624-5-carry",
+      "index": 1,
+      "at": 1226,
+      "j": 11,
+      "leg": 11
+    },
+    {
+      "key": "624-5-carry",
+      "index": 1,
+      "at": 1317,
+      "j": 12,
+      "leg": 12
+    },
+    {
+      "key": "624-5-carry",
+      "index": 1,
+      "at": 1425,
+      "j": 13,
+      "leg": 13
+    },
+    {
+      "key": "624-5-carry",
+      "index": 1,
+      "at": 1514,
+      "j": 14,
+      "leg": 14
+    },
+    {
+      "key": "624-5-carry",
+      "index": 1,
+      "at": 1602,
+      "j": 15,
+      "leg": 15
+    },
+    {
+      "key": "624-5-carry",
+      "index": 1,
+      "at": 1716,
+      "j": 16,
+      "leg": 16
+    },
+    {
+      "key": "624-5-carry",
+      "index": 1,
+      "at": 1839,
+      "j": 17,
+      "leg": 17
+    },
+    {
+      "key": "624-5-carry",
+      "index": 1,
+      "at": 1956,
+      "j": 18,
+      "leg": 18
+    },
+    {
+      "key": "624-5-carry",
+      "index": 1,
+      "at": 2056,
+      "j": 19,
+      "leg": 19
+    },
+    {
+      "key": "624-5-carry",
+      "index": 1,
+      "at": 2172,
+      "j": 20,
+      "leg": 20
+    },
+    {
+      "key": "651-5-carry",
+      "index": 0,
+      "at": 164,
+      "j": 1,
+      "leg": 1
+    },
+    {
+      "key": "651-5-carry",
+      "index": 0,
+      "at": 277,
+      "j": 2,
+      "leg": 2
+    },
+    {
+      "key": "651-5-carry",
+      "index": 0,
+      "at": 364,
+      "j": 3,
+      "leg": 3
+    },
+    {
+      "key": "624-6-carry",
+      "index": 1,
+      "at": 190,
+      "j": 1,
+      "leg": 1
+    },
+    {
+      "key": "624-6-carry",
+      "index": 1,
+      "at": 280,
+      "j": 2,
+      "leg": 2
+    },
+    {
+      "key": "651-6-carry",
+      "index": 0,
+      "at": 161,
+      "j": 1,
+      "leg": 1
+    },
+    {
+      "key": "651-6-carry",
+      "index": 0,
+      "at": 272,
+      "j": 2,
+      "leg": 2
+    },
+    {
+      "key": "651-6-carry",
+      "index": 0,
+      "at": 386,
+      "j": 3,
+      "leg": 3
+    },
+    {
+      "key": "651-6-carry",
+      "index": 0,
+      "at": 477,
+      "j": 4,
+      "leg": 4
+    },
+    {
+      "key": "651-6-carry",
+      "index": 0,
+      "at": 592,
+      "j": 5,
+      "leg": 5
+    },
+    {
+      "key": "651-6-carry",
+      "index": 0,
+      "at": 682,
+      "j": 6,
+      "leg": 6
+    },
+    {
+      "key": "651-6-carry",
+      "index": 0,
+      "at": 788,
+      "j": 7,
+      "leg": 7
+    },
+    {
+      "key": "651-6-carry",
+      "index": 0,
+      "at": 904,
+      "j": 8,
+      "leg": 8
+    }
+  ],
+  "limit": 145.0,
+  "cpu": 158.763611125,
+  "pins": {
+    "scripts/continual/grip_play_replay.py": "3dcce8a10ba01db0cbcd4368982929dd6e963bae6a1551a7a9612b9ee5c2855b",
+    "scripts/continual/rally_carry_witness.py": "18a90a3759b39796b9fe83ce72a0296a6f71421850051a67f43be897ab743b77",
+    "scripts/experimental/tt1020_referee_cache.py": "b2d374ceb6d1f8f14544506176e2dabe942ffd621b2fd8c4a7234f4fe8d2811e",
+    "scripts/experimental/tt1105_replay_physics.py": "b4a1f36938008d9066839fffa7c6895cdda81a3e4cf4bc4e07f8b2b1a89ae855",
+    "scripts/experimental/tt1432_long_cut.py": "7845f438baf2ca8d99d7f35dd791313f9f9938c2676cf96d6b84c6105e90569a",
+    "scripts/experimental/tt510_court_runtime.py": "1334b81f4d0d6594e51ee745cb61239e4012758af5bd1be6891ee13dd4204963",
+    "artifacts/cl1846_return_effect/branch-6.json.gz": "8d40eae41242a348aaedf56c5ea0697de89b6320af7abfa85c926da2900223ca",
+    "artifacts/cl1846_return_effect/games.json": "8d275ee3e2634d9e685e511f13df567b914f32f638309335a39584e67393abbb",
+    "artifacts/cl1852_rally_carry/624-0-carry.json.gz": "3e0bd7bfacefd2ed5936a5b0ef1740eaca8f1e53c77adc4108149a1a65c0b9da",
+    "artifacts/cl1852_rally_carry/624-1-carry.json.gz": "48151e7d9d607cd0cd28286ec0a4b4662179372a8d80499b40fbbd1ca1b51c20",
+    "artifacts/cl1852_rally_carry/624-2-carry.json.gz": "b3c139b8330653fad3e34dd7f7375ff1e39186f3fbcf6f0e3f2bc115765d3645",
+    "artifacts/cl1852_rally_carry/624-2-cold.json.gz": "1d40d80b29efda5baf476eb2b6e2a9272ecbff6dc2b479fe9c48774e967cefec",
+    "artifacts/cl1852_rally_carry/624-2-fixed.json.gz": "5515f1a3ea4afc363f39a7d4bf4223000e0feab73832382b5c6908680a56cf2f",
+    "artifacts/cl1852_rally_carry/624-2-miss.json.gz": "9c75f376d5892dbe2cec53a72b9ae231834d9750285ff766ce0bffb0ec10330b",
+    "artifacts/cl1852_rally_carry/624-2-reset.json.gz": "2c3217175aa0d5b46e1a8f9f2a47755ceebeee454c77a7d42e75b874894f38b7",
+    "artifacts/cl1852_rally_carry/624-3-carry.json.gz": "74d78c6c2702a9b82bf3e5d881d5ffe7ba45fe07b71ade695b983854fcedd31e",
+    "artifacts/cl1852_rally_carry/624-4-carry.json.gz": "160d790820104acc5c4cba9c50895d8cb35e5d3d25780e88c4387ca3f20e1788",
+    "artifacts/cl1852_rally_carry/624-5-carry.json.gz": "c82491d4e792becca23f30821c2269b1a8430c67070d309808e2d43d7858ba38",
+    "artifacts/cl1852_rally_carry/624-5-cold.json.gz": "2ba88f4cdd27e42416a7fa3c7a1072a6b5aa1e9d5f3958096d383c05c332ae21",
+    "artifacts/cl1852_rally_carry/624-5-fixed.json.gz": "804282743146e6117338cf8a8b66e4589a23ae3f5a3a6289f3b6ade542fd6a57",
+    "artifacts/cl1852_rally_carry/624-5-miss.json.gz": "ce92747719f111eb445e77737074af284eae46a75c0ca09aaf8edcaea451e335",
+    "artifacts/cl1852_rally_carry/624-5-reset.json.gz": "bbdbfada53fed1d1adcf62b0ba94c8404fa0f4150d42474cb7402212becf1dd1",
+    "artifacts/cl1852_rally_carry/624-6-carry.json.gz": "4b5d234581a6cddcfb64b1ae96592170aadc74fa6cd3e9ac7561b2faafccf658",
+    "artifacts/cl1852_rally_carry/624-7-carry.json.gz": "2b4febd93fc5cdb1ad6c3d4826af710438cb0d410ea398222fa98ba7f8c10938",
+    "artifacts/cl1852_rally_carry/624-7-fixed.json.gz": "15f072cca5814a336aecfd59696a4e4d444573a85e6bc747ca566fd326b5e3bc",
+    "artifacts/cl1852_rally_carry/624-7-reset.json.gz": "c58b5cee93bd4d0e152aa809e5717ea0849966b96bbdbbc6be28071abbd08ff8",
+    "artifacts/cl1852_rally_carry/651-0-carry.json.gz": "bdf00696837eec570db2dfdaa35b1c5953246b525aa20e521dd1e37ac5293515",
+    "artifacts/cl1852_rally_carry/651-0-cold.json.gz": "246b81889c029789e72c3d7ce60fa46024614a56be2dfd48a096709f348b806a",
+    "artifacts/cl1852_rally_carry/651-0-fixed.json.gz": "65a53d153a1351b8bf73f0be055af846256ae3c3a46d05b5ce0e0e64babb479b",
+    "artifacts/cl1852_rally_carry/651-0-miss.json.gz": "de40b468748b6564f6a2263284f96405a290ca1de4b766070a2ca2d5f966c733",
+    "artifacts/cl1852_rally_carry/651-1-carry.json.gz": "2ff51b4be9f48403d357c356b6a956e52b321935a06928cf9ba9eb3c629754fb",
+    "artifacts/cl1852_rally_carry/651-2-carry.json.gz": "38090da6305bef7b7fb4ac796d926287200e35d39ab9a8eb1e235165d792cb90",
+    "artifacts/cl1852_rally_carry/651-3-carry.json.gz": "c25edf01c5423d5b0d783064b14489f45db1c6b25f24fe6351f5b9f5487bfa4a",
+    "artifacts/cl1852_rally_carry/651-4-carry.json.gz": "5cfaaf6800c028d2621a18da6b1217206ca852c265e79be1438a4d03188032e2",
+    "artifacts/cl1852_rally_carry/651-5-carry.json.gz": "9c5a824dfae7908ec6798f800749d03745682bbcec1e6096f180c107c83b78b6",
+    "artifacts/cl1852_rally_carry/651-6-carry.json.gz": "8912cda783123a525f98cd66315ab1085c5353b07a812dfd4e6c35e6d154d7a9",
+    "artifacts/cl1852_rally_carry/651-6-cold.json.gz": "3b9b9c8ac38fa9b2874e0e54e686c31ae27f20726acde2938208bbeed103b40b",
+    "artifacts/cl1852_rally_carry/651-6-fixed.json.gz": "1c161b69195613404094bd2339b95e317161b1bcad5dd9415f4cf4a6100c14a7",
+    "artifacts/cl1852_rally_carry/651-6-miss.json.gz": "cae3112844cc8765cd4bf3e6b7762e3d399d883e2b1c662166ca63bdf25f5a12",
+    "artifacts/cl1852_rally_carry/651-6-reset.json.gz": "6a15f2ee249be7721b7760087e197960ead21260133482d4e79d188ebb30fdff",
+    "artifacts/cl1852_rally_carry/PROTOCOL.md": "a7b4e3a8d24a801cf863f2b8442f4b6655debbc8e297dea4806a900342194ec7",
+    "artifacts/cl1852_rally_carry/REACH.md": "1d5ce003c73a0a3adc1e9ea45f99695c65420a2928cd49940ed32f748ea0f2ae",
+    "artifacts/cl1852_rally_carry/RESOLUTION.md": "ae797564ad994fa406c95b0b6882f1bdf5534165c3d72b50de9f953e04426933",
+    "artifacts/cl1852_rally_carry/games.json.gz": "be1e4be88933f11e2f4c34745327130701d4c00cffc4a4357ba759b8a8ed9acb",
+    "artifacts/cl1852_rally_carry/lock.json": "16dbe279f91fded225e034f1cde0148eb6368c4d77e18ba4cd17eb4ce9c5b51b",
+    "artifacts/cl1852_rally_carry/results.json": "c73882cd039cfd00f114c1f2df364e23b529f2b36716c2a31a3cd88f7ad4eb2f",
+    "artifacts/cl1852_rally_carry/states.npz": "f5fdd73e3d22fbf94ad74fa20be6538c62c9529cd1d15a10ade7eafe5c42c0e8",
+    "artifacts/cl908_intercept_memory/train-0.json": "bdfdbad6519f81854585e1485b7be198f2eb9bf91d24f9cede41d931de153683",
+    "artifacts/cl908_intercept_memory/train-0.npz": "d7d07fd5f90007db11025a07c471547400e913d88c8a358d1ac9725b139ecf46",
+    "artifacts/cl908_intercept_memory/train-1.json": "3a43451e5ba92f77309d2f8a9e232ae9ad4602e546e5f385e22230ed101e9d15",
+    "artifacts/cl908_intercept_memory/train-1.npz": "379cf7d1e79554e100563a35130b97a6e92945c8ac5b708ae30244bdbdf46722",
+    "artifacts/cl908_intercept_memory/train-2.json": "a06ff76944911970d6ae9d68de43668190c694639f500196ee4125a841a7f0a1",
+    "artifacts/cl908_intercept_memory/train-2.npz": "7a25495230aba9067e20681716ec2e41a6d733feb4d55044ccbb49be1e263caf",
+    "artifacts/cl908_intercept_memory/train-3.json": "6b770cbc5001416cedac00537018aa7bdb89130f2c557c5e68bde939435e6b97",
+    "artifacts/cl908_intercept_memory/train-3.npz": "e13427856057aa5a093b63f1f970c52aa926a2c7ec704fc08ae750ab3545c3d4",
+    "artifacts/cl930_pace_games/original/live-1.json.gz": "e3e3141358c93ed8396795d6a1e69caf3fe2a924daa4894db4cd119d5e5e19b9",
+    "artifacts/tt2424_cl624_roster/allocation.json": "072154fd138df73e6955029fbf49f8930f5cceb8cd2ba8f8d966371d036bb7ad",
+    "artifacts/tt2425_cl651_roster/allocation.json": "623b5cb545251486ac32b46279fd8a864fc4a7f1a24df30c1229894c21f1bee3",
+    "artifacts/tt2427_cl909_roster/allocation.json": "94445a5caed70febe1e5baed50b2204cda22c511e5682d27dc2b5fadc53e3214",
+    "artifacts/tt2428_cl914_roster/allocation.json": "b7c683a035ee529f3a9ca1fce1917c7286e5f93f1862f7bdb5999f48fe54819b",
+    "artifacts/tt2429_cl930_roster/allocation.json": "1ceeaa1ebc17abc1868ec1426df12de28068ad7c5a6d06e7a6ff8a85c91ca6b0",
+    "artifacts/tt2430_cl1102_roster/allocation.json": "781d2b1d0c6c91179918cf5aa4c27bbb686f679a361b3ddba094a1c25167c091",
+    "artifacts/tt2433_cl1790_roster/allocation.json": "adecf37c9195eb1e229e8f08e9c980f0a614b361d0db54f92b72042e499399be",
+    "artifacts/tt476_teacher_capacity/protocol.json": "36eda8a5dfb30bc9a69f0173a83c4de54499d5ebdec05791fac5aac55f63b7a8",
+    "scripts/continual/arrival_clock.py": "8bdf04a098493bb36956562bdccdfa387c8676253e920aebcc238e3ef9916bf5",
+    "scripts/continual/center_panel.py": "7ac293f7b4a871d2f5f3c1038e3d095c16452cba4e96ec143a2d9ab29d5e629e",
+    "scripts/continual/early_motion.py": "70c4df0f22c2083227e527f2a061b7a511417447ddb73b1251935bf541c15e50",
+    "scripts/continual/forecast_competition.py": "d5fc215a2e8490ab049ee9400449c4cd5d7cc23673afd0f7a04728c6eb89bd96",
+    "scripts/continual/fresh_effort.py": "9377734a8d5d1b5f2d62f9e538ea1ac6cf582f050f49212fb336443e2c80461f",
+    "scripts/continual/intercept_games.py": "0b1e693238961a3fe78ec99d38f247c3ed4761fbf4867dca482ed072c1251eda",
+    "scripts/continual/intercept_memory.py": "7d454f2ac0760fa37f1f81254aee3a1d6e69f070967948d55f45b5e4ffd9cf78",
+    "scripts/continual/intercept_memory_trials.py": "d4fb5717a69ca08457f92898210322b31e3cdf20c24b654eef4bb2769bd0ee0c",
+    "scripts/continual/joint_pace.py": "ad6ef171f337bfb2eb7a423847065c5e96605ae95a6ea641cd77af876d0f5d06",
+    "scripts/continual/live_revision.py": "2e7d049357a3c5982ed6c29191c9c212b10ce18cdd86eb91268a8961ccdf090e",
+    "scripts/continual/live_stand.py": "7665c358d52e8ea7acd81cb6696add41768972a8a12febbdab54d29d5c994314",
+    "scripts/continual/opening.py": "f156e5eee01bf497abd7e289e9ea599a98c1d28d5489dbbd4406f2d8ae812517",
+    "scripts/continual/pace_games.py": "b6dea308cf1f302b63c810640d36012513c254238fa691e695e82917dc86fe92",
+    "scripts/continual/packet_revision.py": "833712a824b97526175b849c258336e50c6d383d49e581ff8d88e04d7267ed6d",
+    "scripts/continual/rally_carry.py": "d530ebb3d929e73371618f996d3ba95ef6e2815d76ed995c7eb3dac83f479b81",
+    "scripts/continual/rally_carry_native.py": "e8dd901f07b37f5e42f1f87b0cf3de5c9bee438ed532ed4481569deb3ccd4366",
+    "scripts/continual/rally_carry_score.py": "58de2fdd1ca12ff9b32f733785b9d029c9b2795459ebac6877eba21183a7e6e9",
+    "scripts/continual/rally_reuse_score.py": "310b044ee1ccea91664b9ca99b27667b822033b76805b71abff48b8ef046ffc4",
+    "scripts/continual/reply_value.py": "80f1ff806e8cfce9572914609702eca4a98c2476524ee705af0b7c979b955eb0",
+    "scripts/continual/timing_motion.py": "899b0bf0659c353a8c0f550aac8d48883aaf22064c05ea37952b9c8d26448a5f",
+    "scripts/continual/unassisted.py": "6b0a535b82db3e09082daacc0a623c5cfbaccf5507e21b029096eb0716efa2f4",
+    "scripts/experimental/tt1187_switch_games.py": "3d909ecc289045086d144a4202ebf2b3593b74dbce86a20bdaaaaa242d54882a",
+    "scripts/experimental/tt1188_switch_witness.py": "8917aeecadcaa9bbf57b2433c0669f5827025eaceb424e7bc0e0f0d1a78453cf",
+    "scripts/experimental/tt2260_low_after_high.py": "f1d5a565650ecf9ac4b7e3a222695c3f0c1275683fed4bd659d47b397762b9fd",
+    "scripts/experimental/tt452_dyna_course.py": "76b766af2bd0f409ce512202ac25ba0927b7fb02b49ebf4c8327372dfd8b84f6",
+    "scripts/experimental/tt462_streak_match.py": "0ce39cf708f15c3077fe616eb41ec79f9118899cc5c06ec7d8bf82c5f49f7c11",
+    "scripts/experimental/tt462_streak_witness.py": "8c8d2aa46bc89eb8ef42d939f18092fee5d534c0efc5df6c6b65a6534af2bfeb",
+    "scripts/experimental/tt516_practice_corpus.py": "5b6b59d3af72b1af3b2738ae70835efaed24a6eac75ed8136ce4611ccdc60186",
+    "scripts/experimental/tt546_install.py": "bb7024e869da0dd7cf81c3d1baa3a0e59ff13b3e6e660af167bc0097f4cb1e50",
+    "scripts/experimental/tt546_public_roi.py": "1e95613280561a34dc20de32eacf182629cf3370ce660b57846f3def50fb3fce",
+    "scripts/experimental/tt546_roi_pixels.cpp": "42bd5877d8420772fc8bd78dab6395b5b7e80fba228898ab18f8617a22aa08fb",
+    "scripts/experimental/tt549_signed_onset.py": "0c1e4bd43fa60cf79374b22c591b4be1736789106cd31cf47ab7accfe3cec27c"
+  }
+}

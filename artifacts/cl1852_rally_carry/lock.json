@@ -1,0 +1,478 @@
+{
+  "pins": {
+    "artifacts/cl1846_return_effect/branch-6.json.gz": "8d40eae41242a348aaedf56c5ea0697de89b6320af7abfa85c926da2900223ca",
+    "artifacts/cl1846_return_effect/games.json": "8d275ee3e2634d9e685e511f13df567b914f32f638309335a39584e67393abbb",
+    "artifacts/cl1852_rally_carry/PROTOCOL.md": "a7b4e3a8d24a801cf863f2b8442f4b6655debbc8e297dea4806a900342194ec7",
+    "artifacts/cl908_intercept_memory/train-0.json": "bdfdbad6519f81854585e1485b7be198f2eb9bf91d24f9cede41d931de153683",
+    "artifacts/cl908_intercept_memory/train-0.npz": "d7d07fd5f90007db11025a07c471547400e913d88c8a358d1ac9725b139ecf46",
+    "artifacts/cl908_intercept_memory/train-1.json": "3a43451e5ba92f77309d2f8a9e232ae9ad4602e546e5f385e22230ed101e9d15",
+    "artifacts/cl908_intercept_memory/train-1.npz": "379cf7d1e79554e100563a35130b97a6e92945c8ac5b708ae30244bdbdf46722",
+    "artifacts/cl908_intercept_memory/train-2.json": "a06ff76944911970d6ae9d68de43668190c694639f500196ee4125a841a7f0a1",
+    "artifacts/cl908_intercept_memory/train-2.npz": "7a25495230aba9067e20681716ec2e41a6d733feb4d55044ccbb49be1e263caf",
+    "artifacts/cl908_intercept_memory/train-3.json": "6b770cbc5001416cedac00537018aa7bdb89130f2c557c5e68bde939435e6b97",
+    "artifacts/cl908_intercept_memory/train-3.npz": "e13427856057aa5a093b63f1f970c52aa926a2c7ec704fc08ae750ab3545c3d4",
+    "artifacts/cl930_pace_games/original/live-1.json.gz": "e3e3141358c93ed8396795d6a1e69caf3fe2a924daa4894db4cd119d5e5e19b9",
+    "artifacts/tt2424_cl624_roster/allocation.json": "072154fd138df73e6955029fbf49f8930f5cceb8cd2ba8f8d966371d036bb7ad",
+    "artifacts/tt2425_cl651_roster/allocation.json": "623b5cb545251486ac32b46279fd8a864fc4a7f1a24df30c1229894c21f1bee3",
+    "artifacts/tt2427_cl909_roster/allocation.json": "94445a5caed70febe1e5baed50b2204cda22c511e5682d27dc2b5fadc53e3214",
+    "artifacts/tt2428_cl914_roster/allocation.json": "b7c683a035ee529f3a9ca1fce1917c7286e5f93f1862f7bdb5999f48fe54819b",
+    "artifacts/tt2429_cl930_roster/allocation.json": "1ceeaa1ebc17abc1868ec1426df12de28068ad7c5a6d06e7a6ff8a85c91ca6b0",
+    "artifacts/tt2430_cl1102_roster/allocation.json": "781d2b1d0c6c91179918cf5aa4c27bbb686f679a361b3ddba094a1c25167c091",
+    "artifacts/tt2433_cl1790_roster/allocation.json": "adecf37c9195eb1e229e8f08e9c980f0a614b361d0db54f92b72042e499399be",
+    "artifacts/tt476_teacher_capacity/protocol.json": "36eda8a5dfb30bc9a69f0173a83c4de54499d5ebdec05791fac5aac55f63b7a8",
+    "scripts/continual/arrival_clock.py": "8bdf04a098493bb36956562bdccdfa387c8676253e920aebcc238e3ef9916bf5",
+    "scripts/continual/center_panel.py": "7ac293f7b4a871d2f5f3c1038e3d095c16452cba4e96ec143a2d9ab29d5e629e",
+    "scripts/continual/early_motion.py": "70c4df0f22c2083227e527f2a061b7a511417447ddb73b1251935bf541c15e50",
+    "scripts/continual/forecast_competition.py": "d5fc215a2e8490ab049ee9400449c4cd5d7cc23673afd0f7a04728c6eb89bd96",
+    "scripts/continual/fresh_effort.py": "9377734a8d5d1b5f2d62f9e538ea1ac6cf582f050f49212fb336443e2c80461f",
+    "scripts/continual/intercept_games.py": "0b1e693238961a3fe78ec99d38f247c3ed4761fbf4867dca482ed072c1251eda",
+    "scripts/continual/intercept_memory.py": "7d454f2ac0760fa37f1f81254aee3a1d6e69f070967948d55f45b5e4ffd9cf78",
+    "scripts/continual/intercept_memory_trials.py": "d4fb5717a69ca08457f92898210322b31e3cdf20c24b654eef4bb2769bd0ee0c",
+    "scripts/continual/joint_pace.py": "ad6ef171f337bfb2eb7a423847065c5e96605ae95a6ea641cd77af876d0f5d06",
+    "scripts/continual/live_revision.py": "2e7d049357a3c5982ed6c29191c9c212b10ce18cdd86eb91268a8961ccdf090e",
+    "scripts/continual/live_stand.py": "7665c358d52e8ea7acd81cb6696add41768972a8a12febbdab54d29d5c994314",
+    "scripts/continual/opening.py": "f156e5eee01bf497abd7e289e9ea599a98c1d28d5489dbbd4406f2d8ae812517",
+    "scripts/continual/pace_games.py": "b6dea308cf1f302b63c810640d36012513c254238fa691e695e82917dc86fe92",
+    "scripts/continual/packet_revision.py": "833712a824b97526175b849c258336e50c6d383d49e581ff8d88e04d7267ed6d",
+    "scripts/continual/rally_carry.py": "d530ebb3d929e73371618f996d3ba95ef6e2815d76ed995c7eb3dac83f479b81",
+    "scripts/continual/rally_carry_native.py": "e8dd901f07b37f5e42f1f87b0cf3de5c9bee438ed532ed4481569deb3ccd4366",
+    "scripts/continual/rally_reuse_score.py": "310b044ee1ccea91664b9ca99b27667b822033b76805b71abff48b8ef046ffc4",
+    "scripts/continual/reply_value.py": "80f1ff806e8cfce9572914609702eca4a98c2476524ee705af0b7c979b955eb0",
+    "scripts/continual/unassisted.py": "6b0a535b82db3e09082daacc0a623c5cfbaccf5507e21b029096eb0716efa2f4",
+    "scripts/experimental/tt1187_switch_games.py": "3d909ecc289045086d144a4202ebf2b3593b74dbce86a20bdaaaaa242d54882a",
+    "scripts/experimental/tt1188_switch_witness.py": "8917aeecadcaa9bbf57b2433c0669f5827025eaceb424e7bc0e0f0d1a78453cf",
+    "scripts/experimental/tt2260_low_after_high.py": "f1d5a565650ecf9ac4b7e3a222695c3f0c1275683fed4bd659d47b397762b9fd",
+    "scripts/experimental/tt452_dyna_course.py": "76b766af2bd0f409ce512202ac25ba0927b7fb02b49ebf4c8327372dfd8b84f6",
+    "scripts/experimental/tt462_streak_match.py": "0ce39cf708f15c3077fe616eb41ec79f9118899cc5c06ec7d8bf82c5f49f7c11",
+    "scripts/experimental/tt462_streak_witness.py": "8c8d2aa46bc89eb8ef42d939f18092fee5d534c0efc5df6c6b65a6534af2bfeb",
+    "scripts/experimental/tt516_practice_corpus.py": "5b6b59d3af72b1af3b2738ae70835efaed24a6eac75ed8136ce4611ccdc60186",
+    "scripts/experimental/tt546_install.py": "bb7024e869da0dd7cf81c3d1baa3a0e59ff13b3e6e660af167bc0097f4cb1e50",
+    "scripts/experimental/tt546_public_roi.py": "1e95613280561a34dc20de32eacf182629cf3370ce660b57846f3def50fb3fce",
+    "scripts/experimental/tt546_roi_pixels.cpp": "42bd5877d8420772fc8bd78dab6395b5b7e80fba228898ab18f8617a22aa08fb",
+    "scripts/experimental/tt549_signed_onset.py": "0c1e4bd43fa60cf79374b22c591b4be1736789106cd31cf47ab7accfe3cec27c"
+  },
+  "priors": {
+    "lost": {
+      "cross": 395.06016550167755,
+      "last": 0.8923462220594136,
+      "norm": 422.26855369561804,
+      "value": 0.9355661510765658
+    },
+    "saved": {
+      "cross": 418.4830087593071,
+      "last": 0.15047856201627569,
+      "norm": 445.07587904208367,
+      "value": 0.9402509290325703
+    }
+  },
+  "ready": [
+    -0.018739514895045623,
+    -1.7453292519943222,
+    -1.6899999999973687,
+    1.5873654282042282,
+    -0.7202939324473441,
+    -0.1
+  ],
+  "rows": [
+    [
+      624,
+      0,
+      "carry"
+    ],
+    [
+      624,
+      0,
+      "fixed"
+    ],
+    [
+      624,
+      0,
+      "reset"
+    ],
+    [
+      624,
+      0,
+      "miss"
+    ],
+    [
+      624,
+      0,
+      "cold"
+    ],
+    [
+      651,
+      0,
+      "carry"
+    ],
+    [
+      651,
+      0,
+      "fixed"
+    ],
+    [
+      651,
+      0,
+      "reset"
+    ],
+    [
+      651,
+      0,
+      "miss"
+    ],
+    [
+      651,
+      0,
+      "cold"
+    ],
+    [
+      624,
+      1,
+      "carry"
+    ],
+    [
+      624,
+      1,
+      "fixed"
+    ],
+    [
+      624,
+      1,
+      "reset"
+    ],
+    [
+      624,
+      1,
+      "miss"
+    ],
+    [
+      624,
+      1,
+      "cold"
+    ],
+    [
+      651,
+      1,
+      "carry"
+    ],
+    [
+      651,
+      1,
+      "fixed"
+    ],
+    [
+      651,
+      1,
+      "reset"
+    ],
+    [
+      651,
+      1,
+      "miss"
+    ],
+    [
+      651,
+      1,
+      "cold"
+    ],
+    [
+      624,
+      2,
+      "carry"
+    ],
+    [
+      624,
+      2,
+      "fixed"
+    ],
+    [
+      624,
+      2,
+      "reset"
+    ],
+    [
+      624,
+      2,
+      "miss"
+    ],
+    [
+      624,
+      2,
+      "cold"
+    ],
+    [
+      651,
+      2,
+      "carry"
+    ],
+    [
+      651,
+      2,
+      "fixed"
+    ],
+    [
+      651,
+      2,
+      "reset"
+    ],
+    [
+      651,
+      2,
+      "miss"
+    ],
+    [
+      651,
+      2,
+      "cold"
+    ],
+    [
+      624,
+      3,
+      "carry"
+    ],
+    [
+      624,
+      3,
+      "fixed"
+    ],
+    [
+      624,
+      3,
+      "reset"
+    ],
+    [
+      624,
+      3,
+      "miss"
+    ],
+    [
+      624,
+      3,
+      "cold"
+    ],
+    [
+      651,
+      3,
+      "carry"
+    ],
+    [
+      651,
+      3,
+      "fixed"
+    ],
+    [
+      651,
+      3,
+      "reset"
+    ],
+    [
+      651,
+      3,
+      "miss"
+    ],
+    [
+      651,
+      3,
+      "cold"
+    ],
+    [
+      624,
+      4,
+      "carry"
+    ],
+    [
+      624,
+      4,
+      "fixed"
+    ],
+    [
+      624,
+      4,
+      "reset"
+    ],
+    [
+      624,
+      4,
+      "miss"
+    ],
+    [
+      624,
+      4,
+      "cold"
+    ],
+    [
+      651,
+      4,
+      "carry"
+    ],
+    [
+      651,
+      4,
+      "fixed"
+    ],
+    [
+      651,
+      4,
+      "reset"
+    ],
+    [
+      651,
+      4,
+      "miss"
+    ],
+    [
+      651,
+      4,
+      "cold"
+    ],
+    [
+      624,
+      5,
+      "carry"
+    ],
+    [
+      624,
+      5,
+      "fixed"
+    ],
+    [
+      624,
+      5,
+      "reset"
+    ],
+    [
+      624,
+      5,
+      "miss"
+    ],
+    [
+      624,
+      5,
+      "cold"
+    ],
+    [
+      651,
+      5,
+      "carry"
+    ],
+    [
+      651,
+      5,
+      "fixed"
+    ],
+    [
+      651,
+      5,
+      "reset"
+    ],
+    [
+      651,
+      5,
+      "miss"
+    ],
+    [
+      651,
+      5,
+      "cold"
+    ],
+    [
+      624,
+      6,
+      "carry"
+    ],
+    [
+      624,
+      6,
+      "fixed"
+    ],
+    [
+      624,
+      6,
+      "reset"
+    ],
+    [
+      624,
+      6,
+      "miss"
+    ],
+    [
+      624,
+      6,
+      "cold"
+    ],
+    [
+      651,
+      6,
+      "carry"
+    ],
+    [
+      651,
+      6,
+      "fixed"
+    ],
+    [
+      651,
+      6,
+      "reset"
+    ],
+    [
+      651,
+      6,
+      "miss"
+    ],
+    [
+      651,
+      6,
+      "cold"
+    ],
+    [
+      624,
+      7,
+      "carry"
+    ],
+    [
+      624,
+      7,
+      "fixed"
+    ],
+    [
+      624,
+      7,
+      "reset"
+    ],
+    [
+      624,
+      7,
+      "miss"
+    ],
+    [
+      624,
+      7,
+      "cold"
+    ],
+    [
+      651,
+      7,
+      "carry"
+    ],
+    [
+      651,
+      7,
+      "fixed"
+    ],
+    [
+      651,
+      7,
+      "reset"
+    ],
+    [
+      651,
+      7,
+      "miss"
+    ],
+    [
+      651,
+      7,
+      "cold"
+    ]
+  ]
+}

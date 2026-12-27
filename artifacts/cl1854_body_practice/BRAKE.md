@@ -1,0 +1,7 @@
+# CL1854 · Independent check of the budget alone
+
+The [speed intervention](SPEED.md) failed. Total error was 2.365 vs raw 2.270, even with fewer measured rapid turns. Its budget-only ablation kept the earlier one-read brake, matched speed and scored 2.182, with extra post-stop travel. That evidence is exploratory. Repeat this unchanged ablation on new development histories to measure the value of learning under comparable command speeds.
+
+Use the same 24 × 8 mixed design with seed 1854002. Test raw and CL1851, the budget alone with all original controls and the combined limiter from the failed speed experiment. No new controller. Keep the original accuracy, speed, turn, jerk, post-request travel, learning and retention criteria from SPEED.md, now applying them to the budget-only actor. Preserve the fixed-time stopping comparisons.
+
+For diagnosis, copy the budget-only command history and independently replay with only the first read of the final zero-request interval changed to immediate mandatory braking. Hold fixed all later zero increments. Compare total, hold and final errors, post-request travel and the 100 and 500 ms positions. Grade only this intervention, without updating any actor or giving the stopping time to a learner. It isolates the final read in a known prefix. The difference from the paired immediate-braking actor may also include earlier zero-axis requests and experience from previous trials. No claim about mechanical safety or generalization beyond the artificial test family.

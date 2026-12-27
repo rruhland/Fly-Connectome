@@ -1,0 +1,2599 @@
+{
+  "panels": {
+    "short": {
+      "all": {
+        "n": 5,
+        "scores": {
+          "carry": {
+            "legal": 5,
+            "heights": [
+              5,
+              5,
+              5
+            ],
+            "stable": 5,
+            "contacts": 5
+          },
+          "grid_carry": {
+            "legal": 5,
+            "heights": [
+              5,
+              5,
+              5
+            ],
+            "stable": 5,
+            "contacts": 5
+          },
+          "fixed": {
+            "legal": 5,
+            "heights": [
+              5,
+              5,
+              5
+            ],
+            "stable": 5,
+            "contacts": 5
+          },
+          "grid_fixed": {
+            "legal": 5,
+            "heights": [
+              5,
+              5,
+              5
+            ],
+            "stable": 5,
+            "contacts": 5
+          },
+          "reset": {
+            "legal": 5,
+            "heights": [
+              5,
+              5,
+              5
+            ],
+            "stable": 5,
+            "contacts": 5
+          },
+          "grid_reset": {
+            "legal": 5,
+            "heights": [
+              5,
+              5,
+              5
+            ],
+            "stable": 5,
+            "contacts": 5
+          },
+          "miss": {
+            "legal": 5,
+            "heights": [
+              5,
+              5,
+              5
+            ],
+            "stable": 5,
+            "contacts": 5
+          },
+          "grid_miss": {
+            "legal": 5,
+            "heights": [
+              5,
+              5,
+              5
+            ],
+            "stable": 5,
+            "contacts": 5
+          },
+          "cold": {
+            "legal": 4,
+            "heights": [
+              4,
+              4,
+              5
+            ],
+            "stable": 4,
+            "contacts": 5
+          },
+          "grid_cold": {
+            "legal": 4,
+            "heights": [
+              4,
+              4,
+              4
+            ],
+            "stable": 4,
+            "contacts": 5
+          },
+          "unit": {
+            "legal": 5,
+            "heights": [
+              5,
+              5,
+              5
+            ],
+            "stable": 5,
+            "contacts": 5
+          },
+          "grid_unit": {
+            "legal": 5,
+            "heights": [
+              5,
+              5,
+              5
+            ],
+            "stable": 5,
+            "contacts": 5
+          },
+          "none": {
+            "legal": 2,
+            "heights": [
+              2,
+              3,
+              2
+            ],
+            "stable": 2,
+            "contacts": 5
+          },
+          "grid_none": {
+            "legal": 3,
+            "heights": [
+              3,
+              3,
+              2
+            ],
+            "stable": 2,
+            "contacts": 5
+          }
+        },
+        "vs": {
+          "fixed": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 5,
+            "moved": 5,
+            "median_count": [
+              0.36471343850687526,
+              0.39729296533813596
+            ],
+            "max_count": [
+              1.577537088137524,
+              1.3464687078589317
+            ],
+            "below_count": [
+              4,
+              4
+            ]
+          },
+          "reset": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 4,
+            "moved": 4,
+            "median_count": [
+              0.32553700521723117,
+              0.3556059808295839
+            ],
+            "max_count": [
+              0.7132501100133095,
+              0.6099025255614889
+            ],
+            "below_count": [
+              5,
+              5
+            ]
+          },
+          "miss": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 5,
+            "moved": 5,
+            "median_count": [
+              0.3855229149548747,
+              0.40332311365704204
+            ],
+            "max_count": [
+              0.5964826184327762,
+              0.5101748284757601
+            ],
+            "below_count": [
+              5,
+              5
+            ]
+          },
+          "cold": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "leg": 4,
+                "delta": 1,
+                "wins": [
+                  5,
+                  9
+                ]
+              }
+            ],
+            "net": 1,
+            "losses": 0,
+            "omit": 0,
+            "different": 5,
+            "moved": 5,
+            "median_count": [
+              16.273192086352093,
+              17.615262762971987
+            ],
+            "max_count": [
+              45.307858394718856,
+              45.71146958765539
+            ],
+            "below_count": [
+              0,
+              0
+            ]
+          },
+          "unit": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 5,
+            "moved": 5,
+            "median_count": [
+              3.2976381188077037,
+              3.7375646629191652
+            ],
+            "max_count": [
+              10.543639006161765,
+              10.573504865378132
+            ],
+            "below_count": [
+              2,
+              2
+            ]
+          },
+          "none": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "leg": 4,
+                "delta": 1,
+                "wins": [
+                  0,
+                  9
+                ]
+              },
+              {
+                "key": "624-5-carry",
+                "leg": 12,
+                "delta": 1,
+                "wins": [
+                  0,
+                  9
+                ]
+              },
+              {
+                "key": "651-6-carry",
+                "leg": 6,
+                "delta": 1,
+                "wins": [
+                  4,
+                  9
+                ]
+              }
+            ],
+            "net": 3,
+            "losses": 0,
+            "omit": 1,
+            "different": 5,
+            "moved": 5,
+            "median_count": [
+              94.13997008918102,
+              87.48137237058084
+            ],
+            "max_count": [
+              141.5965005177968,
+              113.7090245738982
+            ],
+            "below_count": [
+              0,
+              0
+            ]
+          }
+        },
+        "grid": {
+          "fixed": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 2,
+            "moved": 2,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              3.000000000000026,
+              3.784784746991291
+            ],
+            "below_count": [
+              3,
+              3
+            ]
+          },
+          "reset": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 2,
+            "moved": 2,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              3.000000000000026,
+              3.7622915543765414
+            ],
+            "below_count": [
+              3,
+              3
+            ]
+          },
+          "miss": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 2,
+            "moved": 2,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              3.000000000000026,
+              3.102868045635186
+            ],
+            "below_count": [
+              3,
+              3
+            ]
+          },
+          "cold": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "leg": 4,
+                "delta": 1,
+                "wins": [
+                  0,
+                  9
+                ]
+              }
+            ],
+            "net": 1,
+            "losses": 0,
+            "omit": 0,
+            "different": 5,
+            "moved": 5,
+            "median_count": [
+              21.00000000000004,
+              18.80096314383784
+            ],
+            "max_count": [
+              45.999999999999986,
+              43.49422730908152
+            ],
+            "below_count": [
+              0,
+              0
+            ]
+          },
+          "unit": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 5,
+            "moved": 3,
+            "median_count": [
+              4.0,
+              4.100399673869434
+            ],
+            "max_count": [
+              10.999999999999998,
+              7.3797517636453005
+            ],
+            "below_count": [
+              2,
+              2
+            ]
+          },
+          "none": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "leg": 4,
+                "delta": 1,
+                "wins": [
+                  0,
+                  9
+                ]
+              },
+              {
+                "key": "624-5-carry",
+                "leg": 12,
+                "delta": 1,
+                "wins": [
+                  0,
+                  9
+                ]
+              }
+            ],
+            "net": 2,
+            "losses": 0,
+            "omit": 0,
+            "different": 5,
+            "moved": 5,
+            "median_count": [
+              96.99999999999993,
+              91.6845452460347
+            ],
+            "max_count": [
+              139.0,
+              111.83094794518573
+            ],
+            "below_count": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "624": {
+        "n": 3,
+        "scores": {
+          "carry": {
+            "legal": 3,
+            "heights": [
+              3,
+              3,
+              3
+            ],
+            "stable": 3,
+            "contacts": 3
+          },
+          "grid_carry": {
+            "legal": 3,
+            "heights": [
+              3,
+              3,
+              3
+            ],
+            "stable": 3,
+            "contacts": 3
+          },
+          "fixed": {
+            "legal": 3,
+            "heights": [
+              3,
+              3,
+              3
+            ],
+            "stable": 3,
+            "contacts": 3
+          },
+          "grid_fixed": {
+            "legal": 3,
+            "heights": [
+              3,
+              3,
+              3
+            ],
+            "stable": 3,
+            "contacts": 3
+          },
+          "reset": {
+            "legal": 3,
+            "heights": [
+              3,
+              3,
+              3
+            ],
+            "stable": 3,
+            "contacts": 3
+          },
+          "grid_reset": {
+            "legal": 3,
+            "heights": [
+              3,
+              3,
+              3
+            ],
+            "stable": 3,
+            "contacts": 3
+          },
+          "miss": {
+            "legal": 3,
+            "heights": [
+              3,
+              3,
+              3
+            ],
+            "stable": 3,
+            "contacts": 3
+          },
+          "grid_miss": {
+            "legal": 3,
+            "heights": [
+              3,
+              3,
+              3
+            ],
+            "stable": 3,
+            "contacts": 3
+          },
+          "cold": {
+            "legal": 2,
+            "heights": [
+              2,
+              2,
+              3
+            ],
+            "stable": 2,
+            "contacts": 3
+          },
+          "grid_cold": {
+            "legal": 2,
+            "heights": [
+              2,
+              2,
+              2
+            ],
+            "stable": 2,
+            "contacts": 3
+          },
+          "unit": {
+            "legal": 3,
+            "heights": [
+              3,
+              3,
+              3
+            ],
+            "stable": 3,
+            "contacts": 3
+          },
+          "grid_unit": {
+            "legal": 3,
+            "heights": [
+              3,
+              3,
+              3
+            ],
+            "stable": 3,
+            "contacts": 3
+          },
+          "none": {
+            "legal": 1,
+            "heights": [
+              1,
+              1,
+              1
+            ],
+            "stable": 1,
+            "contacts": 3
+          },
+          "grid_none": {
+            "legal": 1,
+            "heights": [
+              1,
+              1,
+              1
+            ],
+            "stable": 1,
+            "contacts": 3
+          }
+        },
+        "vs": {
+          "fixed": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 3,
+            "moved": 3,
+            "median_count": [
+              0.5556681337274553,
+              0.5569249472308073
+            ],
+            "max_count": [
+              1.577537088137524,
+              1.3464687078589317
+            ],
+            "below_count": [
+              2,
+              2
+            ]
+          },
+          "reset": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 3,
+            "moved": 3,
+            "median_count": [
+              0.48332658695305186,
+              0.48442144911769247
+            ],
+            "max_count": [
+              0.7132501100133095,
+              0.6099025255614889
+            ],
+            "below_count": [
+              3,
+              3
+            ]
+          },
+          "miss": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 3,
+            "moved": 3,
+            "median_count": [
+              0.40240988669873295,
+              0.40332311365704204
+            ],
+            "max_count": [
+              0.5964826184327762,
+              0.5101748284757601
+            ],
+            "below_count": [
+              3,
+              3
+            ]
+          },
+          "cold": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "leg": 4,
+                "delta": 1,
+                "wins": [
+                  5,
+                  9
+                ]
+              }
+            ],
+            "net": 1,
+            "losses": 0,
+            "omit": 0,
+            "different": 3,
+            "moved": 3,
+            "median_count": [
+              22.235740198944818,
+              20.157990223387134
+            ],
+            "max_count": [
+              45.307858394718856,
+              45.71146958765539
+            ],
+            "below_count": [
+              0,
+              0
+            ]
+          },
+          "unit": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 3,
+            "moved": 3,
+            "median_count": [
+              8.196620797659882,
+              7.35743824513051
+            ],
+            "max_count": [
+              10.543639006161765,
+              10.573504865378132
+            ],
+            "below_count": [
+              1,
+              1
+            ]
+          },
+          "none": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "leg": 4,
+                "delta": 1,
+                "wins": [
+                  0,
+                  9
+                ]
+              },
+              {
+                "key": "624-5-carry",
+                "leg": 12,
+                "delta": 1,
+                "wins": [
+                  0,
+                  9
+                ]
+              }
+            ],
+            "net": 2,
+            "losses": 0,
+            "omit": 0,
+            "different": 3,
+            "moved": 3,
+            "median_count": [
+              105.37170091058067,
+              106.03586455938104
+            ],
+            "max_count": [
+              141.5965005177968,
+              113.7090245738982
+            ],
+            "below_count": [
+              0,
+              0
+            ]
+          }
+        },
+        "grid": {
+          "fixed": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 1,
+            "moved": 1,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              3.000000000000026,
+              3.784784746991291
+            ],
+            "below_count": [
+              2,
+              2
+            ]
+          },
+          "reset": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 1,
+            "moved": 1,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              3.000000000000026,
+              3.7622915543765414
+            ],
+            "below_count": [
+              2,
+              2
+            ]
+          },
+          "miss": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 1,
+            "moved": 1,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              3.000000000000026,
+              3.102868045635186
+            ],
+            "below_count": [
+              2,
+              2
+            ]
+          },
+          "cold": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "leg": 4,
+                "delta": 1,
+                "wins": [
+                  0,
+                  9
+                ]
+              }
+            ],
+            "net": 1,
+            "losses": 0,
+            "omit": 0,
+            "different": 3,
+            "moved": 3,
+            "median_count": [
+              23.000000000000103,
+              18.80096314383784
+            ],
+            "max_count": [
+              45.999999999999986,
+              43.49422730908152
+            ],
+            "below_count": [
+              0,
+              0
+            ]
+          },
+          "unit": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 3,
+            "moved": 2,
+            "median_count": [
+              8.000000000000117,
+              7.135793488843962
+            ],
+            "max_count": [
+              10.999999999999998,
+              7.3797517636453005
+            ],
+            "below_count": [
+              1,
+              1
+            ]
+          },
+          "none": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "leg": 4,
+                "delta": 1,
+                "wins": [
+                  0,
+                  9
+                ]
+              },
+              {
+                "key": "624-5-carry",
+                "leg": 12,
+                "delta": 1,
+                "wins": [
+                  0,
+                  9
+                ]
+              }
+            ],
+            "net": 2,
+            "losses": 0,
+            "omit": 0,
+            "different": 3,
+            "moved": 3,
+            "median_count": [
+              111.0000000000001,
+              111.38701143912208
+            ],
+            "max_count": [
+              139.0,
+              111.83094794518573
+            ],
+            "below_count": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "651": {
+        "n": 2,
+        "scores": {
+          "carry": {
+            "legal": 2,
+            "heights": [
+              2,
+              2,
+              2
+            ],
+            "stable": 2,
+            "contacts": 2
+          },
+          "grid_carry": {
+            "legal": 2,
+            "heights": [
+              2,
+              2,
+              2
+            ],
+            "stable": 2,
+            "contacts": 2
+          },
+          "fixed": {
+            "legal": 2,
+            "heights": [
+              2,
+              2,
+              2
+            ],
+            "stable": 2,
+            "contacts": 2
+          },
+          "grid_fixed": {
+            "legal": 2,
+            "heights": [
+              2,
+              2,
+              2
+            ],
+            "stable": 2,
+            "contacts": 2
+          },
+          "reset": {
+            "legal": 2,
+            "heights": [
+              2,
+              2,
+              2
+            ],
+            "stable": 2,
+            "contacts": 2
+          },
+          "grid_reset": {
+            "legal": 2,
+            "heights": [
+              2,
+              2,
+              2
+            ],
+            "stable": 2,
+            "contacts": 2
+          },
+          "miss": {
+            "legal": 2,
+            "heights": [
+              2,
+              2,
+              2
+            ],
+            "stable": 2,
+            "contacts": 2
+          },
+          "grid_miss": {
+            "legal": 2,
+            "heights": [
+              2,
+              2,
+              2
+            ],
+            "stable": 2,
+            "contacts": 2
+          },
+          "cold": {
+            "legal": 2,
+            "heights": [
+              2,
+              2,
+              2
+            ],
+            "stable": 2,
+            "contacts": 2
+          },
+          "grid_cold": {
+            "legal": 2,
+            "heights": [
+              2,
+              2,
+              2
+            ],
+            "stable": 2,
+            "contacts": 2
+          },
+          "unit": {
+            "legal": 2,
+            "heights": [
+              2,
+              2,
+              2
+            ],
+            "stable": 2,
+            "contacts": 2
+          },
+          "grid_unit": {
+            "legal": 2,
+            "heights": [
+              2,
+              2,
+              2
+            ],
+            "stable": 2,
+            "contacts": 2
+          },
+          "none": {
+            "legal": 1,
+            "heights": [
+              1,
+              2,
+              1
+            ],
+            "stable": 1,
+            "contacts": 2
+          },
+          "grid_none": {
+            "legal": 2,
+            "heights": [
+              2,
+              2,
+              1
+            ],
+            "stable": 1,
+            "contacts": 2
+          }
+        },
+        "vs": {
+          "fixed": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 2,
+            "moved": 2,
+            "median_count": [
+              0.18240455338025857,
+              0.19869398696468987
+            ],
+            "max_count": [
+              0.36471343850687526,
+              0.39729296533813596
+            ],
+            "below_count": [
+              2,
+              2
+            ]
+          },
+          "reset": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 1,
+            "moved": 1,
+            "median_count": [
+              0.16276850260861558,
+              0.17780299041479194
+            ],
+            "max_count": [
+              0.32553700521723117,
+              0.3556059808295839
+            ],
+            "below_count": [
+              2,
+              2
+            ]
+          },
+          "miss": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 2,
+            "moved": 2,
+            "median_count": [
+              0.20668328004771672,
+              0.22354070191284042
+            ],
+            "max_count": [
+              0.3855229149548747,
+              0.41943056988523436
+            ],
+            "below_count": [
+              2,
+              2
+            ]
+          },
+          "cold": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 2,
+            "moved": 2,
+            "median_count": [
+              10.72223395971013,
+              11.469563826343117
+            ],
+            "max_count": [
+              16.273192086352093,
+              17.615262762971987
+            ],
+            "below_count": [
+              0,
+              0
+            ]
+          },
+          "unit": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 2,
+            "moved": 2,
+            "median_count": [
+              1.8262668584081048,
+              2.04507636830049
+            ],
+            "max_count": [
+              3.2976381188077037,
+              3.7375646629191652
+            ],
+            "below_count": [
+              1,
+              1
+            ]
+          },
+          "none": {
+            "changes": [
+              {
+                "key": "651-6-carry",
+                "leg": 6,
+                "delta": 1,
+                "wins": [
+                  4,
+                  9
+                ]
+              }
+            ],
+            "net": 1,
+            "losses": 0,
+            "omit": 0,
+            "different": 2,
+            "moved": 2,
+            "median_count": [
+              49.67882474771454,
+              46.42655204685555
+            ],
+            "max_count": [
+              94.13997008918102,
+              87.48137237058084
+            ],
+            "below_count": [
+              0,
+              0
+            ]
+          }
+        },
+        "grid": {
+          "fixed": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 1,
+            "moved": 1,
+            "median_count": [
+              0.5000000000000526,
+              1.3689134459068755
+            ],
+            "max_count": [
+              1.0000000000001052,
+              2.737826891813751
+            ],
+            "below_count": [
+              1,
+              1
+            ]
+          },
+          "reset": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 1,
+            "moved": 1,
+            "median_count": [
+              0.5000000000000526,
+              1.3689134459068755
+            ],
+            "max_count": [
+              1.0000000000001052,
+              2.737826891813751
+            ],
+            "below_count": [
+              1,
+              1
+            ]
+          },
+          "miss": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 1,
+            "moved": 1,
+            "median_count": [
+              0.5000000000000526,
+              1.3689134459068755
+            ],
+            "max_count": [
+              1.0000000000001052,
+              2.737826891813751
+            ],
+            "below_count": [
+              1,
+              1
+            ]
+          },
+          "cold": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 2,
+            "moved": 2,
+            "median_count": [
+              13.500000000000046,
+              13.408154904861508
+            ],
+            "max_count": [
+              21.00000000000004,
+              21.126379613657427
+            ],
+            "below_count": [
+              0,
+              0
+            ]
+          },
+          "unit": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 2,
+            "moved": 1,
+            "median_count": [
+              2.0,
+              2.050199836934717
+            ],
+            "max_count": [
+              4.0,
+              4.100399673869434
+            ],
+            "below_count": [
+              1,
+              1
+            ]
+          },
+          "none": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 2,
+            "moved": 2,
+            "median_count": [
+              51.49999999999999,
+              48.687237721050145
+            ],
+            "max_count": [
+              96.99999999999993,
+              91.6845452460347
+            ],
+            "below_count": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "long": {
+      "all": {
+        "n": 60,
+        "scores": {
+          "carry": {
+            "legal": 46,
+            "heights": [
+              46,
+              51,
+              50
+            ],
+            "stable": 42,
+            "contacts": 54
+          },
+          "grid_carry": {
+            "legal": 47,
+            "heights": [
+              47,
+              51,
+              49
+            ],
+            "stable": 42,
+            "contacts": 54
+          },
+          "fixed": {
+            "legal": 46,
+            "heights": [
+              46,
+              51,
+              50
+            ],
+            "stable": 42,
+            "contacts": 54
+          },
+          "grid_fixed": {
+            "legal": 47,
+            "heights": [
+              47,
+              51,
+              49
+            ],
+            "stable": 42,
+            "contacts": 54
+          },
+          "reset": {
+            "legal": 46,
+            "heights": [
+              46,
+              51,
+              50
+            ],
+            "stable": 42,
+            "contacts": 54
+          },
+          "grid_reset": {
+            "legal": 47,
+            "heights": [
+              47,
+              51,
+              49
+            ],
+            "stable": 42,
+            "contacts": 54
+          },
+          "miss": {
+            "legal": 46,
+            "heights": [
+              46,
+              51,
+              50
+            ],
+            "stable": 42,
+            "contacts": 54
+          },
+          "grid_miss": {
+            "legal": 47,
+            "heights": [
+              47,
+              51,
+              49
+            ],
+            "stable": 42,
+            "contacts": 54
+          },
+          "cold": {
+            "legal": 46,
+            "heights": [
+              46,
+              51,
+              49
+            ],
+            "stable": 41,
+            "contacts": 54
+          },
+          "grid_cold": {
+            "legal": 47,
+            "heights": [
+              47,
+              51,
+              49
+            ],
+            "stable": 42,
+            "contacts": 54
+          },
+          "unit": {
+            "legal": 46,
+            "heights": [
+              46,
+              51,
+              50
+            ],
+            "stable": 42,
+            "contacts": 54
+          },
+          "grid_unit": {
+            "legal": 47,
+            "heights": [
+              47,
+              51,
+              49
+            ],
+            "stable": 42,
+            "contacts": 54
+          },
+          "none": {
+            "legal": 46,
+            "heights": [
+              46,
+              51,
+              50
+            ],
+            "stable": 42,
+            "contacts": 54
+          },
+          "grid_none": {
+            "legal": 47,
+            "heights": [
+              47,
+              51,
+              49
+            ],
+            "stable": 42,
+            "contacts": 54
+          }
+        },
+        "vs": {
+          "fixed": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 60,
+            "moved": 60,
+            "median_count": [
+              0.004373218617590452,
+              0.004329228314164931
+            ],
+            "max_count": [
+              0.3329841820666524,
+              0.322945710164315
+            ],
+            "below_count": [
+              60,
+              60
+            ]
+          },
+          "reset": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 55,
+            "moved": 55,
+            "median_count": [
+              0.0023723128652321456,
+              0.002458123037015238
+            ],
+            "max_count": [
+              0.10428682036238497,
+              0.10443702031378232
+            ],
+            "below_count": [
+              60,
+              60
+            ]
+          },
+          "miss": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 60,
+            "moved": 60,
+            "median_count": [
+              0.003579155109569211,
+              0.003567575021029423
+            ],
+            "max_count": [
+              0.20411713430095116,
+              0.22169319913391328
+            ],
+            "below_count": [
+              60,
+              60
+            ]
+          },
+          "cold": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 60,
+            "moved": 60,
+            "median_count": [
+              0.19468000920961517,
+              0.1707647073283436
+            ],
+            "max_count": [
+              22.091408190585064,
+              23.55863079895756
+            ],
+            "below_count": [
+              45,
+              44
+            ]
+          },
+          "unit": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 60,
+            "moved": 60,
+            "median_count": [
+              0.042348407372623964,
+              0.04221123813187662
+            ],
+            "max_count": [
+              2.581618931404476,
+              2.7679156252800863
+            ],
+            "below_count": [
+              57,
+              57
+            ]
+          },
+          "none": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 60,
+            "moved": 60,
+            "median_count": [
+              0.8007888980801212,
+              0.7982891995198389
+            ],
+            "max_count": [
+              47.4780310204444,
+              48.152041653617566
+            ],
+            "below_count": [
+              32,
+              32
+            ]
+          }
+        },
+        "grid": {
+          "fixed": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 3,
+            "moved": 2,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              1.000000000000001,
+              1.0773477979923523
+            ],
+            "below_count": [
+              59,
+              59
+            ]
+          },
+          "reset": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 2,
+            "moved": 2,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              1.000000000000001,
+              1.0773477979923523
+            ],
+            "below_count": [
+              59,
+              59
+            ]
+          },
+          "miss": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 2,
+            "moved": 2,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              1.000000000000001,
+              1.0773477979923523
+            ],
+            "below_count": [
+              59,
+              59
+            ]
+          },
+          "cold": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 38,
+            "moved": 17,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              19.999999999999932,
+              22.2161232344363
+            ],
+            "below_count": [
+              43,
+              44
+            ]
+          },
+          "unit": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 24,
+            "moved": 11,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              15.999999999999982,
+              9.10036133678093
+            ],
+            "below_count": [
+              49,
+              50
+            ]
+          },
+          "none": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 47,
+            "moved": 30,
+            "median_count": [
+              0.5000000000000164,
+              0.0
+            ],
+            "max_count": [
+              45.0000000000001,
+              45.77244949865933
+            ],
+            "below_count": [
+              30,
+              31
+            ]
+          }
+        }
+      },
+      "624": {
+        "n": 37,
+        "scores": {
+          "carry": {
+            "legal": 30,
+            "heights": [
+              30,
+              32,
+              34
+            ],
+            "stable": 27,
+            "contacts": 35
+          },
+          "grid_carry": {
+            "legal": 31,
+            "heights": [
+              31,
+              32,
+              33
+            ],
+            "stable": 27,
+            "contacts": 35
+          },
+          "fixed": {
+            "legal": 30,
+            "heights": [
+              30,
+              32,
+              34
+            ],
+            "stable": 27,
+            "contacts": 35
+          },
+          "grid_fixed": {
+            "legal": 31,
+            "heights": [
+              31,
+              32,
+              33
+            ],
+            "stable": 27,
+            "contacts": 35
+          },
+          "reset": {
+            "legal": 30,
+            "heights": [
+              30,
+              32,
+              34
+            ],
+            "stable": 27,
+            "contacts": 35
+          },
+          "grid_reset": {
+            "legal": 31,
+            "heights": [
+              31,
+              32,
+              33
+            ],
+            "stable": 27,
+            "contacts": 35
+          },
+          "miss": {
+            "legal": 30,
+            "heights": [
+              30,
+              32,
+              34
+            ],
+            "stable": 27,
+            "contacts": 35
+          },
+          "grid_miss": {
+            "legal": 31,
+            "heights": [
+              31,
+              32,
+              33
+            ],
+            "stable": 27,
+            "contacts": 35
+          },
+          "cold": {
+            "legal": 30,
+            "heights": [
+              30,
+              32,
+              33
+            ],
+            "stable": 26,
+            "contacts": 35
+          },
+          "grid_cold": {
+            "legal": 31,
+            "heights": [
+              31,
+              32,
+              33
+            ],
+            "stable": 27,
+            "contacts": 35
+          },
+          "unit": {
+            "legal": 30,
+            "heights": [
+              30,
+              32,
+              34
+            ],
+            "stable": 27,
+            "contacts": 35
+          },
+          "grid_unit": {
+            "legal": 31,
+            "heights": [
+              31,
+              32,
+              33
+            ],
+            "stable": 27,
+            "contacts": 35
+          },
+          "none": {
+            "legal": 30,
+            "heights": [
+              30,
+              32,
+              34
+            ],
+            "stable": 27,
+            "contacts": 35
+          },
+          "grid_none": {
+            "legal": 31,
+            "heights": [
+              31,
+              32,
+              33
+            ],
+            "stable": 27,
+            "contacts": 35
+          }
+        },
+        "vs": {
+          "fixed": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 37,
+            "moved": 37,
+            "median_count": [
+              0.008214849639244973,
+              0.008143015284984786
+            ],
+            "max_count": [
+              0.3329841820666524,
+              0.322945710164315
+            ],
+            "below_count": [
+              37,
+              37
+            ]
+          },
+          "reset": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 34,
+            "moved": 34,
+            "median_count": [
+              0.0036328668296813954,
+              0.0036217313476066782
+            ],
+            "max_count": [
+              0.10428682036238497,
+              0.10443702031378232
+            ],
+            "below_count": [
+              37,
+              37
+            ]
+          },
+          "miss": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 37,
+            "moved": 37,
+            "median_count": [
+              0.004389419262825359,
+              0.004375644667449898
+            ],
+            "max_count": [
+              0.12654179423759254,
+              0.12672408708531457
+            ],
+            "below_count": [
+              37,
+              37
+            ]
+          },
+          "cold": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 37,
+            "moved": 37,
+            "median_count": [
+              0.161485596089834,
+              0.16121555957219785
+            ],
+            "max_count": [
+              10.584415814453033,
+              10.598998623840021
+            ],
+            "below_count": [
+              28,
+              27
+            ]
+          },
+          "unit": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 37,
+            "moved": 37,
+            "median_count": [
+              0.04713772567222751,
+              0.04698623129617311
+            ],
+            "max_count": [
+              1.386948381665695,
+              1.3893940832232483
+            ],
+            "below_count": [
+              36,
+              36
+            ]
+          },
+          "none": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 37,
+            "moved": 37,
+            "median_count": [
+              0.8820313081980345,
+              0.8792641783428917
+            ],
+            "max_count": [
+              47.4780310204444,
+              48.152041653617566
+            ],
+            "below_count": [
+              19,
+              19
+            ]
+          }
+        },
+        "grid": {
+          "fixed": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 3,
+            "moved": 2,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              1.000000000000001,
+              1.0773477979923523
+            ],
+            "below_count": [
+              36,
+              36
+            ]
+          },
+          "reset": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 2,
+            "moved": 2,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              1.000000000000001,
+              1.0773477979923523
+            ],
+            "below_count": [
+              36,
+              36
+            ]
+          },
+          "miss": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 2,
+            "moved": 2,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              1.000000000000001,
+              1.0773477979923523
+            ],
+            "below_count": [
+              36,
+              36
+            ]
+          },
+          "cold": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 21,
+            "moved": 10,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              15.999999999999945,
+              15.940448768560143
+            ],
+            "below_count": [
+              27,
+              28
+            ]
+          },
+          "unit": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 13,
+            "moved": 7,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              3.000000000000026,
+              3.215952718883396
+            ],
+            "below_count": [
+              30,
+              30
+            ]
+          },
+          "none": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 31,
+            "moved": 20,
+            "median_count": [
+              1.0000000000000329,
+              1.108630558811849
+            ],
+            "max_count": [
+              45.0000000000001,
+              45.77244949865933
+            ],
+            "below_count": [
+              17,
+              18
+            ]
+          }
+        }
+      },
+      "651": {
+        "n": 23,
+        "scores": {
+          "carry": {
+            "legal": 16,
+            "heights": [
+              16,
+              19,
+              16
+            ],
+            "stable": 15,
+            "contacts": 19
+          },
+          "grid_carry": {
+            "legal": 16,
+            "heights": [
+              16,
+              19,
+              16
+            ],
+            "stable": 15,
+            "contacts": 19
+          },
+          "fixed": {
+            "legal": 16,
+            "heights": [
+              16,
+              19,
+              16
+            ],
+            "stable": 15,
+            "contacts": 19
+          },
+          "grid_fixed": {
+            "legal": 16,
+            "heights": [
+              16,
+              19,
+              16
+            ],
+            "stable": 15,
+            "contacts": 19
+          },
+          "reset": {
+            "legal": 16,
+            "heights": [
+              16,
+              19,
+              16
+            ],
+            "stable": 15,
+            "contacts": 19
+          },
+          "grid_reset": {
+            "legal": 16,
+            "heights": [
+              16,
+              19,
+              16
+            ],
+            "stable": 15,
+            "contacts": 19
+          },
+          "miss": {
+            "legal": 16,
+            "heights": [
+              16,
+              19,
+              16
+            ],
+            "stable": 15,
+            "contacts": 19
+          },
+          "grid_miss": {
+            "legal": 16,
+            "heights": [
+              16,
+              19,
+              16
+            ],
+            "stable": 15,
+            "contacts": 19
+          },
+          "cold": {
+            "legal": 16,
+            "heights": [
+              16,
+              19,
+              16
+            ],
+            "stable": 15,
+            "contacts": 19
+          },
+          "grid_cold": {
+            "legal": 16,
+            "heights": [
+              16,
+              19,
+              16
+            ],
+            "stable": 15,
+            "contacts": 19
+          },
+          "unit": {
+            "legal": 16,
+            "heights": [
+              16,
+              19,
+              16
+            ],
+            "stable": 15,
+            "contacts": 19
+          },
+          "grid_unit": {
+            "legal": 16,
+            "heights": [
+              16,
+              19,
+              16
+            ],
+            "stable": 15,
+            "contacts": 19
+          },
+          "none": {
+            "legal": 16,
+            "heights": [
+              16,
+              19,
+              16
+            ],
+            "stable": 15,
+            "contacts": 19
+          },
+          "grid_none": {
+            "legal": 16,
+            "heights": [
+              16,
+              19,
+              16
+            ],
+            "stable": 15,
+            "contacts": 19
+          }
+        },
+        "vs": {
+          "fixed": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 23,
+            "moved": 23,
+            "median_count": [
+              0.002034527380014205,
+              0.0015136017730907828
+            ],
+            "max_count": [
+              0.059632972908758984,
+              0.053879306906723774
+            ],
+            "below_count": [
+              23,
+              23
+            ]
+          },
+          "reset": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 21,
+            "moved": 21,
+            "median_count": [
+              0.0014363285361053202,
+              0.0013948620547601198
+            ],
+            "max_count": [
+              0.042942889614094315,
+              0.04291653410536201
+            ],
+            "below_count": [
+              23,
+              23
+            ]
+          },
+          "miss": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 23,
+            "moved": 23,
+            "median_count": [
+              0.0033578185549001187,
+              0.003347183585618456
+            ],
+            "max_count": [
+              0.20411713430095116,
+              0.22169319913391328
+            ],
+            "below_count": [
+              23,
+              23
+            ]
+          },
+          "cold": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 23,
+            "moved": 23,
+            "median_count": [
+              0.3393478435343575,
+              0.3226772884901286
+            ],
+            "max_count": [
+              22.091408190585064,
+              23.55863079895756
+            ],
+            "below_count": [
+              17,
+              17
+            ]
+          },
+          "unit": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 23,
+            "moved": 23,
+            "median_count": [
+              0.040543269697456294,
+              0.040415159671855286
+            ],
+            "max_count": [
+              2.581618931404476,
+              2.7679156252800863
+            ],
+            "below_count": [
+              21,
+              21
+            ]
+          },
+          "none": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 23,
+            "moved": 23,
+            "median_count": [
+              0.7515576671389251,
+              0.7492772620756762
+            ],
+            "max_count": [
+              37.962335853913,
+              39.97741875297486
+            ],
+            "below_count": [
+              13,
+              13
+            ]
+          }
+        },
+        "grid": {
+          "fixed": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 0,
+            "moved": 0,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              0.0,
+              0.0
+            ],
+            "below_count": [
+              23,
+              23
+            ]
+          },
+          "reset": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 0,
+            "moved": 0,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              0.0,
+              0.0
+            ],
+            "below_count": [
+              23,
+              23
+            ]
+          },
+          "miss": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 0,
+            "moved": 0,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              0.0,
+              0.0
+            ],
+            "below_count": [
+              23,
+              23
+            ]
+          },
+          "cold": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 17,
+            "moved": 7,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              19.999999999999932,
+              22.2161232344363
+            ],
+            "below_count": [
+              16,
+              16
+            ]
+          },
+          "unit": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 11,
+            "moved": 4,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              15.999999999999982,
+              9.10036133678093
+            ],
+            "below_count": [
+              19,
+              20
+            ]
+          },
+          "none": {
+            "changes": [],
+            "net": 0,
+            "losses": 0,
+            "omit": 0,
+            "different": 16,
+            "moved": 10,
+            "median_count": [
+              0.0,
+              0.0
+            ],
+            "max_count": [
+              40.00000000000001,
+              41.52046365774558
+            ],
+            "below_count": [
+              13,
+              13
+            ]
+          }
+        }
+      }
+    }
+  },
+  "n": 65,
+  "expected": 65,
+  "cpu": 86.480226836,
+  "pins": {
+    "scripts/continual/advance.py": "8fe227779e6ee3ea80695fd683ffac9b74d01fc80f0d992a830056d67fc13b0b",
+    "scripts/continual/after_bounce_native.py": "5871947fe33c92e4958826c17138526f11fbe8d2ffe01d7cd35177567a5c2492",
+    "scripts/continual/braking_credit.py": "f74e90f1f1aaab42eb819ce431fc5d5dde0d516a71bcaa3a8b11f0bb0ba114be",
+    "scripts/continual/drive_observer.py": "b3d044dbe3d115071cc80d10ed33ace8044d62fb909a5fe0cd8a016dc06635de",
+    "scripts/continual/feedback_forks.py": "d7d67bdd1e6a710873bf8648305c45b4d8950fd22188da0de5996178777aec8a",
+    "scripts/continual/intercept_memory.py": "7d454f2ac0760fa37f1f81254aee3a1d6e69f070967948d55f45b5e4ffd9cf78",
+    "scripts/continual/intercept_memory_trials.py": "d4fb5717a69ca08457f92898210322b31e3cdf20c24b654eef4bb2769bd0ee0c",
+    "scripts/continual/late_meeting.py": "9c2bb1126ba7b0a00d0b2698a189dbea3dc77182957348b02052c433c72aaa5b",
+    "scripts/continual/late_meeting_drive.py": "7d1248b70965507542f52d54697760ced5bcdee5d0e9e75b79003d2e9d178ea8",
+    "scripts/continual/local_effects.py": "e4571ddba70313620473076e1c6136be2abb0740a24a7ec7f9e912ca9768daef",
+    "scripts/continual/mount_access.py": "8be33dbe6ecea62f4c9087478845d7bc504f0e33052b6511eb76bdc04bc673d0",
+    "scripts/continual/pulse_feedback.py": "45ca06b4b0abd20732ef241b6f7b592f76fa5dc71d7f551770a3a711537be209",
+    "scripts/continual/rally_carry_resolution.py": "2117759074c1c4c856c936289433cf4d2d5dec8902279b121ffd3cdd264b7911",
+    "scripts/continual/range_trials.py": "ee7c32a01ded4df00c6584c7a6a1a3d9d9f4c89bed06f9d846886d896f2949c3",
+    "scripts/experimental/tt1020_referee_cache.py": "b2d374ceb6d1f8f14544506176e2dabe942ffd621b2fd8c4a7234f4fe8d2811e",
+    "scripts/experimental/tt1035_teacher_feedback.py": "160adac54a456a87579e58cd70e6fa27f54b7c3cc08279f5a339556be770763d",
+    "scripts/experimental/tt1432_long_cut.py": "7845f438baf2ca8d99d7f35dd791313f9f9938c2676cf96d6b84c6105e90569a",
+    "scripts/experimental/tt2230_postbounce_authority.py": "70028428dcccb906182a520d41b144a4f00dd1b06a3cceadda181b100d80ba30",
+    "scripts/experimental/tt2310_rapid_practice.py": "286220d1a9db36a0fdfb915fee7b08cbbc448bdf9a11db8238fed47f1dcee0ec",
+    "scripts/experimental/tt29_rally_rollout.cpp": "7a9b5b7b259da428d5df40e2b6b91352a403017912ec0073fc69bfe4428db515",
+    "scripts/experimental/tt656_feedback_rollout.py": "18a2c420ad16a7d574c492ba5961d95b4400718141625144ff4622c22eceecab",
+    "scripts/experimental/tt948_practice_award.py": "480bf2c291e16f2ad7e83b0efab6fc15ba4a7b47dbfe8d5a0f0b905dfaab3d82",
+    "scripts/experimental/tt951_full_window_coach.py": "0defb1b22da10d9b8fbe6b79120c9302f78464e743e6d3a06196b847110d353e",
+    "artifacts/cl1846_return_effect/branch-6.json.gz": "8d40eae41242a348aaedf56c5ea0697de89b6320af7abfa85c926da2900223ca",
+    "artifacts/cl1846_return_effect/games.json": "8d275ee3e2634d9e685e511f13df567b914f32f638309335a39584e67393abbb",
+    "artifacts/cl1852_rally_carry/624-0-carry.json.gz": "3e0bd7bfacefd2ed5936a5b0ef1740eaca8f1e53c77adc4108149a1a65c0b9da",
+    "artifacts/cl1852_rally_carry/624-1-carry.json.gz": "48151e7d9d607cd0cd28286ec0a4b4662179372a8d80499b40fbbd1ca1b51c20",
+    "artifacts/cl1852_rally_carry/624-2-carry.json.gz": "b3c139b8330653fad3e34dd7f7375ff1e39186f3fbcf6f0e3f2bc115765d3645",
+    "artifacts/cl1852_rally_carry/624-2-cold.json.gz": "1d40d80b29efda5baf476eb2b6e2a9272ecbff6dc2b479fe9c48774e967cefec",
+    "artifacts/cl1852_rally_carry/624-2-fixed.json.gz": "5515f1a3ea4afc363f39a7d4bf4223000e0feab73832382b5c6908680a56cf2f",
+    "artifacts/cl1852_rally_carry/624-2-miss.json.gz": "9c75f376d5892dbe2cec53a72b9ae231834d9750285ff766ce0bffb0ec10330b",
+    "artifacts/cl1852_rally_carry/624-2-reset.json.gz": "2c3217175aa0d5b46e1a8f9f2a47755ceebeee454c77a7d42e75b874894f38b7",
+    "artifacts/cl1852_rally_carry/624-3-carry.json.gz": "74d78c6c2702a9b82bf3e5d881d5ffe7ba45fe07b71ade695b983854fcedd31e",
+    "artifacts/cl1852_rally_carry/624-4-carry.json.gz": "160d790820104acc5c4cba9c50895d8cb35e5d3d25780e88c4387ca3f20e1788",
+    "artifacts/cl1852_rally_carry/624-5-carry.json.gz": "c82491d4e792becca23f30821c2269b1a8430c67070d309808e2d43d7858ba38",
+    "artifacts/cl1852_rally_carry/624-5-cold.json.gz": "2ba88f4cdd27e42416a7fa3c7a1072a6b5aa1e9d5f3958096d383c05c332ae21",
+    "artifacts/cl1852_rally_carry/624-5-fixed.json.gz": "804282743146e6117338cf8a8b66e4589a23ae3f5a3a6289f3b6ade542fd6a57",
+    "artifacts/cl1852_rally_carry/624-5-miss.json.gz": "ce92747719f111eb445e77737074af284eae46a75c0ca09aaf8edcaea451e335",
+    "artifacts/cl1852_rally_carry/624-5-reset.json.gz": "bbdbfada53fed1d1adcf62b0ba94c8404fa0f4150d42474cb7402212becf1dd1",
+    "artifacts/cl1852_rally_carry/624-6-carry.json.gz": "4b5d234581a6cddcfb64b1ae96592170aadc74fa6cd3e9ac7561b2faafccf658",
+    "artifacts/cl1852_rally_carry/624-7-carry.json.gz": "2b4febd93fc5cdb1ad6c3d4826af710438cb0d410ea398222fa98ba7f8c10938",
+    "artifacts/cl1852_rally_carry/624-7-fixed.json.gz": "15f072cca5814a336aecfd59696a4e4d444573a85e6bc747ca566fd326b5e3bc",
+    "artifacts/cl1852_rally_carry/624-7-reset.json.gz": "c58b5cee93bd4d0e152aa809e5717ea0849966b96bbdbbc6be28071abbd08ff8",
+    "artifacts/cl1852_rally_carry/651-0-carry.json.gz": "bdf00696837eec570db2dfdaa35b1c5953246b525aa20e521dd1e37ac5293515",
+    "artifacts/cl1852_rally_carry/651-0-cold.json.gz": "246b81889c029789e72c3d7ce60fa46024614a56be2dfd48a096709f348b806a",
+    "artifacts/cl1852_rally_carry/651-0-fixed.json.gz": "65a53d153a1351b8bf73f0be055af846256ae3c3a46d05b5ce0e0e64babb479b",
+    "artifacts/cl1852_rally_carry/651-0-miss.json.gz": "de40b468748b6564f6a2263284f96405a290ca1de4b766070a2ca2d5f966c733",
+    "artifacts/cl1852_rally_carry/651-1-carry.json.gz": "2ff51b4be9f48403d357c356b6a956e52b321935a06928cf9ba9eb3c629754fb",
+    "artifacts/cl1852_rally_carry/651-2-carry.json.gz": "38090da6305bef7b7fb4ac796d926287200e35d39ab9a8eb1e235165d792cb90",
+    "artifacts/cl1852_rally_carry/651-3-carry.json.gz": "c25edf01c5423d5b0d783064b14489f45db1c6b25f24fe6351f5b9f5487bfa4a",
+    "artifacts/cl1852_rally_carry/651-4-carry.json.gz": "5cfaaf6800c028d2621a18da6b1217206ca852c265e79be1438a4d03188032e2",
+    "artifacts/cl1852_rally_carry/651-5-carry.json.gz": "9c5a824dfae7908ec6798f800749d03745682bbcec1e6096f180c107c83b78b6",
+    "artifacts/cl1852_rally_carry/651-6-carry.json.gz": "8912cda783123a525f98cd66315ab1085c5353b07a812dfd4e6c35e6d154d7a9",
+    "artifacts/cl1852_rally_carry/651-6-cold.json.gz": "3b9b9c8ac38fa9b2874e0e54e686c31ae27f20726acde2938208bbeed103b40b",
+    "artifacts/cl1852_rally_carry/651-6-fixed.json.gz": "1c161b69195613404094bd2339b95e317161b1bcad5dd9415f4cf4a6100c14a7",
+    "artifacts/cl1852_rally_carry/651-6-miss.json.gz": "cae3112844cc8765cd4bf3e6b7762e3d399d883e2b1c662166ca63bdf25f5a12",
+    "artifacts/cl1852_rally_carry/651-6-reset.json.gz": "6a15f2ee249be7721b7760087e197960ead21260133482d4e79d188ebb30fdff",
+    "artifacts/cl1852_rally_carry/PROTOCOL.md": "a7b4e3a8d24a801cf863f2b8442f4b6655debbc8e297dea4806a900342194ec7",
+    "artifacts/cl1852_rally_carry/REACH.md": "1d5ce003c73a0a3adc1e9ea45f99695c65420a2928cd49940ed32f748ea0f2ae",
+    "artifacts/cl1852_rally_carry/RESOLUTION.md": "ae797564ad994fa406c95b0b6882f1bdf5534165c3d72b50de9f953e04426933",
+    "artifacts/cl1852_rally_carry/games.json.gz": "be1e4be88933f11e2f4c34745327130701d4c00cffc4a4357ba759b8a8ed9acb",
+    "artifacts/cl1852_rally_carry/lock.json": "16dbe279f91fded225e034f1cde0148eb6368c4d77e18ba4cd17eb4ce9c5b51b",
+    "artifacts/cl1852_rally_carry/resolution.json.gz": "fa21582635e23a2707e0887e9e88558d54b88bdc2be149264574441e2d1bf4c5",
+    "artifacts/cl1852_rally_carry/results.json": "c73882cd039cfd00f114c1f2df364e23b529f2b36716c2a31a3cd88f7ad4eb2f",
+    "artifacts/cl1852_rally_carry/states.npz": "f5fdd73e3d22fbf94ad74fa20be6538c62c9529cd1d15a10ade7eafe5c42c0e8",
+    "artifacts/cl1852_rally_carry/witness.json": "1261814653920a00e11ee863cde6b57d3aaf512b1a18c35b50d441fe1a246555",
+    "artifacts/cl908_intercept_memory/train-0.json": "bdfdbad6519f81854585e1485b7be198f2eb9bf91d24f9cede41d931de153683",
+    "artifacts/cl908_intercept_memory/train-0.npz": "d7d07fd5f90007db11025a07c471547400e913d88c8a358d1ac9725b139ecf46",
+    "artifacts/cl908_intercept_memory/train-1.json": "3a43451e5ba92f77309d2f8a9e232ae9ad4602e546e5f385e22230ed101e9d15",
+    "artifacts/cl908_intercept_memory/train-1.npz": "379cf7d1e79554e100563a35130b97a6e92945c8ac5b708ae30244bdbdf46722",
+    "artifacts/cl908_intercept_memory/train-2.json": "a06ff76944911970d6ae9d68de43668190c694639f500196ee4125a841a7f0a1",
+    "artifacts/cl908_intercept_memory/train-2.npz": "7a25495230aba9067e20681716ec2e41a6d733feb4d55044ccbb49be1e263caf",
+    "artifacts/cl908_intercept_memory/train-3.json": "6b770cbc5001416cedac00537018aa7bdb89130f2c557c5e68bde939435e6b97",
+    "artifacts/cl908_intercept_memory/train-3.npz": "e13427856057aa5a093b63f1f970c52aa926a2c7ec704fc08ae750ab3545c3d4",
+    "artifacts/cl930_pace_games/original/live-1.json.gz": "e3e3141358c93ed8396795d6a1e69caf3fe2a924daa4894db4cd119d5e5e19b9",
+    "artifacts/tt2424_cl624_roster/allocation.json": "072154fd138df73e6955029fbf49f8930f5cceb8cd2ba8f8d966371d036bb7ad",
+    "artifacts/tt2425_cl651_roster/allocation.json": "623b5cb545251486ac32b46279fd8a864fc4a7f1a24df30c1229894c21f1bee3",
+    "artifacts/tt2427_cl909_roster/allocation.json": "94445a5caed70febe1e5baed50b2204cda22c511e5682d27dc2b5fadc53e3214",
+    "artifacts/tt2428_cl914_roster/allocation.json": "b7c683a035ee529f3a9ca1fce1917c7286e5f93f1862f7bdb5999f48fe54819b",
+    "artifacts/tt2429_cl930_roster/allocation.json": "1ceeaa1ebc17abc1868ec1426df12de28068ad7c5a6d06e7a6ff8a85c91ca6b0",
+    "artifacts/tt2430_cl1102_roster/allocation.json": "781d2b1d0c6c91179918cf5aa4c27bbb686f679a361b3ddba094a1c25167c091",
+    "artifacts/tt2433_cl1790_roster/allocation.json": "adecf37c9195eb1e229e8f08e9c980f0a614b361d0db54f92b72042e499399be",
+    "artifacts/tt476_teacher_capacity/protocol.json": "36eda8a5dfb30bc9a69f0173a83c4de54499d5ebdec05791fac5aac55f63b7a8",
+    "scripts/continual/arrival_clock.py": "8bdf04a098493bb36956562bdccdfa387c8676253e920aebcc238e3ef9916bf5",
+    "scripts/continual/center_panel.py": "7ac293f7b4a871d2f5f3c1038e3d095c16452cba4e96ec143a2d9ab29d5e629e",
+    "scripts/continual/early_motion.py": "70c4df0f22c2083227e527f2a061b7a511417447ddb73b1251935bf541c15e50",
+    "scripts/continual/forecast_competition.py": "d5fc215a2e8490ab049ee9400449c4cd5d7cc23673afd0f7a04728c6eb89bd96",
+    "scripts/continual/fresh_effort.py": "9377734a8d5d1b5f2d62f9e538ea1ac6cf582f050f49212fb336443e2c80461f",
+    "scripts/continual/grip_play_replay.py": "3dcce8a10ba01db0cbcd4368982929dd6e963bae6a1551a7a9612b9ee5c2855b",
+    "scripts/continual/intercept_games.py": "0b1e693238961a3fe78ec99d38f247c3ed4761fbf4867dca482ed072c1251eda",
+    "scripts/continual/joint_pace.py": "ad6ef171f337bfb2eb7a423847065c5e96605ae95a6ea641cd77af876d0f5d06",
+    "scripts/continual/live_revision.py": "2e7d049357a3c5982ed6c29191c9c212b10ce18cdd86eb91268a8961ccdf090e",
+    "scripts/continual/live_stand.py": "7665c358d52e8ea7acd81cb6696add41768972a8a12febbdab54d29d5c994314",
+    "scripts/continual/opening.py": "f156e5eee01bf497abd7e289e9ea599a98c1d28d5489dbbd4406f2d8ae812517",
+    "scripts/continual/pace_games.py": "b6dea308cf1f302b63c810640d36012513c254238fa691e695e82917dc86fe92",
+    "scripts/continual/packet_revision.py": "833712a824b97526175b849c258336e50c6d383d49e581ff8d88e04d7267ed6d",
+    "scripts/continual/rally_carry.py": "d530ebb3d929e73371618f996d3ba95ef6e2815d76ed995c7eb3dac83f479b81",
+    "scripts/continual/rally_carry_native.py": "e8dd901f07b37f5e42f1f87b0cf3de5c9bee438ed532ed4481569deb3ccd4366",
+    "scripts/continual/rally_carry_score.py": "58de2fdd1ca12ff9b32f733785b9d029c9b2795459ebac6877eba21183a7e6e9",
+    "scripts/continual/rally_carry_witness.py": "18a90a3759b39796b9fe83ce72a0296a6f71421850051a67f43be897ab743b77",
+    "scripts/continual/rally_reuse_score.py": "310b044ee1ccea91664b9ca99b27667b822033b76805b71abff48b8ef046ffc4",
+    "scripts/continual/reply_value.py": "80f1ff806e8cfce9572914609702eca4a98c2476524ee705af0b7c979b955eb0",
+    "scripts/continual/timing_motion.py": "899b0bf0659c353a8c0f550aac8d48883aaf22064c05ea37952b9c8d26448a5f",
+    "scripts/continual/unassisted.py": "6b0a535b82db3e09082daacc0a623c5cfbaccf5507e21b029096eb0716efa2f4",
+    "scripts/experimental/tt1105_replay_physics.py": "b4a1f36938008d9066839fffa7c6895cdda81a3e4cf4bc4e07f8b2b1a89ae855",
+    "scripts/experimental/tt1187_switch_games.py": "3d909ecc289045086d144a4202ebf2b3593b74dbce86a20bdaaaaa242d54882a",
+    "scripts/experimental/tt1188_switch_witness.py": "8917aeecadcaa9bbf57b2433c0669f5827025eaceb424e7bc0e0f0d1a78453cf",
+    "scripts/experimental/tt2260_low_after_high.py": "f1d5a565650ecf9ac4b7e3a222695c3f0c1275683fed4bd659d47b397762b9fd",
+    "scripts/experimental/tt452_dyna_course.py": "76b766af2bd0f409ce512202ac25ba0927b7fb02b49ebf4c8327372dfd8b84f6",
+    "scripts/experimental/tt462_streak_match.py": "0ce39cf708f15c3077fe616eb41ec79f9118899cc5c06ec7d8bf82c5f49f7c11",
+    "scripts/experimental/tt462_streak_witness.py": "8c8d2aa46bc89eb8ef42d939f18092fee5d534c0efc5df6c6b65a6534af2bfeb",
+    "scripts/experimental/tt510_court_runtime.py": "1334b81f4d0d6594e51ee745cb61239e4012758af5bd1be6891ee13dd4204963",
+    "scripts/experimental/tt516_practice_corpus.py": "5b6b59d3af72b1af3b2738ae70835efaed24a6eac75ed8136ce4611ccdc60186",
+    "scripts/experimental/tt546_install.py": "bb7024e869da0dd7cf81c3d1baa3a0e59ff13b3e6e660af167bc0097f4cb1e50",
+    "scripts/experimental/tt546_public_roi.py": "1e95613280561a34dc20de32eacf182629cf3370ce660b57846f3def50fb3fce",
+    "scripts/experimental/tt546_roi_pixels.cpp": "42bd5877d8420772fc8bd78dab6395b5b7e80fba228898ab18f8617a22aa08fb",
+    "scripts/experimental/tt549_signed_onset.py": "0c1e4bd43fa60cf79374b22c591b4be1736789106cd31cf47ab7accfe3cec27c"
+  }
+}
