@@ -1,0 +1,19 @@
+# CL1646 · Learn whether the next exchange can have a side image
+
+Locked before this implementation at table-tennis 7974f186d. This is a development follow-up. Earlier informal inspection of Desk 65 and CL1641 used the first four Desk records to set a fixed long-gap schedule. CL1514 observed 32/48 ms stamp intervals and CL857 inferred host batching. No independent hardware test, camera access, private data, tuning, activation or changed movement here.
+
+## Forecast
+
+Only read time and newly delivered side stamps enter. Predict before seeing the next exchange, using a nominal 30 Hz period. Learn the largest short and long interval, separated at the preexisting 40 ms midpoint. Use 48 ms as a floor for the longer interval. Estimate host allowance as the minimum observed stamp age on a consuming read with a known preceding read, raised to at least the largest observed previous-read-minus-stamp bound. Record inconsistent bounds. No forecast until a receipt bounds the allowance.
+
+A short next interval is plausible after two observed separations between long intervals whose full range spans at most one frame. The latest long interval must be known and the next frame must come before the earliest learned repeat. Otherwise allow for the longest interval. Favorable means that current stamp age plus one control interval covers predicted gap plus host allowance. This is a forecast, never a guarantee. Clear phase and read origins between attempts, carry accumulated evidence chronologically within an installation. No updates from outcomes.
+
+Compare every-pair favorable, longest interval only, learned phase, learned phase with all memory reset each attempt, half-cycle shifted phase, and a cold estimate frozen after the first ten delivered frames of each attempt. Continue tracking position in the cycle on frozen controls. Score the latter after ten frames as well as on full histories. No artificial extrapolation from missing pre-Ready data.
+
+## Evaluation
+
+* Replay Desk 65 IDs 51–58 in order. Use the included pre-activation side stamps for phase only. Read only published optical and completed exchange CSVs pinned as in CL1641. Score first four and later four separately. Grade the next actual read after each current delivery, then the CL1641 apparent-pair subset. Separate no delivery, delivery without a reconstructed point, and right censoring. No exact wrist age, velocity, height or trial success inference.
+* Replay the eight CL1641 panels, clearing all memory at each panel and group boundary. Use exactly the archived natural and isolated-interruption paired precursors, with the >4 recorded pitch counts subset separately. Also score CL1642 paired player, especially its five large paired opportunities. These are existing motions. A false favorable includes either no frame or no usable next velocity. Count recoveries retained and lost. Preserve all controls and expiry.
+* Exercise a timing-only synthetic stream at 30 Hz under eight fixed phases. Each attempt consists of 120 camera intervals of 32 ms with every twelfth replaced by 48 ms, with 5 ms host allowance. On the second attempt compare unchanged timing, a different long interval every eighth frame, a seeded permutation preserving the original counts, and the same cadence with allowance increased to 12 ms. Evaluate reset and carry, first ten deliveries and later. Score only delivery here. No camera or motor outcome claim.
+
+Seek more useful next deliveries than the long-only rule with no extra false favorable forecasts on the later Desk proxy pairs. Require no additional empty predictions under changed schedules versus long-only and no lost natural recoveries or false favorable large commands on the interrupted simulation before recommending a control test. Stop after these comparisons either way. Save forecasts and hashes for independent verification.
