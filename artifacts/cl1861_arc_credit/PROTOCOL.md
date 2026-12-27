@@ -1,0 +1,15 @@
+# CL1861 · Which movement helped on the same arrival?
+
+CL1857 could see differences in the gap but all gains and all losses accompanied smaller gaps. CL1349 can recover visible rises. Now estimate the consecutive powered sequence itself and its change of length under a different action. Simulation practice only. No physical camera, motor, authority, launcher or benchmark changes.
+
+## Readout
+
+Learn from each drop after play. Find lows relative to the visible blade from apparent ball and face marks. Work from side-camera pixels and host stamps, the observed held radius, encoder samples and stop receipts. Fit the flight immediately before and after each candidate in gravity-adjusted coordinates. Use their intersection to estimate time and outgoing rise, avoiding exposure mixing at the turn. Estimate the earlier passive rebound ratio in the blade frame from the same release, then solve the normal velocity balance for blade speed on the next impacts. Compare with speed inferred from encoder differences, the visible blade, fixed restitution and ignoring speed. Estimate the optical time offset to encoders from their common blade motion, with a fixed-delay comparator. Compare the new estimates to the CL1349 observer on its two awards. No physical contacts, geometry, hidden parameters or evaluator clock labels in extraction.
+
+Count 45 mm rises with upward speed above 50 mm/s after the initial low and before expiry. Cap at five. Record failure, missing evidence and censored endings separately. In the primary full score assign zero further powers if observation ends and do not treat this lower estimate as a measured failure when training. Report absolute error, openings and pairs, false powers, missing observations and speed accuracy. Report which of two matched actions earned more powers, including ties and false changes. Assess the primary inverse-impact channel before combining any estimates. Require a smaller mean count error and fewer false changes than height only, at least half of real score differences resolved in the right direction and more correct changes than wrong plus spurious for use as a direct action lesson. Otherwise examine which channel is failing and avoid ranking actions by this estimate.
+
+## Rosters
+
+Use ordinary CL1813 and CL1820, all generated CL1857 alternatives, all generated CL1853 alternatives. For CL1853 same-action cases not generated omit the pair and explicitly report the count. Keep inactive, unchanged and ambiguous cases in each available set. These are reused simulator histories. The known CL1857 exceptions are motivation, never calibration labels. Use the first CL1813 ordinary and subsequent CL1820 ordinary releases as two diagnostic strata. On the 72 ordinary arms repeat after losing one exposure in four at each phase and independently shift encoder dates by ±33 ms. No tuning on the outcomes.
+
+If useful, test true chronological decisions in a separate study, using only the chosen action's post-drop reading. The two possible outcomes here help score what the learner can distinguish. They cannot be combined as a lesson in one trial.

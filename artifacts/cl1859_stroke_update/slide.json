@@ -1,0 +1,5731 @@
+{
+  "full": {
+    "n": 228,
+    "games": 48,
+    "forecasts": 210,
+    "accuracy_mm": {
+      "first": {
+        "n": 46,
+        "intended": 33.083979344760806,
+        "carry": 28.73115204131537,
+        "fixed": 28.905043833244733,
+        "reset": 28.905043833244733,
+        "cold": 28.732806713973535,
+        "wrong": 41.738156270034764
+      },
+      "five": {
+        "n": 148,
+        "intended": 28.71640576370706,
+        "carry": 24.546672758982922,
+        "fixed": 24.62184176157528,
+        "reset": 24.623174838695913,
+        "cold": 26.065033491061172,
+        "wrong": 36.24073213396244
+      },
+      "all": {
+        "n": 205,
+        "intended": 27.855613559778988,
+        "carry": 23.99735304600571,
+        "fixed": 24.230322244485862,
+        "reset": 24.174403289235798,
+        "cold": 25.21605093872277,
+        "wrong": 35.21493234295865
+      }
+    },
+    "continuous": {
+      "base": {
+        "legal": 180,
+        "contacts": 200,
+        "heights": [
+          180,
+          189,
+          185
+        ],
+        "stable": 166,
+        "first": 40,
+        "first5": 121,
+        "against_base": {
+          "changes": [],
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "omit": 0,
+          "different": 0,
+          "first_write": 0,
+          "at_least_one_count": 0,
+          "median_counts": null
+        },
+        "carry_vs": {
+          "changes": [
+            {
+              "key": "914-7",
+              "j": 4,
+              "delta": -1,
+              "counts": [
+                5,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-8",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                0,
+                6
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-10",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                3,
+                4
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-16",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                6,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-19",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                9,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 2,
+          "losses": 3,
+          "net": -1,
+          "omit": -2,
+          "different": 39,
+          "first_write": 39,
+          "at_least_one_count": 39,
+          "median_counts": 71.29646313205606
+        },
+        "motion": {
+          "issued": {
+            "ticks": 1388,
+            "turns": [
+              1,
+              1,
+              3,
+              30,
+              25
+            ],
+            "rapid": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "variation": [
+              24.511927105000286,
+              8.225467599911827,
+              5.559969605444343,
+              38.652219490320846,
+              29.4058650768125
+            ],
+            "per_sec": 4.597497790093219,
+            "rapid_rate": 0.0,
+            "rms": 0.2955495404538591,
+            "jerk": 423.797280718393,
+            "absolute": 125.25309156191618
+          },
+          "measured": {
+            "ticks": 1388,
+            "turns": [
+              6,
+              13,
+              8,
+              51,
+              17
+            ],
+            "rapid": [
+              0,
+              2,
+              0,
+              13,
+              0
+            ],
+            "variation": [
+              175.09685546606647,
+              95.39298370201216,
+              46.66417062818533,
+              270.6911903368087,
+              186.07521122837153
+            ],
+            "per_sec": 33.45477282542266,
+            "rapid_rate": 0.6484149855907781,
+            "rms": 1.5379297591792978,
+            "jerk": 500.58518455520056,
+            "absolute": 769.8648523317039
+          }
+        }
+      },
+      "intended": {
+        "legal": 175,
+        "contacts": 198,
+        "heights": [
+          175,
+          178,
+          178
+        ],
+        "stable": 163,
+        "first": 37,
+        "first5": 117,
+        "against_base": {
+          "changes": [
+            {
+              "key": "914-7",
+              "j": 4,
+              "delta": -1,
+              "counts": [
+                5,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-10",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                3,
+                4
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-19",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                9,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-14",
+              "j": 10,
+              "delta": -1,
+              "counts": [
+                5,
+                4
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-16",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                6,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-19",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                9,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-21",
+              "j": 2,
+              "delta": -1,
+              "counts": [
+                9,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 1,
+          "losses": 6,
+          "net": -5,
+          "omit": -6,
+          "different": 50,
+          "first_write": 50,
+          "at_least_one_count": 50,
+          "median_counts": 71.11905700835064
+        },
+        "carry_vs": {
+          "changes": [
+            {
+              "key": "914-8",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                4,
+                6
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-19",
+              "j": 1,
+              "delta": 1,
+              "counts": [
+                0,
+                9
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-14",
+              "j": 10,
+              "delta": 1,
+              "counts": [
+                4,
+                5
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-21",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                0,
+                9
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 4,
+          "losses": 0,
+          "net": 4,
+          "omit": 3,
+          "different": 50,
+          "first_write": 50,
+          "at_least_one_count": 46,
+          "median_counts": 5.132026191161166
+        }
+      },
+      "carry": {
+        "legal": 179,
+        "contacts": 199,
+        "heights": [
+          179,
+          185,
+          184
+        ],
+        "stable": 166,
+        "first": 38,
+        "first5": 120,
+        "against_base": {
+          "changes": [
+            {
+              "key": "914-7",
+              "j": 4,
+              "delta": -1,
+              "counts": [
+                5,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-8",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                0,
+                6
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-10",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                3,
+                4
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-16",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                6,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-19",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                9,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 2,
+          "losses": 3,
+          "net": -1,
+          "omit": -2,
+          "different": 39,
+          "first_write": 39,
+          "at_least_one_count": 39,
+          "median_counts": 71.29646313205606
+        },
+        "motion": {
+          "issued": {
+            "ticks": 1388,
+            "turns": [
+              1,
+              14,
+              8,
+              30,
+              25
+            ],
+            "rapid": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "variation": [
+              27.65548744757962,
+              12.096706998704825,
+              7.676493469751935,
+              42.947139587145,
+              31.174179181451095
+            ],
+            "per_sec": 5.254323055531663,
+            "rapid_rate": 0.0,
+            "rms": 0.30990813179896526,
+            "jerk": 406.8066061179097,
+            "absolute": 126.07267530547891
+          },
+          "measured": {
+            "ticks": 1388,
+            "turns": [
+              9,
+              13,
+              11,
+              58,
+              17
+            ],
+            "rapid": [
+              1,
+              5,
+              1,
+              17,
+              0
+            ],
+            "variation": [
+              176.1433398130538,
+              87.356633915197,
+              51.07647186190742,
+              278.89977445737867,
+              186.16996437466477
+            ],
+            "per_sec": 33.7022846292018,
+            "rapid_rate": 1.037463976945245,
+            "rms": 1.573065754313668,
+            "jerk": 517.4431370810074,
+            "absolute": 813.9720787467656
+          }
+        }
+      },
+      "fixed": {
+        "legal": 180,
+        "contacts": 199,
+        "heights": [
+          180,
+          187,
+          184
+        ],
+        "stable": 165,
+        "first": 40,
+        "first5": 121,
+        "against_base": {
+          "changes": [
+            {
+              "key": "914-7",
+              "j": 4,
+              "delta": -1,
+              "counts": [
+                5,
+                1
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-10",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                3,
+                4
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 1,
+          "losses": 1,
+          "net": 0,
+          "omit": -1,
+          "different": 38,
+          "first_write": 38,
+          "at_least_one_count": 38,
+          "median_counts": 71.02574548327175
+        },
+        "carry_vs": {
+          "changes": [
+            {
+              "key": "914-8",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                5,
+                6
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-16",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                6,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-19",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                7,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 1,
+          "losses": 2,
+          "net": -1,
+          "omit": -2,
+          "different": 39,
+          "first_write": 39,
+          "at_least_one_count": 27,
+          "median_counts": 2.429585334973151
+        }
+      },
+      "reset": {
+        "legal": 180,
+        "contacts": 199,
+        "heights": [
+          180,
+          187,
+          184
+        ],
+        "stable": 165,
+        "first": 40,
+        "first5": 121,
+        "against_base": {
+          "changes": [
+            {
+              "key": "914-7",
+              "j": 4,
+              "delta": -1,
+              "counts": [
+                5,
+                1
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-10",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                3,
+                4
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 1,
+          "losses": 1,
+          "net": 0,
+          "omit": -1,
+          "different": 38,
+          "first_write": 38,
+          "at_least_one_count": 38,
+          "median_counts": 71.05717793875029
+        },
+        "carry_vs": {
+          "changes": [
+            {
+              "key": "914-8",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                5,
+                6
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-16",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                6,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-19",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                7,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 1,
+          "losses": 2,
+          "net": -1,
+          "omit": -2,
+          "different": 36,
+          "first_write": 36,
+          "at_least_one_count": 28,
+          "median_counts": 2.669491614141129
+        }
+      },
+      "cold": {
+        "legal": 173,
+        "contacts": 199,
+        "heights": [
+          173,
+          180,
+          180
+        ],
+        "stable": 162,
+        "first": 37,
+        "first5": 115,
+        "against_base": {
+          "changes": [
+            {
+              "key": "914-7",
+              "j": 4,
+              "delta": -1,
+              "counts": [
+                5,
+                1
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-8",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                0,
+                6
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-13",
+              "j": 4,
+              "delta": -1,
+              "counts": [
+                9,
+                5
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-4",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                9,
+                4
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-9",
+              "j": 4,
+              "delta": -1,
+              "counts": [
+                5,
+                1
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-14",
+              "j": 10,
+              "delta": -1,
+              "counts": [
+                5,
+                2
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-16",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                6,
+                1
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-19",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                9,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-21",
+              "j": 2,
+              "delta": -1,
+              "counts": [
+                9,
+                1
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 1,
+          "losses": 8,
+          "net": -7,
+          "omit": -8,
+          "different": 50,
+          "first_write": 50,
+          "at_least_one_count": 50,
+          "median_counts": 70.00509144116057
+        },
+        "carry_vs": {
+          "changes": [
+            {
+              "key": "914-10",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                3,
+                4
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-13",
+              "j": 4,
+              "delta": 1,
+              "counts": [
+                5,
+                9
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-4",
+              "j": 1,
+              "delta": 1,
+              "counts": [
+                4,
+                9
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-9",
+              "j": 4,
+              "delta": 1,
+              "counts": [
+                1,
+                5
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-14",
+              "j": 10,
+              "delta": 1,
+              "counts": [
+                2,
+                5
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-21",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                1,
+                9
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 6,
+          "losses": 0,
+          "net": 6,
+          "omit": 5,
+          "different": 51,
+          "first_write": 51,
+          "at_least_one_count": 49,
+          "median_counts": 7.241300125809283
+        }
+      },
+      "wrong": {
+        "legal": 172,
+        "contacts": 198,
+        "heights": [
+          172,
+          174,
+          174
+        ],
+        "stable": 159,
+        "first": 36,
+        "first5": 115,
+        "against_base": {
+          "changes": [
+            {
+              "key": "914-7",
+              "j": 4,
+              "delta": -1,
+              "counts": [
+                5,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-10",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                3,
+                4
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-19",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                9,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-19",
+              "j": 3,
+              "delta": -1,
+              "counts": [
+                9,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-20",
+              "j": 6,
+              "delta": -1,
+              "counts": [
+                9,
+                1
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-4",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                9,
+                2
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-14",
+              "j": 10,
+              "delta": -1,
+              "counts": [
+                5,
+                3
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-16",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                6,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-19",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                9,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-21",
+              "j": 2,
+              "delta": -1,
+              "counts": [
+                9,
+                1
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 1,
+          "losses": 9,
+          "net": -8,
+          "omit": -9,
+          "different": 62,
+          "first_write": 62,
+          "at_least_one_count": 62,
+          "median_counts": 67.13328731555063
+        },
+        "carry_vs": {
+          "changes": [
+            {
+              "key": "914-8",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                3,
+                6
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-19",
+              "j": 1,
+              "delta": 1,
+              "counts": [
+                0,
+                9
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-19",
+              "j": 3,
+              "delta": 1,
+              "counts": [
+                0,
+                9
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-20",
+              "j": 6,
+              "delta": 1,
+              "counts": [
+                1,
+                9
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-4",
+              "j": 1,
+              "delta": 1,
+              "counts": [
+                2,
+                9
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-14",
+              "j": 10,
+              "delta": 1,
+              "counts": [
+                3,
+                5
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-21",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                1,
+                9
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 7,
+          "losses": 0,
+          "net": 7,
+          "omit": 5,
+          "different": 63,
+          "first_write": 63,
+          "at_least_one_count": 63,
+          "median_counts": 19.787058065292964
+        }
+      }
+    },
+    "grid": {
+      "base": {
+        "legal": 180,
+        "contacts": 200,
+        "heights": [
+          180,
+          189,
+          186
+        ],
+        "stable": 166,
+        "first": 40,
+        "first5": 120,
+        "against_base": {
+          "changes": [],
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "omit": 0,
+          "different": 0,
+          "first_write": 0,
+          "at_least_one_count": 0,
+          "median_counts": null
+        },
+        "carry_vs": {
+          "changes": [
+            {
+              "key": "1102-16",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                6,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-19",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                9,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 0,
+          "losses": 2,
+          "net": -2,
+          "omit": -2,
+          "different": 39,
+          "first_write": 14,
+          "at_least_one_count": 39,
+          "median_counts": 76.13777948452453
+        },
+        "motion": {
+          "issued": {
+            "ticks": 1388,
+            "turns": [
+              0,
+              0,
+              1,
+              27,
+              22
+            ],
+            "rapid": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "variation": [
+              24.591698684330993,
+              8.582425844016969,
+              5.807759936037769,
+              38.66952667230139,
+              29.343665294111613
+            ],
+            "per_sec": 4.625147396144038,
+            "rapid_rate": 0.0,
+            "rms": 0.29551820208768254,
+            "jerk": 428.44583984910867,
+            "absolute": 126.61354428415576
+          },
+          "measured": {
+            "ticks": 1388,
+            "turns": [
+              7,
+              17,
+              7,
+              49,
+              15
+            ],
+            "rapid": [
+              0,
+              2,
+              0,
+              12,
+              0
+            ],
+            "variation": [
+              175.4442484193568,
+              104.80166227809563,
+              54.44860727640676,
+              268.0831403287216,
+              184.09236379093986
+            ],
+            "per_sec": 34.014554269172365,
+            "rapid_rate": 0.6051873198847262,
+            "rms": 1.5377407808323846,
+            "jerk": 503.7172491842534,
+            "absolute": 774.5865560793346
+          }
+        }
+      },
+      "intended": {
+        "legal": 176,
+        "contacts": 197,
+        "heights": [
+          176,
+          182,
+          178
+        ],
+        "stable": 163,
+        "first": 37,
+        "first5": 117,
+        "against_base": {
+          "changes": [
+            {
+              "key": "914-8",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                0,
+                6
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-19",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                9,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-14",
+              "j": 10,
+              "delta": -1,
+              "counts": [
+                5,
+                2
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-16",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                6,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-19",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                9,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-21",
+              "j": 2,
+              "delta": -1,
+              "counts": [
+                9,
+                1
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 1,
+          "losses": 5,
+          "net": -4,
+          "omit": -5,
+          "different": 50,
+          "first_write": 17,
+          "at_least_one_count": 50,
+          "median_counts": 71.73305505782666
+        },
+        "carry_vs": {
+          "changes": [
+            {
+              "key": "914-8",
+              "j": 2,
+              "delta": -1,
+              "counts": [
+                6,
+                2
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-19",
+              "j": 1,
+              "delta": 1,
+              "counts": [
+                0,
+                9
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-14",
+              "j": 10,
+              "delta": 1,
+              "counts": [
+                2,
+                5
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-21",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                1,
+                9
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 3,
+          "losses": 1,
+          "net": 2,
+          "omit": 1,
+          "different": 50,
+          "first_write": 6,
+          "at_least_one_count": 49,
+          "median_counts": 9.161402134081431
+        }
+      },
+      "carry": {
+        "legal": 178,
+        "contacts": 198,
+        "heights": [
+          178,
+          184,
+          183
+        ],
+        "stable": 165,
+        "first": 38,
+        "first5": 118,
+        "against_base": {
+          "changes": [
+            {
+              "key": "1102-16",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                6,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-19",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                9,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 0,
+          "losses": 2,
+          "net": -2,
+          "omit": -2,
+          "different": 39,
+          "first_write": 14,
+          "at_least_one_count": 39,
+          "median_counts": 76.13777948452453
+        },
+        "motion": {
+          "issued": {
+            "ticks": 1388,
+            "turns": [
+              1,
+              0,
+              1,
+              29,
+              20
+            ],
+            "rapid": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "variation": [
+              27.734603561594163,
+              11.378990818854462,
+              7.34764065003074,
+              43.05907169609709,
+              31.2021420178961
+            ],
+            "per_sec": 5.218549657542042,
+            "rapid_rate": 0.0,
+            "rms": 0.30990485073529866,
+            "jerk": 419.7497943288973,
+            "absolute": 130.0824973576692
+          },
+          "measured": {
+            "ticks": 1388,
+            "turns": [
+              10,
+              17,
+              9,
+              59,
+              18
+            ],
+            "rapid": [
+              3,
+              2,
+              1,
+              18,
+              2
+            ],
+            "variation": [
+              177.80139814486475,
+              95.6299100071231,
+              60.00403657585208,
+              280.6411204892473,
+              187.87112475383287
+            ],
+            "per_sec": 34.666322333036895,
+            "rapid_rate": 1.1239193083573487,
+            "rms": 1.5730928932234036,
+            "jerk": 524.0453180833172,
+            "absolute": 824.3719656038643
+          }
+        }
+      },
+      "fixed": {
+        "legal": 181,
+        "contacts": 198,
+        "heights": [
+          181,
+          187,
+          184
+        ],
+        "stable": 167,
+        "first": 40,
+        "first5": 121,
+        "against_base": {
+          "changes": [
+            {
+              "key": "914-8",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                0,
+                6
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 1,
+          "losses": 0,
+          "net": 1,
+          "omit": 0,
+          "different": 38,
+          "first_write": 12,
+          "at_least_one_count": 38,
+          "median_counts": 66.37755071276439
+        },
+        "carry_vs": {
+          "changes": [
+            {
+              "key": "914-8",
+              "j": 2,
+              "delta": -1,
+              "counts": [
+                6,
+                2
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-16",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                6,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-19",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                9,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 0,
+          "losses": 3,
+          "net": -3,
+          "omit": -3,
+          "different": 34,
+          "first_write": 2,
+          "at_least_one_count": 32,
+          "median_counts": 3.6548399673169287
+        }
+      },
+      "reset": {
+        "legal": 181,
+        "contacts": 198,
+        "heights": [
+          181,
+          187,
+          184
+        ],
+        "stable": 167,
+        "first": 40,
+        "first5": 121,
+        "against_base": {
+          "changes": [
+            {
+              "key": "914-8",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                0,
+                6
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 1,
+          "losses": 0,
+          "net": 1,
+          "omit": 0,
+          "different": 38,
+          "first_write": 12,
+          "at_least_one_count": 38,
+          "median_counts": 66.38736670833237
+        },
+        "carry_vs": {
+          "changes": [
+            {
+              "key": "914-8",
+              "j": 2,
+              "delta": -1,
+              "counts": [
+                6,
+                2
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-16",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                6,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-19",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                9,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 0,
+          "losses": 3,
+          "net": -3,
+          "omit": -3,
+          "different": 34,
+          "first_write": 2,
+          "at_least_one_count": 32,
+          "median_counts": 4.055453886787069
+        }
+      },
+      "cold": {
+        "legal": 174,
+        "contacts": 198,
+        "heights": [
+          174,
+          181,
+          180
+        ],
+        "stable": 164,
+        "first": 37,
+        "first5": 115,
+        "against_base": {
+          "changes": [
+            {
+              "key": "914-8",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                0,
+                6
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-13",
+              "j": 4,
+              "delta": -1,
+              "counts": [
+                9,
+                6
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-4",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                8,
+                4
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-9",
+              "j": 4,
+              "delta": -1,
+              "counts": [
+                5,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-14",
+              "j": 10,
+              "delta": -1,
+              "counts": [
+                5,
+                1
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-16",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                6,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-19",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                9,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-21",
+              "j": 2,
+              "delta": -1,
+              "counts": [
+                9,
+                1
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 1,
+          "losses": 7,
+          "net": -6,
+          "omit": -7,
+          "different": 50,
+          "first_write": 19,
+          "at_least_one_count": 50,
+          "median_counts": 68.5636901727417
+        },
+        "carry_vs": {
+          "changes": [
+            {
+              "key": "914-8",
+              "j": 2,
+              "delta": -1,
+              "counts": [
+                6,
+                2
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-13",
+              "j": 4,
+              "delta": 1,
+              "counts": [
+                6,
+                9
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-4",
+              "j": 1,
+              "delta": 1,
+              "counts": [
+                4,
+                8
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-9",
+              "j": 4,
+              "delta": 1,
+              "counts": [
+                0,
+                5
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-14",
+              "j": 10,
+              "delta": 1,
+              "counts": [
+                1,
+                5
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-21",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                1,
+                9
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 5,
+          "losses": 1,
+          "net": 4,
+          "omit": 3,
+          "different": 51,
+          "first_write": 7,
+          "at_least_one_count": 49,
+          "median_counts": 10.07486575625645
+        }
+      },
+      "wrong": {
+        "legal": 173,
+        "contacts": 198,
+        "heights": [
+          173,
+          176,
+          176
+        ],
+        "stable": 161,
+        "first": 37,
+        "first5": 115,
+        "against_base": {
+          "changes": [
+            {
+              "key": "914-19",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                9,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-19",
+              "j": 3,
+              "delta": -1,
+              "counts": [
+                9,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-20",
+              "j": 6,
+              "delta": -1,
+              "counts": [
+                9,
+                3
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-14",
+              "j": 10,
+              "delta": -1,
+              "counts": [
+                5,
+                2
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-16",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                6,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-19",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                9,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-21",
+              "j": 2,
+              "delta": -1,
+              "counts": [
+                9,
+                0
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 0,
+          "losses": 7,
+          "net": -7,
+          "omit": -7,
+          "different": 62,
+          "first_write": 24,
+          "at_least_one_count": 62,
+          "median_counts": 57.78524120612066
+        },
+        "carry_vs": {
+          "changes": [
+            {
+              "key": "914-19",
+              "j": 1,
+              "delta": 1,
+              "counts": [
+                0,
+                9
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-19",
+              "j": 3,
+              "delta": 1,
+              "counts": [
+                0,
+                9
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "914-20",
+              "j": 6,
+              "delta": 1,
+              "counts": [
+                3,
+                9
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-14",
+              "j": 10,
+              "delta": 1,
+              "counts": [
+                2,
+                5
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            },
+            {
+              "key": "1102-21",
+              "j": 2,
+              "delta": 1,
+              "counts": [
+                0,
+                9
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 5,
+          "losses": 0,
+          "net": 5,
+          "omit": 3,
+          "different": 63,
+          "first_write": 15,
+          "at_least_one_count": 62,
+          "median_counts": 23.701800062229907
+        }
+      }
+    }
+  },
+  "panels": {
+    "914": {
+      "n": 113,
+      "games": 24,
+      "forecasts": 101,
+      "accuracy_mm": {
+        "first": {
+          "n": 23,
+          "intended": 31.18051640299007,
+          "carry": 25.26237254147368,
+          "fixed": 25.68686269755291,
+          "reset": 25.68686269755291,
+          "cold": 27.390243370138176,
+          "wrong": 42.23276312969599
+        },
+        "five": {
+          "n": 74,
+          "intended": 28.793547055047675,
+          "carry": 23.90950927265224,
+          "fixed": 24.295770461771056,
+          "reset": 24.282887663240974,
+          "cold": 25.478698119657818,
+          "wrong": 37.515904947839054
+        },
+        "all": {
+          "n": 98,
+          "intended": 28.734956198042024,
+          "carry": 23.79730672517105,
+          "fixed": 24.150284311773664,
+          "reset": 24.107561342338574,
+          "cold": 25.542455514835044,
+          "wrong": 37.25837238964034
+        }
+      },
+      "continuous": {
+        "base": {
+          "legal": 89,
+          "contacts": 100,
+          "heights": [
+            89,
+            94,
+            92
+          ],
+          "stable": 84,
+          "first": 20,
+          "first5": 62,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 0,
+            "first_write": 0,
+            "at_least_one_count": 0,
+            "median_counts": null
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "914-7",
+                "j": 4,
+                "delta": -1,
+                "counts": [
+                  5,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-8",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  0,
+                  6
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-10",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  3,
+                  4
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 2,
+            "losses": 1,
+            "net": 1,
+            "omit": 0,
+            "different": 18,
+            "first_write": 18,
+            "at_least_one_count": 18,
+            "median_counts": 71.77355298862636
+          },
+          "motion": {
+            "issued": {
+              "ticks": 632,
+              "turns": [
+                1,
+                0,
+                1,
+                15,
+                13
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                11.367936995373055,
+                3.860754162415274,
+                2.299627642285912,
+                17.800497669320713,
+                13.734297721690849
+              ],
+              "per_sec": 4.657890587761311,
+              "rapid_rate": 0.0,
+              "rms": 0.2915895102916764,
+              "jerk": 425.77909216133133,
+              "absolute": 124.15271697575716
+            },
+            "measured": {
+              "ticks": 632,
+              "turns": [
+                2,
+                5,
+                2,
+                25,
+                7
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                8,
+                0
+              ],
+              "variation": [
+                78.24103603633914,
+                42.73812030008186,
+                19.960812181147627,
+                124.61433288758995,
+                86.75689177944835
+              ],
+              "per_sec": 33.44726517575383,
+              "rapid_rate": 0.759493670886076,
+              "rms": 1.5175919208364288,
+              "jerk": 501.0603845911353,
+              "absolute": 760.4051915067007
+            }
+          }
+        },
+        "intended": {
+          "legal": 88,
+          "contacts": 100,
+          "heights": [
+            88,
+            91,
+            91
+          ],
+          "stable": 83,
+          "first": 19,
+          "first5": 61,
+          "against_base": {
+            "changes": [
+              {
+                "key": "914-7",
+                "j": 4,
+                "delta": -1,
+                "counts": [
+                  5,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-10",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  3,
+                  4
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-19",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  9,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 1,
+            "losses": 2,
+            "net": -1,
+            "omit": -2,
+            "different": 23,
+            "first_write": 23,
+            "at_least_one_count": 23,
+            "median_counts": 71.29621853201039
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "914-8",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  4,
+                  6
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-19",
+                "j": 1,
+                "delta": 1,
+                "counts": [
+                  0,
+                  9
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 2,
+            "losses": 0,
+            "net": 2,
+            "omit": 1,
+            "different": 23,
+            "first_write": 23,
+            "at_least_one_count": 19,
+            "median_counts": 3.8617118380809
+          }
+        },
+        "carry": {
+          "legal": 90,
+          "contacts": 100,
+          "heights": [
+            90,
+            93,
+            93
+          ],
+          "stable": 85,
+          "first": 20,
+          "first5": 63,
+          "against_base": {
+            "changes": [
+              {
+                "key": "914-7",
+                "j": 4,
+                "delta": -1,
+                "counts": [
+                  5,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-8",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  0,
+                  6
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-10",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  3,
+                  4
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 2,
+            "losses": 1,
+            "net": 1,
+            "omit": 0,
+            "different": 18,
+            "first_write": 18,
+            "at_least_one_count": 18,
+            "median_counts": 71.77355298862636
+          },
+          "motion": {
+            "issued": {
+              "ticks": 632,
+              "turns": [
+                1,
+                8,
+                3,
+                15,
+                13
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                13.016523268411898,
+                5.876734329621172,
+                3.464993151486346,
+                19.449909836792813,
+                14.413692928469661
+              ],
+              "per_sec": 5.337517738745116,
+              "rapid_rate": 0.0,
+              "rms": 0.301316884465337,
+              "jerk": 414.3235798140236,
+              "absolute": 124.84269023008699
+            },
+            "measured": {
+              "ticks": 632,
+              "turns": [
+                4,
+                5,
+                5,
+                24,
+                10
+              ],
+              "rapid": [
+                1,
+                2,
+                0,
+                7,
+                0
+              ],
+              "variation": [
+                79.03016773236754,
+                40.39900350345776,
+                22.39294810627492,
+                124.08438445514413,
+                89.3761601527613
+              ],
+              "per_sec": 33.72936683069674,
+              "rapid_rate": 0.9493670886075949,
+              "rms": 1.537247103415291,
+              "jerk": 513.9609397422643,
+              "absolute": 790.0849658873967
+            }
+          }
+        },
+        "fixed": {
+          "legal": 89,
+          "contacts": 100,
+          "heights": [
+            89,
+            93,
+            93
+          ],
+          "stable": 84,
+          "first": 20,
+          "first5": 62,
+          "against_base": {
+            "changes": [
+              {
+                "key": "914-7",
+                "j": 4,
+                "delta": -1,
+                "counts": [
+                  5,
+                  1
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-10",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  3,
+                  4
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 1,
+            "losses": 1,
+            "net": 0,
+            "omit": -1,
+            "different": 18,
+            "first_write": 18,
+            "at_least_one_count": 18,
+            "median_counts": 65.30488915961944
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "914-8",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  5,
+                  6
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 1,
+            "losses": 0,
+            "net": 1,
+            "omit": 0,
+            "different": 18,
+            "first_write": 18,
+            "at_least_one_count": 12,
+            "median_counts": 2.2419634005399436
+          }
+        },
+        "reset": {
+          "legal": 89,
+          "contacts": 100,
+          "heights": [
+            89,
+            93,
+            93
+          ],
+          "stable": 84,
+          "first": 20,
+          "first5": 62,
+          "against_base": {
+            "changes": [
+              {
+                "key": "914-7",
+                "j": 4,
+                "delta": -1,
+                "counts": [
+                  5,
+                  1
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-10",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  3,
+                  4
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 1,
+            "losses": 1,
+            "net": 0,
+            "omit": -1,
+            "different": 18,
+            "first_write": 18,
+            "at_least_one_count": 18,
+            "median_counts": 65.15429460253479
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "914-8",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  5,
+                  6
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 1,
+            "losses": 0,
+            "net": 1,
+            "omit": 0,
+            "different": 16,
+            "first_write": 16,
+            "at_least_one_count": 13,
+            "median_counts": 2.8190146261000635
+          }
+        },
+        "cold": {
+          "legal": 88,
+          "contacts": 101,
+          "heights": [
+            88,
+            91,
+            93
+          ],
+          "stable": 84,
+          "first": 20,
+          "first5": 61,
+          "against_base": {
+            "changes": [
+              {
+                "key": "914-7",
+                "j": 4,
+                "delta": -1,
+                "counts": [
+                  5,
+                  1
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-8",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  0,
+                  6
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-13",
+                "j": 4,
+                "delta": -1,
+                "counts": [
+                  9,
+                  5
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 1,
+            "losses": 2,
+            "net": -1,
+            "omit": -2,
+            "different": 20,
+            "first_write": 20,
+            "at_least_one_count": 20,
+            "median_counts": 64.71260921403362
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "914-10",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  3,
+                  4
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-13",
+                "j": 4,
+                "delta": 1,
+                "counts": [
+                  5,
+                  9
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 2,
+            "losses": 0,
+            "net": 2,
+            "omit": 1,
+            "different": 21,
+            "first_write": 21,
+            "at_least_one_count": 19,
+            "median_counts": 7.04464735937305
+          }
+        },
+        "wrong": {
+          "legal": 86,
+          "contacts": 100,
+          "heights": [
+            86,
+            88,
+            90
+          ],
+          "stable": 80,
+          "first": 19,
+          "first5": 60,
+          "against_base": {
+            "changes": [
+              {
+                "key": "914-7",
+                "j": 4,
+                "delta": -1,
+                "counts": [
+                  5,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-10",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  3,
+                  4
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-19",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  9,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-19",
+                "j": 3,
+                "delta": -1,
+                "counts": [
+                  9,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-20",
+                "j": 6,
+                "delta": -1,
+                "counts": [
+                  9,
+                  1
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 1,
+            "losses": 4,
+            "net": -3,
+            "omit": -4,
+            "different": 29,
+            "first_write": 29,
+            "at_least_one_count": 29,
+            "median_counts": 63.35357725025154
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "914-8",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  3,
+                  6
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-19",
+                "j": 1,
+                "delta": 1,
+                "counts": [
+                  0,
+                  9
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-19",
+                "j": 3,
+                "delta": 1,
+                "counts": [
+                  0,
+                  9
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-20",
+                "j": 6,
+                "delta": 1,
+                "counts": [
+                  1,
+                  9
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 4,
+            "losses": 0,
+            "net": 4,
+            "omit": 2,
+            "different": 29,
+            "first_write": 29,
+            "at_least_one_count": 29,
+            "median_counts": 18.769565648988834
+          }
+        }
+      },
+      "grid": {
+        "base": {
+          "legal": 90,
+          "contacts": 100,
+          "heights": [
+            90,
+            95,
+            94
+          ],
+          "stable": 87,
+          "first": 20,
+          "first5": 62,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 0,
+            "first_write": 0,
+            "at_least_one_count": 0,
+            "median_counts": null
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 18,
+            "first_write": 7,
+            "at_least_one_count": 18,
+            "median_counts": 74.13651445059811
+          },
+          "motion": {
+            "issued": {
+              "ticks": 632,
+              "turns": [
+                0,
+                0,
+                0,
+                13,
+                10
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                11.439324009562625,
+                4.019816321074692,
+                2.3511474526876714,
+                17.833858634660796,
+                13.746500272811035
+              ],
+              "per_sec": 4.688985445328812,
+              "rapid_rate": 0.0,
+              "rms": 0.2917650302275977,
+              "jerk": 430.70567191358987,
+              "absolute": 125.66485338506632
+            },
+            "measured": {
+              "ticks": 632,
+              "turns": [
+                2,
+                8,
+                2,
+                26,
+                7
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                9,
+                0
+              ],
+              "variation": [
+                78.32050380050374,
+                46.9352752619874,
+                23.340808996328633,
+                123.12816731917073,
+                86.32320969376666
+              ],
+              "per_sec": 33.9918954182048,
+              "rapid_rate": 0.8544303797468354,
+              "rms": 1.5179402790086542,
+              "jerk": 502.78518619671047,
+              "absolute": 763.1978858168528
+            }
+          }
+        },
+        "intended": {
+          "legal": 90,
+          "contacts": 99,
+          "heights": [
+            90,
+            94,
+            91
+          ],
+          "stable": 86,
+          "first": 19,
+          "first5": 62,
+          "against_base": {
+            "changes": [
+              {
+                "key": "914-8",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  0,
+                  6
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-19",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  9,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 1,
+            "losses": 1,
+            "net": 0,
+            "omit": -1,
+            "different": 23,
+            "first_write": 9,
+            "at_least_one_count": 23,
+            "median_counts": 71.23572004888018
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "914-8",
+                "j": 2,
+                "delta": -1,
+                "counts": [
+                  6,
+                  2
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-19",
+                "j": 1,
+                "delta": 1,
+                "counts": [
+                  0,
+                  9
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 1,
+            "losses": 1,
+            "net": 0,
+            "omit": -1,
+            "different": 23,
+            "first_write": 3,
+            "at_least_one_count": 22,
+            "median_counts": 9.126247986083946
+          }
+        },
+        "carry": {
+          "legal": 90,
+          "contacts": 99,
+          "heights": [
+            90,
+            93,
+            93
+          ],
+          "stable": 87,
+          "first": 20,
+          "first5": 62,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 18,
+            "first_write": 7,
+            "at_least_one_count": 18,
+            "median_counts": 74.13651445059811
+          },
+          "motion": {
+            "issued": {
+              "ticks": 632,
+              "turns": [
+                1,
+                0,
+                0,
+                14,
+                10
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                13.024648394511175,
+                5.4534983651369835,
+                3.20073681213211,
+                19.49763779690595,
+                14.41909184903781
+              ],
+              "per_sec": 5.278064545986458,
+              "rapid_rate": 0.0,
+              "rms": 0.3013026956802655,
+              "jerk": 427.35796715536753,
+              "absolute": 128.7641075243506
+            },
+            "measured": {
+              "ticks": 632,
+              "turns": [
+                4,
+                9,
+                5,
+                26,
+                9
+              ],
+              "rapid": [
+                1,
+                2,
+                0,
+                9,
+                0
+              ],
+              "variation": [
+                79.80844919754493,
+                44.70642157971777,
+                26.246970668563627,
+                124.65184301048025,
+                90.31499835965384
+              ],
+              "per_sec": 34.72107748252788,
+              "rapid_rate": 1.139240506329114,
+              "rms": 1.53713903182334,
+              "jerk": 520.431549783892,
+              "absolute": 799.9756485651321
+            }
+          }
+        },
+        "fixed": {
+          "legal": 91,
+          "contacts": 99,
+          "heights": [
+            91,
+            94,
+            93
+          ],
+          "stable": 88,
+          "first": 20,
+          "first5": 63,
+          "against_base": {
+            "changes": [
+              {
+                "key": "914-8",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  0,
+                  6
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 1,
+            "losses": 0,
+            "net": 1,
+            "omit": 0,
+            "different": 18,
+            "first_write": 6,
+            "at_least_one_count": 18,
+            "median_counts": 61.95990628339226
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "914-8",
+                "j": 2,
+                "delta": -1,
+                "counts": [
+                  6,
+                  2
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 1,
+            "net": -1,
+            "omit": -1,
+            "different": 15,
+            "first_write": 1,
+            "at_least_one_count": 14,
+            "median_counts": 5.047315322339167
+          }
+        },
+        "reset": {
+          "legal": 91,
+          "contacts": 99,
+          "heights": [
+            91,
+            94,
+            93
+          ],
+          "stable": 88,
+          "first": 20,
+          "first5": 63,
+          "against_base": {
+            "changes": [
+              {
+                "key": "914-8",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  0,
+                  6
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 1,
+            "losses": 0,
+            "net": 1,
+            "omit": 0,
+            "different": 18,
+            "first_write": 6,
+            "at_least_one_count": 18,
+            "median_counts": 61.971652224027075
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "914-8",
+                "j": 2,
+                "delta": -1,
+                "counts": [
+                  6,
+                  2
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 1,
+            "net": -1,
+            "omit": -1,
+            "different": 14,
+            "first_write": 1,
+            "at_least_one_count": 13,
+            "median_counts": 5.557335460521324
+          }
+        },
+        "cold": {
+          "legal": 90,
+          "contacts": 100,
+          "heights": [
+            90,
+            94,
+            93
+          ],
+          "stable": 87,
+          "first": 20,
+          "first5": 62,
+          "against_base": {
+            "changes": [
+              {
+                "key": "914-8",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  0,
+                  6
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-13",
+                "j": 4,
+                "delta": -1,
+                "counts": [
+                  9,
+                  6
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 1,
+            "losses": 1,
+            "net": 0,
+            "omit": -1,
+            "different": 20,
+            "first_write": 8,
+            "at_least_one_count": 20,
+            "median_counts": 68.5636901727417
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "914-8",
+                "j": 2,
+                "delta": -1,
+                "counts": [
+                  6,
+                  2
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-13",
+                "j": 4,
+                "delta": 1,
+                "counts": [
+                  6,
+                  9
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 1,
+            "losses": 1,
+            "net": 0,
+            "omit": -1,
+            "different": 21,
+            "first_write": 3,
+            "at_least_one_count": 20,
+            "median_counts": 9.251284947396144
+          }
+        },
+        "wrong": {
+          "legal": 87,
+          "contacts": 100,
+          "heights": [
+            87,
+            90,
+            91
+          ],
+          "stable": 84,
+          "first": 19,
+          "first5": 60,
+          "against_base": {
+            "changes": [
+              {
+                "key": "914-19",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  9,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-19",
+                "j": 3,
+                "delta": -1,
+                "counts": [
+                  9,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-20",
+                "j": 6,
+                "delta": -1,
+                "counts": [
+                  9,
+                  3
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 3,
+            "net": -3,
+            "omit": -3,
+            "different": 29,
+            "first_write": 12,
+            "at_least_one_count": 29,
+            "median_counts": 63.458562785947315
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "914-19",
+                "j": 1,
+                "delta": 1,
+                "counts": [
+                  0,
+                  9
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-19",
+                "j": 3,
+                "delta": 1,
+                "counts": [
+                  0,
+                  9
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "914-20",
+                "j": 6,
+                "delta": 1,
+                "counts": [
+                  3,
+                  9
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 3,
+            "losses": 0,
+            "net": 3,
+            "omit": 1,
+            "different": 29,
+            "first_write": 8,
+            "at_least_one_count": 28,
+            "median_counts": 27.342184133979433
+          }
+        }
+      }
+    },
+    "1102": {
+      "n": 115,
+      "games": 24,
+      "forecasts": 109,
+      "accuracy_mm": {
+        "first": {
+          "n": 23,
+          "intended": 34.98744228653154,
+          "carry": 32.19993154115702,
+          "fixed": 32.123224968936555,
+          "reset": 32.123224968936555,
+          "cold": 30.075370057808893,
+          "wrong": 41.24354941037352
+        },
+        "five": {
+          "n": 74,
+          "intended": 28.639264472366456,
+          "carry": 25.183836245313607,
+          "fixed": 24.94791306137951,
+          "reset": 24.963462014150856,
+          "cold": 26.651368862464526,
+          "wrong": 34.96555932008582
+        },
+        "all": {
+          "n": 107,
+          "intended": 27.050234320996026,
+          "carry": 24.18057304078885,
+          "fixed": 24.303628014633478,
+          "reset": 24.235623016300554,
+          "cold": 24.917100953124613,
+          "wrong": 33.34337043104456
+        }
+      },
+      "continuous": {
+        "base": {
+          "legal": 91,
+          "contacts": 100,
+          "heights": [
+            91,
+            95,
+            93
+          ],
+          "stable": 82,
+          "first": 20,
+          "first5": 59,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 0,
+            "first_write": 0,
+            "at_least_one_count": 0,
+            "median_counts": null
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "1102-16",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  6,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-19",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  9,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 2,
+            "net": -2,
+            "omit": -2,
+            "different": 21,
+            "first_write": 21,
+            "at_least_one_count": 21,
+            "median_counts": 71.29518388933823
+          },
+          "motion": {
+            "issued": {
+              "ticks": 756,
+              "turns": [
+                0,
+                1,
+                2,
+                15,
+                12
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                13.143990109627232,
+                4.364713437496553,
+                3.26034196315843,
+                20.851721821000126,
+                15.671567355121649
+              ],
+              "per_sec": 4.547010689397141,
+              "rapid_rate": 0.0,
+              "rms": 0.2988197709576107,
+              "jerk": 422.2085513453888,
+              "absolute": 126.1642626093737
+            },
+            "measured": {
+              "ticks": 756,
+              "turns": [
+                4,
+                8,
+                6,
+                26,
+                10
+              ],
+              "rapid": [
+                0,
+                2,
+                0,
+                5,
+                0
+              ],
+              "variation": [
+                96.85581942972735,
+                52.65486340193032,
+                26.7033584470377,
+                146.0768574492187,
+                99.31831944892316
+              ],
+              "per_sec": 33.461049061653746,
+              "rapid_rate": 0.5555555555555556,
+              "rms": 1.5547276067466314,
+              "jerk": 500.19890262365755,
+              "absolute": 777.6730427733704
+            }
+          }
+        },
+        "intended": {
+          "legal": 87,
+          "contacts": 98,
+          "heights": [
+            87,
+            87,
+            87
+          ],
+          "stable": 80,
+          "first": 18,
+          "first5": 56,
+          "against_base": {
+            "changes": [
+              {
+                "key": "1102-14",
+                "j": 10,
+                "delta": -1,
+                "counts": [
+                  5,
+                  4
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-16",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  6,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-19",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  9,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-21",
+                "j": 2,
+                "delta": -1,
+                "counts": [
+                  9,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 4,
+            "net": -4,
+            "omit": -4,
+            "different": 27,
+            "first_write": 27,
+            "at_least_one_count": 27,
+            "median_counts": 70.9418954846909
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "1102-14",
+                "j": 10,
+                "delta": 1,
+                "counts": [
+                  4,
+                  5
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-21",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  0,
+                  9
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 2,
+            "losses": 0,
+            "net": 2,
+            "omit": 1,
+            "different": 27,
+            "first_write": 27,
+            "at_least_one_count": 27,
+            "median_counts": 5.32712323163259
+          }
+        },
+        "carry": {
+          "legal": 89,
+          "contacts": 99,
+          "heights": [
+            89,
+            92,
+            91
+          ],
+          "stable": 81,
+          "first": 18,
+          "first5": 57,
+          "against_base": {
+            "changes": [
+              {
+                "key": "1102-16",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  6,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-19",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  9,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 2,
+            "net": -2,
+            "omit": -2,
+            "different": 21,
+            "first_write": 21,
+            "at_least_one_count": 21,
+            "median_counts": 71.29518388933823
+          },
+          "motion": {
+            "issued": {
+              "ticks": 756,
+              "turns": [
+                0,
+                6,
+                5,
+                15,
+                12
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                14.638964179167717,
+                6.219972669083652,
+                4.211500318265588,
+                23.497229750352194,
+                16.76048625298143
+              ],
+              "per_sec": 5.184774061099253,
+              "rapid_rate": 0.0,
+              "rms": 0.31691154905177316,
+              "jerk": 401.0275762595805,
+              "absolute": 127.09027040490174
+            },
+            "measured": {
+              "ticks": 756,
+              "turns": [
+                5,
+                8,
+                6,
+                34,
+                7
+              ],
+              "rapid": [
+                0,
+                3,
+                1,
+                10,
+                0
+              ],
+              "variation": [
+                97.1131720806863,
+                46.95763041173927,
+                28.6835237556325,
+                154.8153900022345,
+                96.79380422190346
+              ],
+              "per_sec": 33.67964448192032,
+              "rapid_rate": 1.1111111111111112,
+              "rms": 1.6023950628650028,
+              "jerk": 520.0885571925423,
+              "absolute": 833.3873362979125
+            }
+          }
+        },
+        "fixed": {
+          "legal": 91,
+          "contacts": 99,
+          "heights": [
+            91,
+            94,
+            91
+          ],
+          "stable": 81,
+          "first": 20,
+          "first5": 59,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 20,
+            "first_write": 20,
+            "at_least_one_count": 20,
+            "median_counts": 76.62942276749558
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "1102-16",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  6,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-19",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  7,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 2,
+            "net": -2,
+            "omit": -2,
+            "different": 21,
+            "first_write": 21,
+            "at_least_one_count": 15,
+            "median_counts": 2.429585334973151
+          }
+        },
+        "reset": {
+          "legal": 91,
+          "contacts": 99,
+          "heights": [
+            91,
+            94,
+            91
+          ],
+          "stable": 81,
+          "first": 20,
+          "first5": 59,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 20,
+            "first_write": 20,
+            "at_least_one_count": 20,
+            "median_counts": 76.64171989431833
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "1102-16",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  6,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-19",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  7,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 2,
+            "net": -2,
+            "omit": -2,
+            "different": 20,
+            "first_write": 20,
+            "at_least_one_count": 15,
+            "median_counts": 2.3484582807480754
+          }
+        },
+        "cold": {
+          "legal": 85,
+          "contacts": 98,
+          "heights": [
+            85,
+            89,
+            87
+          ],
+          "stable": 78,
+          "first": 17,
+          "first5": 54,
+          "against_base": {
+            "changes": [
+              {
+                "key": "1102-4",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  9,
+                  4
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-9",
+                "j": 4,
+                "delta": -1,
+                "counts": [
+                  5,
+                  1
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-14",
+                "j": 10,
+                "delta": -1,
+                "counts": [
+                  5,
+                  2
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-16",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  6,
+                  1
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-19",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  9,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-21",
+                "j": 2,
+                "delta": -1,
+                "counts": [
+                  9,
+                  1
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 6,
+            "net": -6,
+            "omit": -6,
+            "different": 30,
+            "first_write": 30,
+            "at_least_one_count": 30,
+            "median_counts": 71.69894180935347
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "1102-4",
+                "j": 1,
+                "delta": 1,
+                "counts": [
+                  4,
+                  9
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-9",
+                "j": 4,
+                "delta": 1,
+                "counts": [
+                  1,
+                  5
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-14",
+                "j": 10,
+                "delta": 1,
+                "counts": [
+                  2,
+                  5
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-21",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  1,
+                  9
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 4,
+            "losses": 0,
+            "net": 4,
+            "omit": 3,
+            "different": 30,
+            "first_write": 30,
+            "at_least_one_count": 30,
+            "median_counts": 8.098770557944226
+          }
+        },
+        "wrong": {
+          "legal": 86,
+          "contacts": 98,
+          "heights": [
+            86,
+            86,
+            84
+          ],
+          "stable": 79,
+          "first": 17,
+          "first5": 55,
+          "against_base": {
+            "changes": [
+              {
+                "key": "1102-4",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  9,
+                  2
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-14",
+                "j": 10,
+                "delta": -1,
+                "counts": [
+                  5,
+                  3
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-16",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  6,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-19",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  9,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-21",
+                "j": 2,
+                "delta": -1,
+                "counts": [
+                  9,
+                  1
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 5,
+            "net": -5,
+            "omit": -5,
+            "different": 33,
+            "first_write": 33,
+            "at_least_one_count": 33,
+            "median_counts": 69.49011497234582
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "1102-4",
+                "j": 1,
+                "delta": 1,
+                "counts": [
+                  2,
+                  9
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-14",
+                "j": 10,
+                "delta": 1,
+                "counts": [
+                  3,
+                  5
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-21",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  1,
+                  9
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 3,
+            "losses": 0,
+            "net": 3,
+            "omit": 2,
+            "different": 34,
+            "first_write": 34,
+            "at_least_one_count": 34,
+            "median_counts": 21.08326135140731
+          }
+        }
+      },
+      "grid": {
+        "base": {
+          "legal": 90,
+          "contacts": 100,
+          "heights": [
+            90,
+            94,
+            92
+          ],
+          "stable": 79,
+          "first": 20,
+          "first5": 58,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 0,
+            "first_write": 0,
+            "at_least_one_count": 0,
+            "median_counts": null
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "1102-16",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  6,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-19",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  9,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 2,
+            "net": -2,
+            "omit": -2,
+            "different": 21,
+            "first_write": 7,
+            "at_least_one_count": 21,
+            "median_counts": 76.13777948452453
+          },
+          "motion": {
+            "issued": {
+              "ticks": 756,
+              "turns": [
+                0,
+                0,
+                1,
+                14,
+                12
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                13.152374674768366,
+                4.562609522942278,
+                3.4566124833500953,
+                20.835668037640595,
+                15.597165021300574
+              ],
+              "per_sec": 4.57178013809539,
+              "rapid_rate": 0.0,
+              "rms": 0.2986195762730966,
+              "jerk": 426.6298973551093,
+              "absolute": 127.40003917361743
+            },
+            "measured": {
+              "ticks": 756,
+              "turns": [
+                5,
+                9,
+                5,
+                23,
+                8
+              ],
+              "rapid": [
+                0,
+                2,
+                0,
+                3,
+                0
+              ],
+              "variation": [
+                97.12374461885301,
+                57.866387016108234,
+                31.10779828007812,
+                144.9549730095509,
+                97.76915409717321
+              ],
+              "per_sec": 34.03349658902885,
+              "rapid_rate": 0.3968253968253968,
+              "rms": 1.5540999928921873,
+              "jerk": 504.4504148574813,
+              "absolute": 783.9663861444726
+            }
+          }
+        },
+        "intended": {
+          "legal": 86,
+          "contacts": 98,
+          "heights": [
+            86,
+            88,
+            87
+          ],
+          "stable": 77,
+          "first": 18,
+          "first5": 55,
+          "against_base": {
+            "changes": [
+              {
+                "key": "1102-14",
+                "j": 10,
+                "delta": -1,
+                "counts": [
+                  5,
+                  2
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-16",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  6,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-19",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  9,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-21",
+                "j": 2,
+                "delta": -1,
+                "counts": [
+                  9,
+                  1
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 4,
+            "net": -4,
+            "omit": -4,
+            "different": 27,
+            "first_write": 8,
+            "at_least_one_count": 27,
+            "median_counts": 76.83843257621203
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "1102-14",
+                "j": 10,
+                "delta": 1,
+                "counts": [
+                  2,
+                  5
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-21",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  1,
+                  9
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 2,
+            "losses": 0,
+            "net": 2,
+            "omit": 1,
+            "different": 27,
+            "first_write": 3,
+            "at_least_one_count": 27,
+            "median_counts": 10.06919548376258
+          }
+        },
+        "carry": {
+          "legal": 88,
+          "contacts": 99,
+          "heights": [
+            88,
+            91,
+            90
+          ],
+          "stable": 78,
+          "first": 18,
+          "first5": 56,
+          "against_base": {
+            "changes": [
+              {
+                "key": "1102-16",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  6,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-19",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  9,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 2,
+            "net": -2,
+            "omit": -2,
+            "different": 21,
+            "first_write": 7,
+            "at_least_one_count": 21,
+            "median_counts": 76.13777948452453
+          },
+          "motion": {
+            "issued": {
+              "ticks": 756,
+              "turns": [
+                0,
+                0,
+                1,
+                15,
+                10
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                14.709955167082988,
+                5.9254924537174825,
+                4.1469038378986305,
+                23.561433899191154,
+                16.783050168858285
+              ],
+              "per_sec": 5.168796470376868,
+              "rapid_rate": 0.0,
+              "rms": 0.3169169357706695,
+              "jerk": 413.9029527578788,
+              "absolute": 131.17285549445913
+            },
+            "measured": {
+              "ticks": 756,
+              "turns": [
+                6,
+                8,
+                4,
+                33,
+                9
+              ],
+              "rapid": [
+                2,
+                0,
+                1,
+                9,
+                2
+              ],
+              "variation": [
+                97.99294894731985,
+                50.92348842740532,
+                33.75706590728845,
+                155.98927747876704,
+                97.55612639417903
+              ],
+              "per_sec": 34.62054818690156,
+              "rapid_rate": 1.1111111111111112,
+              "rms": 1.6025306413927538,
+              "jerk": 526.7897352700818,
+              "absolute": 844.1966923414832
+            }
+          }
+        },
+        "fixed": {
+          "legal": 90,
+          "contacts": 99,
+          "heights": [
+            90,
+            93,
+            91
+          ],
+          "stable": 79,
+          "first": 20,
+          "first5": 58,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 20,
+            "first_write": 6,
+            "at_least_one_count": 20,
+            "median_counts": 75.81476488176841
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "1102-16",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  6,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-19",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  9,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 2,
+            "net": -2,
+            "omit": -2,
+            "different": 19,
+            "first_write": 1,
+            "at_least_one_count": 18,
+            "median_counts": 3.301608714921599
+          }
+        },
+        "reset": {
+          "legal": 90,
+          "contacts": 99,
+          "heights": [
+            90,
+            93,
+            91
+          ],
+          "stable": 79,
+          "first": 20,
+          "first5": 58,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 20,
+            "first_write": 6,
+            "at_least_one_count": 20,
+            "median_counts": 75.81476488176841
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "1102-16",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  6,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-19",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  9,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 2,
+            "net": -2,
+            "omit": -2,
+            "different": 20,
+            "first_write": 1,
+            "at_least_one_count": 19,
+            "median_counts": 3.3385849787305903
+          }
+        },
+        "cold": {
+          "legal": 84,
+          "contacts": 98,
+          "heights": [
+            84,
+            87,
+            87
+          ],
+          "stable": 77,
+          "first": 17,
+          "first5": 53,
+          "against_base": {
+            "changes": [
+              {
+                "key": "1102-4",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  8,
+                  4
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-9",
+                "j": 4,
+                "delta": -1,
+                "counts": [
+                  5,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-14",
+                "j": 10,
+                "delta": -1,
+                "counts": [
+                  5,
+                  1
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-16",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  6,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-19",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  9,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-21",
+                "j": 2,
+                "delta": -1,
+                "counts": [
+                  9,
+                  1
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 6,
+            "net": -6,
+            "omit": -6,
+            "different": 30,
+            "first_write": 11,
+            "at_least_one_count": 30,
+            "median_counts": 69.40726714917588
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "1102-4",
+                "j": 1,
+                "delta": 1,
+                "counts": [
+                  4,
+                  8
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-9",
+                "j": 4,
+                "delta": 1,
+                "counts": [
+                  0,
+                  5
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-14",
+                "j": 10,
+                "delta": 1,
+                "counts": [
+                  1,
+                  5
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-21",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  1,
+                  9
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 4,
+            "losses": 0,
+            "net": 4,
+            "omit": 3,
+            "different": 30,
+            "first_write": 4,
+            "at_least_one_count": 29,
+            "median_counts": 10.773052874265716
+          }
+        },
+        "wrong": {
+          "legal": 86,
+          "contacts": 98,
+          "heights": [
+            86,
+            86,
+            85
+          ],
+          "stable": 77,
+          "first": 18,
+          "first5": 55,
+          "against_base": {
+            "changes": [
+              {
+                "key": "1102-14",
+                "j": 10,
+                "delta": -1,
+                "counts": [
+                  5,
+                  2
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-16",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  6,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-19",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  9,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-21",
+                "j": 2,
+                "delta": -1,
+                "counts": [
+                  9,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 4,
+            "net": -4,
+            "omit": -4,
+            "different": 33,
+            "first_write": 12,
+            "at_least_one_count": 33,
+            "median_counts": 56.540839966794024
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "1102-14",
+                "j": 10,
+                "delta": 1,
+                "counts": [
+                  2,
+                  5
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              },
+              {
+                "key": "1102-21",
+                "j": 2,
+                "delta": 1,
+                "counts": [
+                  0,
+                  9
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 2,
+            "losses": 0,
+            "net": 2,
+            "omit": 1,
+            "different": 34,
+            "first_write": 7,
+            "at_least_one_count": 34,
+            "median_counts": 23.060822199191115
+          }
+        }
+      }
+    }
+  },
+  "complete": true,
+  "criteria": {
+    "continuous": {
+      "save": true,
+      "protect": false,
+      "omit": false,
+      "stable": true,
+      "jerk": false,
+      "rapid_rate": false,
+      "learn": false
+    },
+    "grid": {
+      "save": false,
+      "protect": false,
+      "omit": false,
+      "stable": false,
+      "jerk": false,
+      "rapid_rate": false,
+      "learn": false
+    }
+  },
+  "reissues": 3609,
+  "practice": [
+    139,
+    141
+  ],
+  "slip": {
+    "cases": [
+      {
+        "key": "624-0-carry",
+        "j": 2,
+        "radial": 0.01054126908981702,
+        "cross": 0.033453453970169245,
+        "expected": [
+          0.07309464907249494,
+          0.07093700677214625
+        ],
+        "reported": [
+          0.007314294894096351,
+          0.028295546398386964
+        ],
+        "movement": [
+          0.031398919779245776,
+          0.010250318165432093,
+          -0.012041228606030963
+        ],
+        "original": [
+          0.047997267228827745,
+          -0.007737837852373031,
+          0.05458219423004234
+        ]
+      },
+      {
+        "key": "624-0-carry",
+        "j": 3,
+        "radial": 0.0054686185423124456,
+        "cross": 0.03130535240847606,
+        "expected": [
+          0.0895484960923562,
+          0.08971873214802598
+        ],
+        "reported": [
+          0.08981179063226652,
+          0.08851335480809952
+        ],
+        "movement": [
+          -0.029626043368272847,
+          0.009094580000352126,
+          -0.0075683888478654815
+        ],
+        "original": [
+          0.016334887711485346,
+          0.043224141724613016,
+          -0.07670578966431717
+        ]
+      },
+      {
+        "key": "624-3-carry",
+        "j": 2,
+        "radial": 0.01858569193263138,
+        "cross": 0.12183856455315262,
+        "expected": [
+          0.10391736059687427,
+          0.14874854449505334
+        ],
+        "reported": [
+          0.0984683121843931,
+          0.14463226596873444
+        ],
+        "movement": [
+          -0.0843910860362001,
+          0.050625081680462314,
+          -0.07603704141974577
+        ],
+        "original": [
+          -0.08170821454146669,
+          -0.0016502444181368068,
+          0.06418615273738454
+        ]
+      },
+      {
+        "key": "624-4-carry",
+        "j": 8,
+        "radial": 0.004198485430197868,
+        "cross": 0.1168586143769037,
+        "expected": [
+          0.09807531930141611,
+          0.14989594955092747
+        ],
+        "reported": [
+          0.08355400552166253,
+          0.1480612938663735
+        ],
+        "movement": [
+          -0.08937407192084651,
+          0.04247838353537792,
+          -0.06470809563646651
+        ],
+        "original": [
+          -0.0617048604441012,
+          -0.004182505453001084,
+          0.07611691731661455
+        ]
+      },
+      {
+        "key": "624-5-carry",
+        "j": 1,
+        "radial": 0.015456180064970133,
+        "cross": 0.09015483108243942,
+        "expected": [
+          0.08545058302693054,
+          0.11413636586778325
+        ],
+        "reported": [
+          0.07250489292561257,
+          0.09725923330902755
+        ],
+        "movement": [
+          -0.06553654579439955,
+          0.03373139882733822,
+          -0.05495028586077155
+        ],
+        "original": [
+          -0.06603517451007501,
+          -0.000806942638373824,
+          0.05422643922151503
+        ]
+      },
+      {
+        "key": "624-6-carry",
+        "j": 2,
+        "radial": 0.010009552349561643,
+        "cross": 0.03442781613212169,
+        "expected": [
+          0.08368369151278611,
+          0.08132129674980192
+        ],
+        "reported": [
+          0.09341685497788173,
+          0.09313094040845656
+        ],
+        "movement": [
+          -0.03289800839228332,
+          0.011313538332338613,
+          -0.009331143238873185
+        ],
+        "original": [
+          0.008864150311860542,
+          0.039333031826734574,
+          -0.07333007344720839
+        ]
+      },
+      {
+        "key": "651-2-carry",
+        "j": 2,
+        "radial": 0.0035991860515562414,
+        "cross": 0.02935643201045817,
+        "expected": [
+          0.09509676455394758,
+          0.09609165922277499
+        ],
+        "reported": [
+          0.09275700602105445,
+          0.09399808982950761
+        ],
+        "movement": [
+          0.02804690443936042,
+          0.008046527387337798,
+          -0.005407846154135809
+        ],
+        "original": [
+          -0.016909014842294998,
+          0.04714539098815539,
+          -0.08083806006001099
+        ]
+      },
+      {
+        "key": "651-3-carry",
+        "j": 4,
+        "radial": 0.0193015084998362,
+        "cross": 0.1087806588242709,
+        "expected": [
+          0.11296120519497257,
+          0.143545708815232
+        ],
+        "reported": [
+          0.14438062887990805,
+          0.20331345985715193
+        ],
+        "movement": [
+          -0.07313754820051777,
+          0.05303386381109254,
+          -0.0649470915708239
+        ],
+        "original": [
+          -0.08952024198069643,
+          0.001991462355060536,
+          0.06886504361798251
+        ]
+      },
+      {
+        "key": "651-4-carry",
+        "j": 1,
+        "radial": 0.02329270433529635,
+        "cross": 0.08429166408553727,
+        "expected": [
+          0.17853311837380034,
+          0.1766484383886685
+        ],
+        "reported": [
+          0.2106744946906655,
+          0.20887725073781432
+        ],
+        "movement": [
+          0.07139226411476707,
+          0.04233337588474262,
+          -0.03009350470959804
+        ],
+        "original": [
+          -0.0559889070077948,
+          0.0909571172826627,
+          -0.14305984574287034
+        ]
+      },
+      {
+        "key": "651-5-carry",
+        "j": 3,
+        "radial": 0.006832188880510993,
+        "cross": 0.03562548323345678,
+        "expected": [
+          0.09994975737525073,
+          0.09969983258757187
+        ],
+        "reported": [
+          0.11998303454321316,
+          0.11610943977156639
+        ],
+        "movement": [
+          0.030038743854057914,
+          0.014742518243910707,
+          -0.014389323028118906
+        ],
+        "original": [
+          -0.0382973895673688,
+          0.046518840678165536,
+          -0.0797449773569228
+        ]
+      },
+      {
+        "key": "651-6-carry",
+        "j": 8,
+        "radial": 0.0020627416106673855,
+        "cross": 0.08508100709320113,
+        "expected": [
+          0.09600173401117601,
+          0.12674112221854497
+        ],
+        "reported": [
+          0.1292947892957543,
+          0.13573333417303773
+        ],
+        "movement": [
+          -0.07481257656132137,
+          -0.011750102204236779,
+          0.04047707076013629
+        ],
+        "original": [
+          0.04499166254614441,
+          -0.029794986523200482,
+          0.0793998867289416
+        ]
+      }
+    ],
+    "n": 11,
+    "toward": 11,
+    "cross_dominates": 11,
+    "expected_larger": 7,
+    "reported_larger": 7
+  },
+  "groups": {
+    "low_inside": {
+      "n": 9,
+      "contrast": {
+        "changes": [
+          {
+            "key": "914-8",
+            "j": 2,
+            "delta": 1,
+            "counts": [
+              0,
+              6
+            ],
+            "contacts": [
+              true,
+              true
+            ]
+          },
+          {
+            "key": "914-10",
+            "j": 2,
+            "delta": 1,
+            "counts": [
+              3,
+              4
+            ],
+            "contacts": [
+              true,
+              true
+            ]
+          },
+          {
+            "key": "1102-19",
+            "j": 1,
+            "delta": -1,
+            "counts": [
+              9,
+              0
+            ],
+            "contacts": [
+              true,
+              true
+            ]
+          }
+        ],
+        "gains": 2,
+        "losses": 1,
+        "net": 1,
+        "omit": 0,
+        "different": 9,
+        "first_write": 9,
+        "at_least_one_count": 9,
+        "median_counts": 61.05451715741106
+      },
+      "grid_contrast": {
+        "changes": [
+          {
+            "key": "1102-19",
+            "j": 1,
+            "delta": -1,
+            "counts": [
+              9,
+              0
+            ],
+            "contacts": [
+              true,
+              true
+            ]
+          }
+        ],
+        "gains": 0,
+        "losses": 1,
+        "net": -1,
+        "omit": -1,
+        "different": 9,
+        "first_write": 2,
+        "at_least_one_count": 9,
+        "median_counts": 62.16406700388501
+      }
+    },
+    "low_outside": {
+      "n": 16,
+      "contrast": {
+        "changes": [],
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "omit": 0,
+        "different": 16,
+        "first_write": 16,
+        "at_least_one_count": 16,
+        "median_counts": 26.99456894905297
+      },
+      "grid_contrast": {
+        "changes": [],
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "omit": 0,
+        "different": 16,
+        "first_write": 6,
+        "at_least_one_count": 16,
+        "median_counts": 30.97104370027936
+      }
+    },
+    "high_inside": {
+      "n": 7,
+      "contrast": {
+        "changes": [
+          {
+            "key": "1102-16",
+            "j": 1,
+            "delta": -1,
+            "counts": [
+              6,
+              0
+            ],
+            "contacts": [
+              true,
+              true
+            ]
+          }
+        ],
+        "gains": 0,
+        "losses": 1,
+        "net": -1,
+        "omit": -1,
+        "different": 7,
+        "first_write": 7,
+        "at_least_one_count": 7,
+        "median_counts": 82.68654427721499
+      },
+      "grid_contrast": {
+        "changes": [
+          {
+            "key": "1102-16",
+            "j": 1,
+            "delta": -1,
+            "counts": [
+              6,
+              0
+            ],
+            "contacts": [
+              true,
+              true
+            ]
+          }
+        ],
+        "gains": 0,
+        "losses": 1,
+        "net": -1,
+        "omit": -1,
+        "different": 7,
+        "first_write": 3,
+        "at_least_one_count": 7,
+        "median_counts": 83.041681694023
+      }
+    },
+    "high_outside": {
+      "n": 7,
+      "contrast": {
+        "changes": [
+          {
+            "key": "914-7",
+            "j": 4,
+            "delta": -1,
+            "counts": [
+              5,
+              0
+            ],
+            "contacts": [
+              true,
+              true
+            ]
+          }
+        ],
+        "gains": 0,
+        "losses": 1,
+        "net": -1,
+        "omit": -1,
+        "different": 7,
+        "first_write": 7,
+        "at_least_one_count": 7,
+        "median_counts": 106.59858549156154
+      },
+      "grid_contrast": {
+        "changes": [],
+        "gains": 0,
+        "losses": 0,
+        "net": 0,
+        "omit": 0,
+        "different": 7,
+        "first_write": 3,
+        "at_least_one_count": 7,
+        "median_counts": 100.95344346222146
+      }
+    }
+  },
+  "pins": {
+    "scripts/continual/after_bounce.py": "7b5daa2c8106cf395ce5bc00a62ddd2295451441ee92d1d79cec1fd0d0b4710c",
+    "scripts/continual/after_bounce_score.py": "7b17969467f7e4ac0c051b4656e3e8d796e5aa69c02102df453fc95f05b2344a",
+    "scripts/continual/arrival_clock.py": "8bdf04a098493bb36956562bdccdfa387c8676253e920aebcc238e3ef9916bf5",
+    "scripts/continual/drive_observer.py": "b3d044dbe3d115071cc80d10ed33ace8044d62fb909a5fe0cd8a016dc06635de",
+    "scripts/continual/free_intercept.py": "30a07c1c0dcd6367d8bef95c1b545696e30e8e741ecfa70703bc1bbb3ce67ae4",
+    "scripts/continual/intercept_memory.py": "7d454f2ac0760fa37f1f81254aee3a1d6e69f070967948d55f45b5e4ffd9cf78",
+    "scripts/continual/intercept_memory_trials.py": "d4fb5717a69ca08457f92898210322b31e3cdf20c24b654eef4bb2769bd0ee0c",
+    "scripts/continual/inward_play.py": "fc1e7e1e21b4a543aed94a52a47b4735e1386586f146d6f512ad604c322648e1",
+    "scripts/continual/offer_capture.py": "c983a052377303021375c934a98c95a47253d6f884a6f1dfbececb2b29e9a3b1",
+    "scripts/continual/packet_duel_native.py": "6ab615f5495ae2a411372d05e023af7ae3196c7ce82c112290eb724f2ed50284",
+    "scripts/continual/pulse_feedback.py": "45ca06b4b0abd20732ef241b6f7b592f76fa5dc71d7f551770a3a711537be209",
+    "scripts/continual/rally_reuse_score.py": "310b044ee1ccea91664b9ca99b27667b822033b76805b71abff48b8ef046ffc4",
+    "scripts/continual/rally_reuse_screen.py": "f723c0c4a7a296de4f8631fd019f33fe6db88c44584c11de51922ce22c01ee45",
+    "scripts/continual/return_effect.py": "a7ce6841249a2b04d691938905c21f767ff8600775fe441488e6160821ef0294",
+    "scripts/continual/stroke_attribution.py": "3b6bd7eef5de31dae54716d59c589db2e3dd05de68b4b92fa6acf78741374092",
+    "scripts/continual/stroke_replication.py": "1f0ff3d3ea2f74044dc486228c26eafa761e256bcd52ddf287e3af4a5137e687",
+    "scripts/continual/stroke_states.py": "10fba88fffa1d8f16f7f6bd62f628598eb90a6dcbf73eb32c96a14a621d62209",
+    "scripts/continual/stroke_update.py": "909a70254f81b4f4b2b35c2f497cc4442a50ecbde65b2123683732fe13df6f2a",
+    "scripts/continual/stroke_update_native.py": "4c62e025c4dd91c9c24d07e05a5d010f5df5fced60180d80ddffed520b27dcee",
+    "scripts/continual/stroke_update_score.py": "a227c0affd9f8a1c597eba39fbbfa0f056901f97d5add2dc35e7b06ebf1ae1fc",
+    "scripts/continual/stroke_update_slide.py": "48339df57651dbe1b594cfe13044612e88c5ab9936ba8982abd7bfab259cc6aa",
+    "scripts/continual/stroke_update_slide_score.py": "b37ba41e62426d5c7143459c011b6f8fd644cabfa28dce4b856e1ef7ecc3ce3f",
+    "scripts/continual/swing_states.py": "ebb5bd00f5ac64c1b89ef6de21a42f8d11d9a3e6c9f3c06b3f3d593f737b6539",
+    "scripts/continual/table_horizon.py": "a25aef634be16a7447f4398e60aa5398cd445d29d1c8b30d39caa2b0ee54e604",
+    "artifacts/cl1102_inward_play/original/live-0.json.gz": "53bf78eb8bb2e2c91b949a1aa5d9bf717a7ca658c1037f5f8908e20462e72ad1",
+    "artifacts/cl1102_inward_play/results.json": "79910a2568d7de0cf07c7336aae1ce8998bb852b1efaf985f5640d6c2d18d245",
+    "artifacts/cl1107_swing_join/cuts-0.json": "03f143fc0c19df5699f2aa192e8584a23e82361f1ea18c91e6f540b0f5a87931",
+    "artifacts/cl1107_swing_join/cuts-0.npz": "4fcefb867e140514a5ad715e197c2546cb11a54cc9f810d68f772b7bc6606179",
+    "artifacts/cl1107_swing_join/cuts-1.json": "648d16c9c365924e0d7379606af4e97a5c7e51fd2dd94cde1ec640aa89ab81ee",
+    "artifacts/cl1107_swing_join/cuts-1.npz": "1c584d9fe3fdbc795f5681a23a5c3a3b2013e1a8a240736c54c049fb580b0f2b",
+    "artifacts/cl1107_swing_join/cuts-2.json": "9511c910604c95c3d21c16256b037d77c2f7c8ed31fb8ba065376373b2cff587",
+    "artifacts/cl1107_swing_join/cuts-2.npz": "9e2eb2ff0e0524c24981d2871e0e9f4963ea77255bab1ca641d154bbad75eb09",
+    "artifacts/cl1107_swing_join/cuts-3.json": "9a7e96c8db5ef2ef8505b3b1a7386662285b98c6f036058219c9a632bdd9c1c5",
+    "artifacts/cl1107_swing_join/cuts-3.npz": "3c4a0a2f2ab38f8e11fdef7662864069f0cf47a41201b87fc72062b2cf6e5fa5",
+    "artifacts/cl159_signed_gap/observations.npz": "2a24e28816108e27f83a96a9ae45d8942ff3c396ea49fe7c8b8dc8726b234834",
+    "artifacts/cl1859_stroke_update/SLIDE.md": "c159646452fe52e2cd6abaa5c214345ef22ab4a309a7975a6bb74e6cafc97a2f",
+    "artifacts/cl1859_stroke_update/slide.json.gz": "7efe06a43dfde167215547fb4c97f0b0d3bf72602d28388845cc979cb395ca45",
+    "artifacts/cl1859_stroke_update/trials.json.gz": "bdca90b251b239053dfabf58ffaa21faede8894733b0e5326c741c22d5e13dbe",
+    "artifacts/cl908_intercept_memory/train-0.json": "bdfdbad6519f81854585e1485b7be198f2eb9bf91d24f9cede41d931de153683",
+    "artifacts/cl908_intercept_memory/train-0.npz": "d7d07fd5f90007db11025a07c471547400e913d88c8a358d1ac9725b139ecf46",
+    "artifacts/cl908_intercept_memory/train-1.json": "3a43451e5ba92f77309d2f8a9e232ae9ad4602e546e5f385e22230ed101e9d15",
+    "artifacts/cl908_intercept_memory/train-1.npz": "379cf7d1e79554e100563a35130b97a6e92945c8ac5b708ae30244bdbdf46722",
+    "artifacts/cl908_intercept_memory/train-2.json": "a06ff76944911970d6ae9d68de43668190c694639f500196ee4125a841a7f0a1",
+    "artifacts/cl908_intercept_memory/train-2.npz": "7a25495230aba9067e20681716ec2e41a6d733feb4d55044ccbb49be1e263caf",
+    "artifacts/cl908_intercept_memory/train-3.json": "6b770cbc5001416cedac00537018aa7bdb89130f2c557c5e68bde939435e6b97",
+    "artifacts/cl908_intercept_memory/train-3.npz": "e13427856057aa5a093b63f1f970c52aa926a2c7ec704fc08ae750ab3545c3d4",
+    "artifacts/cl909_intercept_games/carry/live-3.json.gz": "6f9a2f1e228a675489a8a7e4cef39c375df269099e0f7f0106107d296ff064e9",
+    "artifacts/cl909_intercept_games/results.json": "90b4d3479c5220bf001961c5249f2259f7aca500f6a42e7cc5dd501e50024d9a",
+    "artifacts/cl914_stroke_replication/carry/live-0.json.gz": "fd3ef224dbcee867b5c69c9e09f9d0318ce0fb422cb219ff50ce5c071ef36808",
+    "artifacts/cl914_stroke_replication/results.json": "b10cf76461c6723bee88b9c5b4537497eae827ecf336820ffab49b6876caf8e4",
+    "artifacts/cl917_stroke_attribution/cuts-0.json": "70c58e2524bf7bbddb4b4de8b5c9f69a45de8f1500f37a8e3310303689391521",
+    "artifacts/cl917_stroke_attribution/cuts-0.npz": "d04432efb7c59f5a8ae22a4c524800ad40ca8b4011f36fa17a0a6a1f2bc69a2a",
+    "artifacts/cl917_stroke_attribution/cuts-1.json": "899f90dfe869d19eb00d63fd9eda96aaccfdcb207f952731a6a80da08b2f8cbd",
+    "artifacts/cl917_stroke_attribution/cuts-1.npz": "fea20a4c259ee5e9dc6826582ea402ab9aa8607f28e12351d664ff9cd167e9a9",
+    "artifacts/cl917_stroke_attribution/cuts-2.json": "8832f263c7cefb4aef43171d8673d1173cc02deaa53a9664866645cff3327bd2",
+    "artifacts/cl917_stroke_attribution/cuts-2.npz": "1e776e009e67c069d2dbfcf0fb3b88f518433eb121d2202eb2031bfcfb8d356c",
+    "artifacts/cl917_stroke_attribution/cuts-3.json": "82df9eefb31c5da0a32853f8e62010c90df4b3ab0ff8addf7223324d77890a2b",
+    "artifacts/cl917_stroke_attribution/cuts-3.npz": "0fddf54195d4584a39083b1d990b6c0780c8ee07099c502463a59ed7bc5a9d2f",
+    "artifacts/tt1065_rotary_transfer/table_tennis.npz": "d4d2b0a483a6e5429199031f186057379b696389c32ae41e30de0d033fbd4bae",
+    "scripts/continual/advance.py": "8fe227779e6ee3ea80695fd683ffac9b74d01fc80f0d992a830056d67fc13b0b",
+    "scripts/continual/after_bounce_native.py": "5871947fe33c92e4958826c17138526f11fbe8d2ffe01d7cd35177567a5c2492",
+    "scripts/continual/braking_credit.py": "f74e90f1f1aaab42eb819ce431fc5d5dde0d516a71bcaa3a8b11f0bb0ba114be",
+    "scripts/continual/feedback_forks.py": "d7d67bdd1e6a710873bf8648305c45b4d8950fd22188da0de5996178777aec8a",
+    "scripts/continual/late_meeting.py": "9c2bb1126ba7b0a00d0b2698a189dbea3dc77182957348b02052c433c72aaa5b",
+    "scripts/continual/late_meeting_drive.py": "7d1248b70965507542f52d54697760ced5bcdee5d0e9e75b79003d2e9d178ea8",
+    "scripts/continual/local_effects.py": "e4571ddba70313620473076e1c6136be2abb0740a24a7ec7f9e912ca9768daef",
+    "scripts/continual/mount_access.py": "8be33dbe6ecea62f4c9087478845d7bc504f0e33052b6511eb76bdc04bc673d0",
+    "scripts/continual/range_trials.py": "ee7c32a01ded4df00c6584c7a6a1a3d9d9f4c89bed06f9d846886d896f2949c3",
+    "scripts/experimental/tt1020_referee_cache.py": "b2d374ceb6d1f8f14544506176e2dabe942ffd621b2fd8c4a7234f4fe8d2811e",
+    "scripts/experimental/tt1035_teacher_feedback.py": "160adac54a456a87579e58cd70e6fa27f54b7c3cc08279f5a339556be770763d",
+    "scripts/experimental/tt1065_rotary_transfer.py": "38fee8e2ad7b633c39d5f30935a9d67efbf0dbd0b65382d6719730869c6a44b8",
+    "scripts/experimental/tt1432_long_cut.py": "7845f438baf2ca8d99d7f35dd791313f9f9938c2676cf96d6b84c6105e90569a",
+    "scripts/experimental/tt2230_postbounce_authority.py": "70028428dcccb906182a520d41b144a4f00dd1b06a3cceadda181b100d80ba30",
+    "scripts/experimental/tt2310_rapid_practice.py": "286220d1a9db36a0fdfb915fee7b08cbbc448bdf9a11db8238fed47f1dcee0ec",
+    "scripts/experimental/tt29_rally_rollout.cpp": "7a9b5b7b259da428d5df40e2b6b91352a403017912ec0073fc69bfe4428db515",
+    "scripts/experimental/tt656_feedback_rollout.py": "18a2c420ad16a7d574c492ba5961d95b4400718141625144ff4622c22eceecab",
+    "scripts/experimental/tt948_practice_award.py": "480bf2c291e16f2ad7e83b0efab6fc15ba4a7b47dbfe8d5a0f0b905dfaab3d82",
+    "scripts/experimental/tt951_full_window_coach.py": "0defb1b22da10d9b8fbe6b79120c9302f78464e743e6d3a06196b847110d353e"
+  },
+  "active_cpu": 129.651794787,
+  "cpu": 11.712174504
+}

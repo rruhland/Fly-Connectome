@@ -1,0 +1,2752 @@
+{
+  "full": {
+    "n": 65,
+    "games": 14,
+    "forecasts": 60,
+    "accuracy_mm": {
+      "first": {
+        "n": 14,
+        "intended": 35.839328461451224,
+        "carry": 28.83981452266251,
+        "fixed": 29.150140222880093,
+        "reset": 29.150140222880093,
+        "cold": 33.65667147708695,
+        "wrong": 44.03370525401408
+      },
+      "five": {
+        "n": 42,
+        "intended": 29.827242887179313,
+        "carry": 25.335294586640273,
+        "fixed": 25.647049486122636,
+        "reset": 25.632096159890647,
+        "cold": 30.418157521615203,
+        "wrong": 36.739697595515466
+      },
+      "all": {
+        "n": 59,
+        "intended": 31.55828386194203,
+        "carry": 26.652288084580753,
+        "fixed": 27.068497308930116,
+        "reset": 27.052874899842035,
+        "cold": 30.260697456974604,
+        "wrong": 38.75638327791647
+      }
+    },
+    "continuous": {
+      "base": {
+        "legal": 51,
+        "contacts": 59,
+        "heights": [
+          51,
+          56,
+          55
+        ],
+        "stable": 47,
+        "first": 12,
+        "first5": 33,
+        "against_base": {
+          "changes": [],
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "omit": 0,
+          "different": 0,
+          "first_write": 0,
+          "at_least_one_count": 0,
+          "median_counts": null
+        },
+        "carry_vs": {
+          "changes": [
+            {
+              "key": "624-5-carry",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                5,
+                2
+              ],
+              "contacts": [
+                true,
+                false
+              ]
+            }
+          ],
+          "gains": 0,
+          "losses": 1,
+          "net": -1,
+          "omit": -1,
+          "different": 11,
+          "first_write": 11,
+          "at_least_one_count": 11,
+          "median_counts": 77.93748743644461
+        },
+        "motion": {
+          "issued": {
+            "ticks": 407,
+            "turns": [
+              0,
+              0,
+              0,
+              7,
+              9
+            ],
+            "rapid": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "variation": [
+              7.652686105765196,
+              2.9443966987484878,
+              1.9336696556851463,
+              11.764069772706206,
+              7.598311239750563
+            ],
+            "per_sec": 4.701690438229327,
+            "rapid_rate": 0.0,
+            "rms": 0.3076279173811194,
+            "jerk": 403.1267465005219,
+            "absolute": 124.01304146658201
+          },
+          "measured": {
+            "ticks": 407,
+            "turns": [
+              2,
+              4,
+              2,
+              13,
+              6
+            ],
+            "rapid": [
+              0,
+              0,
+              0,
+              3,
+              0
+            ],
+            "variation": [
+              55.57618591176032,
+              30.800615397159355,
+              15.194380121543354,
+              80.183169081015,
+              47.76986762751363
+            ],
+            "per_sec": 33.83649407454423,
+            "rapid_rate": 0.44226044226044225,
+            "rms": 1.603978305666231,
+            "jerk": 481.9108306541571,
+            "absolute": 772.9745176348608
+          }
+        }
+      },
+      "intended": {
+        "legal": 50,
+        "contacts": 57,
+        "heights": [
+          50,
+          55,
+          53
+        ],
+        "stable": 47,
+        "first": 11,
+        "first5": 32,
+        "against_base": {
+          "changes": [
+            {
+              "key": "624-5-carry",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                5,
+                0
+              ],
+              "contacts": [
+                true,
+                false
+              ]
+            }
+          ],
+          "gains": 0,
+          "losses": 1,
+          "net": -1,
+          "omit": -1,
+          "different": 14,
+          "first_write": 14,
+          "at_least_one_count": 14,
+          "median_counts": 73.22100252506647
+        },
+        "carry_vs": {
+          "changes": [],
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "omit": 0,
+          "different": 14,
+          "first_write": 14,
+          "at_least_one_count": 13,
+          "median_counts": 13.15915517197375
+        }
+      },
+      "carry": {
+        "legal": 50,
+        "contacts": 57,
+        "heights": [
+          50,
+          55,
+          55
+        ],
+        "stable": 47,
+        "first": 11,
+        "first5": 32,
+        "against_base": {
+          "changes": [
+            {
+              "key": "624-5-carry",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                5,
+                2
+              ],
+              "contacts": [
+                true,
+                false
+              ]
+            }
+          ],
+          "gains": 0,
+          "losses": 1,
+          "net": -1,
+          "omit": -1,
+          "different": 11,
+          "first_write": 11,
+          "at_least_one_count": 11,
+          "median_counts": 77.93748743644461
+        },
+        "motion": {
+          "issued": {
+            "ticks": 407,
+            "turns": [
+              0,
+              0,
+              0,
+              7,
+              9
+            ],
+            "rapid": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "variation": [
+              10.393052822398595,
+              3.8710039165761296,
+              2.540522195649801,
+              12.984841608317671,
+              9.781868749563584
+            ],
+            "per_sec": 5.833605301106504,
+            "rapid_rate": 0.0,
+            "rms": 0.32747266418254484,
+            "jerk": 375.87951320719725,
+            "absolute": 123.09026560159893
+          },
+          "measured": {
+            "ticks": 407,
+            "turns": [
+              4,
+              7,
+              3,
+              18,
+              10
+            ],
+            "rapid": [
+              0,
+              3,
+              0,
+              7,
+              2
+            ],
+            "variation": [
+              61.35584437636634,
+              37.99142411005613,
+              19.08936186665879,
+              86.27355351372263,
+              56.23746692624053
+            ],
+            "per_sec": 38.46894114885176,
+            "rapid_rate": 1.769041769041769,
+            "rms": 1.6949022718697746,
+            "jerk": 525.1287933323233,
+            "absolute": 890.0419848431882
+          }
+        }
+      },
+      "fixed": {
+        "legal": 50,
+        "contacts": 57,
+        "heights": [
+          50,
+          55,
+          55
+        ],
+        "stable": 47,
+        "first": 11,
+        "first5": 32,
+        "against_base": {
+          "changes": [
+            {
+              "key": "624-5-carry",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                5,
+                2
+              ],
+              "contacts": [
+                true,
+                false
+              ]
+            }
+          ],
+          "gains": 0,
+          "losses": 1,
+          "net": -1,
+          "omit": -1,
+          "different": 11,
+          "first_write": 11,
+          "at_least_one_count": 11,
+          "median_counts": 79.36687617448563
+        },
+        "carry_vs": {
+          "changes": [],
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "omit": 0,
+          "different": 11,
+          "first_write": 11,
+          "at_least_one_count": 8,
+          "median_counts": 1.4293887380410208
+        }
+      },
+      "reset": {
+        "legal": 50,
+        "contacts": 57,
+        "heights": [
+          50,
+          55,
+          55
+        ],
+        "stable": 47,
+        "first": 11,
+        "first5": 32,
+        "against_base": {
+          "changes": [
+            {
+              "key": "624-5-carry",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                5,
+                2
+              ],
+              "contacts": [
+                true,
+                false
+              ]
+            }
+          ],
+          "gains": 0,
+          "losses": 1,
+          "net": -1,
+          "omit": -1,
+          "different": 11,
+          "first_write": 11,
+          "at_least_one_count": 11,
+          "median_counts": 79.36687617448563
+        },
+        "carry_vs": {
+          "changes": [],
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "omit": 0,
+          "different": 9,
+          "first_write": 9,
+          "at_least_one_count": 6,
+          "median_counts": 1.4293887380410208
+        }
+      },
+      "cold": {
+        "legal": 50,
+        "contacts": 57,
+        "heights": [
+          50,
+          54,
+          54
+        ],
+        "stable": 47,
+        "first": 11,
+        "first5": 32,
+        "against_base": {
+          "changes": [
+            {
+              "key": "624-5-carry",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                5,
+                3
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 0,
+          "losses": 1,
+          "net": -1,
+          "omit": -1,
+          "different": 12,
+          "first_write": 12,
+          "at_least_one_count": 12,
+          "median_counts": 91.49286077320012
+        },
+        "carry_vs": {
+          "changes": [],
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "omit": 0,
+          "different": 12,
+          "first_write": 12,
+          "at_least_one_count": 12,
+          "median_counts": 20.701356635098357
+        }
+      },
+      "wrong": {
+        "legal": 50,
+        "contacts": 55,
+        "heights": [
+          50,
+          54,
+          53
+        ],
+        "stable": 47,
+        "first": 11,
+        "first5": 32,
+        "against_base": {
+          "changes": [
+            {
+              "key": "624-5-carry",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                5,
+                0
+              ],
+              "contacts": [
+                true,
+                false
+              ]
+            }
+          ],
+          "gains": 0,
+          "losses": 1,
+          "net": -1,
+          "omit": -1,
+          "different": 19,
+          "first_write": 19,
+          "at_least_one_count": 19,
+          "median_counts": 62.815491986279554
+        },
+        "carry_vs": {
+          "changes": [],
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "omit": 0,
+          "different": 19,
+          "first_write": 19,
+          "at_least_one_count": 18,
+          "median_counts": 32.35374695683974
+        }
+      }
+    },
+    "grid": {
+      "base": {
+        "legal": 52,
+        "contacts": 59,
+        "heights": [
+          52,
+          56,
+          53
+        ],
+        "stable": 47,
+        "first": 13,
+        "first5": 34,
+        "against_base": {
+          "changes": [],
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "omit": 0,
+          "different": 0,
+          "first_write": 0,
+          "at_least_one_count": 0,
+          "median_counts": null
+        },
+        "carry_vs": {
+          "changes": [
+            {
+              "key": "624-5-carry",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                6,
+                2
+              ],
+              "contacts": [
+                true,
+                false
+              ]
+            }
+          ],
+          "gains": 0,
+          "losses": 1,
+          "net": -1,
+          "omit": -1,
+          "different": 11,
+          "first_write": 0,
+          "at_least_one_count": 11,
+          "median_counts": 91.04969120817717
+        },
+        "motion": {
+          "issued": {
+            "ticks": 407,
+            "turns": [
+              0,
+              0,
+              0,
+              7,
+              9
+            ],
+            "rapid": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "variation": [
+              7.6778759596380155,
+              3.0128955987706307,
+              2.0229304392875984,
+              11.755925093213397,
+              7.585392924739046
+            ],
+            "per_sec": 4.725555776262706,
+            "rapid_rate": 0.0,
+            "rms": 0.3084476959258681,
+            "jerk": 407.50517716576604,
+            "absolute": 125.69403297464322
+          },
+          "measured": {
+            "ticks": 407,
+            "turns": [
+              2,
+              5,
+              3,
+              15,
+              8
+            ],
+            "rapid": [
+              0,
+              0,
+              0,
+              5,
+              0
+            ],
+            "variation": [
+              55.69078207538565,
+              35.216744083174504,
+              17.130643662101157,
+              79.0140702135671,
+              48.52672905599312
+            ],
+            "per_sec": 34.729086352366814,
+            "rapid_rate": 0.7371007371007371,
+            "rms": 1.6075602970122835,
+            "jerk": 485.5516864508571,
+            "absolute": 780.5536132857551
+          }
+        }
+      },
+      "intended": {
+        "legal": 51,
+        "contacts": 56,
+        "heights": [
+          51,
+          55,
+          53
+        ],
+        "stable": 47,
+        "first": 12,
+        "first5": 33,
+        "against_base": {
+          "changes": [
+            {
+              "key": "624-5-carry",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                6,
+                0
+              ],
+              "contacts": [
+                true,
+                false
+              ]
+            }
+          ],
+          "gains": 0,
+          "losses": 1,
+          "net": -1,
+          "omit": -1,
+          "different": 14,
+          "first_write": 0,
+          "at_least_one_count": 14,
+          "median_counts": 80.71599640181289
+        },
+        "carry_vs": {
+          "changes": [],
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "omit": 0,
+          "different": 13,
+          "first_write": 0,
+          "at_least_one_count": 13,
+          "median_counts": 14.658661797595832
+        }
+      },
+      "carry": {
+        "legal": 51,
+        "contacts": 57,
+        "heights": [
+          51,
+          55,
+          54
+        ],
+        "stable": 47,
+        "first": 12,
+        "first5": 33,
+        "against_base": {
+          "changes": [
+            {
+              "key": "624-5-carry",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                6,
+                2
+              ],
+              "contacts": [
+                true,
+                false
+              ]
+            }
+          ],
+          "gains": 0,
+          "losses": 1,
+          "net": -1,
+          "omit": -1,
+          "different": 11,
+          "first_write": 0,
+          "at_least_one_count": 11,
+          "median_counts": 91.04969120817717
+        },
+        "motion": {
+          "issued": {
+            "ticks": 407,
+            "turns": [
+              0,
+              0,
+              0,
+              7,
+              9
+            ],
+            "rapid": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "variation": [
+              10.439041377832135,
+              3.933284071501901,
+              2.624722902227347,
+              12.959510019092843,
+              9.815564993280418
+            ],
+            "per_sec": 5.863212289523534,
+            "rapid_rate": 0.0,
+            "rms": 0.3274950277765319,
+            "jerk": 395.6243980658336,
+            "absolute": 129.56502323364387
+          },
+          "measured": {
+            "ticks": 407,
+            "turns": [
+              3,
+              8,
+              3,
+              20,
+              13
+            ],
+            "rapid": [
+              0,
+              3,
+              0,
+              8,
+              4
+            ],
+            "variation": [
+              62.57556939601868,
+              40.198390860080735,
+              22.36852249267803,
+              87.2799730173831,
+              58.14200396513545
+            ],
+            "per_sec": 39.8866525402402,
+            "rapid_rate": 2.211302211302211,
+            "rms": 1.6950747936014676,
+            "jerk": 534.791623848227,
+            "absolute": 906.5118014143271
+          }
+        }
+      },
+      "fixed": {
+        "legal": 51,
+        "contacts": 57,
+        "heights": [
+          51,
+          55,
+          54
+        ],
+        "stable": 47,
+        "first": 12,
+        "first5": 33,
+        "against_base": {
+          "changes": [
+            {
+              "key": "624-5-carry",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                6,
+                2
+              ],
+              "contacts": [
+                true,
+                false
+              ]
+            }
+          ],
+          "gains": 0,
+          "losses": 1,
+          "net": -1,
+          "omit": -1,
+          "different": 11,
+          "first_write": 0,
+          "at_least_one_count": 11,
+          "median_counts": 95.86545199712346
+        },
+        "carry_vs": {
+          "changes": [],
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "omit": 0,
+          "different": 8,
+          "first_write": 0,
+          "at_least_one_count": 8,
+          "median_counts": 5.073406424724496
+        }
+      },
+      "reset": {
+        "legal": 51,
+        "contacts": 57,
+        "heights": [
+          51,
+          55,
+          54
+        ],
+        "stable": 47,
+        "first": 12,
+        "first5": 33,
+        "against_base": {
+          "changes": [
+            {
+              "key": "624-5-carry",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                6,
+                2
+              ],
+              "contacts": [
+                true,
+                false
+              ]
+            }
+          ],
+          "gains": 0,
+          "losses": 1,
+          "net": -1,
+          "omit": -1,
+          "different": 11,
+          "first_write": 0,
+          "at_least_one_count": 11,
+          "median_counts": 95.86545199712346
+        },
+        "carry_vs": {
+          "changes": [],
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "omit": 0,
+          "different": 7,
+          "first_write": 0,
+          "at_least_one_count": 7,
+          "median_counts": 4.823470129636449
+        }
+      },
+      "cold": {
+        "legal": 51,
+        "contacts": 57,
+        "heights": [
+          51,
+          54,
+          53
+        ],
+        "stable": 47,
+        "first": 12,
+        "first5": 33,
+        "against_base": {
+          "changes": [
+            {
+              "key": "624-5-carry",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                6,
+                3
+              ],
+              "contacts": [
+                true,
+                true
+              ]
+            }
+          ],
+          "gains": 0,
+          "losses": 1,
+          "net": -1,
+          "omit": -1,
+          "different": 12,
+          "first_write": 0,
+          "at_least_one_count": 12,
+          "median_counts": 97.9933630183206
+        },
+        "carry_vs": {
+          "changes": [],
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "omit": 0,
+          "different": 12,
+          "first_write": 0,
+          "at_least_one_count": 12,
+          "median_counts": 21.26601015991569
+        }
+      },
+      "wrong": {
+        "legal": 51,
+        "contacts": 55,
+        "heights": [
+          51,
+          54,
+          52
+        ],
+        "stable": 47,
+        "first": 12,
+        "first5": 33,
+        "against_base": {
+          "changes": [
+            {
+              "key": "624-5-carry",
+              "j": 1,
+              "delta": -1,
+              "counts": [
+                6,
+                0
+              ],
+              "contacts": [
+                true,
+                false
+              ]
+            }
+          ],
+          "gains": 0,
+          "losses": 1,
+          "net": -1,
+          "omit": -1,
+          "different": 19,
+          "first_write": 0,
+          "at_least_one_count": 19,
+          "median_counts": 65.24286136556321
+        },
+        "carry_vs": {
+          "changes": [],
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "omit": 0,
+          "different": 19,
+          "first_write": 0,
+          "at_least_one_count": 19,
+          "median_counts": 38.46558155689614
+        }
+      }
+    }
+  },
+  "panels": {
+    "624": {
+      "n": 40,
+      "games": 7,
+      "forecasts": 37,
+      "accuracy_mm": {
+        "first": {
+          "n": 7,
+          "intended": 35.38953028212221,
+          "carry": 31.20084677733809,
+          "fixed": 31.65489489953837,
+          "reset": 31.65489489953837,
+          "cold": 34.24511328458927,
+          "wrong": 40.30066464219644
+        },
+        "five": {
+          "n": 21,
+          "intended": 31.514557562243507,
+          "carry": 25.944929367487006,
+          "fixed": 26.050867512216453,
+          "reset": 26.058033268846806,
+          "cold": 32.05689038943451,
+          "wrong": 39.390500088924014
+        },
+        "all": {
+          "n": 36,
+          "intended": 32.782257992422096,
+          "carry": 27.36942322996224,
+          "fixed": 27.588439601365604,
+          "reset": 27.590661096597856,
+          "cold": 30.72023364897409,
+          "wrong": 40.47005937913416
+        }
+      },
+      "continuous": {
+        "base": {
+          "legal": 33,
+          "contacts": 38,
+          "heights": [
+            33,
+            35,
+            37
+          ],
+          "stable": 30,
+          "first": 6,
+          "first5": 17,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 0,
+            "first_write": 0,
+            "at_least_one_count": 0,
+            "median_counts": null
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  5,
+                  2
+                ],
+                "contacts": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 1,
+            "net": -1,
+            "omit": -1,
+            "different": 6,
+            "first_write": 6,
+            "at_least_one_count": 6,
+            "median_counts": 76.58709873809397
+          },
+          "motion": {
+            "issued": {
+              "ticks": 229,
+              "turns": [
+                0,
+                0,
+                0,
+                4,
+                5
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                4.49136572465872,
+                1.8191370145064354,
+                1.1903369113498152,
+                7.035758231787765,
+                3.962185424073937
+              ],
+              "per_sec": 4.8468427876969455,
+              "rapid_rate": 0.0,
+              "rms": 0.3245486684930241,
+              "jerk": 401.31003478928875,
+              "absolute": 130.24463744375285
+            },
+            "measured": {
+              "ticks": 229,
+              "turns": [
+                2,
+                3,
+                2,
+                9,
+                3
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              "variation": [
+                32.63431080771552,
+                20.51906409542378,
+                9.650994160487603,
+                49.82244957465416,
+                25.567869992681874
+              ],
+              "per_sec": 36.20821536182435,
+              "rapid_rate": 0.5240174672489083,
+              "rms": 1.697941438606448,
+              "jerk": 507.0387966370392,
+              "absolute": 860.9221837911765
+            }
+          }
+        },
+        "intended": {
+          "legal": 32,
+          "contacts": 36,
+          "heights": [
+            32,
+            34,
+            35
+          ],
+          "stable": 30,
+          "first": 5,
+          "first5": 16,
+          "against_base": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  5,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 1,
+            "net": -1,
+            "omit": -1,
+            "different": 9,
+            "first_write": 9,
+            "at_least_one_count": 9,
+            "median_counts": 61.77070620110566
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 9,
+            "first_write": 9,
+            "at_least_one_count": 9,
+            "median_counts": 17.56552352857886
+          }
+        },
+        "carry": {
+          "legal": 32,
+          "contacts": 36,
+          "heights": [
+            32,
+            34,
+            37
+          ],
+          "stable": 30,
+          "first": 5,
+          "first5": 16,
+          "against_base": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  5,
+                  2
+                ],
+                "contacts": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 1,
+            "net": -1,
+            "omit": -1,
+            "different": 6,
+            "first_write": 6,
+            "at_least_one_count": 6,
+            "median_counts": 76.58709873809397
+          },
+          "motion": {
+            "issued": {
+              "ticks": 229,
+              "turns": [
+                0,
+                0,
+                0,
+                4,
+                5
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                5.967774011798406,
+                2.4355448054187625,
+                1.591940065464214,
+                7.57766588690737,
+                5.197795447954084
+              ],
+              "per_sec": 5.966127567915154,
+              "rapid_rate": 0.0,
+              "rms": 0.34546301124915346,
+              "jerk": 374.18709632855683,
+              "absolute": 129.2678010682403
+            },
+            "measured": {
+              "ticks": 229,
+              "turns": [
+                3,
+                5,
+                2,
+                14,
+                7
+              ],
+              "rapid": [
+                0,
+                2,
+                0,
+                6,
+                2
+              ],
+              "variation": [
+                35.08012577874242,
+                25.542386124090093,
+                12.2179198471178,
+                52.33685537658294,
+                30.27822633759939
+              ],
+              "per_sec": 40.73070221767667,
+              "rapid_rate": 2.6200873362445414,
+              "rms": 1.7883187047779325,
+              "jerk": 568.0222842942842,
+              "absolute": 1015.8048757341569
+            }
+          }
+        },
+        "fixed": {
+          "legal": 32,
+          "contacts": 36,
+          "heights": [
+            32,
+            34,
+            37
+          ],
+          "stable": 30,
+          "first": 5,
+          "first5": 16,
+          "against_base": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  5,
+                  2
+                ],
+                "contacts": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 1,
+            "net": -1,
+            "omit": -1,
+            "different": 6,
+            "first_write": 6,
+            "at_least_one_count": 6,
+            "median_counts": 75.93237921392245
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 6,
+            "first_write": 6,
+            "at_least_one_count": 5,
+            "median_counts": 1.32948920876703
+          }
+        },
+        "reset": {
+          "legal": 32,
+          "contacts": 36,
+          "heights": [
+            32,
+            34,
+            37
+          ],
+          "stable": 30,
+          "first": 5,
+          "first5": 16,
+          "against_base": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  5,
+                  2
+                ],
+                "contacts": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 1,
+            "net": -1,
+            "omit": -1,
+            "different": 6,
+            "first_write": 6,
+            "at_least_one_count": 6,
+            "median_counts": 77.30179310711449
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 4,
+            "first_write": 4,
+            "at_least_one_count": 3,
+            "median_counts": 1.2665835632486164
+          }
+        },
+        "cold": {
+          "legal": 32,
+          "contacts": 37,
+          "heights": [
+            32,
+            34,
+            36
+          ],
+          "stable": 30,
+          "first": 5,
+          "first5": 16,
+          "against_base": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  5,
+                  3
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 1,
+            "net": -1,
+            "omit": -1,
+            "different": 6,
+            "first_write": 6,
+            "at_least_one_count": 6,
+            "median_counts": 88.49589287304097
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 6,
+            "first_write": 6,
+            "at_least_one_count": 6,
+            "median_counts": 18.629697548964526
+          }
+        },
+        "wrong": {
+          "legal": 32,
+          "contacts": 36,
+          "heights": [
+            32,
+            34,
+            35
+          ],
+          "stable": 30,
+          "first": 5,
+          "first5": 16,
+          "against_base": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  5,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 1,
+            "net": -1,
+            "omit": -1,
+            "different": 10,
+            "first_write": 10,
+            "at_least_one_count": 10,
+            "median_counts": 63.648031322503975
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 10,
+            "first_write": 10,
+            "at_least_one_count": 10,
+            "median_counts": 35.489781496038404
+          }
+        }
+      },
+      "grid": {
+        "base": {
+          "legal": 34,
+          "contacts": 38,
+          "heights": [
+            34,
+            35,
+            35
+          ],
+          "stable": 30,
+          "first": 7,
+          "first5": 18,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 0,
+            "first_write": 0,
+            "at_least_one_count": 0,
+            "median_counts": null
+          },
+          "carry_vs": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  6,
+                  2
+                ],
+                "contacts": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 1,
+            "net": -1,
+            "omit": -1,
+            "different": 6,
+            "first_write": 0,
+            "at_least_one_count": 6,
+            "median_counts": 86.61565131068822
+          },
+          "motion": {
+            "issued": {
+              "ticks": 229,
+              "turns": [
+                0,
+                0,
+                0,
+                4,
+                5
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                4.480432365707176,
+                1.8486435136061181,
+                1.196196568771901,
+                7.012506170299569,
+                3.915802664571699
+              ],
+              "per_sec": 4.834999462783353,
+              "rapid_rate": 0.0,
+              "rms": 0.325377485277485,
+              "jerk": 405.9424344772687,
+              "absolute": 132.08452849763393
+            },
+            "measured": {
+              "ticks": 229,
+              "turns": [
+                2,
+                3,
+                3,
+                11,
+                4
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                4,
+                0
+              ],
+              "variation": [
+                32.64817610135479,
+                23.91228243942722,
+                10.260722196712342,
+                48.988251470081025,
+                25.749452565984146
+              ],
+              "per_sec": 37.089664132810356,
+              "rapid_rate": 1.0480349344978166,
+              "rms": 1.7006298550868109,
+              "jerk": 502.0062887172518,
+              "absolute": 853.7268820338876
+            }
+          }
+        },
+        "intended": {
+          "legal": 33,
+          "contacts": 36,
+          "heights": [
+            33,
+            34,
+            35
+          ],
+          "stable": 30,
+          "first": 6,
+          "first5": 17,
+          "against_base": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  6,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 1,
+            "net": -1,
+            "omit": -1,
+            "different": 9,
+            "first_write": 0,
+            "at_least_one_count": 9,
+            "median_counts": 60.171764109410375
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 9,
+            "first_write": 0,
+            "at_least_one_count": 9,
+            "median_counts": 14.877457715249388
+          }
+        },
+        "carry": {
+          "legal": 33,
+          "contacts": 36,
+          "heights": [
+            33,
+            34,
+            36
+          ],
+          "stable": 30,
+          "first": 6,
+          "first5": 17,
+          "against_base": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  6,
+                  2
+                ],
+                "contacts": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 1,
+            "net": -1,
+            "omit": -1,
+            "different": 6,
+            "first_write": 0,
+            "at_least_one_count": 6,
+            "median_counts": 86.61565131068822
+          },
+          "motion": {
+            "issued": {
+              "ticks": 229,
+              "turns": [
+                0,
+                0,
+                0,
+                4,
+                5
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                5.896414631447747,
+                2.485835533189321,
+                1.5855916918505841,
+                7.543499519952318,
+                5.190186703738204
+              ],
+              "per_sec": 5.947998623627471,
+              "rapid_rate": 0.0,
+              "rms": 0.34552353370381206,
+              "jerk": 393.24057896248576,
+              "absolute": 135.873874438851
+            },
+            "measured": {
+              "ticks": 229,
+              "turns": [
+                3,
+                5,
+                2,
+                14,
+                9
+              ],
+              "rapid": [
+                0,
+                2,
+                0,
+                5,
+                4
+              ],
+              "variation": [
+                35.66881726424356,
+                26.441857840045856,
+                13.774855461701264,
+                52.576589357793324,
+                31.282987802083227
+              ],
+              "per_sec": 41.854613377956476,
+              "rapid_rate": 2.8820960698689957,
+              "rms": 1.788555643942514,
+              "jerk": 572.0595329379635,
+              "absolute": 1023.1603063073131
+            }
+          }
+        },
+        "fixed": {
+          "legal": 33,
+          "contacts": 36,
+          "heights": [
+            33,
+            34,
+            36
+          ],
+          "stable": 30,
+          "first": 6,
+          "first5": 17,
+          "against_base": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  6,
+                  2
+                ],
+                "contacts": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 1,
+            "net": -1,
+            "omit": -1,
+            "different": 6,
+            "first_write": 0,
+            "at_least_one_count": 6,
+            "median_counts": 87.02872368980061
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 4,
+            "first_write": 0,
+            "at_least_one_count": 4,
+            "median_counts": 4.540443061074708
+          }
+        },
+        "reset": {
+          "legal": 33,
+          "contacts": 36,
+          "heights": [
+            33,
+            34,
+            36
+          ],
+          "stable": 30,
+          "first": 6,
+          "first5": 17,
+          "against_base": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  6,
+                  2
+                ],
+                "contacts": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 1,
+            "net": -1,
+            "omit": -1,
+            "different": 6,
+            "first_write": 0,
+            "at_least_one_count": 6,
+            "median_counts": 89.02353170516136
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 3,
+            "first_write": 0,
+            "at_least_one_count": 3,
+            "median_counts": 4.815760788946286
+          }
+        },
+        "cold": {
+          "legal": 33,
+          "contacts": 37,
+          "heights": [
+            33,
+            34,
+            35
+          ],
+          "stable": 30,
+          "first": 6,
+          "first5": 17,
+          "against_base": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  6,
+                  3
+                ],
+                "contacts": [
+                  true,
+                  true
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 1,
+            "net": -1,
+            "omit": -1,
+            "different": 6,
+            "first_write": 0,
+            "at_least_one_count": 6,
+            "median_counts": 99.0256430210093
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 6,
+            "first_write": 0,
+            "at_least_one_count": 6,
+            "median_counts": 21.26601015991569
+          }
+        },
+        "wrong": {
+          "legal": 33,
+          "contacts": 36,
+          "heights": [
+            33,
+            34,
+            34
+          ],
+          "stable": 30,
+          "first": 6,
+          "first5": 17,
+          "against_base": {
+            "changes": [
+              {
+                "key": "624-5-carry",
+                "j": 1,
+                "delta": -1,
+                "counts": [
+                  6,
+                  0
+                ],
+                "contacts": [
+                  true,
+                  false
+                ]
+              }
+            ],
+            "gains": 0,
+            "losses": 1,
+            "net": -1,
+            "omit": -1,
+            "different": 10,
+            "first_write": 0,
+            "at_least_one_count": 10,
+            "median_counts": 62.70592567546376
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 10,
+            "first_write": 0,
+            "at_least_one_count": 10,
+            "median_counts": 43.53917628947438
+          }
+        }
+      }
+    },
+    "651": {
+      "n": 25,
+      "games": 7,
+      "forecasts": 23,
+      "accuracy_mm": {
+        "first": {
+          "n": 7,
+          "intended": 36.289126640780246,
+          "carry": 26.478782267986933,
+          "fixed": 26.645385546221817,
+          "reset": 26.645385546221817,
+          "cold": 33.06822966958463,
+          "wrong": 47.76674586583173
+        },
+        "five": {
+          "n": 21,
+          "intended": 28.139928212115123,
+          "carry": 24.725659805793548,
+          "fixed": 25.24323146002882,
+          "reset": 25.206159050934478,
+          "cold": 28.779424653795903,
+          "wrong": 34.0888951021069
+        },
+        "all": {
+          "n": 23,
+          "intended": 29.642498266408015,
+          "carry": 25.529815683114077,
+          "fixed": 26.25467459033542,
+          "reset": 26.2111225918764,
+          "cold": 29.54142341732322,
+          "wrong": 36.07410764122792
+        }
+      },
+      "continuous": {
+        "base": {
+          "legal": 18,
+          "contacts": 21,
+          "heights": [
+            18,
+            21,
+            18
+          ],
+          "stable": 17,
+          "first": 6,
+          "first5": 16,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 0,
+            "first_write": 0,
+            "at_least_one_count": 0,
+            "median_counts": null
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 5,
+            "first_write": 5,
+            "at_least_one_count": 5,
+            "median_counts": 126.6146632538448
+          },
+          "motion": {
+            "issued": {
+              "ticks": 178,
+              "turns": [
+                0,
+                0,
+                0,
+                3,
+                4
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                3.161320381106477,
+                1.1252596842420526,
+                0.743332744335331,
+                4.7283115409184395,
+                3.6361258156766256
+              ],
+              "per_sec": 4.514949494251324,
+              "rapid_rate": 0.0,
+              "rms": 0.2843821196639057,
+              "jerk": 406.0283903884329,
+              "absolute": 115.46721430238635
+            },
+            "measured": {
+              "ticks": 178,
+              "turns": [
+                0,
+                1,
+                0,
+                4,
+                3
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              "variation": [
+                22.941875104044797,
+                10.281551301735576,
+                5.543385961055751,
+                30.36071950636083,
+                22.201997634831756
+              ],
+              "per_sec": 30.785234665627655,
+              "rapid_rate": 0.33707865168539325,
+              "rms": 1.4743111366618207,
+              "jerk": 435.3077999563818,
+              "absolute": 641.7791373514498
+            }
+          }
+        },
+        "intended": {
+          "legal": 18,
+          "contacts": 21,
+          "heights": [
+            18,
+            21,
+            18
+          ],
+          "stable": 17,
+          "first": 6,
+          "first5": 16,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 5,
+            "first_write": 5,
+            "at_least_one_count": 5,
+            "median_counts": 122.78013286561996
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 5,
+            "first_write": 5,
+            "at_least_one_count": 4,
+            "median_counts": 3.9081280041688466
+          }
+        },
+        "carry": {
+          "legal": 18,
+          "contacts": 21,
+          "heights": [
+            18,
+            21,
+            18
+          ],
+          "stable": 17,
+          "first": 6,
+          "first5": 16,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 5,
+            "first_write": 5,
+            "at_least_one_count": 5,
+            "median_counts": 126.6146632538448
+          },
+          "motion": {
+            "issued": {
+              "ticks": 178,
+              "turns": [
+                0,
+                0,
+                0,
+                3,
+                4
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                4.425278810600188,
+                1.4354591111573676,
+                0.9485821301855872,
+                5.407175721410301,
+                4.584073301609501
+              ],
+              "per_sec": 5.663113171335824,
+              "rapid_rate": 0.0,
+              "rms": 0.30275952034936887,
+              "jerk": 378.5817629347439,
+              "absolute": 114.61923295914154
+            },
+            "measured": {
+              "ticks": 178,
+              "turns": [
+                1,
+                2,
+                1,
+                4,
+                3
+              ],
+              "rapid": [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              "variation": [
+                26.27571859762392,
+                12.44903798596604,
+                6.871442019540992,
+                33.93669813713969,
+                25.95924058864114
+              ],
+              "per_sec": 35.55914741423993,
+              "rapid_rate": 0.6741573033707865,
+              "rms": 1.566548400426498,
+              "jerk": 443.4469542851944,
+              "absolute": 694.6811169094736
+            }
+          }
+        },
+        "fixed": {
+          "legal": 18,
+          "contacts": 21,
+          "heights": [
+            18,
+            21,
+            18
+          ],
+          "stable": 17,
+          "first": 6,
+          "first5": 16,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 5,
+            "first_write": 5,
+            "at_least_one_count": 5,
+            "median_counts": 115.80506886976367
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 5,
+            "first_write": 5,
+            "at_least_one_count": 3,
+            "median_counts": 5.520302659773988
+          }
+        },
+        "reset": {
+          "legal": 18,
+          "contacts": 21,
+          "heights": [
+            18,
+            21,
+            18
+          ],
+          "stable": 17,
+          "first": 6,
+          "first5": 16,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 5,
+            "first_write": 5,
+            "at_least_one_count": 5,
+            "median_counts": 118.48477830635743
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 5,
+            "first_write": 5,
+            "at_least_one_count": 3,
+            "median_counts": 4.8818434143307785
+          }
+        },
+        "cold": {
+          "legal": 18,
+          "contacts": 20,
+          "heights": [
+            18,
+            20,
+            18
+          ],
+          "stable": 17,
+          "first": 6,
+          "first5": 16,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 6,
+            "first_write": 6,
+            "at_least_one_count": 6,
+            "median_counts": 91.49286077320012
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 6,
+            "first_write": 6,
+            "at_least_one_count": 6,
+            "median_counts": 34.21966451935599
+          }
+        },
+        "wrong": {
+          "legal": 18,
+          "contacts": 19,
+          "heights": [
+            18,
+            20,
+            18
+          ],
+          "stable": 17,
+          "first": 6,
+          "first5": 16,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 9,
+            "first_write": 9,
+            "at_least_one_count": 9,
+            "median_counts": 57.77932809831383
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 9,
+            "first_write": 9,
+            "at_least_one_count": 8,
+            "median_counts": 25.822020993146612
+          }
+        }
+      },
+      "grid": {
+        "base": {
+          "legal": 18,
+          "contacts": 21,
+          "heights": [
+            18,
+            21,
+            18
+          ],
+          "stable": 17,
+          "first": 6,
+          "first5": 16,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 0,
+            "first_write": 0,
+            "at_least_one_count": 0,
+            "median_counts": null
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 5,
+            "first_write": 0,
+            "at_least_one_count": 5,
+            "median_counts": 122.31397196860918
+          },
+          "motion": {
+            "issued": {
+              "ticks": 178,
+              "turns": [
+                0,
+                0,
+                0,
+                3,
+                4
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                3.1974435939308394,
+                1.1642520851645128,
+                0.8267338705156977,
+                4.743418922913828,
+                3.669590260167348
+              ],
+              "per_sec": 4.58475462899738,
+              "rapid_rate": 0.0,
+              "rms": 0.28519287778215807,
+              "jerk": 409.98163842901874,
+              "absolute": 116.92384330141607
+            },
+            "measured": {
+              "ticks": 178,
+              "turns": [
+                0,
+                2,
+                0,
+                4,
+                4
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              "variation": [
+                23.042605974030852,
+                11.304461643747283,
+                6.869921465388815,
+                30.02581874348607,
+                22.777276490008973
+              ],
+              "per_sec": 31.692163252807415,
+              "rapid_rate": 0.33707865168539325,
+              "rms": 1.4792370075328003,
+              "jerk": 455.9025895199984,
+              "absolute": 674.387982248017
+            }
+          }
+        },
+        "intended": {
+          "legal": 18,
+          "contacts": 20,
+          "heights": [
+            18,
+            21,
+            18
+          ],
+          "stable": 17,
+          "first": 6,
+          "first5": 16,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 5,
+            "first_write": 0,
+            "at_least_one_count": 5,
+            "median_counts": 120.30082764022914
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 4,
+            "first_write": 0,
+            "at_least_one_count": 4,
+            "median_counts": 9.785760105022698
+          }
+        },
+        "carry": {
+          "legal": 18,
+          "contacts": 21,
+          "heights": [
+            18,
+            21,
+            18
+          ],
+          "stable": 17,
+          "first": 6,
+          "first5": 16,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 5,
+            "first_write": 0,
+            "at_least_one_count": 5,
+            "median_counts": 122.31397196860918
+          },
+          "motion": {
+            "issued": {
+              "ticks": 178,
+              "turns": [
+                0,
+                0,
+                0,
+                3,
+                4
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                4.5426267463843875,
+                1.44744853831258,
+                1.039131210376763,
+                5.4160104991405245,
+                4.625378289542215
+              ],
+              "per_sec": 5.754133241715664,
+              "rapid_rate": 0.0,
+              "rms": 0.3027259757053559,
+              "jerk": 399.46999702044036,
+              "absolute": 120.92994461302843
+            },
+            "measured": {
+              "ticks": 178,
+              "turns": [
+                0,
+                3,
+                1,
+                6,
+                4
+              ],
+              "rapid": [
+                0,
+                1,
+                0,
+                3,
+                0
+              ],
+              "variation": [
+                26.90675213177512,
+                13.75653302003488,
+                8.593667030976766,
+                34.70338365958979,
+                26.859016163052228
+              ],
+              "per_sec": 37.35483775463892,
+              "rapid_rate": 1.348314606741573,
+              "rms": 1.566627212535211,
+              "jerk": 465.14566188478665,
+              "absolute": 728.709851701409
+            }
+          }
+        },
+        "fixed": {
+          "legal": 18,
+          "contacts": 21,
+          "heights": [
+            18,
+            21,
+            18
+          ],
+          "stable": 17,
+          "first": 6,
+          "first5": 16,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 5,
+            "first_write": 0,
+            "at_least_one_count": 5,
+            "median_counts": 112.29196601999858
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 4,
+            "first_write": 0,
+            "at_least_one_count": 4,
+            "median_counts": 6.895957563537083
+          }
+        },
+        "reset": {
+          "legal": 18,
+          "contacts": 21,
+          "heights": [
+            18,
+            21,
+            18
+          ],
+          "stable": 17,
+          "first": 6,
+          "first5": 16,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 5,
+            "first_write": 0,
+            "at_least_one_count": 5,
+            "median_counts": 112.29608453623388
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 4,
+            "first_write": 0,
+            "at_least_one_count": 4,
+            "median_counts": 7.258503357029076
+          }
+        },
+        "cold": {
+          "legal": 18,
+          "contacts": 20,
+          "heights": [
+            18,
+            20,
+            18
+          ],
+          "stable": 17,
+          "first": 6,
+          "first5": 16,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 6,
+            "first_write": 0,
+            "at_least_one_count": 6,
+            "median_counts": 97.9933630183206
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 6,
+            "first_write": 0,
+            "at_least_one_count": 6,
+            "median_counts": 34.16681471693415
+          }
+        },
+        "wrong": {
+          "legal": 18,
+          "contacts": 19,
+          "heights": [
+            18,
+            20,
+            18
+          ],
+          "stable": 17,
+          "first": 6,
+          "first5": 16,
+          "against_base": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 9,
+            "first_write": 0,
+            "at_least_one_count": 9,
+            "median_counts": 66.60198104069231
+          },
+          "carry_vs": {
+            "changes": [],
+            "gains": 0,
+            "losses": 0,
+            "net": 0,
+            "omit": 0,
+            "different": 9,
+            "first_write": 0,
+            "at_least_one_count": 9,
+            "median_counts": 26.27091011518172
+          }
+        }
+      }
+    }
+  },
+  "complete": true,
+  "criteria": {
+    "continuous": {
+      "save": false,
+      "protect": false,
+      "omit": false,
+      "stable": true,
+      "jerk": false,
+      "rapid_rate": false,
+      "learn": false
+    },
+    "grid": {
+      "save": false,
+      "protect": false,
+      "omit": false,
+      "stable": true,
+      "jerk": false,
+      "rapid_rate": false,
+      "learn": false
+    }
+  },
+  "reissues": 891,
+  "practice": [
+    139,
+    141
+  ],
+  "pins": {
+    "scripts/continual/after_bounce.py": "7b5daa2c8106cf395ce5bc00a62ddd2295451441ee92d1d79cec1fd0d0b4710c",
+    "scripts/continual/after_bounce_score.py": "7b17969467f7e4ac0c051b4656e3e8d796e5aa69c02102df453fc95f05b2344a",
+    "scripts/continual/arrival_clock.py": "8bdf04a098493bb36956562bdccdfa387c8676253e920aebcc238e3ef9916bf5",
+    "scripts/continual/drive_observer.py": "b3d044dbe3d115071cc80d10ed33ace8044d62fb909a5fe0cd8a016dc06635de",
+    "scripts/continual/free_intercept.py": "30a07c1c0dcd6367d8bef95c1b545696e30e8e741ecfa70703bc1bbb3ce67ae4",
+    "scripts/continual/intercept_memory.py": "7d454f2ac0760fa37f1f81254aee3a1d6e69f070967948d55f45b5e4ffd9cf78",
+    "scripts/continual/pulse_feedback.py": "45ca06b4b0abd20732ef241b6f7b592f76fa5dc71d7f551770a3a711537be209",
+    "scripts/continual/rally_carry_resolution.py": "2117759074c1c4c856c936289433cf4d2d5dec8902279b121ffd3cdd264b7911",
+    "scripts/continual/rally_reuse_score.py": "310b044ee1ccea91664b9ca99b27667b822033b76805b71abff48b8ef046ffc4",
+    "scripts/continual/rally_reuse_screen.py": "f723c0c4a7a296de4f8631fd019f33fe6db88c44584c11de51922ce22c01ee45",
+    "scripts/continual/stroke_update.py": "909a70254f81b4f4b2b35c2f497cc4442a50ecbde65b2123683732fe13df6f2a",
+    "scripts/continual/stroke_update_native.py": "4c62e025c4dd91c9c24d07e05a5d010f5df5fced60180d80ddffed520b27dcee",
+    "scripts/continual/stroke_update_score.py": "a227c0affd9f8a1c597eba39fbbfa0f056901f97d5add2dc35e7b06ebf1ae1fc",
+    "scripts/continual/table_horizon.py": "a25aef634be16a7447f4398e60aa5398cd445d29d1c8b30d39caa2b0ee54e604",
+    "artifacts/cl159_signed_gap/observations.npz": "2a24e28816108e27f83a96a9ae45d8942ff3c396ea49fe7c8b8dc8726b234834",
+    "artifacts/cl1846_return_effect/branch-6.json.gz": "8d40eae41242a348aaedf56c5ea0697de89b6320af7abfa85c926da2900223ca",
+    "artifacts/cl1846_return_effect/games.json": "8d275ee3e2634d9e685e511f13df567b914f32f638309335a39584e67393abbb",
+    "artifacts/cl1852_rally_carry/624-0-carry.json.gz": "3e0bd7bfacefd2ed5936a5b0ef1740eaca8f1e53c77adc4108149a1a65c0b9da",
+    "artifacts/cl1852_rally_carry/624-1-carry.json.gz": "48151e7d9d607cd0cd28286ec0a4b4662179372a8d80499b40fbbd1ca1b51c20",
+    "artifacts/cl1852_rally_carry/624-2-carry.json.gz": "b3c139b8330653fad3e34dd7f7375ff1e39186f3fbcf6f0e3f2bc115765d3645",
+    "artifacts/cl1852_rally_carry/624-2-cold.json.gz": "1d40d80b29efda5baf476eb2b6e2a9272ecbff6dc2b479fe9c48774e967cefec",
+    "artifacts/cl1852_rally_carry/624-2-fixed.json.gz": "5515f1a3ea4afc363f39a7d4bf4223000e0feab73832382b5c6908680a56cf2f",
+    "artifacts/cl1852_rally_carry/624-2-miss.json.gz": "9c75f376d5892dbe2cec53a72b9ae231834d9750285ff766ce0bffb0ec10330b",
+    "artifacts/cl1852_rally_carry/624-2-reset.json.gz": "2c3217175aa0d5b46e1a8f9f2a47755ceebeee454c77a7d42e75b874894f38b7",
+    "artifacts/cl1852_rally_carry/624-3-carry.json.gz": "74d78c6c2702a9b82bf3e5d881d5ffe7ba45fe07b71ade695b983854fcedd31e",
+    "artifacts/cl1852_rally_carry/624-4-carry.json.gz": "160d790820104acc5c4cba9c50895d8cb35e5d3d25780e88c4387ca3f20e1788",
+    "artifacts/cl1852_rally_carry/624-5-carry.json.gz": "c82491d4e792becca23f30821c2269b1a8430c67070d309808e2d43d7858ba38",
+    "artifacts/cl1852_rally_carry/624-5-cold.json.gz": "2ba88f4cdd27e42416a7fa3c7a1072a6b5aa1e9d5f3958096d383c05c332ae21",
+    "artifacts/cl1852_rally_carry/624-5-fixed.json.gz": "804282743146e6117338cf8a8b66e4589a23ae3f5a3a6289f3b6ade542fd6a57",
+    "artifacts/cl1852_rally_carry/624-5-miss.json.gz": "ce92747719f111eb445e77737074af284eae46a75c0ca09aaf8edcaea451e335",
+    "artifacts/cl1852_rally_carry/624-5-reset.json.gz": "bbdbfada53fed1d1adcf62b0ba94c8404fa0f4150d42474cb7402212becf1dd1",
+    "artifacts/cl1852_rally_carry/624-6-carry.json.gz": "4b5d234581a6cddcfb64b1ae96592170aadc74fa6cd3e9ac7561b2faafccf658",
+    "artifacts/cl1852_rally_carry/624-7-carry.json.gz": "2b4febd93fc5cdb1ad6c3d4826af710438cb0d410ea398222fa98ba7f8c10938",
+    "artifacts/cl1852_rally_carry/624-7-fixed.json.gz": "15f072cca5814a336aecfd59696a4e4d444573a85e6bc747ca566fd326b5e3bc",
+    "artifacts/cl1852_rally_carry/624-7-reset.json.gz": "c58b5cee93bd4d0e152aa809e5717ea0849966b96bbdbbc6be28071abbd08ff8",
+    "artifacts/cl1852_rally_carry/651-0-carry.json.gz": "bdf00696837eec570db2dfdaa35b1c5953246b525aa20e521dd1e37ac5293515",
+    "artifacts/cl1852_rally_carry/651-0-cold.json.gz": "246b81889c029789e72c3d7ce60fa46024614a56be2dfd48a096709f348b806a",
+    "artifacts/cl1852_rally_carry/651-0-fixed.json.gz": "65a53d153a1351b8bf73f0be055af846256ae3c3a46d05b5ce0e0e64babb479b",
+    "artifacts/cl1852_rally_carry/651-0-miss.json.gz": "de40b468748b6564f6a2263284f96405a290ca1de4b766070a2ca2d5f966c733",
+    "artifacts/cl1852_rally_carry/651-1-carry.json.gz": "2ff51b4be9f48403d357c356b6a956e52b321935a06928cf9ba9eb3c629754fb",
+    "artifacts/cl1852_rally_carry/651-2-carry.json.gz": "38090da6305bef7b7fb4ac796d926287200e35d39ab9a8eb1e235165d792cb90",
+    "artifacts/cl1852_rally_carry/651-3-carry.json.gz": "c25edf01c5423d5b0d783064b14489f45db1c6b25f24fe6351f5b9f5487bfa4a",
+    "artifacts/cl1852_rally_carry/651-4-carry.json.gz": "5cfaaf6800c028d2621a18da6b1217206ca852c265e79be1438a4d03188032e2",
+    "artifacts/cl1852_rally_carry/651-5-carry.json.gz": "9c5a824dfae7908ec6798f800749d03745682bbcec1e6096f180c107c83b78b6",
+    "artifacts/cl1852_rally_carry/651-6-carry.json.gz": "8912cda783123a525f98cd66315ab1085c5353b07a812dfd4e6c35e6d154d7a9",
+    "artifacts/cl1852_rally_carry/651-6-cold.json.gz": "3b9b9c8ac38fa9b2874e0e54e686c31ae27f20726acde2938208bbeed103b40b",
+    "artifacts/cl1852_rally_carry/651-6-fixed.json.gz": "1c161b69195613404094bd2339b95e317161b1bcad5dd9415f4cf4a6100c14a7",
+    "artifacts/cl1852_rally_carry/651-6-miss.json.gz": "cae3112844cc8765cd4bf3e6b7762e3d399d883e2b1c662166ca63bdf25f5a12",
+    "artifacts/cl1852_rally_carry/651-6-reset.json.gz": "6a15f2ee249be7721b7760087e197960ead21260133482d4e79d188ebb30fdff",
+    "artifacts/cl1852_rally_carry/PROTOCOL.md": "a7b4e3a8d24a801cf863f2b8442f4b6655debbc8e297dea4806a900342194ec7",
+    "artifacts/cl1852_rally_carry/REACH.md": "1d5ce003c73a0a3adc1e9ea45f99695c65420a2928cd49940ed32f748ea0f2ae",
+    "artifacts/cl1852_rally_carry/RESOLUTION.md": "ae797564ad994fa406c95b0b6882f1bdf5534165c3d72b50de9f953e04426933",
+    "artifacts/cl1852_rally_carry/games.json.gz": "be1e4be88933f11e2f4c34745327130701d4c00cffc4a4357ba759b8a8ed9acb",
+    "artifacts/cl1852_rally_carry/lock.json": "16dbe279f91fded225e034f1cde0148eb6368c4d77e18ba4cd17eb4ce9c5b51b",
+    "artifacts/cl1852_rally_carry/results.json": "c73882cd039cfd00f114c1f2df364e23b529f2b36716c2a31a3cd88f7ad4eb2f",
+    "artifacts/cl1852_rally_carry/states.npz": "f5fdd73e3d22fbf94ad74fa20be6538c62c9529cd1d15a10ade7eafe5c42c0e8",
+    "artifacts/cl1852_rally_carry/witness.json": "1261814653920a00e11ee863cde6b57d3aaf512b1a18c35b50d441fe1a246555",
+    "artifacts/cl1859_stroke_update/PROTOCOL.md": "06f3e39da92e4d145fc575358b2eba28a7587b1c463158043463d76788f2e52a",
+    "artifacts/cl1859_stroke_update/trials.json.gz": "bdca90b251b239053dfabf58ffaa21faede8894733b0e5326c741c22d5e13dbe",
+    "artifacts/cl908_intercept_memory/train-0.json": "bdfdbad6519f81854585e1485b7be198f2eb9bf91d24f9cede41d931de153683",
+    "artifacts/cl908_intercept_memory/train-0.npz": "d7d07fd5f90007db11025a07c471547400e913d88c8a358d1ac9725b139ecf46",
+    "artifacts/cl908_intercept_memory/train-1.json": "3a43451e5ba92f77309d2f8a9e232ae9ad4602e546e5f385e22230ed101e9d15",
+    "artifacts/cl908_intercept_memory/train-1.npz": "379cf7d1e79554e100563a35130b97a6e92945c8ac5b708ae30244bdbdf46722",
+    "artifacts/cl908_intercept_memory/train-2.json": "a06ff76944911970d6ae9d68de43668190c694639f500196ee4125a841a7f0a1",
+    "artifacts/cl908_intercept_memory/train-2.npz": "7a25495230aba9067e20681716ec2e41a6d733feb4d55044ccbb49be1e263caf",
+    "artifacts/cl908_intercept_memory/train-3.json": "6b770cbc5001416cedac00537018aa7bdb89130f2c557c5e68bde939435e6b97",
+    "artifacts/cl908_intercept_memory/train-3.npz": "e13427856057aa5a093b63f1f970c52aa926a2c7ec704fc08ae750ab3545c3d4",
+    "artifacts/cl909_intercept_games/carry/live-3.json.gz": "6f9a2f1e228a675489a8a7e4cef39c375df269099e0f7f0106107d296ff064e9",
+    "artifacts/cl930_pace_games/original/live-1.json.gz": "e3e3141358c93ed8396795d6a1e69caf3fe2a924daa4894db4cd119d5e5e19b9",
+    "artifacts/tt1065_rotary_transfer/table_tennis.npz": "d4d2b0a483a6e5429199031f186057379b696389c32ae41e30de0d033fbd4bae",
+    "artifacts/tt2424_cl624_roster/allocation.json": "072154fd138df73e6955029fbf49f8930f5cceb8cd2ba8f8d966371d036bb7ad",
+    "artifacts/tt2425_cl651_roster/allocation.json": "623b5cb545251486ac32b46279fd8a864fc4a7f1a24df30c1229894c21f1bee3",
+    "artifacts/tt2427_cl909_roster/allocation.json": "94445a5caed70febe1e5baed50b2204cda22c511e5682d27dc2b5fadc53e3214",
+    "artifacts/tt2428_cl914_roster/allocation.json": "b7c683a035ee529f3a9ca1fce1917c7286e5f93f1862f7bdb5999f48fe54819b",
+    "artifacts/tt2429_cl930_roster/allocation.json": "1ceeaa1ebc17abc1868ec1426df12de28068ad7c5a6d06e7a6ff8a85c91ca6b0",
+    "artifacts/tt2430_cl1102_roster/allocation.json": "781d2b1d0c6c91179918cf5aa4c27bbb686f679a361b3ddba094a1c25167c091",
+    "artifacts/tt2433_cl1790_roster/allocation.json": "adecf37c9195eb1e229e8f08e9c980f0a614b361d0db54f92b72042e499399be",
+    "artifacts/tt476_teacher_capacity/protocol.json": "36eda8a5dfb30bc9a69f0173a83c4de54499d5ebdec05791fac5aac55f63b7a8",
+    "scripts/continual/advance.py": "8fe227779e6ee3ea80695fd683ffac9b74d01fc80f0d992a830056d67fc13b0b",
+    "scripts/continual/after_bounce_native.py": "5871947fe33c92e4958826c17138526f11fbe8d2ffe01d7cd35177567a5c2492",
+    "scripts/continual/braking_credit.py": "f74e90f1f1aaab42eb819ce431fc5d5dde0d516a71bcaa3a8b11f0bb0ba114be",
+    "scripts/continual/center_panel.py": "7ac293f7b4a871d2f5f3c1038e3d095c16452cba4e96ec143a2d9ab29d5e629e",
+    "scripts/continual/early_motion.py": "70c4df0f22c2083227e527f2a061b7a511417447ddb73b1251935bf541c15e50",
+    "scripts/continual/feedback_forks.py": "d7d67bdd1e6a710873bf8648305c45b4d8950fd22188da0de5996178777aec8a",
+    "scripts/continual/forecast_competition.py": "d5fc215a2e8490ab049ee9400449c4cd5d7cc23673afd0f7a04728c6eb89bd96",
+    "scripts/continual/fresh_effort.py": "9377734a8d5d1b5f2d62f9e538ea1ac6cf582f050f49212fb336443e2c80461f",
+    "scripts/continual/grip_play_replay.py": "3dcce8a10ba01db0cbcd4368982929dd6e963bae6a1551a7a9612b9ee5c2855b",
+    "scripts/continual/intercept_games.py": "0b1e693238961a3fe78ec99d38f247c3ed4761fbf4867dca482ed072c1251eda",
+    "scripts/continual/intercept_memory_trials.py": "d4fb5717a69ca08457f92898210322b31e3cdf20c24b654eef4bb2769bd0ee0c",
+    "scripts/continual/joint_pace.py": "ad6ef171f337bfb2eb7a423847065c5e96605ae95a6ea641cd77af876d0f5d06",
+    "scripts/continual/late_meeting.py": "9c2bb1126ba7b0a00d0b2698a189dbea3dc77182957348b02052c433c72aaa5b",
+    "scripts/continual/late_meeting_drive.py": "7d1248b70965507542f52d54697760ced5bcdee5d0e9e75b79003d2e9d178ea8",
+    "scripts/continual/live_revision.py": "2e7d049357a3c5982ed6c29191c9c212b10ce18cdd86eb91268a8961ccdf090e",
+    "scripts/continual/live_stand.py": "7665c358d52e8ea7acd81cb6696add41768972a8a12febbdab54d29d5c994314",
+    "scripts/continual/local_effects.py": "e4571ddba70313620473076e1c6136be2abb0740a24a7ec7f9e912ca9768daef",
+    "scripts/continual/mount_access.py": "8be33dbe6ecea62f4c9087478845d7bc504f0e33052b6511eb76bdc04bc673d0",
+    "scripts/continual/opening.py": "f156e5eee01bf497abd7e289e9ea599a98c1d28d5489dbbd4406f2d8ae812517",
+    "scripts/continual/pace_games.py": "b6dea308cf1f302b63c810640d36012513c254238fa691e695e82917dc86fe92",
+    "scripts/continual/packet_revision.py": "833712a824b97526175b849c258336e50c6d383d49e581ff8d88e04d7267ed6d",
+    "scripts/continual/rally_carry.py": "d530ebb3d929e73371618f996d3ba95ef6e2815d76ed995c7eb3dac83f479b81",
+    "scripts/continual/rally_carry_native.py": "e8dd901f07b37f5e42f1f87b0cf3de5c9bee438ed532ed4481569deb3ccd4366",
+    "scripts/continual/rally_carry_score.py": "58de2fdd1ca12ff9b32f733785b9d029c9b2795459ebac6877eba21183a7e6e9",
+    "scripts/continual/rally_carry_witness.py": "18a90a3759b39796b9fe83ce72a0296a6f71421850051a67f43be897ab743b77",
+    "scripts/continual/range_trials.py": "ee7c32a01ded4df00c6584c7a6a1a3d9d9f4c89bed06f9d846886d896f2949c3",
+    "scripts/continual/reply_value.py": "80f1ff806e8cfce9572914609702eca4a98c2476524ee705af0b7c979b955eb0",
+    "scripts/continual/timing_motion.py": "899b0bf0659c353a8c0f550aac8d48883aaf22064c05ea37952b9c8d26448a5f",
+    "scripts/continual/unassisted.py": "6b0a535b82db3e09082daacc0a623c5cfbaccf5507e21b029096eb0716efa2f4",
+    "scripts/experimental/tt1020_referee_cache.py": "b2d374ceb6d1f8f14544506176e2dabe942ffd621b2fd8c4a7234f4fe8d2811e",
+    "scripts/experimental/tt1035_teacher_feedback.py": "160adac54a456a87579e58cd70e6fa27f54b7c3cc08279f5a339556be770763d",
+    "scripts/experimental/tt1065_rotary_transfer.py": "38fee8e2ad7b633c39d5f30935a9d67efbf0dbd0b65382d6719730869c6a44b8",
+    "scripts/experimental/tt1105_replay_physics.py": "b4a1f36938008d9066839fffa7c6895cdda81a3e4cf4bc4e07f8b2b1a89ae855",
+    "scripts/experimental/tt1187_switch_games.py": "3d909ecc289045086d144a4202ebf2b3593b74dbce86a20bdaaaaa242d54882a",
+    "scripts/experimental/tt1188_switch_witness.py": "8917aeecadcaa9bbf57b2433c0669f5827025eaceb424e7bc0e0f0d1a78453cf",
+    "scripts/experimental/tt1432_long_cut.py": "7845f438baf2ca8d99d7f35dd791313f9f9938c2676cf96d6b84c6105e90569a",
+    "scripts/experimental/tt2230_postbounce_authority.py": "70028428dcccb906182a520d41b144a4f00dd1b06a3cceadda181b100d80ba30",
+    "scripts/experimental/tt2260_low_after_high.py": "f1d5a565650ecf9ac4b7e3a222695c3f0c1275683fed4bd659d47b397762b9fd",
+    "scripts/experimental/tt2310_rapid_practice.py": "286220d1a9db36a0fdfb915fee7b08cbbc448bdf9a11db8238fed47f1dcee0ec",
+    "scripts/experimental/tt29_rally_rollout.cpp": "7a9b5b7b259da428d5df40e2b6b91352a403017912ec0073fc69bfe4428db515",
+    "scripts/experimental/tt452_dyna_course.py": "76b766af2bd0f409ce512202ac25ba0927b7fb02b49ebf4c8327372dfd8b84f6",
+    "scripts/experimental/tt462_streak_match.py": "0ce39cf708f15c3077fe616eb41ec79f9118899cc5c06ec7d8bf82c5f49f7c11",
+    "scripts/experimental/tt462_streak_witness.py": "8c8d2aa46bc89eb8ef42d939f18092fee5d534c0efc5df6c6b65a6534af2bfeb",
+    "scripts/experimental/tt510_court_runtime.py": "1334b81f4d0d6594e51ee745cb61239e4012758af5bd1be6891ee13dd4204963",
+    "scripts/experimental/tt516_practice_corpus.py": "5b6b59d3af72b1af3b2738ae70835efaed24a6eac75ed8136ce4611ccdc60186",
+    "scripts/experimental/tt546_install.py": "bb7024e869da0dd7cf81c3d1baa3a0e59ff13b3e6e660af167bc0097f4cb1e50",
+    "scripts/experimental/tt546_public_roi.py": "1e95613280561a34dc20de32eacf182629cf3370ce660b57846f3def50fb3fce",
+    "scripts/experimental/tt546_roi_pixels.cpp": "42bd5877d8420772fc8bd78dab6395b5b7e80fba228898ab18f8617a22aa08fb",
+    "scripts/experimental/tt549_signed_onset.py": "0c1e4bd43fa60cf79374b22c591b4be1736789106cd31cf47ab7accfe3cec27c",
+    "scripts/experimental/tt656_feedback_rollout.py": "18a2c420ad16a7d574c492ba5961d95b4400718141625144ff4622c22eceecab",
+    "scripts/experimental/tt948_practice_award.py": "480bf2c291e16f2ad7e83b0efab6fc15ba4a7b47dbfe8d5a0f0b905dfaab3d82",
+    "scripts/experimental/tt951_full_window_coach.py": "0defb1b22da10d9b8fbe6b79120c9302f78464e743e6d3a06196b847110d353e"
+  },
+  "active_cpu": 48.842336729,
+  "cpu": 6.587184661
+}
