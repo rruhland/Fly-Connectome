@@ -1,0 +1,5 @@
+# CL1798 · Is there any quiet alternative to passive timing?
+
+Exploratory after [the speed decomposition](FOLLOWUP.md). With the relative angle and interior phase tests but without the passive slope requirement, five held and three earlier configurations met .78 demand. On these configurations try the same integer feasibility problem with only the slope constraints removed. At each of eight and nine reads try up to three interior phases reaching the demand in the continuous model in descending speed order. Keep both motion checks, position and step limits, centered commands, 1° window and ±2% nominal velocity. Retain the first feasible solution per phase. As before, a node limit of 128 applies. No adjustment of the motion criteria.
+
+Seek at least two held setups with integer examples passing both rapid-turn screens. Report the slopes on both sides and timing window spread. If successful, test phase feedback under delayed public forecasts in a future independent evaluation. Open-loop examples with positive velocity slopes can amplify timing errors. No stability, safety or play claim.

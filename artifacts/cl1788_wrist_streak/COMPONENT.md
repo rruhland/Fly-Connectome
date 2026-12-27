@@ -1,0 +1,9 @@
+# Follow-up on the moving wrist
+
+Decided after the first CL1788 result, before examining full component centroids. The 178406 midpoint object has measured radius 27 px but the moving detector returned only 14. The next two starts had no original mark. A moving sphere can make a streak with no fitted circle. Can we measure it in the current wrist pixels independently of the prediction?
+
+Reacquire the 12 deliberately interrupted CL1784 starts and four holds only. Verify every original camera result, including all challenged pixel hashes and movement. Use the same three opportunities and previously committed predictions from the original detector history. No new teaching, mask changes, commands, side-camera analysis or parameter selection. Keep control checks strictly passive.
+
+1. Select the largest eight-connected component in the full decoded wrist image with the same orange thresholds as the original streak check. Require at least 300 pixels. Weight each pixel by positive red minus blue. Measure its weighted centroid and equivalent disk radius from unweighted area. Use the existing streak measurement at that center. No predicted location, tracker seed or simulator mask enters detection.
+2. Compare against the ordinary wrist detector. Also report a fallback which uses the new mark only if the detector had none. Keep the earlier eligibility, descent, half-radius error and 1.1-radius stroke-length requirements. Use the same hidden stationary and moving substitutes and the delayed measured stream. A color centroid is evidence of appearance only.
+3. Require a gain in authentic matches over the previous six out of twelve at the first missing reading, ≥3/4 in 178405–08, and no impostor or held matches. Report gained and displaced marks, delayed results and the natural absences. This development comparison on known errors cannot qualify any change. Preserve the primary rejection.
