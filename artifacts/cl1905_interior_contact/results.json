@@ -1,0 +1,545 @@
+{
+  "groups": {
+    "early_front": {
+      "legal": 10,
+      "losses": 16,
+      "stable": 7,
+      "saves": [
+        2,
+        4,
+        8
+      ],
+      "any_stable": 7,
+      "any_saves": [
+        2,
+        4,
+        8
+      ],
+      "stopped": 0
+    },
+    "early_back": {
+      "legal": 19,
+      "losses": 3,
+      "stable": 13,
+      "saves": [],
+      "any_stable": 15,
+      "any_saves": [],
+      "stopped": 0
+    },
+    "cue_front": {
+      "legal": 0,
+      "losses": 22,
+      "stable": 0,
+      "saves": [],
+      "any_stable": 0,
+      "any_saves": [],
+      "stopped": 0
+    },
+    "cue_back": {
+      "legal": 18,
+      "losses": 4,
+      "stable": 13,
+      "saves": [],
+      "any_stable": 13,
+      "any_saves": [],
+      "stopped": 0
+    }
+  },
+  "baseline": 12,
+  "motion": [
+    {
+      "issued": {
+        "ticks": 3136,
+        "turns": [
+          0,
+          0,
+          0,
+          30,
+          12
+        ],
+        "rapid": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "variation": [
+          34.84004022176917,
+          15.79191501588206,
+          11.891033586363738,
+          47.75076790315746,
+          32.44270092369934
+        ],
+        "per_sec": 2.730544470361067,
+        "rapid_rate": 0.0,
+        "rms": 0.19102335039492552,
+        "jerk": 991.3040435806835
+      },
+      "measured": {
+        "ticks": 3136,
+        "turns": [
+          96,
+          74,
+          70,
+          117,
+          87
+        ],
+        "rapid": [
+          47,
+          27,
+          22,
+          48,
+          47
+        ],
+        "variation": [
+          335.18109886001264,
+          253.52275886328107,
+          144.70143854667654,
+          402.4845951080289,
+          249.54773186264083
+        ],
+        "per_sec": 26.507097383430608,
+        "rapid_rate": 3.6543367346938775,
+        "rms": 1.0060734239777227,
+        "jerk": 988.9455522036625
+      }
+    },
+    {
+      "issued": {
+        "ticks": 3136,
+        "turns": [
+          27,
+          9,
+          10,
+          19,
+          9
+        ],
+        "rapid": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "variation": [
+          28.442904133828645,
+          13.667529596880968,
+          12.234577846969803,
+          23.584852168054073,
+          11.353617449580778
+        ],
+        "per_sec": 1.7082298698083085,
+        "rapid_rate": 0.0,
+        "rms": 0.2025603341818572,
+        "jerk": 223.34405980133297
+      },
+      "measured": {
+        "ticks": 3136,
+        "turns": [
+          89,
+          56,
+          60,
+          53,
+          33
+        ],
+        "rapid": [
+          30,
+          19,
+          24,
+          16,
+          7
+        ],
+        "variation": [
+          352.9392332943143,
+          218.30331016950626,
+          184.36227500885906,
+          271.4816424594254,
+          186.6345244183645
+        ],
+        "per_sec": 23.22170252583807,
+        "rapid_rate": 1.836734693877551,
+        "rms": 1.1037712008460006,
+        "jerk": 811.2127724287742
+      }
+    }
+  ],
+  "error": 2.220446049250313e-16,
+  "clocks": [
+    {
+      "i": 2,
+      "j": 7,
+      "dense": {
+        "base": [
+          0,
+          0
+        ],
+        "front": [
+          21,
+          21
+        ],
+        "grid_base": [
+          0,
+          0
+        ],
+        "grid_front": [
+          21,
+          21
+        ]
+      },
+      "latest": 781,
+      "passes": [
+        750,
+        751,
+        752,
+        753,
+        754,
+        755,
+        756,
+        757,
+        758,
+        759,
+        760,
+        761,
+        762,
+        763,
+        764,
+        765,
+        766,
+        767,
+        768,
+        769,
+        770,
+        771,
+        772,
+        773,
+        774,
+        780,
+        781
+      ],
+      "late_dense": [
+        11,
+        11
+      ],
+      "before": {
+        "credit": 12,
+        "inward": 19,
+        "impact": 15,
+        "cue": 23,
+        "start": -31
+      },
+      "held": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "final_outgoing": [
+        -0.07425221113375714,
+        0.1750032930284678,
+        1.4438616526876797,
+        -0.38149703616175273,
+        2.2598215848873626,
+        -2.7740561581134107
+      ]
+    },
+    {
+      "i": 3,
+      "j": 5,
+      "dense": {
+        "base": [
+          0,
+          0
+        ],
+        "front": [
+          21,
+          9
+        ],
+        "grid_base": [
+          0,
+          0
+        ],
+        "grid_front": [
+          12,
+          0
+        ]
+      }
+    },
+    {
+      "i": 4,
+      "j": 3,
+      "dense": {
+        "base": [
+          0,
+          0
+        ],
+        "front": [
+          21,
+          21
+        ],
+        "grid_base": [
+          0,
+          0
+        ],
+        "grid_front": [
+          19,
+          19
+        ]
+      },
+      "latest": 345,
+      "passes": [
+        322,
+        323,
+        324,
+        325,
+        326,
+        327,
+        328,
+        329,
+        330,
+        331,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338,
+        339,
+        340,
+        341,
+        342,
+        343,
+        344,
+        345
+      ],
+      "late_dense": [
+        21,
+        21
+      ],
+      "before": {
+        "credit": 6,
+        "inward": 17,
+        "impact": 13,
+        "cue": 22,
+        "start": -23
+      },
+      "held": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "final_outgoing": [
+        0.0008580794252831601,
+        0.3255350825773416,
+        1.0542836677487557,
+        0.2810220594986259,
+        2.95010000564031,
+        -2.87057431220704
+      ]
+    },
+    {
+      "i": 8,
+      "j": 3,
+      "dense": {
+        "base": [
+          3,
+          2
+        ],
+        "front": [
+          21,
+          21
+        ],
+        "grid_base": [
+          2,
+          2
+        ],
+        "grid_front": [
+          21,
+          21
+        ]
+      },
+      "latest": 337,
+      "passes": [
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321,
+        322,
+        323,
+        324,
+        325,
+        326,
+        327,
+        328,
+        329,
+        330,
+        331,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337
+      ],
+      "late_dense": [
+        21,
+        21
+      ],
+      "before": {
+        "credit": 8,
+        "inward": 15,
+        "impact": 11,
+        "cue": 23,
+        "start": -31
+      },
+      "held": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "final_outgoing": [
+        0.11837342612018627,
+        0.6566081305413675,
+        1.1888887661773835,
+        -0.17834711297549646,
+        2.7451470505470117,
+        -2.9898182744483686
+      ]
+    }
+  ],
+  "actual": [
+    {
+      "i": 2,
+      "alternate": false,
+      "exact_prefix": true,
+      "mismatch": 782,
+      "equal_events": [
+        true,
+        true,
+        true
+      ],
+      "award": true,
+      "bounce": [
+        0.09781277883503445,
+        -0.49223226287634353,
+        0.7756738219686088
+      ]
+    },
+    {
+      "i": 2,
+      "alternate": true,
+      "exact_prefix": true,
+      "mismatch": 782,
+      "equal_events": [
+        true,
+        false,
+        false
+      ],
+      "award": false,
+      "bounce": [
+        -0.20668933170388418,
+        -0.9873360494427483,
+        0.7728730027434259
+      ]
+    },
+    {
+      "i": 4,
+      "alternate": false,
+      "exact_prefix": true,
+      "mismatch": 346,
+      "equal_events": [
+        true,
+        true,
+        true
+      ],
+      "award": true,
+      "bounce": [
+        0.15537093485136558,
+        -0.47174228405589586,
+        0.7747604649035068
+      ]
+    },
+    {
+      "i": 4,
+      "alternate": true,
+      "exact_prefix": true,
+      "mismatch": 346,
+      "equal_events": [
+        true,
+        false,
+        false
+      ],
+      "award": false,
+      "bounce": [
+        -0.12645449778619766,
+        -0.6826144523538564,
+        0.775239476773259
+      ]
+    },
+    {
+      "i": 8,
+      "alternate": false,
+      "exact_prefix": true,
+      "mismatch": 338,
+      "equal_events": [
+        true,
+        true,
+        true
+      ],
+      "award": true,
+      "bounce": [
+        -0.09279154346819163,
+        -0.6730736568602668,
+        0.7752917946893041
+      ]
+    },
+    {
+      "i": 8,
+      "alternate": true,
+      "exact_prefix": true,
+      "mismatch": 338,
+      "equal_events": [
+        true,
+        false,
+        false
+      ],
+      "award": false,
+      "bounce": [
+        0.11595949408432851,
+        -0.3983324689810254,
+        0.7749681783439402
+      ]
+    }
+  ],
+  "cpu": [
+    75.790928366,
+    59.707360613,
+    73.406001912
+  ],
+  "pins": {
+    "scripts/continual/interior_contact_score.py": "ea4f944a06b7d762f2da23fd557401290b13cd2e1a8adfccd383a719c7d86e81",
+    "artifacts/cl1905_interior_contact/clock.json.gz": "ea23ea726f9cf1e957a357248216f856d7081265faf01c4e2ced378d626a4020",
+    "artifacts/cl1905_interior_contact/exchange.json.gz": "e810a68ec89235b5ed54559d3673e875eafb170885e13cf492f0fdac276c2cc1",
+    "artifacts/cl1905_interior_contact/trials.json.gz": "c1e094502cd580dab49194e45d07bbba76eb35efc8d90da110e38f89c113b9ca",
+    "scripts/continual/rally_reuse_score.py": "310b044ee1ccea91664b9ca99b27667b822033b76805b71abff48b8ef046ffc4"
+  },
+  "scoring": 0.806451046
+}

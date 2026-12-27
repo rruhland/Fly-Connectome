@@ -1,0 +1,3 @@
+# Pre-score check of timing utility
+
+Supplement while new histories are rendering. In addition to the locked first-rise test, issue a second-contact forecast at the first public optical revision with a valid original flight horizon. Use the existing camera horizon from CL1761, adjusted for the inferred side age relative to the player's 40 ms assumption. Estimate lag only through that decision, with the same carried state as the recoil check. No fitting on contact labels. Compare timing error at the subsequent second physical contact only for forecasts available before it. Report missing and overdue forecasts and lead time. Compare against unadjusted and fixed 55 ms. Correcting image age can move a biased flight forecast in the wrong direction.

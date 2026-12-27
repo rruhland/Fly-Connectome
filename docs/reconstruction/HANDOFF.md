@@ -1,6 +1,18 @@
 # M1B research handoff
 
-## Current checkpoint · December 27 · CL1903
+## Current checkpoint · December 27 · CL1908
+
+**Active on table-tennis.** [Short objective](PLUG_AND_PLAY.md) and [decisions](continual-decisions.csv). 113 regression tests passed, including 34 new. No hardware, settings, safety, permission, standard player, live launcher or sealed changes. Prior bounce practice remains necessary. No table-only transfer, real play or retained skill claim. [CL1790](../../artifacts/cl1790_fresh_effort/README.md) median five remains the latest complete fresh native table panel.
+
+**Learning a different movement worked on some familiar setups.** [CL1907](../../artifacts/cl1907_phase_motor/README.md) trained smooth time-dependent pitch rates from the first optical forecast, ongoing encoder learning and tracking error. After 32 paired practice releases, 13 pairs on 16 later releases vs four originally and four from zero initialization. Frozen observer got 12 pairs. Rapid turns 14 → 5 but jerk per speed increased. Lost six openings on varied historical setups. [CL1908](../../artifacts/cl1908_motor_rehearsal/README.md) continued with movement costs and earlier weak drops. Later pairs 12 vs nine frozen, rapid measured turns 14 → 3, mean complete tail .24 → .05°, jerk per speed 463 → 431 at 7.9% higher speed. Varied 13 originally, six recent-only, 11 with rehearsal. Fixed optics throughout. Across 48 paired drops with strict motion and 26 timing checks, 60 → 63 by hindsight choosing a common rule and 69 with separate choices. Gains on three setups. No triples. Need new responsive tests including the weak ball.
+
+- [CL1905](../../artifacts/cl1905_interior_contact/README.md) [decision times](../../artifacts/cl1905_interior_contact/timing.svg). A teacher starting forward during recovery made 2/7, 4/3 and 8/3 interior returns across 21 heights with rounding. Needed the choice 250–367 ms before opposite physical replies became distinguishable. Alternative lost all three, forward always lost 16 of 22 previous wins. Test a shared preparation that can still move either way.
+- [CL1904](../../artifacts/cl1904_shaft_clock/README.md) [camera clock](../../artifacts/cl1904_shaft_clock/errors.png). Horizontal blade motion cut camera age error from 16.23 to 6.56 ms on 38 new readable streams. Carried 7.07. Age correction alone worsened contact forecasts. Post hoc past camera lows 19.48 → 10.74 ms on later streams vs 12.48 frozen. First use worse. Test preserving the opening until a lesson exists and whether earlier timing can change actual outcomes.
+- [CL1906](../../artifacts/cl1906_travel_share/README.md) [motion](../../artifacts/cl1906_travel_share/rises.png). Reserve travel on two joints. Three extra pairs with one lost opening. Selected responsive retest reproduced all 260 timing grades. No gain passed every movement and tail check.
+
+**Next.** CL1909 evaluates earlier and rehearsed movement in separate responsive camera histories under unannounced changes. Test actual learning before fitting additional context selection. Seek movements with a third lift and investigate why one material can sustain them. Keep the same movement and first-use checks. Retest earlier skills after each change.
+
+## Earlier checkpoint · December 27 · CL1903
 
 **Active on table-tennis, extra research mode.** [Short objective](PLUG_AND_PLAY.md) and [decision record](continual-decisions.csv). 738 distinct tests passed in this pass. No physical operation, settings, safety, permissions, standard players, live launcher or sealed changes. Prior bounce practice throughout. No real-play, table-only acquisition or retention claim. Latest complete fresh native table panel [CL1790](../../artifacts/cl1790_fresh_effort/README.md) median five. For an offline review of a saved side-camera view see [CL1898](../../artifacts/cl1898_aim_margin/README.md).
 

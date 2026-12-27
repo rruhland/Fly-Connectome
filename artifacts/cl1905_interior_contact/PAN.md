@@ -1,0 +1,3 @@
+# Resolve the last robust read
+
+The three-height screen admitted two isolated late selections for 2/7. Its last one passed 11 of 21 heights. Check earlier passes in descending order for all three saves until finding a full 21 of 21 continuous movement, then check that movement after rounding. The existing three-height screen is necessary to pass all 21. For the same saved solutions, delay pan only from the beginning to every read up to the first inward estimate. Keep all other axes informed. Record the latest three-height interior decision and compare it to the public observation difference under the opposite request. This is diagnostic only. Stop before 72 additional process seconds and report coverage.

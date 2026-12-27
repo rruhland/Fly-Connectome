@@ -1,0 +1,5 @@
+# CL1906 · Selected responsive retest
+
+Follow-up after mechanical scoring and before generating new images. Applying the complete elbow + wrist rule changed four nominal counts with the original observer. Re-render these four on **both** laws, including the opening loss. Add the first matched pair on the one setup without a change. Include a held control on both laws. Indices 4, 6, 14, 17, 18 and 24. This is a selected sensitivity check, not independent replication. All use the same elbow and wrist rule and normal within-drop arm updates. No setup cues, seeds, or impact-law identifiers go to the controller.
+
+Compare against CL1902 on the same arrivals. Verify the common prefix up to the first changed command, and reconstruct issued pitch, measured response and collision fields on each new optical history. Compare powered runs and all 26 timing and height grades with the fixed-camera reissue and original. Score motion over a matched interval up to the earlier cut and tail travel over 500 ms after each actual stop. Treat a lost gain or extra motion as evidence against advancing this intervention. Keep all previous evidence.

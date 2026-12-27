@@ -1,0 +1,3 @@
+# Optional offline Ready v3 reconstruction
+
+After observing CL1901 and before scoring fresh histories, convert current-only timing to the public numeric v3 format. Use one attempt with frames in the existing CL1747 reader's window and a constant survey radius from the first five visible disk radii. Show dependence on whether the side view faces the expected direction and whether estimated image age alone changes interpretation of the displacement. Never use simulated offsets or contact times for inference. Compare age and flags off the v3 subset with the full current-only estimator. This is a measurement audit. Do not use the age, inferred motion or any flag to establish contact or control motion.

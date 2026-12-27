@@ -1,0 +1,5 @@
+# CL1908 · Practice with retention and paired motion costs
+
+CL1907 increased successful pairs but sacrificed opening powers on weaker rebounds and never met the strict per-offer motion test in its source setups. Retrain its single public readout by carrying forward learned parameters and interleaving CL1884's 24 weaker offers (22 active) with the earlier practice. Charge for individual missed openings, jerk and speed regressions on matched releases and motion after expiry. Compare interleaving against tuning on the newer skill only. Use the same public cues and actuator limits.
+
+Select by training score only. Score on CL1907 later offers and CL1889 varied setups first. CL1889 has already been used for diagnostic comparisons. Include timing checks, changed openers, all five joints, observer frozen and previous policy. Use strict CL1903 dominance to check for enough useful actions among practice examples even with perfect selection. Do not credit real transfer, responsive vision or skill retention from these reissues. No hardware, safety, permission or sealed changes.
