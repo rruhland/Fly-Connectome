@@ -1,0 +1,153 @@
+{
+  "rows": [
+    {
+      "i": 2,
+      "j": 7,
+      "touch": false,
+      "synchronous": 0,
+      "hit": 0,
+      "legal": 0,
+      "robust": 0,
+      "teacher": {
+        "hit": 305,
+        "legal": 0,
+        "all_six": 0,
+        "strict": false
+      }
+    },
+    {
+      "i": 3,
+      "j": 5,
+      "touch": false,
+      "synchronous": 0,
+      "hit": 0,
+      "legal": 0,
+      "robust": 0,
+      "teacher": {
+        "hit": 0,
+        "legal": 0,
+        "all_six": 0,
+        "strict": false
+      }
+    },
+    {
+      "i": 4,
+      "j": 3,
+      "touch": false,
+      "synchronous": 0,
+      "hit": 21,
+      "legal": 0,
+      "robust": 0,
+      "teacher": {
+        "hit": 323,
+        "legal": 0,
+        "all_six": 0,
+        "strict": false
+      }
+    },
+    {
+      "i": 8,
+      "j": 3,
+      "touch": true,
+      "synchronous": 1,
+      "hit": 83,
+      "legal": 3,
+      "robust": 0,
+      "teacher": {
+        "hit": 396,
+        "legal": 72,
+        "all_six": 0,
+        "strict": false
+      }
+    },
+    {
+      "i": 10,
+      "j": 7,
+      "touch": false,
+      "synchronous": 0,
+      "hit": 0,
+      "legal": 0,
+      "robust": 0,
+      "teacher": {
+        "hit": 0,
+        "legal": 0,
+        "all_six": 0,
+        "strict": false
+      }
+    },
+    {
+      "i": 12,
+      "j": 1,
+      "touch": true,
+      "synchronous": 0,
+      "hit": 121,
+      "legal": 0,
+      "robust": 0,
+      "teacher": {
+        "hit": 405,
+        "legal": 285,
+        "all_six": 0,
+        "strict": false
+      }
+    },
+    {
+      "i": 14,
+      "j": 2,
+      "touch": false,
+      "synchronous": 0,
+      "hit": 0,
+      "legal": 0,
+      "robust": 0,
+      "teacher": {
+        "hit": 4,
+        "legal": 0,
+        "all_six": 0,
+        "strict": false
+      }
+    },
+    {
+      "i": 20,
+      "j": 2,
+      "touch": false,
+      "synchronous": 0,
+      "hit": 16,
+      "legal": 0,
+      "robust": 0,
+      "teacher": {
+        "hit": 323,
+        "legal": 2,
+        "all_six": 0,
+        "strict": false
+      }
+    },
+    {
+      "i": 22,
+      "j": 1,
+      "touch": true,
+      "synchronous": 0,
+      "hit": 121,
+      "legal": 0,
+      "robust": 0,
+      "teacher": {
+        "hit": 439,
+        "legal": 120,
+        "all_six": 0,
+        "strict": false
+      }
+    }
+  ],
+  "checks": [
+    1149,
+    4242
+  ],
+  "cpu": [
+    44.784741537,
+    117.631131415
+  ],
+  "pins": {
+    "scripts/continual/drive_stagger_score.py": "b1221761b221ef32b8a8e14c2b149b80b9d64094bd0a5e2964dc5895ba4508ec",
+    "artifacts/cl1900_drive_stagger/grid.json.gz": "027aed010e93a2f4bea12d0f5f8e2beeab7c98cf7072dccf6f7780bdf3e30a41",
+    "artifacts/cl1900_drive_stagger/teacher.json.gz": "6baf71afb9895a398ba54a77c5869758dd6b0e8a119f11e2ae628e805f948e70"
+  },
+  "scoring_cpu": 0.305771951
+}
