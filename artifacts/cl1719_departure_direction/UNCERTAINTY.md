@@ -1,0 +1,3 @@
+## Exploratory after seeing the poor coverage
+
+At the exact raw two-mark timing on CL1714, how much sign coverage is lost to each of shear and centroid error? Separate shear stress alone, 2 mm point uncertainty alone, both, and neither. Keep both clock models, timing tolerance and scale uncertainty in each. Inspect the largest symmetric shear angle that preserves sign with perfect centroids, and the largest per-centroid error that preserves sign at 8° shear. Use the identical 19 pair gains rather than a new selection. Report 100 ms and 67 ms thresholds for the original stable rule. Do not change a parameter.

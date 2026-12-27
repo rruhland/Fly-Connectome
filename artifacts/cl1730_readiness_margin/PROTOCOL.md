@@ -1,0 +1,5 @@
+# CL1730 · Margin of the calibration gains
+
+CL1726 gave a higher median with no net gain and CL1728 uses the same launches. Check robustness of individual movements, in particular whether the extra paired returns survive 50 mm and timing. Use all five actors on all 24 drops, measuring timing minima by advancing the ball on the same joint commands at 600 Hz from −10 through +10 ms, inclusive of every intermediate tick. Keep the camera trajectory frozen for these additional grades. No grading after permission expires.
+
+Verify commands, measured motion and all nominal contacts against regenerated trajectories. For the first power lost in each comparison, check radius and vertical speed using a diagnostic continuation of the plane at the first missing contact. Distinguish geometrical misses from weak lift at the crossing and simultaneous causes. Assess movement across all five axes using common intervals, in addition to the already recorded active turns, and report the largest measured travel after expiry. Check unchanged openings and report individual losses. These are exploratory interventions on repeated commands, no hardware or deployment.
