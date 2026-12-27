@@ -1,0 +1,69 @@
+{
+  "pins": {
+    "artifacts/cl1751_track_age/games.json.gz": "bf2b22495cb6c8bdf668e1860583307634b7061f78da4e533fe90e52faf7b2a6",
+    "artifacts/cl1751_track_age/results.json": "26866e702e4e9d043191313eae191270d13e44c195b3e57ffbb2d9238ba3b434",
+    "scripts/continual/track_age_replay.py": "09761427effbc920534a81111c602433b32ac8ba5a5bd9a434ec39265d25b247",
+    "scripts/experimental/tt1188_switch_witness.py": "8917aeecadcaa9bbf57b2433c0669f5827025eaceb424e7bc0e0f0d1a78453cf",
+    "scripts/continual/grip_play_replay.py": "3dcce8a10ba01db0cbcd4368982929dd6e963bae6a1551a7a9612b9ee5c2855b",
+    "scripts/experimental/tt2260_low_after_high.py": "f1d5a565650ecf9ac4b7e3a222695c3f0c1275683fed4bd659d47b397762b9fd"
+  },
+  "proofs": {
+    "15-early": [
+      {
+        "steps": 732,
+        "contacts": 13,
+        "count": {
+          "opening": 0,
+          "peak": 6,
+          "closing": 6,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "86c10d77ebbe88f605eae510e6daee117bed1beb4bc13bddb9cd74b8812d7ac8",
+        "events": "28d127b347590dfcf974e92d4c05a50282d162d93d9b8758a6bde6a654997798"
+      }
+    ],
+    "6-early": [
+      {
+        "steps": 1805,
+        "contacts": 33,
+        "count": {
+          "opening": 0,
+          "peak": 16,
+          "closing": 16,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "8af32508bae5d93fa89030cfb85ea1da9ff8c10ed583c9bfb19b8962df74eef9",
+        "events": "168ebfbb8ebb2f92b9953d9c11bf0bcc825ecb851281b3d4a68257c2ec41e44a"
+      }
+    ],
+    "9-early": [
+      {
+        "steps": 590,
+        "contacts": 11,
+        "count": {
+          "opening": 0,
+          "peak": 5,
+          "closing": 5,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "d36b0ce53751d86376d013bfcb3e46228c14ec5488563de4d06934fb68cbddd4",
+        "events": "3178f3ac8bcd9d9b8530541c463affa4b82f993fac19646861095bb34474b290"
+      }
+    ]
+  }
+}

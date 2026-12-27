@@ -1,0 +1,50 @@
+{
+  "pins": {
+    "artifacts/cl1744_forecast_competition/branches.json.gz": "881078f3170126d8aa7722ec94f8c2996bd431f4bf1897169bb68e0f0ba34a2b",
+    "artifacts/cl1744_forecast_competition/AUDIT.md": "e8f6dd9d67f5602d833a309539e22911b0bb4fdb2493f84b59867284d77002a9",
+    "scripts/continual/forecast_competition_replay.py": "cc8e46dc1b8be8d936413719d955eafbabe1d41eb952f1660e6fb7a00a50d743",
+    "scripts/experimental/tt1188_switch_witness.py": "8917aeecadcaa9bbf57b2433c0669f5827025eaceb424e7bc0e0f0d1a78453cf",
+    "scripts/continual/grip_play_replay.py": "3dcce8a10ba01db0cbcd4368982929dd6e963bae6a1551a7a9612b9ee5c2855b",
+    "scripts/experimental/tt2260_low_after_high.py": "f1d5a565650ecf9ac4b7e3a222695c3f0c1275683fed4bd659d47b397762b9fd"
+  },
+  "proofs": {
+    "1102-13-carry": [
+      {
+        "steps": 343,
+        "contacts": 6,
+        "count": {
+          "opening": 0,
+          "peak": 2,
+          "closing": 2,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "67e70d8aa00a02e85b807b221bac3f27b0f83197c1c1626ff95a467331177ca2",
+        "events": "452d88b82637b296127596227d9e203eae7e4a3ac0ac564d067608639cef722b"
+      }
+    ],
+    "1102-13-reset": [
+      {
+        "steps": 1193,
+        "contacts": 22,
+        "count": {
+          "opening": 0,
+          "peak": 10,
+          "closing": 10,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "119728e71a70aedcbbe807f23390113eb08be43297271cf74162377d286a8053",
+        "events": "137bde6067d9518052bcfde99a903e5a1115892a21c2cb1bdad542c61aeed625"
+      }
+    ]
+  }
+}

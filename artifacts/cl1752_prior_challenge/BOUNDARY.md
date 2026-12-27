@@ -1,0 +1,5 @@
+# CL1752 · Test a one-read delay assumption after the primary result
+
+The generic model with no preparation had zero first-interval error on the CL1750 films while the symmetric delay prior gave .740 counts. A one-read minimum lag might account for the value attributed to learned covariance. This is an exploratory falsification attempt selected with knowledge of the primary results.
+
+Use the cold prior and the cold conditioning procedure with the sole change that position observations in Ready cannot move the first impulse coefficient away from zero. Distribute the original trace equally across the other seven coefficients. Restore the ordinary cold covariance during active motion. No table training in the observer. Apply the same displacement windows, means, films, changes in timing, outcomes and eligibility checks as the primary protocol. Report the first interval, first five, gains and losses, and turns against cold and learned shape, inspecting 175109 explicitly. Require improvement by 10% over cold, early error within 5% of shape or better and preserving all shape powers on both new film sets to consider this a sufficient explanation. No new camera claim.

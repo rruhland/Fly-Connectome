@@ -1,0 +1,5 @@
+# CL1754 · Is an improvement likely to survive timing error?
+
+Use the complete issued motion from CL1750 and CL1749. Inspection of provisional CL1750 outcomes on the first 12 starts showed one opening gain of table conditioning over the generic prior and two repeat losses vs ordinary play. Treat these panels as development. Reconstruct all actuator positions and contact fields before varying the flight clock through 13 offsets within ±10 ms of arrival. No changes to permissions, action selection or anything on the physical arm.
+
+Score both the nominal and the minimum consecutive powered lifts on each offer at 45 and 50 mm. Report first failure causes using an extended plane only to diagnose the first missed landing. Separate camera expiry, surface speed, height and edge losses. Demand more minimum lifts on both thresholds and retained openings over the original to call a change promising for timing robustness. Identify what practical failure mode dominates on the new first attempts and after grip changes. Held commands isolate the mechanical consequences, with no alternative feedback or new independent trials.

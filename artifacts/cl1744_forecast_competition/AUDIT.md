@@ -1,0 +1,5 @@
+# Follow-up after complete scores
+
+The carried learner lost two games relative to both matched controls in CL1102. Independently replay only the two newly generated trajectories at index 13 where the immediate outcome changed, then the new trajectory at index 12 where both immediate awards survived. The alternate at index 12 has an existing CL1574 witness. Use the same court, active TT2260 opponent and recorded commands. Recheck every public joint sample, official counts, placements and event digests. Limit to 48 CPU seconds and keep complete witnesses.
+
+Explain the two decisions by deleting groups of previous second-moment updates at their actual decision prefixes. Use opportunities for action vs the remaining observations, openings vs follow-ups, individual prior games, and prior legal shots vs failures. Also rotate the joint error coordinates two places. Report movement errors relative to the later camera lesson and what each matched movement did in play. These deletions keep the observed histories fixed. No new controller trial or threshold adjustment.
