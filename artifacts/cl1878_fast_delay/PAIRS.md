@@ -1,0 +1,7 @@
+# After the movement screen
+
+The first report already showed a gain at physical contact two and a loss at contact three in the mean, despite unchanged power on the delay challenge. Their populations differed. Use the saved [screen](results.json.gz) only. No new moves or tuning.
+
+1. Among offerings with both second and third contacts before both inherited deadlines, compare speed at both contacts on exactly the same active offers. Tabulate gains, losses and discordance of speed changes, and differences in timing minima, keeping short and missing histories visible. Check when the two gains from dropping the residual input occurred and whether they were speed or height limited.
+2. On fixed landing commands, check how early the signed lag estimate separates otherwise matched ordinary and delayed arms. Compare within each pair and rank the delayed examples against all ordinary examples by average over the three pitch estimates. Report reads one through five, including the time relative to each second contact. These are descriptive comparisons with known labels. No sorting or ground truth goes to the learner. Include shoulder-only challenge means separately. No proof of separation outside the simulator.
+3. Plot the timing evidence and speed changes for the delayed challenge, with the two contact windows and the third-contact losses explicit. Keep forecast accuracy and motor effects separate.
