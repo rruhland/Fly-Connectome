@@ -1,0 +1,7 @@
+# CL1808 follow-up · Larger gripper turns
+
+Locked after the main comparison, before the supplemental render. At the six first rescue exposures the wrist eye center moved at most 1.224 mm and rotated at most .168° from the initial view. Small displacement may explain why the transverse line survives active movement. Test an independent optical perturbation with all six of those drops. Retain the original conclusions on holds.
+
+Rerender with a rigid additional gripper rotation in the horizontal plane, about a point .30 m behind the blade origin along negative world Y. This moves both eye and blade. Use a half cosine from zero at 150 ms to either sign of 3° or 6° at 220 ms, holding thereafter. Apply to each sampled instant separately. Use a fixed world pivot at the instant of onset and preserve the original world ball, illumination, camera parameters, noise and timestamps. No change to the original player or its side images. This deliberately inconsistent counterfactual isolates changes in wrist perspective. No assumption of mechanical realizability, co-motion of the simulator contacts, real mounting changes or calibration.
+
+Use the same full wrist histories at both ages, frozen local line and ±40 mm X substitutes. Include any interposed images before each event. Repeat the first six and all eight original blank grades on pre-area side proposals. Require the same genuine counts and zero coherent matches as the unperturbed result in every condition for robustness. No retuning or selection.

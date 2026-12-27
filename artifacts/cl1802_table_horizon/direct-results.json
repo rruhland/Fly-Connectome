@@ -1,0 +1,2933 @@
+{
+  "panels": {
+    "all": {
+      "wait": {
+        "n": 228,
+        "legal": [
+          180,
+          189,
+          185
+        ],
+        "stable": 166,
+        "contacts": 200,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              29,
+              31,
+              35
+            ]
+          },
+          "stable": {
+            "gained": [
+              46
+            ],
+            "lost": [
+              29,
+              31,
+              211
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [
+              7,
+              19,
+              149,
+              221
+            ],
+            "lost": [
+              29,
+              31
+            ]
+          },
+          "stable": {
+            "gained": [
+              7,
+              46,
+              76,
+              149,
+              221
+            ],
+            "lost": [
+              29,
+              31,
+              139,
+              211
+            ]
+          }
+        },
+        "missed": []
+      },
+      "early": {
+        "n": 228,
+        "legal": [
+          183,
+          191,
+          190
+        ],
+        "stable": 168,
+        "contacts": 200,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [
+              29,
+              31,
+              35
+            ],
+            "lost": []
+          },
+          "stable": {
+            "gained": [
+              29,
+              31,
+              211
+            ],
+            "lost": [
+              46
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [
+              7,
+              19,
+              35,
+              149,
+              221
+            ],
+            "lost": []
+          },
+          "stable": {
+            "gained": [
+              7,
+              76,
+              149,
+              221
+            ],
+            "lost": [
+              139
+            ]
+          }
+        },
+        "missed": []
+      },
+      "carry": {
+        "n": 228,
+        "legal": [
+          178,
+          186,
+          183
+        ],
+        "stable": 165,
+        "contacts": 202,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              7,
+              19,
+              35,
+              149,
+              221
+            ]
+          },
+          "stable": {
+            "gained": [
+              139
+            ],
+            "lost": [
+              7,
+              76,
+              149,
+              221
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [
+              29,
+              31
+            ],
+            "lost": [
+              7,
+              19,
+              149,
+              221
+            ]
+          },
+          "stable": {
+            "gained": [
+              29,
+              31,
+              139,
+              211
+            ],
+            "lost": [
+              7,
+              46,
+              76,
+              149,
+              221
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "clip": {
+        "n": 228,
+        "legal": [
+          177,
+          184,
+          183
+        ],
+        "stable": 166,
+        "contacts": 202,
+        "vs_early": {
+          "nominal": {
+            "gained": [
+              135
+            ],
+            "lost": [
+              7,
+              19,
+              35,
+              149,
+              175,
+              180,
+              221
+            ]
+          },
+          "stable": {
+            "gained": [
+              139,
+              182
+            ],
+            "lost": [
+              7,
+              76,
+              149,
+              221
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [
+              29,
+              31,
+              135
+            ],
+            "lost": [
+              7,
+              19,
+              149,
+              175,
+              180,
+              221
+            ]
+          },
+          "stable": {
+            "gained": [
+              29,
+              31,
+              139,
+              182,
+              211
+            ],
+            "lost": [
+              7,
+              46,
+              76,
+              149,
+              221
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [
+              135
+            ],
+            "lost": [
+              175,
+              180
+            ]
+          },
+          "stable": {
+            "gained": [
+              182
+            ],
+            "lost": []
+          }
+        },
+        "missed": [
+          135
+        ]
+      },
+      "freeze": {
+        "n": 228,
+        "legal": [
+          179,
+          186,
+          183
+        ],
+        "stable": 166,
+        "contacts": 202,
+        "vs_early": {
+          "nominal": {
+            "gained": [
+              159
+            ],
+            "lost": [
+              7,
+              19,
+              35,
+              149,
+              221
+            ]
+          },
+          "stable": {
+            "gained": [
+              139,
+              159
+            ],
+            "lost": [
+              7,
+              76,
+              149,
+              221
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [
+              29,
+              31,
+              159
+            ],
+            "lost": [
+              7,
+              19,
+              149,
+              221
+            ]
+          },
+          "stable": {
+            "gained": [
+              29,
+              31,
+              139,
+              159,
+              211
+            ],
+            "lost": [
+              7,
+              46,
+              76,
+              149,
+              221
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [
+              159
+            ],
+            "lost": []
+          },
+          "stable": {
+            "gained": [
+              159
+            ],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "reset": {
+        "n": 228,
+        "legal": [
+          179,
+          186,
+          183
+        ],
+        "stable": 166,
+        "contacts": 202,
+        "vs_early": {
+          "nominal": {
+            "gained": [
+              159
+            ],
+            "lost": [
+              7,
+              19,
+              35,
+              149,
+              221
+            ]
+          },
+          "stable": {
+            "gained": [
+              139,
+              159
+            ],
+            "lost": [
+              7,
+              76,
+              149,
+              221
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [
+              29,
+              31,
+              159
+            ],
+            "lost": [
+              7,
+              19,
+              149,
+              221
+            ]
+          },
+          "stable": {
+            "gained": [
+              29,
+              31,
+              139,
+              159,
+              211
+            ],
+            "lost": [
+              7,
+              46,
+              76,
+              149,
+              221
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [
+              159
+            ],
+            "lost": []
+          },
+          "stable": {
+            "gained": [
+              159
+            ],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "blind": {
+        "n": 228,
+        "legal": [
+          178,
+          187,
+          186
+        ],
+        "stable": 165,
+        "contacts": 200,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              7,
+              19,
+              35,
+              149,
+              221
+            ]
+          },
+          "stable": {
+            "gained": [
+              139
+            ],
+            "lost": [
+              7,
+              76,
+              149,
+              221
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [
+              29,
+              31
+            ],
+            "lost": [
+              7,
+              19,
+              149,
+              221
+            ]
+          },
+          "stable": {
+            "gained": [
+              29,
+              31,
+              139,
+              211
+            ],
+            "lost": [
+              7,
+              46,
+              76,
+              149,
+              221
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "legacy": {
+        "n": 228,
+        "legal": [
+          174,
+          169,
+          174
+        ],
+        "stable": 159,
+        "contacts": 190,
+        "vs_early": {
+          "nominal": {
+            "gained": [
+              127,
+              135,
+              159,
+              192
+            ],
+            "lost": [
+              1,
+              7,
+              19,
+              35,
+              87,
+              89,
+              95,
+              149,
+              167,
+              180,
+              182,
+              201,
+              206
+            ]
+          },
+          "stable": {
+            "gained": [
+              135,
+              139,
+              192
+            ],
+            "lost": [
+              1,
+              7,
+              71,
+              76,
+              87,
+              89,
+              90,
+              95,
+              142,
+              149,
+              167,
+              201
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [
+              29,
+              31,
+              127,
+              135,
+              159,
+              192
+            ],
+            "lost": [
+              1,
+              7,
+              19,
+              87,
+              89,
+              95,
+              149,
+              167,
+              180,
+              182,
+              201,
+              206
+            ]
+          },
+          "stable": {
+            "gained": [
+              29,
+              31,
+              135,
+              139,
+              192,
+              211
+            ],
+            "lost": [
+              1,
+              7,
+              46,
+              71,
+              76,
+              87,
+              89,
+              90,
+              95,
+              142,
+              149,
+              167,
+              201
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [
+              127,
+              135,
+              159,
+              192,
+              221
+            ],
+            "lost": [
+              1,
+              87,
+              89,
+              95,
+              167,
+              180,
+              182,
+              201,
+              206
+            ]
+          },
+          "stable": {
+            "gained": [
+              135,
+              192,
+              221
+            ],
+            "lost": [
+              1,
+              71,
+              87,
+              89,
+              90,
+              95,
+              142,
+              167,
+              201
+            ]
+          }
+        },
+        "missed": [
+          127,
+          135,
+          192
+        ]
+      }
+    },
+    "914": {
+      "wait": {
+        "n": 113,
+        "legal": [
+          89,
+          94,
+          92
+        ],
+        "stable": 84,
+        "contacts": 100,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              29,
+              31,
+              35
+            ]
+          },
+          "stable": {
+            "gained": [
+              46
+            ],
+            "lost": [
+              29,
+              31
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [
+              7,
+              19
+            ],
+            "lost": [
+              29,
+              31
+            ]
+          },
+          "stable": {
+            "gained": [
+              7,
+              46,
+              76
+            ],
+            "lost": [
+              29,
+              31
+            ]
+          }
+        },
+        "missed": []
+      },
+      "early": {
+        "n": 113,
+        "legal": [
+          92,
+          95,
+          95
+        ],
+        "stable": 85,
+        "contacts": 100,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [
+              29,
+              31,
+              35
+            ],
+            "lost": []
+          },
+          "stable": {
+            "gained": [
+              29,
+              31
+            ],
+            "lost": [
+              46
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [
+              7,
+              19,
+              35
+            ],
+            "lost": []
+          },
+          "stable": {
+            "gained": [
+              7,
+              76
+            ],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "carry": {
+        "n": 113,
+        "legal": [
+          89,
+          94,
+          91
+        ],
+        "stable": 83,
+        "contacts": 101,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              7,
+              19,
+              35
+            ]
+          },
+          "stable": {
+            "gained": [],
+            "lost": [
+              7,
+              76
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [
+              29,
+              31
+            ],
+            "lost": [
+              7,
+              19
+            ]
+          },
+          "stable": {
+            "gained": [
+              29,
+              31
+            ],
+            "lost": [
+              7,
+              46,
+              76
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "clip": {
+        "n": 113,
+        "legal": [
+          89,
+          93,
+          91
+        ],
+        "stable": 83,
+        "contacts": 100,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              7,
+              19,
+              35
+            ]
+          },
+          "stable": {
+            "gained": [],
+            "lost": [
+              7,
+              76
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [
+              29,
+              31
+            ],
+            "lost": [
+              7,
+              19
+            ]
+          },
+          "stable": {
+            "gained": [
+              29,
+              31
+            ],
+            "lost": [
+              7,
+              46,
+              76
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "freeze": {
+        "n": 113,
+        "legal": [
+          89,
+          94,
+          91
+        ],
+        "stable": 83,
+        "contacts": 101,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              7,
+              19,
+              35
+            ]
+          },
+          "stable": {
+            "gained": [],
+            "lost": [
+              7,
+              76
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [
+              29,
+              31
+            ],
+            "lost": [
+              7,
+              19
+            ]
+          },
+          "stable": {
+            "gained": [
+              29,
+              31
+            ],
+            "lost": [
+              7,
+              46,
+              76
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "reset": {
+        "n": 113,
+        "legal": [
+          89,
+          94,
+          91
+        ],
+        "stable": 83,
+        "contacts": 101,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              7,
+              19,
+              35
+            ]
+          },
+          "stable": {
+            "gained": [],
+            "lost": [
+              7,
+              76
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [
+              29,
+              31
+            ],
+            "lost": [
+              7,
+              19
+            ]
+          },
+          "stable": {
+            "gained": [
+              29,
+              31
+            ],
+            "lost": [
+              7,
+              46,
+              76
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "blind": {
+        "n": 113,
+        "legal": [
+          89,
+          93,
+          94
+        ],
+        "stable": 83,
+        "contacts": 99,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              7,
+              19,
+              35
+            ]
+          },
+          "stable": {
+            "gained": [],
+            "lost": [
+              7,
+              76
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [
+              29,
+              31
+            ],
+            "lost": [
+              7,
+              19
+            ]
+          },
+          "stable": {
+            "gained": [
+              29,
+              31
+            ],
+            "lost": [
+              7,
+              46,
+              76
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "legacy": {
+        "n": 113,
+        "legal": [
+          85,
+          83,
+          86
+        ],
+        "stable": 77,
+        "contacts": 92,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              1,
+              7,
+              19,
+              35,
+              87,
+              89,
+              95
+            ]
+          },
+          "stable": {
+            "gained": [],
+            "lost": [
+              1,
+              7,
+              71,
+              76,
+              87,
+              89,
+              90,
+              95
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [
+              29,
+              31
+            ],
+            "lost": [
+              1,
+              7,
+              19,
+              87,
+              89,
+              95
+            ]
+          },
+          "stable": {
+            "gained": [
+              29,
+              31
+            ],
+            "lost": [
+              1,
+              7,
+              46,
+              71,
+              76,
+              87,
+              89,
+              90,
+              95
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              1,
+              87,
+              89,
+              95
+            ]
+          },
+          "stable": {
+            "gained": [],
+            "lost": [
+              1,
+              71,
+              87,
+              89,
+              90,
+              95
+            ]
+          }
+        },
+        "missed": []
+      }
+    },
+    "first6_914": {
+      "wait": {
+        "n": 15,
+        "legal": [
+          9,
+          11,
+          12
+        ],
+        "stable": 9,
+        "contacts": 10,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [
+              7
+            ],
+            "lost": []
+          },
+          "stable": {
+            "gained": [
+              7
+            ],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "early": {
+        "n": 15,
+        "legal": [
+          9,
+          11,
+          12
+        ],
+        "stable": 9,
+        "contacts": 10,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [
+              7
+            ],
+            "lost": []
+          },
+          "stable": {
+            "gained": [
+              7
+            ],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "carry": {
+        "n": 15,
+        "legal": [
+          8,
+          11,
+          10
+        ],
+        "stable": 8,
+        "contacts": 11,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              7
+            ]
+          },
+          "stable": {
+            "gained": [],
+            "lost": [
+              7
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              7
+            ]
+          },
+          "stable": {
+            "gained": [],
+            "lost": [
+              7
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "clip": {
+        "n": 15,
+        "legal": [
+          8,
+          11,
+          10
+        ],
+        "stable": 8,
+        "contacts": 11,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              7
+            ]
+          },
+          "stable": {
+            "gained": [],
+            "lost": [
+              7
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              7
+            ]
+          },
+          "stable": {
+            "gained": [],
+            "lost": [
+              7
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "freeze": {
+        "n": 15,
+        "legal": [
+          8,
+          11,
+          10
+        ],
+        "stable": 8,
+        "contacts": 11,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              7
+            ]
+          },
+          "stable": {
+            "gained": [],
+            "lost": [
+              7
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              7
+            ]
+          },
+          "stable": {
+            "gained": [],
+            "lost": [
+              7
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "reset": {
+        "n": 15,
+        "legal": [
+          8,
+          11,
+          10
+        ],
+        "stable": 8,
+        "contacts": 11,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              7
+            ]
+          },
+          "stable": {
+            "gained": [],
+            "lost": [
+              7
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              7
+            ]
+          },
+          "stable": {
+            "gained": [],
+            "lost": [
+              7
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "blind": {
+        "n": 15,
+        "legal": [
+          8,
+          10,
+          11
+        ],
+        "stable": 8,
+        "contacts": 9,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              7
+            ]
+          },
+          "stable": {
+            "gained": [],
+            "lost": [
+              7
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              7
+            ]
+          },
+          "stable": {
+            "gained": [],
+            "lost": [
+              7
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "legacy": {
+        "n": 15,
+        "legal": [
+          7,
+          9,
+          8
+        ],
+        "stable": 7,
+        "contacts": 8,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              1,
+              7
+            ]
+          },
+          "stable": {
+            "gained": [],
+            "lost": [
+              1,
+              7
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              1,
+              7
+            ]
+          },
+          "stable": {
+            "gained": [],
+            "lost": [
+              1,
+              7
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              1
+            ]
+          },
+          "stable": {
+            "gained": [],
+            "lost": [
+              1
+            ]
+          }
+        },
+        "missed": []
+      }
+    },
+    "1102": {
+      "wait": {
+        "n": 115,
+        "legal": [
+          91,
+          95,
+          93
+        ],
+        "stable": 82,
+        "contacts": 100,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": [
+              211
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [
+              149,
+              221
+            ],
+            "lost": []
+          },
+          "stable": {
+            "gained": [
+              149,
+              221
+            ],
+            "lost": [
+              139,
+              211
+            ]
+          }
+        },
+        "missed": []
+      },
+      "early": {
+        "n": 115,
+        "legal": [
+          91,
+          96,
+          95
+        ],
+        "stable": 83,
+        "contacts": 100,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [
+              211
+            ],
+            "lost": []
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [
+              149,
+              221
+            ],
+            "lost": []
+          },
+          "stable": {
+            "gained": [
+              149,
+              221
+            ],
+            "lost": [
+              139
+            ]
+          }
+        },
+        "missed": []
+      },
+      "carry": {
+        "n": 115,
+        "legal": [
+          89,
+          92,
+          92
+        ],
+        "stable": 82,
+        "contacts": 101,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              149,
+              221
+            ]
+          },
+          "stable": {
+            "gained": [
+              139
+            ],
+            "lost": [
+              149,
+              221
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              149,
+              221
+            ]
+          },
+          "stable": {
+            "gained": [
+              139,
+              211
+            ],
+            "lost": [
+              149,
+              221
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "clip": {
+        "n": 115,
+        "legal": [
+          88,
+          91,
+          92
+        ],
+        "stable": 83,
+        "contacts": 102,
+        "vs_early": {
+          "nominal": {
+            "gained": [
+              135
+            ],
+            "lost": [
+              149,
+              175,
+              180,
+              221
+            ]
+          },
+          "stable": {
+            "gained": [
+              139,
+              182
+            ],
+            "lost": [
+              149,
+              221
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [
+              135
+            ],
+            "lost": [
+              149,
+              175,
+              180,
+              221
+            ]
+          },
+          "stable": {
+            "gained": [
+              139,
+              182,
+              211
+            ],
+            "lost": [
+              149,
+              221
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [
+              135
+            ],
+            "lost": [
+              175,
+              180
+            ]
+          },
+          "stable": {
+            "gained": [
+              182
+            ],
+            "lost": []
+          }
+        },
+        "missed": [
+          135
+        ]
+      },
+      "freeze": {
+        "n": 115,
+        "legal": [
+          90,
+          92,
+          92
+        ],
+        "stable": 83,
+        "contacts": 101,
+        "vs_early": {
+          "nominal": {
+            "gained": [
+              159
+            ],
+            "lost": [
+              149,
+              221
+            ]
+          },
+          "stable": {
+            "gained": [
+              139,
+              159
+            ],
+            "lost": [
+              149,
+              221
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [
+              159
+            ],
+            "lost": [
+              149,
+              221
+            ]
+          },
+          "stable": {
+            "gained": [
+              139,
+              159,
+              211
+            ],
+            "lost": [
+              149,
+              221
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [
+              159
+            ],
+            "lost": []
+          },
+          "stable": {
+            "gained": [
+              159
+            ],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "reset": {
+        "n": 115,
+        "legal": [
+          90,
+          92,
+          92
+        ],
+        "stable": 83,
+        "contacts": 101,
+        "vs_early": {
+          "nominal": {
+            "gained": [
+              159
+            ],
+            "lost": [
+              149,
+              221
+            ]
+          },
+          "stable": {
+            "gained": [
+              139,
+              159
+            ],
+            "lost": [
+              149,
+              221
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [
+              159
+            ],
+            "lost": [
+              149,
+              221
+            ]
+          },
+          "stable": {
+            "gained": [
+              139,
+              159,
+              211
+            ],
+            "lost": [
+              149,
+              221
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [
+              159
+            ],
+            "lost": []
+          },
+          "stable": {
+            "gained": [
+              159
+            ],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "blind": {
+        "n": 115,
+        "legal": [
+          89,
+          94,
+          92
+        ],
+        "stable": 82,
+        "contacts": 101,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              149,
+              221
+            ]
+          },
+          "stable": {
+            "gained": [
+              139
+            ],
+            "lost": [
+              149,
+              221
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [],
+            "lost": [
+              149,
+              221
+            ]
+          },
+          "stable": {
+            "gained": [
+              139,
+              211
+            ],
+            "lost": [
+              149,
+              221
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "legacy": {
+        "n": 115,
+        "legal": [
+          89,
+          86,
+          88
+        ],
+        "stable": 82,
+        "contacts": 98,
+        "vs_early": {
+          "nominal": {
+            "gained": [
+              127,
+              135,
+              159,
+              192
+            ],
+            "lost": [
+              149,
+              167,
+              180,
+              182,
+              201,
+              206
+            ]
+          },
+          "stable": {
+            "gained": [
+              135,
+              139,
+              192
+            ],
+            "lost": [
+              142,
+              149,
+              167,
+              201
+            ]
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [
+              127,
+              135,
+              159,
+              192
+            ],
+            "lost": [
+              149,
+              167,
+              180,
+              182,
+              201,
+              206
+            ]
+          },
+          "stable": {
+            "gained": [
+              135,
+              139,
+              192,
+              211
+            ],
+            "lost": [
+              142,
+              149,
+              167,
+              201
+            ]
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [
+              127,
+              135,
+              159,
+              192,
+              221
+            ],
+            "lost": [
+              167,
+              180,
+              182,
+              201,
+              206
+            ]
+          },
+          "stable": {
+            "gained": [
+              135,
+              192,
+              221
+            ],
+            "lost": [
+              142,
+              167,
+              201
+            ]
+          }
+        },
+        "missed": [
+          127,
+          135,
+          192
+        ]
+      }
+    },
+    "first6_1102": {
+      "wait": {
+        "n": 15,
+        "legal": [
+          9,
+          10,
+          11
+        ],
+        "stable": 9,
+        "contacts": 11,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "early": {
+        "n": 15,
+        "legal": [
+          9,
+          10,
+          11
+        ],
+        "stable": 9,
+        "contacts": 11,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "carry": {
+        "n": 15,
+        "legal": [
+          9,
+          10,
+          12
+        ],
+        "stable": 9,
+        "contacts": 12,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "clip": {
+        "n": 15,
+        "legal": [
+          9,
+          10,
+          11
+        ],
+        "stable": 9,
+        "contacts": 12,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "freeze": {
+        "n": 15,
+        "legal": [
+          9,
+          10,
+          12
+        ],
+        "stable": 9,
+        "contacts": 12,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "reset": {
+        "n": 15,
+        "legal": [
+          9,
+          10,
+          12
+        ],
+        "stable": 9,
+        "contacts": 12,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "blind": {
+        "n": 15,
+        "legal": [
+          9,
+          10,
+          12
+        ],
+        "stable": 9,
+        "contacts": 11,
+        "vs_early": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": []
+      },
+      "legacy": {
+        "n": 15,
+        "legal": [
+          10,
+          9,
+          10
+        ],
+        "stable": 9,
+        "contacts": 11,
+        "vs_early": {
+          "nominal": {
+            "gained": [
+              127
+            ],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_wait": {
+          "nominal": {
+            "gained": [
+              127
+            ],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "vs_carry": {
+          "nominal": {
+            "gained": [
+              127
+            ],
+            "lost": []
+          },
+          "stable": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "missed": [
+          127
+        ]
+      }
+    }
+  },
+  "motion": {
+    "wait": {
+      "q": {
+        "ticks": 3797,
+        "turns": [
+          27,
+          50,
+          35,
+          118,
+          28
+        ],
+        "rapid": [
+          8,
+          12,
+          0,
+          38,
+          0
+        ],
+        "variation": 24.101304627604826,
+        "speed": 1.2659018759659815,
+        "jerk": 723.2091163606387,
+        "normalized": 571.2995059816734
+      },
+      "u": {
+        "ticks": 3797,
+        "turns": [
+          1,
+          1,
+          3,
+          59,
+          40
+        ],
+        "rapid": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "variation": 3.4544471717575886,
+        "speed": 0.24254296439777231,
+        "jerk": 132.27997765086863,
+        "normalized": 545.3878160486587
+      }
+    },
+    "early": {
+      "q": {
+        "ticks": 3797,
+        "turns": [
+          24,
+          52,
+          32,
+          76,
+          30
+        ],
+        "rapid": [
+          7,
+          13,
+          0,
+          6,
+          0
+        ],
+        "variation": 19.494221712575868,
+        "speed": 1.1114130656661625,
+        "jerk": 451.7925662770658,
+        "normalized": 406.5028388039229
+      },
+      "u": {
+        "ticks": 3797,
+        "turns": [
+          6,
+          14,
+          12,
+          57,
+          41
+        ],
+        "rapid": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "variation": 3.1482293108721833,
+        "speed": 0.21352993604308085,
+        "jerk": 66.06201886988484,
+        "normalized": 309.38059596737975
+      }
+    },
+    "carry": {
+      "q": {
+        "ticks": 3797,
+        "turns": [
+          26,
+          57,
+          26,
+          66,
+          25
+        ],
+        "rapid": [
+          11,
+          10,
+          0,
+          6,
+          0
+        ],
+        "variation": 20.649365419817325,
+        "speed": 1.254369660803264,
+        "jerk": 508.3790546139089,
+        "normalized": 405.28647216192786
+      },
+      "u": {
+        "ticks": 3797,
+        "turns": [
+          6,
+          11,
+          8,
+          58,
+          35
+        ],
+        "rapid": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "variation": 3.274197810543421,
+        "speed": 0.24145639967390042,
+        "jerk": 69.2501800504847,
+        "normalized": 286.80200708703813
+      }
+    },
+    "clip": {
+      "q": {
+        "ticks": 3797,
+        "turns": [
+          24,
+          49,
+          29,
+          72,
+          18
+        ],
+        "rapid": [
+          9,
+          9,
+          1,
+          5,
+          0
+        ],
+        "variation": 20.177119966180182,
+        "speed": 1.2585400298474414,
+        "jerk": 494.3300528086953,
+        "normalized": 392.78055610882507
+      },
+      "u": {
+        "ticks": 3797,
+        "turns": [
+          6,
+          11,
+          10,
+          57,
+          34
+        ],
+        "rapid": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "variation": 3.199024907705479,
+        "speed": 0.24211585117756923,
+        "jerk": 68.609475858147,
+        "normalized": 283.37457264550756
+      }
+    },
+    "freeze": {
+      "q": {
+        "ticks": 3797,
+        "turns": [
+          28,
+          53,
+          27,
+          68,
+          24
+        ],
+        "rapid": [
+          12,
+          10,
+          0,
+          6,
+          0
+        ],
+        "variation": 20.611250336218852,
+        "speed": 1.2537915577412453,
+        "jerk": 507.5113622203386,
+        "normalized": 404.781288474011
+      },
+      "u": {
+        "ticks": 3797,
+        "turns": [
+          6,
+          11,
+          10,
+          58,
+          35
+        ],
+        "rapid": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "variation": 3.269047925632389,
+        "speed": 0.2413484637656204,
+        "jerk": 69.39328097599646,
+        "normalized": 287.5231932007905
+      }
+    },
+    "reset": {
+      "q": {
+        "ticks": 3797,
+        "turns": [
+          29,
+          54,
+          26,
+          69,
+          25
+        ],
+        "rapid": [
+          14,
+          11,
+          0,
+          4,
+          0
+        ],
+        "variation": 20.607555606622356,
+        "speed": 1.254200705724924,
+        "jerk": 508.0256844341578,
+        "normalized": 405.0593195452881
+      },
+      "u": {
+        "ticks": 3797,
+        "turns": [
+          6,
+          11,
+          10,
+          57,
+          35
+        ],
+        "rapid": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "variation": 3.2703442952519994,
+        "speed": 0.24142526984104012,
+        "jerk": 69.9324505688844,
+        "normalized": 289.66499909031694
+      }
+    },
+    "blind": {
+      "q": {
+        "ticks": 3797,
+        "turns": [
+          30,
+          57,
+          30,
+          68,
+          27
+        ],
+        "rapid": [
+          13,
+          13,
+          2,
+          5,
+          0
+        ],
+        "variation": 20.63829502740424,
+        "speed": 1.2516772055909817,
+        "jerk": 514.2021114228252,
+        "normalized": 410.81047823351844
+      },
+      "u": {
+        "ticks": 3797,
+        "turns": [
+          6,
+          12,
+          11,
+          58,
+          34
+        ],
+        "rapid": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "variation": 3.2842441694371383,
+        "speed": 0.24108632112582754,
+        "jerk": 71.01680101876244,
+        "normalized": 294.5700141224413
+      }
+    },
+    "legacy": {
+      "q": {
+        "ticks": 3797,
+        "turns": [
+          27,
+          56,
+          27,
+          72,
+          28
+        ],
+        "rapid": [
+          9,
+          12,
+          1,
+          5,
+          0
+        ],
+        "variation": 20.837766289576347,
+        "speed": 1.2750633900261217,
+        "jerk": 517.4173161179386,
+        "normalized": 405.79732754097705
+      },
+      "u": {
+        "ticks": 3797,
+        "turns": [
+          6,
+          19,
+          13,
+          57,
+          33
+        ],
+        "rapid": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "variation": 3.2695763777935873,
+        "speed": 0.24525212964760998,
+        "jerk": 74.49263784631846,
+        "normalized": 303.739005053098
+      }
+    }
+  },
+  "grid": {},
+  "time_ms": {
+    "carry": {
+      "percentiles": [
+        1.835224,
+        4.48390829999999,
+        6.969588
+      ],
+      "overrun": 0,
+      "active": 62
+    },
+    "clip": {
+      "percentiles": [
+        1.555303,
+        3.6699852999999956,
+        4.700169
+      ],
+      "overrun": 0,
+      "active": 62
+    },
+    "freeze": {
+      "percentiles": [
+        1.651885,
+        2.9827322999999994,
+        3.102223
+      ],
+      "overrun": 0,
+      "active": 62
+    },
+    "reset": {
+      "percentiles": [
+        1.67585,
+        2.730805699999999,
+        2.959593
+      ],
+      "overrun": 0,
+      "active": 62
+    },
+    "blind": {
+      "percentiles": [
+        1.636261,
+        4.4336332999999994,
+        4.734389
+      ],
+      "overrun": 0,
+      "active": 64
+    },
+    "legacy": {
+      "percentiles": [
+        1.534182,
+        3.7664066999999974,
+        4.471663
+      ],
+      "overrun": 0,
+      "active": 0
+    }
+  },
+  "changed": {
+    "clip": {
+      "n": 71,
+      "median": 0.06761914690917624
+    },
+    "freeze": {
+      "n": 71,
+      "median": 0.003755020882649618
+    },
+    "reset": {
+      "n": 69,
+      "median": 0.003046235403848241
+    },
+    "blind": {
+      "n": 71,
+      "median": 0.0163326697004072
+    },
+    "legacy": {
+      "n": 71,
+      "median": 0.2549154229720104
+    }
+  },
+  "trials_cpu": 72.51745299999999,
+  "pins": {
+    "scripts/continual/rally_reuse_screen.py": "f723c0c4a7a296de4f8631fd019f33fe6db88c44584c11de51922ce22c01ee45",
+    "scripts/continual/table_horizon_direct_score.py": "4081fbd913cfe582d5c727432f7282e590931add8b6efef69d1d27586d360c88",
+    "scripts/continual/table_horizon_score.py": "65eacc8b302379c2c197087d8ea3615d73ec021064cfedf52491c6af0eb33a3f",
+    "artifacts/cl159_signed_gap/observations.npz": "2a24e28816108e27f83a96a9ae45d8942ff3c396ea49fe7c8b8dc8726b234834",
+    "artifacts/cl1802_table_horizon/direct.json.gz": "53ac1df89f782a167dc7914f33e8b990f6dbcbfa1a3103203823e57937218eb4",
+    "artifacts/cl908_intercept_memory/train-0.npz": "d7d07fd5f90007db11025a07c471547400e913d88c8a358d1ac9725b139ecf46",
+    "artifacts/cl908_intercept_memory/train-1.npz": "379cf7d1e79554e100563a35130b97a6e92945c8ac5b708ae30244bdbdf46722",
+    "artifacts/cl908_intercept_memory/train-2.npz": "7a25495230aba9067e20681716ec2e41a6d733feb4d55044ccbb49be1e263caf",
+    "artifacts/cl908_intercept_memory/train-3.npz": "e13427856057aa5a093b63f1f970c52aa926a2c7ec704fc08ae750ab3545c3d4"
+  },
+  "scoring_cpu": 6.864071
+}
