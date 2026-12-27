@@ -1,0 +1,5 @@
+# CL1697 · Exact rounding sensitivity
+
+[The supplement](TRANSFER.md) produced a nominal match from an unrounded step of only 1.245 counts and failed both ±.49 count offsets. Those two offsets are almost equivalent, since an integer shift leaves differences unchanged. Quantify the full sensitivity, without choosing any more fits.
+
+For each member of the 51-conditioned cohort partition the interval [−.5,.5) at every rounding transition of the simulated positions at reads 6 through 10 on 51 and 52. Evaluate strong matches using the original thresholds on each open interval. Record the total widths matching 51, 52 and both under one offset. Also give the product of the widths for separate offsets. Compare to the response with recoil removed. A width of one means the match is independent of the rounding origin. These calculations characterize aliasing, without an assumed physical probability of the offsets. Measure signed unrounded steps and earliest position discrepancies. Keep the nominal selections, no further search or ranking.

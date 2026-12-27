@@ -1,0 +1,3 @@
+# Conditional waiting
+
+Exploratory after the registered and revision results. At age 40 the reliable-and-early cases on Desk are different at the two reads. Report a two-read sequential check. Take the first stable falling-axis sign, else wait for the second opportunity, else abstain. Use the existing .10 tolerance and 100 ms benchmarks unchanged. Never use target drift, the second read or a deadline to choose the first. Count only on cases with a scored unrestricted label at both opportunities. Check the 86.64 ms stress. Report missed calls and whether the answer is wrong. This tests coverage on the same observations and leaves the intervention ceiling for 169306 and 169332 unchanged.
