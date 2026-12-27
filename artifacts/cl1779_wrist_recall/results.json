@@ -1,0 +1,3181 @@
+{
+  "sections": {
+    "all": {
+      "n": 18,
+      "modes": {
+        "prior": {
+          "tilt": 0.7750651041666667,
+          "departure_n": 18,
+          "departure_mm_s": 46.61627569423702,
+          "unstarted": [],
+          "hits": {
+            "total": 24,
+            "median": 1.0,
+            "depth": [
+              17,
+              6,
+              1,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 27,
+            "median": 1.0,
+            "depth": [
+              17,
+              7,
+              3,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 23,
+            "median": 1.0,
+            "depth": [
+              16,
+              6,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "pool": {
+          "tilt": 0.5602647569444446,
+          "departure_n": 18,
+          "departure_mm_s": 52.64016787473289,
+          "unstarted": [],
+          "hits": {
+            "total": 23,
+            "median": 1.0,
+            "depth": [
+              17,
+              5,
+              1,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 26,
+            "median": 1.0,
+            "depth": [
+              17,
+              6,
+              3,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 22,
+            "median": 1.0,
+            "depth": [
+              16,
+              5,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "recall": {
+          "tilt": 0.5260850694444446,
+          "departure_n": 18,
+          "departure_mm_s": 50.89901034535606,
+          "unstarted": [],
+          "hits": {
+            "total": 24,
+            "median": 1.0,
+            "depth": [
+              17,
+              6,
+              1,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 27,
+            "median": 1.0,
+            "depth": [
+              17,
+              7,
+              3,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 23,
+            "median": 1.0,
+            "depth": [
+              16,
+              6,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "delete": {
+          "tilt": 0.6383463541666667,
+          "departure_n": 18,
+          "departure_mm_s": 46.958576184832495,
+          "unstarted": [],
+          "hits": {
+            "total": 24,
+            "median": 1.0,
+            "depth": [
+              17,
+              6,
+              1,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 27,
+            "median": 1.0,
+            "depth": [
+              17,
+              7,
+              3,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 23,
+            "median": 1.0,
+            "depth": [
+              16,
+              6,
+              1,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "recall_vs": {
+        "prior": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "pool": {
+          "hits": {
+            "net": 1,
+            "groups": [
+              0,
+              1,
+              0
+            ],
+            "without_best": 0,
+            "gains": [
+              177914
+            ],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 1,
+            "groups": [
+              0,
+              1,
+              0
+            ],
+            "without_best": 0,
+            "gains": [
+              177914
+            ],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 1,
+            "groups": [
+              0,
+              1,
+              0
+            ],
+            "without_best": 0,
+            "gains": [
+              177914
+            ],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "delete": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        }
+      }
+    },
+    "first": {
+      "n": 3,
+      "modes": {
+        "prior": {
+          "tilt": 0.790625,
+          "departure_n": 3,
+          "departure_mm_s": 50.707816791282326,
+          "unstarted": [],
+          "hits": {
+            "total": 3,
+            "median": 1,
+            "depth": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 3,
+            "median": 1,
+            "depth": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 3,
+            "median": 1,
+            "depth": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "pool": {
+          "tilt": 0.790625,
+          "departure_n": 3,
+          "departure_mm_s": 50.707816791282326,
+          "unstarted": [],
+          "hits": {
+            "total": 3,
+            "median": 1,
+            "depth": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 3,
+            "median": 1,
+            "depth": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 3,
+            "median": 1,
+            "depth": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "recall": {
+          "tilt": 0.790625,
+          "departure_n": 3,
+          "departure_mm_s": 50.707816791282326,
+          "unstarted": [],
+          "hits": {
+            "total": 3,
+            "median": 1,
+            "depth": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 3,
+            "median": 1,
+            "depth": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 3,
+            "median": 1,
+            "depth": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "delete": {
+          "tilt": 0.790625,
+          "departure_n": 3,
+          "departure_mm_s": 50.707816791282326,
+          "unstarted": [],
+          "hits": {
+            "total": 3,
+            "median": 1,
+            "depth": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 3,
+            "median": 1,
+            "depth": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 3,
+            "median": 1,
+            "depth": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "recall_vs": {
+        "prior": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "pool": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "delete": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        }
+      }
+    },
+    "second": {
+      "n": 3,
+      "modes": {
+        "prior": {
+          "tilt": 0.878515625,
+          "departure_n": 3,
+          "departure_mm_s": 40.27219344008051,
+          "unstarted": [],
+          "hits": {
+            "total": 5,
+            "median": 2,
+            "depth": [
+              3,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 6,
+            "median": 2,
+            "depth": [
+              3,
+              2,
+              1,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 4,
+            "median": 2,
+            "depth": [
+              2,
+              2,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "pool": {
+          "tilt": 0.4976562500000001,
+          "departure_n": 3,
+          "departure_mm_s": 45.039705903054724,
+          "unstarted": [],
+          "hits": {
+            "total": 5,
+            "median": 2,
+            "depth": [
+              3,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 6,
+            "median": 2,
+            "depth": [
+              3,
+              2,
+              1,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 4,
+            "median": 2,
+            "depth": [
+              2,
+              2,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "recall": {
+          "tilt": 0.4976562500000001,
+          "departure_n": 3,
+          "departure_mm_s": 45.039705903054724,
+          "unstarted": [],
+          "hits": {
+            "total": 5,
+            "median": 2,
+            "depth": [
+              3,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 6,
+            "median": 2,
+            "depth": [
+              3,
+              2,
+              1,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 4,
+            "median": 2,
+            "depth": [
+              2,
+              2,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "delete": {
+          "tilt": 0.4976562500000001,
+          "departure_n": 3,
+          "departure_mm_s": 45.039705903054724,
+          "unstarted": [],
+          "hits": {
+            "total": 5,
+            "median": 2,
+            "depth": [
+              3,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 6,
+            "median": 2,
+            "depth": [
+              3,
+              2,
+              1,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 4,
+            "median": 2,
+            "depth": [
+              2,
+              2,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "recall_vs": {
+        "prior": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "pool": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "delete": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        }
+      }
+    },
+    "later": {
+      "n": 15,
+      "modes": {
+        "prior": {
+          "tilt": 0.771953125,
+          "departure_n": 15,
+          "departure_mm_s": 45.797967474827956,
+          "unstarted": [],
+          "hits": {
+            "total": 21,
+            "median": 1,
+            "depth": [
+              14,
+              6,
+              1,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 24,
+            "median": 1,
+            "depth": [
+              14,
+              7,
+              3,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 20,
+            "median": 1,
+            "depth": [
+              13,
+              6,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "pool": {
+          "tilt": 0.5141927083333334,
+          "departure_n": 15,
+          "departure_mm_s": 53.026638091423,
+          "unstarted": [],
+          "hits": {
+            "total": 20,
+            "median": 1,
+            "depth": [
+              14,
+              5,
+              1,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 23,
+            "median": 1,
+            "depth": [
+              14,
+              6,
+              3,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 19,
+            "median": 1,
+            "depth": [
+              13,
+              5,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "recall": {
+          "tilt": 0.4731770833333334,
+          "departure_n": 15,
+          "departure_mm_s": 50.9372490561708,
+          "unstarted": [],
+          "hits": {
+            "total": 21,
+            "median": 1,
+            "depth": [
+              14,
+              6,
+              1,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 24,
+            "median": 1,
+            "depth": [
+              14,
+              7,
+              3,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 20,
+            "median": 1,
+            "depth": [
+              13,
+              6,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "delete": {
+          "tilt": 0.607890625,
+          "departure_n": 15,
+          "departure_mm_s": 46.20872806354253,
+          "unstarted": [],
+          "hits": {
+            "total": 21,
+            "median": 1,
+            "depth": [
+              14,
+              6,
+              1,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 24,
+            "median": 1,
+            "depth": [
+              14,
+              7,
+              3,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 20,
+            "median": 1,
+            "depth": [
+              13,
+              6,
+              1,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "recall_vs": {
+        "prior": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "pool": {
+          "hits": {
+            "net": 1,
+            "groups": [
+              0,
+              1,
+              0
+            ],
+            "without_best": 0,
+            "gains": [
+              177914
+            ],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 1,
+            "groups": [
+              0,
+              1,
+              0
+            ],
+            "without_best": 0,
+            "gains": [
+              177914
+            ],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 1,
+            "groups": [
+              0,
+              1,
+              0
+            ],
+            "without_best": 0,
+            "gains": [
+              177914
+            ],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "delete": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        }
+      }
+    },
+    "changed": {
+      "n": 6,
+      "modes": {
+        "prior": {
+          "tilt": 0.7878906250000001,
+          "departure_n": 6,
+          "departure_mm_s": 55.86940001826039,
+          "unstarted": [],
+          "hits": {
+            "total": 7,
+            "median": 1.0,
+            "depth": [
+              5,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 8,
+            "median": 1.0,
+            "depth": [
+              5,
+              2,
+              1,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 7,
+            "median": 1.0,
+            "depth": [
+              5,
+              2,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "pool": {
+          "tilt": 0.6121093750000001,
+          "departure_n": 6,
+          "departure_mm_s": 49.078504904957775,
+          "unstarted": [],
+          "hits": {
+            "total": 7,
+            "median": 1.0,
+            "depth": [
+              5,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 8,
+            "median": 1.0,
+            "depth": [
+              5,
+              2,
+              1,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 7,
+            "median": 1.0,
+            "depth": [
+              5,
+              2,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "recall": {
+          "tilt": 0.6707031250000001,
+          "departure_n": 6,
+          "departure_mm_s": 51.125220950623145,
+          "unstarted": [],
+          "hits": {
+            "total": 7,
+            "median": 1.0,
+            "depth": [
+              5,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 8,
+            "median": 1.0,
+            "depth": [
+              5,
+              2,
+              1,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 7,
+            "median": 1.0,
+            "depth": [
+              5,
+              2,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "delete": {
+          "tilt": 0.6707031250000001,
+          "departure_n": 6,
+          "departure_mm_s": 51.125220950623145,
+          "unstarted": [],
+          "hits": {
+            "total": 7,
+            "median": 1.0,
+            "depth": [
+              5,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 8,
+            "median": 1.0,
+            "depth": [
+              5,
+              2,
+              1,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 7,
+            "median": 1.0,
+            "depth": [
+              5,
+              2,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "recall_vs": {
+        "prior": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "pool": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "delete": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        }
+      }
+    },
+    "first_change": {
+      "n": 3,
+      "modes": {
+        "prior": {
+          "tilt": 0.7878906250000001,
+          "departure_n": 3,
+          "departure_mm_s": 55.9239963822021,
+          "unstarted": [],
+          "hits": {
+            "total": 2,
+            "median": 1,
+            "depth": [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 2,
+            "median": 1,
+            "depth": [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 2,
+            "median": 1,
+            "depth": [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "pool": {
+          "tilt": 0.6121093750000001,
+          "departure_n": 3,
+          "departure_mm_s": 48.72920253665842,
+          "unstarted": [],
+          "hits": {
+            "total": 2,
+            "median": 1,
+            "depth": [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 2,
+            "median": 1,
+            "depth": [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 2,
+            "median": 1,
+            "depth": [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "recall": {
+          "tilt": 0.7878906250000001,
+          "departure_n": 3,
+          "departure_mm_s": 55.928691343605614,
+          "unstarted": [],
+          "hits": {
+            "total": 2,
+            "median": 1,
+            "depth": [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 2,
+            "median": 1,
+            "depth": [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 2,
+            "median": 1,
+            "depth": [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "delete": {
+          "tilt": 0.7878906250000001,
+          "departure_n": 3,
+          "departure_mm_s": 55.928691343605614,
+          "unstarted": [],
+          "hits": {
+            "total": 2,
+            "median": 1,
+            "depth": [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 2,
+            "median": 1,
+            "depth": [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 2,
+            "median": 1,
+            "depth": [
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "recall_vs": {
+        "prior": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "pool": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "delete": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        }
+      }
+    },
+    "first_return": {
+      "n": 3,
+      "modes": {
+        "prior": {
+          "tilt": 0.61484375,
+          "departure_n": 3,
+          "departure_mm_s": 42.580486912180895,
+          "unstarted": [],
+          "hits": {
+            "total": 4,
+            "median": 1,
+            "depth": [
+              3,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 4,
+            "median": 1,
+            "depth": [
+              3,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 4,
+            "median": 1,
+            "depth": [
+              3,
+              1,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "pool": {
+          "tilt": 0.5272135416666668,
+          "departure_n": 3,
+          "departure_mm_s": 61.960439291063736,
+          "unstarted": [],
+          "hits": {
+            "total": 3,
+            "median": 1,
+            "depth": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 3,
+            "median": 1,
+            "depth": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 3,
+            "median": 1,
+            "depth": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "recall": {
+          "tilt": 0.2635416666666668,
+          "departure_n": 3,
+          "departure_mm_s": 57.482191335481325,
+          "unstarted": [],
+          "hits": {
+            "total": 4,
+            "median": 1,
+            "depth": [
+              3,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 4,
+            "median": 1,
+            "depth": [
+              3,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 4,
+            "median": 1,
+            "depth": [
+              3,
+              1,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "delete": {
+          "tilt": 0.61484375,
+          "departure_n": 3,
+          "departure_mm_s": 42.58048311440676,
+          "unstarted": [],
+          "hits": {
+            "total": 4,
+            "median": 1,
+            "depth": [
+              3,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 4,
+            "median": 1,
+            "depth": [
+              3,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 4,
+            "median": 1,
+            "depth": [
+              3,
+              1,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "recall_vs": {
+        "prior": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "pool": {
+          "hits": {
+            "net": 1,
+            "groups": [
+              0,
+              1,
+              0
+            ],
+            "without_best": 0,
+            "gains": [
+              177914
+            ],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 1,
+            "groups": [
+              0,
+              1,
+              0
+            ],
+            "without_best": 0,
+            "gains": [
+              177914
+            ],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 1,
+            "groups": [
+              0,
+              1,
+              0
+            ],
+            "without_best": 0,
+            "gains": [
+              177914
+            ],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "delete": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        }
+      }
+    },
+    "second_return": {
+      "n": 3,
+      "modes": {
+        "prior": {
+          "tilt": 0.790625,
+          "departure_n": 3,
+          "departure_mm_s": 34.3983569853576,
+          "unstarted": [],
+          "hits": {
+            "total": 5,
+            "median": 1,
+            "depth": [
+              3,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 6,
+            "median": 2,
+            "depth": [
+              3,
+              2,
+              1,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 5,
+            "median": 1,
+            "depth": [
+              3,
+              1,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "pool": {
+          "tilt": 0.3218750000000001,
+          "departure_n": 3,
+          "departure_mm_s": 59.97603545308101,
+          "unstarted": [],
+          "hits": {
+            "total": 5,
+            "median": 1,
+            "depth": [
+              3,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 6,
+            "median": 2,
+            "depth": [
+              3,
+              2,
+              1,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 5,
+            "median": 1,
+            "depth": [
+              3,
+              1,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "recall": {
+          "tilt": 0.2632812500000001,
+          "departure_n": 3,
+          "departure_mm_s": 49.91390614107166,
+          "unstarted": [],
+          "hits": {
+            "total": 5,
+            "median": 1,
+            "depth": [
+              3,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 6,
+            "median": 2,
+            "depth": [
+              3,
+              2,
+              1,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 5,
+            "median": 1,
+            "depth": [
+              3,
+              1,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "delete": {
+          "tilt": 0.585546875,
+          "departure_n": 3,
+          "departure_mm_s": 41.173009399004876,
+          "unstarted": [],
+          "hits": {
+            "total": 5,
+            "median": 1,
+            "depth": [
+              3,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 6,
+            "median": 2,
+            "depth": [
+              3,
+              2,
+              1,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 5,
+            "median": 1,
+            "depth": [
+              3,
+              1,
+              1,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "recall_vs": {
+        "prior": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "pool": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "delete": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        }
+      }
+    },
+    "return": {
+      "n": 6,
+      "modes": {
+        "prior": {
+          "tilt": 0.702734375,
+          "departure_n": 6,
+          "departure_mm_s": 38.48942194876925,
+          "unstarted": [],
+          "hits": {
+            "total": 9,
+            "median": 1.0,
+            "depth": [
+              6,
+              2,
+              1,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 10,
+            "median": 1.5,
+            "depth": [
+              6,
+              3,
+              1,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 9,
+            "median": 1.0,
+            "depth": [
+              6,
+              2,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "pool": {
+          "tilt": 0.4245442708333334,
+          "departure_n": 6,
+          "departure_mm_s": 60.968237372072366,
+          "unstarted": [],
+          "hits": {
+            "total": 8,
+            "median": 1.0,
+            "depth": [
+              6,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 9,
+            "median": 1.0,
+            "depth": [
+              6,
+              2,
+              1,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 8,
+            "median": 1.0,
+            "depth": [
+              6,
+              1,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "recall": {
+          "tilt": 0.2634114583333334,
+          "departure_n": 6,
+          "departure_mm_s": 53.69804873827649,
+          "unstarted": [],
+          "hits": {
+            "total": 9,
+            "median": 1.0,
+            "depth": [
+              6,
+              2,
+              1,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 10,
+            "median": 1.5,
+            "depth": [
+              6,
+              3,
+              1,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 9,
+            "median": 1.0,
+            "depth": [
+              6,
+              2,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "delete": {
+          "tilt": 0.6001953125,
+          "departure_n": 6,
+          "departure_mm_s": 41.876746256705815,
+          "unstarted": [],
+          "hits": {
+            "total": 9,
+            "median": 1.0,
+            "depth": [
+              6,
+              2,
+              1,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 10,
+            "median": 1.5,
+            "depth": [
+              6,
+              3,
+              1,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 9,
+            "median": 1.0,
+            "depth": [
+              6,
+              2,
+              1,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "recall_vs": {
+        "prior": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "pool": {
+          "hits": {
+            "net": 1,
+            "groups": [
+              0,
+              1,
+              0
+            ],
+            "without_best": 0,
+            "gains": [
+              177914
+            ],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 1,
+            "groups": [
+              0,
+              1,
+              0
+            ],
+            "without_best": 0,
+            "gains": [
+              177914
+            ],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 1,
+            "groups": [
+              0,
+              1,
+              0
+            ],
+            "without_best": 0,
+            "gains": [
+              177914
+            ],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "delete": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        }
+      }
+    },
+    "0.62": {
+      "n": 9,
+      "modes": {
+        "prior": {
+          "tilt": 0.7604166666666667,
+          "departure_n": 9,
+          "departure_mm_s": 58.26938586710785,
+          "unstarted": [],
+          "hits": {
+            "total": 9,
+            "median": 1,
+            "depth": [
+              9,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 9,
+            "median": 1,
+            "depth": [
+              9,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 8,
+            "median": 1,
+            "depth": [
+              8,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "pool": {
+          "tilt": 0.6433159722222223,
+          "departure_n": 9,
+          "departure_mm_s": 61.0693689659257,
+          "unstarted": [],
+          "hits": {
+            "total": 9,
+            "median": 1,
+            "depth": [
+              9,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 9,
+            "median": 1,
+            "depth": [
+              9,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 8,
+            "median": 1,
+            "depth": [
+              8,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "recall": {
+          "tilt": 0.5456597222222223,
+          "departure_n": 9,
+          "departure_mm_s": 58.979872892898,
+          "unstarted": [],
+          "hits": {
+            "total": 9,
+            "median": 1,
+            "depth": [
+              9,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 9,
+            "median": 1,
+            "depth": [
+              9,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 8,
+            "median": 1,
+            "depth": [
+              8,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "delete": {
+          "tilt": 0.6822916666666667,
+          "departure_n": 9,
+          "departure_mm_s": 55.106599759701325,
+          "unstarted": [],
+          "hits": {
+            "total": 9,
+            "median": 1,
+            "depth": [
+              9,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 9,
+            "median": 1,
+            "depth": [
+              9,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 8,
+            "median": 1,
+            "depth": [
+              8,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "recall_vs": {
+        "prior": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "pool": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "delete": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        }
+      }
+    },
+    "0.78": {
+      "n": 9,
+      "modes": {
+        "prior": {
+          "tilt": 0.7897135416666667,
+          "departure_n": 9,
+          "departure_mm_s": 34.96316552136619,
+          "unstarted": [],
+          "hits": {
+            "total": 15,
+            "median": 2,
+            "depth": [
+              8,
+              6,
+              1,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 18,
+            "median": 2,
+            "depth": [
+              8,
+              7,
+              3,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 15,
+            "median": 2,
+            "depth": [
+              8,
+              6,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "pool": {
+          "tilt": 0.47721354166666674,
+          "departure_n": 9,
+          "departure_mm_s": 44.21096678354008,
+          "unstarted": [],
+          "hits": {
+            "total": 14,
+            "median": 2,
+            "depth": [
+              8,
+              5,
+              1,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 17,
+            "median": 2,
+            "depth": [
+              8,
+              6,
+              3,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 14,
+            "median": 2,
+            "depth": [
+              8,
+              5,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "recall": {
+          "tilt": 0.5065104166666667,
+          "departure_n": 9,
+          "departure_mm_s": 42.818147797814106,
+          "unstarted": [],
+          "hits": {
+            "total": 15,
+            "median": 2,
+            "depth": [
+              8,
+              6,
+              1,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 18,
+            "median": 2,
+            "depth": [
+              8,
+              7,
+              3,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 15,
+            "median": 2,
+            "depth": [
+              8,
+              6,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        "delete": {
+          "tilt": 0.5944010416666667,
+          "departure_n": 9,
+          "departure_mm_s": 38.81055260996367,
+          "unstarted": [],
+          "hits": {
+            "total": 15,
+            "median": 2,
+            "depth": [
+              8,
+              6,
+              1,
+              0,
+              0
+            ]
+          },
+          "rises": {
+            "total": 18,
+            "median": 2,
+            "depth": [
+              8,
+              7,
+              3,
+              0,
+              0
+            ]
+          },
+          "high": {
+            "total": 15,
+            "median": 2,
+            "depth": [
+              8,
+              6,
+              1,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "recall_vs": {
+        "prior": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "pool": {
+          "hits": {
+            "net": 1,
+            "groups": [
+              0,
+              1,
+              0
+            ],
+            "without_best": 0,
+            "gains": [
+              177914
+            ],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 1,
+            "groups": [
+              0,
+              1,
+              0
+            ],
+            "without_best": 0,
+            "gains": [
+              177914
+            ],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 1,
+            "groups": [
+              0,
+              1,
+              0
+            ],
+            "without_best": 0,
+            "gains": [
+              177914
+            ],
+            "losses": [],
+            "lost_first": []
+          }
+        },
+        "delete": {
+          "hits": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "rises": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          },
+          "high": {
+            "net": 0,
+            "groups": [
+              0,
+              0,
+              0
+            ],
+            "without_best": 0,
+            "gains": [],
+            "losses": [],
+            "lost_first": []
+          }
+        }
+      }
+    }
+  },
+  "held": {
+    "prior": 0,
+    "pool": 0,
+    "recall": 0,
+    "delete": 0
+  },
+  "motion": {
+    "matched": 18,
+    "modes": {
+      "prior": {
+        "axes": {
+          "issued": {
+            "speed": 25.185088856566477,
+            "jerk_per_speed": 517.4567474565513,
+            "rapid": 15,
+            "rapid_full": 15
+          },
+          "measured": {
+            "speed": 19.17509652757991,
+            "jerk_per_speed": 431.0078712172675,
+            "rapid": 13,
+            "rapid_full": 13
+          }
+        },
+        "stops": 18,
+        "extended": 2,
+        "peak_travel": 2.808374813633393
+      },
+      "pool": {
+        "axes": {
+          "issued": {
+            "speed": 25.14885413854912,
+            "jerk_per_speed": 519.2124127643019,
+            "rapid": 22,
+            "rapid_full": 22
+          },
+          "measured": {
+            "speed": 19.020246710924486,
+            "jerk_per_speed": 455.1542125210592,
+            "rapid": 18,
+            "rapid_full": 18
+          }
+        },
+        "stops": 18,
+        "extended": 3,
+        "peak_travel": 2.213188625478883
+      },
+      "recall": {
+        "axes": {
+          "issued": {
+            "speed": 25.14885413854912,
+            "jerk_per_speed": 533.8439658665445,
+            "rapid": 23,
+            "rapid_full": 23
+          },
+          "measured": {
+            "speed": 19.185723855143337,
+            "jerk_per_speed": 455.1542125210592,
+            "rapid": 17,
+            "rapid_full": 17
+          }
+        },
+        "stops": 18,
+        "extended": 3,
+        "peak_travel": 2.808374813633393
+      },
+      "delete": {
+        "axes": {
+          "issued": {
+            "speed": 25.167765994838888,
+            "jerk_per_speed": 517.4567474565513,
+            "rapid": 18,
+            "rapid_full": 18
+          },
+          "measured": {
+            "speed": 19.248004984542465,
+            "jerk_per_speed": 432.88648254327944,
+            "rapid": 14,
+            "rapid_full": 14
+          }
+        },
+        "stops": 18,
+        "extended": 3,
+        "peak_travel": 2.808374813633393
+      }
+    }
+  },
+  "decision": {
+    "calibration": true,
+    "play": false
+  },
+  "cpu": 469.025611036,
+  "pins": {
+    "artifacts/cl1779_wrist_recall/check-0.json": "c54f6c96c2d200562075db418322116d63c54f2474a1b5af656148934ef951d6",
+    "artifacts/cl1779_wrist_recall/check-1.json": "ebff9433b6b9bf18e325d9fb6ade8319befdda375c946473486b2821dd2f69bb",
+    "artifacts/cl1779_wrist_recall/check-2.json": "053671937fcadf57aecbeeb121cf277e978d584dc88abeecf6728f30a5225592",
+    "scripts/continual/wrist_recall_score.py": "b4bd908d71708b0da5ba73391e08bc91375b8b92d2d4d71c0bf171b3b236bef9",
+    "scripts/continual/wrist_recall_verify.py": "4d22f87eca9f7befdd2801b1163325632245c0e2114e6ad564e57f11299f25e5",
+    "scripts/continual/remount_response_score.py": "8e3d8e844db85d284f513cf268a0ca4578a516c4c1f60ff06759e5d543be3015"
+  }
+}

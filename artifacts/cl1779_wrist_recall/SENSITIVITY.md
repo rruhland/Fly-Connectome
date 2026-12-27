@@ -1,0 +1,5 @@
+# Mechanical sensitivity after the nominal comparison
+
+Recall, prior and deletion appear tied on every release at 45 mm in the rendered study. Test whether that equality also holds under modest changes in release timing and a common distribution of horizontal motion. This is an explanatory sensitivity check chosen after seeing the nominal counts, with no changes to the players.
+
+Use all 18 attempts per actor, full prehistory, measured motions and original expiry. Validate the nominal case before reporting alternatives. Hold issued movements fixed. Recompute the physical result over 13 release shifts from −10 ms through 10 ms and separately over a balanced set of the 18 observed horizontal velocities crossed with all 18 spin vectors, as in CL1743. Include all 324 combinations per release. Analyze the mean over launch variation and per-release minimum over timing. Keep power, stronger 50 mm power and rises separate. Show all results, changed pair and restored pair. The fixed movements do not react to the changed release or feed its outcome back into memory. No additional independent attempts and no modification of the primary test.

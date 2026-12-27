@@ -1,0 +1,5 @@
+# CL1787 · Does a rate change still remove quick turns with intact cameras?
+
+CL1784's alternative removed all nine measured rapid turns among the weaker drops but lost one power. CL1786 restored one originally detected side mark on all twelve interrupted offers, with effects concentrated in one setup. In the full panel the original then earned 40 powers with 29 rapid measured turns. Complete the two-by-two comparison of rate direction and observation delivery. Reuse unaltered CL1784 starts and verified CL1786 originals. Rerun the alternative on all twelve attempts with the simulated first omission removed. The natural detection failures remain.
+
+Evaluate exactly the same CL1784 optical value memory and controls under intact receipt. Compare original and alternative on 45 and 50 mm powers, timing, height, missing optical credit, rapid turns and overall motion. Report first and following results on both weak and lively histories. No refitting, hardware, permissions, timing, launcher, actuator or settings change. Previously seen outcomes motivated this comparison. Even a positive result is a new hypothesis.

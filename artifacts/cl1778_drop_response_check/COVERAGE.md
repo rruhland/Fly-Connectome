@@ -1,0 +1,3 @@
+# CL1778 · Why did the file reader miss cases?
+
+Post hoc audit after seeing the kit results. Both CL1774 large modeled deficits lacked a second low, and inspection showed that the last delivered message preceded the second simulated contact in each case. Keep all earlier denominators. Compare the last delivered optical read and the first stop against the time of the second encounter across the same histories. Identify misses which were still active. Count them even when a low is missing. Also compare a three-mark window on each side to the primary two-after window on CL1546. Use the third physical touch as a timing diagnostic, never as a filter on the optical report. No new fitting or threshold adjustment.

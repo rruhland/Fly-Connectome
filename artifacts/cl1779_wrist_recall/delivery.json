@@ -1,0 +1,1354 @@
+{
+  "groups": {
+    "recall": {
+      "rows": [
+        {
+          "seed": 177905,
+          "owner": "recall",
+          "group": 0,
+          "offer": 4,
+          "controls": {
+            "recall": {
+              "support": 2,
+              "gain": 0.8778316226249228,
+              "desired": 0.2306612338274218,
+              "shift": 0.2306612338274218,
+              "tilt": -0.1761718750000001,
+              "first_difference": null,
+              "origin": [
+                0,
+                -1.142578125,
+                -1.142578125,
+                -1.142578125,
+                0
+              ]
+            },
+            "pool": {
+              "support": 4,
+              "gain": 0.8778316226249228,
+              "desired": 0.41081043440058673,
+              "shift": 0.41081043440058673,
+              "tilt": -0.1761718750000001,
+              "first_difference": null,
+              "origin": [
+                0,
+                -1.142578125,
+                -1.142578125,
+                -1.142578125,
+                0
+              ]
+            },
+            "wrong": {
+              "support": 2,
+              "gain": 0.8778316226249228,
+              "desired": 0.5312301193533534,
+              "shift": 0.5312301193533534,
+              "tilt": -0.3519531250000001,
+              "first_difference": 30,
+              "origin": [
+                0,
+                -1.23046875,
+                -1.23046875,
+                -1.23046875,
+                0
+              ]
+            },
+            "empty": {
+              "support": 0,
+              "gain": 0.8778316226249228,
+              "desired": 0.0,
+              "shift": 0.0,
+              "tilt": 0.08749999999999991,
+              "first_difference": 7,
+              "origin": [
+                0,
+                -1.0546875,
+                -1.0546875,
+                -1.0546875,
+                0
+              ]
+            },
+            "local": {
+              "support": 2,
+              "gain": 0.8864737725958814,
+              "desired": 0.5291816858862392,
+              "shift": 0.5291816858862392,
+              "tilt": -0.3519531250000001,
+              "first_difference": 30,
+              "origin": [
+                0,
+                -1.23046875,
+                -1.23046875,
+                -1.23046875,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "seed": 177906,
+          "owner": "recall",
+          "group": 0,
+          "offer": 5,
+          "controls": {
+            "recall": {
+              "support": 3,
+              "gain": 0.8831124772817096,
+              "desired": 0.2726021930868865,
+              "shift": 0.2726021930868865,
+              "tilt": 0.3511718749999999,
+              "first_difference": null,
+              "origin": [
+                0,
+                -0.966796875,
+                -0.966796875,
+                -0.966796875,
+                0
+              ]
+            },
+            "pool": {
+              "support": 5,
+              "gain": 0.8831124772817096,
+              "desired": 0.4058570257598419,
+              "shift": 0.4058570257598419,
+              "tilt": 0.08749999999999991,
+              "first_difference": 6,
+              "origin": [
+                0,
+                -1.0546875,
+                -1.0546875,
+                -1.0546875,
+                0
+              ]
+            },
+            "wrong": {
+              "support": 2,
+              "gain": 0.8831124772817096,
+              "desired": 0.6021019104589015,
+              "shift": 0.6021019104589015,
+              "tilt": -0.1761718750000001,
+              "first_difference": 1,
+              "origin": [
+                0,
+                -1.142578125,
+                -1.142578125,
+                -1.142578125,
+                0
+              ]
+            },
+            "empty": {
+              "support": 0,
+              "gain": 0.8831124772817096,
+              "desired": 0.0,
+              "shift": 0.0,
+              "tilt": 0.6148437499999999,
+              "first_difference": 2,
+              "origin": [
+                0,
+                -0.87890625,
+                -0.87890625,
+                -0.87890625,
+                0
+              ]
+            },
+            "local": {
+              "support": 3,
+              "gain": 0.8908085163965038,
+              "desired": 0.6171935368702475,
+              "shift": 0.6171935368702475,
+              "tilt": -0.1761718750000001,
+              "first_difference": 1,
+              "origin": [
+                0,
+                -1.142578125,
+                -1.142578125,
+                -1.142578125,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "seed": 177914,
+          "owner": "recall",
+          "group": 1,
+          "offer": 4,
+          "controls": {
+            "recall": {
+              "support": 2,
+              "gain": 0.88734572558187,
+              "desired": -0.16608225260035886,
+              "shift": 0.0,
+              "tilt": -0.2738281250000001,
+              "first_difference": null,
+              "origin": [
+                0,
+                1.142578125,
+                1.142578125,
+                1.142578125,
+                0
+              ]
+            },
+            "pool": {
+              "support": 3,
+              "gain": 0.88734572558187,
+              "desired": 0.17771730770396713,
+              "shift": 0.17771730770396713,
+              "tilt": -0.5375000000000001,
+              "first_difference": 40,
+              "origin": [
+                0,
+                1.0546875,
+                1.0546875,
+                1.0546875,
+                0
+              ]
+            },
+            "wrong": {
+              "support": 2,
+              "gain": 0.88734572558187,
+              "desired": 0.8845478778320967,
+              "shift": 0.8845478778320967,
+              "tilt": -1.240625,
+              "first_difference": 35,
+              "origin": [
+                0,
+                0.791015625,
+                0.791015625,
+                0.791015625,
+                0
+              ]
+            },
+            "empty": {
+              "support": 0,
+              "gain": 0.88734572558187,
+              "desired": 0.0,
+              "shift": 0.0,
+              "tilt": -0.2738281250000001,
+              "first_difference": null,
+              "origin": [
+                0,
+                1.142578125,
+                1.142578125,
+                1.142578125,
+                0
+              ]
+            },
+            "local": {
+              "support": 2,
+              "gain": 0.8981826909233765,
+              "desired": -0.0010713133876146682,
+              "shift": 0.0,
+              "tilt": -0.2738281250000001,
+              "first_difference": null,
+              "origin": [
+                0,
+                1.142578125,
+                1.142578125,
+                1.142578125,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "seed": 177915,
+          "owner": "recall",
+          "group": 1,
+          "offer": 5,
+          "controls": {
+            "recall": {
+              "support": 3,
+              "gain": 0.8899879349970868,
+              "desired": -0.1293436371874951,
+              "shift": -0.1293436371874951,
+              "tilt": -0.09804687500000009,
+              "first_difference": null,
+              "origin": [
+                0,
+                1.23046875,
+                1.23046875,
+                1.23046875,
+                0
+              ]
+            },
+            "pool": {
+              "support": 4,
+              "gain": 0.8899879349970868,
+              "desired": -0.037903427861632,
+              "shift": -0.037903427861632,
+              "tilt": -0.2738281250000001,
+              "first_difference": 11,
+              "origin": [
+                0,
+                1.142578125,
+                1.142578125,
+                1.142578125,
+                0
+              ]
+            },
+            "wrong": {
+              "support": 2,
+              "gain": 0.8899879349970868,
+              "desired": 0.9146869529106479,
+              "shift": 0.8,
+              "tilt": -1.06484375,
+              "first_difference": 1,
+              "origin": [
+                0,
+                0.87890625,
+                0.87890625,
+                0.87890625,
+                0
+              ]
+            },
+            "empty": {
+              "support": 0,
+              "gain": 0.8899879349970868,
+              "desired": 0.0,
+              "shift": 0.0,
+              "tilt": -0.2738281250000001,
+              "first_difference": 11,
+              "origin": [
+                0,
+                1.142578125,
+                1.142578125,
+                1.142578125,
+                0
+              ]
+            },
+            "local": {
+              "support": 3,
+              "gain": 0.8979284358289982,
+              "desired": -0.07121165466044123,
+              "shift": -0.07121165466044123,
+              "tilt": -0.2738281250000001,
+              "first_difference": 11,
+              "origin": [
+                0,
+                1.142578125,
+                1.142578125,
+                1.142578125,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "seed": 177923,
+          "owner": "recall",
+          "group": 2,
+          "offer": 4,
+          "controls": {
+            "recall": {
+              "support": 2,
+              "gain": 0.8730610461877428,
+              "desired": -1.6565486902857802,
+              "shift": -1.5,
+              "tilt": -0.3406250000000002,
+              "first_difference": null,
+              "origin": [
+                0,
+                0.791015625,
+                0.791015625,
+                0.791015625,
+                0
+              ]
+            },
+            "pool": {
+              "support": 4,
+              "gain": 0.8730610461877428,
+              "desired": -3.754880581037337,
+              "shift": -1.5,
+              "tilt": -0.3406250000000002,
+              "first_difference": null,
+              "origin": [
+                0,
+                0.791015625,
+                0.791015625,
+                0.791015625,
+                0
+              ]
+            },
+            "wrong": {
+              "support": 2,
+              "gain": 0.8730610461877428,
+              "desired": -5.764276025102192,
+              "shift": -1.5,
+              "tilt": -0.3406250000000002,
+              "first_difference": null,
+              "origin": [
+                0,
+                0.791015625,
+                0.791015625,
+                0.791015625,
+                0
+              ]
+            },
+            "empty": {
+              "support": 0,
+              "gain": 0.8730610461877428,
+              "desired": 0.0,
+              "shift": 0.0,
+              "tilt": -1.4832031250000002,
+              "first_difference": 32,
+              "origin": [
+                0,
+                0.3515625,
+                0.3515625,
+                0.3515625,
+                0
+              ]
+            },
+            "local": {
+              "support": 2,
+              "gain": 0.8950247067776542,
+              "desired": -1.6718942278810944,
+              "shift": -1.5,
+              "tilt": -0.3406250000000002,
+              "first_difference": null,
+              "origin": [
+                0,
+                0.791015625,
+                0.791015625,
+                0.791015625,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "seed": 177924,
+          "owner": "recall",
+          "group": 2,
+          "offer": 5,
+          "controls": {
+            "recall": {
+              "support": 3,
+              "gain": 0.8746469949963327,
+              "desired": -1.6948048727670628,
+              "shift": -1.5,
+              "tilt": -0.3406250000000002,
+              "first_difference": null,
+              "origin": [
+                0,
+                0.791015625,
+                0.791015625,
+                0.791015625,
+                0
+              ]
+            },
+            "pool": {
+              "support": 5,
+              "gain": 0.8746469949963327,
+              "desired": -1.746826516583098,
+              "shift": -1.5,
+              "tilt": -0.3406250000000002,
+              "first_difference": null,
+              "origin": [
+                0,
+                0.791015625,
+                0.791015625,
+                0.791015625,
+                0
+              ]
+            },
+            "wrong": {
+              "support": 2,
+              "gain": 0.8746469949963327,
+              "desired": -5.699332345876732,
+              "shift": -1.5,
+              "tilt": -0.3406250000000002,
+              "first_difference": null,
+              "origin": [
+                0,
+                0.791015625,
+                0.791015625,
+                0.791015625,
+                0
+              ]
+            },
+            "empty": {
+              "support": 0,
+              "gain": 0.8746469949963327,
+              "desired": 0.0,
+              "shift": -0.7,
+              "tilt": -1.1316406250000002,
+              "first_difference": 31,
+              "origin": [
+                0,
+                0.52734375,
+                0.52734375,
+                0.52734375,
+                0
+              ]
+            },
+            "local": {
+              "support": 3,
+              "gain": 0.8919258814763219,
+              "desired": -1.76116231343643,
+              "shift": -1.5,
+              "tilt": -0.3406250000000002,
+              "first_difference": null,
+              "origin": [
+                0,
+                0.791015625,
+                0.791015625,
+                0.791015625,
+                0
+              ]
+            }
+          }
+        }
+      ],
+      "both": {
+        "recall": {
+          "tilt": 0.2634114583333334,
+          "changed_proposal": 0,
+          "changed_shift": 0,
+          "changed_command": 0,
+          "changed_tilt": 0
+        },
+        "pool": {
+          "tilt": 0.2927083333333334,
+          "changed_proposal": 6,
+          "changed_shift": 4,
+          "changed_command": 3,
+          "changed_tilt": 3
+        },
+        "wrong": {
+          "tilt": 0.5858072916666668,
+          "changed_proposal": 6,
+          "changed_shift": 4,
+          "changed_command": 4,
+          "changed_tilt": 4
+        },
+        "empty": {
+          "tilt": 0.644140625,
+          "changed_proposal": 6,
+          "changed_shift": 5,
+          "changed_command": 5,
+          "changed_tilt": 5
+        },
+        "local": {
+          "tilt": 0.2928385416666668,
+          "changed_proposal": 6,
+          "changed_shift": 3,
+          "changed_command": 3,
+          "changed_tilt": 3
+        }
+      },
+      "first": {
+        "recall": {
+          "tilt": 0.2635416666666668,
+          "changed_proposal": 0,
+          "changed_shift": 0,
+          "changed_command": 0,
+          "changed_tilt": 0
+        },
+        "pool": {
+          "tilt": 0.3514322916666668,
+          "changed_proposal": 3,
+          "changed_shift": 2,
+          "changed_command": 1,
+          "changed_tilt": 1
+        },
+        "wrong": {
+          "tilt": 0.6444010416666668,
+          "changed_proposal": 3,
+          "changed_shift": 2,
+          "changed_command": 2,
+          "changed_tilt": 2
+        },
+        "empty": {
+          "tilt": 0.61484375,
+          "changed_proposal": 3,
+          "changed_shift": 2,
+          "changed_command": 2,
+          "changed_tilt": 2
+        },
+        "local": {
+          "tilt": 0.3221354166666668,
+          "changed_proposal": 3,
+          "changed_shift": 1,
+          "changed_command": 1,
+          "changed_tilt": 1
+        }
+      }
+    },
+    "learn": {
+      "rows": [
+        {
+          "seed": 174905,
+          "owner": "learn",
+          "group": 0,
+          "offer": 4,
+          "controls": {
+            "recall": {
+              "support": 2,
+              "gain": 0.8937907082316583,
+              "desired": 0.7375845818675507,
+              "shift": 0.7375845818675507,
+              "tilt": 0.6042968750000002,
+              "first_difference": null,
+              "origin": [
+                0,
+                -0.703125,
+                -0.703125,
+                -0.703125,
+                0
+              ]
+            },
+            "pool": {
+              "support": 4,
+              "gain": 0.8937907082316583,
+              "desired": 1.1222226928855357,
+              "shift": 0.9582321617316567,
+              "tilt": 0.3406250000000002,
+              "first_difference": 5,
+              "origin": [
+                0,
+                -0.791015625,
+                -0.791015625,
+                -0.791015625,
+                0
+              ]
+            },
+            "wrong": {
+              "support": 2,
+              "gain": 0.8937907082316583,
+              "desired": 1.4767426707677112,
+              "shift": 0.9582321617316567,
+              "tilt": 0.3406250000000002,
+              "first_difference": 5,
+              "origin": [
+                0,
+                -0.791015625,
+                -0.791015625,
+                -0.791015625,
+                0
+              ]
+            },
+            "empty": {
+              "support": 0,
+              "gain": 0.8937907082316583,
+              "desired": 0.0,
+              "shift": 0.0,
+              "tilt": 1.2195312500000002,
+              "first_difference": 1,
+              "origin": [
+                0,
+                -0.439453125,
+                -0.439453125,
+                -0.439453125,
+                0
+              ]
+            },
+            "local": {
+              "support": 2,
+              "gain": 0.8858306371892891,
+              "desired": 0.829544962425195,
+              "shift": 0.829544962425195,
+              "tilt": 0.6042968750000002,
+              "first_difference": null,
+              "origin": [
+                0,
+                -0.703125,
+                -0.703125,
+                -0.703125,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "seed": 174906,
+          "owner": "learn",
+          "group": 0,
+          "offer": 5,
+          "controls": {
+            "recall": {
+              "support": 3,
+              "gain": 0.8932425907979568,
+              "desired": 0.9408756887025408,
+              "shift": 0.9408756887025408,
+              "tilt": 0.16484375000000018,
+              "first_difference": null,
+              "origin": [
+                0,
+                -0.87890625,
+                -0.87890625,
+                -0.87890625,
+                0
+              ]
+            },
+            "pool": {
+              "support": 5,
+              "gain": 0.8932425907979568,
+              "desired": 1.202556979093451,
+              "shift": 1.202556979093451,
+              "tilt": -0.09882812499999982,
+              "first_difference": 8,
+              "origin": [
+                0,
+                -0.966796875,
+                -0.966796875,
+                -0.966796875,
+                0
+              ]
+            },
+            "wrong": {
+              "support": 2,
+              "gain": 0.8932425907979568,
+              "desired": 1.600946306911943,
+              "shift": 1.5,
+              "tilt": -0.3624999999999998,
+              "first_difference": 8,
+              "origin": [
+                0,
+                -1.0546875,
+                -1.0546875,
+                -1.0546875,
+                0
+              ]
+            },
+            "empty": {
+              "support": 0,
+              "gain": 0.8932425907979568,
+              "desired": 0.0,
+              "shift": 0.15823216173165666,
+              "tilt": 0.8679687500000002,
+              "first_difference": 9,
+              "origin": [
+                0,
+                -0.615234375,
+                -0.615234375,
+                -0.615234375,
+                0
+              ]
+            },
+            "local": {
+              "support": 3,
+              "gain": 0.8869970088051393,
+              "desired": 1.096622010714404,
+              "shift": 1.096622010714404,
+              "tilt": -0.09882812499999982,
+              "first_difference": 8,
+              "origin": [
+                0,
+                -0.966796875,
+                -0.966796875,
+                -0.966796875,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "seed": 174914,
+          "owner": "learn",
+          "group": 1,
+          "offer": 4,
+          "controls": {
+            "recall": {
+              "support": 2,
+              "gain": 0.8771670103865379,
+              "desired": 1.563792930791112,
+              "shift": 1.5,
+              "tilt": -0.6375000000000002,
+              "first_difference": null,
+              "origin": [
+                0,
+                1.0546875,
+                1.0546875,
+                1.0546875,
+                0
+              ]
+            },
+            "pool": {
+              "support": 3,
+              "gain": 0.8771670103865379,
+              "desired": 1.0170444319504268,
+              "shift": 1.0170444319504268,
+              "tilt": -0.19804687500000018,
+              "first_difference": 38,
+              "origin": [
+                0,
+                1.23046875,
+                1.23046875,
+                1.23046875,
+                0
+              ]
+            },
+            "wrong": {
+              "support": 2,
+              "gain": 0.8771670103865379,
+              "desired": 0.38584093635184413,
+              "shift": 0.7,
+              "tilt": 0.06562499999999982,
+              "first_difference": 38,
+              "origin": [
+                0,
+                1.318359375,
+                1.318359375,
+                1.318359375,
+                0
+              ]
+            },
+            "empty": {
+              "support": 0,
+              "gain": 0.8771670103865379,
+              "desired": 0.0,
+              "shift": 0.7,
+              "tilt": 0.06562499999999982,
+              "first_difference": 38,
+              "origin": [
+                0,
+                1.318359375,
+                1.318359375,
+                1.318359375,
+                0
+              ]
+            },
+            "local": {
+              "support": 1,
+              "gain": 0.8731852964195328,
+              "desired": 1.5056264577686338,
+              "shift": 1.5,
+              "tilt": -0.6375000000000002,
+              "first_difference": null,
+              "origin": [
+                0,
+                1.0546875,
+                1.0546875,
+                1.0546875,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "seed": 174915,
+          "owner": "learn",
+          "group": 1,
+          "offer": 5,
+          "controls": {
+            "recall": {
+              "support": 3,
+              "gain": 0.8778518394002959,
+              "desired": 1.524202600163668,
+              "shift": 1.5,
+              "tilt": -0.9011718750000002,
+              "first_difference": null,
+              "origin": [
+                0,
+                0.966796875,
+                0.966796875,
+                0.966796875,
+                0
+              ]
+            },
+            "pool": {
+              "support": 4,
+              "gain": 0.8778518394002959,
+              "desired": 1.4221443112303096,
+              "shift": 1.4221443112303096,
+              "tilt": -0.9011718750000002,
+              "first_difference": null,
+              "origin": [
+                0,
+                0.966796875,
+                0.966796875,
+                0.966796875,
+                0
+              ]
+            },
+            "wrong": {
+              "support": 2,
+              "gain": 0.8778518394002959,
+              "desired": 0.39615173106633506,
+              "shift": 0.39615173106633506,
+              "tilt": 0.06562499999999982,
+              "first_difference": 2,
+              "origin": [
+                0,
+                1.318359375,
+                1.318359375,
+                1.318359375,
+                0
+              ]
+            },
+            "empty": {
+              "support": 0,
+              "gain": 0.8778518394002959,
+              "desired": 0.0,
+              "shift": 0.21704443195042677,
+              "tilt": 0.3292968749999998,
+              "first_difference": 2,
+              "origin": [
+                0,
+                1.40625,
+                1.40625,
+                1.40625,
+                0
+              ]
+            },
+            "local": {
+              "support": 2,
+              "gain": 0.8749588022125225,
+              "desired": 1.4989484532355437,
+              "shift": 1.4989484532355437,
+              "tilt": -0.9011718750000002,
+              "first_difference": null,
+              "origin": [
+                0,
+                0.966796875,
+                0.966796875,
+                0.966796875,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "seed": 174923,
+          "owner": "learn",
+          "group": 2,
+          "offer": 4,
+          "controls": {
+            "recall": {
+              "support": 2,
+              "gain": 0.8997690051116054,
+              "desired": -1.7766858850033338,
+              "shift": -1.5,
+              "tilt": -0.3042968749999999,
+              "first_difference": null,
+              "origin": [
+                0,
+                0.703125,
+                0.703125,
+                0.703125,
+                0
+              ]
+            },
+            "pool": {
+              "support": 4,
+              "gain": 0.8997690051116054,
+              "desired": -1.9211929705110329,
+              "shift": -1.5,
+              "tilt": -0.3042968749999999,
+              "first_difference": null,
+              "origin": [
+                0,
+                0.703125,
+                0.703125,
+                0.703125,
+                0
+              ]
+            },
+            "wrong": {
+              "support": 2,
+              "gain": 0.8997690051116054,
+              "desired": -2.2070285044366207,
+              "shift": -1.5,
+              "tilt": -0.3042968749999999,
+              "first_difference": null,
+              "origin": [
+                0,
+                0.703125,
+                0.703125,
+                0.703125,
+                0
+              ]
+            },
+            "empty": {
+              "support": 0,
+              "gain": 0.8997690051116054,
+              "desired": 0.0,
+              "shift": -0.3378017774923272,
+              "tilt": -1.446875,
+              "first_difference": 32,
+              "origin": [
+                0,
+                0.263671875,
+                0.263671875,
+                0.263671875,
+                0
+              ]
+            },
+            "local": {
+              "support": 2,
+              "gain": 0.946216431907663,
+              "desired": -1.6573208011958327,
+              "shift": -1.5,
+              "tilt": -0.3042968749999999,
+              "first_difference": null,
+              "origin": [
+                0,
+                0.703125,
+                0.703125,
+                0.703125,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "seed": 174924,
+          "owner": "learn",
+          "group": 2,
+          "offer": 5,
+          "controls": {
+            "recall": {
+              "support": 3,
+              "gain": 0.8972096607548952,
+              "desired": -1.792772183562485,
+              "shift": -1.5,
+              "tilt": -0.3042968749999999,
+              "first_difference": null,
+              "origin": [
+                0,
+                0.703125,
+                0.703125,
+                0.703125,
+                0
+              ]
+            },
+            "pool": {
+              "support": 5,
+              "gain": 0.8972096607548952,
+              "desired": -1.8674878163365909,
+              "shift": -1.5,
+              "tilt": -0.3042968749999999,
+              "first_difference": null,
+              "origin": [
+                0,
+                0.703125,
+                0.703125,
+                0.703125,
+                0
+              ]
+            },
+            "wrong": {
+              "support": 2,
+              "gain": 0.8972096607548952,
+              "desired": -2.242615863302503,
+              "shift": -1.5,
+              "tilt": -0.3042968749999999,
+              "first_difference": null,
+              "origin": [
+                0,
+                0.703125,
+                0.703125,
+                0.703125,
+                0
+              ]
+            },
+            "empty": {
+              "support": 0,
+              "gain": 0.8972096607548952,
+              "desired": 0.0,
+              "shift": -0.7,
+              "tilt": -0.9195312499999999,
+              "first_difference": 30,
+              "origin": [
+                0,
+                0.439453125,
+                0.439453125,
+                0.439453125,
+                0
+              ]
+            },
+            "local": {
+              "support": 3,
+              "gain": 0.9037719160642778,
+              "desired": -1.774824719716385,
+              "shift": -1.5,
+              "tilt": -0.3042968749999999,
+              "first_difference": null,
+              "origin": [
+                0,
+                0.703125,
+                0.703125,
+                0.703125,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "seed": 174932,
+          "owner": "learn",
+          "group": 3,
+          "offer": 4,
+          "controls": {
+            "recall": {
+              "support": 2,
+              "gain": 0.8907373617484499,
+              "desired": 0.015107696622108783,
+              "shift": 0.015107696622108783,
+              "tilt": 0.07382812499999991,
+              "first_difference": null,
+              "origin": [
+                0,
+                -1.142578125,
+                -1.142578125,
+                -1.142578125,
+                0
+              ]
+            },
+            "pool": {
+              "support": 4,
+              "gain": 0.8907373617484499,
+              "desired": 0.6724089047024808,
+              "shift": 0.3926554916354221,
+              "tilt": -0.10195312500000009,
+              "first_difference": 1,
+              "origin": [
+                0,
+                -1.23046875,
+                -1.23046875,
+                -1.23046875,
+                0
+              ]
+            },
+            "wrong": {
+              "support": 2,
+              "gain": 0.8907373617484499,
+              "desired": 1.3682787804366254,
+              "shift": 0.3926554916354221,
+              "tilt": -0.10195312500000009,
+              "first_difference": 1,
+              "origin": [
+                0,
+                -1.23046875,
+                -1.23046875,
+                -1.23046875,
+                0
+              ]
+            },
+            "empty": {
+              "support": 0,
+              "gain": 0.8907373617484499,
+              "desired": 0.0,
+              "shift": 0.0,
+              "tilt": 0.07382812499999991,
+              "first_difference": null,
+              "origin": [
+                0,
+                -1.142578125,
+                -1.142578125,
+                -1.142578125,
+                0
+              ]
+            },
+            "local": {
+              "support": 2,
+              "gain": 0.892808625177875,
+              "desired": 0.000985496035320534,
+              "shift": 0.000985496035320534,
+              "tilt": 0.07382812499999991,
+              "first_difference": null,
+              "origin": [
+                0,
+                -1.142578125,
+                -1.142578125,
+                -1.142578125,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "seed": 174933,
+          "owner": "learn",
+          "group": 3,
+          "offer": 5,
+          "controls": {
+            "recall": {
+              "support": 3,
+              "gain": 0.8886979217660548,
+              "desired": 0.10570064146773618,
+              "shift": 0.10570064146773618,
+              "tilt": 0.07382812499999991,
+              "first_difference": null,
+              "origin": [
+                0,
+                -1.142578125,
+                -1.142578125,
+                -1.142578125,
+                0
+              ]
+            },
+            "pool": {
+              "support": 5,
+              "gain": 0.8886979217660548,
+              "desired": 0.12257457053546096,
+              "shift": 0.12257457053546096,
+              "tilt": 0.07382812499999991,
+              "first_difference": null,
+              "origin": [
+                0,
+                -1.142578125,
+                -1.142578125,
+                -1.142578125,
+                0
+              ]
+            },
+            "wrong": {
+              "support": 2,
+              "gain": 0.8886979217660548,
+              "desired": 1.2909922037544102,
+              "shift": 1.1926554916354222,
+              "tilt": -0.8929687500000001,
+              "first_difference": 0,
+              "origin": [
+                0,
+                -1.494140625,
+                -1.494140625,
+                -1.494140625,
+                0
+              ]
+            },
+            "empty": {
+              "support": 0,
+              "gain": 0.8886979217660548,
+              "desired": 0.0,
+              "shift": 0.0,
+              "tilt": 0.07382812499999991,
+              "first_difference": null,
+              "origin": [
+                0,
+                -1.142578125,
+                -1.142578125,
+                -1.142578125,
+                0
+              ]
+            },
+            "local": {
+              "support": 3,
+              "gain": 0.8887698878420166,
+              "desired": 0.033203009574650055,
+              "shift": 0.033203009574650055,
+              "tilt": 0.07382812499999991,
+              "first_difference": null,
+              "origin": [
+                0,
+                -1.142578125,
+                -1.142578125,
+                -1.142578125,
+                0
+              ]
+            }
+          }
+        }
+      ],
+      "both": {
+        "recall": {
+          "tilt": 0.38300781250000004,
+          "changed_proposal": 0,
+          "changed_shift": 0,
+          "changed_command": 0,
+          "changed_tilt": 0
+        },
+        "pool": {
+          "tilt": 0.290380859375,
+          "changed_proposal": 8,
+          "changed_shift": 6,
+          "changed_command": 4,
+          "changed_tilt": 4
+        },
+        "wrong": {
+          "tilt": 0.30473632812499996,
+          "changed_proposal": 8,
+          "changed_shift": 6,
+          "changed_command": 6,
+          "changed_tilt": 6
+        },
+        "empty": {
+          "tilt": 0.624560546875,
+          "changed_proposal": 8,
+          "changed_shift": 8,
+          "changed_command": 6,
+          "changed_tilt": 6
+        },
+        "local": {
+          "tilt": 0.374755859375,
+          "changed_proposal": 8,
+          "changed_shift": 5,
+          "changed_command": 1,
+          "changed_tilt": 1
+        }
+      },
+      "first": {
+        "recall": {
+          "tilt": 0.40498046875000004,
+          "changed_proposal": 0,
+          "changed_shift": 0,
+          "changed_command": 0,
+          "changed_tilt": 0
+        },
+        "pool": {
+          "tilt": 0.2362304687500001,
+          "changed_proposal": 4,
+          "changed_shift": 3,
+          "changed_command": 3,
+          "changed_tilt": 3
+        },
+        "wrong": {
+          "tilt": 0.203125,
+          "changed_proposal": 4,
+          "changed_shift": 3,
+          "changed_command": 3,
+          "changed_tilt": 3
+        },
+        "empty": {
+          "tilt": 0.70146484375,
+          "changed_proposal": 4,
+          "changed_shift": 4,
+          "changed_command": 3,
+          "changed_tilt": 3
+        },
+        "local": {
+          "tilt": 0.40498046875000004,
+          "changed_proposal": 4,
+          "changed_shift": 2,
+          "changed_command": 0,
+          "changed_tilt": 0
+        }
+      }
+    }
+  },
+  "cpu": 23.804790344,
+  "pins": {
+    "artifacts/cl1779_wrist_recall/DELIVERY.md": "1dc66ffc1337306e04d20b86110586d603ba2671934747d7b35378a2c24ba194",
+    "artifacts/cl1417_wrist_prior/results.json": "14ea4ed3ee231cedbec31a73dcdc8856a0e8fc557c5aa3f05fd0284d4d1522dd",
+    "scripts/continual/wrist_recall_delivery.py": "b86b70b01e5ee750abebdc1460be432c61c2d6d3902d2405f671ade1c19035c6",
+    "scripts/continual/wrist_recall.py": "df14623fe5b2de98304bfeab161438e56fcca4831e0af2498814fd44b4014be4",
+    "scripts/continual/posture_evidence.py": "0ec45685548d5e58dd93a4a6e3cac7cf1fe160d23cdfa1762518bdaab70c6266",
+    "scripts/continual/resting_pitch.py": "ca25b4d57ddbc167715f1bd4ec3e1d040317bc180fb1bf2d1938a001c118cdd5",
+    "scripts/continual/wrist_recall_score.py": "b4bd908d71708b0da5ba73391e08bc91375b8b92d2d4d71c0bf171b3b236bef9",
+    "scripts/continual/wrist_recall_delivery.cjs": "0f5379ec8beedd772262529b4b392f49ef9a4e0de592b12d6dbfa3d58c0ef0d3",
+    "scripts/continual/remount_play.cjs": "9fc5306ac1b53c972904786ebb104c7d78cf8ac0e5c3f04a0b92690bb3f47864",
+    "scripts/continual/return_motion.cjs": "fb32fa2bc1e124f32adaa53cd25118a45cf4e3b80ee558e6b5c49cc6bd00deee",
+    "scripts/continual/plant_switch.cjs": "5c7a9022586fb778f2280ff3045b7681255291ecd553fd39ab94872f206d1703",
+    "scripts/continual/recall_plant.cjs": "1fde1d60f426d833b21df4ddf2e6b731efc278f31aa782877bd1684e1e5bd959",
+    "scripts/continual/recorded_motion.cjs": "b62633971ad94ca4bc26839639bd8e7bc4c4e6f6dc6a30b21fa996c3cefe4d1e",
+    "scripts/continual/lag_probe.cjs": "70305baa03349c8768ccaf7d9da29fe8710ae8223046cb9d1ec7c83f7098bdbc",
+    "scripts/continual/execution_memory.cjs": "8be68ec7ae5d92da4f6951f710b04c52ce2b1e6899dc172b6d7d3ab2a57864f6",
+    "artifacts/cl1779_wrist_recall/recall-0.json.gz": "efa25cbe9aa65c6b42f9c572189e0fa1a2298fe13db30226094ae9ce5b0e33ff",
+    "artifacts/cl1779_wrist_recall/cost-recall-0.json": "0f6413b59082862ec6f2713da068126a6b51358b806872e7b8d72688dee1fd14",
+    "artifacts/cl1779_wrist_recall/recall-1.json.gz": "eff6efd5dec2f1ad181c19e4706ce681e85dfc67de40f228f9f312c6d873feab",
+    "artifacts/cl1779_wrist_recall/cost-recall-1.json": "ef353131ac7b57acc6104aed1600eda3c0fe75dec1de0fb535841269818169ed",
+    "artifacts/cl1779_wrist_recall/recall-2.json.gz": "06cdf1f1d633b20f16fad6f25dea29923dbf7e1fd213200b5bc78b6d34853ed2",
+    "artifacts/cl1779_wrist_recall/cost-recall-2.json": "06e8c0037a35724896336a76b786cff59887125a8eb32775ce3bb5b4b790f44b",
+    "artifacts/cl1749_remount_response/learn-0.json.gz": "5a38ff92b84da4cd98e737df11b09f9226b6926738606c92021cdec691ecdec4",
+    "artifacts/cl1749_remount_response/cost-learn-0.json": "d01f5dea85c35968db45dc8786a2e00d2085d190df76c93a4940c27c335d22cf",
+    "artifacts/cl1749_remount_response/learn-1.json.gz": "4ddef68b42351a129689cf7b36d3103f011f31ec1c17b2b1ba025abef456f8b1",
+    "artifacts/cl1749_remount_response/cost-learn-1.json": "0252ddd148fac042493b883fce7ea6321638bd4878a6be49490fb8f17233d375",
+    "artifacts/cl1749_remount_response/learn-2.json.gz": "f9f890f907dd5c33f90db34ef6a3c236381244f6cbd9b673b446093d1203a0db",
+    "artifacts/cl1749_remount_response/cost-learn-2.json": "8412f4a8d324ded2fd3169710367f23efbfafe667ae294605dd21c716b21c5f1",
+    "artifacts/cl1749_remount_response/learn-3.json.gz": "6452fd3644e07f05b8d086e229c7111e3971796f2b4a47f529d5cfd60dd1b429",
+    "artifacts/cl1749_remount_response/cost-learn-3.json": "72b5bbe13a0928cda900e6b374d9631acc3130a7849a6180a440374384082875"
+  }
+}

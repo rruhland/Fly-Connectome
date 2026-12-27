@@ -1,0 +1,7 @@
+# CL1780 · Can the weak return leave a second usable flight?
+
+Diagnostic only. Use all .62 cases in the 88 later CL1755 reference films and the 24 CL1774 ordinary attempts. Include holds and misses. Replay the ordinary active policy and require exact command agreement. Use the original optical and permission stream, recompute arm feedback, motion and contacts with each change. Keep timing, joint and acceleration envelopes. The search gets outcomes for its own release. It cannot play an unseen one.
+
+Independently from activation, the first observed rise, or two readings from the rebound, optimize a smooth addition to rates on three pitch joints, retaining the earlier feedback policy and reference candidate. Eight batches of 51 including paired proposals and carry. Favor the lowest rise in each consecutive prefix after the free impact at nominal timing and ±10 ms arm shifts. Also score powered and height-only lengths, motion and travel after expiry. Rescore the best and the best with no more rapid measured or issued turns and no more than .2 extra degree of post-expiry travel on 13 phases. Require all contacts before original expiry. A moving camera and a different optical revision can change the answer in actual play.
+
+If at least four more timing-robust 45 mm pairs are found with quiet motion, learn coordinated rates across arms for that window. Otherwise check the size and cause of the deficit before assuming the material or hardware allows a second such flight. No settings changes, qualification or real arm access.

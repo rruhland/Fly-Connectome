@@ -1,0 +1,555 @@
+{
+  "pins": {
+    "scripts/continual/forecast_competition.py": "d5fc215a2e8490ab049ee9400449c4cd5d7cc23673afd0f7a04728c6eb89bd96",
+    "scripts/continual/grip_play_replay.py": "3dcce8a10ba01db0cbcd4368982929dd6e963bae6a1551a7a9612b9ee5c2855b",
+    "scripts/continual/rally_reuse_complete.py": "2096088bbd134c0c77dcefd47f3a7c5fc7991e31cf7012fd83c1092ac2f9ba55",
+    "scripts/continual/rally_reuse_replay.py": "5b66b274e31040730c2c376d05e9a1de88db036ef24d82ada46278a560f40499",
+    "scripts/continual/rally_reuse_score.py": "310b044ee1ccea91664b9ca99b27667b822033b76805b71abff48b8ef046ffc4",
+    "scripts/experimental/tt1188_switch_witness.py": "8917aeecadcaa9bbf57b2433c0669f5827025eaceb424e7bc0e0f0d1a78453cf",
+    "scripts/experimental/tt2260_low_after_high.py": "f1d5a565650ecf9ac4b7e3a222695c3f0c1275683fed4bd659d47b397762b9fd",
+    "artifacts/cl1777_rally_reuse/AUDIT.md": "2b7ab4fe77d8b2730912c64c66b9fefb60ddacb08de69bdf65e7820afe56f6af",
+    "artifacts/cl1777_rally_reuse/EXTENSION.md": "757f2a0ccd0b5289c7f67233f2b69b4c93d055f67016c0ed75fe97f761df59f0",
+    "artifacts/cl1777_rally_reuse/extension.json.gz": "70810bef37e0e6b6dd0101d6487c2eabe8810044da0a5462dc6dcf1d2f5e865b",
+    "artifacts/cl1777_rally_reuse/games.json.gz": "260a1fd9493b47505bb64fe4f91ec11dbe248c84348dc598e94f3b26ecd08f6e"
+  },
+  "commands": {
+    "original": 29139,
+    "update": 33576,
+    "fixed": 32578,
+    "reset": 32578
+  },
+  "schedule": [
+    "914-1-fixed",
+    "914-20-fixed",
+    "914-23-update",
+    "914-23-fixed",
+    "1102-0-update",
+    "1102-4-update",
+    "1102-4-fixed",
+    "1102-11-update",
+    "1102-15-update",
+    "1102-15-fixed",
+    "1102-20-update",
+    "1102-22-update",
+    "1102-22-fixed",
+    "914-8-update",
+    "914-10-update",
+    "914-6-update",
+    "914-7-update",
+    "914-13-update",
+    "914-14-update",
+    "914-17-update",
+    "914-18-update",
+    "914-19-update",
+    "914-21-update",
+    "1102-1-update",
+    "1102-7-update",
+    "1102-8-update",
+    "1102-9-update",
+    "1102-12-update",
+    "1102-13-update",
+    "1102-14-update",
+    "1102-16-update",
+    "1102-17-update",
+    "1102-21-update"
+  ],
+  "proofs": {
+    "914-1-fixed": [
+      {
+        "steps": 196,
+        "count": {
+          "opening": 0,
+          "peak": 1,
+          "closing": 1,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 4,
+        "events": "0d11df01e28de372b31fc41b5f0c63470f251ca53d711a6807888384897d04a9",
+        "placements": "5e041c87f7628602d37ace7dba5d725920ba93bf85a3d1e73586008020cc3d9a"
+      }
+    ],
+    "914-20-fixed": [
+      {
+        "steps": 1017,
+        "count": {
+          "opening": 0,
+          "peak": 8,
+          "closing": 8,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 17,
+        "events": "d05032c5731b1f5a06dc96c1d4153d32c71c6779896eeaceb096a466714fd6d0",
+        "placements": "c4d4156bff04a4b922a0f81eb7863db6a02571999849ae422a1087ec0ca12fb1"
+      }
+    ],
+    "914-23-update": [
+      {
+        "steps": 1821,
+        "count": {
+          "opening": 0,
+          "peak": 16,
+          "closing": 16,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 33,
+        "events": "f0c4c84c09ef98bf53a17ea39d2139bf051d225b933ce97a1852460e6f745ebf",
+        "placements": "40c91cd4706b097c85aba2a812894b01196b90dffa9f5c626277d4f149ec0831"
+      }
+    ],
+    "914-23-fixed": [
+      {
+        "steps": 1411,
+        "count": {
+          "opening": 0,
+          "peak": 12,
+          "closing": 12,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 25,
+        "events": "1b71eb474cf1fb0e21609c9ed040464644ac0a99bc0254bde6b8bbe638973915",
+        "placements": "963e185dc7bdbacf13638bb95406c3d9a2375275c1864c626a452a24f1e1cfdd"
+      }
+    ],
+    "1102-0-update": [
+      {
+        "steps": 296,
+        "count": {
+          "opening": 0,
+          "peak": 2,
+          "closing": 2,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 6,
+        "events": "ba55ea8dd29b1b505fa3a7ef5c125abf12c32515bfa262e8e63663906a00e446",
+        "placements": "2e87cdc116322742fee95cb27df578e086aa0ef8779db5b697f089f61ce7267b"
+      }
+    ],
+    "1102-4-update": [
+      {
+        "steps": 1009,
+        "count": {
+          "opening": 0,
+          "peak": 9,
+          "closing": 9,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 20,
+        "events": "5c34ab074628c01ed5d2bafd713a86322cf1d6a9c9d88dad1c58af700f3e6e50",
+        "placements": "8473c7341924b08a28958c528d129b30f39660e7836ffc3f4d834b3429e24d3e"
+      }
+    ],
+    "1102-4-fixed": [
+      {
+        "steps": 924,
+        "count": {
+          "opening": 0,
+          "peak": 8,
+          "closing": 8,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 17,
+        "events": "f6beec78275e60bd0723641922f3fc81d7cbc56c91dd300fe5a319091ff834a0",
+        "placements": "87c2b4fb1c3c8eba962febc2c9e046362605e0761262b254961136ee0b3c02a1"
+      }
+    ],
+    "1102-11-update": [
+      {
+        "steps": 624,
+        "count": {
+          "opening": 0,
+          "peak": 5,
+          "closing": 5,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 12,
+        "events": "67aafdcbd1f944700b35fad5767a6ecff7828237df5001c247175a065547393c",
+        "placements": "099c632aac966358479beb95a41dcd9c706d4a1403bfd9bc586f68aeba9a3d8a"
+      }
+    ],
+    "1102-15-update": [
+      {
+        "steps": 3309,
+        "count": {
+          "opening": 0,
+          "peak": 30,
+          "closing": 30,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 62,
+        "events": "014f22a30a61dcd4f575b9403dddb781fc2a4151062fb4ed94a06a10b58257e2",
+        "placements": "f20fd08d53076dcb318b92e58b62b525c5881a248e5d096466a9a36edea34ea3"
+      }
+    ],
+    "1102-15-fixed": [
+      {
+        "steps": 3265,
+        "count": {
+          "opening": 0,
+          "peak": 30,
+          "closing": 30,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 61,
+        "events": "069427cd65def13d14ede2a0a654a459f73a660b637979418a06584c1eaa273d",
+        "placements": "5df2e56e87c5eab15b695812928b5cf65db8ecb134a4d9b4f172de99c2e2eefe"
+      }
+    ],
+    "1102-20-update": [
+      {
+        "steps": 497,
+        "count": {
+          "opening": 0,
+          "peak": 4,
+          "closing": 4,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 9,
+        "events": "782d2ed42d1aadecd0d997efd523296656c6684749f4554c222592f300d61352",
+        "placements": "bf338022d79380344eaa83e764faffc84f4754aa4e91fa67ce667ed30f3375aa"
+      }
+    ],
+    "1102-22-update": [
+      {
+        "steps": 1394,
+        "count": {
+          "opening": 0,
+          "peak": 13,
+          "closing": 13,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 27,
+        "events": "188743c721dcadd3676e40bd063281444be860b5901465b995ad0dab09cecb5b",
+        "placements": "4f5ac71047ddb385542ac1616b5fb49b5e60adc8dc1a5570f82c58e0998b8798"
+      }
+    ],
+    "1102-22-fixed": [
+      {
+        "steps": 1292,
+        "count": {
+          "opening": 0,
+          "peak": 11,
+          "closing": 11,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 24,
+        "events": "548864eb8d155c3b0402783a36fb08789dfa3dc42d632b68ca75b18701ce7809",
+        "placements": "af54c3c6e04ab821ca02d9ccea52d04ff407600e9467796d09311b4bb070a578"
+      }
+    ],
+    "914-8-update": [
+      {
+        "steps": 801,
+        "count": {
+          "opening": 0,
+          "peak": 7,
+          "closing": 7,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 15,
+        "events": "d3bc91756af229b669e440dd03d5d5de36d9994503ba54ce42c9f544449b1ac7",
+        "placements": "20febda0995cadcb40b65c77d79072701c033c3c9f510e0ca00da4738d8790e3"
+      }
+    ],
+    "914-10-update": [
+      {
+        "steps": 1363,
+        "count": {
+          "opening": 0,
+          "peak": 12,
+          "closing": 12,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 25,
+        "events": "ccdbd57eb06e22f51d3ac17d72d5f38a1223ee34b79d86155cec7e410a6c4f6a",
+        "placements": "ccc45c711b53cc7348e024b1c50b326311516def13475fbc4fa2994ba3fe5be6"
+      }
+    ],
+    "914-6-update": [
+      {
+        "steps": 245,
+        "count": {
+          "opening": 0,
+          "peak": 1,
+          "closing": 1,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 3,
+        "events": "337a49b044a47ac474739fae6ca89e166aeeb2c9ee8e9905c1ce740e6a6edc70",
+        "placements": "7a708b309fb054baee8dbea5232f54813341e63b24899865f06e6cb2866bcf6b"
+      }
+    ],
+    "914-7-update": [
+      {
+        "steps": 2477,
+        "count": {
+          "opening": 0,
+          "peak": 23,
+          "closing": 23,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 48,
+        "events": "378b69f97e049b3037d0ea1dc8a9c410cb0ea9bde1955aeb765ec48daa1b5949",
+        "placements": "2a3dfcc9e966717498cc72ac740c6947646fda0381ef12ff8a31adfdb60bee0f"
+      }
+    ],
+    "914-13-update": [
+      {
+        "steps": 587,
+        "count": {
+          "opening": 0,
+          "peak": 5,
+          "closing": 5,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 11,
+        "events": "1c9c5be4057f664de8dc1796620f7acbcccc04c9d0a034d3ea2a163ecacc725e",
+        "placements": "8b153caaefae5ad8a157bbb53c44096d28a500349d5d0da7a81e30b39ae94912"
+      }
+    ],
+    "914-14-update": [
+      {
+        "steps": 877,
+        "count": {
+          "opening": 0,
+          "peak": 7,
+          "closing": 7,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 15,
+        "events": "67e3f04a4aadff414a93c785471089ddcde58d3bcb32b37db9d9200b61592f45",
+        "placements": "fe0628d76ba086f0ab6595092f4f8ff04cd0064c31d7c73b3c48ba2007565bf9"
+      }
+    ],
+    "914-17-update": [
+      {
+        "steps": 1036,
+        "count": {
+          "opening": 0,
+          "peak": 9,
+          "closing": 9,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 20,
+        "events": "1e81a62df1b2079d9400a6292847bc302cd5c055f8d4ac7571d3dc325c5ab9b7",
+        "placements": "168ac81724893f2304afe980b578aef954916dd3e20a937ecf5777de080f18fe"
+      }
+    ],
+    "914-18-update": [
+      {
+        "steps": 905,
+        "count": {
+          "opening": 0,
+          "peak": 8,
+          "closing": 8,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 17,
+        "events": "b451b71cf20171ed5416f0dbd171a5f509a24bbcd65794f3aa48a12dd23cbab7",
+        "placements": "3916884cea0a27d6f95f0400c700eb52ef92e032f96e395999d25c94f5f25db6"
+      }
+    ],
+    "914-19-update": [
+      {
+        "steps": 696,
+        "count": {
+          "opening": 0,
+          "peak": 6,
+          "closing": 6,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 13,
+        "events": "15fdb51105858b45ada1defe93b913b62c3ec676afd61967949ba18cd3523521",
+        "placements": "f5e94ccce1027429467b18f246c15a21bbdf94cf71d4a52784b986fb02c51dc8"
+      }
+    ],
+    "914-21-update": [
+      {
+        "steps": 991,
+        "count": {
+          "opening": 0,
+          "peak": 8,
+          "closing": 8,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 18,
+        "events": "bd0116f0291845d5f9741420a7580bfc33b88bb0ea2d14fe868eb0663fc35e14",
+        "placements": "5492f8e5505af8d8aaa2cd6a7b3733a301190a7a74b9fa0a6a49dc8b33456adc"
+      }
+    ],
+    "1102-1-update": [
+      {
+        "steps": 227,
+        "count": {
+          "opening": 0,
+          "peak": 1,
+          "closing": 1,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 4,
+        "events": "712a2cb15ccf98064cda723f9798104df81a6cb388d3f2182e3d85a1b310b523",
+        "placements": "2e317aa86463238340eb0e13a5704790db701a30791ff6698fbb2798973cc9d0"
+      }
+    ],
+    "1102-7-update": [
+      {
+        "steps": 188,
+        "count": {
+          "opening": 0,
+          "peak": 1,
+          "closing": 1,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 3,
+        "events": "2d164585e1c6c0ddb3109cffe2706c56b516c1b8f6fe187b2b4b66e1c997cb4b",
+        "placements": "ac9369334ee9f8a78c70d5a9fa550a5bd9b16781b7635b6afe96bb0d210cbc52"
+      }
+    ],
+    "1102-8-update": [
+      {
+        "steps": 601,
+        "count": {
+          "opening": 0,
+          "peak": 5,
+          "closing": 5,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "contacts": 11,
+        "events": "6e6cf25e8f9f79de6ef0d986939b40dc5ec64d3fa7cbe760f8c63ad041dd3a25",
+        "placements": "36b87fac22237230d6544d61e720c8955d7414af370f0413dfaa9f9c9aa0e0df"
+      }
+    ]
+  },
+  "budget": 349.2621903820001,
+  "blocked": "1102-9-update",
+  "cpu": 349.306308254
+}
