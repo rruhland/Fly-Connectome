@@ -1,0 +1,3 @@
+# CL1693 · Active roster
+
+Use seeds 169301 + 9g + j with release j in 0 through 5 and hold 8. Pitch −2.9°, +3.1°, −3.4°, +2.6°. Independent wrist offsets, heights 210–260 mm and camera phase. Age shifts of +5, +15, −5 and +20 ms for both cameras after calibration. Alternate ordinary and interrupted views. Lateral launch component up to 55 mm/s with spin up to 9 rad/s for setups 0 and 1, 70 mm/s and 19 rad/s for 2 and 3, auxiliary spin ±3 on all. Begin weak on setups 1 and 2, begin lively otherwise. Two offers, switch for two, restore for two. Response pair .62/.78 on 0 and 1, .60/.80 on 2 and 3. CL1678 family actuator assignments. Ordinary held-ball negatives. No selection by outcome.
