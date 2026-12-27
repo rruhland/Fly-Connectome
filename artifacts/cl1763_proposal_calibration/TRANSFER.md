@@ -1,0 +1,3 @@
+# Supplementary command verification
+
+On the two additional panels, CL914 carry and CL1102 original, the forecast screen made no switches. Verify directly that each of proposal, monitor and divergence reproduces every public command on those games. Start with empty history on each panel, carry the observed statistics without resetting between starts and stop the check at any different write. Only a verified complete trajectory can reuse the original score. No additional simulation. Preserve CL909's original unit-gain comparison separately and reissue it in full if the budget permits. Neither check changes CL930 decisions or settings.

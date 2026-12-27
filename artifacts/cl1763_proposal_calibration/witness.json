@@ -1,0 +1,70 @@
+{
+  "pins": {
+    "artifacts/cl1763_proposal_calibration/games.json.gz": "f2419160ec0adfad06c4725cf614fc6540e17851259fb970aa70f464a2fac00e",
+    "artifacts/cl1763_proposal_calibration/results.json": "c0e1a318a77512bb86408a2c3d864a1557b728a4451dbc3bf3bbabad05df2806",
+    "scripts/continual/proposal_calibration_replay.py": "f228d0f97972e86132ca120c4bbb8988e9de0e798326aebc57b1f285fda1872b",
+    "scripts/experimental/tt1188_switch_witness.py": "8917aeecadcaa9bbf57b2433c0669f5827025eaceb424e7bc0e0f0d1a78453cf",
+    "scripts/continual/grip_play_replay.py": "3dcce8a10ba01db0cbcd4368982929dd6e963bae6a1551a7a9612b9ee5c2855b",
+    "scripts/experimental/tt2260_low_after_high.py": "f1d5a565650ecf9ac4b7e3a222695c3f0c1275683fed4bd659d47b397762b9fd"
+  },
+  "limit": 30,
+  "proofs": {
+    "15-proposal": [
+      {
+        "steps": 732,
+        "contacts": 13,
+        "count": {
+          "opening": 0,
+          "peak": 6,
+          "closing": 6,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "86c10d77ebbe88f605eae510e6daee117bed1beb4bc13bddb9cd74b8812d7ac8",
+        "events": "28d127b347590dfcf974e92d4c05a50282d162d93d9b8758a6bde6a654997798"
+      }
+    ],
+    "15-monitor": [
+      {
+        "steps": 290,
+        "contacts": 6,
+        "count": {
+          "opening": 0,
+          "peak": 2,
+          "closing": 2,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "8381aa1bbb1e3608aa98d204268feb5d0fb75f4ccd6c0743d943a40456ffdc8d",
+        "events": "d8fffcd46374aeaa0088d70566239b4d051f4b6a08fbd96df41081769de947ef"
+      }
+    ],
+    "9-proposal": [
+      {
+        "steps": 1196,
+        "contacts": 22,
+        "count": {
+          "opening": 0,
+          "peak": 10,
+          "closing": 10,
+          "next_opening": null,
+          "own_received_fault": true,
+          "legitimate_opponent_miss": false,
+          "no_delivery": false,
+          "unresolved": false,
+          "reason": "arm_fault"
+        },
+        "placements": "00e3d700df8e1c1d1c809d36613841b9572480eb3a858e188d51b11f78f948c4",
+        "events": "0ee1ab4b6bc72bc1c69cfc4783af7e35a59f47ad8b5ff3d83612a2fcd1db4dce"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1297 @@
+{
+  "activations": 0,
+  "common": 335,
+  "shared": 11,
+  "actors": {
+    "cold": {
+      "total": {
+        "hits": 15,
+        "high": 15,
+        "floor": 13,
+        "strong": 12
+      },
+      "reach": {
+        "hits": [
+          11,
+          4,
+          0,
+          0,
+          0
+        ],
+        "high": [
+          11,
+          4,
+          0,
+          0,
+          0
+        ],
+        "floor": [
+          10,
+          3,
+          0,
+          0,
+          0
+        ],
+        "strong": [
+          9,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "total": {
+          "hits": 15,
+          "high": 15,
+          "floor": 13,
+          "strong": 12
+        },
+        "reach": {
+          "hits": [
+            11,
+            4,
+            0,
+            0,
+            0
+          ],
+          "high": [
+            11,
+            4,
+            0,
+            0,
+            0
+          ],
+          "floor": [
+            10,
+            3,
+            0,
+            0,
+            0
+          ],
+          "strong": [
+            9,
+            3,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "fixed_mismatches": {
+        "hits": [],
+        "high": [],
+        "floor": [],
+        "strong": []
+      },
+      "blocks": [
+        {
+          "hits": 6,
+          "high": 6,
+          "floor": 5,
+          "strong": 5
+        },
+        {
+          "hits": 3,
+          "high": 3,
+          "floor": 3,
+          "strong": 3
+        },
+        {
+          "hits": 6,
+          "high": 6,
+          "floor": 5,
+          "strong": 4
+        }
+      ],
+      "vs_shape": {
+        "hits": {
+          "gained": 0,
+          "lost": 0,
+          "omit_best": 0,
+          "omit_worst": 0,
+          "opening_gains": 0,
+          "opening_losses": 0,
+          "changed": []
+        },
+        "high": {
+          "gained": 0,
+          "lost": 0,
+          "omit_best": 0,
+          "omit_worst": 0,
+          "opening_gains": 0,
+          "opening_losses": 0,
+          "changed": []
+        },
+        "floor": {
+          "gained": 1,
+          "lost": 0,
+          "omit_best": 0,
+          "omit_worst": 1,
+          "opening_gains": 1,
+          "opening_losses": 0,
+          "changed": [
+            175810
+          ]
+        },
+        "strong": {
+          "gained": 1,
+          "lost": 0,
+          "omit_best": 0,
+          "omit_worst": 1,
+          "opening_gains": 1,
+          "opening_losses": 0,
+          "changed": [
+            175811
+          ]
+        }
+      },
+      "forecast": {
+        "setups": 12,
+        "intervals": 60,
+        "first": 0.49035902714243024,
+        "mae": 1.0859936891310416,
+        "shape_reduction": 0.1577701891119304,
+        "shape_better": 8,
+        "omit_best": 0.1287649339381809
+      },
+      "first_changes": [
+        0,
+        1,
+        6,
+        4
+      ],
+      "identical": 1,
+      "updates": 403,
+      "active_updates": 323,
+      "decisions": 341,
+      "removed": 6,
+      "full": {
+        "issued": {
+          "rapid": 15,
+          "speed": 24.617072138017736,
+          "jerk_per_speed": 562.2653589402343
+        },
+        "measured": {
+          "rapid": 7,
+          "speed": 19.916703234793687,
+          "jerk_per_speed": 488.38315216925946
+        }
+      },
+      "common": {
+        "issued": {
+          "rapid": 15,
+          "speed": 24.720439426399633,
+          "jerk_per_speed": 562.3798257812123
+        },
+        "measured": {
+          "rapid": 7,
+          "speed": 20.038800062319282,
+          "jerk_per_speed": 487.66966070392505
+        }
+      },
+      "stops": 12,
+      "extended": 0,
+      "travel": 1.275938344865602,
+      "matched": 11,
+      "matched_travel": 1.275938344865602
+    },
+    "shape": {
+      "total": {
+        "hits": 15,
+        "high": 15,
+        "floor": 14,
+        "strong": 13
+      },
+      "reach": {
+        "hits": [
+          11,
+          4,
+          0,
+          0,
+          0
+        ],
+        "high": [
+          11,
+          4,
+          0,
+          0,
+          0
+        ],
+        "floor": [
+          11,
+          3,
+          0,
+          0,
+          0
+        ],
+        "strong": [
+          10,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "total": {
+          "hits": 15,
+          "high": 15,
+          "floor": 14,
+          "strong": 13
+        },
+        "reach": {
+          "hits": [
+            11,
+            4,
+            0,
+            0,
+            0
+          ],
+          "high": [
+            11,
+            4,
+            0,
+            0,
+            0
+          ],
+          "floor": [
+            11,
+            3,
+            0,
+            0,
+            0
+          ],
+          "strong": [
+            10,
+            3,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "fixed_mismatches": {
+        "hits": [],
+        "high": [],
+        "floor": [],
+        "strong": []
+      },
+      "blocks": [
+        {
+          "hits": 6,
+          "high": 6,
+          "floor": 5,
+          "strong": 5
+        },
+        {
+          "hits": 3,
+          "high": 3,
+          "floor": 3,
+          "strong": 3
+        },
+        {
+          "hits": 6,
+          "high": 6,
+          "floor": 6,
+          "strong": 5
+        }
+      ],
+      "vs_shape": {
+        "hits": {
+          "gained": 0,
+          "lost": 0,
+          "omit_best": 0,
+          "omit_worst": 0,
+          "opening_gains": 0,
+          "opening_losses": 0,
+          "changed": []
+        },
+        "high": {
+          "gained": 0,
+          "lost": 0,
+          "omit_best": 0,
+          "omit_worst": 0,
+          "opening_gains": 0,
+          "opening_losses": 0,
+          "changed": []
+        },
+        "floor": {
+          "gained": 0,
+          "lost": 0,
+          "omit_best": 0,
+          "omit_worst": 0,
+          "opening_gains": 0,
+          "opening_losses": 0,
+          "changed": []
+        },
+        "strong": {
+          "gained": 0,
+          "lost": 0,
+          "omit_best": 0,
+          "omit_worst": 0,
+          "opening_gains": 0,
+          "opening_losses": 0,
+          "changed": []
+        }
+      },
+      "forecast": {
+        "setups": 12,
+        "intervals": 60,
+        "first": 0.1724533430905493,
+        "mae": 0.9146562594224741,
+        "shape_reduction": 0.0,
+        "shape_better": 0,
+        "omit_best": 0.0
+      },
+      "first_changes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "identical": 12,
+      "updates": 414,
+      "active_updates": 336,
+      "decisions": 349,
+      "removed": 6,
+      "full": {
+        "issued": {
+          "rapid": 16,
+          "speed": 24.656620024003338,
+          "jerk_per_speed": 571.6401859414742
+        },
+        "measured": {
+          "rapid": 8,
+          "speed": 19.823002701754298,
+          "jerk_per_speed": 493.58777364368336
+        }
+      },
+      "common": {
+        "issued": {
+          "rapid": 15,
+          "speed": 24.756783394071473,
+          "jerk_per_speed": 572.9591359609853
+        },
+        "measured": {
+          "rapid": 8,
+          "speed": 19.977931876462858,
+          "jerk_per_speed": 494.3474344799411
+        }
+      },
+      "stops": 12,
+      "extended": 1,
+      "travel": 1.289001098782926,
+      "matched": 11,
+      "matched_travel": 1.289001098782926
+    },
+    "boundary": {
+      "total": {
+        "hits": 15,
+        "high": 15,
+        "floor": 13,
+        "strong": 12
+      },
+      "reach": {
+        "hits": [
+          11,
+          4,
+          0,
+          0,
+          0
+        ],
+        "high": [
+          11,
+          4,
+          0,
+          0,
+          0
+        ],
+        "floor": [
+          10,
+          3,
+          0,
+          0,
+          0
+        ],
+        "strong": [
+          9,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "total": {
+          "hits": 15,
+          "high": 15,
+          "floor": 13,
+          "strong": 12
+        },
+        "reach": {
+          "hits": [
+            11,
+            4,
+            0,
+            0,
+            0
+          ],
+          "high": [
+            11,
+            4,
+            0,
+            0,
+            0
+          ],
+          "floor": [
+            10,
+            3,
+            0,
+            0,
+            0
+          ],
+          "strong": [
+            9,
+            3,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "fixed_mismatches": {
+        "hits": [],
+        "high": [],
+        "floor": [],
+        "strong": []
+      },
+      "blocks": [
+        {
+          "hits": 6,
+          "high": 6,
+          "floor": 5,
+          "strong": 5
+        },
+        {
+          "hits": 3,
+          "high": 3,
+          "floor": 3,
+          "strong": 3
+        },
+        {
+          "hits": 6,
+          "high": 6,
+          "floor": 5,
+          "strong": 4
+        }
+      ],
+      "vs_shape": {
+        "hits": {
+          "gained": 0,
+          "lost": 0,
+          "omit_best": 0,
+          "omit_worst": 0,
+          "opening_gains": 0,
+          "opening_losses": 0,
+          "changed": []
+        },
+        "high": {
+          "gained": 0,
+          "lost": 0,
+          "omit_best": 0,
+          "omit_worst": 0,
+          "opening_gains": 0,
+          "opening_losses": 0,
+          "changed": []
+        },
+        "floor": {
+          "gained": 1,
+          "lost": 0,
+          "omit_best": 0,
+          "omit_worst": 1,
+          "opening_gains": 1,
+          "opening_losses": 0,
+          "changed": [
+            175810
+          ]
+        },
+        "strong": {
+          "gained": 1,
+          "lost": 0,
+          "omit_best": 0,
+          "omit_worst": 1,
+          "opening_gains": 1,
+          "opening_losses": 0,
+          "changed": [
+            175811
+          ]
+        }
+      },
+      "forecast": {
+        "setups": 12,
+        "intervals": 60,
+        "first": 0.05555555555555555,
+        "mae": 0.9463041497298826,
+        "shape_reduction": 0.03344367697895254,
+        "shape_better": 7,
+        "omit_best": -0.013631732246086957
+      },
+      "first_changes": [
+        0,
+        1,
+        6,
+        4
+      ],
+      "identical": 1,
+      "updates": 403,
+      "active_updates": 323,
+      "decisions": 341,
+      "removed": 6,
+      "full": {
+        "issued": {
+          "rapid": 15,
+          "speed": 24.637448602479516,
+          "jerk_per_speed": 562.4304505575155
+        },
+        "measured": {
+          "rapid": 7,
+          "speed": 19.93535947696384,
+          "jerk_per_speed": 487.7780080044251
+        }
+      },
+      "common": {
+        "issued": {
+          "rapid": 15,
+          "speed": 24.740815890861416,
+          "jerk_per_speed": 562.5449173984936
+        },
+        "measured": {
+          "rapid": 7,
+          "speed": 20.057456304489435,
+          "jerk_per_speed": 487.06451653909073
+        }
+      },
+      "stops": 12,
+      "extended": 0,
+      "travel": 1.275938344865602,
+      "matched": 11,
+      "matched_travel": 1.275938344865602
+    },
+    "frozen": {
+      "total": {
+        "hits": 17,
+        "high": 17,
+        "floor": 14,
+        "strong": 14
+      },
+      "reach": {
+        "hits": [
+          12,
+          5,
+          0,
+          0,
+          0
+        ],
+        "high": [
+          12,
+          5,
+          0,
+          0,
+          0
+        ],
+        "floor": [
+          11,
+          3,
+          0,
+          0,
+          0
+        ],
+        "strong": [
+          11,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "total": {
+          "hits": 17,
+          "high": 17,
+          "floor": 14,
+          "strong": 14
+        },
+        "reach": {
+          "hits": [
+            12,
+            5,
+            0,
+            0,
+            0
+          ],
+          "high": [
+            12,
+            5,
+            0,
+            0,
+            0
+          ],
+          "floor": [
+            11,
+            3,
+            0,
+            0,
+            0
+          ],
+          "strong": [
+            11,
+            3,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "fixed_mismatches": {
+        "hits": [],
+        "high": [],
+        "floor": [],
+        "strong": []
+      },
+      "blocks": [
+        {
+          "hits": 6,
+          "high": 6,
+          "floor": 5,
+          "strong": 5
+        },
+        {
+          "hits": 5,
+          "high": 5,
+          "floor": 5,
+          "strong": 5
+        },
+        {
+          "hits": 6,
+          "high": 6,
+          "floor": 4,
+          "strong": 4
+        }
+      ],
+      "vs_shape": {
+        "hits": {
+          "gained": 0,
+          "lost": 2,
+          "omit_best": -2,
+          "omit_worst": 0,
+          "opening_gains": 0,
+          "opening_losses": 1,
+          "changed": [
+            175806
+          ]
+        },
+        "high": {
+          "gained": 0,
+          "lost": 2,
+          "omit_best": -2,
+          "omit_worst": 0,
+          "opening_gains": 0,
+          "opening_losses": 1,
+          "changed": [
+            175806
+          ]
+        },
+        "floor": {
+          "gained": 2,
+          "lost": 2,
+          "omit_best": -2,
+          "omit_worst": 2,
+          "opening_gains": 1,
+          "opening_losses": 1,
+          "changed": [
+            175806,
+            175812
+          ]
+        },
+        "strong": {
+          "gained": 2,
+          "lost": 3,
+          "omit_best": -3,
+          "omit_worst": 1,
+          "opening_gains": 1,
+          "opening_losses": 2,
+          "changed": [
+            175806,
+            175810,
+            175812
+          ]
+        }
+      },
+      "forecast": {
+        "setups": 12,
+        "intervals": 60,
+        "first": 0.1724533430905493,
+        "mae": 0.9146562594224741,
+        "shape_reduction": 0.0,
+        "shape_better": 0,
+        "omit_best": 0.0
+      },
+      "first_changes": [
+        0,
+        1,
+        6,
+        5
+      ],
+      "identical": 0,
+      "updates": 0,
+      "active_updates": 0,
+      "decisions": 360,
+      "removed": 6,
+      "full": {
+        "issued": {
+          "rapid": 18,
+          "speed": 24.799191261479105,
+          "jerk_per_speed": 562.7587035746982
+        },
+        "measured": {
+          "rapid": 9,
+          "speed": 19.682287518509753,
+          "jerk_per_speed": 486.5988112789838
+        }
+      },
+      "common": {
+        "issued": {
+          "rapid": 17,
+          "speed": 25.070516335655327,
+          "jerk_per_speed": 564.5419895882947
+        },
+        "measured": {
+          "rapid": 9,
+          "speed": 19.9852259811939,
+          "jerk_per_speed": 487.5421465684484
+        }
+      },
+      "stops": 11,
+      "extended": 0,
+      "travel": 2.0191521271487374,
+      "matched": 11,
+      "matched_travel": 2.0191521271487374
+    },
+    "prior": {
+      "total": {
+        "hits": 15,
+        "high": 15,
+        "floor": 13,
+        "strong": 12
+      },
+      "reach": {
+        "hits": [
+          11,
+          4,
+          0,
+          0,
+          0
+        ],
+        "high": [
+          11,
+          4,
+          0,
+          0,
+          0
+        ],
+        "floor": [
+          10,
+          3,
+          0,
+          0,
+          0
+        ],
+        "strong": [
+          9,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "total": {
+          "hits": 15,
+          "high": 15,
+          "floor": 13,
+          "strong": 12
+        },
+        "reach": {
+          "hits": [
+            11,
+            4,
+            0,
+            0,
+            0
+          ],
+          "high": [
+            11,
+            4,
+            0,
+            0,
+            0
+          ],
+          "floor": [
+            10,
+            3,
+            0,
+            0,
+            0
+          ],
+          "strong": [
+            9,
+            3,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "fixed_mismatches": {
+        "hits": [],
+        "high": [],
+        "floor": [],
+        "strong": []
+      },
+      "blocks": [
+        {
+          "hits": 6,
+          "high": 6,
+          "floor": 5,
+          "strong": 5
+        },
+        {
+          "hits": 3,
+          "high": 3,
+          "floor": 3,
+          "strong": 3
+        },
+        {
+          "hits": 6,
+          "high": 6,
+          "floor": 5,
+          "strong": 4
+        }
+      ],
+      "vs_shape": {
+        "hits": {
+          "gained": 0,
+          "lost": 0,
+          "omit_best": 0,
+          "omit_worst": 0,
+          "opening_gains": 0,
+          "opening_losses": 0,
+          "changed": []
+        },
+        "high": {
+          "gained": 0,
+          "lost": 0,
+          "omit_best": 0,
+          "omit_worst": 0,
+          "opening_gains": 0,
+          "opening_losses": 0,
+          "changed": []
+        },
+        "floor": {
+          "gained": 1,
+          "lost": 0,
+          "omit_best": 0,
+          "omit_worst": 1,
+          "opening_gains": 1,
+          "opening_losses": 0,
+          "changed": [
+            175810
+          ]
+        },
+        "strong": {
+          "gained": 1,
+          "lost": 0,
+          "omit_best": 0,
+          "omit_worst": 1,
+          "opening_gains": 1,
+          "opening_losses": 0,
+          "changed": [
+            175811
+          ]
+        }
+      },
+      "forecast": {
+        "setups": 12,
+        "intervals": 60,
+        "first": 0.23576758256278213,
+        "mae": 1.4863534412562267,
+        "shape_reduction": 0.3846307116230505,
+        "shape_better": 12,
+        "omit_best": 0.5077423608582327
+      },
+      "first_changes": [
+        0,
+        1,
+        5,
+        6
+      ],
+      "identical": 0,
+      "updates": 420,
+      "active_updates": 343,
+      "decisions": 357,
+      "removed": 6,
+      "full": {
+        "issued": {
+          "rapid": 15,
+          "speed": 24.367965593326836,
+          "jerk_per_speed": 556.5740670333854
+        },
+        "measured": {
+          "rapid": 10,
+          "speed": 19.547338695171344,
+          "jerk_per_speed": 484.64399092974224
+        }
+      },
+      "common": {
+        "issued": {
+          "rapid": 15,
+          "speed": 24.579359430164377,
+          "jerk_per_speed": 557.0837637769422
+        },
+        "measured": {
+          "rapid": 8,
+          "speed": 19.83287527680985,
+          "jerk_per_speed": 482.5049832166023
+        }
+      },
+      "stops": 11,
+      "extended": 0,
+      "travel": 1.4441457466334824,
+      "matched": 11,
+      "matched_travel": 1.4441457466334824
+    },
+    "table": {
+      "total": {
+        "hits": 15,
+        "high": 15,
+        "floor": 14,
+        "strong": 13
+      },
+      "reach": {
+        "hits": [
+          11,
+          4,
+          0,
+          0,
+          0
+        ],
+        "high": [
+          11,
+          4,
+          0,
+          0,
+          0
+        ],
+        "floor": [
+          11,
+          3,
+          0,
+          0,
+          0
+        ],
+        "strong": [
+          10,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      "fixed": {
+        "total": {
+          "hits": 15,
+          "high": 15,
+          "floor": 14,
+          "strong": 13
+        },
+        "reach": {
+          "hits": [
+            11,
+            4,
+            0,
+            0,
+            0
+          ],
+          "high": [
+            11,
+            4,
+            0,
+            0,
+            0
+          ],
+          "floor": [
+            11,
+            3,
+            0,
+            0,
+            0
+          ],
+          "strong": [
+            10,
+            3,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "fixed_mismatches": {
+        "hits": [],
+        "high": [],
+        "floor": [],
+        "strong": []
+      },
+      "blocks": [
+        {
+          "hits": 6,
+          "high": 6,
+          "floor": 5,
+          "strong": 5
+        },
+        {
+          "hits": 3,
+          "high": 3,
+          "floor": 3,
+          "strong": 3
+        },
+        {
+          "hits": 6,
+          "high": 6,
+          "floor": 6,
+          "strong": 5
+        }
+      ],
+      "vs_shape": {
+        "hits": {
+          "gained": 0,
+          "lost": 0,
+          "omit_best": 0,
+          "omit_worst": 0,
+          "opening_gains": 0,
+          "opening_losses": 0,
+          "changed": []
+        },
+        "high": {
+          "gained": 0,
+          "lost": 0,
+          "omit_best": 0,
+          "omit_worst": 0,
+          "opening_gains": 0,
+          "opening_losses": 0,
+          "changed": []
+        },
+        "floor": {
+          "gained": 0,
+          "lost": 0,
+          "omit_best": 0,
+          "omit_worst": 0,
+          "opening_gains": 0,
+          "opening_losses": 0,
+          "changed": []
+        },
+        "strong": {
+          "gained": 0,
+          "lost": 0,
+          "omit_best": 0,
+          "omit_worst": 0,
+          "opening_gains": 0,
+          "opening_losses": 0,
+          "changed": []
+        }
+      },
+      "forecast": {
+        "setups": 12,
+        "intervals": 60,
+        "first": 0.17005623907656323,
+        "mae": 0.9680518110135518,
+        "shape_reduction": 0.055157741541924675,
+        "shape_better": 8,
+        "omit_best": 0.025621066207190533
+      },
+      "first_changes": [
+        0,
+        0,
+        8,
+        3
+      ],
+      "identical": 1,
+      "updates": 419,
+      "active_updates": 343,
+      "decisions": 357,
+      "removed": 6,
+      "full": {
+        "issued": {
+          "rapid": 13,
+          "speed": 24.37142575223765,
+          "jerk_per_speed": 561.8414244874
+        },
+        "measured": {
+          "rapid": 8,
+          "speed": 19.673766744652088,
+          "jerk_per_speed": 491.29052712911846
+        }
+      },
+      "common": {
+        "issued": {
+          "rapid": 13,
+          "speed": 24.557678005886125,
+          "jerk_per_speed": 562.8106491766194
+        },
+        "measured": {
+          "rapid": 7,
+          "speed": 19.940371649628826,
+          "jerk_per_speed": 489.4256988649545
+        }
+      },
+      "stops": 11,
+      "extended": 0,
+      "travel": 1.6590884338875327,
+      "matched": 11,
+      "matched_travel": 1.6590884338875327
+    }
+  },
+  "prefix": {
+    "frozen": {
+      "all": {
+        "frozen": {
+          "observed": 60,
+          "one": 1.322312352382219,
+          "increment": 1.4247253212024522,
+          "displacement": 2.012973829083884,
+          "gained": 0
+        },
+        "updated": {
+          "observed": 60,
+          "one": 1.0800100407378876,
+          "increment": 1.2984371451137002,
+          "displacement": 2.025846929193856,
+          "gained": 7
+        },
+        "projected": {
+          "observed": 60,
+          "one": 1.0958620717170766,
+          "increment": 1.353233243866819,
+          "displacement": 2.1835047134243157,
+          "gained": 7
+        },
+        "remainder": {
+          "observed": 60,
+          "one": 1.2912053720778263,
+          "increment": 1.3562268962155983,
+          "displacement": 1.8517919305268542,
+          "gained": 12
+        }
+      },
+      "changed": {
+        "frozen": {
+          "observed": 30,
+          "one": 1.6867570982767017,
+          "increment": 1.5504227136381392,
+          "displacement": 2.268038825502897,
+          "gained": 0
+        },
+        "updated": {
+          "observed": 30,
+          "one": 1.1755346417380121,
+          "increment": 1.250368845328369,
+          "displacement": 1.963263368696175,
+          "gained": 6
+        },
+        "projected": {
+          "observed": 30,
+          "one": 1.2021960457912275,
+          "increment": 1.323094439045253,
+          "displacement": 2.129470295514549,
+          "gained": 6
+        },
+        "remainder": {
+          "observed": 30,
+          "one": 1.6479851051219607,
+          "increment": 1.46928754097509,
+          "displacement": 2.118445850838735,
+          "gained": 6
+        }
+      },
+      "n_changed": 6
+    },
+    "shape": {
+      "all": {
+        "frozen": {
+          "observed": 60,
+          "one": 1.3270844926227305,
+          "increment": 1.4180890629371312,
+          "displacement": 2.0052082824472386,
+          "gained": 0
+        },
+        "updated": {
+          "observed": 60,
+          "one": 1.0953035805765035,
+          "increment": 1.2851226648930163,
+          "displacement": 2.080443402740298,
+          "gained": 7
+        },
+        "projected": {
+          "observed": 60,
+          "one": 1.1121048993491947,
+          "increment": 1.3455857395695536,
+          "displacement": 2.2333085231070937,
+          "gained": 7
+        },
+        "remainder": {
+          "observed": 60,
+          "one": 1.2944129313974917,
+          "increment": 1.3488000688439397,
+          "displacement": 1.8561038350089665,
+          "gained": 12
+        }
+      },
+      "changed": {
+        "frozen": {
+          "observed": 30,
+          "one": 1.6925223464378725,
+          "increment": 1.557697287203753,
+          "displacement": 2.2792827621215004,
+          "gained": 0
+        },
+        "updated": {
+          "observed": 30,
+          "one": 1.2009727444363871,
+          "increment": 1.2349133986255698,
+          "displacement": 2.044980217315417,
+          "gained": 6
+        },
+        "projected": {
+          "observed": 30,
+          "one": 1.228786092635417,
+          "increment": 1.3130702177243325,
+          "displacement": 2.1986321311602834,
+          "gained": 6
+        },
+        "remainder": {
+          "observed": 30,
+          "one": 1.6513678228826283,
+          "increment": 1.4740866593514914,
+          "displacement": 2.141697161540412,
+          "gained": 6
+        }
+      },
+      "n_changed": 6
+    }
+  },
+  "pins": {
+    "artifacts/cl1758_shape_trial/results.json.gz": "8e470c369a93e50ebdc6664f86ed4a044126c3b2e2119dee1f0a57f8401e834f",
+    "artifacts/cl1758_shape_trial/prefix.json.gz": "38f61223e25e9230d2e4c328ca620ac159ff29cff31b90e4436000849fbd7e75",
+    "scripts/continual/shape_trial_report.py": "22df79df39ff6c021f76dc2115181c204a19c7b281b8e8f5a3a3e62d39ff2d62"
+  }
+}

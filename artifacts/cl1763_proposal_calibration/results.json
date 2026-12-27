@@ -1,0 +1,4297 @@
+{
+  "n": 24,
+  "overlap": 19,
+  "unit_n": 6,
+  "unit": {
+    "ordinary": {
+      "total": 38,
+      "scores": [
+        15,
+        7,
+        4,
+        4,
+        8,
+        0
+      ],
+      "first": 15,
+      "first_five": 38,
+      "median": 5.5,
+      "zeros": 1,
+      "best": 15,
+      "offers": 44,
+      "fallback": 0,
+      "opponent_misses": 0,
+      "terminal_contacts": 1,
+      "terminals": {
+        "floor": 5,
+        "out": 1
+      },
+      "motion": {
+        "encoder_turns": 664,
+        "command_turns": 65,
+        "command_variation": 434.80454269376634,
+        "velocity_variation": 2659.366306754775,
+        "encoder_rapid": 302,
+        "command_rapid": 0,
+        "ticks": 4629,
+        "per_second": {
+          "encoder_turns": 8.606610499027868,
+          "command_turns": 0.8425145819831497,
+          "command_variation": 5.635833346646356,
+          "velocity_variation": 34.47007526577803,
+          "encoder_rapid": 3.914452365521711,
+          "command_rapid": 0.0
+        },
+        "speed_rms": 1.1729252224014948,
+        "jerk_per_speed": 930.9674667823004
+      }
+    },
+    "proposal": {
+      "total": 38,
+      "scores": [
+        15,
+        7,
+        4,
+        4,
+        8,
+        0
+      ],
+      "first": 15,
+      "first_five": 38,
+      "median": 5.5,
+      "zeros": 1,
+      "best": 15,
+      "offers": 44,
+      "fallback": 0,
+      "opponent_misses": 0,
+      "terminal_contacts": 1,
+      "terminals": {
+        "floor": 5,
+        "out": 1
+      },
+      "motion": {
+        "encoder_turns": 667,
+        "command_turns": 65,
+        "command_variation": 434.91303595444066,
+        "velocity_variation": 2660.421448831903,
+        "encoder_rapid": 303,
+        "command_rapid": 0,
+        "ticks": 4631,
+        "per_second": {
+          "encoder_turns": 8.641762038436623,
+          "command_turns": 0.8421507233858778,
+          "command_variation": 5.634805043676622,
+          "velocity_variation": 34.46885919453988,
+          "encoder_rapid": 3.925717987475707,
+          "command_rapid": 0.0
+        },
+        "speed_rms": 1.1728333721069988,
+        "jerk_per_speed": 930.7067199944735
+      }
+    },
+    "unit": {
+      "total": 34,
+      "scores": [
+        15,
+        7,
+        4,
+        4,
+        4,
+        0
+      ],
+      "first": 15,
+      "first_five": 34,
+      "median": 4.0,
+      "zeros": 1,
+      "best": 15,
+      "offers": 40,
+      "fallback": 0,
+      "opponent_misses": 0,
+      "terminal_contacts": 1,
+      "terminals": {
+        "floor": 4,
+        "fixture_contact": 1,
+        "out": 1
+      },
+      "motion": {
+        "encoder_turns": 585,
+        "command_turns": 60,
+        "command_variation": 389.52261895934004,
+        "velocity_variation": 2373.4097205262674,
+        "encoder_rapid": 260,
+        "command_rapid": 0,
+        "ticks": 4163,
+        "per_second": {
+          "encoder_turns": 8.431419649291376,
+          "command_turns": 0.8647609896709104,
+          "command_variation": 5.61406609117473,
+          "velocity_variation": 34.20720231361423,
+          "encoder_rapid": 3.747297621907278,
+          "command_rapid": 0.0
+        },
+        "speed_rms": 1.1592015720462896,
+        "jerk_per_speed": 938.0845563112096
+      }
+    },
+    "vs_proposal": {
+      "changed": 2,
+      "direct_gain": 0,
+      "direct_loss": 0,
+      "later": -4,
+      "gained": 0,
+      "lost": 4,
+      "longer": 0,
+      "shorter": 1,
+      "total": -4,
+      "without_best": -4
+    }
+  },
+  "stats": {
+    "ordinary": {
+      "total": 175,
+      "scores": [
+        15,
+        7,
+        4,
+        4,
+        8,
+        0,
+        13,
+        2,
+        20,
+        16,
+        11,
+        3,
+        6,
+        4,
+        1,
+        2,
+        12,
+        4,
+        3,
+        4,
+        1,
+        3,
+        12,
+        20
+      ],
+      "first": 15,
+      "first_five": 38,
+      "median": 4.0,
+      "zeros": 1,
+      "best": 20,
+      "offers": 199,
+      "fallback": 0,
+      "opponent_misses": 0,
+      "terminal_contacts": 9,
+      "terminals": {
+        "floor": 13,
+        "out": 7,
+        "fixture_contact": 4
+      },
+      "motion": {
+        "encoder_turns": 2901,
+        "command_turns": 278,
+        "command_variation": 1942.2074480368774,
+        "velocity_variation": 11701.557399804764,
+        "encoder_rapid": 1251,
+        "command_rapid": 0,
+        "ticks": 20910,
+        "per_second": {
+          "encoder_turns": 8.324246771879483,
+          "command_turns": 0.7977044476327116,
+          "command_variation": 5.5730486313827186,
+          "velocity_variation": 33.57692223760334,
+          "encoder_rapid": 3.5896700143472025,
+          "command_rapid": 0.0
+        },
+        "speed_rms": 1.142090726975424,
+        "jerk_per_speed": 944.4736815481522
+      }
+    },
+    "proposal": {
+      "total": 163,
+      "scores": [
+        15,
+        7,
+        4,
+        4,
+        8,
+        0,
+        16,
+        2,
+        19,
+        10,
+        11,
+        3,
+        6,
+        4,
+        1,
+        6,
+        9,
+        4,
+        3,
+        4,
+        1,
+        3,
+        10,
+        13
+      ],
+      "first": 15,
+      "first_five": 38,
+      "median": 5.0,
+      "zeros": 1,
+      "best": 19,
+      "offers": 187,
+      "fallback": 0,
+      "opponent_misses": 0,
+      "terminal_contacts": 4,
+      "terminals": {
+        "floor": 11,
+        "out": 8,
+        "fixture_contact": 4,
+        "own_half": 1
+      },
+      "motion": {
+        "encoder_turns": 2688,
+        "command_turns": 261,
+        "command_variation": 1805.5150773504142,
+        "velocity_variation": 10856.524290860625,
+        "encoder_rapid": 1157,
+        "command_rapid": 0,
+        "ticks": 19651,
+        "per_second": {
+          "encoder_turns": 8.207215917765,
+          "command_turns": 0.7969060098722711,
+          "command_variation": 5.512742590251125,
+          "velocity_variation": 33.14800556977444,
+          "encoder_rapid": 3.532644649127271,
+          "command_rapid": 0.0
+        },
+        "speed_rms": 1.1187418224854786,
+        "jerk_per_speed": 955.4089780852103
+      }
+    },
+    "monitor": {
+      "total": 157,
+      "scores": [
+        15,
+        7,
+        4,
+        4,
+        8,
+        0,
+        13,
+        2,
+        20,
+        10,
+        11,
+        3,
+        6,
+        4,
+        1,
+        2,
+        9,
+        4,
+        3,
+        4,
+        1,
+        3,
+        10,
+        13
+      ],
+      "first": 15,
+      "first_five": 38,
+      "median": 4.0,
+      "zeros": 1,
+      "best": 20,
+      "offers": 181,
+      "fallback": 0,
+      "opponent_misses": 0,
+      "terminal_contacts": 6,
+      "terminals": {
+        "floor": 10,
+        "out": 9,
+        "fixture_contact": 4,
+        "own_half": 1
+      },
+      "motion": {
+        "encoder_turns": 2602,
+        "command_turns": 258,
+        "command_variation": 1746.3731319675828,
+        "velocity_variation": 10499.97204351732,
+        "encoder_rapid": 1118,
+        "command_rapid": 0,
+        "ticks": 18982,
+        "per_second": {
+          "encoder_turns": 8.22463386366031,
+          "command_turns": 0.8155094299863028,
+          "command_variation": 5.520092082923558,
+          "velocity_variation": 33.18924889953847,
+          "encoder_rapid": 3.533874196607312,
+          "command_rapid": 0.0
+        },
+        "speed_rms": 1.1239169515977054,
+        "jerk_per_speed": 952.5261507599183
+      }
+    },
+    "divergence": {
+      "total": 163,
+      "scores": [
+        15,
+        7,
+        4,
+        4,
+        8,
+        0,
+        16,
+        2,
+        19,
+        10,
+        11,
+        3,
+        6,
+        4,
+        1,
+        6,
+        9,
+        4,
+        3,
+        4,
+        1,
+        3,
+        10,
+        13
+      ],
+      "first": 15,
+      "first_five": 38,
+      "median": 5.0,
+      "zeros": 1,
+      "best": 19,
+      "offers": 187,
+      "fallback": 0,
+      "opponent_misses": 0,
+      "terminal_contacts": 4,
+      "terminals": {
+        "floor": 11,
+        "out": 8,
+        "fixture_contact": 4,
+        "own_half": 1
+      },
+      "motion": {
+        "encoder_turns": 2688,
+        "command_turns": 261,
+        "command_variation": 1805.5150773504142,
+        "velocity_variation": 10856.524290860625,
+        "encoder_rapid": 1157,
+        "command_rapid": 0,
+        "ticks": 19651,
+        "per_second": {
+          "encoder_turns": 8.207215917765,
+          "command_turns": 0.7969060098722711,
+          "command_variation": 5.512742590251125,
+          "velocity_variation": 33.14800556977444,
+          "encoder_rapid": 3.532644649127271,
+          "command_rapid": 0.0
+        },
+        "speed_rms": 1.1187418224854786,
+        "jerk_per_speed": 955.4089780852103
+      }
+    },
+    "first": {
+      "total": 163,
+      "scores": [
+        15,
+        7,
+        4,
+        4,
+        8,
+        0,
+        16,
+        2,
+        15,
+        5,
+        8,
+        3,
+        6,
+        4,
+        1,
+        6,
+        12,
+        4,
+        3,
+        11,
+        1,
+        3,
+        12,
+        13
+      ],
+      "first": 15,
+      "first_five": 38,
+      "median": 5.5,
+      "zeros": 1,
+      "best": 16,
+      "offers": 187,
+      "fallback": 0,
+      "opponent_misses": 1,
+      "terminal_contacts": 5,
+      "terminals": {
+        "floor": 11,
+        "out": 9,
+        "fixture_contact": 4
+      },
+      "motion": {
+        "encoder_turns": 2671,
+        "command_turns": 252,
+        "command_variation": 1798.7808177492773,
+        "velocity_variation": 10837.56949063499,
+        "encoder_rapid": 1147,
+        "command_rapid": 0,
+        "ticks": 19684,
+        "per_second": {
+          "encoder_turns": 8.141637878479983,
+          "command_turns": 0.7681365576102418,
+          "command_variation": 5.482973433497086,
+          "velocity_variation": 33.034656037294226,
+          "encoder_rapid": 3.4962406015037595,
+          "command_rapid": 0.0
+        },
+        "speed_rms": 1.119833528297642,
+        "jerk_per_speed": 952.7708839359268
+      }
+    }
+  },
+  "legacy": {
+    "ordinary": {
+      "total": 135,
+      "scores": [
+        15,
+        7,
+        4,
+        4,
+        8,
+        0,
+        13,
+        2,
+        20,
+        16,
+        11,
+        3,
+        6,
+        4,
+        1,
+        2,
+        12,
+        4,
+        3
+      ],
+      "first": 15,
+      "first_five": 38,
+      "median": 4.0,
+      "zeros": 1,
+      "best": 20,
+      "offers": 154,
+      "fallback": 0,
+      "opponent_misses": 0,
+      "terminal_contacts": 7,
+      "terminals": {
+        "floor": 10,
+        "out": 5,
+        "fixture_contact": 4
+      },
+      "motion": {
+        "encoder_turns": 2236,
+        "command_turns": 225,
+        "command_variation": 1492.8553136081946,
+        "velocity_variation": 8952.415227480038,
+        "encoder_rapid": 980,
+        "command_rapid": 0,
+        "ticks": 16001,
+        "per_second": {
+          "encoder_turns": 8.38447597025186,
+          "command_turns": 0.8436972689206924,
+          "command_variation": 5.597857559933234,
+          "velocity_variation": 33.5694590118619,
+          "encoder_rapid": 3.6747703268545715,
+          "command_rapid": 0.0
+        },
+        "speed_rms": 1.1313027319609419,
+        "jerk_per_speed": 953.1691182434614
+      }
+    },
+    "legacy": {
+      "total": 127,
+      "scores": [
+        15,
+        7,
+        4,
+        4,
+        8,
+        0,
+        16,
+        2,
+        19,
+        5,
+        8,
+        3,
+        6,
+        4,
+        1,
+        6,
+        12,
+        4,
+        3
+      ],
+      "first": 15,
+      "first_five": 38,
+      "median": 5.0,
+      "zeros": 1,
+      "best": 19,
+      "offers": 146,
+      "fallback": 0,
+      "opponent_misses": 0,
+      "terminal_contacts": 2,
+      "terminals": {
+        "floor": 10,
+        "out": 4,
+        "fixture_contact": 5
+      },
+      "motion": {
+        "encoder_turns": 2087,
+        "command_turns": 209,
+        "command_variation": 1404.360458162026,
+        "velocity_variation": 8381.452125570602,
+        "encoder_rapid": 917,
+        "command_rapid": 0,
+        "ticks": 15162,
+        "per_second": {
+          "encoder_turns": 8.258804907004352,
+          "command_turns": 0.8270676691729323,
+          "command_variation": 5.557421678520086,
+          "velocity_variation": 33.1675984391397,
+          "encoder_rapid": 3.628808864265928,
+          "command_rapid": 0.0
+        },
+        "speed_rms": 1.10745696090731,
+        "jerk_per_speed": 966.7483032181353
+      }
+    },
+    "proposal": {
+      "total": 132,
+      "scores": [
+        15,
+        7,
+        4,
+        4,
+        8,
+        0,
+        16,
+        2,
+        19,
+        10,
+        11,
+        3,
+        6,
+        4,
+        1,
+        6,
+        9,
+        4,
+        3
+      ],
+      "first": 15,
+      "first_five": 38,
+      "median": 6.0,
+      "zeros": 1,
+      "best": 19,
+      "offers": 151,
+      "fallback": 0,
+      "opponent_misses": 0,
+      "terminal_contacts": 3,
+      "terminals": {
+        "floor": 10,
+        "out": 5,
+        "fixture_contact": 3,
+        "own_half": 1
+      },
+      "motion": {
+        "encoder_turns": 2182,
+        "command_turns": 220,
+        "command_variation": 1463.447361456673,
+        "velocity_variation": 8760.649784299918,
+        "encoder_rapid": 948,
+        "command_rapid": 0,
+        "ticks": 15796,
+        "per_second": {
+          "encoder_turns": 8.288174221321853,
+          "command_turns": 0.8356545961002786,
+          "command_variation": 5.558802335236792,
+          "velocity_variation": 33.276714804887,
+          "encoder_rapid": 3.6009116231957456,
+          "command_rapid": 0.0
+        },
+        "speed_rms": 1.1100244506127537,
+        "jerk_per_speed": 966.1127866545436
+      }
+    }
+  },
+  "pairs": [
+    {
+      "i": 0,
+      "uid": 6685,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "monitor": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "legacy": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        }
+      },
+      "scores": {
+        "ordinary": 15,
+        "proposal": 15,
+        "monitor": 15,
+        "divergence": 15,
+        "unit": 15,
+        "legacy": 15,
+        "first": 15
+      }
+    },
+    {
+      "i": 1,
+      "uid": 8443,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": 830,
+          "direct": 0,
+          "delta": 0,
+          "leg": 8,
+          "won": [
+            false,
+            false
+          ],
+          "gain": [
+            1.3777858236410545,
+            1.3777858236410545
+          ]
+        },
+        "monitor": {
+          "first": 830,
+          "direct": 0,
+          "delta": 0,
+          "leg": 8,
+          "won": [
+            false,
+            false
+          ],
+          "gain": [
+            1.3777858236410545,
+            1.3777858236410545
+          ]
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "legacy": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        }
+      },
+      "scores": {
+        "ordinary": 7,
+        "proposal": 7,
+        "monitor": 7,
+        "divergence": 7,
+        "unit": 7,
+        "legacy": 7,
+        "first": 7
+      }
+    },
+    {
+      "i": 2,
+      "uid": 10385,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "monitor": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "legacy": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        }
+      },
+      "scores": {
+        "ordinary": 4,
+        "proposal": 4,
+        "monitor": 4,
+        "divergence": 4,
+        "unit": 4,
+        "legacy": 4,
+        "first": 4
+      }
+    },
+    {
+      "i": 3,
+      "uid": 5713,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "monitor": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "legacy": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        }
+      },
+      "scores": {
+        "ordinary": 4,
+        "proposal": 4,
+        "monitor": 4,
+        "divergence": 4,
+        "unit": 4,
+        "legacy": 4,
+        "first": 4
+      }
+    },
+    {
+      "i": 4,
+      "uid": 4080,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "monitor": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "legacy": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        }
+      },
+      "scores": {
+        "ordinary": 8,
+        "proposal": 8,
+        "monitor": 8,
+        "divergence": 8,
+        "unit": 4,
+        "legacy": 8,
+        "first": 8
+      }
+    },
+    {
+      "i": 5,
+      "uid": 7298,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "monitor": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "legacy": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        }
+      },
+      "scores": {
+        "ordinary": 0,
+        "proposal": 0,
+        "monitor": 0,
+        "divergence": 0,
+        "unit": 0,
+        "legacy": 0,
+        "first": 0
+      }
+    },
+    {
+      "i": 6,
+      "uid": 9405,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": 1384,
+          "direct": 1,
+          "delta": 3,
+          "leg": 14,
+          "won": [
+            true,
+            false
+          ],
+          "gain": [
+            1.158210088122329,
+            1.158210088122329
+          ]
+        },
+        "monitor": {
+          "first": 1384,
+          "direct": 1,
+          "delta": 3,
+          "leg": 14,
+          "won": [
+            true,
+            false
+          ],
+          "gain": [
+            1.158210088122329,
+            1.158210088122329
+          ]
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "legacy": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        }
+      },
+      "scores": {
+        "ordinary": 13,
+        "proposal": 16,
+        "monitor": 13,
+        "divergence": 16,
+        "legacy": 16,
+        "first": 16
+      }
+    },
+    {
+      "i": 7,
+      "uid": 14893,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "monitor": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "legacy": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        }
+      },
+      "scores": {
+        "ordinary": 2,
+        "proposal": 2,
+        "monitor": 2,
+        "divergence": 2,
+        "legacy": 2,
+        "first": 2
+      }
+    },
+    {
+      "i": 8,
+      "uid": 9817,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": 1101,
+          "direct": 0,
+          "delta": -1,
+          "leg": 11,
+          "won": [
+            true,
+            true
+          ],
+          "gain": [
+            0.9479118711894572,
+            0.9479118711894572
+          ]
+        },
+        "monitor": {
+          "first": 1101,
+          "direct": 0,
+          "delta": -1,
+          "leg": 11,
+          "won": [
+            true,
+            true
+          ],
+          "gain": [
+            0.9479118711894572,
+            0.9479118711894572
+          ]
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": 898,
+          "direct": 0,
+          "delta": 4,
+          "leg": 9,
+          "won": [
+            true,
+            true
+          ],
+          "gain": [
+            0.9362110949850507,
+            0.9240383339235373
+          ]
+        },
+        "legacy": {
+          "first": 898,
+          "direct": 0,
+          "delta": 0,
+          "leg": 9,
+          "won": [
+            true,
+            true
+          ],
+          "gain": [
+            0.9362110949850507,
+            0.9365922666833326
+          ]
+        }
+      },
+      "scores": {
+        "ordinary": 20,
+        "proposal": 19,
+        "monitor": 20,
+        "divergence": 19,
+        "legacy": 19,
+        "first": 15
+      }
+    },
+    {
+      "i": 9,
+      "uid": 4305,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": 267,
+          "direct": 0,
+          "delta": -6,
+          "leg": 3,
+          "won": [
+            true,
+            true
+          ],
+          "gain": [
+            0.9510438739537653,
+            0.9554503709894435
+          ]
+        },
+        "monitor": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": 267,
+          "direct": 0,
+          "delta": 5,
+          "leg": 3,
+          "won": [
+            true,
+            true
+          ],
+          "gain": [
+            0.9510438739537653,
+            0.936931499016175
+          ]
+        },
+        "legacy": {
+          "first": 267,
+          "direct": 0,
+          "delta": 5,
+          "leg": 3,
+          "won": [
+            true,
+            true
+          ],
+          "gain": [
+            0.9510438739537653,
+            0.9497037915271769
+          ]
+        }
+      },
+      "scores": {
+        "ordinary": 16,
+        "proposal": 10,
+        "monitor": 10,
+        "divergence": 10,
+        "legacy": 5,
+        "first": 5
+      }
+    },
+    {
+      "i": 10,
+      "uid": 10511,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": 763,
+          "direct": 0,
+          "delta": 0,
+          "leg": 8,
+          "won": [
+            true,
+            true
+          ],
+          "gain": [
+            0.9560616308064488,
+            0.9652603348027156
+          ]
+        },
+        "monitor": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": 763,
+          "direct": 0,
+          "delta": 3,
+          "leg": 8,
+          "won": [
+            true,
+            true
+          ],
+          "gain": [
+            0.9560616308064488,
+            0.9433018208007524
+          ]
+        },
+        "legacy": {
+          "first": 763,
+          "direct": 0,
+          "delta": 3,
+          "leg": 8,
+          "won": [
+            true,
+            true
+          ],
+          "gain": [
+            0.9560616308064488,
+            0.9577812066300597
+          ]
+        }
+      },
+      "scores": {
+        "ordinary": 11,
+        "proposal": 11,
+        "monitor": 11,
+        "divergence": 11,
+        "legacy": 8,
+        "first": 8
+      }
+    },
+    {
+      "i": 11,
+      "uid": 13287,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "monitor": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "legacy": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        }
+      },
+      "scores": {
+        "ordinary": 3,
+        "proposal": 3,
+        "monitor": 3,
+        "divergence": 3,
+        "legacy": 3,
+        "first": 3
+      }
+    },
+    {
+      "i": 12,
+      "uid": 10765,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": 465,
+          "direct": 0,
+          "delta": 0,
+          "leg": 5,
+          "won": [
+            true,
+            true
+          ],
+          "gain": [
+            0.9610784599995962,
+            0.967599626456335
+          ]
+        },
+        "monitor": {
+          "first": 465,
+          "direct": 0,
+          "delta": 0,
+          "leg": 5,
+          "won": [
+            true,
+            true
+          ],
+          "gain": [
+            0.9610784599995962,
+            0.9610784599995962
+          ]
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "legacy": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        }
+      },
+      "scores": {
+        "ordinary": 6,
+        "proposal": 6,
+        "monitor": 6,
+        "divergence": 6,
+        "legacy": 6,
+        "first": 6
+      }
+    },
+    {
+      "i": 13,
+      "uid": 7877,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": 467,
+          "direct": 0,
+          "delta": 0,
+          "leg": 5,
+          "won": [
+            false,
+            false
+          ],
+          "gain": [
+            0.9539531612223398,
+            0.9600351629329889
+          ]
+        },
+        "monitor": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": 467,
+          "direct": 0,
+          "delta": 0,
+          "leg": 5,
+          "won": [
+            false,
+            false
+          ],
+          "gain": [
+            0.9539531612223398,
+            0.9419190470690687
+          ]
+        },
+        "legacy": {
+          "first": 467,
+          "direct": 0,
+          "delta": 0,
+          "leg": 5,
+          "won": [
+            false,
+            false
+          ],
+          "gain": [
+            0.9539531612223398,
+            0.9553260464168061
+          ]
+        }
+      },
+      "scores": {
+        "ordinary": 4,
+        "proposal": 4,
+        "monitor": 4,
+        "divergence": 4,
+        "legacy": 4,
+        "first": 4
+      }
+    },
+    {
+      "i": 14,
+      "uid": 5353,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "monitor": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "legacy": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        }
+      },
+      "scores": {
+        "ordinary": 1,
+        "proposal": 1,
+        "monitor": 1,
+        "divergence": 1,
+        "legacy": 1,
+        "first": 1
+      }
+    },
+    {
+      "i": 15,
+      "uid": 5061,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": 253,
+          "direct": 1,
+          "delta": 4,
+          "leg": 3,
+          "won": [
+            true,
+            false
+          ],
+          "gain": [
+            0.9583971990358862,
+            0.9639073598142752
+          ]
+        },
+        "monitor": {
+          "first": 253,
+          "direct": 1,
+          "delta": 4,
+          "leg": 3,
+          "won": [
+            true,
+            false
+          ],
+          "gain": [
+            0.9583971990358862,
+            0.9583971990358862
+          ]
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": 703,
+          "direct": 0,
+          "delta": 0,
+          "leg": 7,
+          "won": [
+            false,
+            false
+          ],
+          "gain": [
+            0.9388096945971506,
+            0.9311572452433742
+          ]
+        },
+        "legacy": {
+          "first": 703,
+          "direct": 0,
+          "delta": 0,
+          "leg": 7,
+          "won": [
+            false,
+            false
+          ],
+          "gain": [
+            0.9388096945971506,
+            0.9381688506970667
+          ]
+        }
+      },
+      "scores": {
+        "ordinary": 2,
+        "proposal": 6,
+        "monitor": 2,
+        "divergence": 6,
+        "legacy": 6,
+        "first": 6
+      }
+    },
+    {
+      "i": 16,
+      "uid": 13372,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": 844,
+          "direct": 0,
+          "delta": -3,
+          "leg": 8,
+          "won": [
+            true,
+            true
+          ],
+          "gain": [
+            0.938964258327797,
+            0.9424459835099176
+          ]
+        },
+        "monitor": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": 844,
+          "direct": 0,
+          "delta": -3,
+          "leg": 8,
+          "won": [
+            true,
+            true
+          ],
+          "gain": [
+            0.938964258327797,
+            0.9313274803335011
+          ]
+        },
+        "legacy": {
+          "first": 844,
+          "direct": 0,
+          "delta": -3,
+          "leg": 8,
+          "won": [
+            true,
+            true
+          ],
+          "gain": [
+            0.938964258327797,
+            0.9394889097901089
+          ]
+        }
+      },
+      "scores": {
+        "ordinary": 12,
+        "proposal": 9,
+        "monitor": 9,
+        "divergence": 9,
+        "legacy": 12,
+        "first": 12
+      }
+    },
+    {
+      "i": 17,
+      "uid": 10543,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": 454,
+          "direct": 0,
+          "delta": 0,
+          "leg": 5,
+          "won": [
+            false,
+            false
+          ],
+          "gain": [
+            0.9423644601215105,
+            0.9458477354626961
+          ]
+        },
+        "monitor": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": 454,
+          "direct": 0,
+          "delta": 0,
+          "leg": 5,
+          "won": [
+            false,
+            false
+          ],
+          "gain": [
+            0.9423644601215105,
+            0.9347746015413134
+          ]
+        },
+        "legacy": {
+          "first": 454,
+          "direct": 0,
+          "delta": 0,
+          "leg": 5,
+          "won": [
+            false,
+            false
+          ],
+          "gain": [
+            0.9423644601215105,
+            0.9461980643278598
+          ]
+        }
+      },
+      "scores": {
+        "ordinary": 4,
+        "proposal": 4,
+        "monitor": 4,
+        "divergence": 4,
+        "legacy": 4,
+        "first": 4
+      }
+    },
+    {
+      "i": 18,
+      "uid": 10498,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": 344,
+          "direct": 0,
+          "delta": 0,
+          "leg": 4,
+          "won": [
+            false,
+            false
+          ],
+          "gain": [
+            0.9429660553986995,
+            0.946444551015578
+          ]
+        },
+        "monitor": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": 344,
+          "direct": 0,
+          "delta": 0,
+          "leg": 4,
+          "won": [
+            false,
+            false
+          ],
+          "gain": [
+            0.9429660553986995,
+            0.9354391068425127
+          ]
+        },
+        "legacy": {
+          "first": 344,
+          "direct": 0,
+          "delta": 0,
+          "leg": 4,
+          "won": [
+            false,
+            false
+          ],
+          "gain": [
+            0.9429660553986995,
+            0.9468114253247905
+          ]
+        }
+      },
+      "scores": {
+        "ordinary": 3,
+        "proposal": 3,
+        "monitor": 3,
+        "divergence": 3,
+        "legacy": 3,
+        "first": 3
+      }
+    },
+    {
+      "i": 19,
+      "uid": 13183,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": 266,
+          "direct": 0,
+          "delta": 0,
+          "leg": 3,
+          "won": [
+            true,
+            true
+          ],
+          "gain": [
+            0.9443548161927621,
+            0.9477941461134594
+          ]
+        },
+        "monitor": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": 266,
+          "direct": 0,
+          "delta": -7,
+          "leg": 3,
+          "won": [
+            true,
+            true
+          ],
+          "gain": [
+            0.9443548161927621,
+            0.9370394187763328
+          ]
+        }
+      },
+      "scores": {
+        "ordinary": 4,
+        "proposal": 4,
+        "monitor": 4,
+        "divergence": 4,
+        "first": 11
+      }
+    },
+    {
+      "i": 20,
+      "uid": 14658,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "monitor": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        }
+      },
+      "scores": {
+        "ordinary": 1,
+        "proposal": 1,
+        "monitor": 1,
+        "divergence": 1,
+        "first": 1
+      }
+    },
+    {
+      "i": 21,
+      "uid": 5279,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "monitor": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        }
+      },
+      "scores": {
+        "ordinary": 3,
+        "proposal": 3,
+        "monitor": 3,
+        "divergence": 3,
+        "first": 3
+      }
+    },
+    {
+      "i": 22,
+      "uid": 7345,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": 708,
+          "direct": 0,
+          "delta": -2,
+          "leg": 7,
+          "won": [
+            true,
+            true
+          ],
+          "gain": [
+            0.9455102383558294,
+            0.9486764155831049
+          ]
+        },
+        "monitor": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": 708,
+          "direct": 0,
+          "delta": -2,
+          "leg": 7,
+          "won": [
+            true,
+            true
+          ],
+          "gain": [
+            0.9455102383558294,
+            0.9380813254777889
+          ]
+        }
+      },
+      "scores": {
+        "ordinary": 12,
+        "proposal": 10,
+        "monitor": 10,
+        "divergence": 10,
+        "first": 12
+      }
+    },
+    {
+      "i": 23,
+      "uid": 9383,
+      "matched": true,
+      "vs": {
+        "ordinary": {
+          "first": 815,
+          "direct": 0,
+          "delta": -7,
+          "leg": 8,
+          "won": [
+            true,
+            true
+          ],
+          "gain": [
+            0.946471028616466,
+            0.9497867156550317
+          ]
+        },
+        "monitor": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "divergence": {
+          "first": null,
+          "direct": 0,
+          "delta": 0
+        },
+        "first": {
+          "first": 815,
+          "direct": 0,
+          "delta": 0,
+          "leg": 8,
+          "won": [
+            true,
+            true
+          ],
+          "gain": [
+            0.946471028616466,
+            0.939178786766003
+          ]
+        }
+      },
+      "scores": {
+        "ordinary": 20,
+        "proposal": 13,
+        "monitor": 13,
+        "divergence": 13,
+        "first": 13
+      }
+    }
+  ],
+  "contrasts": {
+    "ordinary": {
+      "changed": 14,
+      "direct_gain": 2,
+      "direct_loss": 0,
+      "later": -14,
+      "gained": 7,
+      "lost": 19,
+      "longer": 2,
+      "shorter": 5,
+      "total": -12,
+      "without_best": -16
+    },
+    "monitor": {
+      "changed": 5,
+      "direct_gain": 2,
+      "direct_loss": 0,
+      "later": 4,
+      "gained": 7,
+      "lost": 1,
+      "longer": 2,
+      "shorter": 1,
+      "total": 6,
+      "without_best": 2
+    },
+    "divergence": {
+      "changed": 0,
+      "direct_gain": 0,
+      "direct_loss": 0,
+      "later": 0,
+      "gained": 0,
+      "lost": 0,
+      "longer": 0,
+      "shorter": 0,
+      "total": 0,
+      "without_best": 0
+    },
+    "first": {
+      "changed": 11,
+      "direct_gain": 0,
+      "direct_loss": 0,
+      "later": 0,
+      "gained": 12,
+      "lost": 12,
+      "longer": 3,
+      "shorter": 3,
+      "total": 0,
+      "without_best": -5
+    },
+    "legacy": {
+      "changed": 8,
+      "direct_gain": 0,
+      "direct_loss": 0,
+      "later": 5,
+      "gained": 8,
+      "lost": 3,
+      "longer": 2,
+      "shorter": 1,
+      "total": 5,
+      "without_best": 0
+    }
+  },
+  "counts": {
+    "proposal": {
+      "retained": {
+        "n": 169,
+        "numerator": 1307.5290531701244,
+        "denominator": 1380.436695405419,
+        "estimate": 0.9471850882565227,
+        "judge": 143,
+        "sample_digest": "90e9c95e8f46b8464fbae357a0537e634f4b77168a4a11eaa5e8023cd6f6d1d8"
+      },
+      "weight": 0.6397634093079849,
+      "short": 22,
+      "proposals": 6,
+      "executed": 6,
+      "optical": 187,
+      "lessons": 161
+    },
+    "monitor": {
+      "retained": {
+        "n": 169,
+        "numerator": 1307.5290531701244,
+        "denominator": 1380.436695405419,
+        "estimate": 0.9471850882565227,
+        "judge": 143,
+        "sample_digest": "90e9c95e8f46b8464fbae357a0537e634f4b77168a4a11eaa5e8023cd6f6d1d8"
+      },
+      "weight": 0.9987934128549563,
+      "short": 19,
+      "proposals": 5,
+      "executed": 0,
+      "optical": 181,
+      "lessons": 155
+    },
+    "divergence": {
+      "retained": {
+        "n": 169,
+        "numerator": 1307.5290531701244,
+        "denominator": 1380.436695405419,
+        "estimate": 0.9471850882565227,
+        "judge": 161,
+        "sample_digest": "81cadfb3192a7c21f4febf6d79807ab7cc3155c6ca4cde3dd2a82e625631816a"
+      },
+      "weight": 0.6397634093079849,
+      "short": 22,
+      "proposals": 6,
+      "executed": 6,
+      "optical": 187,
+      "lessons": 161
+    }
+  },
+  "passed": false,
+  "unmatched": {},
+  "trace": [
+    {
+      "i": 0,
+      "role": "proposal",
+      "kept": {
+        "n": 16,
+        "numerator": 3.9143703793133704,
+        "denominator": 3.083750407632843,
+        "estimate": 1.26935382630987,
+        "judge": 15,
+        "sample_digest": "e231b58fd1f13dd16f3e4cc9277a49e264e11e13669417826c4888373bded20d"
+      },
+      "decisions": [],
+      "optical": 16,
+      "lessons": 15
+    },
+    {
+      "i": 0,
+      "role": "monitor",
+      "kept": {
+        "n": 16,
+        "numerator": 3.9143703793133704,
+        "denominator": 3.083750407632843,
+        "estimate": 1.26935382630987,
+        "judge": 15,
+        "sample_digest": "e231b58fd1f13dd16f3e4cc9277a49e264e11e13669417826c4888373bded20d"
+      },
+      "decisions": [],
+      "optical": 16,
+      "lessons": 15
+    },
+    {
+      "i": 0,
+      "role": "divergence",
+      "kept": {
+        "n": 16,
+        "numerator": 3.9143703793133704,
+        "denominator": 3.083750407632843,
+        "estimate": 1.26935382630987,
+        "judge": 15,
+        "sample_digest": "e231b58fd1f13dd16f3e4cc9277a49e264e11e13669417826c4888373bded20d"
+      },
+      "decisions": [],
+      "optical": 16,
+      "lessons": 15
+    },
+    {
+      "i": 1,
+      "role": "proposal",
+      "kept": {
+        "n": 24,
+        "numerator": 16.27647728380892,
+        "denominator": 14.31166331885529,
+        "estimate": 1.137287603905902,
+        "judge": 22,
+        "sample_digest": "cae078c914b41e5b8875f47098f9df173d7dbfaf828bd24fa030c02fc3536b15"
+      },
+      "decisions": [
+        {
+          "leg": 8,
+          "tick": 830,
+          "age": 3,
+          "gain": 1.3777858236410545,
+          "written": 4,
+          "n": 21,
+          "forecast": 0.8266594585663636,
+          "cost": 0.7462287794738187,
+          "use": true
+        }
+      ],
+      "optical": 8,
+      "lessons": 7
+    },
+    {
+      "i": 1,
+      "role": "monitor",
+      "kept": {
+        "n": 24,
+        "numerator": 16.27647728380892,
+        "denominator": 14.31166331885529,
+        "estimate": 1.137287603905902,
+        "judge": 22,
+        "sample_digest": "cae078c914b41e5b8875f47098f9df173d7dbfaf828bd24fa030c02fc3536b15"
+      },
+      "decisions": [
+        {
+          "leg": 8,
+          "tick": 830,
+          "age": 3,
+          "gain": 1.3777858236410545,
+          "written": null,
+          "n": 21,
+          "forecast": 0.8266594585663636,
+          "cost": 0.7462287794738187,
+          "use": true
+        }
+      ],
+      "optical": 8,
+      "lessons": 7
+    },
+    {
+      "i": 1,
+      "role": "divergence",
+      "kept": {
+        "n": 24,
+        "numerator": 16.27647728380892,
+        "denominator": 14.31166331885529,
+        "estimate": 1.137287603905902,
+        "judge": 22,
+        "sample_digest": "cae078c914b41e5b8875f47098f9df173d7dbfaf828bd24fa030c02fc3536b15"
+      },
+      "decisions": [
+        {
+          "leg": 8,
+          "tick": 830,
+          "age": 3,
+          "gain": 1.3777858236410545,
+          "written": 4,
+          "n": 21,
+          "forecast": 0.8266594585663636,
+          "cost": 0.7462287794738187,
+          "use": true
+        }
+      ],
+      "optical": 8,
+      "lessons": 7
+    },
+    {
+      "i": 2,
+      "role": "proposal",
+      "kept": {
+        "n": 29,
+        "numerator": 18.377259939731587,
+        "denominator": 14.802664997050671,
+        "estimate": 1.2414832020715951,
+        "judge": 26,
+        "sample_digest": "0ee6200fb312ebe03ae7b8f89dd5e11b3b8851cbc53e4a33f7ccf1083f55ffe3"
+      },
+      "decisions": [],
+      "optical": 5,
+      "lessons": 4
+    },
+    {
+      "i": 2,
+      "role": "monitor",
+      "kept": {
+        "n": 29,
+        "numerator": 18.377259939731587,
+        "denominator": 14.802664997050671,
+        "estimate": 1.2414832020715951,
+        "judge": 26,
+        "sample_digest": "0ee6200fb312ebe03ae7b8f89dd5e11b3b8851cbc53e4a33f7ccf1083f55ffe3"
+      },
+      "decisions": [],
+      "optical": 5,
+      "lessons": 4
+    },
+    {
+      "i": 2,
+      "role": "divergence",
+      "kept": {
+        "n": 29,
+        "numerator": 18.377259939731587,
+        "denominator": 14.802664997050671,
+        "estimate": 1.2414832020715951,
+        "judge": 26,
+        "sample_digest": "0ee6200fb312ebe03ae7b8f89dd5e11b3b8851cbc53e4a33f7ccf1083f55ffe3"
+      },
+      "decisions": [],
+      "optical": 5,
+      "lessons": 4
+    },
+    {
+      "i": 3,
+      "role": "proposal",
+      "kept": {
+        "n": 34,
+        "numerator": 18.74276387085786,
+        "denominator": 14.893873946236786,
+        "estimate": 1.2584210084303533,
+        "judge": 30,
+        "sample_digest": "07e4ed6f73ebbc925e43039a38a7c1d4c89819133856f88de55a04bb34634fa5"
+      },
+      "decisions": [],
+      "optical": 5,
+      "lessons": 4
+    },
+    {
+      "i": 3,
+      "role": "monitor",
+      "kept": {
+        "n": 34,
+        "numerator": 18.74276387085786,
+        "denominator": 14.893873946236786,
+        "estimate": 1.2584210084303533,
+        "judge": 30,
+        "sample_digest": "07e4ed6f73ebbc925e43039a38a7c1d4c89819133856f88de55a04bb34634fa5"
+      },
+      "decisions": [],
+      "optical": 5,
+      "lessons": 4
+    },
+    {
+      "i": 3,
+      "role": "divergence",
+      "kept": {
+        "n": 34,
+        "numerator": 18.74276387085786,
+        "denominator": 14.893873946236786,
+        "estimate": 1.2584210084303533,
+        "judge": 30,
+        "sample_digest": "07e4ed6f73ebbc925e43039a38a7c1d4c89819133856f88de55a04bb34634fa5"
+      },
+      "decisions": [],
+      "optical": 5,
+      "lessons": 4
+    },
+    {
+      "i": 4,
+      "role": "proposal",
+      "kept": {
+        "n": 43,
+        "numerator": 68.54153536400518,
+        "denominator": 60.74433087805138,
+        "estimate": 1.1283610235432053,
+        "judge": 38,
+        "sample_digest": "3ed2309dbeace22f2b2b75b0163d2d2856a7bdaa4537c86fc79a7ce8aa93d722"
+      },
+      "decisions": [
+        {
+          "leg": 3,
+          "tick": 238,
+          "age": 3,
+          "gain": 1.272503178511229,
+          "written": null,
+          "n": 31,
+          "forecast": 0.6890463750757785,
+          "cost": 0.6935423915203558,
+          "use": false
+        },
+        {
+          "leg": 6,
+          "tick": 541,
+          "age": 4,
+          "gain": 1.0780648409681277,
+          "written": null,
+          "n": 34,
+          "forecast": 0.15660215334114996,
+          "cost": 0.223455361870803,
+          "use": false
+        }
+      ],
+      "optical": 9,
+      "lessons": 8
+    },
+    {
+      "i": 4,
+      "role": "monitor",
+      "kept": {
+        "n": 43,
+        "numerator": 68.54153536400518,
+        "denominator": 60.74433087805138,
+        "estimate": 1.1283610235432053,
+        "judge": 38,
+        "sample_digest": "3ed2309dbeace22f2b2b75b0163d2d2856a7bdaa4537c86fc79a7ce8aa93d722"
+      },
+      "decisions": [
+        {
+          "leg": 3,
+          "tick": 238,
+          "age": 3,
+          "gain": 1.272503178511229,
+          "written": null,
+          "n": 31,
+          "forecast": 0.6890463750757785,
+          "cost": 0.6935423915203558,
+          "use": false
+        },
+        {
+          "leg": 6,
+          "tick": 541,
+          "age": 4,
+          "gain": 1.0780648409681277,
+          "written": null,
+          "n": 34,
+          "forecast": 0.15660215334114996,
+          "cost": 0.223455361870803,
+          "use": false
+        }
+      ],
+      "optical": 9,
+      "lessons": 8
+    },
+    {
+      "i": 4,
+      "role": "divergence",
+      "kept": {
+        "n": 43,
+        "numerator": 68.54153536400518,
+        "denominator": 60.74433087805138,
+        "estimate": 1.1283610235432053,
+        "judge": 38,
+        "sample_digest": "3ed2309dbeace22f2b2b75b0163d2d2856a7bdaa4537c86fc79a7ce8aa93d722"
+      },
+      "decisions": [
+        {
+          "leg": 3,
+          "tick": 238,
+          "age": 3,
+          "gain": 1.272503178511229,
+          "written": null,
+          "n": 31,
+          "forecast": 0.6890463750757785,
+          "cost": 0.6935423915203558,
+          "use": false
+        },
+        {
+          "leg": 6,
+          "tick": 541,
+          "age": 4,
+          "gain": 1.0780648409681277,
+          "written": null,
+          "n": 34,
+          "forecast": 0.15660215334114996,
+          "cost": 0.223455361870803,
+          "use": false
+        }
+      ],
+      "optical": 9,
+      "lessons": 8
+    },
+    {
+      "i": 5,
+      "role": "proposal",
+      "kept": {
+        "n": 44,
+        "numerator": 68.5415906023155,
+        "denominator": 60.74433089285607,
+        "estimate": 1.1283619326256573,
+        "judge": 38,
+        "sample_digest": "3ed2309dbeace22f2b2b75b0163d2d2856a7bdaa4537c86fc79a7ce8aa93d722"
+      },
+      "decisions": [],
+      "optical": 1,
+      "lessons": 0
+    },
+    {
+      "i": 5,
+      "role": "monitor",
+      "kept": {
+        "n": 44,
+        "numerator": 68.5415906023155,
+        "denominator": 60.74433089285607,
+        "estimate": 1.1283619326256573,
+        "judge": 38,
+        "sample_digest": "3ed2309dbeace22f2b2b75b0163d2d2856a7bdaa4537c86fc79a7ce8aa93d722"
+      },
+      "decisions": [],
+      "optical": 1,
+      "lessons": 0
+    },
+    {
+      "i": 5,
+      "role": "divergence",
+      "kept": {
+        "n": 44,
+        "numerator": 68.5415906023155,
+        "denominator": 60.74433089285607,
+        "estimate": 1.1283619326256573,
+        "judge": 38,
+        "sample_digest": "3ed2309dbeace22f2b2b75b0163d2d2856a7bdaa4537c86fc79a7ce8aa93d722"
+      },
+      "decisions": [],
+      "optical": 1,
+      "lessons": 0
+    },
+    {
+      "i": 6,
+      "role": "proposal",
+      "kept": {
+        "n": 58,
+        "numerator": 395.06016550167755,
+        "denominator": 422.26855369561804,
+        "estimate": 0.9355661510765658,
+        "judge": 51,
+        "sample_digest": "611bdcd30dd6f33c84e629b0f5f35a212b3b1586b1b8f3f26dbfb0985cb1c58e"
+      },
+      "decisions": [
+        {
+          "leg": 14,
+          "tick": 1384,
+          "age": 1,
+          "gain": 1.158210088122329,
+          "written": 4,
+          "n": 50,
+          "forecast": 1.9378158257936053,
+          "cost": 0.8930186935663649,
+          "use": true
+        }
+      ],
+      "optical": 17,
+      "lessons": 16
+    },
+    {
+      "i": 6,
+      "role": "monitor",
+      "kept": {
+        "n": 58,
+        "numerator": 395.06016550167755,
+        "denominator": 422.26855369561804,
+        "estimate": 0.9355661510765658,
+        "judge": 51,
+        "sample_digest": "611bdcd30dd6f33c84e629b0f5f35a212b3b1586b1b8f3f26dbfb0985cb1c58e"
+      },
+      "decisions": [
+        {
+          "leg": 14,
+          "tick": 1384,
+          "age": 1,
+          "gain": 1.158210088122329,
+          "written": null,
+          "n": 50,
+          "forecast": 1.9378158257936053,
+          "cost": 0.8930186935663649,
+          "use": true
+        }
+      ],
+      "optical": 14,
+      "lessons": 13
+    },
+    {
+      "i": 6,
+      "role": "divergence",
+      "kept": {
+        "n": 58,
+        "numerator": 395.06016550167755,
+        "denominator": 422.26855369561804,
+        "estimate": 0.9355661510765658,
+        "judge": 54,
+        "sample_digest": "6183e9afb58d8f14513e145580469094e9b6b5258d6d8cba7e5902e674f8395a"
+      },
+      "decisions": [
+        {
+          "leg": 14,
+          "tick": 1384,
+          "age": 1,
+          "gain": 1.158210088122329,
+          "written": 4,
+          "n": 50,
+          "forecast": 1.9378158257936053,
+          "cost": 0.8930186935663649,
+          "use": true
+        }
+      ],
+      "optical": 17,
+      "lessons": 16
+    },
+    {
+      "i": 7,
+      "role": "proposal",
+      "kept": {
+        "n": 61,
+        "numerator": 395.06625004605064,
+        "denominator": 422.2687305864572,
+        "estimate": 0.9355801683382355,
+        "judge": 53,
+        "sample_digest": "a21577d9d17d4c881d5c25c6e07daa393781b35dbe5401f61a81a88a927eedaa"
+      },
+      "decisions": [],
+      "optical": 3,
+      "lessons": 2
+    },
+    {
+      "i": 7,
+      "role": "monitor",
+      "kept": {
+        "n": 61,
+        "numerator": 395.06625004605064,
+        "denominator": 422.2687305864572,
+        "estimate": 0.9355801683382355,
+        "judge": 53,
+        "sample_digest": "a21577d9d17d4c881d5c25c6e07daa393781b35dbe5401f61a81a88a927eedaa"
+      },
+      "decisions": [],
+      "optical": 3,
+      "lessons": 2
+    },
+    {
+      "i": 7,
+      "role": "divergence",
+      "kept": {
+        "n": 61,
+        "numerator": 395.06625004605064,
+        "denominator": 422.2687305864572,
+        "estimate": 0.9355801683382355,
+        "judge": 56,
+        "sample_digest": "894b42e5d3986e71d45fe24b0307ff2b58b1c91ad66b24da43d0d1e6ab5a0c50"
+      },
+      "decisions": [],
+      "optical": 3,
+      "lessons": 2
+    },
+    {
+      "i": 8,
+      "role": "proposal",
+      "kept": {
+        "n": 72,
+        "numerator": 498.67194595072266,
+        "denominator": 524.5013253162097,
+        "estimate": 0.9507544059113386,
+        "judge": 63,
+        "sample_digest": "89ac27a59b8fe59e940fc6e9d4e21719f82e506289a11988d59d148040bc828b"
+      },
+      "decisions": [
+        {
+          "leg": 9,
+          "tick": 898,
+          "age": 3,
+          "gain": 0.9362110949850507,
+          "written": null,
+          "n": 60,
+          "forecast": 0.210812379838288,
+          "cost": 0.4194455851005947,
+          "use": false
+        },
+        {
+          "leg": 11,
+          "tick": 1101,
+          "age": 4,
+          "gain": 0.9479118711894572,
+          "written": 4,
+          "n": 62,
+          "forecast": 0.3192693313974128,
+          "cost": 0.1930750799962352,
+          "use": true
+        },
+        {
+          "leg": 13,
+          "tick": 1291,
+          "age": 4,
+          "gain": 0.9508533800994421,
+          "written": null,
+          "n": 64,
+          "forecast": 0.020037941249525015,
+          "cost": 0.18098043752482357,
+          "use": false
+        },
+        {
+          "leg": 15,
+          "tick": 1487,
+          "age": 4,
+          "gain": 0.9521402493293338,
+          "written": null,
+          "n": 66,
+          "forecast": 0.1260539099139922,
+          "cost": 0.16511746316413628,
+          "use": false
+        },
+        {
+          "leg": 19,
+          "tick": 1890,
+          "age": 1,
+          "gain": 0.9480128826573585,
+          "written": 4,
+          "n": 70,
+          "forecast": 1.5304138800997977,
+          "cost": 0.7837179104009271,
+          "use": true
+        }
+      ],
+      "optical": 20,
+      "lessons": 19
+    },
+    {
+      "i": 8,
+      "role": "monitor",
+      "kept": {
+        "n": 72,
+        "numerator": 498.67194595072266,
+        "denominator": 524.5013253162097,
+        "estimate": 0.9507544059113386,
+        "judge": 63,
+        "sample_digest": "89ac27a59b8fe59e940fc6e9d4e21719f82e506289a11988d59d148040bc828b"
+      },
+      "decisions": [
+        {
+          "leg": 9,
+          "tick": 898,
+          "age": 3,
+          "gain": 0.9362110949850507,
+          "written": null,
+          "n": 60,
+          "forecast": 0.210812379838288,
+          "cost": 0.4194455851005947,
+          "use": false
+        },
+        {
+          "leg": 11,
+          "tick": 1101,
+          "age": 4,
+          "gain": 0.9479118711894572,
+          "written": null,
+          "n": 62,
+          "forecast": 0.3192693313974128,
+          "cost": 0.1930750799962352,
+          "use": true
+        },
+        {
+          "leg": 17,
+          "tick": 1703,
+          "age": 4,
+          "gain": 0.95173427411556,
+          "written": null,
+          "n": 68,
+          "forecast": -0.11631686110304407,
+          "cost": 0.25790401252815087,
+          "use": false
+        }
+      ],
+      "optical": 21,
+      "lessons": 20
+    },
+    {
+      "i": 8,
+      "role": "divergence",
+      "kept": {
+        "n": 72,
+        "numerator": 498.67194595072266,
+        "denominator": 524.5013253162097,
+        "estimate": 0.9507544059113386,
+        "judge": 75,
+        "sample_digest": "cdb4b112e82bad6b12f8d55aba1cc8493e2c9d9b60782c7d9627450cc6eeb03b"
+      },
+      "decisions": [
+        {
+          "leg": 9,
+          "tick": 898,
+          "age": 3,
+          "gain": 0.9362110949850507,
+          "written": null,
+          "n": 63,
+          "forecast": 0.3184763262380732,
+          "cost": 0.40476426193262355,
+          "use": false
+        },
+        {
+          "leg": 11,
+          "tick": 1101,
+          "age": 4,
+          "gain": 0.9479118711894572,
+          "written": 4,
+          "n": 65,
+          "forecast": 0.2991375514445785,
+          "cost": 0.19174087891984348,
+          "use": true
+        },
+        {
+          "leg": 13,
+          "tick": 1291,
+          "age": 4,
+          "gain": 0.9508533800994421,
+          "written": null,
+          "n": 67,
+          "forecast": 0.01606412653288704,
+          "cost": 0.1805714219452335,
+          "use": false
+        },
+        {
+          "leg": 15,
+          "tick": 1487,
+          "age": 4,
+          "gain": 0.9521402493293338,
+          "written": null,
+          "n": 69,
+          "forecast": 0.10367638959635155,
+          "cost": 0.16343528361022572,
+          "use": false
+        },
+        {
+          "leg": 19,
+          "tick": 1890,
+          "age": 1,
+          "gain": 0.9480128826573585,
+          "written": 4,
+          "n": 73,
+          "forecast": 1.6563102627984887,
+          "cost": 0.7767746351516399,
+          "use": true
+        }
+      ],
+      "optical": 20,
+      "lessons": 19
+    },
+    {
+      "i": 9,
+      "role": "proposal",
+      "kept": {
+        "n": 83,
+        "numerator": 520.0170833589816,
+        "denominator": 544.6009896865872,
+        "estimate": 0.9548588658611262,
+        "judge": 73,
+        "sample_digest": "5bd4208ee59c91c83a97154db4e62abdbee4603c55ed84cf3faca67a2dc1b17b"
+      },
+      "decisions": [
+        {
+          "leg": 3,
+          "tick": 267,
+          "age": 4,
+          "gain": 0.9510438739537653,
+          "written": null,
+          "n": 64,
+          "forecast": 0.15274372921523408,
+          "cost": 0.21301030517732153,
+          "use": false
+        }
+      ],
+      "optical": 11,
+      "lessons": 10
+    },
+    {
+      "i": 9,
+      "role": "monitor",
+      "kept": {
+        "n": 83,
+        "numerator": 520.0170833589816,
+        "denominator": 544.6009896865872,
+        "estimate": 0.9548588658611262,
+        "judge": 73,
+        "sample_digest": "5bd4208ee59c91c83a97154db4e62abdbee4603c55ed84cf3faca67a2dc1b17b"
+      },
+      "decisions": [
+        {
+          "leg": 3,
+          "tick": 267,
+          "age": 4,
+          "gain": 0.9510438739537653,
+          "written": null,
+          "n": 64,
+          "forecast": 0.15274372921523408,
+          "cost": 0.21301030517732153,
+          "use": false
+        }
+      ],
+      "optical": 11,
+      "lessons": 10
+    },
+    {
+      "i": 9,
+      "role": "divergence",
+      "kept": {
+        "n": 83,
+        "numerator": 520.0170833589816,
+        "denominator": 544.6009896865872,
+        "estimate": 0.9548588658611262,
+        "judge": 85,
+        "sample_digest": "8abc0369ed052c297888c40a952cf6dab710f706af1c2e847f9be0077c6d9229"
+      },
+      "decisions": [
+        {
+          "leg": 3,
+          "tick": 267,
+          "age": 4,
+          "gain": 0.9510438739537653,
+          "written": null,
+          "n": 76,
+          "forecast": 0.08839848348122259,
+          "cost": 0.20330074408279028,
+          "use": false
+        }
+      ],
+      "optical": 11,
+      "lessons": 10
+    },
+    {
+      "i": 10,
+      "role": "proposal",
+      "kept": {
+        "n": 95,
+        "numerator": 567.4162676117211,
+        "denominator": 590.4522530290535,
+        "estimate": 0.9609858624483919,
+        "judge": 84,
+        "sample_digest": "d33669dcc6cbe8246e24562aca2a04c7902520b3a45d7e2199cfe156c877e5c0"
+      },
+      "decisions": [
+        {
+          "leg": 8,
+          "tick": 763,
+          "age": 4,
+          "gain": 0.9560616308064488,
+          "written": null,
+          "n": 79,
+          "forecast": -0.08555908964501473,
+          "cost": 0.20425137390429784,
+          "use": false
+        },
+        {
+          "leg": 10,
+          "tick": 973,
+          "age": 4,
+          "gain": 0.9588832397405642,
+          "written": null,
+          "n": 81,
+          "forecast": 0.013082831974938171,
+          "cost": 0.17651772473546556,
+          "use": false
+        }
+      ],
+      "optical": 12,
+      "lessons": 11
+    },
+    {
+      "i": 10,
+      "role": "monitor",
+      "kept": {
+        "n": 95,
+        "numerator": 567.4162676117211,
+        "denominator": 590.4522530290535,
+        "estimate": 0.9609858624483919,
+        "judge": 84,
+        "sample_digest": "d33669dcc6cbe8246e24562aca2a04c7902520b3a45d7e2199cfe156c877e5c0"
+      },
+      "decisions": [
+        {
+          "leg": 8,
+          "tick": 763,
+          "age": 4,
+          "gain": 0.9560616308064488,
+          "written": null,
+          "n": 79,
+          "forecast": -0.08555908964501473,
+          "cost": 0.20425137390429784,
+          "use": false
+        },
+        {
+          "leg": 10,
+          "tick": 973,
+          "age": 4,
+          "gain": 0.9588832397405642,
+          "written": null,
+          "n": 81,
+          "forecast": 0.013082831974938171,
+          "cost": 0.17651772473546556,
+          "use": false
+        }
+      ],
+      "optical": 12,
+      "lessons": 11
+    },
+    {
+      "i": 10,
+      "role": "divergence",
+      "kept": {
+        "n": 95,
+        "numerator": 567.4162676117211,
+        "denominator": 590.4522530290535,
+        "estimate": 0.9609858624483919,
+        "judge": 96,
+        "sample_digest": "6fcd27661fd594c4da8cd3313839684efb323d613ac78c5fadf4725035cd8f97"
+      },
+      "decisions": [
+        {
+          "leg": 8,
+          "tick": 763,
+          "age": 4,
+          "gain": 0.9560616308064488,
+          "written": null,
+          "n": 91,
+          "forecast": -0.062150694160555894,
+          "cost": 0.19479722825708812,
+          "use": false
+        },
+        {
+          "leg": 10,
+          "tick": 973,
+          "age": 4,
+          "gain": 0.9588832397405642,
+          "written": null,
+          "n": 93,
+          "forecast": 0.019843295862197366,
+          "cost": 0.16624010692410593,
+          "use": false
+        }
+      ],
+      "optical": 12,
+      "lessons": 11
+    },
+    {
+      "i": 11,
+      "role": "proposal",
+      "kept": {
+        "n": 99,
+        "numerator": 567.5072213233099,
+        "denominator": 590.4877165211772,
+        "estimate": 0.9610821790955187,
+        "judge": 87,
+        "sample_digest": "21017d812078678a877300dd51eaf8aa956fbffe8b049179d26a460060425213"
+      },
+      "decisions": [],
+      "optical": 4,
+      "lessons": 3
+    },
+    {
+      "i": 11,
+      "role": "monitor",
+      "kept": {
+        "n": 99,
+        "numerator": 567.5072213233099,
+        "denominator": 590.4877165211772,
+        "estimate": 0.9610821790955187,
+        "judge": 87,
+        "sample_digest": "21017d812078678a877300dd51eaf8aa956fbffe8b049179d26a460060425213"
+      },
+      "decisions": [],
+      "optical": 4,
+      "lessons": 3
+    },
+    {
+      "i": 11,
+      "role": "divergence",
+      "kept": {
+        "n": 99,
+        "numerator": 567.5072213233099,
+        "denominator": 590.4877165211772,
+        "estimate": 0.9610821790955187,
+        "judge": 99,
+        "sample_digest": "ac3085d20c0dbf84d0771d64a81f2619b18d61b7cb37d2e31043801024cbb2d3"
+      },
+      "decisions": [],
+      "optical": 4,
+      "lessons": 3
+    },
+    {
+      "i": 12,
+      "role": "proposal",
+      "kept": {
+        "n": 104,
+        "numerator": 699.0769513479378,
+        "denominator": 732.8227994609717,
+        "estimate": 0.9539508757944544,
+        "judge": 91,
+        "sample_digest": "976311b736af98816602a81ed726d15c6d7a4c604cee71b97f86cd54b936dca4"
+      },
+      "decisions": [
+        {
+          "leg": 5,
+          "tick": 465,
+          "age": 2,
+          "gain": 0.9610784599995962,
+          "written": 4,
+          "n": 90,
+          "forecast": 0.5858260378564983,
+          "cost": 0.3577124859966092,
+          "use": true
+        }
+      ],
+      "optical": 7,
+      "lessons": 6
+    },
+    {
+      "i": 12,
+      "role": "monitor",
+      "kept": {
+        "n": 104,
+        "numerator": 699.0769513479378,
+        "denominator": 732.8227994609717,
+        "estimate": 0.9539508757944544,
+        "judge": 91,
+        "sample_digest": "976311b736af98816602a81ed726d15c6d7a4c604cee71b97f86cd54b936dca4"
+      },
+      "decisions": [
+        {
+          "leg": 5,
+          "tick": 465,
+          "age": 2,
+          "gain": 0.9610784599995962,
+          "written": null,
+          "n": 90,
+          "forecast": 0.5858260378564983,
+          "cost": 0.3577124859966092,
+          "use": true
+        }
+      ],
+      "optical": 7,
+      "lessons": 6
+    },
+    {
+      "i": 12,
+      "role": "divergence",
+      "kept": {
+        "n": 104,
+        "numerator": 699.0769513479378,
+        "denominator": 732.8227994609717,
+        "estimate": 0.9539508757944544,
+        "judge": 105,
+        "sample_digest": "02ea303a62103b90f4163f96280bf0af2def6b3915af760e761e2b2ca83df2bb"
+      },
+      "decisions": [
+        {
+          "leg": 5,
+          "tick": 465,
+          "age": 2,
+          "gain": 0.9610784599995962,
+          "written": 4,
+          "n": 102,
+          "forecast": 0.45520367163121433,
+          "cost": 0.338608684852645,
+          "use": true
+        }
+      ],
+      "optical": 7,
+      "lessons": 6
+    },
+    {
+      "i": 13,
+      "role": "proposal",
+      "kept": {
+        "n": 109,
+        "numerator": 768.8747416902705,
+        "denominator": 802.3426594628472,
+        "estimate": 0.9582872512412803,
+        "judge": 94,
+        "sample_digest": "01cb4bcd213ad13a2843d20851365412969a672facbf18f92666f038ea0d99b1"
+      },
+      "decisions": [
+        {
+          "leg": 5,
+          "tick": 467,
+          "age": 4,
+          "gain": 0.9539531612223398,
+          "written": null,
+          "n": 93,
+          "forecast": 0.0697255048039514,
+          "cost": 0.15889431401176476,
+          "use": false
+        }
+      ],
+      "optical": 5,
+      "lessons": 3
+    },
+    {
+      "i": 13,
+      "role": "monitor",
+      "kept": {
+        "n": 109,
+        "numerator": 768.8747416902705,
+        "denominator": 802.3426594628472,
+        "estimate": 0.9582872512412803,
+        "judge": 94,
+        "sample_digest": "01cb4bcd213ad13a2843d20851365412969a672facbf18f92666f038ea0d99b1"
+      },
+      "decisions": [
+        {
+          "leg": 5,
+          "tick": 467,
+          "age": 4,
+          "gain": 0.9539531612223398,
+          "written": null,
+          "n": 93,
+          "forecast": 0.0697255048039514,
+          "cost": 0.15889431401176476,
+          "use": false
+        }
+      ],
+      "optical": 5,
+      "lessons": 3
+    },
+    {
+      "i": 13,
+      "role": "divergence",
+      "kept": {
+        "n": 109,
+        "numerator": 768.8747416902705,
+        "denominator": 802.3426594628472,
+        "estimate": 0.9582872512412803,
+        "judge": 108,
+        "sample_digest": "f422fde3053f610d8d02966aaf3295317201980a8f60abbc59a7c0fb9fa46e53"
+      },
+      "decisions": [
+        {
+          "leg": 5,
+          "tick": 467,
+          "age": 4,
+          "gain": 0.9539531612223398,
+          "written": null,
+          "n": 107,
+          "forecast": 0.038552440702234965,
+          "cost": 0.1510945996842598,
+          "use": false
+        }
+      ],
+      "optical": 5,
+      "lessons": 3
+    },
+    {
+      "i": 14,
+      "role": "proposal",
+      "kept": {
+        "n": 111,
+        "numerator": 768.8697769612443,
+        "denominator": 802.3426803553599,
+        "estimate": 0.9582810384968049,
+        "judge": 95,
+        "sample_digest": "a6334ba37a4f500dd2fe59d966542f027232f27e899983ad300fcc5ced163bac"
+      },
+      "decisions": [],
+      "optical": 2,
+      "lessons": 1
+    },
+    {
+      "i": 14,
+      "role": "monitor",
+      "kept": {
+        "n": 111,
+        "numerator": 768.8697769612443,
+        "denominator": 802.3426803553599,
+        "estimate": 0.9582810384968049,
+        "judge": 95,
+        "sample_digest": "a6334ba37a4f500dd2fe59d966542f027232f27e899983ad300fcc5ced163bac"
+      },
+      "decisions": [],
+      "optical": 2,
+      "lessons": 1
+    },
+    {
+      "i": 14,
+      "role": "divergence",
+      "kept": {
+        "n": 111,
+        "numerator": 768.8697769612443,
+        "denominator": 802.3426803553599,
+        "estimate": 0.9582810384968049,
+        "judge": 109,
+        "sample_digest": "40350892e40b5f3c09def9ea01f7c19539261754498953a8a448b9545fa46049"
+      },
+      "decisions": [],
+      "optical": 2,
+      "lessons": 1
+    },
+    {
+      "i": 15,
+      "role": "proposal",
+      "kept": {
+        "n": 114,
+        "numerator": 1245.7492705274983,
+        "denominator": 1326.896169543411,
+        "estimate": 0.9388445751231346,
+        "judge": 97,
+        "sample_digest": "8cfc25f5d83d62a76a862541707819fea4337bcd84a26ba199b60906205ab262"
+      },
+      "decisions": [
+        {
+          "leg": 3,
+          "tick": 253,
+          "age": 2,
+          "gain": 0.9583971990358862,
+          "written": 4,
+          "n": 96,
+          "forecast": 0.7502209563224381,
+          "cost": 0.37213396083298284,
+          "use": true
+        },
+        {
+          "leg": 7,
+          "tick": 703,
+          "age": 4,
+          "gain": 0.9388096945971506,
+          "written": null,
+          "n": 100,
+          "forecast": 0.14543999231783242,
+          "cost": 0.26172087357860907,
+          "use": false
+        }
+      ],
+      "optical": 7,
+      "lessons": 6
+    },
+    {
+      "i": 15,
+      "role": "monitor",
+      "kept": {
+        "n": 114,
+        "numerator": 1245.7492705274983,
+        "denominator": 1326.896169543411,
+        "estimate": 0.9388445751231346,
+        "judge": 97,
+        "sample_digest": "8cfc25f5d83d62a76a862541707819fea4337bcd84a26ba199b60906205ab262"
+      },
+      "decisions": [
+        {
+          "leg": 3,
+          "tick": 253,
+          "age": 2,
+          "gain": 0.9583971990358862,
+          "written": null,
+          "n": 96,
+          "forecast": 0.7502209563224381,
+          "cost": 0.37213396083298284,
+          "use": true
+        }
+      ],
+      "optical": 3,
+      "lessons": 2
+    },
+    {
+      "i": 15,
+      "role": "divergence",
+      "kept": {
+        "n": 114,
+        "numerator": 1245.7492705274983,
+        "denominator": 1326.896169543411,
+        "estimate": 0.9388445751231346,
+        "judge": 115,
+        "sample_digest": "860a653f2fbdb27bb80a1455fa3c860164d45715118032e514126aa9895df706"
+      },
+      "decisions": [
+        {
+          "leg": 3,
+          "tick": 253,
+          "age": 2,
+          "gain": 0.9583971990358862,
+          "written": 4,
+          "n": 110,
+          "forecast": 0.6508025104397359,
+          "cost": 0.355998848107927,
+          "use": true
+        },
+        {
+          "leg": 7,
+          "tick": 703,
+          "age": 4,
+          "gain": 0.9388096945971506,
+          "written": null,
+          "n": 114,
+          "forecast": 0.1336461007247394,
+          "cost": 0.2526855600216835,
+          "use": false
+        }
+      ],
+      "optical": 7,
+      "lessons": 6
+    },
+    {
+      "i": 16,
+      "role": "proposal",
+      "kept": {
+        "n": 124,
+        "numerator": 1261.3359426660725,
+        "denominator": 1339.440439909043,
+        "estimate": 0.9416887120055338,
+        "judge": 106,
+        "sample_digest": "45fc448b88de728c8977f6fc313449d23561f5648050d022882a0934e717bf1d"
+      },
+      "decisions": [
+        {
+          "leg": 8,
+          "tick": 844,
+          "age": 3,
+          "gain": 0.938964258327797,
+          "written": null,
+          "n": 103,
+          "forecast": 0.07423910793494677,
+          "cost": 0.35933967343102247,
+          "use": false
+        }
+      ],
+      "optical": 10,
+      "lessons": 9
+    },
+    {
+      "i": 16,
+      "role": "monitor",
+      "kept": {
+        "n": 124,
+        "numerator": 1261.3359426660725,
+        "denominator": 1339.440439909043,
+        "estimate": 0.9416887120055338,
+        "judge": 106,
+        "sample_digest": "45fc448b88de728c8977f6fc313449d23561f5648050d022882a0934e717bf1d"
+      },
+      "decisions": [
+        {
+          "leg": 8,
+          "tick": 844,
+          "age": 3,
+          "gain": 0.938964258327797,
+          "written": null,
+          "n": 103,
+          "forecast": 0.07423910793494677,
+          "cost": 0.35933967343102247,
+          "use": false
+        }
+      ],
+      "optical": 10,
+      "lessons": 9
+    },
+    {
+      "i": 16,
+      "role": "divergence",
+      "kept": {
+        "n": 124,
+        "numerator": 1261.3359426660725,
+        "denominator": 1339.440439909043,
+        "estimate": 0.9416887120055338,
+        "judge": 124,
+        "sample_digest": "42cb836fabfd96d4edf1ecfd3840404ca622d97c400ce64949241f0158404f11"
+      },
+      "decisions": [
+        {
+          "leg": 8,
+          "tick": 844,
+          "age": 3,
+          "gain": 0.938964258327797,
+          "written": null,
+          "n": 121,
+          "forecast": -0.012136447973574048,
+          "cost": 0.33989649315709064,
+          "use": false
+        }
+      ],
+      "optical": 10,
+      "lessons": 9
+    },
+    {
+      "i": 17,
+      "role": "proposal",
+      "kept": {
+        "n": 129,
+        "numerator": 1264.1790222126515,
+        "denominator": 1340.7583397098836,
+        "estimate": 0.9428835792184574,
+        "judge": 110,
+        "sample_digest": "d216aa9192c821925bba7696ef1770c588d3b4b8e515aca07bb3b8181ee089eb"
+      },
+      "decisions": [
+        {
+          "leg": 5,
+          "tick": 454,
+          "age": 3,
+          "gain": 0.9423644601215105,
+          "written": null,
+          "n": 109,
+          "forecast": 0.21270691815583337,
+          "cost": 0.37996163606294986,
+          "use": false
+        }
+      ],
+      "optical": 5,
+      "lessons": 4
+    },
+    {
+      "i": 17,
+      "role": "monitor",
+      "kept": {
+        "n": 129,
+        "numerator": 1264.1790222126515,
+        "denominator": 1340.7583397098836,
+        "estimate": 0.9428835792184574,
+        "judge": 110,
+        "sample_digest": "d216aa9192c821925bba7696ef1770c588d3b4b8e515aca07bb3b8181ee089eb"
+      },
+      "decisions": [
+        {
+          "leg": 5,
+          "tick": 454,
+          "age": 3,
+          "gain": 0.9423644601215105,
+          "written": null,
+          "n": 109,
+          "forecast": 0.21270691815583337,
+          "cost": 0.37996163606294986,
+          "use": false
+        }
+      ],
+      "optical": 5,
+      "lessons": 4
+    },
+    {
+      "i": 17,
+      "role": "divergence",
+      "kept": {
+        "n": 129,
+        "numerator": 1264.1790222126515,
+        "denominator": 1340.7583397098836,
+        "estimate": 0.9428835792184574,
+        "judge": 128,
+        "sample_digest": "460abf6547e38efb4332483ebc7c8bdc434d4f142057f8370dee3dd44e5c96f9"
+      },
+      "decisions": [
+        {
+          "leg": 5,
+          "tick": 454,
+          "age": 3,
+          "gain": 0.9423644601215105,
+          "written": null,
+          "n": 127,
+          "forecast": 0.24823858243026461,
+          "cost": 0.35377490229525205,
+          "use": false
+        }
+      ],
+      "optical": 5,
+      "lessons": 4
+    },
+    {
+      "i": 18,
+      "role": "proposal",
+      "kept": {
+        "n": 133,
+        "numerator": 1277.1004510612754,
+        "denominator": 1352.371404692244,
+        "estimate": 0.9443415075401586,
+        "judge": 113,
+        "sample_digest": "d4576a1c3a0097d30685c46fef785fa67e26849499bd982e74046f9e5d3b9a1d"
+      },
+      "decisions": [
+        {
+          "leg": 4,
+          "tick": 344,
+          "age": 3,
+          "gain": 0.9429660553986995,
+          "written": null,
+          "n": 112,
+          "forecast": 0.19135043501130225,
+          "cost": 0.30585061648810014,
+          "use": false
+        }
+      ],
+      "optical": 4,
+      "lessons": 3
+    },
+    {
+      "i": 18,
+      "role": "monitor",
+      "kept": {
+        "n": 133,
+        "numerator": 1277.1004510612754,
+        "denominator": 1352.371404692244,
+        "estimate": 0.9443415075401586,
+        "judge": 113,
+        "sample_digest": "d4576a1c3a0097d30685c46fef785fa67e26849499bd982e74046f9e5d3b9a1d"
+      },
+      "decisions": [
+        {
+          "leg": 4,
+          "tick": 344,
+          "age": 3,
+          "gain": 0.9429660553986995,
+          "written": null,
+          "n": 112,
+          "forecast": 0.19135043501130225,
+          "cost": 0.30585061648810014,
+          "use": false
+        }
+      ],
+      "optical": 4,
+      "lessons": 3
+    },
+    {
+      "i": 18,
+      "role": "divergence",
+      "kept": {
+        "n": 133,
+        "numerator": 1277.1004510612754,
+        "denominator": 1352.371404692244,
+        "estimate": 0.9443415075401586,
+        "judge": 131,
+        "sample_digest": "16473f87726b7f4a8886cbea65fdf557e5beab28d0dffd062775339afc19a330"
+      },
+      "decisions": [
+        {
+          "leg": 4,
+          "tick": 344,
+          "age": 3,
+          "gain": 0.9429660553986995,
+          "written": null,
+          "n": 130,
+          "forecast": 0.17405576335243506,
+          "cost": 0.27544816761116414,
+          "use": false
+        }
+      ],
+      "optical": 4,
+      "lessons": 3
+    },
+    {
+      "i": 19,
+      "role": "proposal",
+      "kept": {
+        "n": 138,
+        "numerator": 1285.926228834457,
+        "denominator": 1360.1775947254562,
+        "estimate": 0.9454105359631466,
+        "judge": 117,
+        "sample_digest": "de6ce9f95c6885a86a96d0273dff7b2d23b7a151fc8262a12ac0ad5e32f351ba"
+      },
+      "decisions": [
+        {
+          "leg": 3,
+          "tick": 266,
+          "age": 3,
+          "gain": 0.9443548161927621,
+          "written": null,
+          "n": 114,
+          "forecast": 0.13904560013989614,
+          "cost": 0.2658195522279519,
+          "use": false
+        }
+      ],
+      "optical": 5,
+      "lessons": 4
+    },
+    {
+      "i": 19,
+      "role": "monitor",
+      "kept": {
+        "n": 138,
+        "numerator": 1285.926228834457,
+        "denominator": 1360.1775947254562,
+        "estimate": 0.9454105359631466,
+        "judge": 117,
+        "sample_digest": "de6ce9f95c6885a86a96d0273dff7b2d23b7a151fc8262a12ac0ad5e32f351ba"
+      },
+      "decisions": [
+        {
+          "leg": 3,
+          "tick": 266,
+          "age": 3,
+          "gain": 0.9443548161927621,
+          "written": null,
+          "n": 114,
+          "forecast": 0.13904560013989614,
+          "cost": 0.2658195522279519,
+          "use": false
+        }
+      ],
+      "optical": 5,
+      "lessons": 4
+    },
+    {
+      "i": 19,
+      "role": "divergence",
+      "kept": {
+        "n": 138,
+        "numerator": 1285.926228834457,
+        "denominator": 1360.1775947254562,
+        "estimate": 0.9454105359631466,
+        "judge": 135,
+        "sample_digest": "cdd08d1434ab4767d00e7a60852d337432e2f0e53a79be7a0b1a5febc3bf14a3"
+      },
+      "decisions": [
+        {
+          "leg": 3,
+          "tick": 266,
+          "age": 3,
+          "gain": 0.9443548161927621,
+          "written": null,
+          "n": 132,
+          "forecast": 0.08188525728746743,
+          "cost": 0.2547064269603711,
+          "use": false
+        }
+      ],
+      "optical": 5,
+      "lessons": 4
+    },
+    {
+      "i": 20,
+      "role": "proposal",
+      "kept": {
+        "n": 140,
+        "numerator": 1285.94094694648,
+        "denominator": 1360.1782236281497,
+        "estimate": 0.9454209195588732,
+        "judge": 118,
+        "sample_digest": "0a3be6ecd395fd0483ac8c4643f04c5135ea8beb7f0410acf560cfa8e32359b7"
+      },
+      "decisions": [],
+      "optical": 2,
+      "lessons": 1
+    },
+    {
+      "i": 20,
+      "role": "monitor",
+      "kept": {
+        "n": 140,
+        "numerator": 1285.94094694648,
+        "denominator": 1360.1782236281497,
+        "estimate": 0.9454209195588732,
+        "judge": 118,
+        "sample_digest": "0a3be6ecd395fd0483ac8c4643f04c5135ea8beb7f0410acf560cfa8e32359b7"
+      },
+      "decisions": [],
+      "optical": 2,
+      "lessons": 1
+    },
+    {
+      "i": 20,
+      "role": "divergence",
+      "kept": {
+        "n": 140,
+        "numerator": 1285.94094694648,
+        "denominator": 1360.1782236281497,
+        "estimate": 0.9454209195588732,
+        "judge": 136,
+        "sample_digest": "ef1db54010aaf8926eed8665588e3a065ef5a41f13881dd4b75a04430cd4623c"
+      },
+      "decisions": [],
+      "optical": 2,
+      "lessons": 1
+    },
+    {
+      "i": 21,
+      "role": "proposal",
+      "kept": {
+        "n": 144,
+        "numerator": 1285.9630294153703,
+        "denominator": 1360.1793635195177,
+        "estimate": 0.9454363622220311,
+        "judge": 121,
+        "sample_digest": "59a175c3b9fa0301fdf9329274fff577fd85ce9baca4cd97d836b680c38db508"
+      },
+      "decisions": [],
+      "optical": 4,
+      "lessons": 3
+    },
+    {
+      "i": 21,
+      "role": "monitor",
+      "kept": {
+        "n": 144,
+        "numerator": 1285.9630294153703,
+        "denominator": 1360.1793635195177,
+        "estimate": 0.9454363622220311,
+        "judge": 121,
+        "sample_digest": "59a175c3b9fa0301fdf9329274fff577fd85ce9baca4cd97d836b680c38db508"
+      },
+      "decisions": [],
+      "optical": 4,
+      "lessons": 3
+    },
+    {
+      "i": 21,
+      "role": "divergence",
+      "kept": {
+        "n": 144,
+        "numerator": 1285.9630294153703,
+        "denominator": 1360.1793635195177,
+        "estimate": 0.9454363622220311,
+        "judge": 139,
+        "sample_digest": "4d934dbba267f6559899b2501c3b999ee29d742a4ccbcb5f8d6f452a352a7586"
+      },
+      "decisions": [],
+      "optical": 4,
+      "lessons": 3
+    },
+    {
+      "i": 22,
+      "role": "proposal",
+      "kept": {
+        "n": 155,
+        "numerator": 1303.8278678774716,
+        "denominator": 1378.4311621762356,
+        "estimate": 0.9458781139415173,
+        "judge": 130,
+        "sample_digest": "17e0a332eebf348a23f9cbfc709cee0097848e063e26b689af617525747daa36"
+      },
+      "decisions": [
+        {
+          "leg": 7,
+          "tick": 708,
+          "age": 3,
+          "gain": 0.9455102383558294,
+          "written": null,
+          "n": 126,
+          "forecast": 0.16728347923558545,
+          "cost": 0.2824963973226107,
+          "use": false
+        }
+      ],
+      "optical": 11,
+      "lessons": 9
+    },
+    {
+      "i": 22,
+      "role": "monitor",
+      "kept": {
+        "n": 155,
+        "numerator": 1303.8278678774716,
+        "denominator": 1378.4311621762356,
+        "estimate": 0.9458781139415173,
+        "judge": 130,
+        "sample_digest": "17e0a332eebf348a23f9cbfc709cee0097848e063e26b689af617525747daa36"
+      },
+      "decisions": [
+        {
+          "leg": 7,
+          "tick": 708,
+          "age": 3,
+          "gain": 0.9455102383558294,
+          "written": null,
+          "n": 126,
+          "forecast": 0.16728347923558545,
+          "cost": 0.2824963973226107,
+          "use": false
+        }
+      ],
+      "optical": 11,
+      "lessons": 9
+    },
+    {
+      "i": 22,
+      "role": "divergence",
+      "kept": {
+        "n": 155,
+        "numerator": 1303.8278678774716,
+        "denominator": 1378.4311621762356,
+        "estimate": 0.9458781139415173,
+        "judge": 148,
+        "sample_digest": "04e7d733548389921fc8b14531bca3133bb9fcc86e7c01db8a7b19b8b4174987"
+      },
+      "decisions": [
+        {
+          "leg": 7,
+          "tick": 708,
+          "age": 3,
+          "gain": 0.9455102383558294,
+          "written": null,
+          "n": 144,
+          "forecast": 0.08555074926594242,
+          "cost": 0.2645200694912287,
+          "use": false
+        }
+      ],
+      "optical": 11,
+      "lessons": 9
+    },
+    {
+      "i": 23,
+      "role": "proposal",
+      "kept": {
+        "n": 169,
+        "numerator": 1307.5290531701244,
+        "denominator": 1380.436695405419,
+        "estimate": 0.9471850882565227,
+        "judge": 143,
+        "sample_digest": "90e9c95e8f46b8464fbae357a0537e634f4b77168a4a11eaa5e8023cd6f6d1d8"
+      },
+      "decisions": [
+        {
+          "leg": 8,
+          "tick": 815,
+          "age": 4,
+          "gain": 0.946471028616466,
+          "written": null,
+          "n": 136,
+          "forecast": -0.12454197224443207,
+          "cost": 0.15656974709905921,
+          "use": false
+        }
+      ],
+      "optical": 14,
+      "lessons": 13
+    },
+    {
+      "i": 23,
+      "role": "monitor",
+      "kept": {
+        "n": 169,
+        "numerator": 1307.5290531701244,
+        "denominator": 1380.436695405419,
+        "estimate": 0.9471850882565227,
+        "judge": 143,
+        "sample_digest": "90e9c95e8f46b8464fbae357a0537e634f4b77168a4a11eaa5e8023cd6f6d1d8"
+      },
+      "decisions": [
+        {
+          "leg": 8,
+          "tick": 815,
+          "age": 4,
+          "gain": 0.946471028616466,
+          "written": null,
+          "n": 136,
+          "forecast": -0.12454197224443207,
+          "cost": 0.15656974709905921,
+          "use": false
+        }
+      ],
+      "optical": 14,
+      "lessons": 13
+    },
+    {
+      "i": 23,
+      "role": "divergence",
+      "kept": {
+        "n": 169,
+        "numerator": 1307.5290531701244,
+        "denominator": 1380.436695405419,
+        "estimate": 0.9471850882565227,
+        "judge": 161,
+        "sample_digest": "81cadfb3192a7c21f4febf6d79807ab7cc3155c6ca4cde3dd2a82e625631816a"
+      },
+      "decisions": [
+        {
+          "leg": 8,
+          "tick": 815,
+          "age": 4,
+          "gain": 0.946471028616466,
+          "written": null,
+          "n": 154,
+          "forecast": -0.12427620873406613,
+          "cost": 0.1482895980446641,
+          "use": false
+        }
+      ],
+      "optical": 14,
+      "lessons": 13
+    },
+    {
+      "i": 0,
+      "role": "unit",
+      "kept": {
+        "n": 0,
+        "numerator": 0.0,
+        "denominator": 1.0,
+        "estimate": 0.0,
+        "judge": 0,
+        "sample_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "decisions": [],
+      "optical": 16,
+      "lessons": 0
+    },
+    {
+      "i": 1,
+      "role": "unit",
+      "kept": {
+        "n": 0,
+        "numerator": 0.0,
+        "denominator": 1.0,
+        "estimate": 0.0,
+        "judge": 0,
+        "sample_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "decisions": [],
+      "optical": 8,
+      "lessons": 0
+    },
+    {
+      "i": 2,
+      "role": "unit",
+      "kept": {
+        "n": 0,
+        "numerator": 0.0,
+        "denominator": 1.0,
+        "estimate": 0.0,
+        "judge": 0,
+        "sample_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "decisions": [],
+      "optical": 5,
+      "lessons": 0
+    },
+    {
+      "i": 3,
+      "role": "unit",
+      "kept": {
+        "n": 0,
+        "numerator": 0.0,
+        "denominator": 1.0,
+        "estimate": 0.0,
+        "judge": 0,
+        "sample_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "decisions": [],
+      "optical": 5,
+      "lessons": 0
+    },
+    {
+      "i": 4,
+      "role": "unit",
+      "kept": {
+        "n": 0,
+        "numerator": 0.0,
+        "denominator": 1.0,
+        "estimate": 0.0,
+        "judge": 0,
+        "sample_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "decisions": [],
+      "optical": 5,
+      "lessons": 0
+    },
+    {
+      "i": 5,
+      "role": "unit",
+      "kept": {
+        "n": 0,
+        "numerator": 0.0,
+        "denominator": 1.0,
+        "estimate": 0.0,
+        "judge": 0,
+        "sample_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "decisions": [],
+      "optical": 1,
+      "lessons": 0
+    }
+  ],
+  "commands": 83463,
+  "blocked": [
+    6,
+    "unit",
+    "launch"
+  ],
+  "transfer": {
+    "914": {
+      "trials": {
+        "proposal": {
+          "commands": 14490,
+          "switches": 0,
+          "kept": {
+            "n": 137,
+            "numerator": 573.3768286564508,
+            "denominator": 606.1231658023759,
+            "estimate": 0.9459741204535946,
+            "judge": 110,
+            "sample_digest": "7dcccbd0eb76a05f909fd309382378874987c54146c6f55e1f5e3688cb1bd1a9"
+          }
+        },
+        "monitor": {
+          "commands": 14490,
+          "switches": 0,
+          "kept": {
+            "n": 137,
+            "numerator": 573.3768286564508,
+            "denominator": 606.1231658023759,
+            "estimate": 0.9459741204535946,
+            "judge": 110,
+            "sample_digest": "7dcccbd0eb76a05f909fd309382378874987c54146c6f55e1f5e3688cb1bd1a9"
+          }
+        },
+        "divergence": {
+          "commands": 14490,
+          "switches": 0,
+          "kept": {
+            "n": 137,
+            "numerator": 573.3768286564508,
+            "denominator": 606.1231658023759,
+            "estimate": 0.9459741204535946,
+            "judge": 110,
+            "sample_digest": "7dcccbd0eb76a05f909fd309382378874987c54146c6f55e1f5e3688cb1bd1a9"
+          }
+        }
+      },
+      "score": {
+        "total": 113,
+        "scores": [
+          4,
+          1,
+          5,
+          2,
+          1,
+          2,
+          1,
+          14,
+          2,
+          2,
+          2,
+          1,
+          2,
+          5,
+          10,
+          3,
+          2,
+          9,
+          8,
+          6,
+          11,
+          8,
+          3,
+          9
+        ],
+        "first": 4,
+        "first_five": 13,
+        "median": 3.0,
+        "zeros": 0,
+        "best": 14,
+        "offers": 137,
+        "fallback": 0,
+        "opponent_misses": 0,
+        "terminal_contacts": 11,
+        "terminals": {
+          "floor": 13,
+          "out": 6,
+          "own_half": 2,
+          "fixture_contact": 3
+        },
+        "motion": {
+          "encoder_turns": 1913,
+          "command_turns": 191,
+          "command_variation": 1274.8753821469954,
+          "velocity_variation": 7759.218683928305,
+          "encoder_rapid": 814,
+          "command_rapid": 0,
+          "ticks": 14466,
+          "per_second": {
+            "encoder_turns": 7.934467026130236,
+            "command_turns": 0.7922024056408129,
+            "command_variation": 5.287745259838223,
+            "velocity_variation": 32.18257438377563,
+            "encoder_rapid": 3.376192451265035,
+            "command_rapid": 0.0
+          },
+          "speed_rms": 1.1126895313888667,
+          "jerk_per_speed": 944.1512632741085
+        }
+      }
+    },
+    "1102": {
+      "trials": {
+        "proposal": {
+          "commands": 14649,
+          "switches": 0,
+          "kept": {
+            "n": 139,
+            "numerator": 1747.209072506366,
+            "denominator": 1940.277834473243,
+            "estimate": 0.9004942701830677,
+            "judge": 115,
+            "sample_digest": "c78b628f8ed8b68793848b501b3492d24f26174ece4bbe09dd029f35e099a2e2"
+          }
+        },
+        "monitor": {
+          "commands": 14649,
+          "switches": 0,
+          "kept": {
+            "n": 139,
+            "numerator": 1747.209072506366,
+            "denominator": 1940.277834473243,
+            "estimate": 0.9004942701830677,
+            "judge": 115,
+            "sample_digest": "c78b628f8ed8b68793848b501b3492d24f26174ece4bbe09dd029f35e099a2e2"
+          }
+        },
+        "divergence": {
+          "commands": 14649,
+          "switches": 0,
+          "kept": {
+            "n": 139,
+            "numerator": 1747.209072506366,
+            "denominator": 1940.277834473243,
+            "estimate": 0.9004942701830677,
+            "judge": 115,
+            "sample_digest": "c78b628f8ed8b68793848b501b3492d24f26174ece4bbe09dd029f35e099a2e2"
+          }
+        }
+      },
+      "score": {
+        "total": 115,
+        "scores": [
+          2,
+          1,
+          1,
+          2,
+          8,
+          1,
+          2,
+          1,
+          5,
+          17,
+          3,
+          4,
+          4,
+          2,
+          12,
+          4,
+          4,
+          2,
+          5,
+          3,
+          4,
+          3,
+          11,
+          14
+        ],
+        "first": 2,
+        "first_five": 14,
+        "median": 3.5,
+        "zeros": 0,
+        "best": 17,
+        "offers": 139,
+        "fallback": 0,
+        "opponent_misses": 0,
+        "terminal_contacts": 9,
+        "terminals": {
+          "fixture_contact": 3,
+          "floor": 12,
+          "out": 9
+        },
+        "motion": {
+          "encoder_turns": 1932,
+          "command_turns": 217,
+          "command_variation": 1295.2153884440738,
+          "velocity_variation": 7821.674918483974,
+          "encoder_rapid": 834,
+          "command_rapid": 0,
+          "ticks": 14625,
+          "per_second": {
+            "encoder_turns": 7.926153846153846,
+            "command_turns": 0.8902564102564102,
+            "command_variation": 5.313704157719277,
+            "velocity_variation": 32.088922742498355,
+            "encoder_rapid": 3.4215384615384616,
+            "command_rapid": 0.0
+          },
+          "speed_rms": 1.1176351073193993,
+          "jerk_per_speed": 940.4289946689593
+        }
+      }
+    },
+    "909": {
+      "ordinary": {
+        "score": {
+          "total": 159,
+          "scores": [
+            4,
+            8,
+            3,
+            2,
+            9,
+            18,
+            4,
+            10,
+            3,
+            3,
+            4,
+            5,
+            19,
+            10,
+            5,
+            14,
+            1,
+            1,
+            4,
+            4,
+            5,
+            8,
+            7,
+            8
+          ],
+          "first": 4,
+          "first_five": 26,
+          "median": 5.0,
+          "zeros": 0,
+          "best": 19,
+          "offers": 183,
+          "fallback": 0,
+          "opponent_misses": 0,
+          "terminal_contacts": 12,
+          "terminals": {
+            "floor": 12,
+            "fixture_contact": 7,
+            "out": 5
+          },
+          "motion": {
+            "encoder_turns": 2553,
+            "command_turns": 268,
+            "command_variation": 1766.407409517652,
+            "velocity_variation": 10734.075535930986,
+            "encoder_rapid": 1059,
+            "command_rapid": 0,
+            "ticks": 19278,
+            "per_second": {
+              "encoder_turns": 7.945845004668534,
+              "command_turns": 0.8341114223467164,
+              "command_variation": 5.497688794016969,
+              "velocity_variation": 33.408264973330176,
+              "encoder_rapid": 3.295985060690943,
+              "command_rapid": 0.0
+            },
+            "speed_rms": 1.1667867246186512,
+            "jerk_per_speed": 914.7934728736784
+          }
+        },
+        "commands": 19302
+      },
+      "unit": {
+        "score": {
+          "total": 144,
+          "scores": [
+            4,
+            8,
+            3,
+            2,
+            9,
+            11,
+            4,
+            3,
+            3,
+            3,
+            5,
+            5,
+            19,
+            8,
+            6,
+            14,
+            1,
+            1,
+            4,
+            4,
+            5,
+            6,
+            8,
+            8
+          ],
+          "first": 4,
+          "first_five": 26,
+          "median": 5.0,
+          "zeros": 0,
+          "best": 19,
+          "offers": 168,
+          "fallback": 0,
+          "opponent_misses": 0,
+          "terminal_contacts": 9,
+          "terminals": {
+            "floor": 15,
+            "fixture_contact": 7,
+            "out": 2
+          },
+          "motion": {
+            "encoder_turns": 2323,
+            "command_turns": 251,
+            "command_variation": 1606.2789428135604,
+            "velocity_variation": 9745.968290952753,
+            "encoder_rapid": 957,
+            "command_rapid": 0,
+            "ticks": 17791,
+            "per_second": {
+              "encoder_turns": 7.834298240683491,
+              "command_turns": 0.8464954190320949,
+              "command_variation": 5.4171624174477895,
+              "velocity_variation": 32.868197260253226,
+              "encoder_rapid": 3.2274745657916926,
+              "command_rapid": 0.0
+            },
+            "speed_rms": 1.151840473111238,
+            "jerk_per_speed": 915.8648586727388
+          }
+        },
+        "commands": 17815
+      }
+    }
+  },
+  "pins": {
+    "scripts/continual/forecast_competition_score.py": "585457b53e5fbffcc9e3b986c16df36432e602762d73567f2efd5172384fa68a",
+    "scripts/continual/proposal_calibration_score.py": "c6f6cba46fb790cc219db32a9b7f59f14586b2e2f46d264cb15198562fc41786",
+    "scripts/continual/track_age_score.py": "0b1e0dedfffeb78815e697a7e7d02041913c832a257df050686b1a5e6a787069",
+    "artifacts/cl1757_prefix_calibration/results.json": "65485a50e0b1e671eb39dc5c3f08bd800f33f3a40e24197d337935b88706279f",
+    "artifacts/cl1763_proposal_calibration/TRANSFER.md": "a0d035e01f64c0b42a54fa83d9b303b3e1e292dde918096ccbd8f0cbc7d99416",
+    "artifacts/cl1763_proposal_calibration/games.json.gz": "f2419160ec0adfad06c4725cf614fc6540e17851259fb970aa70f464a2fac00e",
+    "artifacts/cl909_intercept_games/carry/live-3.json.gz": "6f9a2f1e228a675489a8a7e4cef39c375df269099e0f7f0106107d296ff064e9",
+    "artifacts/cl909_intercept_games/unit/live-2.json.gz": "e57957f9434796b8c950d0fb5ff2b36fb470a2db0290057ee8c177a928e5cc98"
+  }
+}
