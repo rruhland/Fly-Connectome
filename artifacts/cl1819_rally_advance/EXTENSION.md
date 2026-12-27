@@ -1,0 +1,3 @@
+# Contingency for the predeclared CPU cutoff
+
+Written after 17 matched starts. If the native runner reaches the original cutoff, preserve its exact output separately as `cutoff.json.gz` and report the last complete matched prefix. To cover the planned 24 launches, finish any remaining cases separately as a labeled extension. Reissue every completed trajectory, resetting no player memory. Remake an interrupted game from launch. Use the same policies, launch order, native environment and controls. No extra launches after 24. Combine both stages for the complete descriptive comparison only. Omit extension if all starts fit the original cutoff.
