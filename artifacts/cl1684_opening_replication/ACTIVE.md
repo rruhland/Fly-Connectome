@@ -1,0 +1,3 @@
+# CL1684 · Locked roster
+
+Use four camera/arm families as before, new camera phases and independent offsets, mount angles +3.35, −3.2, −2.95, +2.75 degrees. Both sensors change exposure age by +15, −5, +25 and +10 ms by setup in active acquisition only. Use independent heights 211–258 mm. Alternate mild and stronger lateral motion and spin by setup as in CL1678. Use .62, .78, .62 in blocks of two for setups 0 and 3 and the opposite in setups 1 and 2. This crosses the previous assignment of weak starts. Keep a hold on each. No donor or recipient labels supplied. CL1678 filenames and fields use tree for the unsplit carried actor here. Do not pool with previous rosters.

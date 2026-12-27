@@ -1,0 +1,5 @@
+# CL1680 · Share effort across arrivals
+
+CL1679's grouped development splits favor pooling the training arrivals. The first CL1678 coupled comparisons also revealed two displaced first lifts. Treat those launches as diagnostic from now on. Repeat the identical training pipeline with no splitting. Use the fitted opening effort on top of the same learned per-frame rate feedback. Preserve the two continuations and the same rebound-ratio switch. No threshold tuning. Same permission, observation boundary and stopping behavior as CL1678.
+
+Compare to all three carried motors on all 24 CL1678 releases and four holds. Also erase or freeze the response estimate under the shared opening. Check if pooling recovers both lost first lifts. A success needs to preserve first lifts against carrier and span, increase hits relative to both after removing any single setup and avoid increased rapid measured turns. Separately evaluate update effects against erasure and freezing under the same criteria. Keep failures. No hardware, repeated trials or blind evaluation.

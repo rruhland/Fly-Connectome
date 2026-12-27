@@ -1,0 +1,7 @@
+# CL1678 · Rendered transfer lock
+
+The learned tree uses original lead time and initial pitch trim. The three branches never queried historical slope or spread. Erasing or reversing only drift memory is therefore identical by construction, verified by refitting without those columns. The online body estimate still changes execution. Compare the carrier, CL1675 span and tree with carried body, plus the tree with body fixed or restarted each offer. No changes to the fit.
+
+Use seeds 167801 + 9g + j on four installations for j=0 to 5 and hold at 8. Pitch −3.15, +2.85, +2.70, −2.65 degrees. New wrist offsets, side noise and exposure age perturbations +10, +25, +15, −5 ms for both streams with otherwise retained host schedule. Use an ordinary image then a one-detection interruption alternating as in CL1668. Heights 211–258 mm. Alternate actuator assignments by installation. Independent lateral velocity within ±50 mm/s and spin within ±6 rad/s for g=0 and 2, ±75 mm/s and ±23 rad/s for g=1 and 3, and secondary spins within ±3 rad/s throughout. Two offers at .62 then two at .78 then .62 for g=1 and 2, opposite for 0 and 3.
+
+Require an aggregate gain over both earlier online actors surviving any single setup omission, no displaced first scores and no more rapid measured turns before promotion. Use the same criterion against reset and fixed to attribute gains to body memory. Report exact nominal and matched results even if the criterion fails.
