@@ -1,0 +1,15 @@
+# CL1897 · How much does an opening write matter later?
+
+## Plan before new play
+
+The prior CL1790 and CL1829 game summaries showed large streak changes with few direct saves. Can a single tiny neutral change have a comparable downstream effect with no additional learning mechanism? This could challenge the use of whole-game score alone to teach a motor. Use only historical development records, no fresh or sealed starts.
+
+Play the first six consecutive launches of CL1790 in archive order, both signs per launch, negative then positive. Native stock court, the same TT2260 opponent, public assisted camera and acquired CL908 direct motor with CL1790 fixed early timing. Restore each game's own ordinary optical history by replaying every earlier unmodified fixed game in order. Hold the fixed timing labels, allow the original optical calibration to update within each fork, and never share a fork's readings with another. Compare against the exact public reissue of the unperturbed historical fixed trajectory. Zero uses its stored native game. No backpropagation. No deployment proposal.
+
+Only after the first cue of the start, during its first six issued movements, add or subtract one sixth of 2π/4096 rad to each requested pan increment, clipped to the existing ±.8 rate bound. This makes a nominal one-encoder-count change to the integrated reference using continuous native actions. No other intervention to the actor, state or camera. Verify the actual change and previous shared prefix. No terminal state or private metadata enters the player. Reissue all saved commands, check public observations, optical history and awards, preserve replacement serves and finish only at arm failure. Stop launching after 204 CPU seconds, abort an unfinished branch at 231 CPU seconds. Describe all completed branches and any cutoff. Use only completed triples for paired primary scores. Require at least three triples before interpreting sensitivity. No reselection.
+
+For context use the same 24 starts of CL1790 original and fixed, CL1819 carry, frozen and raw, and CL1829 smooth. Report the historical per-start hindsight best, count all-identical command paths across all six, and compare to 30. Historical roles have their own memory. Never treat the hindsight choice as feasible.
+
+## Decision
+
+If the paired one-count changes retain all opening awards and at least half of the complete triples span three or more legal returns, treat any acquisition claim relying on later streak changes alone as fragile. Check when the same requested opponent target still leads to different next placements, peak opening pan differences, next contact and legal return, progression and final loss type, gains, losses and omission of the best paired launch. Preserve all-axis issued and measured motion. Treat score changes on either side of the shared opening separately from any direct save. Stopped games are ineligible for any score or qualification. No speed, direction or study claim from one favorable sign.

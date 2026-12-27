@@ -1,0 +1,6646 @@
+{
+  "panels": {
+    "development": {
+      "base": {
+        "offers": 24,
+        "active": 22,
+        "median": 0.0,
+        "reach": [
+          8,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 9,
+        "floor": 5,
+        "high": 5,
+        "strong": 5,
+        "before_issue": 0,
+        "before_move": 0,
+        "triggered": 0,
+        "changed": 0,
+        "tail": [
+          22,
+          0.21944845612783495
+        ],
+        "recorded_tail": [
+          22,
+          0.21944845612783492
+        ],
+        "issued": {
+          "speed": 26.675093826012258,
+          "jerk": 13429.343613640036,
+          "jerk_per_speed": 504.8273155260825,
+          "rapid": 6,
+          "turns": 90
+        },
+        "measured": {
+          "speed": 19.80545809561538,
+          "jerk": 8643.860591845878,
+          "jerk_per_speed": 439.2978703182752,
+          "rapid": 7,
+          "turns": 88
+        },
+        "comparison": {
+          "base": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "clock": {
+            "net": -1,
+            "gained": 0,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              1,
+              0
+            ],
+            "changed": {
+              "188418": -1
+            }
+          },
+          "fixed": {
+            "net": -2,
+            "gained": 0,
+            "lost": 2,
+            "omit": -2,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              -1,
+              -1
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              2,
+              0
+            ],
+            "changed": {
+              "188418": -1,
+              "188421": -1
+            }
+          },
+          "camera": {
+            "net": 1,
+            "gained": 2,
+            "lost": 1,
+            "omit": 0,
+            "groups": [
+              -1,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "saved": [
+              2,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              1,
+              0
+            ],
+            "changed": {
+              "188403": -1,
+              "188416": 1,
+              "188422": 1
+            }
+          },
+          "late": {
+            "net": 0,
+            "gained": 1,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              0,
+              1,
+              -1,
+              0
+            ],
+            "saved": [
+              1,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              1,
+              0
+            ],
+            "changed": {
+              "188416": 1,
+              "188418": -1
+            }
+          }
+        }
+      },
+      "camera": {
+        "offers": 24,
+        "active": 22,
+        "median": 0.0,
+        "reach": [
+          6,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 8,
+        "floor": 6,
+        "high": 6,
+        "strong": 6,
+        "before_issue": 13,
+        "before_move": 3,
+        "triggered": 14,
+        "changed": 14,
+        "tail": [
+          22,
+          0.24010553687923822
+        ],
+        "recorded_tail": [
+          22,
+          0.24010553687923808
+        ],
+        "issued": {
+          "speed": 27.684943570021822,
+          "jerk": 17129.728377384043,
+          "jerk_per_speed": 620.4812211937515,
+          "rapid": 24,
+          "turns": 114
+        },
+        "measured": {
+          "speed": 19.87083404792755,
+          "jerk": 9453.302130071137,
+          "jerk_per_speed": 478.34691324517246,
+          "rapid": 13,
+          "turns": 100
+        },
+        "comparison": {
+          "base": {
+            "net": -1,
+            "gained": 1,
+            "lost": 2,
+            "omit": -2,
+            "groups": [
+              1,
+              0,
+              0,
+              -1,
+              0,
+              -1
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              2,
+              0,
+              0
+            ],
+            "changed": {
+              "188403": 1,
+              "188416": -1,
+              "188422": -1
+            }
+          },
+          "clock": {
+            "net": -2,
+            "gained": 1,
+            "lost": 3,
+            "omit": -3,
+            "groups": [
+              1,
+              0,
+              0,
+              -1,
+              -1,
+              -1
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              2,
+              1,
+              0
+            ],
+            "changed": {
+              "188403": 1,
+              "188416": -1,
+              "188418": -1,
+              "188422": -1
+            }
+          },
+          "fixed": {
+            "net": -3,
+            "gained": 1,
+            "lost": 4,
+            "omit": -4,
+            "groups": [
+              1,
+              0,
+              0,
+              -1,
+              -1,
+              -2
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              2,
+              2,
+              0
+            ],
+            "changed": {
+              "188403": 1,
+              "188416": -1,
+              "188418": -1,
+              "188421": -1,
+              "188422": -1
+            }
+          },
+          "camera": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "late": {
+            "net": -1,
+            "gained": 1,
+            "lost": 2,
+            "omit": -2,
+            "groups": [
+              1,
+              0,
+              0,
+              0,
+              -1,
+              -1
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              1,
+              1,
+              0
+            ],
+            "changed": {
+              "188403": 1,
+              "188418": -1,
+              "188422": -1
+            }
+          }
+        }
+      },
+      "early": {
+        "offers": 24,
+        "active": 22,
+        "median": 0.0,
+        "reach": [
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 6,
+        "floor": 5,
+        "high": 5,
+        "strong": 5,
+        "before_issue": 13,
+        "before_move": 3,
+        "triggered": 14,
+        "changed": 14,
+        "tail": [
+          22,
+          0.2110340521794858
+        ],
+        "recorded_tail": [
+          22,
+          0.2110340521794856
+        ],
+        "issued": {
+          "speed": 27.75168203859201,
+          "jerk": 15138.018621702626,
+          "jerk_per_speed": 550.6880717022573,
+          "rapid": 6,
+          "turns": 90
+        },
+        "measured": {
+          "speed": 20.790560817026517,
+          "jerk": 8748.39334520628,
+          "jerk_per_speed": 424.4366134136889,
+          "rapid": 7,
+          "turns": 86
+        },
+        "comparison": {
+          "base": {
+            "net": -3,
+            "gained": 0,
+            "lost": 3,
+            "omit": -3,
+            "groups": [
+              0,
+              0,
+              0,
+              -2,
+              0,
+              -1
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              2,
+              1,
+              0
+            ],
+            "changed": {
+              "188413": -1,
+              "188416": -1,
+              "188422": -1
+            }
+          },
+          "clock": {
+            "net": -4,
+            "gained": 0,
+            "lost": 4,
+            "omit": -4,
+            "groups": [
+              0,
+              0,
+              0,
+              -2,
+              -1,
+              -1
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              2,
+              2,
+              0
+            ],
+            "changed": {
+              "188413": -1,
+              "188416": -1,
+              "188418": -1,
+              "188422": -1
+            }
+          },
+          "fixed": {
+            "net": -5,
+            "gained": 0,
+            "lost": 5,
+            "omit": -5,
+            "groups": [
+              0,
+              0,
+              0,
+              -2,
+              -1,
+              -2
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              2,
+              3,
+              0
+            ],
+            "changed": {
+              "188413": -1,
+              "188416": -1,
+              "188418": -1,
+              "188421": -1,
+              "188422": -1
+            }
+          },
+          "camera": {
+            "net": -2,
+            "gained": 0,
+            "lost": 2,
+            "omit": -2,
+            "groups": [
+              -1,
+              0,
+              0,
+              -1,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              2,
+              0
+            ],
+            "changed": {
+              "188403": -1,
+              "188413": -1
+            }
+          },
+          "late": {
+            "net": -3,
+            "gained": 0,
+            "lost": 3,
+            "omit": -3,
+            "groups": [
+              0,
+              0,
+              0,
+              -1,
+              -1,
+              -1
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              1,
+              2,
+              0
+            ],
+            "changed": {
+              "188413": -1,
+              "188418": -1,
+              "188422": -1
+            }
+          }
+        }
+      },
+      "late": {
+        "offers": 24,
+        "active": 22,
+        "median": 0.0,
+        "reach": [
+          7,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 9,
+        "floor": 7,
+        "high": 7,
+        "strong": 6,
+        "before_issue": 13,
+        "before_move": 0,
+        "triggered": 14,
+        "changed": 14,
+        "tail": [
+          22,
+          0.43988460022942033
+        ],
+        "recorded_tail": [
+          22,
+          0.4398846002294205
+        ],
+        "issued": {
+          "speed": 27.673141473481195,
+          "jerk": 16185.13725625605,
+          "jerk_per_speed": 587.5943667023608,
+          "rapid": 47,
+          "turns": 160
+        },
+        "measured": {
+          "speed": 18.962208274478186,
+          "jerk": 9617.13319484199,
+          "jerk_per_speed": 512.8141997836881,
+          "rapid": 25,
+          "turns": 131
+        },
+        "comparison": {
+          "base": {
+            "net": 0,
+            "gained": 1,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              0,
+              -1,
+              1,
+              0
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              1,
+              0,
+              0
+            ],
+            "changed": {
+              "188416": -1,
+              "188418": 1
+            }
+          },
+          "clock": {
+            "net": -1,
+            "gained": 0,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              0,
+              -1,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              1,
+              0,
+              0
+            ],
+            "changed": {
+              "188416": -1
+            }
+          },
+          "fixed": {
+            "net": -2,
+            "gained": 0,
+            "lost": 2,
+            "omit": -2,
+            "groups": [
+              0,
+              0,
+              0,
+              -1,
+              0,
+              -1
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              1,
+              1,
+              0
+            ],
+            "changed": {
+              "188416": -1,
+              "188421": -1
+            }
+          },
+          "camera": {
+            "net": 1,
+            "gained": 2,
+            "lost": 1,
+            "omit": 0,
+            "groups": [
+              -1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "saved": [
+              1,
+              1,
+              0
+            ],
+            "displaced": [
+              0,
+              1,
+              0
+            ],
+            "changed": {
+              "188403": -1,
+              "188418": 1,
+              "188422": 1
+            }
+          },
+          "late": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          }
+        }
+      },
+      "clock": {
+        "offers": 24,
+        "active": 22,
+        "median": 0.0,
+        "reach": [
+          8,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 10,
+        "floor": 7,
+        "high": 7,
+        "strong": 7,
+        "before_issue": 9,
+        "before_move": 1,
+        "triggered": 14,
+        "changed": 14,
+        "tail": [
+          22,
+          0.39566967957856397
+        ],
+        "recorded_tail": [
+          22,
+          0.39566967957856425
+        ],
+        "issued": {
+          "speed": 27.12527144209957,
+          "jerk": 15795.710010992345,
+          "jerk_per_speed": 585.7542146479751,
+          "rapid": 39,
+          "turns": 154
+        },
+        "measured": {
+          "speed": 18.990230883328504,
+          "jerk": 9470.356344713478,
+          "jerk_per_speed": 503.98332891106156,
+          "rapid": 24,
+          "turns": 128
+        },
+        "comparison": {
+          "base": {
+            "net": 1,
+            "gained": 1,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188418": 1
+            }
+          },
+          "clock": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "fixed": {
+            "net": -1,
+            "gained": 0,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              1,
+              0
+            ],
+            "changed": {
+              "188421": -1
+            }
+          },
+          "camera": {
+            "net": 2,
+            "gained": 3,
+            "lost": 1,
+            "omit": 1,
+            "groups": [
+              -1,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "saved": [
+              2,
+              1,
+              0
+            ],
+            "displaced": [
+              0,
+              1,
+              0
+            ],
+            "changed": {
+              "188403": -1,
+              "188416": 1,
+              "188418": 1,
+              "188422": 1
+            }
+          },
+          "late": {
+            "net": 1,
+            "gained": 1,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "saved": [
+              1,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188416": 1
+            }
+          }
+        }
+      },
+      "fixed": {
+        "offers": 24,
+        "active": 22,
+        "median": 0.0,
+        "reach": [
+          8,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 11,
+        "floor": 7,
+        "high": 7,
+        "strong": 7,
+        "before_issue": 12,
+        "before_move": 1,
+        "triggered": 21,
+        "changed": 21,
+        "tail": [
+          22,
+          0.5198092962176546
+        ],
+        "recorded_tail": [
+          22,
+          0.5198092962176544
+        ],
+        "issued": {
+          "speed": 26.786137805283946,
+          "jerk": 16575.818545295326,
+          "jerk_per_speed": 620.0805858857141,
+          "rapid": 45,
+          "turns": 168
+        },
+        "measured": {
+          "speed": 18.49587963559435,
+          "jerk": 9733.508809765535,
+          "jerk_per_speed": 530.0196356759254,
+          "rapid": 26,
+          "turns": 136
+        },
+        "comparison": {
+          "base": {
+            "net": 2,
+            "gained": 2,
+            "lost": 0,
+            "omit": 1,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "saved": [
+              0,
+              2,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188418": 1,
+              "188421": 1
+            }
+          },
+          "clock": {
+            "net": 1,
+            "gained": 1,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188421": 1
+            }
+          },
+          "fixed": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "camera": {
+            "net": 3,
+            "gained": 4,
+            "lost": 1,
+            "omit": 1,
+            "groups": [
+              -1,
+              0,
+              0,
+              1,
+              1,
+              2
+            ],
+            "saved": [
+              2,
+              2,
+              0
+            ],
+            "displaced": [
+              0,
+              1,
+              0
+            ],
+            "changed": {
+              "188403": -1,
+              "188416": 1,
+              "188418": 1,
+              "188421": 1,
+              "188422": 1
+            }
+          },
+          "late": {
+            "net": 2,
+            "gained": 2,
+            "lost": 0,
+            "omit": 1,
+            "groups": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "saved": [
+              1,
+              1,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188416": 1,
+              "188421": 1
+            }
+          }
+        }
+      },
+      "maximum": {
+        "offers": 24,
+        "active": 22,
+        "median": 0.0,
+        "reach": [
+          8,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 11,
+        "floor": 7,
+        "high": 7,
+        "strong": 7,
+        "before_issue": 16,
+        "before_move": 2,
+        "triggered": 21,
+        "changed": 21,
+        "tail": [
+          22,
+          0.4692049692267878
+        ],
+        "recorded_tail": [
+          22,
+          0.4692049692267879
+        ],
+        "issued": {
+          "speed": 28.4378818193954,
+          "jerk": 17592.65478266998,
+          "jerk_per_speed": 619.6539116531491,
+          "rapid": 34,
+          "turns": 143
+        },
+        "measured": {
+          "speed": 19.25873493215815,
+          "jerk": 9813.821800703268,
+          "jerk_per_speed": 511.35879800125105,
+          "rapid": 20,
+          "turns": 117
+        },
+        "comparison": {
+          "base": {
+            "net": 2,
+            "gained": 2,
+            "lost": 0,
+            "omit": 1,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "saved": [
+              0,
+              2,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188418": 1,
+              "188421": 1
+            }
+          },
+          "clock": {
+            "net": 1,
+            "gained": 1,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188421": 1
+            }
+          },
+          "fixed": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "camera": {
+            "net": 3,
+            "gained": 4,
+            "lost": 1,
+            "omit": 1,
+            "groups": [
+              -1,
+              0,
+              0,
+              1,
+              1,
+              2
+            ],
+            "saved": [
+              2,
+              2,
+              0
+            ],
+            "displaced": [
+              0,
+              1,
+              0
+            ],
+            "changed": {
+              "188403": -1,
+              "188416": 1,
+              "188418": 1,
+              "188421": 1,
+              "188422": 1
+            }
+          },
+          "late": {
+            "net": 2,
+            "gained": 2,
+            "lost": 0,
+            "omit": 1,
+            "groups": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "saved": [
+              1,
+              1,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188416": 1,
+              "188421": 1
+            }
+          }
+        }
+      }
+    },
+    "varied": {
+      "base": {
+        "offers": 36,
+        "active": 35,
+        "median": 0.0,
+        "reach": [
+          13,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 13,
+        "floor": 9,
+        "high": 7,
+        "strong": 6,
+        "before_issue": 0,
+        "before_move": 0,
+        "triggered": 0,
+        "changed": 0,
+        "tail": [
+          35,
+          0.13225796590496372
+        ],
+        "recorded_tail": [
+          35,
+          0.13225796590496386
+        ],
+        "issued": {
+          "speed": 26.994060738514857,
+          "jerk": 13513.942215933548,
+          "jerk_per_speed": 502.43493383090066,
+          "rapid": 10,
+          "turns": 146
+        },
+        "measured": {
+          "speed": 20.48403360020151,
+          "jerk": 8783.804023981393,
+          "jerk_per_speed": 431.44632231731254,
+          "rapid": 8,
+          "turns": 132
+        },
+        "comparison": {
+          "base": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "clock": {
+            "net": 1,
+            "gained": 1,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              1,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188914": 1
+            }
+          },
+          "fixed": {
+            "net": 1,
+            "gained": 1,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              1,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188914": 1
+            }
+          },
+          "camera": {
+            "net": 2,
+            "gained": 2,
+            "lost": 0,
+            "omit": 1,
+            "groups": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "saved": [
+              2,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188914": 1,
+              "188926": 1
+            }
+          },
+          "late": {
+            "net": 3,
+            "gained": 3,
+            "lost": 0,
+            "omit": 2,
+            "groups": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "saved": [
+              3,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188903": 1,
+              "188914": 1,
+              "188926": 1
+            }
+          }
+        }
+      },
+      "camera": {
+        "offers": 36,
+        "active": 35,
+        "median": 0.0,
+        "reach": [
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 11,
+        "floor": 7,
+        "high": 6,
+        "strong": 5,
+        "before_issue": 21,
+        "before_move": 5,
+        "triggered": 25,
+        "changed": 24,
+        "tail": [
+          35,
+          0.175625088702181
+        ],
+        "recorded_tail": [
+          35,
+          0.175625088702181
+        ],
+        "issued": {
+          "speed": 27.9814196777127,
+          "jerk": 16664.060499790932,
+          "jerk_per_speed": 596.7883560652141,
+          "rapid": 33,
+          "turns": 168
+        },
+        "measured": {
+          "speed": 20.417893676105262,
+          "jerk": 9370.381084886616,
+          "jerk_per_speed": 462.48745045121694,
+          "rapid": 9,
+          "turns": 133
+        },
+        "comparison": {
+          "base": {
+            "net": -2,
+            "gained": 0,
+            "lost": 2,
+            "omit": -2,
+            "groups": [
+              0,
+              0,
+              -1,
+              0,
+              -1,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              2,
+              0,
+              0
+            ],
+            "changed": {
+              "188914": -1,
+              "188926": -1
+            }
+          },
+          "clock": {
+            "net": -1,
+            "gained": 0,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              1,
+              0,
+              0
+            ],
+            "changed": {
+              "188926": -1
+            }
+          },
+          "fixed": {
+            "net": -1,
+            "gained": 0,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              1,
+              0,
+              0
+            ],
+            "changed": {
+              "188926": -1
+            }
+          },
+          "camera": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "late": {
+            "net": 1,
+            "gained": 1,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              1,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188903": 1
+            }
+          }
+        }
+      },
+      "early": {
+        "offers": 36,
+        "active": 35,
+        "median": 0.0,
+        "reach": [
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 12,
+        "floor": 9,
+        "high": 7,
+        "strong": 6,
+        "before_issue": 20,
+        "before_move": 2,
+        "triggered": 25,
+        "changed": 24,
+        "tail": [
+          35,
+          0.10145541035315185
+        ],
+        "recorded_tail": [
+          35,
+          0.101455410353152
+        ],
+        "issued": {
+          "speed": 28.20206816852613,
+          "jerk": 14653.549686782064,
+          "jerk_per_speed": 521.5495020728428,
+          "rapid": 8,
+          "turns": 138
+        },
+        "measured": {
+          "speed": 21.37773069829866,
+          "jerk": 8868.94965114353,
+          "jerk_per_speed": 416.70983840103605,
+          "rapid": 6,
+          "turns": 126
+        },
+        "comparison": {
+          "base": {
+            "net": -1,
+            "gained": 0,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              1,
+              0,
+              0
+            ],
+            "changed": {
+              "188914": -1
+            }
+          },
+          "clock": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "fixed": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "camera": {
+            "net": 1,
+            "gained": 1,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "saved": [
+              1,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188926": 1
+            }
+          },
+          "late": {
+            "net": 2,
+            "gained": 2,
+            "lost": 0,
+            "omit": 1,
+            "groups": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "saved": [
+              2,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188903": 1,
+              "188926": 1
+            }
+          }
+        }
+      },
+      "late": {
+        "offers": 36,
+        "active": 35,
+        "median": 0.0,
+        "reach": [
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 10,
+        "floor": 7,
+        "high": 6,
+        "strong": 5,
+        "before_issue": 22,
+        "before_move": 4,
+        "triggered": 25,
+        "changed": 25,
+        "tail": [
+          35,
+          0.37219935512321817
+        ],
+        "recorded_tail": [
+          35,
+          0.37219935512321844
+        ],
+        "issued": {
+          "speed": 27.656946875261458,
+          "jerk": 16404.61685829513,
+          "jerk_per_speed": 595.842239295766,
+          "rapid": 77,
+          "turns": 246
+        },
+        "measured": {
+          "speed": 19.903838364644546,
+          "jerk": 9704.085051669745,
+          "jerk_per_speed": 490.56095034500953,
+          "rapid": 30,
+          "turns": 169
+        },
+        "comparison": {
+          "base": {
+            "net": -3,
+            "gained": 0,
+            "lost": 3,
+            "omit": -3,
+            "groups": [
+              -1,
+              0,
+              -1,
+              0,
+              -1,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              3,
+              0,
+              0
+            ],
+            "changed": {
+              "188903": -1,
+              "188914": -1,
+              "188926": -1
+            }
+          },
+          "clock": {
+            "net": -2,
+            "gained": 0,
+            "lost": 2,
+            "omit": -2,
+            "groups": [
+              -1,
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              2,
+              0,
+              0
+            ],
+            "changed": {
+              "188903": -1,
+              "188926": -1
+            }
+          },
+          "fixed": {
+            "net": -2,
+            "gained": 0,
+            "lost": 2,
+            "omit": -2,
+            "groups": [
+              -1,
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              2,
+              0,
+              0
+            ],
+            "changed": {
+              "188903": -1,
+              "188926": -1
+            }
+          },
+          "camera": {
+            "net": -1,
+            "gained": 0,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              1,
+              0,
+              0
+            ],
+            "changed": {
+              "188903": -1
+            }
+          },
+          "late": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          }
+        }
+      },
+      "clock": {
+        "offers": 36,
+        "active": 35,
+        "median": 0.0,
+        "reach": [
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 12,
+        "floor": 7,
+        "high": 6,
+        "strong": 5,
+        "before_issue": 15,
+        "before_move": 0,
+        "triggered": 25,
+        "changed": 25,
+        "tail": [
+          35,
+          0.37308266057030803
+        ],
+        "recorded_tail": [
+          35,
+          0.3730826605703083
+        ],
+        "issued": {
+          "speed": 27.529242803789202,
+          "jerk": 15789.16777525977,
+          "jerk_per_speed": 575.4841909771445,
+          "rapid": 76,
+          "turns": 268
+        },
+        "measured": {
+          "speed": 19.680598133386457,
+          "jerk": 9620.304621176147,
+          "jerk_per_speed": 492.71956162253383,
+          "rapid": 30,
+          "turns": 172
+        },
+        "comparison": {
+          "base": {
+            "net": -1,
+            "gained": 0,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              1,
+              0,
+              0
+            ],
+            "changed": {
+              "188914": -1
+            }
+          },
+          "clock": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "fixed": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "camera": {
+            "net": 1,
+            "gained": 1,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "saved": [
+              1,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188926": 1
+            }
+          },
+          "late": {
+            "net": 2,
+            "gained": 2,
+            "lost": 0,
+            "omit": 1,
+            "groups": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "saved": [
+              2,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188903": 1,
+              "188926": 1
+            }
+          }
+        }
+      },
+      "fixed": {
+        "offers": 36,
+        "active": 35,
+        "median": 0.0,
+        "reach": [
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 12,
+        "floor": 6,
+        "high": 5,
+        "strong": 4,
+        "before_issue": 24,
+        "before_move": 0,
+        "triggered": 35,
+        "changed": 35,
+        "tail": [
+          35,
+          0.5148485858446252
+        ],
+        "recorded_tail": [
+          35,
+          0.5148485858446249
+        ],
+        "issued": {
+          "speed": 27.463580728231186,
+          "jerk": 16664.501483651806,
+          "jerk_per_speed": 607.9997503875287,
+          "rapid": 101,
+          "turns": 318
+        },
+        "measured": {
+          "speed": 19.10613656816606,
+          "jerk": 9983.984617733671,
+          "jerk_per_speed": 522.0897250777235,
+          "rapid": 41,
+          "turns": 199
+        },
+        "comparison": {
+          "base": {
+            "net": -1,
+            "gained": 0,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              1,
+              0,
+              0
+            ],
+            "changed": {
+              "188914": -1
+            }
+          },
+          "clock": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "fixed": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "camera": {
+            "net": 1,
+            "gained": 1,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "saved": [
+              1,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188926": 1
+            }
+          },
+          "late": {
+            "net": 2,
+            "gained": 2,
+            "lost": 0,
+            "omit": 1,
+            "groups": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "saved": [
+              2,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188903": 1,
+              "188926": 1
+            }
+          }
+        }
+      },
+      "maximum": {
+        "offers": 36,
+        "active": 35,
+        "median": 0.0,
+        "reach": [
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 12,
+        "floor": 7,
+        "high": 5,
+        "strong": 4,
+        "before_issue": 30,
+        "before_move": 1,
+        "triggered": 35,
+        "changed": 35,
+        "tail": [
+          35,
+          0.37759723245023674
+        ],
+        "recorded_tail": [
+          35,
+          0.3775972324502372
+        ],
+        "issued": {
+          "speed": 28.56188450483237,
+          "jerk": 17347.461224464216,
+          "jerk_per_speed": 608.070588171609,
+          "rapid": 77,
+          "turns": 270
+        },
+        "measured": {
+          "speed": 19.525176746554074,
+          "jerk": 9976.557982420929,
+          "jerk_per_speed": 510.3434725825043,
+          "rapid": 31,
+          "turns": 178
+        },
+        "comparison": {
+          "base": {
+            "net": -1,
+            "gained": 0,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              1,
+              0,
+              0
+            ],
+            "changed": {
+              "188914": -1
+            }
+          },
+          "clock": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "fixed": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "camera": {
+            "net": 1,
+            "gained": 1,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "saved": [
+              1,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188926": 1
+            }
+          },
+          "late": {
+            "net": 2,
+            "gained": 2,
+            "lost": 0,
+            "omit": 1,
+            "groups": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "saved": [
+              2,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188903": 1,
+              "188926": 1
+            }
+          }
+        }
+      }
+    },
+    "raised40": {
+      "base": {
+        "offers": 24,
+        "active": 21,
+        "median": 0.0,
+        "reach": [
+          11,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 12,
+        "floor": 11,
+        "high": 11,
+        "strong": 10,
+        "before_issue": 0,
+        "before_move": 0,
+        "triggered": 0,
+        "changed": 0,
+        "tail": [
+          21,
+          0.49824877706719434
+        ],
+        "recorded_tail": [
+          21,
+          0.49824877706719534
+        ],
+        "issued": {
+          "speed": 26.95584374891637,
+          "jerk": 13676.143504149015,
+          "jerk_per_speed": 507.2985949206477,
+          "rapid": 13,
+          "turns": 112
+        },
+        "measured": {
+          "speed": 19.949211008720447,
+          "jerk": 8709.418490656826,
+          "jerk_per_speed": 438.6299308017195,
+          "rapid": 13,
+          "turns": 114
+        },
+        "comparison": {
+          "base": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "clock": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "fixed": {
+            "net": -2,
+            "gained": 0,
+            "lost": 2,
+            "omit": -2,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              -2
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              2,
+              0
+            ],
+            "changed": {
+              "188421": -1,
+              "188422": -1
+            }
+          },
+          "camera": {
+            "net": 0,
+            "gained": 1,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              1,
+              0,
+              -1,
+              0
+            ],
+            "saved": [
+              1,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              1,
+              0
+            ],
+            "changed": {
+              "188412": 1,
+              "188420": -1
+            }
+          },
+          "late": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          }
+        }
+      },
+      "camera": {
+        "offers": 24,
+        "active": 21,
+        "median": 0.0,
+        "reach": [
+          10,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 12,
+        "floor": 12,
+        "high": 9,
+        "strong": 7,
+        "before_issue": 11,
+        "before_move": 6,
+        "triggered": 11,
+        "changed": 11,
+        "tail": [
+          21,
+          0.5150360252390985
+        ],
+        "recorded_tail": [
+          21,
+          0.5150360252390991
+        ],
+        "issued": {
+          "speed": 27.801471869261306,
+          "jerk": 16178.444211767195,
+          "jerk_per_speed": 579.9824805735706,
+          "rapid": 44,
+          "turns": 150
+        },
+        "measured": {
+          "speed": 19.956721011943337,
+          "jerk": 9405.331203645334,
+          "jerk_per_speed": 473.60968319128347,
+          "rapid": 28,
+          "turns": 137
+        },
+        "comparison": {
+          "base": {
+            "net": 0,
+            "gained": 1,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              -1,
+              0,
+              1,
+              0
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              1,
+              0,
+              0
+            ],
+            "changed": {
+              "188412": -1,
+              "188420": 1
+            }
+          },
+          "clock": {
+            "net": 0,
+            "gained": 1,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              -1,
+              0,
+              1,
+              0
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              1,
+              0,
+              0
+            ],
+            "changed": {
+              "188412": -1,
+              "188420": 1
+            }
+          },
+          "fixed": {
+            "net": -2,
+            "gained": 1,
+            "lost": 3,
+            "omit": -3,
+            "groups": [
+              0,
+              0,
+              -1,
+              0,
+              1,
+              -2
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              1,
+              2,
+              0
+            ],
+            "changed": {
+              "188412": -1,
+              "188420": 1,
+              "188421": -1,
+              "188422": -1
+            }
+          },
+          "camera": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "late": {
+            "net": 0,
+            "gained": 1,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              -1,
+              0,
+              1,
+              0
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              1,
+              0,
+              0
+            ],
+            "changed": {
+              "188412": -1,
+              "188420": 1
+            }
+          }
+        }
+      },
+      "early": {
+        "offers": 24,
+        "active": 21,
+        "median": 0.0,
+        "reach": [
+          10,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 11,
+        "floor": 11,
+        "high": 9,
+        "strong": 9,
+        "before_issue": 10,
+        "before_move": 7,
+        "triggered": 11,
+        "changed": 10,
+        "tail": [
+          21,
+          0.4730114426579655
+        ],
+        "recorded_tail": [
+          21,
+          0.47301144265796635
+        ],
+        "issued": {
+          "speed": 27.59588224776229,
+          "jerk": 16347.808918216619,
+          "jerk_per_speed": 591.1434314320151,
+          "rapid": 18,
+          "turns": 120
+        },
+        "measured": {
+          "speed": 20.50461994152653,
+          "jerk": 8986.04850640767,
+          "jerk_per_speed": 441.21703183382033,
+          "rapid": 13,
+          "turns": 112
+        },
+        "comparison": {
+          "base": {
+            "net": -1,
+            "gained": 0,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              1,
+              0,
+              0
+            ],
+            "changed": {
+              "188412": -1
+            }
+          },
+          "clock": {
+            "net": -1,
+            "gained": 0,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              1,
+              0,
+              0
+            ],
+            "changed": {
+              "188412": -1
+            }
+          },
+          "fixed": {
+            "net": -3,
+            "gained": 0,
+            "lost": 3,
+            "omit": -3,
+            "groups": [
+              0,
+              0,
+              -1,
+              0,
+              0,
+              -2
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              1,
+              2,
+              0
+            ],
+            "changed": {
+              "188412": -1,
+              "188421": -1,
+              "188422": -1
+            }
+          },
+          "camera": {
+            "net": -1,
+            "gained": 0,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              1,
+              0
+            ],
+            "changed": {
+              "188420": -1
+            }
+          },
+          "late": {
+            "net": -1,
+            "gained": 0,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              1,
+              0,
+              0
+            ],
+            "changed": {
+              "188412": -1
+            }
+          }
+        }
+      },
+      "late": {
+        "offers": 24,
+        "active": 21,
+        "median": 0.0,
+        "reach": [
+          11,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 12,
+        "floor": 11,
+        "high": 10,
+        "strong": 10,
+        "before_issue": 11,
+        "before_move": 0,
+        "triggered": 11,
+        "changed": 11,
+        "tail": [
+          21,
+          0.6120561766552713
+        ],
+        "recorded_tail": [
+          21,
+          0.612056176655272
+        ],
+        "issued": {
+          "speed": 27.767825024634607,
+          "jerk": 15512.446235431435,
+          "jerk_per_speed": 558.9601210424274,
+          "rapid": 46,
+          "turns": 172
+        },
+        "measured": {
+          "speed": 19.777328291554884,
+          "jerk": 9347.989477621923,
+          "jerk_per_speed": 475.84435869076145,
+          "rapid": 29,
+          "turns": 148
+        },
+        "comparison": {
+          "base": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "clock": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "fixed": {
+            "net": -2,
+            "gained": 0,
+            "lost": 2,
+            "omit": -2,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              -2
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              2,
+              0
+            ],
+            "changed": {
+              "188421": -1,
+              "188422": -1
+            }
+          },
+          "camera": {
+            "net": 0,
+            "gained": 1,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              1,
+              0,
+              -1,
+              0
+            ],
+            "saved": [
+              1,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              1,
+              0
+            ],
+            "changed": {
+              "188412": 1,
+              "188420": -1
+            }
+          },
+          "late": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          }
+        }
+      },
+      "clock": {
+        "offers": 24,
+        "active": 21,
+        "median": 0.0,
+        "reach": [
+          11,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 12,
+        "floor": 11,
+        "high": 9,
+        "strong": 9,
+        "before_issue": 10,
+        "before_move": 3,
+        "triggered": 11,
+        "changed": 11,
+        "tail": [
+          21,
+          0.5607377595554714
+        ],
+        "recorded_tail": [
+          21,
+          0.5607377595554721
+        ],
+        "issued": {
+          "speed": 27.948931707691735,
+          "jerk": 16232.344943721831,
+          "jerk_per_speed": 579.9147336441919,
+          "rapid": 45,
+          "turns": 168
+        },
+        "measured": {
+          "speed": 19.915198398457168,
+          "jerk": 9416.492714826652,
+          "jerk_per_speed": 475.58505594448167,
+          "rapid": 26,
+          "turns": 136
+        },
+        "comparison": {
+          "base": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "clock": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "fixed": {
+            "net": -2,
+            "gained": 0,
+            "lost": 2,
+            "omit": -2,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              -2
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              2,
+              0
+            ],
+            "changed": {
+              "188421": -1,
+              "188422": -1
+            }
+          },
+          "camera": {
+            "net": 0,
+            "gained": 1,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              1,
+              0,
+              -1,
+              0
+            ],
+            "saved": [
+              1,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              1,
+              0
+            ],
+            "changed": {
+              "188412": 1,
+              "188420": -1
+            }
+          },
+          "late": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          }
+        }
+      },
+      "fixed": {
+        "offers": 24,
+        "active": 21,
+        "median": 0.0,
+        "reach": [
+          11,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 14,
+        "floor": 11,
+        "high": 9,
+        "strong": 8,
+        "before_issue": 17,
+        "before_move": 6,
+        "triggered": 19,
+        "changed": 19,
+        "tail": [
+          21,
+          0.6483785305198513
+        ],
+        "recorded_tail": [
+          21,
+          0.6483785305198516
+        ],
+        "issued": {
+          "speed": 27.938968707128076,
+          "jerk": 17599.41056557672,
+          "jerk_per_speed": 632.7982329787174,
+          "rapid": 61,
+          "turns": 186
+        },
+        "measured": {
+          "speed": 19.358349828794246,
+          "jerk": 9813.879954764587,
+          "jerk_per_speed": 507.589062241459,
+          "rapid": 28,
+          "turns": 138
+        },
+        "comparison": {
+          "base": {
+            "net": 2,
+            "gained": 2,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "saved": [
+              0,
+              2,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188421": 1,
+              "188422": 1
+            }
+          },
+          "clock": {
+            "net": 2,
+            "gained": 2,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "saved": [
+              0,
+              2,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188421": 1,
+              "188422": 1
+            }
+          },
+          "fixed": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "camera": {
+            "net": 2,
+            "gained": 3,
+            "lost": 1,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              1,
+              0,
+              -1,
+              2
+            ],
+            "saved": [
+              1,
+              2,
+              0
+            ],
+            "displaced": [
+              0,
+              1,
+              0
+            ],
+            "changed": {
+              "188412": 1,
+              "188420": -1,
+              "188421": 1,
+              "188422": 1
+            }
+          },
+          "late": {
+            "net": 2,
+            "gained": 2,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "saved": [
+              0,
+              2,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188421": 1,
+              "188422": 1
+            }
+          }
+        }
+      },
+      "maximum": {
+        "offers": 24,
+        "active": 21,
+        "median": 0.0,
+        "reach": [
+          11,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 15,
+        "floor": 13,
+        "high": 11,
+        "strong": 10,
+        "before_issue": 17,
+        "before_move": 6,
+        "triggered": 19,
+        "changed": 19,
+        "tail": [
+          21,
+          0.5293715584719952
+        ],
+        "recorded_tail": [
+          21,
+          0.5293715584719954
+        ],
+        "issued": {
+          "speed": 29.558926025096632,
+          "jerk": 18231.258422350464,
+          "jerk_per_speed": 619.1199360214255,
+          "rapid": 60,
+          "turns": 170
+        },
+        "measured": {
+          "speed": 19.751533938845608,
+          "jerk": 10004.297081141818,
+          "jerk_per_speed": 507.2125966189934,
+          "rapid": 28,
+          "turns": 129
+        },
+        "comparison": {
+          "base": {
+            "net": 3,
+            "gained": 3,
+            "lost": 0,
+            "omit": 1,
+            "groups": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "saved": [
+              0,
+              3,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188403": 1,
+              "188421": 1,
+              "188422": 1
+            }
+          },
+          "clock": {
+            "net": 3,
+            "gained": 3,
+            "lost": 0,
+            "omit": 1,
+            "groups": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "saved": [
+              0,
+              3,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188403": 1,
+              "188421": 1,
+              "188422": 1
+            }
+          },
+          "fixed": {
+            "net": 1,
+            "gained": 1,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188403": 1
+            }
+          },
+          "camera": {
+            "net": 3,
+            "gained": 4,
+            "lost": 1,
+            "omit": 1,
+            "groups": [
+              1,
+              0,
+              1,
+              0,
+              -1,
+              2
+            ],
+            "saved": [
+              1,
+              3,
+              0
+            ],
+            "displaced": [
+              0,
+              1,
+              0
+            ],
+            "changed": {
+              "188403": 1,
+              "188412": 1,
+              "188420": -1,
+              "188421": 1,
+              "188422": 1
+            }
+          },
+          "late": {
+            "net": 3,
+            "gained": 3,
+            "lost": 0,
+            "omit": 1,
+            "groups": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "saved": [
+              0,
+              3,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188403": 1,
+              "188421": 1,
+              "188422": 1
+            }
+          }
+        }
+      }
+    },
+    "raised80": {
+      "base": {
+        "offers": 24,
+        "active": 14,
+        "median": 0.0,
+        "reach": [
+          6,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 9,
+        "floor": 8,
+        "high": 7,
+        "strong": 7,
+        "before_issue": 0,
+        "before_move": 0,
+        "triggered": 0,
+        "changed": 0,
+        "tail": [
+          14,
+          0.6859763797470263
+        ],
+        "recorded_tail": [
+          14,
+          0.685976379747027
+        ],
+        "issued": {
+          "speed": 26.73323913763896,
+          "jerk": 12466.199013087122,
+          "jerk_per_speed": 466.0095575697208,
+          "rapid": 12,
+          "turns": 86
+        },
+        "measured": {
+          "speed": 19.99753162096151,
+          "jerk": 8282.404126267193,
+          "jerk_per_speed": 415.15892502011087,
+          "rapid": 9,
+          "turns": 79
+        },
+        "comparison": {
+          "base": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "clock": {
+            "net": 0,
+            "gained": 1,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              0,
+              1,
+              -1,
+              0
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              0,
+              1,
+              0
+            ],
+            "changed": {
+              "188413": 1,
+              "188417": -1
+            }
+          },
+          "fixed": {
+            "net": 2,
+            "gained": 3,
+            "lost": 1,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              2,
+              -1,
+              1
+            ],
+            "saved": [
+              1,
+              2,
+              0
+            ],
+            "displaced": [
+              0,
+              1,
+              0
+            ],
+            "changed": {
+              "188413": 2,
+              "188417": -1,
+              "188421": 1
+            }
+          },
+          "camera": {
+            "net": -2,
+            "gained": 0,
+            "lost": 2,
+            "omit": -2,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              -1,
+              -1
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              2,
+              0
+            ],
+            "changed": {
+              "188417": -1,
+              "188422": -1
+            }
+          },
+          "late": {
+            "net": -1,
+            "gained": 0,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              -1
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              1,
+              0
+            ],
+            "changed": {
+              "188422": -1
+            }
+          }
+        }
+      },
+      "camera": {
+        "offers": 24,
+        "active": 14,
+        "median": 0.0,
+        "reach": [
+          6,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 11,
+        "floor": 11,
+        "high": 9,
+        "strong": 7,
+        "before_issue": 9,
+        "before_move": 6,
+        "triggered": 9,
+        "changed": 9,
+        "tail": [
+          14,
+          0.7844162085672914
+        ],
+        "recorded_tail": [
+          14,
+          0.7844162085672919
+        ],
+        "issued": {
+          "speed": 27.86618853904319,
+          "jerk": 14857.513441538104,
+          "jerk_per_speed": 533.7161998024908,
+          "rapid": 30,
+          "turns": 106
+        },
+        "measured": {
+          "speed": 20.289552209400703,
+          "jerk": 8843.98379416393,
+          "jerk_per_speed": 438.71641148564487,
+          "rapid": 21,
+          "turns": 99
+        },
+        "comparison": {
+          "base": {
+            "net": 2,
+            "gained": 2,
+            "lost": 0,
+            "omit": 1,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "saved": [
+              0,
+              2,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188417": 1,
+              "188422": 1
+            }
+          },
+          "clock": {
+            "net": 2,
+            "gained": 2,
+            "lost": 0,
+            "omit": 1,
+            "groups": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "saved": [
+              0,
+              2,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188413": 1,
+              "188422": 1
+            }
+          },
+          "fixed": {
+            "net": 4,
+            "gained": 4,
+            "lost": 0,
+            "omit": 2,
+            "groups": [
+              0,
+              0,
+              0,
+              2,
+              0,
+              2
+            ],
+            "saved": [
+              1,
+              3,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188413": 2,
+              "188421": 1,
+              "188422": 1
+            }
+          },
+          "camera": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "late": {
+            "net": 1,
+            "gained": 1,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188417": 1
+            }
+          }
+        }
+      },
+      "early": {
+        "offers": 24,
+        "active": 14,
+        "median": 0.0,
+        "reach": [
+          5,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 8,
+        "floor": 7,
+        "high": 6,
+        "strong": 5,
+        "before_issue": 9,
+        "before_move": 6,
+        "triggered": 9,
+        "changed": 9,
+        "tail": [
+          14,
+          0.7045489888477727
+        ],
+        "recorded_tail": [
+          14,
+          0.7045489888477734
+        ],
+        "issued": {
+          "speed": 27.34246616099189,
+          "jerk": 15087.985781116555,
+          "jerk_per_speed": 555.8383408353063,
+          "rapid": 15,
+          "turns": 82
+        },
+        "measured": {
+          "speed": 20.350846725878018,
+          "jerk": 8435.935400095717,
+          "jerk_per_speed": 416.6712271970219,
+          "rapid": 5,
+          "turns": 69
+        },
+        "comparison": {
+          "base": {
+            "net": -1,
+            "gained": 1,
+            "lost": 2,
+            "omit": -2,
+            "groups": [
+              0,
+              0,
+              0,
+              -2,
+              0,
+              1
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              1,
+              1,
+              0
+            ],
+            "changed": {
+              "188416": -2,
+              "188422": 1
+            }
+          },
+          "clock": {
+            "net": -1,
+            "gained": 2,
+            "lost": 3,
+            "omit": -2,
+            "groups": [
+              0,
+              0,
+              0,
+              -1,
+              -1,
+              1
+            ],
+            "saved": [
+              0,
+              2,
+              0
+            ],
+            "displaced": [
+              1,
+              2,
+              0
+            ],
+            "changed": {
+              "188413": 1,
+              "188416": -2,
+              "188417": -1,
+              "188422": 1
+            }
+          },
+          "fixed": {
+            "net": 1,
+            "gained": 4,
+            "lost": 3,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              -1,
+              2
+            ],
+            "saved": [
+              1,
+              3,
+              0
+            ],
+            "displaced": [
+              1,
+              2,
+              0
+            ],
+            "changed": {
+              "188413": 2,
+              "188416": -2,
+              "188417": -1,
+              "188421": 1,
+              "188422": 1
+            }
+          },
+          "camera": {
+            "net": -3,
+            "gained": 0,
+            "lost": 3,
+            "omit": -3,
+            "groups": [
+              0,
+              0,
+              0,
+              -2,
+              -1,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              1,
+              2,
+              0
+            ],
+            "changed": {
+              "188416": -2,
+              "188417": -1
+            }
+          },
+          "late": {
+            "net": -2,
+            "gained": 0,
+            "lost": 2,
+            "omit": -2,
+            "groups": [
+              0,
+              0,
+              0,
+              -2,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              1,
+              1,
+              0
+            ],
+            "changed": {
+              "188416": -2
+            }
+          }
+        }
+      },
+      "late": {
+        "offers": 24,
+        "active": 14,
+        "median": 0.0,
+        "reach": [
+          6,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 10,
+        "floor": 9,
+        "high": 7,
+        "strong": 7,
+        "before_issue": 8,
+        "before_move": 0,
+        "triggered": 9,
+        "changed": 9,
+        "tail": [
+          14,
+          0.7968815362784498
+        ],
+        "recorded_tail": [
+          14,
+          0.796881536278451
+        ],
+        "issued": {
+          "speed": 27.698740763485183,
+          "jerk": 14290.935103114645,
+          "jerk_per_speed": 515.5020534146596,
+          "rapid": 25,
+          "turns": 112
+        },
+        "measured": {
+          "speed": 20.211425641381464,
+          "jerk": 8779.646322489636,
+          "jerk_per_speed": 437.76992117518404,
+          "rapid": 25,
+          "turns": 107
+        },
+        "comparison": {
+          "base": {
+            "net": 1,
+            "gained": 1,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188422": 1
+            }
+          },
+          "clock": {
+            "net": 1,
+            "gained": 2,
+            "lost": 1,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              1,
+              -1,
+              1
+            ],
+            "saved": [
+              0,
+              2,
+              0
+            ],
+            "displaced": [
+              0,
+              1,
+              0
+            ],
+            "changed": {
+              "188413": 1,
+              "188417": -1,
+              "188422": 1
+            }
+          },
+          "fixed": {
+            "net": 3,
+            "gained": 4,
+            "lost": 1,
+            "omit": 1,
+            "groups": [
+              0,
+              0,
+              0,
+              2,
+              -1,
+              2
+            ],
+            "saved": [
+              1,
+              3,
+              0
+            ],
+            "displaced": [
+              0,
+              1,
+              0
+            ],
+            "changed": {
+              "188413": 2,
+              "188417": -1,
+              "188421": 1,
+              "188422": 1
+            }
+          },
+          "camera": {
+            "net": -1,
+            "gained": 0,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              -1,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              1,
+              0
+            ],
+            "changed": {
+              "188417": -1
+            }
+          },
+          "late": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          }
+        }
+      },
+      "clock": {
+        "offers": 24,
+        "active": 14,
+        "median": 0.0,
+        "reach": [
+          6,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 9,
+        "floor": 9,
+        "high": 8,
+        "strong": 7,
+        "before_issue": 9,
+        "before_move": 6,
+        "triggered": 9,
+        "changed": 9,
+        "tail": [
+          14,
+          0.7730454057811968
+        ],
+        "recorded_tail": [
+          14,
+          0.773045405781198
+        ],
+        "issued": {
+          "speed": 27.548660003579016,
+          "jerk": 15573.045453638953,
+          "jerk_per_speed": 569.5312499694329,
+          "rapid": 34,
+          "turns": 106
+        },
+        "measured": {
+          "speed": 19.76844175945696,
+          "jerk": 8715.244037686949,
+          "jerk_per_speed": 444.402848580109,
+          "rapid": 18,
+          "turns": 91
+        },
+        "comparison": {
+          "base": {
+            "net": 0,
+            "gained": 1,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              0,
+              -1,
+              1,
+              0
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              0,
+              1,
+              0
+            ],
+            "changed": {
+              "188413": -1,
+              "188417": 1
+            }
+          },
+          "clock": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "fixed": {
+            "net": 2,
+            "gained": 2,
+            "lost": 0,
+            "omit": 1,
+            "groups": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "saved": [
+              1,
+              1,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188413": 1,
+              "188421": 1
+            }
+          },
+          "camera": {
+            "net": -2,
+            "gained": 0,
+            "lost": 2,
+            "omit": -2,
+            "groups": [
+              0,
+              0,
+              0,
+              -1,
+              0,
+              -1
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              2,
+              0
+            ],
+            "changed": {
+              "188413": -1,
+              "188422": -1
+            }
+          },
+          "late": {
+            "net": -1,
+            "gained": 1,
+            "lost": 2,
+            "omit": -2,
+            "groups": [
+              0,
+              0,
+              0,
+              -1,
+              1,
+              -1
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              0,
+              2,
+              0
+            ],
+            "changed": {
+              "188413": -1,
+              "188417": 1,
+              "188422": -1
+            }
+          }
+        }
+      },
+      "fixed": {
+        "offers": 24,
+        "active": 14,
+        "median": 0.0,
+        "reach": [
+          5,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 7,
+        "floor": 7,
+        "high": 7,
+        "strong": 6,
+        "before_issue": 12,
+        "before_move": 8,
+        "triggered": 12,
+        "changed": 12,
+        "tail": [
+          14,
+          0.9516678203371257
+        ],
+        "recorded_tail": [
+          14,
+          0.9516678203371259
+        ],
+        "issued": {
+          "speed": 27.25404013457529,
+          "jerk": 16892.291511415748,
+          "jerk_per_speed": 624.0361484495498,
+          "rapid": 65,
+          "turns": 138
+        },
+        "measured": {
+          "speed": 19.27622903024812,
+          "jerk": 9192.669962025415,
+          "jerk_per_speed": 477.89845141953504,
+          "rapid": 27,
+          "turns": 103
+        },
+        "comparison": {
+          "base": {
+            "net": -2,
+            "gained": 1,
+            "lost": 3,
+            "omit": -3,
+            "groups": [
+              0,
+              0,
+              0,
+              -2,
+              1,
+              -1
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              1,
+              2,
+              0
+            ],
+            "changed": {
+              "188413": -2,
+              "188417": 1,
+              "188421": -1
+            }
+          },
+          "clock": {
+            "net": -2,
+            "gained": 0,
+            "lost": 2,
+            "omit": -2,
+            "groups": [
+              0,
+              0,
+              0,
+              -1,
+              0,
+              -1
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              1,
+              1,
+              0
+            ],
+            "changed": {
+              "188413": -1,
+              "188421": -1
+            }
+          },
+          "fixed": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "camera": {
+            "net": -4,
+            "gained": 0,
+            "lost": 4,
+            "omit": -4,
+            "groups": [
+              0,
+              0,
+              0,
+              -2,
+              0,
+              -2
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              1,
+              3,
+              0
+            ],
+            "changed": {
+              "188413": -2,
+              "188421": -1,
+              "188422": -1
+            }
+          },
+          "late": {
+            "net": -3,
+            "gained": 1,
+            "lost": 4,
+            "omit": -4,
+            "groups": [
+              0,
+              0,
+              0,
+              -2,
+              1,
+              -2
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              1,
+              3,
+              0
+            ],
+            "changed": {
+              "188413": -2,
+              "188417": 1,
+              "188421": -1,
+              "188422": -1
+            }
+          }
+        }
+      },
+      "maximum": {
+        "offers": 24,
+        "active": 14,
+        "median": 0.0,
+        "reach": [
+          5,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 9,
+        "floor": 9,
+        "high": 9,
+        "strong": 9,
+        "before_issue": 12,
+        "before_move": 8,
+        "triggered": 12,
+        "changed": 12,
+        "tail": [
+          14,
+          0.7347774998203965
+        ],
+        "recorded_tail": [
+          14,
+          0.7347774998203963
+        ],
+        "issued": {
+          "speed": 29.926256488513573,
+          "jerk": 18099.061616636292,
+          "jerk_per_speed": 604.666695946849,
+          "rapid": 62,
+          "turns": 120
+        },
+        "measured": {
+          "speed": 20.17634684267628,
+          "jerk": 9649.337202913832,
+          "jerk_per_speed": 478.4199891368966,
+          "rapid": 31,
+          "turns": 92
+        },
+        "comparison": {
+          "base": {
+            "net": 0,
+            "gained": 2,
+            "lost": 2,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              0,
+              -2,
+              1,
+              1
+            ],
+            "saved": [
+              0,
+              2,
+              0
+            ],
+            "displaced": [
+              1,
+              1,
+              0
+            ],
+            "changed": {
+              "188413": -2,
+              "188417": 1,
+              "188422": 1
+            }
+          },
+          "clock": {
+            "net": 0,
+            "gained": 1,
+            "lost": 1,
+            "omit": -1,
+            "groups": [
+              0,
+              0,
+              0,
+              -1,
+              0,
+              1
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              1,
+              0,
+              0
+            ],
+            "changed": {
+              "188413": -1,
+              "188422": 1
+            }
+          },
+          "fixed": {
+            "net": 2,
+            "gained": 2,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "saved": [
+              0,
+              2,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {
+              "188421": 1,
+              "188422": 1
+            }
+          },
+          "camera": {
+            "net": -2,
+            "gained": 0,
+            "lost": 2,
+            "omit": -2,
+            "groups": [
+              0,
+              0,
+              0,
+              -2,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              1,
+              1,
+              0
+            ],
+            "changed": {
+              "188413": -2
+            }
+          },
+          "late": {
+            "net": -1,
+            "gained": 1,
+            "lost": 2,
+            "omit": -2,
+            "groups": [
+              0,
+              0,
+              0,
+              -2,
+              1,
+              0
+            ],
+            "saved": [
+              0,
+              1,
+              0
+            ],
+            "displaced": [
+              1,
+              1,
+              0
+            ],
+            "changed": {
+              "188413": -2,
+              "188417": 1
+            }
+          }
+        }
+      }
+    },
+    "lively": {
+      "base": {
+        "offers": 24,
+        "active": 24,
+        "median": 2.0,
+        "reach": [
+          22,
+          17,
+          9,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 51,
+        "floor": 44,
+        "high": 51,
+        "strong": 44,
+        "before_issue": 0,
+        "before_move": 0,
+        "triggered": 0,
+        "changed": 0,
+        "tail": [
+          21,
+          1.1426194235117029
+        ],
+        "recorded_tail": [
+          14,
+          1.225052801606994
+        ],
+        "issued": {
+          "speed": 25.527921322751443,
+          "jerk": 15322.594489869467,
+          "jerk_per_speed": 599.7500653949619,
+          "rapid": 24,
+          "turns": 611
+        },
+        "measured": {
+          "speed": 18.800996953440674,
+          "jerk": 9939.759960646059,
+          "jerk_per_speed": 529.5676285073368,
+          "rapid": 20,
+          "turns": 540
+        },
+        "comparison": {
+          "base": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "clock": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "fixed": {
+            "net": 19,
+            "gained": 23,
+            "lost": 4,
+            "omit": 13,
+            "groups": [
+              0,
+              2,
+              1,
+              6,
+              4,
+              6
+            ],
+            "saved": [
+              5,
+              7,
+              3
+            ],
+            "displaced": [
+              0,
+              2,
+              0
+            ],
+            "changed": {
+              "188202": -1,
+              "188203": -1,
+              "188204": 2,
+              "188205": -1,
+              "188206": 4,
+              "188208": -1,
+              "188209": 1,
+              "188213": 1,
+              "188215": 2,
+              "188216": 3,
+              "188217": 4,
+              "188221": 1,
+              "188222": 2,
+              "188223": 2,
+              "188224": 1
+            }
+          },
+          "camera": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "late": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          }
+        }
+      },
+      "camera": {
+        "offers": 24,
+        "active": 24,
+        "median": 2.0,
+        "reach": [
+          22,
+          17,
+          9,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 51,
+        "floor": 44,
+        "high": 51,
+        "strong": 44,
+        "before_issue": 0,
+        "before_move": 0,
+        "triggered": 0,
+        "changed": 0,
+        "tail": [
+          21,
+          1.1426194235117029
+        ],
+        "recorded_tail": [
+          14,
+          1.225052801606994
+        ],
+        "issued": {
+          "speed": 25.527921322751443,
+          "jerk": 15322.594489869467,
+          "jerk_per_speed": 599.7500653949619,
+          "rapid": 24,
+          "turns": 611
+        },
+        "measured": {
+          "speed": 18.800996953440674,
+          "jerk": 9939.759960646059,
+          "jerk_per_speed": 529.5676285073368,
+          "rapid": 20,
+          "turns": 540
+        },
+        "comparison": {
+          "base": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "clock": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "fixed": {
+            "net": 19,
+            "gained": 23,
+            "lost": 4,
+            "omit": 13,
+            "groups": [
+              0,
+              2,
+              1,
+              6,
+              4,
+              6
+            ],
+            "saved": [
+              5,
+              7,
+              3
+            ],
+            "displaced": [
+              0,
+              2,
+              0
+            ],
+            "changed": {
+              "188202": -1,
+              "188203": -1,
+              "188204": 2,
+              "188205": -1,
+              "188206": 4,
+              "188208": -1,
+              "188209": 1,
+              "188213": 1,
+              "188215": 2,
+              "188216": 3,
+              "188217": 4,
+              "188221": 1,
+              "188222": 2,
+              "188223": 2,
+              "188224": 1
+            }
+          },
+          "camera": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "late": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          }
+        }
+      },
+      "early": {
+        "offers": 24,
+        "active": 24,
+        "median": 2.0,
+        "reach": [
+          22,
+          17,
+          9,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 51,
+        "floor": 44,
+        "high": 51,
+        "strong": 44,
+        "before_issue": 0,
+        "before_move": 0,
+        "triggered": 0,
+        "changed": 0,
+        "tail": [
+          21,
+          1.1426194235117029
+        ],
+        "recorded_tail": [
+          14,
+          1.225052801606994
+        ],
+        "issued": {
+          "speed": 25.527921322751443,
+          "jerk": 15322.594489869467,
+          "jerk_per_speed": 599.7500653949619,
+          "rapid": 24,
+          "turns": 611
+        },
+        "measured": {
+          "speed": 18.800996953440674,
+          "jerk": 9939.759960646059,
+          "jerk_per_speed": 529.5676285073368,
+          "rapid": 20,
+          "turns": 540
+        },
+        "comparison": {
+          "base": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "clock": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "fixed": {
+            "net": 19,
+            "gained": 23,
+            "lost": 4,
+            "omit": 13,
+            "groups": [
+              0,
+              2,
+              1,
+              6,
+              4,
+              6
+            ],
+            "saved": [
+              5,
+              7,
+              3
+            ],
+            "displaced": [
+              0,
+              2,
+              0
+            ],
+            "changed": {
+              "188202": -1,
+              "188203": -1,
+              "188204": 2,
+              "188205": -1,
+              "188206": 4,
+              "188208": -1,
+              "188209": 1,
+              "188213": 1,
+              "188215": 2,
+              "188216": 3,
+              "188217": 4,
+              "188221": 1,
+              "188222": 2,
+              "188223": 2,
+              "188224": 1
+            }
+          },
+          "camera": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "late": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          }
+        }
+      },
+      "late": {
+        "offers": 24,
+        "active": 24,
+        "median": 2.0,
+        "reach": [
+          22,
+          17,
+          9,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 51,
+        "floor": 44,
+        "high": 51,
+        "strong": 44,
+        "before_issue": 0,
+        "before_move": 0,
+        "triggered": 0,
+        "changed": 0,
+        "tail": [
+          21,
+          1.1426194235117029
+        ],
+        "recorded_tail": [
+          14,
+          1.225052801606994
+        ],
+        "issued": {
+          "speed": 25.527921322751443,
+          "jerk": 15322.594489869467,
+          "jerk_per_speed": 599.7500653949619,
+          "rapid": 24,
+          "turns": 611
+        },
+        "measured": {
+          "speed": 18.800996953440674,
+          "jerk": 9939.759960646059,
+          "jerk_per_speed": 529.5676285073368,
+          "rapid": 20,
+          "turns": 540
+        },
+        "comparison": {
+          "base": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "clock": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "fixed": {
+            "net": 19,
+            "gained": 23,
+            "lost": 4,
+            "omit": 13,
+            "groups": [
+              0,
+              2,
+              1,
+              6,
+              4,
+              6
+            ],
+            "saved": [
+              5,
+              7,
+              3
+            ],
+            "displaced": [
+              0,
+              2,
+              0
+            ],
+            "changed": {
+              "188202": -1,
+              "188203": -1,
+              "188204": 2,
+              "188205": -1,
+              "188206": 4,
+              "188208": -1,
+              "188209": 1,
+              "188213": 1,
+              "188215": 2,
+              "188216": 3,
+              "188217": 4,
+              "188221": 1,
+              "188222": 2,
+              "188223": 2,
+              "188224": 1
+            }
+          },
+          "camera": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "late": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          }
+        }
+      },
+      "clock": {
+        "offers": 24,
+        "active": 24,
+        "median": 2.0,
+        "reach": [
+          22,
+          17,
+          9,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 51,
+        "floor": 44,
+        "high": 51,
+        "strong": 44,
+        "before_issue": 0,
+        "before_move": 0,
+        "triggered": 0,
+        "changed": 0,
+        "tail": [
+          21,
+          1.1426194235117029
+        ],
+        "recorded_tail": [
+          14,
+          1.225052801606994
+        ],
+        "issued": {
+          "speed": 25.527921322751443,
+          "jerk": 15322.594489869467,
+          "jerk_per_speed": 599.7500653949619,
+          "rapid": 24,
+          "turns": 611
+        },
+        "measured": {
+          "speed": 18.800996953440674,
+          "jerk": 9939.759960646059,
+          "jerk_per_speed": 529.5676285073368,
+          "rapid": 20,
+          "turns": 540
+        },
+        "comparison": {
+          "base": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "clock": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "fixed": {
+            "net": 19,
+            "gained": 23,
+            "lost": 4,
+            "omit": 13,
+            "groups": [
+              0,
+              2,
+              1,
+              6,
+              4,
+              6
+            ],
+            "saved": [
+              5,
+              7,
+              3
+            ],
+            "displaced": [
+              0,
+              2,
+              0
+            ],
+            "changed": {
+              "188202": -1,
+              "188203": -1,
+              "188204": 2,
+              "188205": -1,
+              "188206": 4,
+              "188208": -1,
+              "188209": 1,
+              "188213": 1,
+              "188215": 2,
+              "188216": 3,
+              "188217": 4,
+              "188221": 1,
+              "188222": 2,
+              "188223": 2,
+              "188224": 1
+            }
+          },
+          "camera": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "late": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          }
+        }
+      },
+      "fixed": {
+        "offers": 24,
+        "active": 24,
+        "median": 1.5,
+        "reach": [
+          17,
+          12,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 32,
+        "floor": 23,
+        "high": 32,
+        "strong": 23,
+        "before_issue": 24,
+        "before_move": 21,
+        "triggered": 24,
+        "changed": 24,
+        "tail": [
+          21,
+          1.0996600408829518
+        ],
+        "recorded_tail": [
+          14,
+          1.1674898962517337
+        ],
+        "issued": {
+          "speed": 24.94653034612916,
+          "jerk": 18620.886675739337,
+          "jerk_per_speed": 744.9289585572304,
+          "rapid": 174,
+          "turns": 696
+        },
+        "measured": {
+          "speed": 17.256578366511814,
+          "jerk": 10652.88900860716,
+          "jerk_per_speed": 616.2198173375808,
+          "rapid": 97,
+          "turns": 550
+        },
+        "comparison": {
+          "base": {
+            "net": -19,
+            "gained": 4,
+            "lost": 23,
+            "omit": -19,
+            "groups": [
+              0,
+              -2,
+              -1,
+              -6,
+              -4,
+              -6
+            ],
+            "saved": [
+              0,
+              2,
+              0
+            ],
+            "displaced": [
+              5,
+              7,
+              3
+            ],
+            "changed": {
+              "188202": 1,
+              "188203": 1,
+              "188204": -2,
+              "188205": 1,
+              "188206": -4,
+              "188208": 1,
+              "188209": -1,
+              "188213": -1,
+              "188215": -2,
+              "188216": -3,
+              "188217": -4,
+              "188221": -1,
+              "188222": -2,
+              "188223": -2,
+              "188224": -1
+            }
+          },
+          "clock": {
+            "net": -19,
+            "gained": 4,
+            "lost": 23,
+            "omit": -19,
+            "groups": [
+              0,
+              -2,
+              -1,
+              -6,
+              -4,
+              -6
+            ],
+            "saved": [
+              0,
+              2,
+              0
+            ],
+            "displaced": [
+              5,
+              7,
+              3
+            ],
+            "changed": {
+              "188202": 1,
+              "188203": 1,
+              "188204": -2,
+              "188205": 1,
+              "188206": -4,
+              "188208": 1,
+              "188209": -1,
+              "188213": -1,
+              "188215": -2,
+              "188216": -3,
+              "188217": -4,
+              "188221": -1,
+              "188222": -2,
+              "188223": -2,
+              "188224": -1
+            }
+          },
+          "fixed": {
+            "net": 0,
+            "gained": 0,
+            "lost": 0,
+            "omit": 0,
+            "groups": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "saved": [
+              0,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              0,
+              0
+            ],
+            "changed": {}
+          },
+          "camera": {
+            "net": -19,
+            "gained": 4,
+            "lost": 23,
+            "omit": -19,
+            "groups": [
+              0,
+              -2,
+              -1,
+              -6,
+              -4,
+              -6
+            ],
+            "saved": [
+              0,
+              2,
+              0
+            ],
+            "displaced": [
+              5,
+              7,
+              3
+            ],
+            "changed": {
+              "188202": 1,
+              "188203": 1,
+              "188204": -2,
+              "188205": 1,
+              "188206": -4,
+              "188208": 1,
+              "188209": -1,
+              "188213": -1,
+              "188215": -2,
+              "188216": -3,
+              "188217": -4,
+              "188221": -1,
+              "188222": -2,
+              "188223": -2,
+              "188224": -1
+            }
+          },
+          "late": {
+            "net": -19,
+            "gained": 4,
+            "lost": 23,
+            "omit": -19,
+            "groups": [
+              0,
+              -2,
+              -1,
+              -6,
+              -4,
+              -6
+            ],
+            "saved": [
+              0,
+              2,
+              0
+            ],
+            "displaced": [
+              5,
+              7,
+              3
+            ],
+            "changed": {
+              "188202": 1,
+              "188203": 1,
+              "188204": -2,
+              "188205": 1,
+              "188206": -4,
+              "188208": 1,
+              "188209": -1,
+              "188213": -1,
+              "188215": -2,
+              "188216": -3,
+              "188217": -4,
+              "188221": -1,
+              "188222": -2,
+              "188223": -2,
+              "188224": -1
+            }
+          }
+        }
+      },
+      "maximum": {
+        "offers": 24,
+        "active": 24,
+        "median": 1.0,
+        "reach": [
+          20,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 25,
+        "floor": 20,
+        "high": 25,
+        "strong": 19,
+        "before_issue": 24,
+        "before_move": 24,
+        "triggered": 24,
+        "changed": 24,
+        "tail": [
+          21,
+          0.014386827964316522
+        ],
+        "recorded_tail": [
+          14,
+          0.0204874914371333
+        ],
+        "issued": {
+          "speed": 28.02565809118555,
+          "jerk": 20066.90686638457,
+          "jerk_per_speed": 718.2639719923482,
+          "rapid": 98,
+          "turns": 284
+        },
+        "measured": {
+          "speed": 18.14544938590387,
+          "jerk": 9973.123365174612,
+          "jerk_per_speed": 551.5017362441897,
+          "rapid": 48,
+          "turns": 217
+        },
+        "comparison": {
+          "base": {
+            "net": -26,
+            "gained": 2,
+            "lost": 28,
+            "omit": -23,
+            "groups": [
+              -4,
+              -3,
+              -4,
+              -6,
+              -3,
+              -6
+            ],
+            "saved": [
+              1,
+              1,
+              0
+            ],
+            "displaced": [
+              3,
+              13,
+              3
+            ],
+            "changed": {
+              "188201": -2,
+              "188202": -1,
+              "188204": -1,
+              "188206": -4,
+              "188208": 1,
+              "188209": -2,
+              "188210": -1,
+              "188212": -1,
+              "188213": -1,
+              "188215": -2,
+              "188216": -3,
+              "188217": -3,
+              "188218": 1,
+              "188220": -1,
+              "188221": -1,
+              "188222": -2,
+              "188223": -2,
+              "188224": -1
+            }
+          },
+          "clock": {
+            "net": -26,
+            "gained": 2,
+            "lost": 28,
+            "omit": -23,
+            "groups": [
+              -4,
+              -3,
+              -4,
+              -6,
+              -3,
+              -6
+            ],
+            "saved": [
+              1,
+              1,
+              0
+            ],
+            "displaced": [
+              3,
+              13,
+              3
+            ],
+            "changed": {
+              "188201": -2,
+              "188202": -1,
+              "188204": -1,
+              "188206": -4,
+              "188208": 1,
+              "188209": -2,
+              "188210": -1,
+              "188212": -1,
+              "188213": -1,
+              "188215": -2,
+              "188216": -3,
+              "188217": -3,
+              "188218": 1,
+              "188220": -1,
+              "188221": -1,
+              "188222": -2,
+              "188223": -2,
+              "188224": -1
+            }
+          },
+          "fixed": {
+            "net": -7,
+            "gained": 3,
+            "lost": 10,
+            "omit": -8,
+            "groups": [
+              -4,
+              -1,
+              -3,
+              0,
+              1,
+              0
+            ],
+            "saved": [
+              3,
+              0,
+              0
+            ],
+            "displaced": [
+              0,
+              7,
+              0
+            ],
+            "changed": {
+              "188201": -2,
+              "188202": -2,
+              "188203": -1,
+              "188204": 1,
+              "188205": -1,
+              "188209": -1,
+              "188210": -1,
+              "188212": -1,
+              "188217": 1,
+              "188218": 1,
+              "188220": -1
+            }
+          },
+          "camera": {
+            "net": -26,
+            "gained": 2,
+            "lost": 28,
+            "omit": -23,
+            "groups": [
+              -4,
+              -3,
+              -4,
+              -6,
+              -3,
+              -6
+            ],
+            "saved": [
+              1,
+              1,
+              0
+            ],
+            "displaced": [
+              3,
+              13,
+              3
+            ],
+            "changed": {
+              "188201": -2,
+              "188202": -1,
+              "188204": -1,
+              "188206": -4,
+              "188208": 1,
+              "188209": -2,
+              "188210": -1,
+              "188212": -1,
+              "188213": -1,
+              "188215": -2,
+              "188216": -3,
+              "188217": -3,
+              "188218": 1,
+              "188220": -1,
+              "188221": -1,
+              "188222": -2,
+              "188223": -2,
+              "188224": -1
+            }
+          },
+          "late": {
+            "net": -26,
+            "gained": 2,
+            "lost": 28,
+            "omit": -23,
+            "groups": [
+              -4,
+              -3,
+              -4,
+              -6,
+              -3,
+              -6
+            ],
+            "saved": [
+              1,
+              1,
+              0
+            ],
+            "displaced": [
+              3,
+              13,
+              3
+            ],
+            "changed": {
+              "188201": -2,
+              "188202": -1,
+              "188204": -1,
+              "188206": -4,
+              "188208": 1,
+              "188209": -2,
+              "188210": -1,
+              "188212": -1,
+              "188213": -1,
+              "188215": -2,
+              "188216": -3,
+              "188217": -3,
+              "188218": 1,
+              "188220": -1,
+              "188221": -1,
+              "188222": -2,
+              "188223": -2,
+              "188224": -1
+            }
+          }
+        }
+      }
+    }
+  },
+  "checks": {
+    "varied": {
+      "no_fewer": false,
+      "speed": true,
+      "rapid": false,
+      "jerk": false,
+      "travel": false,
+      "score": false,
+      "retained": false,
+      "timing": false,
+      "advance": false
+    },
+    "raised40": {
+      "no_fewer": true,
+      "speed": true,
+      "rapid": false,
+      "jerk": false,
+      "travel": false,
+      "advance": false
+    },
+    "raised80": {
+      "no_fewer": true,
+      "speed": true,
+      "rapid": false,
+      "jerk": false,
+      "travel": false,
+      "advance": false
+    },
+    "lively": {
+      "no_fewer": true,
+      "speed": true,
+      "rapid": true,
+      "jerk": true,
+      "travel": true,
+      "advance": true
+    }
+  },
+  "advance": false
+}
