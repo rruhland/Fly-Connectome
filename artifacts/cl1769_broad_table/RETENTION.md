@@ -1,0 +1,3 @@
+# CL1769 follow-up · Did synchronizing the joints restore existing wins?
+
+After reading both schedules, compare the ordinary CL1609 full movement with unmodified delivery against every role under the two delay assignments. Use the same archived first-inward state for both and the exact matched ordinary control already verified in primary native play. Count legal gains, displaced wins and the same comparison for stability at the three heights, including whole misses and contacted faults separately. Require a new nominal return under each delay schedule before inferring any qualitative expansion beyond restoring old movements. No new simulations. Also check how changing learned timing alters observed command agreement on the scheduled cases.

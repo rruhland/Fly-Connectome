@@ -1,0 +1,7 @@
+# CL1776 · Did the new movement need the changed camera feedback?
+
+The first 20 scored starts in CL1774 changed the 45 mm count on three attempts. Two of the four extra lifts came from one opening where both erasing side feedback and freezing updates lost the pair. [CL1775](../cl1775_landing_terms/README.md) found mixed effects of the learned response term between recorded panels. Check whether the new motor's gain in the coupled test can be reproduced when holding each participant's images fixed. This is an explanatory study after observing outcomes, never additional validation.
+
+Cross all four rate controllers and all four camera histories on all 24 CL1774 drops. Preserve the visual decisions, non-pitch commands, timing and expiry of the donor. Each recipient receives its own measured pitch and update history from the same post-Ready state. Add the active motor without the new arm-response term and the frozen motor without side to complete the interaction comparison. Verify all diagonal pitch commands, contacts and grades with 13 offsets. Compare relative to the ordinary player on each film and to actual coupled gains. Check all first changes and originating rates on altered releases. Do not use any counterfactual to select an action for the same sample.
+
+A change concentrated on a few offers or dependent on a particular film merits no generalization claim. Distinguish a different pitch motor, a need for ongoing evidence, and selection of later visual feedback after an early change.
