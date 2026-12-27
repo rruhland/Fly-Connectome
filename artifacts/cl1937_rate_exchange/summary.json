@@ -1,0 +1,2016 @@
+{
+  "CL1916": {
+    "exchange": {
+      "inactive": 0,
+      "base": {
+        "total": 78,
+        "median": 1.5,
+        "missed": 0,
+        "reach": [
+          48,
+          24,
+          6,
+          0,
+          0
+        ],
+        "gained": 0,
+        "displaced": 0,
+        "triples_lost": 0,
+        "triples_kept": 6
+      },
+      "anytime": {
+        "legal": 7858,
+        "helpful": 31,
+        "harmful": 7,
+        "robust": 0,
+        "protected": 0,
+        "oracle": {
+          "total": 84,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            27,
+            9,
+            0,
+            0
+          ],
+          "gained": 6,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 6
+        },
+        "first": [
+          11,
+          11
+        ],
+        "extra_by_setup": [
+          2,
+          1,
+          1,
+          2
+        ],
+        "reverse": [
+          0,
+          0,
+          0
+        ],
+        "live_changed": 5,
+        "live_gains": 29,
+        "held_gains": 17,
+        "stress_gains": [
+          0,
+          1
+        ]
+      },
+      "after_first": {
+        "legal": 7332,
+        "helpful": 13,
+        "harmful": 7,
+        "robust": 0,
+        "protected": 0,
+        "oracle": {
+          "total": 82,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            26,
+            8,
+            0,
+            0
+          ],
+          "gained": 4,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 6
+        },
+        "first": [
+          11,
+          11
+        ],
+        "extra_by_setup": [
+          2,
+          1,
+          1,
+          0
+        ],
+        "reverse": [
+          0,
+          0,
+          0
+        ],
+        "live_changed": 0,
+        "live_gains": 13,
+        "held_gains": 13,
+        "stress_gains": [
+          0,
+          1
+        ]
+      },
+      "at_first": {
+        "legal": 110,
+        "helpful": 6,
+        "harmful": 0,
+        "robust": 0,
+        "protected": 0,
+        "oracle": {
+          "total": 81,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            26,
+            7,
+            0,
+            0
+          ],
+          "gained": 3,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 6
+        },
+        "first": [
+          11,
+          11
+        ],
+        "extra_by_setup": [
+          2,
+          1,
+          0,
+          0
+        ],
+        "reverse": [
+          0,
+          0,
+          0
+        ],
+        "live_changed": 0,
+        "live_gains": 6,
+        "held_gains": 6,
+        "stress_gains": [
+          0,
+          1
+        ]
+      },
+      "after_second": {
+        "legal": 7126,
+        "helpful": 7,
+        "harmful": 7,
+        "robust": 0,
+        "protected": 0,
+        "oracle": {
+          "total": 79,
+          "median": 1.5,
+          "missed": 0,
+          "reach": [
+            48,
+            24,
+            7,
+            0,
+            0
+          ],
+          "gained": 1,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 6
+        },
+        "first": [
+          11,
+          11
+        ],
+        "extra_by_setup": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "reverse": [
+          0,
+          0,
+          0
+        ],
+        "live_changed": 0,
+        "live_gains": 7,
+        "held_gains": 7,
+        "stress_gains": [
+          0,
+          0
+        ]
+      },
+      "at_second": {
+        "legal": 82,
+        "helpful": 5,
+        "harmful": 7,
+        "robust": 0,
+        "protected": 0,
+        "oracle": {
+          "total": 79,
+          "median": 1.5,
+          "missed": 0,
+          "reach": [
+            48,
+            24,
+            7,
+            0,
+            0
+          ],
+          "gained": 1,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 6
+        },
+        "first": [
+          11,
+          11
+        ],
+        "extra_by_setup": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "reverse": [
+          0,
+          0,
+          0
+        ],
+        "live_changed": 0,
+        "live_gains": 5,
+        "held_gains": 5,
+        "stress_gains": [
+          0,
+          0
+        ]
+      },
+      "after_hit": {
+        "legal": 7148,
+        "helpful": 7,
+        "harmful": 7,
+        "robust": 0,
+        "protected": 0,
+        "oracle": {
+          "total": 79,
+          "median": 1.5,
+          "missed": 0,
+          "reach": [
+            48,
+            24,
+            7,
+            0,
+            0
+          ],
+          "gained": 1,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 6
+        },
+        "first": [
+          11,
+          11
+        ],
+        "extra_by_setup": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "reverse": [
+          0,
+          0,
+          0
+        ],
+        "live_changed": 0,
+        "live_gains": 7,
+        "held_gains": 7,
+        "stress_gains": [
+          0,
+          0
+        ]
+      }
+    },
+    "mixed": {
+      "original": {
+        "live": {
+          "total": 78,
+          "median": 1.5,
+          "missed": 0,
+          "reach": [
+            48,
+            24,
+            6,
+            0,
+            0
+          ],
+          "gained": 0,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 6,
+          "first": 11,
+          "floor": 74,
+          "high": 72,
+          "upper_floor": 66,
+          "movement": {
+            "turns": [
+              109.0,
+              83.0
+            ],
+            "mean": [
+              27.480093555784578,
+              617.679085023549,
+              20.383397685979848,
+              537.3185563754906,
+              0.5697122147485373
+            ]
+          }
+        },
+        "fixed": {
+          "total": 77,
+          "median": 1.5,
+          "missed": 0,
+          "reach": [
+            48,
+            24,
+            5,
+            0,
+            0
+          ],
+          "gained": 2,
+          "displaced": 3,
+          "triples_lost": 2,
+          "triples_kept": 4,
+          "first": 11,
+          "floor": 73,
+          "high": 72,
+          "upper_floor": 65,
+          "movement": {
+            "turns": [
+              105.0,
+              73.0
+            ],
+            "mean": [
+              27.76965138659463,
+              611.4778232188813,
+              20.554862949285333,
+              534.7735524735571,
+              0.6095447007298748
+            ]
+          }
+        },
+        "tape": {
+          "total": 78,
+          "median": 1.5,
+          "missed": 0,
+          "reach": [
+            48,
+            24,
+            6,
+            0,
+            0
+          ],
+          "gained": 0,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 6,
+          "first": 11,
+          "floor": 74,
+          "high": 72,
+          "upper_floor": 66,
+          "movement": null
+        }
+      },
+      "delay": {
+        "live": {
+          "total": 83,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            26,
+            9,
+            0,
+            0
+          ],
+          "gained": 6,
+          "displaced": 1,
+          "triples_lost": 0,
+          "triples_kept": 6,
+          "first": 11,
+          "floor": 77,
+          "high": 76,
+          "upper_floor": 70,
+          "movement": {
+            "turns": [
+              109.0,
+              103.0
+            ],
+            "mean": [
+              27.51257442707329,
+              616.4410893196398,
+              20.460410969171818,
+              536.9519720060069,
+              0.597799722599651
+            ]
+          }
+        },
+        "fixed": {
+          "total": 82,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            26,
+            8,
+            0,
+            0
+          ],
+          "gained": 7,
+          "displaced": 3,
+          "triples_lost": 2,
+          "triples_kept": 4,
+          "first": 11,
+          "floor": 74,
+          "high": 75,
+          "upper_floor": 64,
+          "movement": {
+            "turns": [
+              105.0,
+              83.0
+            ],
+            "mean": [
+              27.76965138659463,
+              611.4778232188813,
+              20.447662144608277,
+              537.1890429947667,
+              0.6556335700415024
+            ]
+          }
+        },
+        "tape": {
+          "total": 83,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            26,
+            9,
+            0,
+            0
+          ],
+          "gained": 6,
+          "displaced": 1,
+          "triples_lost": 0,
+          "triples_kept": 6,
+          "first": 11,
+          "floor": 77,
+          "high": 76,
+          "upper_floor": 69,
+          "movement": null
+        }
+      },
+      "confirm": {
+        "live": {
+          "total": 80,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            25,
+            7,
+            0,
+            0
+          ],
+          "gained": 2,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 6,
+          "first": 11,
+          "floor": 74,
+          "high": 73,
+          "upper_floor": 67,
+          "movement": {
+            "turns": [
+              109.0,
+              100.0
+            ],
+            "mean": [
+              27.505596977572214,
+              617.3906040809053,
+              20.256695990918857,
+              537.4662520736,
+              0.8592328565724915
+            ]
+          }
+        },
+        "fixed": {
+          "total": 78,
+          "median": 1.5,
+          "missed": 0,
+          "reach": [
+            48,
+            24,
+            6,
+            0,
+            0
+          ],
+          "gained": 3,
+          "displaced": 3,
+          "triples_lost": 2,
+          "triples_kept": 4,
+          "first": 11,
+          "floor": 74,
+          "high": 73,
+          "upper_floor": 66,
+          "movement": {
+            "turns": [
+              105.0,
+              91.0
+            ],
+            "mean": [
+              27.76965138659463,
+              611.4778232188813,
+              20.35452577084196,
+              534.7324469547985,
+              0.8620803382612604
+            ]
+          }
+        },
+        "tape": {
+          "total": 80,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            25,
+            7,
+            0,
+            0
+          ],
+          "gained": 2,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 6,
+          "first": 11,
+          "floor": 74,
+          "high": 73,
+          "upper_floor": 67,
+          "movement": null
+        }
+      },
+      "zero": {
+        "live": {
+          "total": 84,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            27,
+            9,
+            0,
+            0
+          ],
+          "gained": 6,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 6,
+          "first": 11,
+          "floor": 75,
+          "high": 76,
+          "upper_floor": 66,
+          "movement": {
+            "turns": [
+              107.0,
+              84.0
+            ],
+            "mean": [
+              27.569310017878347,
+              616.1868236500451,
+              20.384949276867033,
+              489.9940282112536,
+              0.42750091084455466
+            ]
+          }
+        },
+        "fixed": {
+          "total": 81,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            25,
+            8,
+            0,
+            0
+          ],
+          "gained": 6,
+          "displaced": 3,
+          "triples_lost": 1,
+          "triples_kept": 5,
+          "first": 11,
+          "floor": 73,
+          "high": 77,
+          "upper_floor": 66,
+          "movement": {
+            "turns": [
+              105.0,
+              76.0
+            ],
+            "mean": [
+              27.768887129574978,
+              611.5149474595796,
+              20.496936050674904,
+              488.069370230005,
+              0.4304639184756562
+            ]
+          }
+        },
+        "tape": {
+          "total": 83,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            26,
+            9,
+            0,
+            0
+          ],
+          "gained": 6,
+          "displaced": 1,
+          "triples_lost": 0,
+          "triples_kept": 6,
+          "first": 11,
+          "floor": 76,
+          "high": 75,
+          "upper_floor": 66,
+          "movement": null
+        }
+      }
+    },
+    "rehearsal": {
+      "original": {
+        "live": {
+          "total": 75,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            27,
+            0,
+            0,
+            0
+          ],
+          "gained": 0,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 12,
+          "floor": 72,
+          "high": 72,
+          "upper_floor": 64,
+          "movement": {
+            "turns": [
+              36.0,
+              32.0
+            ],
+            "mean": [
+              25.804817998471474,
+              528.9595277458639,
+              20.12428614087956,
+              451.8174999607552,
+              0.1949964457738517
+            ]
+          }
+        },
+        "fixed": {
+          "total": 75,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            27,
+            0,
+            0,
+            0
+          ],
+          "gained": 0,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 12,
+          "floor": 72,
+          "high": 71,
+          "upper_floor": 67,
+          "movement": {
+            "turns": [
+              36.0,
+              30.0
+            ],
+            "mean": [
+              26.746401150850573,
+              525.8765714046507,
+              21.019865200391095,
+              439.2879999398671,
+              0.15354172672965108
+            ]
+          }
+        },
+        "tape": {
+          "total": 75,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            27,
+            0,
+            0,
+            0
+          ],
+          "gained": 0,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 12,
+          "floor": 72,
+          "high": 72,
+          "upper_floor": 64,
+          "movement": null
+        }
+      },
+      "delay": {
+        "live": {
+          "total": 78,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            30,
+            0,
+            0,
+            0
+          ],
+          "gained": 4,
+          "displaced": 1,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 13,
+          "floor": 69,
+          "high": 70,
+          "upper_floor": 66,
+          "movement": {
+            "turns": [
+              36.0,
+              20.0
+            ],
+            "mean": [
+              25.63940999183581,
+              532.8879792878142,
+              20.39351296508139,
+              442.917061918893,
+              0.18286185827123078
+            ]
+          }
+        },
+        "fixed": {
+          "total": 76,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            28,
+            0,
+            0,
+            0
+          ],
+          "gained": 2,
+          "displaced": 1,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 12,
+          "floor": 70,
+          "high": 69,
+          "upper_floor": 64,
+          "movement": {
+            "turns": [
+              36.0,
+              27.0
+            ],
+            "mean": [
+              26.76212053066121,
+              527.883979476684,
+              20.830717621624924,
+              442.45920267486287,
+              0.1949839198392461
+            ]
+          }
+        },
+        "tape": {
+          "total": 78,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            30,
+            0,
+            0,
+            0
+          ],
+          "gained": 4,
+          "displaced": 1,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 13,
+          "floor": 71,
+          "high": 71,
+          "upper_floor": 66,
+          "movement": null
+        }
+      },
+      "confirm": {
+        "live": {
+          "total": 75,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            27,
+            0,
+            0,
+            0
+          ],
+          "gained": 0,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 12,
+          "floor": 71,
+          "high": 71,
+          "upper_floor": 64,
+          "movement": {
+            "turns": [
+              36.0,
+              28.0
+            ],
+            "mean": [
+              25.870666408209768,
+              528.9073645478082,
+              20.341475098418595,
+              451.44733711391854,
+              0.1736542179693474
+            ]
+          }
+        },
+        "fixed": {
+          "total": 75,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            27,
+            0,
+            0,
+            0
+          ],
+          "gained": 0,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 12,
+          "floor": 71,
+          "high": 71,
+          "upper_floor": 67,
+          "movement": {
+            "turns": [
+              36.0,
+              23.0
+            ],
+            "mean": [
+              26.75086397573432,
+              526.1317478196455,
+              20.505944238604137,
+              447.8979744198743,
+              0.2061245390342643
+            ]
+          }
+        },
+        "tape": {
+          "total": 75,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            27,
+            0,
+            0,
+            0
+          ],
+          "gained": 0,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 12,
+          "floor": 71,
+          "high": 71,
+          "upper_floor": 64,
+          "movement": null
+        }
+      },
+      "zero": {
+        "live": {
+          "total": 76,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            28,
+            0,
+            0,
+            0
+          ],
+          "gained": 2,
+          "displaced": 1,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 13,
+          "floor": 70,
+          "high": 69,
+          "upper_floor": 63,
+          "movement": {
+            "turns": [
+              36.0,
+              14.0
+            ],
+            "mean": [
+              25.707224028826403,
+              530.7362991911958,
+              20.40370937516576,
+              391.6141368600101,
+              0.08221816655665244
+            ]
+          }
+        },
+        "fixed": {
+          "total": 74,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            26,
+            0,
+            0,
+            0
+          ],
+          "gained": 0,
+          "displaced": 1,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 12,
+          "floor": 70,
+          "high": 69,
+          "upper_floor": 65,
+          "movement": {
+            "turns": [
+              36.0,
+              14.0
+            ],
+            "mean": [
+              26.78733721521535,
+              527.2017304400587,
+              20.989845305755413,
+              391.2371797577022,
+              0.07788057199407387
+            ]
+          }
+        },
+        "tape": {
+          "total": 75,
+          "median": 2.0,
+          "missed": 0,
+          "reach": [
+            48,
+            27,
+            0,
+            0,
+            0
+          ],
+          "gained": 1,
+          "displaced": 1,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 13,
+          "floor": 71,
+          "high": 68,
+          "upper_floor": 65,
+          "movement": null
+        }
+      }
+    }
+  },
+  "CL1925": {
+    "exchange": {
+      "inactive": 2,
+      "base": {
+        "total": 89,
+        "median": 2.0,
+        "missed": 3,
+        "reach": [
+          45,
+          31,
+          13,
+          0,
+          0
+        ],
+        "gained": 0,
+        "displaced": 0,
+        "triples_lost": 0,
+        "triples_kept": 13
+      },
+      "anytime": {
+        "legal": 11759,
+        "helpful": 17,
+        "harmful": 9,
+        "robust": 2,
+        "protected": 0,
+        "oracle": {
+          "total": 93,
+          "median": 2.0,
+          "missed": 3,
+          "reach": [
+            45,
+            33,
+            15,
+            0,
+            0
+          ],
+          "gained": 4,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 13
+        },
+        "first": [
+          15,
+          15
+        ],
+        "extra_by_setup": [
+          1,
+          1,
+          2,
+          0
+        ],
+        "reverse": [
+          1,
+          0,
+          0
+        ],
+        "live_changed": 5,
+        "live_gains": 17,
+        "held_gains": 8,
+        "stress_gains": [
+          0,
+          0
+        ]
+      },
+      "after_first": {
+        "legal": 11171,
+        "helpful": 3,
+        "harmful": 5,
+        "robust": 2,
+        "protected": 0,
+        "oracle": {
+          "total": 92,
+          "median": 2.0,
+          "missed": 3,
+          "reach": [
+            45,
+            32,
+            15,
+            0,
+            0
+          ],
+          "gained": 3,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 13
+        },
+        "first": [
+          15,
+          15
+        ],
+        "extra_by_setup": [
+          1,
+          0,
+          2,
+          0
+        ],
+        "reverse": [
+          0,
+          0,
+          0
+        ],
+        "live_changed": 0,
+        "live_gains": 3,
+        "held_gains": 3,
+        "stress_gains": [
+          0,
+          0
+        ]
+      },
+      "at_first": {
+        "legal": 51,
+        "helpful": 1,
+        "harmful": 0,
+        "robust": 0,
+        "protected": 0,
+        "oracle": {
+          "total": 90,
+          "median": 2.0,
+          "missed": 3,
+          "reach": [
+            45,
+            32,
+            13,
+            0,
+            0
+          ],
+          "gained": 1,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 13
+        },
+        "first": [
+          15,
+          15
+        ],
+        "extra_by_setup": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "reverse": [
+          0,
+          0,
+          0
+        ],
+        "live_changed": 0,
+        "live_gains": 1,
+        "held_gains": 1,
+        "stress_gains": [
+          0,
+          0
+        ]
+      },
+      "after_second": {
+        "legal": 11059,
+        "helpful": 2,
+        "harmful": 5,
+        "robust": 2,
+        "protected": 0,
+        "oracle": {
+          "total": 91,
+          "median": 2.0,
+          "missed": 3,
+          "reach": [
+            45,
+            31,
+            15,
+            0,
+            0
+          ],
+          "gained": 2,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 13
+        },
+        "first": [
+          15,
+          15
+        ],
+        "extra_by_setup": [
+          0,
+          0,
+          2,
+          0
+        ],
+        "reverse": [
+          0,
+          0,
+          0
+        ],
+        "live_changed": 0,
+        "live_gains": 2,
+        "held_gains": 2,
+        "stress_gains": [
+          0,
+          0
+        ]
+      },
+      "at_second": {
+        "legal": 87,
+        "helpful": 0,
+        "harmful": 0,
+        "robust": 0,
+        "protected": 0,
+        "oracle": {
+          "total": 89,
+          "median": 2.0,
+          "missed": 3,
+          "reach": [
+            45,
+            31,
+            13,
+            0,
+            0
+          ],
+          "gained": 0,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 13
+        },
+        "first": [
+          15,
+          15
+        ],
+        "extra_by_setup": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "reverse": [
+          0,
+          0,
+          0
+        ],
+        "live_changed": 0,
+        "live_gains": 0,
+        "held_gains": 0,
+        "stress_gains": [
+          0,
+          0
+        ]
+      },
+      "after_hit": {
+        "legal": 11054,
+        "helpful": 2,
+        "harmful": 5,
+        "robust": 2,
+        "protected": 0,
+        "oracle": {
+          "total": 91,
+          "median": 2.0,
+          "missed": 3,
+          "reach": [
+            45,
+            31,
+            15,
+            0,
+            0
+          ],
+          "gained": 2,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 13
+        },
+        "first": [
+          15,
+          15
+        ],
+        "extra_by_setup": [
+          0,
+          0,
+          2,
+          0
+        ],
+        "reverse": [
+          0,
+          0,
+          0
+        ],
+        "live_changed": 0,
+        "live_gains": 2,
+        "held_gains": 2,
+        "stress_gains": [
+          0,
+          0
+        ]
+      }
+    },
+    "mixed": {
+      "original": {
+        "live": {
+          "total": 89,
+          "median": 2.0,
+          "missed": 3,
+          "reach": [
+            45,
+            31,
+            13,
+            0,
+            0
+          ],
+          "gained": 0,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 13,
+          "first": 15,
+          "floor": 78,
+          "high": 82,
+          "upper_floor": 70,
+          "movement": {
+            "turns": [
+              92.0,
+              105.0
+            ],
+            "mean": [
+              26.947836340082887,
+              624.9310000372278,
+              20.47471524370637,
+              529.9069863219154,
+              0.43881579822126704
+            ]
+          }
+        },
+        "fixed": {
+          "total": 90,
+          "median": 2.0,
+          "missed": 2,
+          "reach": [
+            46,
+            32,
+            12,
+            0,
+            0
+          ],
+          "gained": 3,
+          "displaced": 2,
+          "triples_lost": 2,
+          "triples_kept": 11,
+          "first": 16,
+          "floor": 80,
+          "high": 85,
+          "upper_floor": 69,
+          "movement": {
+            "turns": [
+              97.0,
+              95.0
+            ],
+            "mean": [
+              27.298552859001763,
+              618.2592947122304,
+              20.59337836837356,
+              535.5990081293422,
+              0.4458150628728917
+            ]
+          }
+        },
+        "tape": {
+          "total": 89,
+          "median": 2.0,
+          "missed": 3,
+          "reach": [
+            45,
+            31,
+            13,
+            0,
+            0
+          ],
+          "gained": 0,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 13,
+          "first": 15,
+          "floor": 78,
+          "high": 82,
+          "upper_floor": 70,
+          "movement": null
+        }
+      },
+      "delay": {
+        "live": {
+          "total": 86,
+          "median": 2.0,
+          "missed": 2,
+          "reach": [
+            46,
+            30,
+            10,
+            0,
+            0
+          ],
+          "gained": 1,
+          "displaced": 4,
+          "triples_lost": 3,
+          "triples_kept": 10,
+          "first": 16,
+          "floor": 78,
+          "high": 82,
+          "upper_floor": 75,
+          "movement": {
+            "turns": [
+              96.0,
+              105.0
+            ],
+            "mean": [
+              26.972909183402088,
+              626.5079022677204,
+              20.154065061322743,
+              536.1579171074504,
+              0.49641093913848516
+            ]
+          }
+        },
+        "fixed": {
+          "total": 89,
+          "median": 2.0,
+          "missed": 2,
+          "reach": [
+            46,
+            31,
+            12,
+            0,
+            0
+          ],
+          "gained": 3,
+          "displaced": 3,
+          "triples_lost": 3,
+          "triples_kept": 10,
+          "first": 15,
+          "floor": 82,
+          "high": 84,
+          "upper_floor": 76,
+          "movement": {
+            "turns": [
+              97.0,
+              103.0
+            ],
+            "mean": [
+              27.298552859001763,
+              618.2592947122304,
+              20.08297553506185,
+              538.8741194730023,
+              0.49119903161722334
+            ]
+          }
+        },
+        "tape": {
+          "total": 86,
+          "median": 2.0,
+          "missed": 2,
+          "reach": [
+            46,
+            30,
+            10,
+            0,
+            0
+          ],
+          "gained": 2,
+          "displaced": 5,
+          "triples_lost": 4,
+          "triples_kept": 9,
+          "first": 16,
+          "floor": 79,
+          "high": 80,
+          "upper_floor": 75,
+          "movement": null
+        }
+      },
+      "confirm": {
+        "live": {
+          "total": 91,
+          "median": 2.0,
+          "missed": 3,
+          "reach": [
+            45,
+            31,
+            15,
+            0,
+            0
+          ],
+          "gained": 2,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 13,
+          "first": 15,
+          "floor": 82,
+          "high": 83,
+          "upper_floor": 71,
+          "movement": {
+            "turns": [
+              92.0,
+              107.0
+            ],
+            "mean": [
+              26.95155605968745,
+              625.7240408276627,
+              20.02876657909181,
+              534.9305084818899,
+              0.6030500747482597
+            ]
+          }
+        },
+        "fixed": {
+          "total": 94,
+          "median": 2.0,
+          "missed": 2,
+          "reach": [
+            46,
+            32,
+            16,
+            0,
+            0
+          ],
+          "gained": 5,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 13,
+          "first": 16,
+          "floor": 84,
+          "high": 82,
+          "upper_floor": 69,
+          "movement": {
+            "turns": [
+              97.0,
+              95.0
+            ],
+            "mean": [
+              27.298552859001763,
+              618.2592947122304,
+              20.146856554051176,
+              536.3094794273904,
+              0.6500992272867786
+            ]
+          }
+        },
+        "tape": {
+          "total": 91,
+          "median": 2.0,
+          "missed": 3,
+          "reach": [
+            45,
+            31,
+            15,
+            0,
+            0
+          ],
+          "gained": 2,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 13,
+          "first": 15,
+          "floor": 81,
+          "high": 82,
+          "upper_floor": 71,
+          "movement": null
+        }
+      },
+      "zero": {
+        "live": {
+          "total": 89,
+          "median": 2.0,
+          "missed": 2,
+          "reach": [
+            46,
+            32,
+            11,
+            0,
+            0
+          ],
+          "gained": 5,
+          "displaced": 5,
+          "triples_lost": 4,
+          "triples_kept": 9,
+          "first": 15,
+          "floor": 78,
+          "high": 83,
+          "upper_floor": 71,
+          "movement": {
+            "turns": [
+              102.0,
+              104.0
+            ],
+            "mean": [
+              26.922937069427892,
+              624.8904281014861,
+              20.362292669531,
+              484.06744802551833,
+              0.2935243643608278
+            ]
+          }
+        },
+        "fixed": {
+          "total": 85,
+          "median": 2.0,
+          "missed": 2,
+          "reach": [
+            46,
+            30,
+            9,
+            0,
+            0
+          ],
+          "gained": 4,
+          "displaced": 8,
+          "triples_lost": 6,
+          "triples_kept": 7,
+          "first": 15,
+          "floor": 82,
+          "high": 79,
+          "upper_floor": 74,
+          "movement": {
+            "turns": [
+              97.0,
+              101.0
+            ],
+            "mean": [
+              27.302369874305693,
+              618.3787290718969,
+              20.479458946665602,
+              485.8280993879174,
+              0.31526124289160645
+            ]
+          }
+        },
+        "tape": {
+          "total": 88,
+          "median": 2.0,
+          "missed": 2,
+          "reach": [
+            46,
+            32,
+            10,
+            0,
+            0
+          ],
+          "gained": 4,
+          "displaced": 5,
+          "triples_lost": 4,
+          "triples_kept": 9,
+          "first": 15,
+          "floor": 78,
+          "high": 82,
+          "upper_floor": 72,
+          "movement": null
+        }
+      }
+    },
+    "rehearsal": {
+      "original": {
+        "live": {
+          "total": 70,
+          "median": 2.0,
+          "missed": 3,
+          "reach": [
+            45,
+            25,
+            0,
+            0,
+            0
+          ],
+          "gained": 0,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 12,
+          "floor": 65,
+          "high": 63,
+          "upper_floor": 60,
+          "movement": {
+            "turns": [
+              33.0,
+              16.0
+            ],
+            "mean": [
+              25.265357368203585,
+              534.6881588736076,
+              20.046449350641694,
+              442.74100449931035,
+              0.0826989987528131
+            ]
+          }
+        },
+        "fixed": {
+          "total": 66,
+          "median": 1.0,
+          "missed": 2,
+          "reach": [
+            46,
+            20,
+            0,
+            0,
+            0
+          ],
+          "gained": 2,
+          "displaced": 6,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 13,
+          "floor": 60,
+          "high": 62,
+          "upper_floor": 57,
+          "movement": {
+            "turns": [
+              33.0,
+              22.0
+            ],
+            "mean": [
+              26.183245342873782,
+              539.3452037903445,
+              20.56498223553941,
+              444.0767575169325,
+              0.05077691298825123
+            ]
+          }
+        },
+        "tape": {
+          "total": 70,
+          "median": 2.0,
+          "missed": 3,
+          "reach": [
+            45,
+            25,
+            0,
+            0,
+            0
+          ],
+          "gained": 0,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 12,
+          "floor": 65,
+          "high": 63,
+          "upper_floor": 60,
+          "movement": null
+        }
+      },
+      "delay": {
+        "live": {
+          "total": 72,
+          "median": 2.0,
+          "missed": 2,
+          "reach": [
+            46,
+            26,
+            0,
+            0,
+            0
+          ],
+          "gained": 3,
+          "displaced": 1,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 14,
+          "floor": 63,
+          "high": 64,
+          "upper_floor": 59,
+          "movement": {
+            "turns": [
+              33.0,
+              16.0
+            ],
+            "mean": [
+              25.19939744544766,
+              539.4965486137347,
+              19.991585751947742,
+              447.0093330286856,
+              0.07999962331534075
+            ]
+          }
+        },
+        "fixed": {
+          "total": 67,
+          "median": 1.0,
+          "missed": 2,
+          "reach": [
+            46,
+            21,
+            0,
+            0,
+            0
+          ],
+          "gained": 3,
+          "displaced": 6,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 12,
+          "floor": 61,
+          "high": 61,
+          "upper_floor": 56,
+          "movement": {
+            "turns": [
+              33.0,
+              20.0
+            ],
+            "mean": [
+              26.183795575186096,
+              539.239712901095,
+              20.40468480952756,
+              444.70340439754386,
+              0.05620140494873627
+            ]
+          }
+        },
+        "tape": {
+          "total": 70,
+          "median": 1.5,
+          "missed": 2,
+          "reach": [
+            46,
+            24,
+            0,
+            0,
+            0
+          ],
+          "gained": 1,
+          "displaced": 1,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 13,
+          "floor": 65,
+          "high": 64,
+          "upper_floor": 59,
+          "movement": null
+        }
+      },
+      "confirm": {
+        "live": {
+          "total": 70,
+          "median": 2.0,
+          "missed": 3,
+          "reach": [
+            45,
+            25,
+            0,
+            0,
+            0
+          ],
+          "gained": 0,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 12,
+          "floor": 66,
+          "high": 63,
+          "upper_floor": 60,
+          "movement": {
+            "turns": [
+              33.0,
+              16.0
+            ],
+            "mean": [
+              25.283966853904754,
+              533.9778633175871,
+              20.18718281052965,
+              441.3829184962954,
+              0.08048573718887794
+            ]
+          }
+        },
+        "fixed": {
+          "total": 66,
+          "median": 1.0,
+          "missed": 2,
+          "reach": [
+            46,
+            20,
+            0,
+            0,
+            0
+          ],
+          "gained": 2,
+          "displaced": 6,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 13,
+          "floor": 60,
+          "high": 62,
+          "upper_floor": 57,
+          "movement": {
+            "turns": [
+              33.0,
+              16.0
+            ],
+            "mean": [
+              26.18353465171521,
+              539.3817252800044,
+              20.11982081198952,
+              451.1755525118289,
+              0.06617702490913165
+            ]
+          }
+        },
+        "tape": {
+          "total": 70,
+          "median": 2.0,
+          "missed": 3,
+          "reach": [
+            45,
+            25,
+            0,
+            0,
+            0
+          ],
+          "gained": 0,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 12,
+          "floor": 66,
+          "high": 63,
+          "upper_floor": 60,
+          "movement": null
+        }
+      },
+      "zero": {
+        "live": {
+          "total": 75,
+          "median": 2.0,
+          "missed": 2,
+          "reach": [
+            46,
+            29,
+            0,
+            0,
+            0
+          ],
+          "gained": 5,
+          "displaced": 0,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 13,
+          "floor": 68,
+          "high": 63,
+          "upper_floor": 61,
+          "movement": {
+            "turns": [
+              33.0,
+              16.0
+            ],
+            "mean": [
+              25.28069951327395,
+              539.9171446870604,
+              19.998800679855844,
+              393.002434330654,
+              0.05163981160214896
+            ]
+          }
+        },
+        "fixed": {
+          "total": 64,
+          "median": 1.0,
+          "missed": 2,
+          "reach": [
+            46,
+            18,
+            0,
+            0,
+            0
+          ],
+          "gained": 1,
+          "displaced": 7,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 12,
+          "floor": 64,
+          "high": 62,
+          "upper_floor": 56,
+          "movement": {
+            "turns": [
+              33.0,
+              16.0
+            ],
+            "mean": [
+              26.163445333878673,
+              540.7582138184483,
+              20.548048593237432,
+              397.9023271882672,
+              0.04837089345068718
+            ]
+          }
+        },
+        "tape": {
+          "total": 71,
+          "median": 2.0,
+          "missed": 2,
+          "reach": [
+            46,
+            25,
+            0,
+            0,
+            0
+          ],
+          "gained": 2,
+          "displaced": 1,
+          "triples_lost": 0,
+          "triples_kept": 0,
+          "first": 13,
+          "floor": 69,
+          "high": 63,
+          "upper_floor": 59,
+          "movement": null
+        }
+      }
+    }
+  }
+}

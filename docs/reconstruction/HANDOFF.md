@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 27 · CL1934
+## Current checkpoint · December 27 · CL1939
+
+**Active on table-tennis with extra research mode.** [Short objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 300 regression tests passed. No hardware, settings, launcher, permissions, standard player, safety or sealed changes. No new real bounce or full streak qualification.
+
+**Practical transfer.** [CL1939](../../artifacts/cl1939_directional_response/README.md) fitted separate positive and negative increment responses to archived Desk records. On 51–58 after 41–50 the first five change MAE was .840 counts vs 1.059 pooled, improving to .816 with between-attempt updates. Every real trace opens in the other direction from the simulated dip. Changing only that unmeasured transient removes two of 11 broad openings with the simulated wave and one of 11 without. The original simulated actuator gave 17 of 24. Conditional encoder and contact reissue with original preparation and optical schedule, no real interpretation. [CL1937](../../artifacts/cl1937_rate_exchange/README.md) found just two robust changes among 19,617 local control exchanges and reproduced both by altering the simulated shoulder disturbance timing alone.
+
+**Learning across tasks and drops.** [CL1936](../../artifacts/cl1936_motor_expression/README.md) on eight new simulated arm pairs. Table experience then bounce on a newly delayed arm reduced tracking MAE from 2.625 to 1.938 counts vs resetting. The reverse direction was weak. Measured rapid turns fell but issued turns rose. No game rewards. [CL1938](../../artifacts/cl1938_steady_sessions/README.md) tested a steady ball subject to camera and arm changes. 48 new development drops and four controls with both acquired movements. Remembering the first rebound gave 37 lifts vs 34 best fixed and 36 updating every drop. One prior opening lost. At 50 mm best fixed led 25 to 24. Even knowing the better movement ahead of time could only achieve 39 at 45 mm. Further work should improve the movements themselves and test calibration in the missing direction.
+
+**Table.** [CL1935](../../artifacts/cl1935_stroke_phase/README.md) late timing learned on ordinary practice tied 89/113 on separate CL914 follow-ups. No tested shift touched a previously missed ball across either archive. Test earlier preparation with room for the shoulder and elbow, score contact separately from legal returns. Latest full reused and fresh baselines below.
+
+## Earlier checkpoint · December 27 · CL1934
 
 **Active on table-tennis with extra research mode.** [Short objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 261 regression tests passed. No hardware, settings, launcher, permissions, standard player, safety or sealed changes. No real bouncing result, table-only skill acquisition or end-to-end retention claim.
 
