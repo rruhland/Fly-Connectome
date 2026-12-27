@@ -1,0 +1,5716 @@
+{
+  "development_constant": {
+    "first": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 80.00000000000003,
+      "min_lead": 73.3333333333333,
+      "change": {
+        "valid": 0,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 0,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 0,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 0,
+        "flags": 0
+      },
+      "unaligned": {
+        "valid": 0,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 0,
+        "flags": 0
+      },
+      "command": {
+        "valid": 0,
+        "flags": 0
+      },
+      "low": 1,
+      "speed_recall": {
+        "mae": 92.87898442950323,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 73.03444400755785,
+        "omit_gain": -38.45460131049031,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 92.87898442950323,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 92.87898442950323,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 92.87898442950323,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 92.87898442950323,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 73.03444400755785,
+        "omit_gain": -38.45460131049031,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 92.87898442950323,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 92.87898442950323,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "later": {
+      "n": 20,
+      "usable": 20,
+      "inactive": 0,
+      "median_lead": 83.33333333333331,
+      "min_lead": 53.33333333333334,
+      "change": {
+        "valid": 20,
+        "flags": 7
+      },
+      "frozen": {
+        "valid": 20,
+        "flags": 8
+      },
+      "mean": {
+        "valid": 20,
+        "flags": 9
+      },
+      "unit": {
+        "valid": 20,
+        "flags": 13
+      },
+      "unaligned": {
+        "valid": 20,
+        "flags": 8
+      },
+      "encoder": {
+        "valid": 20,
+        "flags": 0
+      },
+      "command": {
+        "valid": 20,
+        "flags": 9
+      },
+      "low": 3,
+      "speed_recall": {
+        "mae": 35.04493535696257,
+        "omit_gain": 0.0,
+        "detected": 2,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 60.1354164179946,
+        "omit_gain": 3.755315617702712,
+        "detected": 1,
+        "false": 1
+      },
+      "speed_latest": {
+        "mae": 62.00822409072411,
+        "omit_gain": 7.401632742183773,
+        "detected": 1,
+        "false": 2
+      },
+      "speed_frozen": {
+        "mae": 59.94383490173446,
+        "omit_gain": 5.762984399303545,
+        "detected": 3,
+        "false": 1
+      },
+      "speed_opposite": {
+        "mae": 98.6248444304276,
+        "omit_gain": 21.723548843573273,
+        "detected": 0,
+        "false": 1
+      },
+      "speed_rigid": {
+        "mae": 69.5619290555604,
+        "omit_gain": 9.570626691640955,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 52.420253683079885,
+        "omit_gain": 0.11614463313209929,
+        "detected": 1,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 33.60950855796545,
+        "omit_gain": -1.9139023986628294,
+        "detected": 2,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 31.66007253864036,
+        "omit_gain": -4.513150424429611,
+        "detected": 2,
+        "false": 0
+      }
+    },
+    "change": {
+      "n": 8,
+      "usable": 8,
+      "inactive": 0,
+      "median_lead": 76.66666666666666,
+      "min_lead": 53.33333333333334,
+      "change": {
+        "valid": 8,
+        "flags": 6
+      },
+      "frozen": {
+        "valid": 8,
+        "flags": 4
+      },
+      "mean": {
+        "valid": 8,
+        "flags": 5
+      },
+      "unit": {
+        "valid": 8,
+        "flags": 5
+      },
+      "unaligned": {
+        "valid": 8,
+        "flags": 6
+      },
+      "encoder": {
+        "valid": 8,
+        "flags": 0
+      },
+      "command": {
+        "valid": 8,
+        "flags": 6
+      },
+      "low": 1,
+      "speed_recall": {
+        "mae": 51.211292513325304,
+        "omit_gain": 0.0,
+        "detected": 1,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 89.15554168711859,
+        "omit_gain": 8.473394468398274,
+        "detected": 0,
+        "false": 1
+      },
+      "speed_latest": {
+        "mae": 124.62619071437123,
+        "omit_gain": 29.704091236697966,
+        "detected": 0,
+        "false": 2
+      },
+      "speed_frozen": {
+        "mae": 75.09083315376378,
+        "omit_gain": 3.351882673701079,
+        "detected": 1,
+        "false": 1
+      },
+      "speed_opposite": {
+        "mae": 119.7576876907008,
+        "omit_gain": 25.35821068335089,
+        "detected": 0,
+        "false": 1
+      },
+      "speed_rigid": {
+        "mae": 68.78554250679873,
+        "omit_gain": -2.0673227837390393,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 69.16083597464284,
+        "omit_gain": -1.5669314932802365,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 48.546493365802405,
+        "omit_gain": -3.553065530030532,
+        "detected": 1,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 49.670403887681005,
+        "omit_gain": -2.0545181675257376,
+        "detected": 1,
+        "false": 0
+      }
+    },
+    "replacement": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 74.99999999999997,
+      "min_lead": 63.33333333333335,
+      "change": {
+        "valid": 4,
+        "flags": 3
+      },
+      "frozen": {
+        "valid": 4,
+        "flags": 4
+      },
+      "mean": {
+        "valid": 4,
+        "flags": 3
+      },
+      "unit": {
+        "valid": 4,
+        "flags": 3
+      },
+      "unaligned": {
+        "valid": 4,
+        "flags": 3
+      },
+      "encoder": {
+        "valid": 4,
+        "flags": 0
+      },
+      "command": {
+        "valid": 4,
+        "flags": 3
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 66.79315836614091,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 110.01504512132054,
+        "omit_gain": 0.8918405429060101,
+        "detected": 0,
+        "false": 1
+      },
+      "speed_latest": {
+        "mae": 111.91117622877451,
+        "omit_gain": -2.2804881669750237,
+        "detected": 0,
+        "false": 1
+      },
+      "speed_frozen": {
+        "mae": 113.30786587603261,
+        "omit_gain": 1.4955478478884363,
+        "detected": 0,
+        "false": 1
+      },
+      "speed_opposite": {
+        "mae": 105.46261013486742,
+        "omit_gain": -5.17807277236317,
+        "detected": 0,
+        "false": 1
+      },
+      "speed_rigid": {
+        "mae": 47.19273148812184,
+        "omit_gain": -26.13390250402543,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 64.07136454596957,
+        "omit_gain": -3.6290584268951043,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 64.07136454596926,
+        "omit_gain": -3.62905842689554,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 64.07136454596926,
+        "omit_gain": -3.62905842689554,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "restore": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 77.49999999999999,
+      "min_lead": 53.33333333333334,
+      "change": {
+        "valid": 4,
+        "flags": 3
+      },
+      "frozen": {
+        "valid": 4,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 4,
+        "flags": 2
+      },
+      "unit": {
+        "valid": 4,
+        "flags": 2
+      },
+      "unaligned": {
+        "valid": 4,
+        "flags": 3
+      },
+      "encoder": {
+        "valid": 4,
+        "flags": 0
+      },
+      "command": {
+        "valid": 4,
+        "flags": 3
+      },
+      "low": 1,
+      "speed_recall": {
+        "mae": 35.6294266605097,
+        "omit_gain": 0.0,
+        "detected": 1,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 68.29603825291663,
+        "omit_gain": 16.054948393890538,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 137.34120519996793,
+        "omit_gain": 61.68867064037096,
+        "detected": 0,
+        "false": 1
+      },
+      "speed_frozen": {
+        "mae": 36.873800431494956,
+        "omit_gain": -1.112451119343478,
+        "detected": 1,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 134.05276524653422,
+        "omit_gain": 55.89449413906495,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 90.37835352547563,
+        "omit_gain": 21.99925693654735,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 74.25030740331607,
+        "omit_gain": 0.4951954403346311,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 33.02162218563556,
+        "omit_gain": -3.4770726331655246,
+        "detected": 1,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 35.26944322939275,
+        "omit_gain": -0.4799779081559355,
+        "detected": 1,
+        "false": 0
+      }
+    },
+    "repeat": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 90.83333333333334,
+      "min_lead": 81.66666666666661,
+      "change": {
+        "valid": 4,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 4,
+        "flags": 3
+      },
+      "mean": {
+        "valid": 4,
+        "flags": 3
+      },
+      "unit": {
+        "valid": 4,
+        "flags": 3
+      },
+      "unaligned": {
+        "valid": 4,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 4,
+        "flags": 0
+      },
+      "command": {
+        "valid": 4,
+        "flags": 1
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 32.72693932224581,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 83.70444403019691,
+        "omit_gain": 3.714586152220439,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 23.765496635136817,
+        "omit_gain": -11.948590249478656,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 107.27913367825712,
+        "omit_gain": 16.915744068607697,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 97.0171498142042,
+        "omit_gain": 3.4332804869325693,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 52.233265557294885,
+        "omit_gain": -7.392690446878414,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 83.70444403019691,
+        "omit_gain": 3.714586152220439,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 32.72693932224581,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 18.569763593049878,
+        "omit_gain": -18.876234305594576,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "stable": {
+      "n": 12,
+      "usable": 12,
+      "inactive": 0,
+      "median_lead": 87.5,
+      "min_lead": 69.99999999999996,
+      "change": {
+        "valid": 12,
+        "flags": 1
+      },
+      "frozen": {
+        "valid": 12,
+        "flags": 4
+      },
+      "mean": {
+        "valid": 12,
+        "flags": 4
+      },
+      "unit": {
+        "valid": 12,
+        "flags": 8
+      },
+      "unaligned": {
+        "valid": 12,
+        "flags": 2
+      },
+      "encoder": {
+        "valid": 12,
+        "flags": 0
+      },
+      "command": {
+        "valid": 12,
+        "flags": 3
+      },
+      "low": 2,
+      "speed_recall": {
+        "mae": 24.267363919387407,
+        "omit_gain": 0.0,
+        "detected": 1,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 40.78866623857861,
+        "omit_gain": 0.6099297172390045,
+        "detected": 1,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 20.262913008292703,
+        "omit_gain": -7.46667292082569,
+        "detected": 1,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 49.84583606704826,
+        "omit_gain": 7.370385549705189,
+        "detected": 2,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 84.5362822569121,
+        "omit_gain": 19.300440950388193,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 70.07952008806816,
+        "omit_gain": 17.32925967522762,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 41.2598654887046,
+        "omit_gain": 1.2381953840736566,
+        "detected": 1,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 23.651518686074137,
+        "omit_gain": -0.8211269777510274,
+        "detected": 1,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 19.653184972613264,
+        "omit_gain": -6.292078101864858,
+        "detected": 1,
+        "false": 0
+      }
+    }
+  },
+  "same_constant": {
+    "first": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 75.00000000000001,
+      "min_lead": 49.999999999999986,
+      "change": {
+        "valid": 0,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 0,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 0,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 0,
+        "flags": 0
+      },
+      "unaligned": {
+        "valid": 0,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 0,
+        "flags": 0
+      },
+      "command": {
+        "valid": 0,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 57.15786253300738,
+        "omit_gain": -1.9133732871854316,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 57.15786253300738,
+        "omit_gain": -1.9133732871854316,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "later": {
+      "n": 20,
+      "usable": 19,
+      "inactive": 1,
+      "median_lead": 68.33333333333336,
+      "min_lead": 29.99999999999997,
+      "change": {
+        "valid": 19,
+        "flags": 2
+      },
+      "frozen": {
+        "valid": 19,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 19,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 19,
+        "flags": 9
+      },
+      "unaligned": {
+        "valid": 19,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 19,
+        "flags": 0
+      },
+      "command": {
+        "valid": 19,
+        "flags": 1
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 17.450340324414025,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 17.617129320392397,
+        "omit_gain": -0.006326328745079276,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 22.556735546207648,
+        "omit_gain": 3.8121281893877716,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 16.121074520900862,
+        "omit_gain": -2.384693305614174,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 46.848329841595394,
+        "omit_gain": 26.867417504419343,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 49.20133474475988,
+        "omit_gain": 29.847890381761022,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 21.118319021725018,
+        "omit_gain": 0.9053688680302798,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 20.42390454054108,
+        "omit_gain": 0.22635649454205975,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 20.0410265109941,
+        "omit_gain": 0.22635649454205975,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "change": {
+      "n": 8,
+      "usable": 7,
+      "inactive": 1,
+      "median_lead": 73.3333333333333,
+      "min_lead": 58.33333333333335,
+      "change": {
+        "valid": 7,
+        "flags": 1
+      },
+      "frozen": {
+        "valid": 7,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 7,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 7,
+        "flags": 4
+      },
+      "unaligned": {
+        "valid": 7,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 7,
+        "flags": 0
+      },
+      "command": {
+        "valid": 7,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 17.621765976395327,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 18.078709535953518,
+        "omit_gain": 1.1993961379630492e-12,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 27.909862524307435,
+        "omit_gain": 8.520132128923427,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 12.855685760793152,
+        "omit_gain": -6.391678477384408,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 36.06101565548594,
+        "omit_gain": 14.840333954153033,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 42.219332551754405,
+        "omit_gain": 21.348853554666267,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 25.758548331734204,
+        "omit_gain": 1.1993961379630492e-12,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 21.67201505168277,
+        "omit_gain": 0.6397209833807892,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 21.16986687021033,
+        "omit_gain": 0.6397209833807892,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "replacement": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 71.66666666666666,
+      "min_lead": 58.33333333333335,
+      "change": {
+        "valid": 4,
+        "flags": 1
+      },
+      "frozen": {
+        "valid": 4,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 4,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 4,
+        "flags": 2
+      },
+      "unaligned": {
+        "valid": 4,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 4,
+        "flags": 0
+      },
+      "command": {
+        "valid": 4,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 20.873665850300227,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 21.673317079525397,
+        "omit_gain": -7.863339609078442e-13,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 30.076819201664165,
+        "omit_gain": 7.654451730655713,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 14.04723650776721,
+        "omit_gain": -9.101905790044023,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 32.83146056570205,
+        "omit_gain": 11.200545501862564,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 43.60851513417186,
+        "omit_gain": 11.32730688270623,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 35.1130349721416,
+        "omit_gain": -7.863339609078442e-13,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 24.89339515669304,
+        "omit_gain": 1.066201638967982,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 24.89339515669304,
+        "omit_gain": 1.066201638967982,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "restore": {
+      "n": 4,
+      "usable": 3,
+      "inactive": 1,
+      "median_lead": 73.3333333333333,
+      "min_lead": 60.0,
+      "change": {
+        "valid": 3,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 3,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 3,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 3,
+        "flags": 2
+      },
+      "unaligned": {
+        "valid": 3,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 3,
+        "flags": 0
+      },
+      "command": {
+        "valid": 3,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 13.28589947785546,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 13.285899477857678,
+        "omit_gain": -5.684341886080801e-13,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 25.02058695449846,
+        "omit_gain": 8.023681534566393,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 11.26695143149441,
+        "omit_gain": -8.297564108660197,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 40.367089108531125,
+        "omit_gain": 18.585669410814646,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 40.367089108531125,
+        "omit_gain": 18.585669410814646,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 13.285899477857678,
+        "omit_gain": -5.684341886080801e-13,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 17.376841578335746,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 16.205162488233384,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "repeat": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 49.166666666666664,
+      "min_lead": 34.99999999999998,
+      "change": {
+        "valid": 4,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 4,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 4,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 4,
+        "flags": 2
+      },
+      "unaligned": {
+        "valid": 4,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 4,
+        "flags": 0
+      },
+      "command": {
+        "valid": 4,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 17.787467687317086,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 17.78746768732015,
+        "omit_gain": -3.789561257387201e-14,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 21.36250672774256,
+        "omit_gain": -2.5992306116594173,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 23.361863151224338,
+        "omit_gain": 2.3525024389901055,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 70.97696873739281,
+        "omit_gain": 49.88401071403271,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 70.97696873739281,
+        "omit_gain": 49.88401071403271,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 17.78746768732015,
+        "omit_gain": -3.789561257387201e-14,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 23.311929686487122,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 21.62129515620742,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "stable": {
+      "n": 12,
+      "usable": 12,
+      "inactive": 0,
+      "median_lead": 67.5,
+      "min_lead": 29.99999999999997,
+      "change": {
+        "valid": 12,
+        "flags": 1
+      },
+      "frozen": {
+        "valid": 12,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 12,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 12,
+        "flags": 5
+      },
+      "unaligned": {
+        "valid": 12,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 12,
+        "flags": 0
+      },
+      "command": {
+        "valid": 12,
+        "flags": 1
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 17.350342027424933,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 17.347874194648405,
+        "omit_gain": -0.009840955826345206,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 19.434078142316103,
+        "omit_gain": -0.03985424019798087,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 18.025884630963702,
+        "omit_gain": -0.8296091464372132,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 53.14092978349257,
+        "omit_gain": 31.432005021364837,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 53.27416935734641,
+        "omit_gain": 31.60965778650328,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 18.411518590886324,
+        "omit_gain": 0.006550512125781122,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 19.695840075708425,
+        "omit_gain": -0.0032904437016788458,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 19.3825363014513,
+        "omit_gain": -0.0032904437016788458,
+        "detected": 0,
+        "false": 0
+      }
+    }
+  },
+  "same_speed": {
+    "first": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 76.66666666666666,
+      "min_lead": 53.333333333333286,
+      "change": {
+        "valid": 0,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 0,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 0,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 0,
+        "flags": 0
+      },
+      "unaligned": {
+        "valid": 0,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 0,
+        "flags": 0
+      },
+      "command": {
+        "valid": 0,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 48.87271088447968,
+        "omit_gain": -2.143825149165489,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 48.87271088447968,
+        "omit_gain": -2.143825149165489,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "later": {
+      "n": 20,
+      "usable": 19,
+      "inactive": 1,
+      "median_lead": 71.66666666666666,
+      "min_lead": 34.99999999999998,
+      "change": {
+        "valid": 19,
+        "flags": 2
+      },
+      "frozen": {
+        "valid": 19,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 19,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 19,
+        "flags": 9
+      },
+      "unaligned": {
+        "valid": 19,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 19,
+        "flags": 0
+      },
+      "command": {
+        "valid": 19,
+        "flags": 1
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 17.511103113120214,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 17.347648413904164,
+        "omit_gain": -0.22183137750779736,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 21.35026170712982,
+        "omit_gain": 1.863144495022016,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 17.485845821334216,
+        "omit_gain": -1.193153857703914,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 48.08584249295219,
+        "omit_gain": 26.48312560362058,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 52.95259563716682,
+        "omit_gain": 32.64767958629246,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 23.00482130900513,
+        "omit_gain": 2.7074615955532653,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 19.03430023784109,
+        "omit_gain": -0.22183137751032891,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 19.48744822590917,
+        "omit_gain": -0.22183137751032891,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "change": {
+      "n": 8,
+      "usable": 7,
+      "inactive": 1,
+      "median_lead": 71.66666666666666,
+      "min_lead": 58.33333333333329,
+      "change": {
+        "valid": 7,
+        "flags": 1
+      },
+      "frozen": {
+        "valid": 7,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 7,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 7,
+        "flags": 4
+      },
+      "unaligned": {
+        "valid": 7,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 7,
+        "flags": 0
+      },
+      "command": {
+        "valid": 7,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 17.284818247547573,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 16.489386768862282,
+        "omit_gain": -1.1136040701609602,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 19.464239252665287,
+        "omit_gain": -1.8314840452519718,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 16.262824789299554,
+        "omit_gain": -2.2273130383573942,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 34.878574034354116,
+        "omit_gain": 12.831900864735042,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 45.9645080775361,
+        "omit_gain": 20.61833654209703,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 26.410078473184264,
+        "omit_gain": 2.864908310584724e-12,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 18.634249704638467,
+        "omit_gain": -1.1136040701632282,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 18.995773072266985,
+        "omit_gain": -1.1136040701632282,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "replacement": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 75.0,
+      "min_lead": 58.33333333333329,
+      "change": {
+        "valid": 4,
+        "flags": 1
+      },
+      "frozen": {
+        "valid": 4,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 4,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 4,
+        "flags": 2
+      },
+      "unaligned": {
+        "valid": 4,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 4,
+        "flags": 0
+      },
+      "command": {
+        "valid": 4,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 25.51842069446213,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 24.126415606759885,
+        "omit_gain": -1.85600678360647,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 25.73883702899336,
+        "omit_gain": -2.5188860520229546,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 23.62085018524578,
+        "omit_gain": -4.6000686864245495,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 29.633429616907293,
+        "omit_gain": 0.15414249698418794,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 49.033814192475766,
+        "omit_gain": 10.061584137538517,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 41.487626089323356,
+        "omit_gain": 1.9705718538413444e-12,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 26.23599648030654,
+        "omit_gain": -1.8560067836053804,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 26.23599648030654,
+        "omit_gain": -1.8560067836053804,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "restore": {
+      "n": 4,
+      "usable": 3,
+      "inactive": 1,
+      "median_lead": 71.66666666666666,
+      "min_lead": 61.66666666666665,
+      "change": {
+        "valid": 3,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 3,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 3,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 3,
+        "flags": 2
+      },
+      "unaligned": {
+        "valid": 3,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 3,
+        "flags": 0
+      },
+      "command": {
+        "valid": 3,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 6.3066816516614965,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 6.306681651665476,
+        "omit_gain": 4.263256414560601e-13,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 11.098108884227855,
+        "omit_gain": -2.004224219991144,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 6.4521242613712575,
+        "omit_gain": -1.738077676269512,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 41.87209992428321,
+        "omit_gain": 28.5935777047456,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 41.87209992428321,
+        "omit_gain": 28.5935777047456,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 6.306681651665476,
+        "omit_gain": 4.263256414560601e-13,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 8.498587337081034,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 9.34214186154758,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "repeat": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 53.333333333333286,
+      "min_lead": 34.99999999999998,
+      "change": {
+        "valid": 4,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 4,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 4,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 4,
+        "flags": 2
+      },
+      "unaligned": {
+        "valid": 4,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 4,
+        "flags": 0
+      },
+      "command": {
+        "valid": 4,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 21.69004845702087,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 21.690048457021348,
+        "omit_gain": -3.410605131648481e-12,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 25.50270770385012,
+        "omit_gain": 1.2910553237693942,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 24.66102146998837,
+        "omit_gain": 1.0535207482551197,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 72.80600826690994,
+        "omit_gain": 46.87261733368238,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 72.80600826690994,
+        "omit_gain": 46.87261733368238,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 21.690048457021348,
+        "omit_gain": -3.410605131648481e-12,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 24.115895346240148,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 24.874968390693514,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "stable": {
+      "n": 12,
+      "usable": 12,
+      "inactive": 0,
+      "median_lead": 70.16666666666669,
+      "min_lead": 34.99999999999998,
+      "change": {
+        "valid": 12,
+        "flags": 1
+      },
+      "frozen": {
+        "valid": 12,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 12,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 12,
+        "flags": 5
+      },
+      "unaligned": {
+        "valid": 12,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 12,
+        "flags": 0
+      },
+      "command": {
+        "valid": 12,
+        "flags": 1
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 17.643102618037585,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 17.848301040178598,
+        "omit_gain": -0.015220082103670367,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 22.450441472234132,
+        "omit_gain": 3.9157159062853424,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 18.19927475668777,
+        "omit_gain": -0.6572167737379494,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 55.790082427134394,
+        "omit_gain": 30.976672331650416,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 57.02898004695141,
+        "omit_gain": 32.62853582473978,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 21.0184212965673,
+        "omit_gain": 0.2888179782941083,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 19.267663048875956,
+        "omit_gain": 0.2735978961857263,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 19.774258732200447,
+        "omit_gain": 0.2735978961857263,
+        "detected": 0,
+        "false": 0
+      }
+    }
+  },
+  "same_constant_first": {
+    "first": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 75.00000000000001,
+      "min_lead": 49.999999999999986,
+      "change": {
+        "valid": 0,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 0,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 0,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 0,
+        "flags": 0
+      },
+      "unaligned": {
+        "valid": 0,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 0,
+        "flags": 0
+      },
+      "command": {
+        "valid": 0,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 57.15786253300738,
+        "omit_gain": -1.9133732871854316,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 57.15786253300738,
+        "omit_gain": -1.9133732871854316,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "later": {
+      "n": 20,
+      "usable": 19,
+      "inactive": 1,
+      "median_lead": 68.33333333333336,
+      "min_lead": 29.99999999999997,
+      "change": {
+        "valid": 19,
+        "flags": 2
+      },
+      "frozen": {
+        "valid": 19,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 19,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 19,
+        "flags": 9
+      },
+      "unaligned": {
+        "valid": 19,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 19,
+        "flags": 0
+      },
+      "command": {
+        "valid": 19,
+        "flags": 1
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 17.513749882481104,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 17.048313423691674,
+        "omit_gain": -0.6316637655013538,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 20.888022687836898,
+        "omit_gain": 1.5322329138798116,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 17.362999698484714,
+        "omit_gain": -1.4137613755982177,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 46.3714294292184,
+        "omit_gain": 25.74554912241001,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 50.72856392114325,
+        "omit_gain": 29.766673494667618,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 21.628941817791244,
+        "omit_gain": 0.8951789396710877,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 18.61502109963727,
+        "omit_gain": -0.6316637655016706,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 18.998565740433527,
+        "omit_gain": -0.6316637655016706,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "change": {
+      "n": 8,
+      "usable": 7,
+      "inactive": 1,
+      "median_lead": 73.3333333333333,
+      "min_lead": 58.33333333333329,
+      "change": {
+        "valid": 7,
+        "flags": 1
+      },
+      "frozen": {
+        "valid": 7,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 7,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 7,
+        "flags": 4
+      },
+      "unaligned": {
+        "valid": 7,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 7,
+        "flags": 0
+      },
+      "command": {
+        "valid": 7,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 17.651821678799255,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 16.83262093685556,
+        "omit_gain": -1.146881038722063,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 20.9473052157597,
+        "omit_gain": -1.3671715590646727,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 15.175838005767073,
+        "omit_gain": -3.2955071175757267,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 33.72140623359576,
+        "omit_gain": 12.786679734354305,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 45.31950344221377,
+        "omit_gain": 20.271994849304225,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 27.45581315648334,
+        "omit_gain": -1.4551915228366853e-12,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 18.802337114492083,
+        "omit_gain": -1.146881038720028,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 18.994769872356677,
+        "omit_gain": -1.146881038720028,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "replacement": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 75.0,
+      "min_lead": 58.33333333333329,
+      "change": {
+        "valid": 4,
+        "flags": 1
+      },
+      "frozen": {
+        "valid": 4,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 4,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 4,
+        "flags": 2
+      },
+      "unaligned": {
+        "valid": 4,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 4,
+        "flags": 0
+      },
+      "command": {
+        "valid": 4,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 24.406014965786,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 22.97241366738548,
+        "omit_gain": -1.9114683978680773,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 26.598132278107414,
+        "omit_gain": -0.7354227524698634,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 18.10750293647157,
+        "omit_gain": -8.398016039085908,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 28.737144077394234,
+        "omit_gain": 0.45421314288978465,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 49.033814192475766,
+        "omit_gain": 9.961085520987998,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 41.5630000517341,
+        "omit_gain": -8.905468954859922e-13,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 25.716098044059777,
+        "omit_gain": -1.911468397866713,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 25.716098044059777,
+        "omit_gain": -1.911468397866713,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "restore": {
+      "n": 4,
+      "usable": 3,
+      "inactive": 1,
+      "median_lead": 73.3333333333333,
+      "min_lead": 60.0,
+      "change": {
+        "valid": 3,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 3,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 3,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 3,
+        "flags": 2
+      },
+      "unaligned": {
+        "valid": 3,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 3,
+        "flags": 0
+      },
+      "command": {
+        "valid": 3,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 8.646230629483597,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 8.646230629482327,
+        "omit_gain": -3.0411229090532288e-12,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 13.412869132629416,
+        "omit_gain": -2.7792370318267245,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 11.26695143149441,
+        "omit_gain": -0.6695411272991123,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 40.367089108531125,
+        "omit_gain": 26.21369239217573,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 40.367089108531125,
+        "omit_gain": 26.21369239217573,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 8.646230629482327,
+        "omit_gain": -3.0411229090532288e-12,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 9.583989208401826,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 10.032998976752546,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "repeat": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 53.333333333333286,
+      "min_lead": 34.99999999999998,
+      "change": {
+        "valid": 4,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 4,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 4,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 4,
+        "flags": 2
+      },
+      "unaligned": {
+        "valid": 4,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 4,
+        "flags": 0
+      },
+      "command": {
+        "valid": 4,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 21.593376584733214,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 21.59337658473774,
+        "omit_gain": 1.8947806286936006e-13,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 25.50270770385012,
+        "omit_gain": 0.7333657051392208,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 25.20074131604325,
+        "omit_gain": -0.44399809466257995,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 72.80600826690994,
+        "omit_gain": 47.347567178272634,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 72.80600826690994,
+        "omit_gain": 47.347567178272634,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 21.59337658473774,
+        "omit_gain": 1.8947806286936006e-13,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 24.703615188295593,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 24.97609193242708,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "stable": {
+      "n": 12,
+      "usable": 12,
+      "inactive": 0,
+      "median_lead": 67.5,
+      "min_lead": 29.99999999999997,
+      "change": {
+        "valid": 12,
+        "flags": 1
+      },
+      "frozen": {
+        "valid": 12,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 12,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 12,
+        "flags": 5
+      },
+      "unaligned": {
+        "valid": 12,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 12,
+        "flags": 0
+      },
+      "command": {
+        "valid": 12,
+        "flags": 1
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 17.43320800129552,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 17.174134041012746,
+        "omit_gain": -0.34543194704586555,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 20.85344121321526,
+        "omit_gain": 2.258058188951597,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 18.638844019236675,
+        "omit_gain": -1.024061718270578,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 53.75060962666495,
+        "omit_gain": 31.311002437640234,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 53.88384920051879,
+        "omit_gain": 31.48865520277869,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 18.229933536887525,
+        "omit_gain": -0.33019985869595164,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 18.5057534243053,
+        "omit_gain": -0.3454319470470277,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 19.00077999681169,
+        "omit_gain": -0.3454319470470277,
+        "detected": 0,
+        "false": 0
+      }
+    }
+  },
+  "same_speed_first": {
+    "first": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 76.66666666666666,
+      "min_lead": 53.333333333333286,
+      "change": {
+        "valid": 0,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 0,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 0,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 0,
+        "flags": 0
+      },
+      "unaligned": {
+        "valid": 0,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 0,
+        "flags": 0
+      },
+      "command": {
+        "valid": 0,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 48.87271088447968,
+        "omit_gain": -2.143825149165489,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 48.87271088447968,
+        "omit_gain": -2.143825149165489,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "later": {
+      "n": 20,
+      "usable": 19,
+      "inactive": 1,
+      "median_lead": 71.66666666666666,
+      "min_lead": 34.99999999999998,
+      "change": {
+        "valid": 19,
+        "flags": 2
+      },
+      "frozen": {
+        "valid": 19,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 19,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 19,
+        "flags": 9
+      },
+      "unaligned": {
+        "valid": 19,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 19,
+        "flags": 0
+      },
+      "command": {
+        "valid": 19,
+        "flags": 1
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 17.878772332671673,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 17.38173386303554,
+        "omit_gain": -0.6745522087902458,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 22.69425433861227,
+        "omit_gain": 3.145612640439668,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 16.25630481305134,
+        "omit_gain": -3.5267562557498655,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 48.155117880931954,
+        "omit_gain": 26.72059658314745,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 51.42536646078346,
+        "omit_gain": 30.86291145095936,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 22.52794768400551,
+        "omit_gain": 2.70914060176029,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 20.235157847187196,
+        "omit_gain": -0.6745522087892754,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 19.688587427131036,
+        "omit_gain": -0.6745522087892754,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "change": {
+      "n": 8,
+      "usable": 7,
+      "inactive": 1,
+      "median_lead": 71.66666666666666,
+      "min_lead": 58.33333333333335,
+      "change": {
+        "valid": 7,
+        "flags": 1
+      },
+      "frozen": {
+        "valid": 7,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 7,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 7,
+        "flags": 4
+      },
+      "unaligned": {
+        "valid": 7,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 7,
+        "flags": 0
+      },
+      "command": {
+        "valid": 7,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 17.387859394109732,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 16.171584329802688,
+        "omit_gain": -1.7027850900297437,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 25.47189926707458,
+        "omit_gain": 6.581139816272275,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 14.09718406397777,
+        "omit_gain": -5.25150339086058,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 36.11177267573753,
+        "omit_gain": 13.633414915069716,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 42.86433718707672,
+        "omit_gain": 21.49873704508884,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 24.70859389327646,
+        "omit_gain": -1.688249540165998e-12,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 19.590568011094216,
+        "omit_gain": -1.7027850900280384,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 18.985720602263054,
+        "omit_gain": -1.7027850900280384,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "replacement": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 71.66666666666666,
+      "min_lead": 58.33333333333335,
+      "change": {
+        "valid": 4,
+        "flags": 1
+      },
+      "frozen": {
+        "valid": 4,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 4,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 4,
+        "flags": 2
+      },
+      "unaligned": {
+        "valid": 4,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 4,
+        "flags": 0
+      },
+      "command": {
+        "valid": 4,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 21.891112095217437,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 19.762630732683917,
+        "omit_gain": -2.837975150048493,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 26.996199546655397,
+        "omit_gain": 3.4802702913054304,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 19.830978915932654,
+        "omit_gain": -5.253678374059253,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 31.791527239328268,
+        "omit_gain": 8.416876243410286,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 43.60851513417186,
+        "omit_gain": 11.874823553881393,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 34.702397468763024,
+        "omit_gain": 2.946383877618549e-12,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 22.257515465641276,
+        "omit_gain": -2.8379751500467307,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 22.257515465641276,
+        "omit_gain": -2.8379751500467307,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "restore": {
+      "n": 4,
+      "usable": 3,
+      "inactive": 1,
+      "median_lead": 71.66666666666666,
+      "min_lead": 61.66666666666665,
+      "change": {
+        "valid": 3,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 3,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 3,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 3,
+        "flags": 2
+      },
+      "unaligned": {
+        "valid": 3,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 3,
+        "flags": 0
+      },
+      "command": {
+        "valid": 3,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 11.383522459299456,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 11.383522459294378,
+        "omit_gain": -8.640199666842818e-12,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 23.439498894300158,
+        "omit_gain": 8.856791033537391,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 6.4521242613712575,
+        "omit_gain": -8.87343245845625,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 41.87209992428321,
+        "omit_gain": 21.45822292255886,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 41.87209992428321,
+        "omit_gain": 21.45822292255886,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 11.383522459294378,
+        "omit_gain": -8.640199666842818e-12,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 16.03463807169814,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 14.62332745109209,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "repeat": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 49.166666666666664,
+      "min_lead": 34.99999999999998,
+      "change": {
+        "valid": 4,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 4,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 4,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 4,
+        "flags": 2
+      },
+      "unaligned": {
+        "valid": 4,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 4,
+        "flags": 0
+      },
+      "command": {
+        "valid": 4,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 18.30148113998135,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 18.3014811399804,
+        "omit_gain": -2.8421709430404007e-12,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 21.36250672774256,
+        "omit_gain": -2.387336723273345,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 22.61057294995783,
+        "omit_gain": -0.35600212464965847,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 70.97696873739281,
+        "omit_gain": 50.03685553473968,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 70.97696873739281,
+        "omit_gain": 50.03685553473968,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 18.3014811399804,
+        "omit_gain": -2.8421709430404007e-12,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 23.15300927019757,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 21.64943270777164,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "stable": {
+      "n": 12,
+      "usable": 12,
+      "inactive": 0,
+      "median_lead": 70.16666666666669,
+      "min_lead": 34.99999999999998,
+      "change": {
+        "valid": 12,
+        "flags": 1
+      },
+      "frozen": {
+        "valid": 12,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 12,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 12,
+        "flags": 5
+      },
+      "unaligned": {
+        "valid": 12,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 12,
+        "flags": 0
+      },
+      "command": {
+        "valid": 12,
+        "flags": 1
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 18.16513821349947,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 18.08765442408804,
+        "omit_gain": -0.10331171921545963,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 21.073961463675925,
+        "omit_gain": 1.1816756814378095,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 17.51579191667759,
+        "omit_gain": -2.5685634029105793,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 55.18040258396203,
+        "omit_gain": 30.748916953506622,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 56.419300203779045,
+        "omit_gain": 32.40078044659598,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 21.25590406193079,
+        "omit_gain": -0.09319758261079238,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 20.6111685849081,
+        "omit_gain": -0.10331171921218482,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 20.098593074970694,
+        "omit_gain": -0.10331171921218482,
+        "detected": 0,
+        "false": 0
+      }
+    }
+  },
+  "swap_constant": {
+    "first": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 75.00000000000001,
+      "min_lead": 49.999999999999986,
+      "change": {
+        "valid": 0,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 0,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 0,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 0,
+        "flags": 0
+      },
+      "unaligned": {
+        "valid": 0,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 0,
+        "flags": 0
+      },
+      "command": {
+        "valid": 0,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 57.15786253300738,
+        "omit_gain": -1.9133732871854316,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 57.15786253300738,
+        "omit_gain": -1.9133732871854316,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "later": {
+      "n": 20,
+      "usable": 19,
+      "inactive": 1,
+      "median_lead": 68.33333333333336,
+      "min_lead": 29.99999999999997,
+      "change": {
+        "valid": 19,
+        "flags": 7
+      },
+      "frozen": {
+        "valid": 19,
+        "flags": 5
+      },
+      "mean": {
+        "valid": 19,
+        "flags": 4
+      },
+      "unit": {
+        "valid": 19,
+        "flags": 10
+      },
+      "unaligned": {
+        "valid": 19,
+        "flags": 1
+      },
+      "encoder": {
+        "valid": 19,
+        "flags": 0
+      },
+      "command": {
+        "valid": 19,
+        "flags": 4
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 28.995206722230275,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 39.484770147211016,
+        "omit_gain": 3.9246332015177035,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 41.92865087243113,
+        "omit_gain": 7.7814428146672165,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 35.42284227398611,
+        "omit_gain": 1.808407576470402,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 58.674923128853436,
+        "omit_gain": 18.392746960703075,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 46.47043346323189,
+        "omit_gain": 14.567483404112892,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 35.946016808551406,
+        "omit_gain": 3.353250375129858,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 42.377644074854324,
+        "omit_gain": 7.588940176532012,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 38.04628830060254,
+        "omit_gain": 3.7773465182860435,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "change": {
+      "n": 8,
+      "usable": 7,
+      "inactive": 1,
+      "median_lead": 73.3333333333333,
+      "min_lead": 56.66666666666664,
+      "change": {
+        "valid": 7,
+        "flags": 5
+      },
+      "frozen": {
+        "valid": 7,
+        "flags": 4
+      },
+      "mean": {
+        "valid": 7,
+        "flags": 4
+      },
+      "unit": {
+        "valid": 7,
+        "flags": 5
+      },
+      "unaligned": {
+        "valid": 7,
+        "flags": 1
+      },
+      "encoder": {
+        "valid": 7,
+        "flags": 0
+      },
+      "command": {
+        "valid": 7,
+        "flags": 3
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 44.26719617946328,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 55.50997332381915,
+        "omit_gain": 5.607369569678627,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 69.5907326692047,
+        "omit_gain": 22.488115794196368,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 49.53054271430558,
+        "omit_gain": -2.676383082187107,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 59.56124657512269,
+        "omit_gain": 9.646911054957297,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 55.36809914157984,
+        "omit_gain": 9.764942782250092,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 47.520825127149216,
+        "omit_gain": -1.2212408379527915,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 63.58183994938825,
+        "omit_gain": 16.687711073505273,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 57.27932982002,
+        "omit_gain": 8.084468664359894,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "replacement": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 73.33333333333337,
+      "min_lead": 56.66666666666664,
+      "change": {
+        "valid": 4,
+        "flags": 4
+      },
+      "frozen": {
+        "valid": 4,
+        "flags": 4
+      },
+      "mean": {
+        "valid": 4,
+        "flags": 4
+      },
+      "unit": {
+        "valid": 4,
+        "flags": 3
+      },
+      "unaligned": {
+        "valid": 4,
+        "flags": 1
+      },
+      "encoder": {
+        "valid": 4,
+        "flags": 0
+      },
+      "command": {
+        "valid": 4,
+        "flags": 1
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 66.6406050807322,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 88.55096335940515,
+        "omit_gain": 10.29087892094491,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 96.65894184981096,
+        "omit_gain": 17.600443923499466,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 78.20642550556107,
+        "omit_gain": -0.7915816841584254,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 88.5509633594064,
+        "omit_gain": 10.290878920946483,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 66.6406050807322,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 66.6406050807322,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 89.94669142999992,
+        "omit_gain": 12.151849681737852,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 89.94669142999992,
+        "omit_gain": 12.151849681737852,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "restore": {
+      "n": 4,
+      "usable": 3,
+      "inactive": 1,
+      "median_lead": 73.3333333333333,
+      "min_lead": 60.0,
+      "change": {
+        "valid": 3,
+        "flags": 1
+      },
+      "frozen": {
+        "valid": 3,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 3,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 3,
+        "flags": 2
+      },
+      "unaligned": {
+        "valid": 3,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 3,
+        "flags": 0
+      },
+      "command": {
+        "valid": 3,
+        "flags": 2
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 14.435984311104713,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 11.455319943037827,
+        "omit_gain": -4.470996552097887,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 33.499787095063034,
+        "omit_gain": 2.571242189360632,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 11.296032325964953,
+        "omit_gain": -5.503585179230129,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 20.908290862744384,
+        "omit_gain": -0.8315279030917537,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 40.338091222710034,
+        "omit_gain": 24.412356955625228,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 22.027785189038564,
+        "omit_gain": -3.0531020948819787,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 28.428704641906034,
+        "omit_gain": -4.470996552097844,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 13.72284767338013,
+        "omit_gain": -5.82378203358833,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "repeat": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 51.66666666666664,
+      "min_lead": 29.99999999999997,
+      "change": {
+        "valid": 4,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 4,
+        "flags": 1
+      },
+      "mean": {
+        "valid": 4,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 4,
+        "flags": 2
+      },
+      "unaligned": {
+        "valid": 4,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 4,
+        "flags": 0
+      },
+      "command": {
+        "valid": 4,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 13.26016064845119,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 37.5955751135622,
+        "omit_gain": 6.609123015178729,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 8.862569711562152,
+        "omit_gain": -7.608729675952598,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 50.715803867101066,
+        "omit_gain": 18.41797378340462,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 63.5299329100087,
+        "omit_gain": 31.93404490481983,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 34.97590358280409,
+        "omit_gain": 10.366699521905767,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 37.5955751135622,
+        "omit_gain": 6.609123015178729,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 30.512568208583794,
+        "omit_gain": -2.834886191459001,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 25.541060819385642,
+        "omit_gain": -1.0896110980251212,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "stable": {
+      "n": 12,
+      "usable": 12,
+      "inactive": 0,
+      "median_lead": 67.5,
+      "min_lead": 29.99999999999997,
+      "change": {
+        "valid": 12,
+        "flags": 2
+      },
+      "frozen": {
+        "valid": 12,
+        "flags": 1
+      },
+      "mean": {
+        "valid": 12,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 12,
+        "flags": 5
+      },
+      "unaligned": {
+        "valid": 12,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 12,
+        "flags": 0
+      },
+      "command": {
+        "valid": 12,
+        "flags": 1
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 20.086546205511016,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 30.13673496085627,
+        "omit_gain": 1.6940331067458834,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 25.792436490979867,
+        "omit_gain": -2.8552992180062864,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 27.19335035046643,
+        "omit_gain": 2.07323891467537,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 58.15790111852971,
+        "omit_gain": 22.656565732152618,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 41.280128484195586,
+        "omit_gain": 15.645103369653047,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 29.194045289369342,
+        "omit_gain": 3.058150332571813,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 30.00852981470953,
+        "omit_gain": 1.5230929118831713,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 26.82701408094235,
+        "omit_gain": 0.07238913764852366,
+        "detected": 0,
+        "false": 0
+      }
+    }
+  },
+  "swap_speed": {
+    "first": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 76.66666666666666,
+      "min_lead": 53.333333333333286,
+      "change": {
+        "valid": 0,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 0,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 0,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 0,
+        "flags": 0
+      },
+      "unaligned": {
+        "valid": 0,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 0,
+        "flags": 0
+      },
+      "command": {
+        "valid": 0,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 48.87271088447968,
+        "omit_gain": -2.143825149165489,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 48.87271088447968,
+        "omit_gain": -2.143825149165489,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "later": {
+      "n": 20,
+      "usable": 19,
+      "inactive": 1,
+      "median_lead": 71.66666666666666,
+      "min_lead": 29.99999999999997,
+      "change": {
+        "valid": 19,
+        "flags": 7
+      },
+      "frozen": {
+        "valid": 19,
+        "flags": 5
+      },
+      "mean": {
+        "valid": 19,
+        "flags": 4
+      },
+      "unit": {
+        "valid": 19,
+        "flags": 10
+      },
+      "unaligned": {
+        "valid": 19,
+        "flags": 1
+      },
+      "encoder": {
+        "valid": 19,
+        "flags": 0
+      },
+      "command": {
+        "valid": 19,
+        "flags": 4
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 28.378998638157338,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 41.13054839192151,
+        "omit_gain": 4.992723267181619,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 47.67430440860086,
+        "omit_gain": 13.347809593362173,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 36.818911184292695,
+        "omit_gain": 2.2654724571107105,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 62.49992592968923,
+        "omit_gain": 20.445122788294285,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 48.38399229394387,
+        "omit_gain": 16.306102084102886,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 37.35294970100347,
+        "omit_gain": 4.584972197560768,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 43.51342020241224,
+        "omit_gain": 8.011027560469973,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 40.09651953573164,
+        "omit_gain": 4.758545422714703,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "change": {
+      "n": 8,
+      "usable": 7,
+      "inactive": 1,
+      "median_lead": 71.66666666666666,
+      "min_lead": 53.333333333333286,
+      "change": {
+        "valid": 7,
+        "flags": 5
+      },
+      "frozen": {
+        "valid": 7,
+        "flags": 4
+      },
+      "mean": {
+        "valid": 7,
+        "flags": 4
+      },
+      "unit": {
+        "valid": 7,
+        "flags": 5
+      },
+      "unaligned": {
+        "valid": 7,
+        "flags": 1
+      },
+      "encoder": {
+        "valid": 7,
+        "flags": 0
+      },
+      "command": {
+        "valid": 7,
+        "flags": 3
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 42.195364935072746,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 59.25265914536895,
+        "omit_gain": 7.790659099453313,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 75.69195227113823,
+        "omit_gain": 23.182998760381903,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 53.40317828230658,
+        "omit_gain": 2.7396467313982216,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 67.35328674382023,
+        "omit_gain": 12.88115271063533,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 54.58795590248842,
+        "omit_gain": 10.109567070946849,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 46.85441287201421,
+        "omit_gain": 1.672632206161336,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 65.61788657751762,
+        "omit_gain": 16.70197750446092,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 60.56570308992879,
+        "omit_gain": 9.628920621836546,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "replacement": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 78.33333333333334,
+      "min_lead": 53.333333333333286,
+      "change": {
+        "valid": 4,
+        "flags": 4
+      },
+      "frozen": {
+        "valid": 4,
+        "flags": 4
+      },
+      "mean": {
+        "valid": 4,
+        "flags": 4
+      },
+      "unit": {
+        "valid": 4,
+        "flags": 3
+      },
+      "unaligned": {
+        "valid": 4,
+        "flags": 1
+      },
+      "encoder": {
+        "valid": 4,
+        "flags": 0
+      },
+      "command": {
+        "valid": 4,
+        "flags": 1
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 64.12484788614233,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 92.43909575208728,
+        "omit_gain": 13.724129506594522,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 97.88010773914083,
+        "omit_gain": 18.14792424699907,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 88.61646879800807,
+        "omit_gain": 10.1167544703542,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 92.43909575209199,
+        "omit_gain": 13.724129506600216,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 64.12484788614233,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 64.12484788614233,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 93.51666598482845,
+        "omit_gain": 15.1608898169155,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 93.51666598482845,
+        "omit_gain": 15.1608898169155,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "restore": {
+      "n": 4,
+      "usable": 3,
+      "inactive": 1,
+      "median_lead": 71.66666666666666,
+      "min_lead": 61.66666666666665,
+      "change": {
+        "valid": 3,
+        "flags": 1
+      },
+      "frozen": {
+        "valid": 3,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 3,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 3,
+        "flags": 2
+      },
+      "unaligned": {
+        "valid": 3,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 3,
+        "flags": 0
+      },
+      "command": {
+        "valid": 3,
+        "flags": 2
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 12.956054333646629,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 15.004077003077839,
+        "omit_gain": -1.1095465112585003,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 46.107744980468134,
+        "omit_gain": 23.194808305673632,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 6.4521242613712575,
+        "omit_gain": -11.079357931254805,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 33.90554139945791,
+        "omit_gain": 11.616687516688003,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 41.87209992428321,
+        "omit_gain": 25.273917677367123,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 23.827166186510055,
+        "omit_gain": 4.18158051540334,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 28.41951403443656,
+        "omit_gain": 3.0720340041542613,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 16.631085896729264,
+        "omit_gain": 1.330966829218113,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "repeat": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 55.833333333333314,
+      "min_lead": 29.99999999999997,
+      "change": {
+        "valid": 4,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 4,
+        "flags": 1
+      },
+      "mean": {
+        "valid": 4,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 4,
+        "flags": 2
+      },
+      "unaligned": {
+        "valid": 4,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 4,
+        "flags": 0
+      },
+      "command": {
+        "valid": 4,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 10.576001184173712,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 34.03202512310924,
+        "omit_gain": 3.159737922313828,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 14.324305413665329,
+        "omit_gain": -5.606170073839839,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 51.30315643578218,
+        "omit_gain": 15.306593318616251,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 58.52161921311197,
+        "omit_gain": 25.355555067756182,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 35.929096745469,
+        "omit_gain": 14.115451855386548,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 34.03202512310924,
+        "omit_gain": 3.159737922313828,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 27.57076584861433,
+        "omit_gain": -5.455274443678538,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 24.68768893939032,
+        "omit_gain": -3.921416789109742,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "stable": {
+      "n": 12,
+      "usable": 12,
+      "inactive": 0,
+      "median_lead": 70.16666666666669,
+      "min_lead": 29.99999999999997,
+      "change": {
+        "valid": 12,
+        "flags": 2
+      },
+      "frozen": {
+        "valid": 12,
+        "flags": 1
+      },
+      "mean": {
+        "valid": 12,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 12,
+        "flags": 5
+      },
+      "unaligned": {
+        "valid": 12,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 12,
+        "flags": 0
+      },
+      "command": {
+        "valid": 12,
+        "flags": 1
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 20.31945163162334,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 30.559317119077164,
+        "omit_gain": 0.17948145126709708,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 31.330676488787386,
+        "omit_gain": 1.2674431430036053,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 27.14475537711793,
+        "omit_gain": 0.7736070797597121,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 59.6687987881128,
+        "omit_gain": 19.63299252099313,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 44.76501352229287,
+        "omit_gain": 17.538154943292614,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 31.81042951791387,
+        "omit_gain": 4.017916378313471,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 30.61914815026743,
+        "omit_gain": 0.25925615952129355,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 28.15616246244997,
+        "omit_gain": -1.2320713575017237,
+        "detected": 0,
+        "false": 0
+      }
+    }
+  },
+  "swap_constant_first": {
+    "first": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 75.00000000000001,
+      "min_lead": 49.999999999999986,
+      "change": {
+        "valid": 0,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 0,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 0,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 0,
+        "flags": 0
+      },
+      "unaligned": {
+        "valid": 0,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 0,
+        "flags": 0
+      },
+      "command": {
+        "valid": 0,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 57.15786253300738,
+        "omit_gain": -1.9133732871854316,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 57.15786253300738,
+        "omit_gain": -1.9133732871854316,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 50.46462954583392,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "later": {
+      "n": 20,
+      "usable": 19,
+      "inactive": 1,
+      "median_lead": 68.33333333333336,
+      "min_lead": 29.99999999999997,
+      "change": {
+        "valid": 19,
+        "flags": 7
+      },
+      "frozen": {
+        "valid": 19,
+        "flags": 5
+      },
+      "mean": {
+        "valid": 19,
+        "flags": 4
+      },
+      "unit": {
+        "valid": 19,
+        "flags": 10
+      },
+      "unaligned": {
+        "valid": 19,
+        "flags": 1
+      },
+      "encoder": {
+        "valid": 19,
+        "flags": 0
+      },
+      "command": {
+        "valid": 19,
+        "flags": 4
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 28.762162142501158,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 41.03841655831909,
+        "omit_gain": 5.876680554908038,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 46.658518662347106,
+        "omit_gain": 12.998230789957796,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 36.23414893328555,
+        "omit_gain": 2.9085859422419826,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 60.84976191518474,
+        "omit_gain": 20.25776053940967,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 46.14639733806669,
+        "omit_gain": 14.57450869577195,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 35.46572609859079,
+        "omit_gain": 3.743477822530046,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 43.21196847232454,
+        "omit_gain": 8.629846312648096,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 39.20729122026794,
+        "omit_gain": 5.314945163897283,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "change": {
+      "n": 8,
+      "usable": 7,
+      "inactive": 1,
+      "median_lead": 73.3333333333333,
+      "min_lead": 53.333333333333286,
+      "change": {
+        "valid": 7,
+        "flags": 5
+      },
+      "frozen": {
+        "valid": 7,
+        "flags": 4
+      },
+      "mean": {
+        "valid": 7,
+        "flags": 4
+      },
+      "unit": {
+        "valid": 7,
+        "flags": 5
+      },
+      "unaligned": {
+        "valid": 7,
+        "flags": 1
+      },
+      "encoder": {
+        "valid": 7,
+        "flags": 0
+      },
+      "command": {
+        "valid": 7,
+        "flags": 3
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 41.58283506988871,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 59.38740042339554,
+        "omit_gain": 7.647402234220948,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 77.32845421877245,
+        "omit_gain": 24.757469669439637,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 53.179853223150964,
+        "omit_gain": -0.7688355282849898,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 66.98761244115458,
+        "omit_gain": 11.382846533275819,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 53.9429512671661,
+        "omit_gain": 9.512821514894165,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 47.074390868030605,
+        "omit_gain": 1.9118567526855543,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 65.3309586512688,
+        "omit_gain": 15.968383753243193,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 60.16065208231813,
+        "omit_gain": 8.729954556712267,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "replacement": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 78.33333333333334,
+      "min_lead": 53.333333333333286,
+      "change": {
+        "valid": 4,
+        "flags": 4
+      },
+      "frozen": {
+        "valid": 4,
+        "flags": 4
+      },
+      "mean": {
+        "valid": 4,
+        "flags": 4
+      },
+      "unit": {
+        "valid": 4,
+        "flags": 3
+      },
+      "unaligned": {
+        "valid": 4,
+        "flags": 1
+      },
+      "encoder": {
+        "valid": 4,
+        "flags": 0
+      },
+      "command": {
+        "valid": 4,
+        "flags": 1
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 64.12484788614233,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 93.57954478841222,
+        "omit_gain": 13.66104168969172,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 100.49622545744889,
+        "omit_gain": 20.494576455110092,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 84.61452956689337,
+        "omit_gain": 3.244901256035803,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 93.5795447884131,
+        "omit_gain": 13.66104168969259,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 64.12484788614233,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 64.12484788614233,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 93.72264999146897,
+        "omit_gain": 13.851848627100404,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 93.72264999146897,
+        "omit_gain": 13.851848627100404,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "restore": {
+      "n": 4,
+      "usable": 3,
+      "inactive": 1,
+      "median_lead": 73.3333333333333,
+      "min_lead": 60.0,
+      "change": {
+        "valid": 3,
+        "flags": 1
+      },
+      "frozen": {
+        "valid": 3,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 3,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 3,
+        "flags": 2
+      },
+      "unaligned": {
+        "valid": 3,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 3,
+        "flags": 0
+      },
+      "command": {
+        "valid": 3,
+        "flags": 2
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 11.52681798155055,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 13.797874603373307,
+        "omit_gain": -1.3730569489852087,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 46.438092567203874,
+        "omit_gain": 25.63053899474569,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 11.26695143149441,
+        "omit_gain": -6.789440704766179,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 31.531702644809883,
+        "omit_gain": 7.96555379865066,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 40.367089108531125,
+        "omit_gain": 23.782053787235412,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 24.340448177214977,
+        "omit_gain": 4.779641881713886,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 27.47537019766857,
+        "omit_gain": 3.406584932740273,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 15.411321536783694,
+        "omit_gain": 1.047113451130059,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "repeat": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 55.833333333333314,
+      "min_lead": 29.99999999999997,
+      "change": {
+        "valid": 4,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 4,
+        "flags": 1
+      },
+      "mean": {
+        "valid": 4,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 4,
+        "flags": 2
+      },
+      "unaligned": {
+        "valid": 4,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 4,
+        "flags": 0
+      },
+      "command": {
+        "valid": 4,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 9.950357004514537,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 31.59549836936346,
+        "omit_gain": 4.826664194796801,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 14.324305413665329,
+        "omit_gain": -5.626951393985782,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 48.18064945492663,
+        "omit_gain": 18.767367942865565,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 57.39987120989262,
+        "omit_gain": 27.561691065900664,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 35.929096745469,
+        "omit_gain": 14.949644094932117,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 31.59549836936346,
+        "omit_gain": 4.826664194796801,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 25.066792168491574,
+        "omit_gain": -3.8782774063661996,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 19.596503359722135,
+        "omit_gain": -2.3835456321210606,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "stable": {
+      "n": 12,
+      "usable": 12,
+      "inactive": 0,
+      "median_lead": 67.5,
+      "min_lead": 29.99999999999997,
+      "change": {
+        "valid": 12,
+        "flags": 2
+      },
+      "frozen": {
+        "valid": 12,
+        "flags": 1
+      },
+      "mean": {
+        "valid": 12,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 12,
+        "flags": 5
+      },
+      "unaligned": {
+        "valid": 12,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 12,
+        "flags": 0
+      },
+      "command": {
+        "valid": 12,
+        "flags": 1
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 21.28343626819174,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 30.334842637024497,
+        "omit_gain": 0.6465963821202744,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 28.767722921098994,
+        "omit_gain": -1.4522900993039325,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 26.349154764197408,
+        "omit_gain": -0.3052133064984509,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 57.26934910836902,
+        "omit_gain": 18.703787009144126,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 41.59840754609204,
+        "omit_gain": 14.677424117293059,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 28.694004983084227,
+        "omit_gain": 1.9679196389952678,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 30.30922420127372,
+        "omit_gain": 0.6124384677860001,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 26.98449738407199,
+        "omit_gain": -0.8910472265037299,
+        "detected": 0,
+        "false": 0
+      }
+    }
+  },
+  "swap_speed_first": {
+    "first": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 76.66666666666666,
+      "min_lead": 53.333333333333286,
+      "change": {
+        "valid": 0,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 0,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 0,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 0,
+        "flags": 0
+      },
+      "unaligned": {
+        "valid": 0,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 0,
+        "flags": 0
+      },
+      "command": {
+        "valid": 0,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 48.87271088447968,
+        "omit_gain": -2.143825149165489,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 48.87271088447968,
+        "omit_gain": -2.143825149165489,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 42.49682994256961,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "later": {
+      "n": 20,
+      "usable": 19,
+      "inactive": 1,
+      "median_lead": 71.66666666666666,
+      "min_lead": 29.99999999999997,
+      "change": {
+        "valid": 19,
+        "flags": 7
+      },
+      "frozen": {
+        "valid": 19,
+        "flags": 5
+      },
+      "mean": {
+        "valid": 19,
+        "flags": 4
+      },
+      "unit": {
+        "valid": 19,
+        "flags": 10
+      },
+      "unaligned": {
+        "valid": 19,
+        "flags": 1
+      },
+      "encoder": {
+        "valid": 19,
+        "flags": 0
+      },
+      "command": {
+        "valid": 19,
+        "flags": 4
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 27.762630091104484,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 38.958363078844656,
+        "omit_gain": 3.764170896229024,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 42.52893946283874,
+        "omit_gain": 9.100398257880071,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 35.90000012833422,
+        "omit_gain": 2.0891897347832886,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 59.91742475025689,
+        "omit_gain": 19.58633291178195,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 48.705153141945424,
+        "omit_gain": 17.331167510090452,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 37.59687038343407,
+        "omit_gain": 4.96935303200431,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 42.247931081907005,
+        "omit_gain": 7.930957033440989,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 38.428118743853815,
+        "omit_gain": 3.9564950568829675,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "change": {
+      "n": 8,
+      "usable": 7,
+      "inactive": 1,
+      "median_lead": 71.66666666666666,
+      "min_lead": 56.66666666666664,
+      "change": {
+        "valid": 7,
+        "flags": 5
+      },
+      "frozen": {
+        "valid": 7,
+        "flags": 4
+      },
+      "mean": {
+        "valid": 7,
+        "flags": 4
+      },
+      "unit": {
+        "valid": 7,
+        "flags": 5
+      },
+      "unaligned": {
+        "valid": 7,
+        "flags": 1
+      },
+      "encoder": {
+        "valid": 7,
+        "flags": 0
+      },
+      "command": {
+        "valid": 7,
+        "flags": 3
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 42.7955054884889,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 53.65442342695313,
+        "omit_gain": 5.506517842666693,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 67.7282798998506,
+        "omit_gain": 20.54968294758017,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 49.60409856990435,
+        "omit_gain": 0.5340496036697004,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 59.71449941398418,
+        "omit_gain": 10.924709129403885,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 56.00951224965318,
+        "omit_gain": 10.637315364874866,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 45.91130704412136,
+        "omit_gain": -0.4879127276712666,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 62.29397379018826,
+        "omit_gain": 16.477067117581583,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 55.89974092823636,
+        "omit_gain": 8.649962344463097,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "replacement": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 73.33333333333337,
+      "min_lead": 56.66666666666664,
+      "change": {
+        "valid": 4,
+        "flags": 4
+      },
+      "frozen": {
+        "valid": 4,
+        "flags": 4
+      },
+      "mean": {
+        "valid": 4,
+        "flags": 4
+      },
+      "unit": {
+        "valid": 4,
+        "flags": 3
+      },
+      "unaligned": {
+        "valid": 4,
+        "flags": 1
+      },
+      "encoder": {
+        "valid": 4,
+        "flags": 0
+      },
+      "command": {
+        "valid": 4,
+        "flags": 1
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 66.6406050807322,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 86.82993751925437,
+        "omit_gain": 9.945976586607486,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 93.62852727821871,
+        "omit_gain": 14.901062849991481,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 81.94010716246154,
+        "omit_gain": 5.5807181263424654,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 86.82993751925903,
+        "omit_gain": 9.945976586613162,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 66.6406050807322,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 66.6406050807322,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 89.13803275659419,
+        "omit_gain": 13.023436903060022,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 89.13803275659419,
+        "omit_gain": 13.023436903060022,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "restore": {
+      "n": 4,
+      "usable": 3,
+      "inactive": 1,
+      "median_lead": 71.66666666666666,
+      "min_lead": 61.66666666666665,
+      "change": {
+        "valid": 3,
+        "flags": 1
+      },
+      "frozen": {
+        "valid": 3,
+        "flags": 0
+      },
+      "mean": {
+        "valid": 3,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 3,
+        "flags": 2
+      },
+      "unaligned": {
+        "valid": 3,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 3,
+        "flags": 0
+      },
+      "command": {
+        "valid": 3,
+        "flags": 2
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 11.002039365497827,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 9.420404637218118,
+        "omit_gain": -2.3724520924164665,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 33.19461672869312,
+        "omit_gain": 7.7834346116234485,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 6.489420446494762,
+        "omit_gain": -8.092391201346345,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 23.56058194028436,
+        "omit_gain": 4.369612713884436,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 41.834721808214475,
+        "omit_gain": 26.593288412187164,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 18.272242995306915,
+        "omit_gain": -1.2197818191781664,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 26.501895168313677,
+        "omit_gain": -2.3724520924208434,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 11.582018490425915,
+        "omit_gain": -3.6433888438025406,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "repeat": {
+      "n": 4,
+      "usable": 4,
+      "inactive": 0,
+      "median_lead": 51.66666666666664,
+      "min_lead": 29.99999999999997,
+      "change": {
+        "valid": 4,
+        "flags": 0
+      },
+      "frozen": {
+        "valid": 4,
+        "flags": 1
+      },
+      "mean": {
+        "valid": 4,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 4,
+        "flags": 2
+      },
+      "unaligned": {
+        "valid": 4,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 4,
+        "flags": 0
+      },
+      "command": {
+        "valid": 4,
+        "flags": 0
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 12.914200696445356,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 39.725994802649055,
+        "omit_gain": 6.020914072009712,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 8.862569711562152,
+        "omit_gain": -7.100847231715136,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 53.59647957901818,
+        "omit_gain": 15.868451864541848,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 64.6675009152394,
+        "omit_gain": 30.95671869766876,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 34.97590358280409,
+        "omit_gain": 10.827979457913548,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 39.725994802649055,
+        "omit_gain": 6.020914072009712,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 32.84412362879461,
+        "omit_gain": -3.154914159796988,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 30.87825187403765,
+        "omit_gain": -1.4562415745927904,
+        "detected": 0,
+        "false": 0
+      }
+    },
+    "stable": {
+      "n": 12,
+      "usable": 12,
+      "inactive": 0,
+      "median_lead": 70.16666666666669,
+      "min_lead": 29.99999999999997,
+      "change": {
+        "valid": 12,
+        "flags": 2
+      },
+      "frozen": {
+        "valid": 12,
+        "flags": 1
+      },
+      "mean": {
+        "valid": 12,
+        "flags": 0
+      },
+      "unit": {
+        "valid": 12,
+        "flags": 5
+      },
+      "unaligned": {
+        "valid": 12,
+        "flags": 0
+      },
+      "encoder": {
+        "valid": 12,
+        "flags": 0
+      },
+      "command": {
+        "valid": 12,
+        "flags": 1
+      },
+      "low": 0,
+      "speed_recall": {
+        "mae": 18.993452775963583,
+        "omit_gain": 0.0,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_all": {
+        "mae": 30.385661209114716,
+        "omit_gain": 2.0085570311762933,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_latest": {
+        "mae": 27.82932420791516,
+        "omit_gain": -0.03266791085071771,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_frozen": {
+        "mae": 27.905942704084968,
+        "omit_gain": 3.1259498221923474,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_opposite": {
+        "mae": 60.03579786308262,
+        "omit_gain": 23.665434622740914,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_rigid": {
+        "mae": 44.444276995782566,
+        "omit_gain": 18.607718369245205,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_alarm": {
+        "mae": 32.74678233136649,
+        "omit_gain": 5.858853843404154,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_unaligned": {
+        "mae": 30.554406168742958,
+        "omit_gain": 2.2335503106805925,
+        "detected": 0,
+        "false": 0
+      },
+      "speed_command": {
+        "mae": 28.236339136297335,
+        "omit_gain": 0.5827392423798111,
+        "detected": 0,
+        "false": 0
+      }
+    }
+  },
+  "paired": [
+    {
+      "n": 8,
+      "wins": 8,
+      "losses": 0,
+      "mean": 0.13844164208230475,
+      "omit": [
+        0.1303628185306254,
+        0.13607464098456024,
+        0.15679492399096037,
+        0.13053418482307297
+      ]
+    },
+    {
+      "n": 6,
+      "wins": 6,
+      "losses": 0,
+      "mean": 0.07284167985166252,
+      "omit": [
+        0.08351898790771217,
+        0.07284167985166252,
+        0.07687335418032226,
+        0.058132697466953154
+      ]
+    }
+  ]
+}

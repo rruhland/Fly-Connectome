@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 27 · CL1924
+## Current checkpoint · December 27 · CL1929
+
+**Active on table-tennis.** [Short objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Extra research mode. 239 regression tests passed. No hardware, settings, launcher, safety, standard player, permissions or sealed changes. No verification of real bouncing, bounce acquisition from table play alone or retention across games. [CL1790](../../artifacts/cl1790_fresh_effort/README.md) median five remains the last fresh native panel. Table work is testing CL1920's practiced corrections in full games.
+
+**Fresh simulated blade setups.** [CL1925](../../artifacts/cl1925_switch_evidence/README.md) rechecked recognition on 24 offers under both laws with both movements. The new CL1924 movement alone gave 89 powers but 105 rapid measured turns vs rehearsal 70 and 16. Only four of its 13 triples survived all timing offsets. CL1923 optical recognition 79 steady and 77 switched. Even using the actual ball type got only 81. CL1913 earlier memory 85 both, with a better timing floor than the fixed movements. Three failed openings each, two on the same release that did not activate.
+
+**Body and load.** [CL1927](../../artifacts/cl1927_blade_warning/README.md) [chart](../../artifacts/cl1927_blade_warning/warning.png). Public joint and face motion flagged all eight initial simulated blade swaps 53–95 ms before impact under both balls, but missed four of six active restorations. [CL1928](../../artifacts/cl1928_split_load/README.md) body memory with independent loading estimates per joint improved simulated tracking under changed loads. First bounce request after table on the same arm 1.678 vs 2.407 counts error reset. Early prediction on real logs worse, more abrupt turns, no advantage from retaining bounce on immediate table revisit. Tracking only.
+
+**Initial play.** [CL1926](../../artifacts/cl1926_impact_coverage/README.md) learned an earlier preparation raising soft-ball openings from one to five in twelve CL1909 reissues, losing all 30 ordinary and CL1916 second lifts. [CL1929](../../artifacts/cl1929_early_recoil/README.md) first public optical revision recovered 19 CL1916 pairs but lost 14 of the original 27 and increased jerk. These are mechanical reissues, with prior practice. Check under responsive cameras and learn recovery starting from the stronger preparation. Focus on decisions that can still change subsequent lifts, matched action effects and real camera evidence.
+
+## Earlier checkpoint · December 27 · CL1924
 
 **Active on table-tennis in extra research mode.** [Short objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 210 regression tests passed. No hardware, settings, permissions, safety, standard player, live launcher or sealed changes. [CL1790](../../artifacts/cl1790_fresh_effort/README.md) median five remains the latest complete native table panel. Bounce development with prior practice. No evidence yet for zero-shot bounce acquisition or between-task retention.
 
