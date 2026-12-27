@@ -1,0 +1,3 @@
+# Finish the secondary series
+
+Additional CPU allowance after the primary run permits completion of the entire 24-game secondary arm already defined in CONTRAST.md. Keep the identical half tolerances for position, movement and optical error, ordinary CL1790 feedback, carried adaptation and chronological order. Reissue the saved secondary prefix before continuing. Reuse the primary or old physical trajectory only when the complete secondary command stream agrees. The 173 primary returns and 23-return longest game were known when extending the CPU budget. The secondary rule was declared before the first game on which its decisions could differ. Report both in full independent of their outcomes.

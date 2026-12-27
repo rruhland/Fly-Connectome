@@ -1,0 +1,48 @@
+{
+  "i": 13,
+  "returns": 43,
+  "proof": [
+    {
+      "steps": 4582,
+      "count": {
+        "opening": 0,
+        "peak": 43,
+        "closing": 43,
+        "next_opening": null,
+        "own_received_fault": true,
+        "legitimate_opponent_miss": false,
+        "no_delivery": false,
+        "unresolved": false,
+        "reason": "arm_fault"
+      },
+      "contacts": 88,
+      "events": "382d404188b258cf577185e09228b6e54c8490e0c56b7c43573c09189d6e7f96",
+      "placements": "845899bbdfc3f2731a87d09a82fa4a747a0a02b0dcb0792b20c49e657d7ba657"
+    }
+  ],
+  "descriptor": {
+    "key": "11851402c564da85ac0a54e6500260f578710dee14daf70eeef57921850f3bb9",
+    "transcript": "c44eed4ba871ed80040e4d4fb49f3d82c0d1263faed50e7fd5f5c4164863c85c",
+    "steps": 4582,
+    "points": 1
+  },
+  "pins": {
+    "scripts/continual/fresh_effort_witness.py": "46ce2d73f2b760f67c70344799e6ff0087ef0813d34900c6c911b9b4cedd2cee",
+    "scripts/continual/sequence_guard_witness.py": "7f89e8bdfe1a0589d2e3a0b86d71b91e4a85d907d210485d911eb7d5c0515372",
+    "artifacts/cl1790_fresh_effort/fixed-0.json.gz": "516c04524f41a302c252448aac2fee543fd6d8d7845a8d5fd28e12e8b54a8226",
+    "artifacts/cl1790_fresh_effort/witness/AMENDMENT.md": "844937e8f44aabcbeaabbec2aee856fc6083fafaf5670cc68412c3eee87be78f",
+    "artifacts/cl1790_fresh_effort/witness/PROTOCOL.md": "de5cd07eb94b292a20d4e530ee6e55f8d5355639796bce46eb168a23855d7c72",
+    "artifacts/cl1930_sequence_guard/conservative.json.gz": "a0d01a892d9ee519448228aac0bd572658bc623fe9de0bd9a360c01d948c227c",
+    "scripts/continual/grip_play_replay.py": "3dcce8a10ba01db0cbcd4368982929dd6e963bae6a1551a7a9612b9ee5c2855b",
+    "scripts/continual/intercept_games.py": "0b1e693238961a3fe78ec99d38f247c3ed4761fbf4867dca482ed072c1251eda",
+    "scripts/continual/live_stand.py": "7665c358d52e8ea7acd81cb6696add41768972a8a12febbdab54d29d5c994314",
+    "scripts/continual/opening.py": "f156e5eee01bf497abd7e289e9ea599a98c1d28d5489dbbd4406f2d8ae812517",
+    "scripts/continual/unassisted.py": "6b0a535b82db3e09082daacc0a623c5cfbaccf5507e21b029096eb0716efa2f4",
+    "scripts/experimental/tt1187_switch_games.py": "3d909ecc289045086d144a4202ebf2b3593b74dbce86a20bdaaaaa242d54882a",
+    "scripts/experimental/tt1188_switch_witness.py": "8917aeecadcaa9bbf57b2433c0669f5827025eaceb424e7bc0e0f0d1a78453cf",
+    "scripts/experimental/tt2260_low_after_high.py": "f1d5a565650ecf9ac4b7e3a222695c3f0c1275683fed4bd659d47b397762b9fd",
+    "scripts/experimental/tt462_streak_witness.py": "8c8d2aa46bc89eb8ef42d939f18092fee5d534c0efc5df6c6b65a6534af2bfeb",
+    "scripts/experimental/tt510_court_runtime.py": "1334b81f4d0d6594e51ee745cb61239e4012758af5bd1be6891ee13dd4204963"
+  },
+  "cpu": 71.72994504
+}
