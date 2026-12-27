@@ -1,0 +1,3 @@
+# Additional offline format check
+
+After the relative-only audit, add an offline inspector for ordered, saved non-demo Ready v3 files that include absolute camera centers. Apply the existing parser and held-anchor consistency test. Report evidence missing or available, anchored first ratio proxy, number of slower moving observations, running estimate and what gap-only estimates at several ages would imply. No movement recommendations. Validate on CL1916 simulated non-demo numeric exports, explicitly report omissions and compare these estimates to the originals. Current frame data and times may be truncated by the Ready v3 parser.
