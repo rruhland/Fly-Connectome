@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2053
+## Current checkpoint · December 31 · CL2061
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Checked 480 dependencies across eight studies. Offline, public evidence only. No hardware, launcher, protected starts, private data or standard-player changes.
+
+**Ready and later contacts.** [CL2054](../../artifacts/cl2054_first_drive/README.md) improved first separation by 4 mm but remained below passive in the Desk comparison. [CL2056](../../artifacts/cl2056_steer_flight/README.md) reduced lateral spread while losing lift. [CL2057](../../artifacts/cl2057_desk_authority/README.md) demonstrated mechanical potential, from six to 14 powered pairs and zero to ten triples common to three simulated motor responses. The privileged teacher knew the activation window. [CL2060](../../artifacts/cl2060_desk_lessons/README.md) learned direct rates and retested feedback on 144 fresh offers. Openings 63→66 but pairs 19→17, with 19 frozen. Reject that version.
+
+**Transfer.** [CL2058](../../artifacts/cl2058_desk_law/README.md) kept the first strike identical, yet changing only later speed dependence eliminated ten of 11 teacher triples. Changing the assumed flex modes eliminated all 11. [CL2061](../../artifacts/cl2061_flex_read/README.md) learned blade response from prior synthetic movements, reducing later lift error 27.6→13.6 mm/s. Small and fragile benefit at the second. The fourth impact came 48 ms earlier after a tool swap. Estimating the right speed at the wrong time still fails. Test direct control under shifted flight and responsive camera histories. No real-world benefit established.
+
+**Complete matches next.** [CL2055](../../artifacts/cl2055_rival_restore/README.md) rejected learned withdrawal but found a gentler fixed correction. [CL2059](../../artifacts/cl2059_rival_glide/README.md) replaced the CL2053 wide motor with a gradual revision. The selected simpler variant saved four of 124 local shots with no displaced nominal wins, positive sampled clearance and 1.5–4.1% higher jerk per speed. Weak evidence for carry. Try the combination with CL2028 opening against matched frozen and prior online policies on disjoint complete games.
+
+## Earlier checkpoint · December 31 · CL2053
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 31 tests and 369 dependencies checked. Offline experiments. No hardware, launcher, protected starts, private files or standard player changes.
 

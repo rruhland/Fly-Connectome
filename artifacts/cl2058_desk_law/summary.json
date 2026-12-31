@@ -1,0 +1,1280 @@
+{
+  "governed": 54,
+  "ids": [
+    2348,
+    2873,
+    2960,
+    3945,
+    2126,
+    553,
+    154,
+    2723
+  ],
+  "parts": {
+    "body": [
+      4
+    ],
+    "material": [
+      6,
+      7,
+      8
+    ],
+    "friction": [
+      5
+    ],
+    "spin": [
+      3
+    ],
+    "inclination": [
+      2
+    ]
+  },
+  "results": {
+    "prior": {
+      "constant": {
+        "fixed": {
+          "orig": {
+            "counts": [
+              [
+                10,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                25,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "median_next_delta": 0.0,
+            "next": 27,
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              0,
+              0,
+              0
+            ]
+          },
+          "no_speed": {
+            "counts": [
+              [
+                10,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                25,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "median_next_delta": 0.0,
+            "next": 27,
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              0,
+              0,
+              0
+            ]
+          },
+          "constant": {
+            "counts": [
+              [
+                10,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                25,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "median_next_delta": 0.0,
+            "next": 27,
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "exchange": {
+          "original": [
+            [
+              10,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              25,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "parts": {
+            "body": {
+              "only": [
+                [
+                  16,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  12,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  26,
+                  1,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "marginal": [
+                2.875,
+                3.375,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "material": {
+              "only": [
+                [
+                  23,
+                  2,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  22,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  24,
+                  13,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "marginal": [
+                12.375,
+                4.625,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "friction": {
+              "only": [
+                [
+                  10,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  8,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  25,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "marginal": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "spin": {
+              "only": [
+                [
+                  10,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  7,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  25,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "marginal": [
+                0.875,
+                0.625,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "inclination": {
+              "only": [
+                [
+                  8,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  5,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  21,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "marginal": [
+                -2.125,
+                -0.375,
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "speed": {
+        "fixed": {
+          "orig": {
+            "counts": [
+              [
+                25,
+                8,
+                0,
+                0,
+                0
+              ],
+              [
+                23,
+                5,
+                0,
+                0,
+                0
+              ],
+              [
+                25,
+                16,
+                2,
+                0,
+                0
+              ]
+            ],
+            "median_next_delta": 0.0,
+            "next": 25,
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              0,
+              0,
+              0
+            ]
+          },
+          "no_speed": {
+            "counts": [
+              [
+                21,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                18,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                25,
+                9,
+                0,
+                0,
+                0
+              ]
+            ],
+            "median_next_delta": -0.06094682745240221,
+            "next": 25,
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              4,
+              6,
+              0
+            ]
+          },
+          "constant": {
+            "counts": [
+              [
+                20,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                19,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                25,
+                10,
+                0,
+                0,
+                0
+              ]
+            ],
+            "median_next_delta": -0.04655713478364476,
+            "next": 25,
+            "gained": [
+              0,
+              1,
+              0
+            ],
+            "lost": [
+              5,
+              5,
+              0
+            ]
+          }
+        },
+        "exchange": {
+          "original": [
+            [
+              25,
+              8,
+              0,
+              0,
+              0
+            ],
+            [
+              23,
+              5,
+              0,
+              0,
+              0
+            ],
+            [
+              25,
+              16,
+              2,
+              0,
+              0
+            ]
+          ],
+          "parts": {
+            "body": {
+              "only": [
+                [
+                  21,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  20,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  23,
+                  13,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "marginal": [
+                -3.625,
+                -3.5,
+                -0.25,
+                0.0,
+                0.0
+              ]
+            },
+            "material": {
+              "only": [
+                [
+                  16,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  13,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  26,
+                  4,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "marginal": [
+                -10.625,
+                -5.25,
+                -0.25,
+                0.0,
+                0.0
+              ]
+            },
+            "friction": {
+              "only": [
+                [
+                  25,
+                  8,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  23,
+                  5,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  25,
+                  16,
+                  2,
+                  0,
+                  0
+                ]
+              ],
+              "marginal": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "spin": {
+              "only": [
+                [
+                  21,
+                  6,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  20,
+                  4,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  21,
+                  12,
+                  2,
+                  0,
+                  0
+                ]
+              ],
+              "marginal": [
+                -1.875,
+                -0.5,
+                -0.25,
+                0.0,
+                0.0
+              ]
+            },
+            "inclination": {
+              "only": [
+                [
+                  26,
+                  11,
+                  2,
+                  0,
+                  0
+                ],
+                [
+                  25,
+                  8,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  27,
+                  19,
+                  5,
+                  0,
+                  0
+                ]
+              ],
+              "marginal": [
+                2.125,
+                1.25,
+                0.25,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      }
+    },
+    "joint": {
+      "constant": {
+        "fixed": {
+          "orig": {
+            "counts": [
+              [
+                18,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                14,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                27,
+                6,
+                0,
+                0,
+                0
+              ]
+            ],
+            "median_next_delta": 0.0,
+            "next": 27,
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              0,
+              0,
+              0
+            ]
+          },
+          "no_speed": {
+            "counts": [
+              [
+                18,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                14,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                27,
+                6,
+                0,
+                0,
+                0
+              ]
+            ],
+            "median_next_delta": 0.0,
+            "next": 27,
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              0,
+              0,
+              0
+            ]
+          },
+          "constant": {
+            "counts": [
+              [
+                18,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                14,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                27,
+                6,
+                0,
+                0,
+                0
+              ]
+            ],
+            "median_next_delta": 0.0,
+            "next": 27,
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "exchange": {
+          "original": [
+            [
+              18,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              14,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              27,
+              6,
+              0,
+              0,
+              0
+            ]
+          ],
+          "parts": {
+            "body": {
+              "only": [
+                [
+                  22,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  19,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  27,
+                  4,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "marginal": [
+                2.25,
+                5.75,
+                0.125,
+                0.0,
+                0.0
+              ]
+            },
+            "material": {
+              "only": [
+                [
+                  26,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  23,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  26,
+                  4,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "marginal": [
+                7.0,
+                6.25,
+                0.125,
+                0.0,
+                0.0
+              ]
+            },
+            "friction": {
+              "only": [
+                [
+                  18,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  14,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  27,
+                  6,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "marginal": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "spin": {
+              "only": [
+                [
+                  16,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  12,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  27,
+                  4,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "marginal": [
+                1.0,
+                0.75,
+                0.125,
+                0.0,
+                0.0
+              ]
+            },
+            "inclination": {
+              "only": [
+                [
+                  14,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  11,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  24,
+                  4,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "marginal": [
+                -2.25,
+                -0.25,
+                -0.125,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "speed": {
+        "fixed": {
+          "orig": {
+            "counts": [
+              [
+                27,
+                15,
+                11,
+                3,
+                0
+              ],
+              [
+                27,
+                14,
+                11,
+                2,
+                0
+              ],
+              [
+                27,
+                20,
+                11,
+                3,
+                0
+              ]
+            ],
+            "median_next_delta": 0.0,
+            "next": 27,
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              0,
+              0,
+              0
+            ]
+          },
+          "no_speed": {
+            "counts": [
+              [
+                25,
+                6,
+                1,
+                0,
+                0
+              ],
+              [
+                24,
+                5,
+                1,
+                0,
+                0
+              ],
+              [
+                27,
+                16,
+                3,
+                0,
+                0
+              ]
+            ],
+            "median_next_delta": -0.061113632755135816,
+            "next": 27,
+            "gained": [
+              0,
+              0,
+              0
+            ],
+            "lost": [
+              2,
+              9,
+              10
+            ]
+          },
+          "constant": {
+            "counts": [
+              [
+                26,
+                7,
+                1,
+                0,
+                0
+              ],
+              [
+                23,
+                6,
+                1,
+                0,
+                0
+              ],
+              [
+                27,
+                16,
+                2,
+                0,
+                0
+              ]
+            ],
+            "median_next_delta": -0.05646730850848658,
+            "next": 27,
+            "gained": [
+              0,
+              1,
+              0
+            ],
+            "lost": [
+              1,
+              9,
+              10
+            ]
+          }
+        },
+        "exchange": {
+          "original": [
+            [
+              27,
+              15,
+              11,
+              3,
+              0
+            ],
+            [
+              27,
+              14,
+              11,
+              2,
+              0
+            ],
+            [
+              27,
+              20,
+              11,
+              3,
+              0
+            ]
+          ],
+          "parts": {
+            "body": {
+              "only": [
+                [
+                  26,
+                  7,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  25,
+                  3,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  26,
+                  15,
+                  3,
+                  0,
+                  0
+                ]
+              ],
+              "marginal": [
+                -1.625,
+                -4.5,
+                -4.5,
+                -1.125,
+                0.0
+              ]
+            },
+            "material": {
+              "only": [
+                [
+                  17,
+                  2,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  15,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  27,
+                  8,
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "marginal": [
+                -10.875,
+                -9.75,
+                -4.5,
+                -1.125,
+                0.0
+              ]
+            },
+            "friction": {
+              "only": [
+                [
+                  27,
+                  15,
+                  11,
+                  3,
+                  0
+                ],
+                [
+                  27,
+                  14,
+                  11,
+                  2,
+                  0
+                ],
+                [
+                  27,
+                  20,
+                  11,
+                  3,
+                  0
+                ]
+              ],
+              "marginal": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "spin": {
+              "only": [
+                [
+                  23,
+                  11,
+                  8,
+                  2,
+                  0
+                ],
+                [
+                  23,
+                  10,
+                  7,
+                  1,
+                  0
+                ],
+                [
+                  23,
+                  18,
+                  8,
+                  2,
+                  0
+                ]
+              ],
+              "marginal": [
+                -0.875,
+                -1.0,
+                0.0,
+                -0.125,
+                0.0
+              ]
+            },
+            "inclination": {
+              "only": [
+                [
+                  27,
+                  16,
+                  7,
+                  2,
+                  0
+                ],
+                [
+                  27,
+                  15,
+                  5,
+                  1,
+                  0
+                ],
+                [
+                  27,
+                  22,
+                  8,
+                  2,
+                  0
+                ]
+              ],
+              "marginal": [
+                1.125,
+                1.25,
+                -0.25,
+                -0.125,
+                0.0
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "cpu": 2.537120528,
+  "pins": {
+    "scripts/continual/desk_authority57.py": "937c45a3825a6dbf4ecd620b30bd217a981c35e4045ab1809154ba4ee9c0f576",
+    "scripts/continual/desk_authority57_score.py": "4e79c594921e2f7cf7e14234a9d071829adff9c1e2bcef89fe536f026f29f232",
+    "scripts/continual/desk_fit48.py": "1ab052d99ef742d16270c7edbac18aa2b37e4a426b0720574b561b146e9dd339",
+    "scripts/continual/desk_law58.py": "90b26b80652b7f43184304174e42c4e58de3317113dc4223a78c664432c11ed5",
+    "scripts/continual/desk_stress49.py": "998919f0c65cf9b43ca5c68b6161fe85287d9ca42d449de92a8936b4c5e4ad7b",
+    "scripts/continual/field_court.cpp": "523d62522a01059a1eb392abd0c715cf04363c6fb0dfece2ca415147e60c672d",
+    "scripts/continual/field_court.py": "2c53b3c26f889f26dd931bb0f81e2f1dd8bc58fd23bf9e5532781831296fab6a",
+    "scripts/continual/paddle_mirror.cpp": "4749217b88dfda452f9ac099c345751949a71a0fc02ab9148e0f88b2b92f375c",
+    "scripts/continual/paddle_mirror.py": "41fcdc35a4ef9b81360eb8bf8f0a8bad668e832ab7b536d9ee167d4750aad608",
+    "scripts/continual/pitch_field.py": "f96e1c13cd424a2d924b8d613d0ed0add05f6fc2d3c5b1ddb3a453c1b7727fc4",
+    "scripts/continual/receipt_court.py": "fc3a242630d6a22d244cd128d7c6447adc84d9b6679aec48c2eeb8a4adb46566",
+    "scripts/continual/receipt_court_fit.py": "7dcdcb819c5e500101172efc3729d6d1ffcda106649da879d0c4294caa6d35ea",
+    "scripts/continual/receipt_court_panel.py": "cad85bc2fcf8b4043d3d5c0db8c75bfcfce64b7efc847d6c7cc1a961b3049fc0",
+    "scripts/continual/response_rate39_practice.py": "54ae2687688e820eeb85d11a1d17f714d687fa30e783414e163d20abbe652c0c",
+    "scripts/continual/sliding_impact.inc": "4a78e3c78e598832335f5612824000b0c092d25277e8be835401b0bef1023e2c",
+    "artifacts/cl2019_receipt_court/motions.json.gz": "2f763f64350643fa35663f8f2ddccc15eb4e358673a3bd09e1187eb0755a4644",
+    "artifacts/cl2048_desk_fit/fit.npz": "cbdef1b0ae925f089c701d77d28776d43cbd92bf6c490fd71a478ea5c6716d85",
+    "artifacts/cl2048_desk_fit/selection.json": "bc98162aa169d36f133de02c6f2f6f5310bdd55fb3b88b6bf8e986a559d8b356",
+    "artifacts/cl2049_desk_stress/mjpg-same-0.json.gz": "231fdfb69dd96cde6074599cee4dcdc2e8688012e7186b558736ed63529ee810",
+    "artifacts/cl2049_desk_stress/mjpg-same-1.json.gz": "9a23fdd6c5540da8d04ba3bdef0dec88f752174c17814a26f1f5adfd2931e355",
+    "artifacts/cl2049_desk_stress/mjpg-same-2.json.gz": "67f0378e325745aeb59d1c6e118278a4b2f62206609bcb160fe390f728ed5c0c",
+    "artifacts/cl2049_desk_stress/mjpg-same-3.json.gz": "853a2897cbd4b02e31e634331291b1f37a3da821208488e4a67895f2682886cb",
+    "artifacts/cl2049_desk_stress/mjpg-same-4.json.gz": "de2f8e0b573ee99fc09ef8add08c3d0903c8bac1ad3cf1a43d5b87c0bce86c68",
+    "artifacts/cl2049_desk_stress/mjpg-same-5.json.gz": "8e523332c2a06cd2b3a40e1450b7ff877e431df395844ad4c74d623b67f56c41",
+    "artifacts/cl2049_desk_stress/mjpg-same-6.json.gz": "2f329a935154e1b81fa4fd654958e198154b99a11c975bf149c0db133077c0b8",
+    "artifacts/cl2049_desk_stress/mjpg-same-7.json.gz": "cac34a0839f10ad0ea68492afe14bbbf1cb7732b9b7afd87503c45a4454813a2",
+    "artifacts/cl2057_desk_authority/PROTOCOL.md": "de424fd5e4bec32004b79fedbb266c598ac6fdbf6ed56fb0832b60862114cbdd",
+    "artifacts/cl2057_desk_authority/joint.json.gz": "25969fc7ba853bdf8d3f30ec78919814f29136b5a92a5c0d341961ae1a5da220",
+    "artifacts/cl2057_desk_authority/witness.json.gz": "34e707576ac284e0f88a0b20e56b92b688c21576f6e22008b9c9bfdafac8243d",
+    "artifacts/cl2058_desk_law/PROTOCOL.md": "b5d77ba8ff13fd74c32a9756c58f06f6ba9ce26d6205bdfa1d20aac0f3a7b846",
+    "artifacts/cl2058_desk_law/responses.json.gz": "4cbcba6bea5eb223907c8773e1fdb70618cdb4ed772f2e8b03631169493890b8"
+  }
+}

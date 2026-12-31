@@ -1,0 +1,3 @@
+# CL2061 · Exploratory inspection after measurement
+
+The second encounter forecast missed the criterion, whereas later lift was forecast more accurately. The graded runs also depend on flight time and vertical clearance. Inspect the 11 baseline teacher triples subsequently lost on CL2058's swapped setup, selecting from outcomes after seeing the aggregate forecast results. Quantify the first interruption and compare impact times, actual lift and common height from the second through fourth encounters. Separate matched-time predictions using the original deadline from speed predictions selected at each setup's own deadline. Both use evaluator timing, unavailable when acting. This is a diagnostic only. It cannot change the original decision.

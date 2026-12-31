@@ -1,0 +1,753 @@
+{
+  "results": {
+    "motion-earlier": {
+      "scores": {
+        "base": {
+          "nominal": 43,
+          "heights": [
+            43,
+            42,
+            41
+          ],
+          "stable": 41,
+          "gains": [],
+          "lost": []
+        },
+        "warm": {
+          "nominal": 44,
+          "heights": [
+            44,
+            44,
+            42
+          ],
+          "stable": 42,
+          "gains": [
+            [
+              16,
+              0,
+              11
+            ],
+            [
+              17,
+              0,
+              3
+            ]
+          ],
+          "lost": [
+            [
+              9,
+              0,
+              6
+            ]
+          ]
+        },
+        "frozen": {
+          "nominal": 44,
+          "heights": [
+            44,
+            44,
+            42
+          ],
+          "stable": 42,
+          "gains": [
+            [
+              16,
+              0,
+              11
+            ],
+            [
+              17,
+              0,
+              3
+            ]
+          ],
+          "lost": [
+            [
+              9,
+              0,
+              6
+            ]
+          ]
+        },
+        "cold": {
+          "nominal": 44,
+          "heights": [
+            44,
+            44,
+            42
+          ],
+          "stable": 42,
+          "gains": [
+            [
+              16,
+              0,
+              11
+            ],
+            [
+              17,
+              0,
+              3
+            ]
+          ],
+          "lost": [
+            [
+              9,
+              0,
+              6
+            ]
+          ]
+        },
+        "outer": {
+          "nominal": 45,
+          "heights": [
+            45,
+            45,
+            43
+          ],
+          "stable": 43,
+          "gains": [
+            [
+              16,
+              0,
+              11
+            ],
+            [
+              17,
+              0,
+              3
+            ]
+          ],
+          "lost": []
+        },
+        "full": {
+          "nominal": 44,
+          "heights": [
+            44,
+            45,
+            43
+          ],
+          "stable": 43,
+          "gains": [
+            [
+              16,
+              0,
+              11
+            ],
+            [
+              17,
+              0,
+              3
+            ]
+          ],
+          "lost": [
+            [
+              10,
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "motion": {
+        "base": {
+          "speed": 1.6444733264444358,
+          "jerk": 959.7665801220497,
+          "samples": 10559,
+          "early_end": [
+            [
+              4,
+              0,
+              12
+            ],
+            [
+              21,
+              0,
+              4
+            ]
+          ],
+          "minimum": 6.72327125470195,
+          "overlaps": []
+        },
+        "warm": {
+          "speed": 1.6448491650988173,
+          "jerk": 1003.7054787413631,
+          "samples": 10520,
+          "early_end": [
+            [
+              4,
+              0,
+              12
+            ],
+            [
+              21,
+              0,
+              4
+            ]
+          ],
+          "minimum": 12.048428885892777,
+          "overlaps": []
+        }
+      }
+    },
+    "motion-next": {
+      "scores": {
+        "base": {
+          "nominal": 41,
+          "heights": [
+            41,
+            38,
+            41
+          ],
+          "stable": 36,
+          "gains": [],
+          "lost": []
+        },
+        "warm": {
+          "nominal": 42,
+          "heights": [
+            42,
+            41,
+            40
+          ],
+          "stable": 38,
+          "gains": [
+            [
+              3,
+              0,
+              3
+            ],
+            [
+              20,
+              0,
+              5
+            ]
+          ],
+          "lost": [
+            [
+              16,
+              0,
+              17
+            ]
+          ]
+        },
+        "frozen": {
+          "nominal": 41,
+          "heights": [
+            41,
+            40,
+            40
+          ],
+          "stable": 37,
+          "gains": [
+            [
+              3,
+              0,
+              3
+            ],
+            [
+              7,
+              0,
+              11
+            ]
+          ],
+          "lost": [
+            [
+              16,
+              0,
+              17
+            ],
+            [
+              19,
+              0,
+              5
+            ]
+          ]
+        },
+        "cold": {
+          "nominal": 43,
+          "heights": [
+            43,
+            42,
+            40
+          ],
+          "stable": 39,
+          "gains": [
+            [
+              3,
+              0,
+              3
+            ],
+            [
+              7,
+              0,
+              11
+            ],
+            [
+              20,
+              0,
+              5
+            ]
+          ],
+          "lost": [
+            [
+              16,
+              0,
+              17
+            ]
+          ]
+        },
+        "outer": {
+          "nominal": 42,
+          "heights": [
+            42,
+            38,
+            42
+          ],
+          "stable": 37,
+          "gains": [
+            [
+              7,
+              0,
+              11
+            ]
+          ],
+          "lost": []
+        },
+        "full": {
+          "nominal": 44,
+          "heights": [
+            44,
+            43,
+            41
+          ],
+          "stable": 40,
+          "gains": [
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              3,
+              0,
+              3
+            ],
+            [
+              22,
+              0,
+              9
+            ]
+          ],
+          "lost": []
+        }
+      },
+      "motion": {
+        "base": {
+          "speed": 1.6379751990390319,
+          "jerk": 943.2941083150268,
+          "samples": 10694,
+          "early_end": [
+            [
+              6,
+              0,
+              26
+            ],
+            [
+              20,
+              0,
+              5
+            ]
+          ],
+          "minimum": 8.92232967514617,
+          "overlaps": []
+        },
+        "warm": {
+          "speed": 1.6486917075724938,
+          "jerk": 969.872407812741,
+          "samples": 10794,
+          "early_end": [],
+          "minimum": 5.7120449479979785,
+          "overlaps": []
+        }
+      }
+    },
+    "audit-earlier": {
+      "scores": {
+        "base": {
+          "nominal": 43,
+          "heights": [
+            43,
+            42,
+            41
+          ],
+          "stable": 41,
+          "gains": [],
+          "lost": []
+        },
+        "warm": {
+          "nominal": 45,
+          "heights": [
+            45,
+            45,
+            43
+          ],
+          "stable": 43,
+          "gains": [
+            [
+              16,
+              0,
+              11
+            ],
+            [
+              17,
+              0,
+              3
+            ]
+          ],
+          "lost": []
+        },
+        "frozen": {
+          "nominal": 45,
+          "heights": [
+            45,
+            45,
+            43
+          ],
+          "stable": 43,
+          "gains": [
+            [
+              16,
+              0,
+              11
+            ],
+            [
+              17,
+              0,
+              3
+            ]
+          ],
+          "lost": []
+        },
+        "cold": {
+          "nominal": 45,
+          "heights": [
+            45,
+            45,
+            43
+          ],
+          "stable": 43,
+          "gains": [
+            [
+              16,
+              0,
+              11
+            ],
+            [
+              17,
+              0,
+              3
+            ]
+          ],
+          "lost": []
+        }
+      },
+      "motion": {
+        "base": {
+          "speed": 1.6403349777619638,
+          "jerk": 959.3418581976651,
+          "samples": 10559,
+          "early_end": [
+            [
+              4,
+              0,
+              12
+            ],
+            [
+              21,
+              0,
+              4
+            ]
+          ],
+          "minimum": 6.72327125470195,
+          "overlaps": []
+        },
+        "warm": {
+          "speed": 1.638149121624674,
+          "jerk": 998.2063636493239,
+          "samples": 10559,
+          "early_end": [
+            [
+              4,
+              0,
+              12
+            ],
+            [
+              21,
+              0,
+              4
+            ]
+          ],
+          "minimum": 12.048428885892777,
+          "overlaps": []
+        }
+      }
+    },
+    "audit-next": {
+      "scores": {
+        "base": {
+          "nominal": 41,
+          "heights": [
+            41,
+            38,
+            41
+          ],
+          "stable": 36,
+          "gains": [],
+          "lost": []
+        },
+        "warm": {
+          "nominal": 42,
+          "heights": [
+            42,
+            38,
+            42
+          ],
+          "stable": 37,
+          "gains": [
+            [
+              7,
+              0,
+              11
+            ]
+          ],
+          "lost": []
+        },
+        "frozen": {
+          "nominal": 41,
+          "heights": [
+            41,
+            39,
+            41
+          ],
+          "stable": 37,
+          "gains": [
+            [
+              7,
+              0,
+              11
+            ]
+          ],
+          "lost": [
+            [
+              19,
+              0,
+              5
+            ]
+          ]
+        },
+        "cold": {
+          "nominal": 42,
+          "heights": [
+            42,
+            40,
+            42
+          ],
+          "stable": 38,
+          "gains": [
+            [
+              7,
+              0,
+              11
+            ]
+          ],
+          "lost": []
+        }
+      },
+      "motion": {
+        "base": {
+          "speed": 1.6379751990390319,
+          "jerk": 943.2941083150268,
+          "samples": 10694,
+          "early_end": [
+            [
+              6,
+              0,
+              26
+            ],
+            [
+              20,
+              0,
+              5
+            ]
+          ],
+          "minimum": 8.92232967514617,
+          "overlaps": []
+        },
+        "warm": {
+          "speed": 1.6394089537724248,
+          "jerk": 957.7075140207805,
+          "samples": 10694,
+          "early_end": [
+            [
+              6,
+              0,
+              26
+            ],
+            [
+              20,
+              0,
+              5
+            ]
+          ],
+          "minimum": 5.7120449479979785,
+          "overlaps": []
+        }
+      }
+    },
+    "carry": {
+      "scores": {
+        "base": {
+          "nominal": 19,
+          "heights": [
+            19,
+            20,
+            16
+          ],
+          "stable": 16,
+          "gains": [],
+          "lost": []
+        },
+        "warm": {
+          "nominal": 20,
+          "heights": [
+            20,
+            21,
+            17
+          ],
+          "stable": 17,
+          "gains": [
+            [
+              13,
+              0,
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "frozen": {
+          "nominal": 20,
+          "heights": [
+            20,
+            22,
+            17
+          ],
+          "stable": 17,
+          "gains": [
+            [
+              13,
+              0,
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "cold": {
+          "nominal": 20,
+          "heights": [
+            20,
+            21,
+            17
+          ],
+          "stable": 17,
+          "gains": [
+            [
+              13,
+              0,
+              2
+            ]
+          ],
+          "lost": []
+        }
+      },
+      "motion": {
+        "base": {
+          "speed": 1.6485096837627649,
+          "jerk": 992.6890333801852,
+          "samples": 5515,
+          "early_end": [
+            [
+              11,
+              1,
+              1
+            ],
+            [
+              22,
+              0,
+              19
+            ]
+          ],
+          "minimum": 1.2066049759183772,
+          "overlaps": []
+        },
+        "warm": {
+          "speed": 1.6530136440852166,
+          "jerk": 1029.7852104442502,
+          "samples": 5515,
+          "early_end": [
+            [
+              11,
+              1,
+              1
+            ],
+            [
+              22,
+              0,
+              19
+            ]
+          ],
+          "minimum": 4.504169334692945,
+          "overlaps": []
+        }
+      }
+    }
+  },
+  "checks": {
+    "motion": {
+      "net": 2,
+      "stable": 3,
+      "retained": [
+        false,
+        false
+      ],
+      "passed": false
+    },
+    "audit": {
+      "net": 3,
+      "stable": 3,
+      "retained": [
+        true,
+        true
+      ],
+      "passed": true
+    },
+    "transfer": {
+      "net": 1,
+      "stable": 1,
+      "retained": [
+        true
+      ],
+      "passed": true
+    }
+  },
+  "cpu": 219.250954949,
+  "pins": {
+    "artifacts/cl2059_rival_glide/audit-earlier.json.gz": "e9ac1036cdc219cac4a9df58e68d02d2236992d04509af4d0ea71535a79b7f92",
+    "artifacts/cl2059_rival_glide/audit-next.json.gz": "d2ce0d9b8cb834ea68f075ccee2e83137ad7af017a8d3be7b397e866d754a84b",
+    "artifacts/cl2059_rival_glide/carry.json.gz": "43a42f69000770e3bf18044af4428e84be8ca88d882c10bd0f7ef51b18d73a3a",
+    "artifacts/cl2059_rival_glide/motion-earlier.json.gz": "cd86052bdaf928fe51cc14e8bec00834f6381fcc6570070c74b4dbfdad85588b",
+    "artifacts/cl2059_rival_glide/motion-next.json.gz": "756d613b9d194029d624f5a33571966133f94666be20747e8acdfd299dd19e12",
+    "scripts/continual/rival_glide59_audit.py": "6dc39038a2357f0a6dbf29e35ecb020587979ea1f5259426d51d2e3c63f45dcd",
+    "scripts/continual/rival_glide59_score.py": "6aecf9d0673c8f7059420c08901ff28d40c3b6bb13f301c79e513a8fe8394d97",
+    "scripts/continual/rival_transit53_score.py": "2f38997ae581e9a96ad295a02e755776ef863f8b28a995e44054928ea380ae46"
+  }
+}
