@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2023
+## Current checkpoint · December 31 · CL2027
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Verified 20 tests and 313 distinct dependency paths. No hardware, launcher, settings, protected trial or established player changed.
+
+**Scope of motor transfer.** [CL2024](../../artifacts/cl2024_rival_open/README.md) restored both earlier lateral opening failures, including one held transfer. 96/96 archived openings and ten of ten paired responsive prefixes. No sampled overlaps. Jerk per unit speed rose from 407 to 657 on that check. Use only as a candidate for complete games. [CL2025](../../artifacts/cl2025_rival_crossing/README.md) displaced earlier wins without a repeatable later improvement.
+
+**Entry and sustained bounce.** [CL2026](../../artifacts/cl2026_pitch_echo/README.md) tested recurrent pitch rates and a feedforward map. Recurrent with carried evidence 110 powers vs 98 frozen on 64 simulated offers, but erased recurrence 115. Feedforward reached 33 pairs and 19 triples vs stock 30 and 15 with two net stricter opening losses. Check the stronger motor against frozen, permuted and different actuator responses. [CL2027](../../artifacts/cl2027_cycle_margin/README.md) found 26/126 favorable simulated starts sustaining eight powered returns for one speed-dependent law vs zero at fixed .62 despite both having .62 at 2 m/s. This used an offline periodic movement already underway and selected initial conditions, not a performance claim. Learn lateral drift and response from the actual motions.
+
+## Earlier checkpoint · December 31 · CL2023
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 31 tests and 480 separate source and data paths verified. Unchanged hardware, motor settings, launcher, reserved trials and standard players.
 
