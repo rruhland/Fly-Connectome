@@ -1,0 +1,3 @@
+# Post-comparison timing check
+
+The full predictor gave four triples and one four on the 512 new Desk releases. Keep those offers for diagnosis, with all positions, velocities, registrations, nuisance variables and sampled noise identical. Move only the delay by ±5 and ±10 ms, i.e. ±3 and ±6 substeps, and separately disable the optional historical wave without changing the delay. Score the complete 512 every time. Compare the full, instantaneous and original Desk feedback, frozen. Count worst-case paired, triple and four successes by identity, even when activation changes. Preserve misses. No model fitting and no new qualification.

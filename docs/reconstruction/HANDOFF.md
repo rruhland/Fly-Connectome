@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL1958
+## Current checkpoint · December 31 · CL1964
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Combined tests 37 passed. No hardware, settings, launcher, standard player or sealed changes.
+
+**Adaptation between drops.** In [CL1963](../../artifacts/cl1963_field_context/README.md) the learner used successful and failed attempts to adjust its next choice of direct motion. Across 24 simulated histories with changes of arm, ball or both, 146 openings and 323 powered returns on 288 offers vs broad reset 107 and 213. Fixed quick 129 and 334. Latest observation alone 152 and 333. Evidence for short-term adjustment, no benefit of older observations here. [CL1959](../../artifacts/cl1959_soft_contact/README.md) learned to meet some weak returns lower. Four Desk triples in simplified simulation vs none. Current evidence reproduced them and the strict paired moving-camera comparison tied at three pairs out of 96. More jerk and settling. Improve the adaptation of the actual movement under delayed optics.
+
+**Read the opponent earlier.** [CL1961](../../artifacts/cl1961_rally_pursuit/README.md) correctly read all eight low sides at first inward sight but returned none. [CL1962](../../artifacts/cl1962_rival_rgb/README.md) added overhead RGB and identified 104 of 113 CL914 sides vs 68 with assisted ball estimates alone, 48 reads before first inward on median. [CL1960](../../artifacts/cl1960_rally_rebuild/README.md) rear high drive tied on stable outcomes. [CL1964](../../artifacts/cl1964_rally_rebuild_front/README.md) opposite-face drive cost 28 practice wins and saved four. Earlier preparation needs a practiced finish from the new pose. No new median.
+
+## Earlier checkpoint · December 31 · CL1958
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). No hardware, settings, standard player, launcher or sealed changes.
 
