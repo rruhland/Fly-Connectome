@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2061
+## Current checkpoint · December 31 · CL2064
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 22 tests and 493 dependencies checked. Offline only. No hardware, launcher, standard players, protected starts or private data changed.
+
+**Fresh complete matches.** [CL2063](../../artifacts/cl2063_rival_stride/README.md) scored median 4.5, 152 total, 18 of 24 past two, best 23, zero immediate failures and 151 of 152 legal replies from the reactive opponent. The matched frozen arm scored 4 and 125. Updating went longer on eight starts, shorter on one, +20 even without the largest gain. One direct first-difference save. The CL2028 online reference earned median 4, 158 total and also 18 past two. All 72 native replays, 873 overhead images and 429,290 clearance samples checked without intersection. Keep all three results. No 30 or 100 qualification. On the new motor, high front, rejoin and wide accounted for three, two and one of the six earliest failures. Look for a systematic error before more full matches. Use TT2437 only as development now. The court still uses assisted public ball observations and an extra opponent camera. P99 above a 60 Hz control period.
+
+**Revisit whole movements.** [CL2062](../../artifacts/cl2062_lift_space/README.md) redistributed pitch increments to preserve steering. On 224 later fresh offers six powered pairs vs eight previous and nine with history withheld. [CL2064](../../artifacts/cl2064_flex_rate/README.md) recognized 165 of 165 eligible prototype tools. It decreased rapid reversals 5.35→2.68/s and held travel 8.93→2.65 counts, while losing 16 pairs vs CL2039 and six on intermediate tools. Keep the observer, reject both new residual motors. There is still no demonstrated transfer to physical play.
+
+## Earlier checkpoint · December 31 · CL2061
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Checked 480 dependencies across eight studies. Offline, public evidence only. No hardware, launcher, protected starts, private data or standard-player changes.
 

@@ -1,0 +1,7236 @@
+{
+  "body": "fresh",
+  "stages": {
+    "all": {
+      "ordinary": {
+        "n": 256,
+        "active": 250,
+        "late": 0,
+        "learning": 250,
+        "power": [
+          217,
+          197,
+          19,
+          1,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          3
+        ],
+        "strict": [
+          177,
+          163,
+          14,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          2
+        ],
+        "combined": [
+          102,
+          94,
+          8,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          2
+        ],
+        "combined50": [
+          83,
+          77,
+          6,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          2
+        ],
+        "issued": [
+          0.212111,
+          156.159931,
+          723.318866,
+          5.597656
+        ],
+        "measured": [
+          0.149039,
+          58.368648,
+          382.482784,
+          3.353516
+        ],
+        "early": [
+          0.2592,
+          95.608452,
+          374.2599,
+          8.224
+        ],
+        "coast": 9.081567,
+        "held_axes": [
+          0.0,
+          6.105068,
+          3.295481,
+          2.39979,
+          0.0
+        ],
+        "reasons": {
+          "expired": 250,
+          "waiting": 6
+        },
+        "yielded": 250,
+        "usable": 250,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "lateral": {
+        "n": 256,
+        "active": 250,
+        "late": 0,
+        "learning": 250,
+        "power": [
+          206,
+          186,
+          19,
+          1,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          3
+        ],
+        "strict": [
+          159,
+          146,
+          12,
+          1,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          3
+        ],
+        "combined": [
+          94,
+          87,
+          6,
+          1,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          3
+        ],
+        "combined50": [
+          78,
+          72,
+          5,
+          1,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          3
+        ],
+        "issued": [
+          0.197164,
+          141.122483,
+          699.854691,
+          5.564453
+        ],
+        "measured": [
+          0.14372,
+          51.716897,
+          350.730997,
+          2.671875
+        ],
+        "early": [
+          0.254824,
+          84.887022,
+          336.30991,
+          6.616
+        ],
+        "coast": 7.248166,
+        "held_axes": [
+          0.0,
+          4.906509,
+          1.556411,
+          2.252584,
+          0.0
+        ],
+        "reasons": {
+          "expired": 250,
+          "waiting": 6
+        },
+        "yielded": 250,
+        "usable": 250,
+        "positive": 84,
+        "negative": 140,
+        "exchanged": 0
+      },
+      "current": {
+        "n": 256,
+        "active": 250,
+        "late": 0,
+        "learning": 250,
+        "power": [
+          209,
+          190,
+          18,
+          1,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          3
+        ],
+        "strict": [
+          163,
+          149,
+          13,
+          1,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          3
+        ],
+        "combined": [
+          99,
+          89,
+          9,
+          1,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          3
+        ],
+        "combined50": [
+          81,
+          74,
+          6,
+          1,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          3
+        ],
+        "issued": [
+          0.192292,
+          131.06244,
+          664.993132,
+          5.103516
+        ],
+        "measured": [
+          0.141649,
+          51.654572,
+          355.738992,
+          2.804688
+        ],
+        "early": [
+          0.253112,
+          89.335622,
+          357.219614,
+          7.32
+        ],
+        "coast": 6.258007,
+        "held_axes": [
+          0.0,
+          1.644615,
+          2.493889,
+          4.243987,
+          0.0
+        ],
+        "reasons": {
+          "expired": 250,
+          "waiting": 6
+        },
+        "yielded": 250,
+        "usable": 250,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "learned": {
+        "n": 256,
+        "active": 250,
+        "late": 0,
+        "learning": 250,
+        "power": [
+          203,
+          185,
+          17,
+          1,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          3
+        ],
+        "strict": [
+          160,
+          149,
+          10,
+          1,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          3
+        ],
+        "combined": [
+          93,
+          86,
+          6,
+          1,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          3
+        ],
+        "combined50": [
+          78,
+          73,
+          4,
+          1,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          3
+        ],
+        "issued": [
+          0.1985,
+          142.934461,
+          702.681506,
+          6.300781
+        ],
+        "measured": [
+          0.146366,
+          52.719204,
+          352.767967,
+          2.734375
+        ],
+        "early": [
+          0.253259,
+          86.439266,
+          345.681522,
+          6.528
+        ],
+        "coast": 10.092317,
+        "held_axes": [
+          0.0,
+          6.944433,
+          2.752275,
+          3.312099,
+          0.0
+        ],
+        "reasons": {
+          "expired": 250,
+          "waiting": 6
+        },
+        "yielded": 250,
+        "usable": 250,
+        "positive": 84,
+        "negative": 140,
+        "exchanged": 0
+      },
+      "frozen": {
+        "n": 256,
+        "active": 250,
+        "late": 0,
+        "learning": 0,
+        "power": [
+          194,
+          178,
+          15,
+          1,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          3
+        ],
+        "strict": [
+          153,
+          141,
+          11,
+          1,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          3
+        ],
+        "combined": [
+          100,
+          93,
+          6,
+          1,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          3
+        ],
+        "combined50": [
+          82,
+          76,
+          5,
+          1,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          3
+        ],
+        "issued": [
+          0.225764,
+          149.353251,
+          648.216617,
+          6.429688
+        ],
+        "measured": [
+          0.158612,
+          60.416093,
+          373.753294,
+          3.496094
+        ],
+        "early": [
+          0.252708,
+          97.176126,
+          386.855904,
+          7.896
+        ],
+        "coast": 12.178409,
+        "held_axes": [
+          0.0,
+          7.933449,
+          3.830447,
+          4.689228,
+          0.0
+        ],
+        "reasons": {
+          "expired": 250,
+          "waiting": 6
+        },
+        "yielded": 250,
+        "usable": 250,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "first": {
+        "n": 256,
+        "active": 250,
+        "late": 0,
+        "learning": 250,
+        "power": [
+          205,
+          186,
+          18,
+          1,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          3
+        ],
+        "strict": [
+          159,
+          149,
+          9,
+          1,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          3
+        ],
+        "combined": [
+          96,
+          88,
+          7,
+          1,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          3
+        ],
+        "combined50": [
+          76,
+          72,
+          3,
+          1,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          3
+        ],
+        "issued": [
+          0.198341,
+          143.455005,
+          706.114613,
+          6.300781
+        ],
+        "measured": [
+          0.145966,
+          53.128911,
+          356.651165,
+          2.730469
+        ],
+        "early": [
+          0.252617,
+          86.766168,
+          347.796639,
+          6.464
+        ],
+        "coast": 10.03123,
+        "held_axes": [
+          0.0,
+          6.803222,
+          2.750189,
+          3.352764,
+          0.0
+        ],
+        "reasons": {
+          "expired": 250,
+          "waiting": 6
+        },
+        "yielded": 250,
+        "usable": 250,
+        "positive": 84,
+        "negative": 140,
+        "exchanged": 0
+      },
+      "zero": {
+        "n": 256,
+        "active": 250,
+        "late": 0,
+        "learning": 250,
+        "power": [
+          210,
+          192,
+          17,
+          1,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          3
+        ],
+        "strict": [
+          163,
+          151,
+          11,
+          1,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          3
+        ],
+        "combined": [
+          95,
+          87,
+          7,
+          1,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          3
+        ],
+        "combined50": [
+          79,
+          72,
+          6,
+          1,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          3
+        ],
+        "issued": [
+          0.198041,
+          144.091855,
+          710.679621,
+          6.007812
+        ],
+        "measured": [
+          0.143974,
+          54.391526,
+          369.472635,
+          3.033203
+        ],
+        "early": [
+          0.253338,
+          90.448294,
+          361.590848,
+          7.616
+        ],
+        "coast": 8.854309,
+        "held_axes": [
+          0.0,
+          5.443801,
+          2.493508,
+          3.772036,
+          0.0
+        ],
+        "reasons": {
+          "expired": 250,
+          "waiting": 6
+        },
+        "yielded": 250,
+        "usable": 250,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "reversed": {
+        "n": 256,
+        "active": 250,
+        "late": 0,
+        "learning": 250,
+        "power": [
+          192,
+          180,
+          12,
+          0,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          2
+        ],
+        "strict": [
+          143,
+          135,
+          8,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          2
+        ],
+        "combined": [
+          87,
+          84,
+          3,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          2
+        ],
+        "combined50": [
+          72,
+          70,
+          2,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          2
+        ],
+        "issued": [
+          0.193586,
+          136.264936,
+          689.463756,
+          5.626953
+        ],
+        "measured": [
+          0.140944,
+          51.787405,
+          359.752175,
+          2.804688
+        ],
+        "early": [
+          0.2468,
+          86.503756,
+          354.501089,
+          6.8
+        ],
+        "coast": 8.983842,
+        "held_axes": [
+          0.0,
+          5.806012,
+          2.779693,
+          3.498097,
+          0.0
+        ],
+        "reasons": {
+          "expired": 250,
+          "waiting": 6
+        },
+        "yielded": 250,
+        "usable": 250,
+        "positive": 140,
+        "negative": 84,
+        "exchanged": 0
+      }
+    },
+    "first": {
+      "ordinary": {
+        "n": 32,
+        "active": 32,
+        "late": 0,
+        "learning": 32,
+        "power": [
+          23,
+          22,
+          1,
+          0,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          2
+        ],
+        "strict": [
+          18,
+          17,
+          1,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          2
+        ],
+        "combined": [
+          9,
+          9,
+          0,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          1
+        ],
+        "combined50": [
+          8,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          1
+        ],
+        "issued": [
+          0.244921,
+          156.801302,
+          642.717785,
+          6.3125
+        ],
+        "measured": [
+          0.16417,
+          65.19464,
+          399.49863,
+          3.5
+        ],
+        "early": [
+          0.253845,
+          101.389803,
+          402.062456,
+          7.9375
+        ],
+        "coast": 14.126213,
+        "held_axes": [
+          0.0,
+          9.924534,
+          4.427479,
+          4.166409,
+          0.0
+        ],
+        "reasons": {
+          "expired": 32
+        },
+        "yielded": 32,
+        "usable": 32,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "lateral": {
+        "n": 32,
+        "active": 32,
+        "late": 0,
+        "learning": 32,
+        "power": [
+          23,
+          22,
+          1,
+          0,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          2
+        ],
+        "strict": [
+          15,
+          14,
+          1,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          0.0,
+          2
+        ],
+        "combined": [
+          8,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          1
+        ],
+        "combined50": [
+          8,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          1
+        ],
+        "issued": [
+          0.228876,
+          146.353929,
+          644.019894,
+          5.875
+        ],
+        "measured": [
+          0.159577,
+          59.73077,
+          376.673385,
+          3.171875
+        ],
+        "early": [
+          0.258554,
+          95.623627,
+          373.015954,
+          8.1875
+        ],
+        "coast": 12.332829,
+        "held_axes": [
+          0.0,
+          8.85465,
+          1.630745,
+          4.821648,
+          0.0
+        ],
+        "reasons": {
+          "expired": 32
+        },
+        "yielded": 32,
+        "usable": 32,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "current": {
+        "n": 32,
+        "active": 32,
+        "late": 0,
+        "learning": 32,
+        "power": [
+          22,
+          21,
+          1,
+          0,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          2
+        ],
+        "strict": [
+          15,
+          14,
+          1,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          0.0,
+          2
+        ],
+        "combined": [
+          8,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          1
+        ],
+        "combined50": [
+          8,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          1
+        ],
+        "issued": [
+          0.217663,
+          141.274579,
+          650.721362,
+          5.765625
+        ],
+        "measured": [
+          0.155081,
+          58.326556,
+          378.984534,
+          3.546875
+        ],
+        "early": [
+          0.253094,
+          95.638344,
+          382.355983,
+          7.75
+        ],
+        "coast": 10.751175,
+        "held_axes": [
+          0.0,
+          3.660153,
+          3.455592,
+          7.223968,
+          0.0
+        ],
+        "reasons": {
+          "expired": 32
+        },
+        "yielded": 32,
+        "usable": 32,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "learned": {
+        "n": 32,
+        "active": 32,
+        "late": 0,
+        "learning": 32,
+        "power": [
+          24,
+          23,
+          1,
+          0,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          2
+        ],
+        "strict": [
+          15,
+          15,
+          0,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          0.0,
+          1
+        ],
+        "combined": [
+          8,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          1
+        ],
+        "combined50": [
+          8,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          1
+        ],
+        "issued": [
+          0.22564,
+          151.850148,
+          677.41486,
+          6.1875
+        ],
+        "measured": [
+          0.159643,
+          60.66032,
+          382.541745,
+          3.4375
+        ],
+        "early": [
+          0.2513,
+          97.117204,
+          389.769583,
+          7.5
+        ],
+        "coast": 13.46294,
+        "held_axes": [
+          0.0,
+          9.294441,
+          3.549289,
+          5.031323,
+          0.0
+        ],
+        "reasons": {
+          "expired": 32
+        },
+        "yielded": 32,
+        "usable": 32,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "frozen": {
+        "n": 32,
+        "active": 32,
+        "late": 0,
+        "learning": 0,
+        "power": [
+          24,
+          23,
+          1,
+          0,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          2
+        ],
+        "strict": [
+          15,
+          15,
+          0,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          0.0,
+          1
+        ],
+        "combined": [
+          8,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          1
+        ],
+        "combined50": [
+          8,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          1
+        ],
+        "issued": [
+          0.22564,
+          151.850148,
+          677.41486,
+          6.1875
+        ],
+        "measured": [
+          0.159643,
+          60.66032,
+          382.541745,
+          3.4375
+        ],
+        "early": [
+          0.2513,
+          97.117204,
+          389.769583,
+          7.5
+        ],
+        "coast": 13.46294,
+        "held_axes": [
+          0.0,
+          9.294441,
+          3.549289,
+          5.031323,
+          0.0
+        ],
+        "reasons": {
+          "expired": 32
+        },
+        "yielded": 32,
+        "usable": 32,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "first": {
+        "n": 32,
+        "active": 32,
+        "late": 0,
+        "learning": 32,
+        "power": [
+          24,
+          23,
+          1,
+          0,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          2
+        ],
+        "strict": [
+          15,
+          15,
+          0,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          0.0,
+          1
+        ],
+        "combined": [
+          8,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          1
+        ],
+        "combined50": [
+          8,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          1
+        ],
+        "issued": [
+          0.22564,
+          151.850148,
+          677.41486,
+          6.1875
+        ],
+        "measured": [
+          0.159643,
+          60.66032,
+          382.541745,
+          3.4375
+        ],
+        "early": [
+          0.2513,
+          97.117204,
+          389.769583,
+          7.5
+        ],
+        "coast": 13.46294,
+        "held_axes": [
+          0.0,
+          9.294441,
+          3.549289,
+          5.031323,
+          0.0
+        ],
+        "reasons": {
+          "expired": 32
+        },
+        "yielded": 32,
+        "usable": 32,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "zero": {
+        "n": 32,
+        "active": 32,
+        "late": 0,
+        "learning": 32,
+        "power": [
+          24,
+          23,
+          1,
+          0,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          2
+        ],
+        "strict": [
+          15,
+          15,
+          0,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          0.0,
+          1
+        ],
+        "combined": [
+          8,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          1
+        ],
+        "combined50": [
+          8,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          1
+        ],
+        "issued": [
+          0.22564,
+          151.850148,
+          677.41486,
+          6.1875
+        ],
+        "measured": [
+          0.159643,
+          60.66032,
+          382.541745,
+          3.4375
+        ],
+        "early": [
+          0.2513,
+          97.117204,
+          389.769583,
+          7.5
+        ],
+        "coast": 13.46294,
+        "held_axes": [
+          0.0,
+          9.294441,
+          3.549289,
+          5.031323,
+          0.0
+        ],
+        "reasons": {
+          "expired": 32
+        },
+        "yielded": 32,
+        "usable": 32,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "reversed": {
+        "n": 32,
+        "active": 32,
+        "late": 0,
+        "learning": 32,
+        "power": [
+          24,
+          23,
+          1,
+          0,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          2
+        ],
+        "strict": [
+          15,
+          15,
+          0,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          0.0,
+          1
+        ],
+        "combined": [
+          8,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          1
+        ],
+        "combined50": [
+          8,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          1
+        ],
+        "issued": [
+          0.22564,
+          151.850148,
+          677.41486,
+          6.1875
+        ],
+        "measured": [
+          0.159643,
+          60.66032,
+          382.541745,
+          3.4375
+        ],
+        "early": [
+          0.2513,
+          97.117204,
+          389.769583,
+          7.5
+        ],
+        "coast": 13.46294,
+        "held_axes": [
+          0.0,
+          9.294441,
+          3.549289,
+          5.031323,
+          0.0
+        ],
+        "reasons": {
+          "expired": 32
+        },
+        "yielded": 32,
+        "usable": 32,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      }
+    },
+    "second": {
+      "ordinary": {
+        "n": 32,
+        "active": 32,
+        "late": 0,
+        "learning": 32,
+        "power": [
+          30,
+          28,
+          2,
+          0,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          2
+        ],
+        "strict": [
+          25,
+          23,
+          2,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          2
+        ],
+        "combined": [
+          13,
+          12,
+          1,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          2
+        ],
+        "combined50": [
+          11,
+          10,
+          1,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          2
+        ],
+        "issued": [
+          0.207076,
+          154.495978,
+          752.383025,
+          5.59375
+        ],
+        "measured": [
+          0.148751,
+          55.887738,
+          375.021232,
+          3.359375
+        ],
+        "early": [
+          0.263251,
+          90.730075,
+          351.082492,
+          7.6875
+        ],
+        "coast": 6.97819,
+        "held_axes": [
+          0.0,
+          4.966488,
+          2.94118,
+          1.512044,
+          0.0
+        ],
+        "reasons": {
+          "expired": 32
+        },
+        "yielded": 32,
+        "usable": 32,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "lateral": {
+        "n": 32,
+        "active": 32,
+        "late": 0,
+        "learning": 32,
+        "power": [
+          25,
+          23,
+          2,
+          0,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          2
+        ],
+        "strict": [
+          21,
+          19,
+          2,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          2
+        ],
+        "combined": [
+          11,
+          10,
+          1,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          2
+        ],
+        "combined50": [
+          11,
+          10,
+          1,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          2
+        ],
+        "issued": [
+          0.186227,
+          138.567537,
+          743.43424,
+          5.65625
+        ],
+        "measured": [
+          0.138051,
+          49.06632,
+          354.274139,
+          2.15625
+        ],
+        "early": [
+          0.248713,
+          80.649288,
+          326.748815,
+          5.4375
+        ],
+        "coast": 4.437031,
+        "held_axes": [
+          0.0,
+          2.997521,
+          0.698806,
+          1.624755,
+          0.0
+        ],
+        "reasons": {
+          "expired": 32
+        },
+        "yielded": 32,
+        "usable": 32,
+        "positive": 12,
+        "negative": 20,
+        "exchanged": 0
+      },
+      "current": {
+        "n": 32,
+        "active": 32,
+        "late": 0,
+        "learning": 32,
+        "power": [
+          27,
+          25,
+          2,
+          0,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          2
+        ],
+        "strict": [
+          21,
+          19,
+          2,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          2
+        ],
+        "combined": [
+          12,
+          10,
+          2,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          2
+        ],
+        "combined50": [
+          11,
+          10,
+          1,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          2
+        ],
+        "issued": [
+          0.189216,
+          129.719429,
+          683.482456,
+          4.71875
+        ],
+        "measured": [
+          0.139167,
+          51.363596,
+          367.421866,
+          2.78125
+        ],
+        "early": [
+          0.24846,
+          87.677679,
+          356.300778,
+          7.5625
+        ],
+        "coast": 5.616477,
+        "held_axes": [
+          0.0,
+          1.296762,
+          2.737342,
+          3.682496,
+          0.0
+        ],
+        "reasons": {
+          "expired": 32
+        },
+        "yielded": 32,
+        "usable": 32,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "learned": {
+        "n": 32,
+        "active": 32,
+        "late": 0,
+        "learning": 32,
+        "power": [
+          26,
+          24,
+          2,
+          0,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          2
+        ],
+        "strict": [
+          20,
+          19,
+          1,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          2
+        ],
+        "combined": [
+          11,
+          10,
+          1,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          2
+        ],
+        "combined50": [
+          9,
+          9,
+          0,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          1
+        ],
+        "issued": [
+          0.19239,
+          138.545544,
+          721.995285,
+          6.25
+        ],
+        "measured": [
+          0.141691,
+          50.699559,
+          358.371875,
+          2.640625
+        ],
+        "early": [
+          0.248163,
+          83.210227,
+          338.866776,
+          6.75
+        ],
+        "coast": 8.05541,
+        "held_axes": [
+          0.0,
+          5.747264,
+          2.103053,
+          2.726466,
+          0.0
+        ],
+        "reasons": {
+          "expired": 32
+        },
+        "yielded": 32,
+        "usable": 32,
+        "positive": 12,
+        "negative": 20,
+        "exchanged": 0
+      },
+      "frozen": {
+        "n": 32,
+        "active": 32,
+        "late": 0,
+        "learning": 0,
+        "power": [
+          24,
+          22,
+          2,
+          0,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          2
+        ],
+        "strict": [
+          20,
+          18,
+          2,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          2
+        ],
+        "combined": [
+          14,
+          13,
+          1,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          2
+        ],
+        "combined50": [
+          12,
+          11,
+          1,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          2
+        ],
+        "issued": [
+          0.232749,
+          153.179427,
+          660.149853,
+          6.703125
+        ],
+        "measured": [
+          0.161195,
+          63.568252,
+          397.233628,
+          3.890625
+        ],
+        "early": [
+          0.252018,
+          98.635774,
+          393.316889,
+          8.625
+        ],
+        "coast": 12.213454,
+        "held_axes": [
+          0.0,
+          9.0545,
+          3.608663,
+          3.824479,
+          0.0
+        ],
+        "reasons": {
+          "expired": 32
+        },
+        "yielded": 32,
+        "usable": 32,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "first": {
+        "n": 32,
+        "active": 32,
+        "late": 0,
+        "learning": 32,
+        "power": [
+          26,
+          24,
+          2,
+          0,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          2
+        ],
+        "strict": [
+          20,
+          19,
+          1,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          2
+        ],
+        "combined": [
+          11,
+          10,
+          1,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          2
+        ],
+        "combined50": [
+          9,
+          9,
+          0,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          1
+        ],
+        "issued": [
+          0.19239,
+          138.545544,
+          721.995285,
+          6.25
+        ],
+        "measured": [
+          0.141691,
+          50.699559,
+          358.371875,
+          2.640625
+        ],
+        "early": [
+          0.248163,
+          83.210227,
+          338.866776,
+          6.75
+        ],
+        "coast": 8.05541,
+        "held_axes": [
+          0.0,
+          5.747264,
+          2.103053,
+          2.726466,
+          0.0
+        ],
+        "reasons": {
+          "expired": 32
+        },
+        "yielded": 32,
+        "usable": 32,
+        "positive": 12,
+        "negative": 20,
+        "exchanged": 0
+      },
+      "zero": {
+        "n": 32,
+        "active": 32,
+        "late": 0,
+        "learning": 32,
+        "power": [
+          27,
+          25,
+          2,
+          0,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          2
+        ],
+        "strict": [
+          21,
+          19,
+          2,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          2
+        ],
+        "combined": [
+          11,
+          10,
+          1,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          2
+        ],
+        "combined50": [
+          11,
+          10,
+          1,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          2
+        ],
+        "issued": [
+          0.194914,
+          142.681596,
+          731.160659,
+          5.984375
+        ],
+        "measured": [
+          0.140206,
+          54.748811,
+          389.6942,
+          3.140625
+        ],
+        "early": [
+          0.247384,
+          89.80012,
+          366.632339,
+          8.5
+        ],
+        "coast": 7.472215,
+        "held_axes": [
+          0.0,
+          4.003413,
+          2.482979,
+          3.667521,
+          0.0
+        ],
+        "reasons": {
+          "expired": 32
+        },
+        "yielded": 32,
+        "usable": 32,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "reversed": {
+        "n": 32,
+        "active": 32,
+        "late": 0,
+        "learning": 32,
+        "power": [
+          22,
+          21,
+          1,
+          0,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          2
+        ],
+        "strict": [
+          17,
+          16,
+          1,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          0.5,
+          2
+        ],
+        "combined": [
+          11,
+          11,
+          0,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          1
+        ],
+        "combined50": [
+          8,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          1
+        ],
+        "issued": [
+          0.195071,
+          138.430301,
+          713.738849,
+          5.90625
+        ],
+        "measured": [
+          0.140435,
+          53.26363,
+          379.129126,
+          2.75
+        ],
+        "early": [
+          0.245092,
+          88.171579,
+          362.873827,
+          6.1875
+        ],
+        "coast": 8.143848,
+        "held_axes": [
+          0.0,
+          4.485914,
+          2.823747,
+          4.190067,
+          0.0
+        ],
+        "reasons": {
+          "expired": 32
+        },
+        "yielded": 32,
+        "usable": 32,
+        "positive": 20,
+        "negative": 12,
+        "exchanged": 0
+      }
+    },
+    "later": {
+      "ordinary": {
+        "n": 224,
+        "active": 218,
+        "late": 0,
+        "learning": 218,
+        "power": [
+          194,
+          175,
+          18,
+          1,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          3
+        ],
+        "strict": [
+          159,
+          146,
+          13,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          2
+        ],
+        "combined": [
+          93,
+          85,
+          8,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          2
+        ],
+        "combined50": [
+          75,
+          69,
+          6,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          2
+        ],
+        "issued": [
+          0.207424,
+          156.068306,
+          734.833306,
+          5.495536
+        ],
+        "measured": [
+          0.146877,
+          57.393506,
+          380.051949,
+          3.332589
+        ],
+        "early": [
+          0.259986,
+          94.759813,
+          370.178791,
+          8.266055
+        ],
+        "coast": 8.360903,
+        "held_axes": [
+          0.0,
+          5.559431,
+          3.133767,
+          2.147415,
+          0.0
+        ],
+        "reasons": {
+          "expired": 218,
+          "waiting": 6
+        },
+        "yielded": 218,
+        "usable": 218,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "lateral": {
+        "n": 224,
+        "active": 218,
+        "late": 0,
+        "learning": 218,
+        "power": [
+          183,
+          164,
+          18,
+          1,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          3
+        ],
+        "strict": [
+          144,
+          132,
+          11,
+          1,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          3
+        ],
+        "combined": [
+          86,
+          79,
+          6,
+          1,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          3
+        ],
+        "combined50": [
+          70,
+          64,
+          5,
+          1,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          3
+        ],
+        "issued": [
+          0.192634,
+          140.375133,
+          707.831091,
+          5.520089
+        ],
+        "measured": [
+          0.141454,
+          50.572057,
+          347.024942,
+          2.600446
+        ],
+        "early": [
+          0.254276,
+          83.311007,
+          330.921867,
+          6.385321
+        ],
+        "coast": 6.521785,
+        "held_axes": [
+          0.0,
+          4.342489,
+          1.545792,
+          1.885575,
+          0.0
+        ],
+        "reasons": {
+          "expired": 218,
+          "waiting": 6
+        },
+        "yielded": 218,
+        "usable": 218,
+        "positive": 84,
+        "negative": 140,
+        "exchanged": 0
+      },
+      "current": {
+        "n": 224,
+        "active": 218,
+        "late": 0,
+        "learning": 218,
+        "power": [
+          187,
+          169,
+          17,
+          1,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          3
+        ],
+        "strict": [
+          148,
+          135,
+          12,
+          1,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          3
+        ],
+        "combined": [
+          91,
+          81,
+          9,
+          1,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          3
+        ],
+        "combined50": [
+          73,
+          66,
+          6,
+          1,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          3
+        ],
+        "issued": [
+          0.188668,
+          129.603564,
+          667.031957,
+          5.008929
+        ],
+        "measured": [
+          0.13973,
+          50.701431,
+          352.4182,
+          2.698661
+        ],
+        "early": [
+          0.253115,
+          88.410452,
+          353.529872,
+          7.256881
+        ],
+        "coast": 5.616126,
+        "held_axes": [
+          0.0,
+          1.356682,
+          2.356503,
+          3.818275,
+          0.0
+        ],
+        "reasons": {
+          "expired": 218,
+          "waiting": 6
+        },
+        "yielded": 218,
+        "usable": 218,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "learned": {
+        "n": 224,
+        "active": 218,
+        "late": 0,
+        "learning": 218,
+        "power": [
+          179,
+          162,
+          16,
+          1,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          3
+        ],
+        "strict": [
+          145,
+          134,
+          10,
+          1,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          3
+        ],
+        "combined": [
+          85,
+          78,
+          6,
+          1,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          3
+        ],
+        "combined50": [
+          70,
+          65,
+          4,
+          1,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          3
+        ],
+        "issued": [
+          0.194623,
+          141.660791,
+          706.291027,
+          6.316964
+        ],
+        "measured": [
+          0.144469,
+          51.584759,
+          348.514571,
+          2.633929
+        ],
+        "early": [
+          0.253547,
+          84.871863,
+          339.20988,
+          6.385321
+        ],
+        "coast": 9.610799,
+        "held_axes": [
+          0.0,
+          6.608717,
+          2.638416,
+          3.066496,
+          0.0
+        ],
+        "reasons": {
+          "expired": 218,
+          "waiting": 6
+        },
+        "yielded": 218,
+        "usable": 218,
+        "positive": 84,
+        "negative": 140,
+        "exchanged": 0
+      },
+      "frozen": {
+        "n": 224,
+        "active": 218,
+        "late": 0,
+        "learning": 0,
+        "power": [
+          170,
+          155,
+          14,
+          1,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          3
+        ],
+        "strict": [
+          138,
+          126,
+          11,
+          1,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          3
+        ],
+        "combined": [
+          92,
+          85,
+          6,
+          1,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          3
+        ],
+        "combined50": [
+          74,
+          68,
+          5,
+          1,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          3
+        ],
+        "issued": [
+          0.225781,
+          148.996551,
+          644.045439,
+          6.464286
+        ],
+        "measured": [
+          0.158464,
+          60.381203,
+          372.497801,
+          3.504464
+        ],
+        "early": [
+          0.252915,
+          97.184775,
+          386.428208,
+          7.954128
+        ],
+        "coast": 11.994904,
+        "held_axes": [
+          0.0,
+          7.739021,
+          3.870612,
+          4.640357,
+          0.0
+        ],
+        "reasons": {
+          "expired": 218,
+          "waiting": 6
+        },
+        "yielded": 218,
+        "usable": 218,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "first": {
+        "n": 224,
+        "active": 218,
+        "late": 0,
+        "learning": 218,
+        "power": [
+          181,
+          163,
+          17,
+          1,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          3
+        ],
+        "strict": [
+          144,
+          134,
+          9,
+          1,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          3
+        ],
+        "combined": [
+          88,
+          80,
+          7,
+          1,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          3
+        ],
+        "combined50": [
+          68,
+          64,
+          3,
+          1,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          3
+        ],
+        "issued": [
+          0.194441,
+          142.255699,
+          710.214577,
+          6.316964
+        ],
+        "measured": [
+          0.144012,
+          52.052996,
+          352.95251,
+          2.629464
+        ],
+        "early": [
+          0.25281,
+          85.24675,
+          341.635473,
+          6.311927
+        ],
+        "coast": 9.540986,
+        "held_axes": [
+          0.0,
+          6.447333,
+          2.636032,
+          3.11297,
+          0.0
+        ],
+        "reasons": {
+          "expired": 218,
+          "waiting": 6
+        },
+        "yielded": 218,
+        "usable": 218,
+        "positive": 84,
+        "negative": 140,
+        "exchanged": 0
+      },
+      "zero": {
+        "n": 224,
+        "active": 218,
+        "late": 0,
+        "learning": 218,
+        "power": [
+          186,
+          169,
+          16,
+          1,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          3
+        ],
+        "strict": [
+          148,
+          136,
+          11,
+          1,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          3
+        ],
+        "combined": [
+          87,
+          79,
+          7,
+          1,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          3
+        ],
+        "combined50": [
+          71,
+          64,
+          6,
+          1,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          3
+        ],
+        "issued": [
+          0.194098,
+          142.983528,
+          715.43173,
+          5.982143
+        ],
+        "measured": [
+          0.141736,
+          53.495984,
+          367.60562,
+          2.975446
+        ],
+        "early": [
+          0.253637,
+          89.469371,
+          357.45452,
+          7.633028
+        ],
+        "coast": 8.195933,
+        "held_axes": [
+          0.0,
+          4.893709,
+          2.342682,
+          3.592137,
+          0.0
+        ],
+        "reasons": {
+          "expired": 218,
+          "waiting": 6
+        },
+        "yielded": 218,
+        "usable": 218,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "reversed": {
+        "n": 224,
+        "active": 218,
+        "late": 0,
+        "learning": 218,
+        "power": [
+          168,
+          157,
+          11,
+          0,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          2
+        ],
+        "strict": [
+          128,
+          120,
+          8,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          2
+        ],
+        "combined": [
+          79,
+          76,
+          3,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          2
+        ],
+        "combined50": [
+          64,
+          62,
+          2,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          2
+        ],
+        "issued": [
+          0.189007,
+          134.038477,
+          691.185027,
+          5.546875
+        ],
+        "measured": [
+          0.138272,
+          50.519846,
+          356.496522,
+          2.714286
+        ],
+        "early": [
+          0.24614,
+          84.945819,
+          349.324063,
+          6.697248
+        ],
+        "coast": 8.34397,
+        "held_axes": [
+          0.0,
+          5.307665,
+          2.669751,
+          3.279065,
+          0.0
+        ],
+        "reasons": {
+          "expired": 218,
+          "waiting": 6
+        },
+        "yielded": 218,
+        "usable": 218,
+        "positive": 140,
+        "negative": 84,
+        "exchanged": 0
+      }
+    },
+    "last": {
+      "ordinary": {
+        "n": 128,
+        "active": 124,
+        "late": 0,
+        "learning": 124,
+        "power": [
+          105,
+          93,
+          11,
+          1,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          3
+        ],
+        "strict": [
+          85,
+          77,
+          8,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          2
+        ],
+        "combined": [
+          50,
+          45,
+          5,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          2
+        ],
+        "combined50": [
+          38,
+          35,
+          3,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          2
+        ],
+        "issued": [
+          0.208055,
+          156.739149,
+          731.560457,
+          5.507812
+        ],
+        "measured": [
+          0.147491,
+          57.396849,
+          376.765966,
+          3.210938
+        ],
+        "early": [
+          0.261538,
+          94.725251,
+          367.634836,
+          8.193548
+        ],
+        "coast": 8.99095,
+        "held_axes": [
+          0.0,
+          5.928276,
+          3.346246,
+          2.203933,
+          0.0
+        ],
+        "reasons": {
+          "expired": 124,
+          "waiting": 4
+        },
+        "yielded": 124,
+        "usable": 124,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "lateral": {
+        "n": 128,
+        "active": 124,
+        "late": 0,
+        "learning": 124,
+        "power": [
+          102,
+          90,
+          11,
+          1,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          3
+        ],
+        "strict": [
+          77,
+          69,
+          7,
+          1,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          3
+        ],
+        "combined": [
+          48,
+          44,
+          3,
+          1,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          3
+        ],
+        "combined50": [
+          36,
+          33,
+          2,
+          1,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          3
+        ],
+        "issued": [
+          0.194541,
+          141.448036,
+          703.146714,
+          5.535156
+        ],
+        "measured": [
+          0.142878,
+          50.815276,
+          343.612023,
+          2.738281
+        ],
+        "early": [
+          0.256207,
+          83.466382,
+          329.515185,
+          6.645161
+        ],
+        "coast": 7.205836,
+        "held_axes": [
+          0.0,
+          4.478056,
+          2.118613,
+          2.067398,
+          0.0
+        ],
+        "reasons": {
+          "expired": 124,
+          "waiting": 4
+        },
+        "yielded": 124,
+        "usable": 124,
+        "positive": 48,
+        "negative": 80,
+        "exchanged": 0
+      },
+      "current": {
+        "n": 128,
+        "active": 124,
+        "late": 0,
+        "learning": 124,
+        "power": [
+          101,
+          89,
+          11,
+          1,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          3
+        ],
+        "strict": [
+          79,
+          70,
+          8,
+          1,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          3
+        ],
+        "combined": [
+          49,
+          43,
+          5,
+          1,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          3
+        ],
+        "combined50": [
+          38,
+          34,
+          3,
+          1,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          3
+        ],
+        "issued": [
+          0.189669,
+          131.234774,
+          669.188032,
+          5.128906
+        ],
+        "measured": [
+          0.140339,
+          50.836519,
+          350.489968,
+          2.691406
+        ],
+        "early": [
+          0.254729,
+          88.040503,
+          350.202802,
+          7.306452
+        ],
+        "coast": 6.02376,
+        "held_axes": [
+          0.0,
+          1.627066,
+          2.386548,
+          4.165654,
+          0.0
+        ],
+        "reasons": {
+          "expired": 124,
+          "waiting": 4
+        },
+        "yielded": 124,
+        "usable": 124,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "learned": {
+        "n": 128,
+        "active": 124,
+        "late": 0,
+        "learning": 124,
+        "power": [
+          98,
+          89,
+          8,
+          1,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          3
+        ],
+        "strict": [
+          80,
+          72,
+          7,
+          1,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          3
+        ],
+        "combined": [
+          47,
+          43,
+          3,
+          1,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          3
+        ],
+        "combined50": [
+          37,
+          34,
+          2,
+          1,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          3
+        ],
+        "issued": [
+          0.194859,
+          142.382554,
+          704.192965,
+          6.320312
+        ],
+        "measured": [
+          0.144879,
+          51.657611,
+          346.156516,
+          2.570312
+        ],
+        "early": [
+          0.255544,
+          84.927132,
+          336.642774,
+          6.274194
+        ],
+        "coast": 9.894815,
+        "held_axes": [
+          0.0,
+          6.502438,
+          2.882862,
+          3.316346,
+          0.0
+        ],
+        "reasons": {
+          "expired": 124,
+          "waiting": 4
+        },
+        "yielded": 124,
+        "usable": 124,
+        "positive": 48,
+        "negative": 80,
+        "exchanged": 0
+      },
+      "frozen": {
+        "n": 128,
+        "active": 124,
+        "late": 0,
+        "learning": 0,
+        "power": [
+          94,
+          84,
+          9,
+          1,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          3
+        ],
+        "strict": [
+          76,
+          69,
+          6,
+          1,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          3
+        ],
+        "combined": [
+          49,
+          45,
+          3,
+          1,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          3
+        ],
+        "combined50": [
+          38,
+          34,
+          3,
+          1,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          3
+        ],
+        "issued": [
+          0.224909,
+          147.918555,
+          638.346216,
+          6.328125
+        ],
+        "measured": [
+          0.158015,
+          59.639039,
+          366.804906,
+          3.488281
+        ],
+        "early": [
+          0.25335,
+          96.389441,
+          382.575116,
+          8.032258
+        ],
+        "coast": 12.598179,
+        "held_axes": [
+          0.0,
+          7.975618,
+          4.166427,
+          5.006927,
+          0.0
+        ],
+        "reasons": {
+          "expired": 124,
+          "waiting": 4
+        },
+        "yielded": 124,
+        "usable": 124,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "first": {
+        "n": 128,
+        "active": 124,
+        "late": 0,
+        "learning": 124,
+        "power": [
+          101,
+          90,
+          10,
+          1,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          3
+        ],
+        "strict": [
+          79,
+          72,
+          6,
+          1,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          3
+        ],
+        "combined": [
+          49,
+          44,
+          4,
+          1,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          3
+        ],
+        "combined50": [
+          36,
+          34,
+          1,
+          1,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          3
+        ],
+        "issued": [
+          0.195156,
+          141.707678,
+          700.829508,
+          6.179688
+        ],
+        "measured": [
+          0.145005,
+          52.005242,
+          348.638992,
+          2.609375
+        ],
+        "early": [
+          0.254738,
+          85.802749,
+          341.03958,
+          6.129032
+        ],
+        "coast": 10.123116,
+        "held_axes": [
+          0.0,
+          6.502458,
+          2.89725,
+          3.485401,
+          0.0
+        ],
+        "reasons": {
+          "expired": 124,
+          "waiting": 4
+        },
+        "yielded": 124,
+        "usable": 124,
+        "positive": 48,
+        "negative": 80,
+        "exchanged": 0
+      },
+      "zero": {
+        "n": 128,
+        "active": 124,
+        "late": 0,
+        "learning": 124,
+        "power": [
+          101,
+          89,
+          11,
+          1,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          3
+        ],
+        "strict": [
+          79,
+          71,
+          7,
+          1,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          1.0,
+          3
+        ],
+        "combined": [
+          47,
+          42,
+          4,
+          1,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          3
+        ],
+        "combined50": [
+          37,
+          33,
+          3,
+          1,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          3
+        ],
+        "issued": [
+          0.194604,
+          141.486353,
+          702.493076,
+          5.792969
+        ],
+        "measured": [
+          0.14292,
+          52.763185,
+          357.906978,
+          2.992188
+        ],
+        "early": [
+          0.256096,
+          88.733682,
+          351.652764,
+          7.596774
+        ],
+        "coast": 8.769615,
+        "held_axes": [
+          0.0,
+          5.252455,
+          2.481911,
+          3.935128,
+          0.0
+        ],
+        "reasons": {
+          "expired": 124,
+          "waiting": 4
+        },
+        "yielded": 124,
+        "usable": 124,
+        "positive": 0,
+        "negative": 0,
+        "exchanged": 0
+      },
+      "reversed": {
+        "n": 128,
+        "active": 124,
+        "late": 0,
+        "learning": 124,
+        "power": [
+          94,
+          86,
+          8,
+          0,
+          0,
+          0
+        ],
+        "power_median_peak": [
+          1.0,
+          2
+        ],
+        "strict": [
+          69,
+          63,
+          6,
+          0,
+          0,
+          0
+        ],
+        "strict_median_peak": [
+          0.0,
+          2
+        ],
+        "combined": [
+          43,
+          40,
+          3,
+          0,
+          0,
+          0
+        ],
+        "combined_median_peak": [
+          0.0,
+          2
+        ],
+        "combined50": [
+          35,
+          33,
+          2,
+          0,
+          0,
+          0
+        ],
+        "combined50_median_peak": [
+          0.0,
+          2
+        ],
+        "issued": [
+          0.187989,
+          133.001747,
+          683.926253,
+          5.367188
+        ],
+        "measured": [
+          0.138701,
+          49.558663,
+          346.619897,
+          2.667969
+        ],
+        "early": [
+          0.247438,
+          84.19256,
+          344.704291,
+          6.919355
+        ],
+        "coast": 8.546141,
+        "held_axes": [
+          0.0,
+          5.334804,
+          2.801984,
+          3.410067,
+          0.0
+        ],
+        "reasons": {
+          "expired": 124,
+          "waiting": 4
+        },
+        "yielded": 124,
+        "usable": 124,
+        "positive": 80,
+        "negative": 48,
+        "exchanged": 0
+      }
+    }
+  },
+  "comparison": {
+    "all": {
+      "ordinary": {
+        "power": {
+          "gains": [
+            7,
+            3,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            19,
+            5,
+            0,
+            0,
+            0
+          ],
+          "net": -2,
+          "omitted": -5,
+          "rooms": [
+            0,
+            0,
+            -3,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0
+          ]
+        },
+        "combined": {
+          "gains": [
+            3,
+            0,
+            1,
+            0,
+            0
+          ],
+          "losses": [
+            11,
+            2,
+            0,
+            0,
+            0
+          ],
+          "net": -2,
+          "omitted": -2,
+          "rooms": [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "combined50": {
+          "gains": [
+            4,
+            1,
+            1,
+            0,
+            0
+          ],
+          "losses": [
+            8,
+            3,
+            0,
+            0,
+            0
+          ],
+          "net": -2,
+          "omitted": -3,
+          "rooms": [
+            0,
+            0,
+            -3,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "movement": {
+          "changed": 250,
+          "before": 225,
+          "rounded": 250,
+          "rounded_before": 223,
+          "matched": 207,
+          "similar_speed": [
+            [
+              0.253567,
+              87.639024,
+              349.842085,
+              6.589372
+            ],
+            [
+              0.256205,
+              96.718836,
+              382.062043,
+              8.483092
+            ]
+          ],
+          "common": 224,
+          "second": [
+            [
+              221.288114,
+              30.248508,
+              41.958243
+            ],
+            [
+              236.686752,
+              30.49835,
+              42.925012
+            ]
+          ],
+          "radius_delta_mm": [
+            -2.320736150475748,
+            -0.07410046900076413,
+            1.651567508273118
+          ]
+        }
+      },
+      "lateral": {
+        "power": {
+          "gains": [
+            5,
+            3,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            6,
+            5,
+            0,
+            0,
+            0
+          ],
+          "net": -2,
+          "omitted": -4,
+          "rooms": [
+            0,
+            0,
+            -3,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0
+          ]
+        },
+        "combined": {
+          "gains": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "net": 0,
+          "omitted": 0,
+          "rooms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "combined50": {
+          "gains": [
+            5,
+            1,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            4,
+            2,
+            0,
+            0,
+            0
+          ],
+          "net": -1,
+          "omitted": -2,
+          "rooms": [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "movement": {
+          "changed": 250,
+          "before": 227,
+          "rounded": 250,
+          "rounded_before": 214,
+          "matched": 226,
+          "similar_speed": [
+            [
+              0.254527,
+              86.754208,
+              344.673231,
+              6.433628
+            ],
+            [
+              0.255457,
+              85.33243,
+              337.35447,
+              6.716814
+            ]
+          ],
+          "common": 226,
+          "second": [
+            [
+              220.696263,
+              30.648067,
+              42.078059
+            ],
+            [
+              217.04209,
+              30.276017,
+              41.920571
+            ]
+          ],
+          "radius_delta_mm": [
+            -0.5338765666449367,
+            0.3141803546795139,
+            1.4860430734146348
+          ]
+        }
+      },
+      "current": {
+        "power": {
+          "gains": [
+            7,
+            4,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            12,
+            5,
+            0,
+            0,
+            0
+          ],
+          "net": -1,
+          "omitted": -5,
+          "rooms": [
+            0,
+            0,
+            -3,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0
+          ]
+        },
+        "combined": {
+          "gains": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            6,
+            3,
+            0,
+            0,
+            0
+          ],
+          "net": -3,
+          "omitted": -3,
+          "rooms": [
+            0,
+            0,
+            -3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "combined50": {
+          "gains": [
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            5,
+            2,
+            0,
+            0,
+            0
+          ],
+          "net": -2,
+          "omitted": -2,
+          "rooms": [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "movement": {
+          "changed": 250,
+          "before": 214,
+          "rounded": 250,
+          "rounded_before": 210,
+          "matched": 220,
+          "similar_speed": [
+            [
+              0.25282,
+              86.829735,
+              347.18668,
+              6.554545
+            ],
+            [
+              0.253299,
+              89.325783,
+              356.595764,
+              7.418182
+            ]
+          ],
+          "common": 224,
+          "second": [
+            [
+              221.65523,
+              30.251292,
+              41.98335
+            ],
+            [
+              230.142272,
+              29.970373,
+              43.1632
+            ]
+          ],
+          "radius_delta_mm": [
+            -1.2397571177305462,
+            0.026775778672902782,
+            2.070945130415637
+          ]
+        }
+      },
+      "frozen": {
+        "power": {
+          "gains": [
+            12,
+            5,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            5,
+            3,
+            0,
+            0,
+            0
+          ],
+          "net": 2,
+          "omitted": -2,
+          "rooms": [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "combined": {
+          "gains": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            10,
+            0,
+            0,
+            0,
+            0
+          ],
+          "net": 0,
+          "omitted": 0,
+          "rooms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "combined50": {
+          "gains": [
+            4,
+            1,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            7,
+            2,
+            0,
+            0,
+            0
+          ],
+          "net": -1,
+          "omitted": -1,
+          "rooms": [
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "movement": {
+          "changed": 218,
+          "before": 198,
+          "rounded": 218,
+          "rounded_before": 196,
+          "matched": 198,
+          "similar_speed": [
+            [
+              0.251753,
+              87.536098,
+              350.886631,
+              6.606061
+            ],
+            [
+              0.253307,
+              97.212784,
+              385.828157,
+              7.989899
+            ]
+          ],
+          "common": 225,
+          "second": [
+            [
+              221.171839,
+              30.448124,
+              42.028669
+            ],
+            [
+              199.087403,
+              30.249171,
+              43.855149
+            ]
+          ],
+          "radius_delta_mm": [
+            -2.6572646805189617,
+            0.0,
+            2.984780008935507
+          ]
+        }
+      },
+      "first": {
+        "power": {
+          "gains": [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            2,
+            2,
+            0,
+            0,
+            0
+          ],
+          "net": -1,
+          "omitted": -1,
+          "rooms": [
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "combined": {
+          "gains": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          "net": -1,
+          "omitted": -1,
+          "rooms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0
+          ]
+        },
+        "combined50": {
+          "gains": [
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "net": 1,
+          "omitted": 0,
+          "rooms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "movement": {
+          "changed": 164,
+          "before": 117,
+          "rounded": 164,
+          "rounded_before": 88,
+          "matched": 247,
+          "similar_speed": [
+            [
+              0.253267,
+              86.417525,
+              345.605056,
+              6.518219
+            ],
+            [
+              0.252913,
+              86.67174,
+              346.970497,
+              6.404858
+            ]
+          ],
+          "common": 226,
+          "second": [
+            [
+              220.696263,
+              30.648067,
+              42.078059
+            ],
+            [
+              219.969782,
+              30.605306,
+              42.030038
+            ]
+          ],
+          "radius_delta_mm": [
+            -0.08920718221759605,
+            0.0,
+            0.2669965514977106
+          ]
+        }
+      },
+      "zero": {
+        "power": {
+          "gains": [
+            5,
+            5,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            12,
+            5,
+            0,
+            0,
+            0
+          ],
+          "net": 0,
+          "omitted": -4,
+          "rooms": [
+            0,
+            0,
+            -3,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0
+          ]
+        },
+        "combined": {
+          "gains": [
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            5,
+            1,
+            0,
+            0,
+            0
+          ],
+          "net": -1,
+          "omitted": -1,
+          "rooms": [
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "combined50": {
+          "gains": [
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            3,
+            2,
+            0,
+            0,
+            0
+          ],
+          "net": -2,
+          "omitted": -2,
+          "rooms": [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "movement": {
+          "changed": 218,
+          "before": 198,
+          "rounded": 218,
+          "rounded_before": 196,
+          "matched": 217,
+          "similar_speed": [
+            [
+              0.253326,
+              86.939461,
+              347.272138,
+              6.497696
+            ],
+            [
+              0.254015,
+              90.795504,
+              361.560517,
+              7.59447
+            ]
+          ],
+          "common": 224,
+          "second": [
+            [
+              221.65523,
+              30.251292,
+              41.98335
+            ],
+            [
+              230.564025,
+              29.97294,
+              42.943599
+            ]
+          ],
+          "radius_delta_mm": [
+            -1.1813373037740524,
+            0.0,
+            2.0925690522940665
+          ]
+        }
+      },
+      "reversed": {
+        "power": {
+          "gains": [
+            11,
+            8,
+            1,
+            0,
+            0
+          ],
+          "losses": [
+            6,
+            3,
+            0,
+            0,
+            0
+          ],
+          "net": 5,
+          "omitted": 0,
+          "rooms": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0
+          ]
+        },
+        "combined": {
+          "gains": [
+            7,
+            4,
+            1,
+            0,
+            0
+          ],
+          "losses": [
+            5,
+            1,
+            0,
+            0,
+            0
+          ],
+          "net": 3,
+          "omitted": 1,
+          "rooms": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "combined50": {
+          "gains": [
+            7,
+            3,
+            1,
+            0,
+            0
+          ],
+          "losses": [
+            4,
+            1,
+            0,
+            0,
+            0
+          ],
+          "net": 2,
+          "omitted": 0,
+          "rooms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "movement": {
+          "changed": 218,
+          "before": 196,
+          "rounded": 218,
+          "rounded_before": 196,
+          "matched": 188,
+          "similar_speed": [
+            [
+              0.251525,
+              87.861392,
+              352.336496,
+              6.606383
+            ],
+            [
+              0.249928,
+              87.487546,
+              353.224689,
+              6.93617
+            ]
+          ],
+          "common": 223,
+          "second": [
+            [
+              222.171623,
+              30.050047,
+              41.901112
+            ],
+            [
+              221.069148,
+              30.310056,
+              42.00726
+            ]
+          ],
+          "radius_delta_mm": [
+            -2.42874237178505,
+            0.0,
+            2.14080307823633
+          ]
+        }
+      }
+    },
+    "later": {
+      "ordinary": {
+        "power": {
+          "gains": [
+            6,
+            3,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            19,
+            5,
+            0,
+            0,
+            0
+          ],
+          "net": -2,
+          "omitted": -5,
+          "rooms": [
+            0,
+            0,
+            -3,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0
+          ]
+        },
+        "combined": {
+          "gains": [
+            3,
+            0,
+            1,
+            0,
+            0
+          ],
+          "losses": [
+            10,
+            2,
+            0,
+            0,
+            0
+          ],
+          "net": -2,
+          "omitted": -2,
+          "rooms": [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "combined50": {
+          "gains": [
+            4,
+            1,
+            1,
+            0,
+            0
+          ],
+          "losses": [
+            8,
+            3,
+            0,
+            0,
+            0
+          ],
+          "net": -2,
+          "omitted": -3,
+          "rooms": [
+            0,
+            0,
+            -3,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "movement": {
+          "changed": 218,
+          "before": 197,
+          "rounded": 218,
+          "rounded_before": 195,
+          "matched": 178,
+          "similar_speed": [
+            [
+              0.254184,
+              86.039094,
+              342.828433,
+              6.404494
+            ],
+            [
+              0.257183,
+              95.963942,
+              377.966872,
+              8.539326
+            ]
+          ],
+          "common": 196,
+          "second": [
+            [
+              226.255677,
+              29.906066,
+              42.29278
+            ],
+            [
+              242.892131,
+              30.151057,
+              43.318847
+            ]
+          ],
+          "radius_delta_mm": [
+            -2.5022955809927434,
+            -0.09078129080382531,
+            1.8546357913187452
+          ]
+        }
+      },
+      "lateral": {
+        "power": {
+          "gains": [
+            4,
+            3,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            6,
+            5,
+            0,
+            0,
+            0
+          ],
+          "net": -2,
+          "omitted": -4,
+          "rooms": [
+            0,
+            0,
+            -3,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0
+          ]
+        },
+        "combined": {
+          "gains": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "net": 0,
+          "omitted": 0,
+          "rooms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "combined50": {
+          "gains": [
+            5,
+            1,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            4,
+            2,
+            0,
+            0,
+            0
+          ],
+          "net": -1,
+          "omitted": -2,
+          "rooms": [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "movement": {
+          "changed": 218,
+          "before": 199,
+          "rounded": 218,
+          "rounded_before": 188,
+          "matched": 194,
+          "similar_speed": [
+            [
+              0.255059,
+              85.044848,
+              337.234657,
+              6.257732
+            ],
+            [
+              0.254946,
+              83.634913,
+              331.472164,
+              6.474227
+            ]
+          ],
+          "common": 198,
+          "second": [
+            [
+              225.529953,
+              30.365587,
+              42.42616
+            ],
+            [
+              221.409459,
+              29.990263,
+              42.326216
+            ]
+          ],
+          "radius_delta_mm": [
+            -0.7215339857866006,
+            0.3286913949167528,
+            1.547555209173231
+          ]
+        }
+      },
+      "current": {
+        "power": {
+          "gains": [
+            5,
+            4,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            12,
+            5,
+            0,
+            0,
+            0
+          ],
+          "net": -1,
+          "omitted": -5,
+          "rooms": [
+            0,
+            0,
+            -3,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0
+          ]
+        },
+        "combined": {
+          "gains": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            6,
+            3,
+            0,
+            0,
+            0
+          ],
+          "net": -3,
+          "omitted": -3,
+          "rooms": [
+            0,
+            0,
+            -3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "combined50": {
+          "gains": [
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            5,
+            2,
+            0,
+            0,
+            0
+          ],
+          "net": -2,
+          "omitted": -2,
+          "rooms": [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "movement": {
+          "changed": 218,
+          "before": 198,
+          "rounded": 218,
+          "rounded_before": 198,
+          "matched": 188,
+          "similar_speed": [
+            [
+              0.253079,
+              85.078677,
+              339.938526,
+              6.393617
+            ],
+            [
+              0.253333,
+              88.251305,
+              352.211046,
+              7.361702
+            ]
+          ],
+          "common": 196,
+          "second": [
+            [
+              226.675239,
+              29.909247,
+              42.321473
+            ],
+            [
+              237.00132,
+              29.603581,
+              43.674241
+            ]
+          ],
+          "radius_delta_mm": [
+            -1.261510554838063,
+            0.03931490680327519,
+            2.128846212541889
+          ]
+        }
+      },
+      "frozen": {
+        "power": {
+          "gains": [
+            12,
+            5,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            5,
+            3,
+            0,
+            0,
+            0
+          ],
+          "net": 2,
+          "omitted": -2,
+          "rooms": [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "combined": {
+          "gains": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            10,
+            0,
+            0,
+            0,
+            0
+          ],
+          "net": 0,
+          "omitted": 0,
+          "rooms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "combined50": {
+          "gains": [
+            4,
+            1,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            7,
+            2,
+            0,
+            0,
+            0
+          ],
+          "net": -1,
+          "omitted": -1,
+          "rooms": [
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "movement": {
+          "changed": 218,
+          "before": 198,
+          "rounded": 218,
+          "rounded_before": 196,
+          "matched": 166,
+          "similar_speed": [
+            [
+              0.251841,
+              85.689138,
+              343.391123,
+              6.433735
+            ],
+            [
+              0.253694,
+              97.231209,
+              385.068364,
+              8.084337
+            ]
+          ],
+          "common": 197,
+          "second": [
+            [
+              226.09766,
+              30.135792,
+              42.371517
+            ],
+            [
+              200.87432,
+              29.908561,
+              44.457598
+            ]
+          ],
+          "radius_delta_mm": [
+            -3.0563590841906416,
+            0.3108593025179154,
+            3.041695754439571
+          ]
+        }
+      },
+      "first": {
+        "power": {
+          "gains": [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            2,
+            2,
+            0,
+            0,
+            0
+          ],
+          "net": -1,
+          "omitted": -1,
+          "rooms": [
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "combined": {
+          "gains": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          "net": -1,
+          "omitted": -1,
+          "rooms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0
+          ]
+        },
+        "combined50": {
+          "gains": [
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "net": 1,
+          "omitted": 0,
+          "rooms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "movement": {
+          "changed": 164,
+          "before": 117,
+          "rounded": 164,
+          "rounded_before": 88,
+          "matched": 215,
+          "similar_speed": [
+            [
+              0.253559,
+              84.825015,
+              339.031731,
+              6.372093
+            ],
+            [
+              0.253153,
+              85.117067,
+              340.6004,
+              6.24186
+            ]
+          ],
+          "common": 198,
+          "second": [
+            [
+              225.529953,
+              30.365587,
+              42.42616
+            ],
+            [
+              224.700738,
+              30.31678,
+              42.371349
+            ]
+          ],
+          "radius_delta_mm": [
+            -0.11886025155385498,
+            0.0,
+            0.3218906402020759
+          ]
+        }
+      },
+      "zero": {
+        "power": {
+          "gains": [
+            5,
+            5,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            12,
+            5,
+            0,
+            0,
+            0
+          ],
+          "net": 0,
+          "omitted": -4,
+          "rooms": [
+            0,
+            0,
+            -3,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0
+          ]
+        },
+        "combined": {
+          "gains": [
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            5,
+            1,
+            0,
+            0,
+            0
+          ],
+          "net": -1,
+          "omitted": -1,
+          "rooms": [
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "combined50": {
+          "gains": [
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "losses": [
+            3,
+            2,
+            0,
+            0,
+            0
+          ],
+          "net": -2,
+          "omitted": -2,
+          "rooms": [
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "movement": {
+          "changed": 218,
+          "before": 198,
+          "rounded": 218,
+          "rounded_before": 196,
+          "matched": 185,
+          "similar_speed": [
+            [
+              0.253676,
+              85.178987,
+              339.921229,
+              6.324324
+            ],
+            [
+              0.254484,
+              89.702021,
+              356.681111,
+              7.610811
+            ]
+          ],
+          "common": 196,
+          "second": [
+            [
+              226.675239,
+              29.909247,
+              42.321473
+            ],
+            [
+              236.856718,
+              29.591131,
+              43.4189
+            ]
+          ],
+          "radius_delta_mm": [
+            -1.2362937606622584,
+            0.08880776185912764,
+            2.187104710565757
+          ]
+        }
+      },
+      "reversed": {
+        "power": {
+          "gains": [
+            11,
+            8,
+            1,
+            0,
+            0
+          ],
+          "losses": [
+            6,
+            3,
+            0,
+            0,
+            0
+          ],
+          "net": 5,
+          "omitted": 0,
+          "rooms": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0
+          ]
+        },
+        "combined": {
+          "gains": [
+            7,
+            4,
+            1,
+            0,
+            0
+          ],
+          "losses": [
+            5,
+            1,
+            0,
+            0,
+            0
+          ],
+          "net": 3,
+          "omitted": 1,
+          "rooms": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "combined50": {
+          "gains": [
+            7,
+            3,
+            1,
+            0,
+            0
+          ],
+          "losses": [
+            4,
+            1,
+            0,
+            0,
+            0
+          ],
+          "net": 2,
+          "omitted": 0,
+          "rooms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "movement": {
+          "changed": 218,
+          "before": 196,
+          "rounded": 218,
+          "rounded_before": 196,
+          "matched": 156,
+          "similar_speed": [
+            [
+              0.251571,
+              85.962764,
+              344.657914,
+              6.423077
+            ],
+            [
+              0.249646,
+              85.512232,
+              345.728301,
+              6.820513
+            ]
+          ],
+          "common": 195,
+          "second": [
+            [
+              227.291524,
+              29.677352,
+              42.22916
+            ],
+            [
+              226.030746,
+              29.974696,
+              42.35055
+            ]
+          ],
+          "radius_delta_mm": [
+            -2.944678198760608,
+            0.025151515568474364,
+            2.440476633415199
+          ]
+        }
+      }
+    }
+  },
+  "verified": 122880,
+  "distinct": 1888,
+  "contacts": {
+    "all": {
+      "2": {
+        "shared": 223,
+        "offers": 256,
+        "means": {
+          "ordinary": [
+            237.31840068873254,
+            30.2998330338399,
+            42.90352231946393
+          ],
+          "lateral": [
+            217.96790137521333,
+            29.682929187944918,
+            41.73618851924551
+          ],
+          "current": [
+            230.4837304515493,
+            29.781027703113104,
+            43.14421544033076
+          ],
+          "learned": [
+            221.7741936700303,
+            30.049898360229836,
+            41.91240533527607
+          ]
+        }
+      },
+      "3": {
+        "shared": 150,
+        "offers": 256,
+        "means": {
+          "ordinary": [
+            51.25384577000598,
+            39.7032309770302,
+            18.005191852603073
+          ],
+          "lateral": [
+            35.33514788990952,
+            33.45103476570125,
+            16.96379826585737
+          ],
+          "current": [
+            46.66293811354024,
+            38.61557224998429,
+            17.609986824379956
+          ],
+          "learned": [
+            43.28262800847045,
+            34.32586235661041,
+            17.347412318579977
+          ]
+        }
+      }
+    },
+    "later": {
+      "2": {
+        "shared": 195,
+        "offers": 224,
+        "means": {
+          "ordinary": [
+            243.64630043744344,
+            29.922253934302255,
+            43.29629182352685
+          ],
+          "lateral": [
+            222.5353968465607,
+            29.307617849078586,
+            42.121599146401756
+          ],
+          "current": [
+            237.42698294313416,
+            29.385166790515285,
+            43.655151090128285
+          ],
+          "learned": [
+            226.83702823207605,
+            29.677181611328216,
+            42.2420755873404
+          ]
+        }
+      },
+      "3": {
+        "shared": 133,
+        "offers": 224,
+        "means": {
+          "ordinary": [
+            53.39792795502762,
+            39.65155658959136,
+            18.323891516688633
+          ],
+          "lateral": [
+            34.908022934560286,
+            32.7411079001377,
+            17.226603908395262
+          ],
+          "current": [
+            46.02266236885862,
+            38.45174508157915,
+            17.878503426910253
+          ],
+          "learned": [
+            42.552855218261456,
+            33.557954046487076,
+            17.605053937886506
+          ]
+        }
+      }
+    }
+  },
+  "pairs": {
+    "all": {
+      "ordinary": {
+        "combined": {
+          "offered": 128,
+          "one": [
+            56,
+            6,
+            0,
+            0
+          ],
+          "other": [
+            38,
+            2,
+            0,
+            0
+          ],
+          "both": [
+            38,
+            2,
+            0,
+            0
+          ],
+          "either": [
+            56,
+            6,
+            0,
+            0
+          ],
+          "modes_differ": [
+            18,
+            4,
+            0,
+            0
+          ]
+        },
+        "combined50": {
+          "offered": 128,
+          "one": [
+            45,
+            6,
+            0,
+            0
+          ],
+          "other": [
+            32,
+            0,
+            0,
+            0
+          ],
+          "both": [
+            32,
+            0,
+            0,
+            0
+          ],
+          "either": [
+            45,
+            6,
+            0,
+            0
+          ],
+          "modes_differ": [
+            13,
+            6,
+            0,
+            0
+          ]
+        }
+      },
+      "lateral": {
+        "combined": {
+          "offered": 128,
+          "one": [
+            49,
+            5,
+            1,
+            0
+          ],
+          "other": [
+            38,
+            1,
+            0,
+            0
+          ],
+          "both": [
+            38,
+            1,
+            0,
+            0
+          ],
+          "either": [
+            49,
+            5,
+            1,
+            0
+          ],
+          "modes_differ": [
+            11,
+            4,
+            1,
+            0
+          ]
+        },
+        "combined50": {
+          "offered": 128,
+          "one": [
+            42,
+            5,
+            1,
+            0
+          ],
+          "other": [
+            30,
+            0,
+            0,
+            0
+          ],
+          "both": [
+            30,
+            0,
+            0,
+            0
+          ],
+          "either": [
+            42,
+            5,
+            1,
+            0
+          ],
+          "modes_differ": [
+            12,
+            5,
+            1,
+            0
+          ]
+        }
+      },
+      "current": {
+        "combined": {
+          "offered": 128,
+          "one": [
+            50,
+            6,
+            1,
+            0
+          ],
+          "other": [
+            39,
+            3,
+            0,
+            0
+          ],
+          "both": [
+            39,
+            3,
+            0,
+            0
+          ],
+          "either": [
+            50,
+            6,
+            1,
+            0
+          ],
+          "modes_differ": [
+            11,
+            3,
+            1,
+            0
+          ]
+        },
+        "combined50": {
+          "offered": 128,
+          "one": [
+            43,
+            5,
+            1,
+            0
+          ],
+          "other": [
+            31,
+            1,
+            0,
+            0
+          ],
+          "both": [
+            31,
+            1,
+            0,
+            0
+          ],
+          "either": [
+            43,
+            5,
+            1,
+            0
+          ],
+          "modes_differ": [
+            12,
+            4,
+            1,
+            0
+          ]
+        }
+      },
+      "learned": {
+        "combined": {
+          "offered": 128,
+          "one": [
+            49,
+            5,
+            1,
+            0
+          ],
+          "other": [
+            37,
+            1,
+            0,
+            0
+          ],
+          "both": [
+            37,
+            1,
+            0,
+            0
+          ],
+          "either": [
+            49,
+            5,
+            1,
+            0
+          ],
+          "modes_differ": [
+            12,
+            4,
+            1,
+            0
+          ]
+        },
+        "combined50": {
+          "offered": 128,
+          "one": [
+            43,
+            3,
+            1,
+            0
+          ],
+          "other": [
+            30,
+            1,
+            0,
+            0
+          ],
+          "both": [
+            30,
+            1,
+            0,
+            0
+          ],
+          "either": [
+            43,
+            3,
+            1,
+            0
+          ],
+          "modes_differ": [
+            13,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      "frozen": {
+        "combined": {
+          "offered": 128,
+          "one": [
+            54,
+            5,
+            1,
+            0
+          ],
+          "other": [
+            39,
+            1,
+            0,
+            0
+          ],
+          "both": [
+            39,
+            1,
+            0,
+            0
+          ],
+          "either": [
+            54,
+            5,
+            1,
+            0
+          ],
+          "modes_differ": [
+            15,
+            4,
+            1,
+            0
+          ]
+        },
+        "combined50": {
+          "offered": 128,
+          "one": [
+            45,
+            4,
+            1,
+            0
+          ],
+          "other": [
+            31,
+            1,
+            0,
+            0
+          ],
+          "both": [
+            31,
+            1,
+            0,
+            0
+          ],
+          "either": [
+            45,
+            4,
+            1,
+            0
+          ],
+          "modes_differ": [
+            14,
+            3,
+            1,
+            0
+          ]
+        }
+      },
+      "first": {
+        "combined": {
+          "offered": 128,
+          "one": [
+            51,
+            6,
+            1,
+            0
+          ],
+          "other": [
+            37,
+            1,
+            0,
+            0
+          ],
+          "both": [
+            37,
+            1,
+            0,
+            0
+          ],
+          "either": [
+            51,
+            6,
+            1,
+            0
+          ],
+          "modes_differ": [
+            14,
+            5,
+            1,
+            0
+          ]
+        },
+        "combined50": {
+          "offered": 128,
+          "one": [
+            42,
+            3,
+            1,
+            0
+          ],
+          "other": [
+            30,
+            0,
+            0,
+            0
+          ],
+          "both": [
+            30,
+            0,
+            0,
+            0
+          ],
+          "either": [
+            42,
+            3,
+            1,
+            0
+          ],
+          "modes_differ": [
+            12,
+            3,
+            1,
+            0
+          ]
+        }
+      },
+      "zero": {
+        "combined": {
+          "offered": 128,
+          "one": [
+            49,
+            6,
+            1,
+            0
+          ],
+          "other": [
+            38,
+            1,
+            0,
+            0
+          ],
+          "both": [
+            38,
+            1,
+            0,
+            0
+          ],
+          "either": [
+            49,
+            6,
+            1,
+            0
+          ],
+          "modes_differ": [
+            11,
+            5,
+            1,
+            0
+          ]
+        },
+        "combined50": {
+          "offered": 128,
+          "one": [
+            42,
+            5,
+            1,
+            0
+          ],
+          "other": [
+            30,
+            1,
+            0,
+            0
+          ],
+          "both": [
+            30,
+            1,
+            0,
+            0
+          ],
+          "either": [
+            42,
+            5,
+            1,
+            0
+          ],
+          "modes_differ": [
+            12,
+            4,
+            1,
+            0
+          ]
+        }
+      },
+      "reversed": {
+        "combined": {
+          "offered": 128,
+          "one": [
+            48,
+            3,
+            0,
+            0
+          ],
+          "other": [
+            36,
+            0,
+            0,
+            0
+          ],
+          "both": [
+            36,
+            0,
+            0,
+            0
+          ],
+          "either": [
+            48,
+            3,
+            0,
+            0
+          ],
+          "modes_differ": [
+            12,
+            3,
+            0,
+            0
+          ]
+        },
+        "combined50": {
+          "offered": 128,
+          "one": [
+            41,
+            2,
+            0,
+            0
+          ],
+          "other": [
+            29,
+            0,
+            0,
+            0
+          ],
+          "both": [
+            29,
+            0,
+            0,
+            0
+          ],
+          "either": [
+            41,
+            2,
+            0,
+            0
+          ],
+          "modes_differ": [
+            12,
+            2,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "later": {
+      "ordinary": {
+        "combined": {
+          "offered": 112,
+          "one": [
+            50,
+            6,
+            0,
+            0
+          ],
+          "other": [
+            35,
+            2,
+            0,
+            0
+          ],
+          "both": [
+            35,
+            2,
+            0,
+            0
+          ],
+          "either": [
+            50,
+            6,
+            0,
+            0
+          ],
+          "modes_differ": [
+            15,
+            4,
+            0,
+            0
+          ]
+        },
+        "combined50": {
+          "offered": 112,
+          "one": [
+            40,
+            6,
+            0,
+            0
+          ],
+          "other": [
+            29,
+            0,
+            0,
+            0
+          ],
+          "both": [
+            29,
+            0,
+            0,
+            0
+          ],
+          "either": [
+            40,
+            6,
+            0,
+            0
+          ],
+          "modes_differ": [
+            11,
+            6,
+            0,
+            0
+          ]
+        }
+      },
+      "lateral": {
+        "combined": {
+          "offered": 112,
+          "one": [
+            44,
+            5,
+            1,
+            0
+          ],
+          "other": [
+            35,
+            1,
+            0,
+            0
+          ],
+          "both": [
+            35,
+            1,
+            0,
+            0
+          ],
+          "either": [
+            44,
+            5,
+            1,
+            0
+          ],
+          "modes_differ": [
+            9,
+            4,
+            1,
+            0
+          ]
+        },
+        "combined50": {
+          "offered": 112,
+          "one": [
+            37,
+            5,
+            1,
+            0
+          ],
+          "other": [
+            27,
+            0,
+            0,
+            0
+          ],
+          "both": [
+            27,
+            0,
+            0,
+            0
+          ],
+          "either": [
+            37,
+            5,
+            1,
+            0
+          ],
+          "modes_differ": [
+            10,
+            5,
+            1,
+            0
+          ]
+        }
+      },
+      "current": {
+        "combined": {
+          "offered": 112,
+          "one": [
+            45,
+            6,
+            1,
+            0
+          ],
+          "other": [
+            36,
+            3,
+            0,
+            0
+          ],
+          "both": [
+            36,
+            3,
+            0,
+            0
+          ],
+          "either": [
+            45,
+            6,
+            1,
+            0
+          ],
+          "modes_differ": [
+            9,
+            3,
+            1,
+            0
+          ]
+        },
+        "combined50": {
+          "offered": 112,
+          "one": [
+            38,
+            5,
+            1,
+            0
+          ],
+          "other": [
+            28,
+            1,
+            0,
+            0
+          ],
+          "both": [
+            28,
+            1,
+            0,
+            0
+          ],
+          "either": [
+            38,
+            5,
+            1,
+            0
+          ],
+          "modes_differ": [
+            10,
+            4,
+            1,
+            0
+          ]
+        }
+      },
+      "learned": {
+        "combined": {
+          "offered": 112,
+          "one": [
+            44,
+            5,
+            1,
+            0
+          ],
+          "other": [
+            34,
+            1,
+            0,
+            0
+          ],
+          "both": [
+            34,
+            1,
+            0,
+            0
+          ],
+          "either": [
+            44,
+            5,
+            1,
+            0
+          ],
+          "modes_differ": [
+            10,
+            4,
+            1,
+            0
+          ]
+        },
+        "combined50": {
+          "offered": 112,
+          "one": [
+            38,
+            3,
+            1,
+            0
+          ],
+          "other": [
+            27,
+            1,
+            0,
+            0
+          ],
+          "both": [
+            27,
+            1,
+            0,
+            0
+          ],
+          "either": [
+            38,
+            3,
+            1,
+            0
+          ],
+          "modes_differ": [
+            11,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      "frozen": {
+        "combined": {
+          "offered": 112,
+          "one": [
+            49,
+            5,
+            1,
+            0
+          ],
+          "other": [
+            36,
+            1,
+            0,
+            0
+          ],
+          "both": [
+            36,
+            1,
+            0,
+            0
+          ],
+          "either": [
+            49,
+            5,
+            1,
+            0
+          ],
+          "modes_differ": [
+            13,
+            4,
+            1,
+            0
+          ]
+        },
+        "combined50": {
+          "offered": 112,
+          "one": [
+            40,
+            4,
+            1,
+            0
+          ],
+          "other": [
+            28,
+            1,
+            0,
+            0
+          ],
+          "both": [
+            28,
+            1,
+            0,
+            0
+          ],
+          "either": [
+            40,
+            4,
+            1,
+            0
+          ],
+          "modes_differ": [
+            12,
+            3,
+            1,
+            0
+          ]
+        }
+      },
+      "first": {
+        "combined": {
+          "offered": 112,
+          "one": [
+            46,
+            6,
+            1,
+            0
+          ],
+          "other": [
+            34,
+            1,
+            0,
+            0
+          ],
+          "both": [
+            34,
+            1,
+            0,
+            0
+          ],
+          "either": [
+            46,
+            6,
+            1,
+            0
+          ],
+          "modes_differ": [
+            12,
+            5,
+            1,
+            0
+          ]
+        },
+        "combined50": {
+          "offered": 112,
+          "one": [
+            37,
+            3,
+            1,
+            0
+          ],
+          "other": [
+            27,
+            0,
+            0,
+            0
+          ],
+          "both": [
+            27,
+            0,
+            0,
+            0
+          ],
+          "either": [
+            37,
+            3,
+            1,
+            0
+          ],
+          "modes_differ": [
+            10,
+            3,
+            1,
+            0
+          ]
+        }
+      },
+      "zero": {
+        "combined": {
+          "offered": 112,
+          "one": [
+            44,
+            6,
+            1,
+            0
+          ],
+          "other": [
+            35,
+            1,
+            0,
+            0
+          ],
+          "both": [
+            35,
+            1,
+            0,
+            0
+          ],
+          "either": [
+            44,
+            6,
+            1,
+            0
+          ],
+          "modes_differ": [
+            9,
+            5,
+            1,
+            0
+          ]
+        },
+        "combined50": {
+          "offered": 112,
+          "one": [
+            37,
+            5,
+            1,
+            0
+          ],
+          "other": [
+            27,
+            1,
+            0,
+            0
+          ],
+          "both": [
+            27,
+            1,
+            0,
+            0
+          ],
+          "either": [
+            37,
+            5,
+            1,
+            0
+          ],
+          "modes_differ": [
+            10,
+            4,
+            1,
+            0
+          ]
+        }
+      },
+      "reversed": {
+        "combined": {
+          "offered": 112,
+          "one": [
+            43,
+            3,
+            0,
+            0
+          ],
+          "other": [
+            33,
+            0,
+            0,
+            0
+          ],
+          "both": [
+            33,
+            0,
+            0,
+            0
+          ],
+          "either": [
+            43,
+            3,
+            0,
+            0
+          ],
+          "modes_differ": [
+            10,
+            3,
+            0,
+            0
+          ]
+        },
+        "combined50": {
+          "offered": 112,
+          "one": [
+            36,
+            2,
+            0,
+            0
+          ],
+          "other": [
+            26,
+            0,
+            0,
+            0
+          ],
+          "both": [
+            26,
+            0,
+            0,
+            0
+          ],
+          "either": [
+            36,
+            2,
+            0,
+            0
+          ],
+          "modes_differ": [
+            10,
+            2,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "propagation": {
+    "first": {
+      "offers": 32,
+      "change": {
+        "n": 32,
+        "different": [
+          0,
+          0
+        ],
+        "mean": [
+          0.0,
+          0.0
+        ]
+      },
+      "plus_one": {
+        "n": 32,
+        "different": [
+          28,
+          6
+        ],
+        "mean": [
+          0.9375,
+          0.1875
+        ]
+      },
+      "plus_three": {
+        "n": 32,
+        "different": [
+          26,
+          20
+        ],
+        "mean": [
+          2.75,
+          0.625
+        ]
+      },
+      "second": {
+        "n": 28,
+        "different": [
+          18,
+          22
+        ],
+        "mean": [
+          4.035714285714286,
+          1.9285714285714286
+        ]
+      },
+      "third": {
+        "n": 17,
+        "different": [
+          16,
+          16
+        ],
+        "mean": [
+          6.117647058823529,
+          3.1176470588235294
+        ]
+      }
+    },
+    "later": {
+      "offers": 224,
+      "change": {
+        "n": 218,
+        "different": [
+          31,
+          0
+        ],
+        "mean": [
+          0.17889908256880735,
+          0.0
+        ]
+      },
+      "plus_one": {
+        "n": 218,
+        "different": [
+          131,
+          64
+        ],
+        "mean": [
+          1.536697247706422,
+          0.30275229357798167
+        ]
+      },
+      "plus_three": {
+        "n": 218,
+        "different": [
+          193,
+          135
+        ],
+        "mean": [
+          4.376146788990826,
+          0.8761467889908257
+        ]
+      },
+      "second": {
+        "n": 198,
+        "different": [
+          180,
+          168
+        ],
+        "mean": [
+          6.0606060606060606,
+          4.191919191919192
+        ]
+      },
+      "third": {
+        "n": 156,
+        "different": [
+          149,
+          146
+        ],
+        "mean": [
+          8.794871794871796,
+          8.134615384615385
+        ]
+      }
+    }
+  },
+  "reserves": {
+    "ordinary": {
+      "first": {
+        "reads": 760,
+        "up": 282,
+        "down": 337,
+        "either": 462,
+        "both": 157,
+        "changed": 0,
+        "rate": 390,
+        "acceleration": 643,
+        "edge": 204
+      },
+      "later": {
+        "reads": 5351,
+        "up": 1850,
+        "down": 1625,
+        "either": 2927,
+        "both": 548,
+        "changed": 0,
+        "rate": 1793,
+        "acceleration": 4075,
+        "edge": 2726
+      }
+    },
+    "lateral": {
+      "first": {
+        "reads": 759,
+        "up": 391,
+        "down": 407,
+        "either": 593,
+        "both": 205,
+        "changed": 0,
+        "rate": 289,
+        "acceleration": 555,
+        "edge": 300
+      },
+      "later": {
+        "reads": 5633,
+        "up": 3123,
+        "down": 2920,
+        "either": 4829,
+        "both": 1214,
+        "changed": 0,
+        "rate": 1281,
+        "acceleration": 3338,
+        "edge": 3352
+      }
+    },
+    "current": {
+      "first": {
+        "reads": 764,
+        "up": 376,
+        "down": 359,
+        "either": 601,
+        "both": 134,
+        "changed": 422,
+        "rate": 256,
+        "acceleration": 548,
+        "edge": 325
+      },
+      "later": {
+        "reads": 5410,
+        "up": 2585,
+        "down": 2029,
+        "either": 3842,
+        "both": 772,
+        "changed": 2925,
+        "rate": 1404,
+        "acceleration": 3093,
+        "edge": 3080
+      }
+    },
+    "learned": {
+      "first": {
+        "reads": 765,
+        "up": 335,
+        "down": 436,
+        "either": 623,
+        "both": 148,
+        "changed": 426,
+        "rate": 287,
+        "acceleration": 579,
+        "edge": 262
+      },
+      "later": {
+        "reads": 5620,
+        "up": 2668,
+        "down": 3062,
+        "either": 4878,
+        "both": 852,
+        "changed": 3716,
+        "rate": 1360,
+        "acceleration": 3280,
+        "edge": 2622
+      }
+    },
+    "frozen": {
+      "first": {
+        "reads": 765,
+        "up": 335,
+        "down": 436,
+        "either": 623,
+        "both": 148,
+        "changed": 426,
+        "rate": 287,
+        "acceleration": 579,
+        "edge": 262
+      },
+      "later": {
+        "reads": 5478,
+        "up": 2615,
+        "down": 2750,
+        "either": 4414,
+        "both": 951,
+        "changed": 2972,
+        "rate": 1981,
+        "acceleration": 4020,
+        "edge": 1777
+      }
+    },
+    "first": {
+      "first": {
+        "reads": 765,
+        "up": 335,
+        "down": 436,
+        "either": 623,
+        "both": 148,
+        "changed": 426,
+        "rate": 287,
+        "acceleration": 579,
+        "edge": 262
+      },
+      "later": {
+        "reads": 5615,
+        "up": 2658,
+        "down": 3022,
+        "either": 4844,
+        "both": 836,
+        "changed": 3677,
+        "rate": 1371,
+        "acceleration": 3312,
+        "edge": 2650
+      }
+    },
+    "zero": {
+      "first": {
+        "reads": 765,
+        "up": 335,
+        "down": 436,
+        "either": 623,
+        "both": 148,
+        "changed": 426,
+        "rate": 287,
+        "acceleration": 579,
+        "edge": 262
+      },
+      "later": {
+        "reads": 5395,
+        "up": 2552,
+        "down": 2105,
+        "either": 3899,
+        "both": 758,
+        "changed": 2492,
+        "rate": 1427,
+        "acceleration": 3448,
+        "edge": 2554
+      }
+    },
+    "reversed": {
+      "first": {
+        "reads": 765,
+        "up": 335,
+        "down": 436,
+        "either": 623,
+        "both": 148,
+        "changed": 426,
+        "rate": 287,
+        "acceleration": 579,
+        "edge": 262
+      },
+      "later": {
+        "reads": 5258,
+        "up": 2300,
+        "down": 2498,
+        "either": 3770,
+        "both": 1028,
+        "changed": 2755,
+        "rate": 1490,
+        "acceleration": 3214,
+        "edge": 2351
+      }
+    }
+  },
+  "checks": {
+    "ordinary": {
+      "robust": false,
+      "openings": false,
+      "triples": true,
+      "strict": false,
+      "turns": true,
+      "jerk": true,
+      "coast": false
+    },
+    "lateral": {
+      "robust": false,
+      "openings": false,
+      "triples": true,
+      "strict": false,
+      "turns": true,
+      "jerk": true,
+      "coast": false
+    },
+    "current": {
+      "robust": false,
+      "openings": false,
+      "triples": true,
+      "strict": false,
+      "turns": true,
+      "jerk": true,
+      "coast": false
+    },
+    "frozen": {
+      "robust": false,
+      "openings": false,
+      "triples": true,
+      "strict": false,
+      "turns": true,
+      "jerk": true,
+      "coast": true
+    },
+    "first": {
+      "robust": false,
+      "openings": false,
+      "triples": true,
+      "strict": true,
+      "turns": true,
+      "jerk": true,
+      "coast": true
+    },
+    "zero": {
+      "robust": false,
+      "openings": false,
+      "triples": true,
+      "strict": false,
+      "turns": true,
+      "jerk": true,
+      "coast": false
+    },
+    "reversed": {
+      "robust": true,
+      "openings": true,
+      "triples": true,
+      "strict": true,
+      "turns": true,
+      "jerk": true,
+      "coast": false
+    }
+  },
+  "active_cpu": 128.605370887,
+  "audit_cpu": 54.255019657999995
+}
