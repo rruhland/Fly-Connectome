@@ -1,0 +1,3191 @@
+{
+  "archive_sha256": "06ee032139d6f683c13e6721c5107db851db1f6da7be925563ac56a9ab3c1e89",
+  "bytes": 183304,
+  "errors": {
+    "arcs": 0.0,
+    "body": 8.881784197001252e-16,
+    "lag": 3.3306690738754696e-16,
+    "lateral": 8.326672684688674e-17,
+    "matrix": 0.0,
+    "posture": 4.440892098500626e-16,
+    "rhs": 0.0
+  },
+  "frozen_verified_reads": 1680,
+  "read_only_branch": "aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91",
+  "replay": {
+    "carry": {
+      "active": 687,
+      "active_offers": 23,
+      "changed_from_first": 15,
+      "changed_from_prior": 23,
+      "changed_vs_first": 222,
+      "changed_vs_frozen": 396,
+      "changed_vs_issue": 0,
+      "curve_updates": 23,
+      "later": 19,
+      "later_mae_mm_s": {
+        "carry": 25.9143,
+        "first": 26.0621,
+        "frozen": 157.2702,
+        "opposite": 304.7634
+      },
+      "missing_reference": 174,
+      "missing_reference_offers": 14,
+      "offers": 28,
+      "overlap": 687,
+      "posture_mismatch": 20,
+      "posture_updates": 23,
+      "prestart": 323,
+      "reads": 1680,
+      "short_active": 6,
+      "short_update": 6
+    },
+    "neutral": {
+      "active": 667,
+      "active_offers": 22,
+      "changed_from_first": 12,
+      "changed_from_prior": 23,
+      "changed_vs_first": 177,
+      "changed_vs_frozen": 395,
+      "changed_vs_issue": 0,
+      "curve_updates": 22,
+      "later": 18,
+      "later_mae_mm_s": {
+        "carry": 26.2537,
+        "first": 23.8126,
+        "frozen": 156.592,
+        "opposite": 303.4013
+      },
+      "offers": 28,
+      "overlap": 667,
+      "posture_updates": 22,
+      "prestart": 323,
+      "reads": 1680,
+      "shifted_clock": 3,
+      "shifted_clock_offers": 2,
+      "short_active": 6,
+      "short_update": 6
+    },
+    "old_carry": {
+      "active": 3952,
+      "active_offers": 120,
+      "changed_from_first": 76,
+      "changed_from_prior": 112,
+      "changed_vs_first": 1210,
+      "changed_vs_frozen": 2244,
+      "changed_vs_issue": 0,
+      "curve_updates": 120,
+      "later": 100,
+      "later_mae_mm_s": {
+        "carry": 27.3641,
+        "first": 31.8061,
+        "frozen": 139.0152,
+        "opposite": 264.2836
+      },
+      "missing_reference": 687,
+      "missing_reference_offers": 58,
+      "offers": 136,
+      "overlap": 3952,
+      "posture_mismatch": 99,
+      "posture_updates": 120,
+      "prestart": 1586,
+      "reads": 8160,
+      "short_active": 39,
+      "short_update": 39
+    },
+    "old_neutral": {
+      "active": 3770,
+      "active_offers": 121,
+      "changed_from_first": 76,
+      "changed_from_prior": 108,
+      "changed_vs_first": 1124,
+      "changed_vs_frozen": 2158,
+      "changed_vs_issue": 0,
+      "curve_updates": 121,
+      "later": 101,
+      "later_mae_mm_s": {
+        "carry": 28.4748,
+        "first": 31.4608,
+        "frozen": 140.3974,
+        "opposite": 268.129
+      },
+      "offers": 136,
+      "overlap": 3770,
+      "posture_updates": 121,
+      "prestart": 1586,
+      "reads": 8160,
+      "shifted_clock": 8,
+      "shifted_clock_offers": 6,
+      "short_active": 39,
+      "short_update": 39
+    }
+  },
+  "responsive": {
+    "all": {
+      "changes": [
+        {
+          "carry": [
+            -12,
+            12,
+            7
+          ],
+          "frozen": [
+            -12,
+            12,
+            12
+          ],
+          "measured_read": 8,
+          "offer": 2,
+          "power": [
+            1,
+            1
+          ],
+          "previous": [
+            -4,
+            4,
+            4
+          ],
+          "read": 7,
+          "room": "desk-0"
+        },
+        {
+          "carry": [
+            -12,
+            12,
+            5
+          ],
+          "frozen": [
+            -12,
+            12,
+            12
+          ],
+          "measured_read": 7,
+          "offer": 3,
+          "power": [
+            0,
+            0
+          ],
+          "previous": [
+            -4,
+            4,
+            4
+          ],
+          "read": 6,
+          "room": "desk-0"
+        },
+        {
+          "carry": [
+            -4,
+            4,
+            4
+          ],
+          "frozen": [
+            1,
+            4,
+            4
+          ],
+          "measured_read": 7,
+          "offer": 4,
+          "power": [
+            1,
+            1
+          ],
+          "previous": [
+            0,
+            0,
+            0
+          ],
+          "read": 5,
+          "room": "desk-0"
+        },
+        {
+          "carry": [
+            -4,
+            2,
+            1
+          ],
+          "frozen": [
+            -4,
+            4,
+            2
+          ],
+          "measured_read": 6,
+          "offer": 6,
+          "power": [
+            0,
+            0
+          ],
+          "previous": [
+            0,
+            0,
+            0
+          ],
+          "read": 5,
+          "room": "desk-0"
+        },
+        {
+          "carry": [
+            -12,
+            8,
+            6
+          ],
+          "frozen": [
+            -12,
+            12,
+            12
+          ],
+          "measured_read": 7,
+          "offer": 7,
+          "power": [
+            0,
+            0
+          ],
+          "previous": [
+            -4,
+            4,
+            4
+          ],
+          "read": 6,
+          "room": "desk-0"
+        },
+        {
+          "carry": [
+            -12,
+            6,
+            5
+          ],
+          "frozen": [
+            -12,
+            12,
+            12
+          ],
+          "measured_read": 7,
+          "offer": 8,
+          "power": [
+            0,
+            0
+          ],
+          "previous": [
+            -4,
+            4,
+            4
+          ],
+          "read": 6,
+          "room": "desk-0"
+        },
+        {
+          "carry": [
+            -4,
+            4,
+            4
+          ],
+          "frozen": [
+            0,
+            4,
+            4
+          ],
+          "measured_read": 8,
+          "offer": 2,
+          "power": [
+            1,
+            1
+          ],
+          "previous": [
+            0,
+            0,
+            0
+          ],
+          "read": 5,
+          "room": "desk-1"
+        },
+        {
+          "carry": [
+            -12,
+            12,
+            4
+          ],
+          "frozen": [
+            -12,
+            12,
+            12
+          ],
+          "measured_read": 8,
+          "offer": 3,
+          "power": [
+            0,
+            0
+          ],
+          "previous": [
+            -4,
+            4,
+            4
+          ],
+          "read": 7,
+          "room": "desk-1"
+        },
+        {
+          "carry": [
+            -12,
+            10,
+            4
+          ],
+          "frozen": [
+            -12,
+            12,
+            12
+          ],
+          "measured_read": 7,
+          "offer": 5,
+          "power": [
+            0,
+            0
+          ],
+          "previous": [
+            -4,
+            4,
+            4
+          ],
+          "read": 6,
+          "room": "desk-1"
+        },
+        {
+          "carry": [
+            -12,
+            12,
+            4
+          ],
+          "frozen": [
+            -12,
+            12,
+            12
+          ],
+          "measured_read": 8,
+          "offer": 7,
+          "power": [
+            0,
+            0
+          ],
+          "previous": [
+            -4,
+            4,
+            4
+          ],
+          "read": 7,
+          "room": "desk-1"
+        },
+        {
+          "carry": [
+            -12,
+            12,
+            4
+          ],
+          "frozen": [
+            -12,
+            12,
+            10
+          ],
+          "measured_read": 8,
+          "offer": 8,
+          "power": [
+            0,
+            0
+          ],
+          "previous": [
+            -4,
+            4,
+            4
+          ],
+          "read": 7,
+          "room": "desk-1"
+        },
+        {
+          "carry": [
+            4,
+            4,
+            4
+          ],
+          "frozen": [
+            2,
+            4,
+            4
+          ],
+          "measured_read": 8,
+          "offer": 4,
+          "power": [
+            1,
+            1
+          ],
+          "previous": [
+            0,
+            0,
+            0
+          ],
+          "read": 5,
+          "room": "shift-0"
+        },
+        {
+          "carry": [
+            -12,
+            12,
+            11
+          ],
+          "frozen": [
+            -12,
+            12,
+            12
+          ],
+          "measured_read": 9,
+          "offer": 5,
+          "power": [
+            1,
+            1
+          ],
+          "previous": [
+            -4,
+            4,
+            4
+          ],
+          "read": 6,
+          "room": "shift-0"
+        },
+        {
+          "carry": [
+            1,
+            4,
+            3
+          ],
+          "frozen": [
+            -2,
+            4,
+            4
+          ],
+          "measured_read": 8,
+          "offer": 6,
+          "power": [
+            1,
+            1
+          ],
+          "previous": [
+            0,
+            0,
+            0
+          ],
+          "read": 5,
+          "room": "shift-0"
+        },
+        {
+          "carry": [
+            4,
+            3,
+            4
+          ],
+          "frozen": [
+            1,
+            4,
+            4
+          ],
+          "measured_read": 7,
+          "offer": 3,
+          "power": [
+            3,
+            3
+          ],
+          "previous": [
+            0,
+            0,
+            0
+          ],
+          "read": 6,
+          "room": "shift-1"
+        },
+        {
+          "carry": [
+            4,
+            4,
+            4
+          ],
+          "frozen": [
+            -2,
+            4,
+            4
+          ],
+          "measured_read": 7,
+          "offer": 4,
+          "power": [
+            3,
+            3
+          ],
+          "previous": [
+            0,
+            0,
+            0
+          ],
+          "read": 5,
+          "room": "shift-1"
+        },
+        {
+          "carry": [
+            3,
+            4,
+            3
+          ],
+          "frozen": [
+            -2,
+            4,
+            4
+          ],
+          "measured_read": 7,
+          "offer": 5,
+          "power": [
+            1,
+            1
+          ],
+          "previous": [
+            0,
+            0,
+            0
+          ],
+          "read": 5,
+          "room": "shift-1"
+        },
+        {
+          "carry": [
+            3,
+            4,
+            3
+          ],
+          "frozen": [
+            0,
+            4,
+            4
+          ],
+          "measured_read": 7,
+          "offer": 6,
+          "power": [
+            3,
+            3
+          ],
+          "previous": [
+            0,
+            0,
+            0
+          ],
+          "read": 5,
+          "room": "shift-1"
+        }
+      ],
+      "comparisons": {
+        "carry_neutral": {
+          "command_changed": 23,
+          "reach": [
+            {
+              "displaced": 1,
+              "gained": 0,
+              "net": -1,
+              "omitted": -1,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": -1,
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 1,
+              "gained": 1,
+              "net": 0,
+              "omitted": -1,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0,
+                "shift-0": 1,
+                "shift-1": -1
+              }
+            },
+            {
+              "displaced": 1,
+              "gained": 0,
+              "net": -1,
+              "omitted": -1,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0,
+                "shift-0": 0,
+                "shift-1": -1
+              }
+            },
+            {
+              "displaced": 1,
+              "gained": 1,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0,
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0,
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            }
+          ],
+          "starts_changed": 1
+        },
+        "carry_old_carry": {
+          "command_changed": 0,
+          "reach": [
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0,
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0,
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0,
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0,
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0,
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            }
+          ],
+          "starts_changed": 0
+        },
+        "neutral_old_neutral": {
+          "command_changed": 0,
+          "reach": [
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0,
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0,
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0,
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0,
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0,
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            }
+          ],
+          "starts_changed": 0
+        },
+        "neutral_reset": {
+          "command_changed": 18,
+          "reach": [
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0,
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0,
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0,
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0,
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0,
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            }
+          ],
+          "starts_changed": 0
+        }
+      },
+      "marks": {
+        "carry": {
+          "all": [
+            1952,
+            454,
+            5,
+            0
+          ],
+          "initial": [
+            330,
+            305,
+            0,
+            0
+          ]
+        },
+        "neutral": {
+          "all": [
+            1952,
+            455,
+            7,
+            0
+          ],
+          "initial": [
+            330,
+            305,
+            0,
+            0
+          ]
+        },
+        "reset": {
+          "all": [
+            1952,
+            457,
+            7,
+            0
+          ],
+          "initial": [
+            330,
+            305,
+            0,
+            0
+          ]
+        }
+      },
+      "scores": {
+        "carry": {
+          "all": {
+            "best": 4,
+            "held_counts": 9.090542011552678,
+            "issued": [
+              0.2030795311337439,
+              148.38553720281988,
+              614.2770714389699,
+              6.535714285714286
+            ],
+            "late": 0,
+            "measured": [
+              0.13606569098862623,
+              59.45508905336826,
+              360.74918761814206,
+              4.232142857142857
+            ],
+            "median": 0.0,
+            "offers": 28,
+            "power": 21,
+            "reach": [
+              13,
+              4,
+              3,
+              1,
+              0
+            ],
+            "waits": 5
+          },
+          "first": {
+            "best": 1,
+            "held_counts": 14.388606475494397,
+            "issued": [
+              0.18761579385638794,
+              119.9363960563709,
+              479.6499088509595,
+              4.625
+            ],
+            "late": 0,
+            "measured": [
+              0.13321301232570867,
+              49.88245886241431,
+              281.6861240872871,
+              2.25
+            ],
+            "median": 0.5,
+            "offers": 4,
+            "power": 2,
+            "reach": [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 1
+          },
+          "later": {
+            "best": 4,
+            "held_counts": 8.207531267562391,
+            "issued": [
+              0.2056568206799699,
+              153.12706072722804,
+              636.7149318703049,
+              6.854166666666667
+            ],
+            "late": 0,
+            "measured": [
+              0.1365411374324458,
+              61.05052741852725,
+              373.9263648732845,
+              4.5625
+            ],
+            "median": 0.0,
+            "offers": 24,
+            "power": 19,
+            "reach": [
+              11,
+              4,
+              3,
+              1,
+              0
+            ],
+            "waits": 4
+          }
+        },
+        "neutral": {
+          "all": {
+            "best": 4,
+            "held_counts": 9.429767416844054,
+            "issued": [
+              0.20191573620864714,
+              141.95682118411798,
+              564.7209077017179,
+              6.5
+            ],
+            "late": 0,
+            "measured": [
+              0.13535666089673465,
+              58.42321763544183,
+              339.6858950190696,
+              4.285714285714286
+            ],
+            "median": 0.5,
+            "offers": 28,
+            "power": 23,
+            "reach": [
+              14,
+              4,
+              4,
+              1,
+              0
+            ],
+            "waits": 6
+          },
+          "first": {
+            "best": 1,
+            "held_counts": 11.746064464747105,
+            "issued": [
+              0.19386971881653325,
+              122.5273519865259,
+              473.3904675805403,
+              5.25
+            ],
+            "late": 0,
+            "measured": [
+              0.13606187943140677,
+              51.59912684103419,
+              285.57969195990205,
+              3.0
+            ],
+            "median": 1.0,
+            "offers": 4,
+            "power": 3,
+            "reach": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 1
+          },
+          "later": {
+            "best": 4,
+            "held_counts": 9.043717908860213,
+            "issued": [
+              0.2032567391073328,
+              145.19506605038333,
+              579.9426477219142,
+              6.708333333333333
+            ],
+            "late": 0,
+            "measured": [
+              0.1352391244742893,
+              59.56056610117644,
+              348.70359552893086,
+              4.5
+            ],
+            "median": 0.0,
+            "offers": 24,
+            "power": 20,
+            "reach": [
+              11,
+              4,
+              4,
+              1,
+              0
+            ],
+            "waits": 5
+          }
+        },
+        "old_carry": {
+          "all": {
+            "best": 4,
+            "held_counts": 9.090542011552678,
+            "issued": [
+              0.2030795311337439,
+              148.38553720281988,
+              614.2770714389699,
+              6.535714285714286
+            ],
+            "late": 0,
+            "measured": [
+              0.13606569098862623,
+              59.45508905336826,
+              360.74918761814206,
+              4.232142857142857
+            ],
+            "median": 0.0,
+            "offers": 28,
+            "power": 21,
+            "reach": [
+              13,
+              4,
+              3,
+              1,
+              0
+            ],
+            "waits": 5
+          },
+          "first": {
+            "best": 1,
+            "held_counts": 14.388606475494397,
+            "issued": [
+              0.18761579385638794,
+              119.9363960563709,
+              479.6499088509595,
+              4.625
+            ],
+            "late": 0,
+            "measured": [
+              0.13321301232570867,
+              49.88245886241431,
+              281.6861240872871,
+              2.25
+            ],
+            "median": 0.5,
+            "offers": 4,
+            "power": 2,
+            "reach": [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 1
+          },
+          "later": {
+            "best": 4,
+            "held_counts": 8.207531267562391,
+            "issued": [
+              0.2056568206799699,
+              153.12706072722804,
+              636.7149318703049,
+              6.854166666666667
+            ],
+            "late": 0,
+            "measured": [
+              0.1365411374324458,
+              61.05052741852725,
+              373.9263648732845,
+              4.5625
+            ],
+            "median": 0.0,
+            "offers": 24,
+            "power": 19,
+            "reach": [
+              11,
+              4,
+              3,
+              1,
+              0
+            ],
+            "waits": 4
+          }
+        },
+        "old_neutral": {
+          "all": {
+            "best": 4,
+            "held_counts": 9.429767416844054,
+            "issued": [
+              0.20191573620864714,
+              141.95682118411798,
+              564.7209077017179,
+              6.5
+            ],
+            "late": 0,
+            "measured": [
+              0.13535666089673465,
+              58.42321763544183,
+              339.6858950190696,
+              4.285714285714286
+            ],
+            "median": 0.5,
+            "offers": 28,
+            "power": 23,
+            "reach": [
+              14,
+              4,
+              4,
+              1,
+              0
+            ],
+            "waits": 6
+          },
+          "first": {
+            "best": 1,
+            "held_counts": 11.746064464747105,
+            "issued": [
+              0.19386971881653325,
+              122.5273519865259,
+              473.3904675805403,
+              5.25
+            ],
+            "late": 0,
+            "measured": [
+              0.13606187943140677,
+              51.59912684103419,
+              285.57969195990205,
+              3.0
+            ],
+            "median": 1.0,
+            "offers": 4,
+            "power": 3,
+            "reach": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 1
+          },
+          "later": {
+            "best": 4,
+            "held_counts": 9.043717908860213,
+            "issued": [
+              0.2032567391073328,
+              145.19506605038333,
+              579.9426477219142,
+              6.708333333333333
+            ],
+            "late": 0,
+            "measured": [
+              0.1352391244742893,
+              59.56056610117644,
+              348.70359552893086,
+              4.5
+            ],
+            "median": 0.0,
+            "offers": 24,
+            "power": 20,
+            "reach": [
+              11,
+              4,
+              4,
+              1,
+              0
+            ],
+            "waits": 5
+          }
+        },
+        "reset": {
+          "all": {
+            "best": 4,
+            "held_counts": 11.390608144539701,
+            "issued": [
+              0.21696756553330648,
+              132.08035794025918,
+              479.0117808105479,
+              6.464285714285714
+            ],
+            "late": 0,
+            "measured": [
+              0.14530325755039442,
+              57.84486342161278,
+              312.32336029896425,
+              4.107142857142857
+            ],
+            "median": 0.5,
+            "offers": 28,
+            "power": 23,
+            "reach": [
+              14,
+              4,
+              4,
+              1,
+              0
+            ],
+            "waits": 6
+          },
+          "first": {
+            "best": 1,
+            "held_counts": 11.746064464747105,
+            "issued": [
+              0.19386971881653325,
+              122.5273519865259,
+              473.3904675805403,
+              5.25
+            ],
+            "late": 0,
+            "measured": [
+              0.13606187943140677,
+              51.59912684103419,
+              285.57969195990205,
+              3.0
+            ],
+            "median": 1.0,
+            "offers": 4,
+            "power": 3,
+            "reach": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 1
+          },
+          "later": {
+            "best": 4,
+            "held_counts": 11.331365424505135,
+            "issued": [
+              0.2208172066527687,
+              133.6725255992147,
+              479.9486663488825,
+              6.666666666666667
+            ],
+            "late": 0,
+            "measured": [
+              0.14684348723689236,
+              58.885819518375875,
+              316.7806383554746,
+              4.291666666666667
+            ],
+            "median": 0.0,
+            "offers": 24,
+            "power": 20,
+            "reach": [
+              11,
+              4,
+              4,
+              1,
+              0
+            ],
+            "waits": 5
+          }
+        }
+      }
+    },
+    "desk": {
+      "changes": [
+        {
+          "carry": [
+            -12,
+            12,
+            7
+          ],
+          "frozen": [
+            -12,
+            12,
+            12
+          ],
+          "measured_read": 8,
+          "offer": 2,
+          "power": [
+            1,
+            1
+          ],
+          "previous": [
+            -4,
+            4,
+            4
+          ],
+          "read": 7,
+          "room": "desk-0"
+        },
+        {
+          "carry": [
+            -12,
+            12,
+            5
+          ],
+          "frozen": [
+            -12,
+            12,
+            12
+          ],
+          "measured_read": 7,
+          "offer": 3,
+          "power": [
+            0,
+            0
+          ],
+          "previous": [
+            -4,
+            4,
+            4
+          ],
+          "read": 6,
+          "room": "desk-0"
+        },
+        {
+          "carry": [
+            -4,
+            4,
+            4
+          ],
+          "frozen": [
+            1,
+            4,
+            4
+          ],
+          "measured_read": 7,
+          "offer": 4,
+          "power": [
+            1,
+            1
+          ],
+          "previous": [
+            0,
+            0,
+            0
+          ],
+          "read": 5,
+          "room": "desk-0"
+        },
+        {
+          "carry": [
+            -4,
+            2,
+            1
+          ],
+          "frozen": [
+            -4,
+            4,
+            2
+          ],
+          "measured_read": 6,
+          "offer": 6,
+          "power": [
+            0,
+            0
+          ],
+          "previous": [
+            0,
+            0,
+            0
+          ],
+          "read": 5,
+          "room": "desk-0"
+        },
+        {
+          "carry": [
+            -12,
+            8,
+            6
+          ],
+          "frozen": [
+            -12,
+            12,
+            12
+          ],
+          "measured_read": 7,
+          "offer": 7,
+          "power": [
+            0,
+            0
+          ],
+          "previous": [
+            -4,
+            4,
+            4
+          ],
+          "read": 6,
+          "room": "desk-0"
+        },
+        {
+          "carry": [
+            -12,
+            6,
+            5
+          ],
+          "frozen": [
+            -12,
+            12,
+            12
+          ],
+          "measured_read": 7,
+          "offer": 8,
+          "power": [
+            0,
+            0
+          ],
+          "previous": [
+            -4,
+            4,
+            4
+          ],
+          "read": 6,
+          "room": "desk-0"
+        },
+        {
+          "carry": [
+            -4,
+            4,
+            4
+          ],
+          "frozen": [
+            0,
+            4,
+            4
+          ],
+          "measured_read": 8,
+          "offer": 2,
+          "power": [
+            1,
+            1
+          ],
+          "previous": [
+            0,
+            0,
+            0
+          ],
+          "read": 5,
+          "room": "desk-1"
+        },
+        {
+          "carry": [
+            -12,
+            12,
+            4
+          ],
+          "frozen": [
+            -12,
+            12,
+            12
+          ],
+          "measured_read": 8,
+          "offer": 3,
+          "power": [
+            0,
+            0
+          ],
+          "previous": [
+            -4,
+            4,
+            4
+          ],
+          "read": 7,
+          "room": "desk-1"
+        },
+        {
+          "carry": [
+            -12,
+            10,
+            4
+          ],
+          "frozen": [
+            -12,
+            12,
+            12
+          ],
+          "measured_read": 7,
+          "offer": 5,
+          "power": [
+            0,
+            0
+          ],
+          "previous": [
+            -4,
+            4,
+            4
+          ],
+          "read": 6,
+          "room": "desk-1"
+        },
+        {
+          "carry": [
+            -12,
+            12,
+            4
+          ],
+          "frozen": [
+            -12,
+            12,
+            12
+          ],
+          "measured_read": 8,
+          "offer": 7,
+          "power": [
+            0,
+            0
+          ],
+          "previous": [
+            -4,
+            4,
+            4
+          ],
+          "read": 7,
+          "room": "desk-1"
+        },
+        {
+          "carry": [
+            -12,
+            12,
+            4
+          ],
+          "frozen": [
+            -12,
+            12,
+            10
+          ],
+          "measured_read": 8,
+          "offer": 8,
+          "power": [
+            0,
+            0
+          ],
+          "previous": [
+            -4,
+            4,
+            4
+          ],
+          "read": 7,
+          "room": "desk-1"
+        }
+      ],
+      "comparisons": {
+        "carry_neutral": {
+          "command_changed": 13,
+          "reach": [
+            {
+              "displaced": 1,
+              "gained": 0,
+              "net": -1,
+              "omitted": -1,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": -1
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0
+              }
+            }
+          ],
+          "starts_changed": 0
+        },
+        "carry_old_carry": {
+          "command_changed": 0,
+          "reach": [
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0
+              }
+            }
+          ],
+          "starts_changed": 0
+        },
+        "neutral_old_neutral": {
+          "command_changed": 0,
+          "reach": [
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0
+              }
+            }
+          ],
+          "starts_changed": 0
+        },
+        "neutral_reset": {
+          "command_changed": 11,
+          "reach": [
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "desk-0": 0,
+                "desk-1": 0
+              }
+            }
+          ],
+          "starts_changed": 0
+        }
+      },
+      "marks": {
+        "carry": {
+          "all": [
+            1131,
+            253,
+            4,
+            0
+          ],
+          "initial": [
+            191,
+            179,
+            0,
+            0
+          ]
+        },
+        "neutral": {
+          "all": [
+            1131,
+            259,
+            4,
+            0
+          ],
+          "initial": [
+            191,
+            179,
+            0,
+            0
+          ]
+        },
+        "reset": {
+          "all": [
+            1131,
+            260,
+            5,
+            0
+          ],
+          "initial": [
+            191,
+            179,
+            0,
+            0
+          ]
+        }
+      },
+      "scores": {
+        "carry": {
+          "all": {
+            "best": 1,
+            "held_counts": 6.889492712494548,
+            "issued": [
+              0.17329852615421582,
+              138.00414467038124,
+              651.8015256640183,
+              4.78125
+            ],
+            "late": 0,
+            "measured": [
+              0.12212672210179942,
+              51.39527360351144,
+              346.82130398932617,
+              2.53125
+            ],
+            "median": 0.0,
+            "offers": 16,
+            "power": 4,
+            "reach": [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 3
+          },
+          "first": {
+            "best": 1,
+            "held_counts": 22.48668513235257,
+            "issued": [
+              0.23923400364322817,
+              151.09214740776866,
+              632.8945903135718,
+              5.0
+            ],
+            "late": 0,
+            "measured": [
+              0.17995990271768064,
+              61.096826678952226,
+              339.7210177754172,
+              2.25
+            ],
+            "median": 0.5,
+            "offers": 2,
+            "power": 1,
+            "reach": [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 0
+          },
+          "later": {
+            "best": 1,
+            "held_counts": 4.661322366800545,
+            "issued": [
+              0.16387917222721407,
+              136.1344299936116,
+              654.5025164283678,
+              4.75
+            ],
+            "late": 0,
+            "measured": [
+              0.11386483915667353,
+              50.009337449877044,
+              347.83563059131313,
+              2.5714285714285716
+            ],
+            "median": 0.0,
+            "offers": 14,
+            "power": 3,
+            "reach": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 3
+          }
+        },
+        "neutral": {
+          "all": {
+            "best": 1,
+            "held_counts": 8.660985691923482,
+            "issued": [
+              0.18418949980385219,
+              140.61685899902926,
+              627.2826289850781,
+              5.0
+            ],
+            "late": 0,
+            "measured": [
+              0.13114826956300357,
+              54.50219699197424,
+              340.294361205383,
+              2.90625
+            ],
+            "median": 0.0,
+            "offers": 16,
+            "power": 5,
+            "reach": [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 3
+          },
+          "first": {
+            "best": 1,
+            "held_counts": 18.052693886681208,
+            "issued": [
+              0.25268595353236123,
+              155.0334684641531,
+              613.500990151396,
+              6.0
+            ],
+            "late": 0,
+            "measured": [
+              0.18502366084438604,
+              63.79366858547532,
+              344.95650933603304,
+              2.5
+            ],
+            "median": 1.0,
+            "offers": 2,
+            "power": 2,
+            "reach": [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 0
+          },
+          "later": {
+            "best": 1,
+            "held_counts": 7.319313092672378,
+            "issued": [
+              0.1744042921283509,
+              138.55734336115444,
+              629.251434532747,
+              4.857142857142857
+            ],
+            "late": 0,
+            "measured": [
+              0.12345178509423466,
+              53.17484390718837,
+              339.6283400438615,
+              2.9642857142857144
+            ],
+            "median": 0.0,
+            "offers": 14,
+            "power": 3,
+            "reach": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 3
+          }
+        },
+        "old_carry": {
+          "all": {
+            "best": 1,
+            "held_counts": 6.889492712494548,
+            "issued": [
+              0.17329852615421582,
+              138.00414467038124,
+              651.8015256640183,
+              4.78125
+            ],
+            "late": 0,
+            "measured": [
+              0.12212672210179942,
+              51.39527360351144,
+              346.82130398932617,
+              2.53125
+            ],
+            "median": 0.0,
+            "offers": 16,
+            "power": 4,
+            "reach": [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 3
+          },
+          "first": {
+            "best": 1,
+            "held_counts": 22.48668513235257,
+            "issued": [
+              0.23923400364322817,
+              151.09214740776866,
+              632.8945903135718,
+              5.0
+            ],
+            "late": 0,
+            "measured": [
+              0.17995990271768064,
+              61.096826678952226,
+              339.7210177754172,
+              2.25
+            ],
+            "median": 0.5,
+            "offers": 2,
+            "power": 1,
+            "reach": [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 0
+          },
+          "later": {
+            "best": 1,
+            "held_counts": 4.661322366800545,
+            "issued": [
+              0.16387917222721407,
+              136.1344299936116,
+              654.5025164283678,
+              4.75
+            ],
+            "late": 0,
+            "measured": [
+              0.11386483915667353,
+              50.009337449877044,
+              347.83563059131313,
+              2.5714285714285716
+            ],
+            "median": 0.0,
+            "offers": 14,
+            "power": 3,
+            "reach": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 3
+          }
+        },
+        "old_neutral": {
+          "all": {
+            "best": 1,
+            "held_counts": 8.660985691923482,
+            "issued": [
+              0.18418949980385219,
+              140.61685899902926,
+              627.2826289850781,
+              5.0
+            ],
+            "late": 0,
+            "measured": [
+              0.13114826956300357,
+              54.50219699197424,
+              340.294361205383,
+              2.90625
+            ],
+            "median": 0.0,
+            "offers": 16,
+            "power": 5,
+            "reach": [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 3
+          },
+          "first": {
+            "best": 1,
+            "held_counts": 18.052693886681208,
+            "issued": [
+              0.25268595353236123,
+              155.0334684641531,
+              613.500990151396,
+              6.0
+            ],
+            "late": 0,
+            "measured": [
+              0.18502366084438604,
+              63.79366858547532,
+              344.95650933603304,
+              2.5
+            ],
+            "median": 1.0,
+            "offers": 2,
+            "power": 2,
+            "reach": [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 0
+          },
+          "later": {
+            "best": 1,
+            "held_counts": 7.319313092672378,
+            "issued": [
+              0.1744042921283509,
+              138.55734336115444,
+              629.251434532747,
+              4.857142857142857
+            ],
+            "late": 0,
+            "measured": [
+              0.12345178509423466,
+              53.17484390718837,
+              339.6283400438615,
+              2.9642857142857144
+            ],
+            "median": 0.0,
+            "offers": 14,
+            "power": 3,
+            "reach": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 3
+          }
+        },
+        "reset": {
+          "all": {
+            "best": 1,
+            "held_counts": 10.926760498548804,
+            "issued": [
+              0.20708750714231697,
+              126.09108291276665,
+              494.7761467587716,
+              5.125
+            ],
+            "late": 0,
+            "measured": [
+              0.14430141177047995,
+              54.24649781639165,
+              306.493845087743,
+              2.84375
+            ],
+            "median": 0.0,
+            "offers": 16,
+            "power": 5,
+            "reach": [
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 3
+          },
+          "first": {
+            "best": 1,
+            "held_counts": 18.052693886681208,
+            "issued": [
+              0.25268595353236123,
+              155.0334684641531,
+              613.500990151396,
+              6.0
+            ],
+            "late": 0,
+            "measured": [
+              0.18502366084438604,
+              63.79366858547532,
+              344.95650933603304,
+              2.5
+            ],
+            "median": 1.0,
+            "offers": 2,
+            "power": 2,
+            "reach": [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 0
+          },
+          "later": {
+            "best": 1,
+            "held_counts": 9.908770014529889,
+            "issued": [
+              0.20057344337231064,
+              121.95645640542574,
+              477.81545484553953,
+              5.0
+            ],
+            "late": 0,
+            "measured": [
+              0.13848394761706478,
+              52.88261627795113,
+              300.9991787665587,
+              2.892857142857143
+            ],
+            "median": 0.0,
+            "offers": 14,
+            "power": 3,
+            "reach": [
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 3
+          }
+        }
+      }
+    },
+    "shift": {
+      "changes": [
+        {
+          "carry": [
+            4,
+            4,
+            4
+          ],
+          "frozen": [
+            2,
+            4,
+            4
+          ],
+          "measured_read": 8,
+          "offer": 4,
+          "power": [
+            1,
+            1
+          ],
+          "previous": [
+            0,
+            0,
+            0
+          ],
+          "read": 5,
+          "room": "shift-0"
+        },
+        {
+          "carry": [
+            -12,
+            12,
+            11
+          ],
+          "frozen": [
+            -12,
+            12,
+            12
+          ],
+          "measured_read": 9,
+          "offer": 5,
+          "power": [
+            1,
+            1
+          ],
+          "previous": [
+            -4,
+            4,
+            4
+          ],
+          "read": 6,
+          "room": "shift-0"
+        },
+        {
+          "carry": [
+            1,
+            4,
+            3
+          ],
+          "frozen": [
+            -2,
+            4,
+            4
+          ],
+          "measured_read": 8,
+          "offer": 6,
+          "power": [
+            1,
+            1
+          ],
+          "previous": [
+            0,
+            0,
+            0
+          ],
+          "read": 5,
+          "room": "shift-0"
+        },
+        {
+          "carry": [
+            4,
+            3,
+            4
+          ],
+          "frozen": [
+            1,
+            4,
+            4
+          ],
+          "measured_read": 7,
+          "offer": 3,
+          "power": [
+            3,
+            3
+          ],
+          "previous": [
+            0,
+            0,
+            0
+          ],
+          "read": 6,
+          "room": "shift-1"
+        },
+        {
+          "carry": [
+            4,
+            4,
+            4
+          ],
+          "frozen": [
+            -2,
+            4,
+            4
+          ],
+          "measured_read": 7,
+          "offer": 4,
+          "power": [
+            3,
+            3
+          ],
+          "previous": [
+            0,
+            0,
+            0
+          ],
+          "read": 5,
+          "room": "shift-1"
+        },
+        {
+          "carry": [
+            3,
+            4,
+            3
+          ],
+          "frozen": [
+            -2,
+            4,
+            4
+          ],
+          "measured_read": 7,
+          "offer": 5,
+          "power": [
+            1,
+            1
+          ],
+          "previous": [
+            0,
+            0,
+            0
+          ],
+          "read": 5,
+          "room": "shift-1"
+        },
+        {
+          "carry": [
+            3,
+            4,
+            3
+          ],
+          "frozen": [
+            0,
+            4,
+            4
+          ],
+          "measured_read": 7,
+          "offer": 6,
+          "power": [
+            3,
+            3
+          ],
+          "previous": [
+            0,
+            0,
+            0
+          ],
+          "read": 5,
+          "room": "shift-1"
+        }
+      ],
+      "comparisons": {
+        "carry_neutral": {
+          "command_changed": 10,
+          "reach": [
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 1,
+              "gained": 1,
+              "net": 0,
+              "omitted": -1,
+              "rooms": {
+                "shift-0": 1,
+                "shift-1": -1
+              }
+            },
+            {
+              "displaced": 1,
+              "gained": 0,
+              "net": -1,
+              "omitted": -1,
+              "rooms": {
+                "shift-0": 0,
+                "shift-1": -1
+              }
+            },
+            {
+              "displaced": 1,
+              "gained": 1,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            }
+          ],
+          "starts_changed": 1
+        },
+        "carry_old_carry": {
+          "command_changed": 0,
+          "reach": [
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            }
+          ],
+          "starts_changed": 0
+        },
+        "neutral_old_neutral": {
+          "command_changed": 0,
+          "reach": [
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            }
+          ],
+          "starts_changed": 0
+        },
+        "neutral_reset": {
+          "command_changed": 7,
+          "reach": [
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            },
+            {
+              "displaced": 0,
+              "gained": 0,
+              "net": 0,
+              "omitted": 0,
+              "rooms": {
+                "shift-0": 0,
+                "shift-1": 0
+              }
+            }
+          ],
+          "starts_changed": 0
+        }
+      },
+      "marks": {
+        "carry": {
+          "all": [
+            821,
+            201,
+            1,
+            0
+          ],
+          "initial": [
+            139,
+            126,
+            0,
+            0
+          ]
+        },
+        "neutral": {
+          "all": [
+            821,
+            196,
+            3,
+            0
+          ],
+          "initial": [
+            139,
+            126,
+            0,
+            0
+          ]
+        },
+        "reset": {
+          "all": [
+            821,
+            197,
+            2,
+            0
+          ],
+          "initial": [
+            139,
+            126,
+            0,
+            0
+          ]
+        }
+      },
+      "scores": {
+        "carry": {
+          "all": {
+            "best": 4,
+            "held_counts": 12.02527441029685,
+            "issued": [
+              0.2427875377731147,
+              162.22739391273808,
+              564.2444658055718,
+              8.875
+            ],
+            "late": 0,
+            "measured": [
+              0.15465098283772863,
+              70.20150965317735,
+              379.3196991232299,
+              6.5
+            ],
+            "median": 1.0,
+            "offers": 12,
+            "power": 17,
+            "reach": [
+              9,
+              4,
+              3,
+              1,
+              0
+            ],
+            "waits": 2
+          },
+          "first": {
+            "best": 1,
+            "held_counts": 6.290527818636223,
+            "issued": [
+              0.13599758406954773,
+              88.78064470497314,
+              326.40522738834704,
+              4.25
+            ],
+            "late": 0,
+            "measured": [
+              0.08646612193373668,
+              38.668091045876395,
+              223.65123039915707,
+              2.25
+            ],
+            "median": 0.5,
+            "offers": 2,
+            "power": 1,
+            "reach": [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 1
+          },
+          "later": {
+            "best": 4,
+            "held_counts": 13.172223728628977,
+            "issued": [
+              0.2641455285138281,
+              176.91674375429105,
+              611.8123134890169,
+              9.8
+            ],
+            "late": 0,
+            "measured": [
+              0.168287955018527,
+              76.50819337463754,
+              410.4533928680445,
+              7.35
+            ],
+            "median": 1.0,
+            "offers": 10,
+            "power": 16,
+            "reach": [
+              8,
+              4,
+              3,
+              1,
+              0
+            ],
+            "waits": 1
+          }
+        },
+        "neutral": {
+          "all": {
+            "best": 4,
+            "held_counts": 10.454809716738152,
+            "issued": [
+              0.2255507180817071,
+              143.74343743090296,
+              481.3052793239044,
+              8.5
+            ],
+            "late": 0,
+            "measured": [
+              0.1409678493417094,
+              63.651245160065294,
+              338.87460677065184,
+              6.125
+            ],
+            "median": 1.0,
+            "offers": 12,
+            "power": 18,
+            "reach": [
+              9,
+              4,
+              4,
+              1,
+              0
+            ],
+            "waits": 3
+          },
+          "first": {
+            "best": 1,
+            "held_counts": 5.4394350428130025,
+            "issued": [
+              0.13505348410070528,
+              90.02123550889874,
+              333.27994500968464,
+              4.5
+            ],
+            "late": 0,
+            "measured": [
+              0.08710009801842752,
+              39.40458509659306,
+              226.2028745837711,
+              3.5
+            ],
+            "median": 0.5,
+            "offers": 2,
+            "power": 1,
+            "reach": [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 1
+          },
+          "later": {
+            "best": 4,
+            "held_counts": 11.457884651523182,
+            "issued": [
+              0.24365016487790744,
+              154.4878778153038,
+              510.9103461867484,
+              9.3
+            ],
+            "late": 0,
+            "measured": [
+              0.1517413996063658,
+              68.50057717275973,
+              361.408953208028,
+              6.65
+            ],
+            "median": 1.0,
+            "offers": 10,
+            "power": 17,
+            "reach": [
+              8,
+              4,
+              4,
+              1,
+              0
+            ],
+            "waits": 2
+          }
+        },
+        "old_carry": {
+          "all": {
+            "best": 4,
+            "held_counts": 12.02527441029685,
+            "issued": [
+              0.2427875377731147,
+              162.22739391273808,
+              564.2444658055718,
+              8.875
+            ],
+            "late": 0,
+            "measured": [
+              0.15465098283772863,
+              70.20150965317735,
+              379.3196991232299,
+              6.5
+            ],
+            "median": 1.0,
+            "offers": 12,
+            "power": 17,
+            "reach": [
+              9,
+              4,
+              3,
+              1,
+              0
+            ],
+            "waits": 2
+          },
+          "first": {
+            "best": 1,
+            "held_counts": 6.290527818636223,
+            "issued": [
+              0.13599758406954773,
+              88.78064470497314,
+              326.40522738834704,
+              4.25
+            ],
+            "late": 0,
+            "measured": [
+              0.08646612193373668,
+              38.668091045876395,
+              223.65123039915707,
+              2.25
+            ],
+            "median": 0.5,
+            "offers": 2,
+            "power": 1,
+            "reach": [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 1
+          },
+          "later": {
+            "best": 4,
+            "held_counts": 13.172223728628977,
+            "issued": [
+              0.2641455285138281,
+              176.91674375429105,
+              611.8123134890169,
+              9.8
+            ],
+            "late": 0,
+            "measured": [
+              0.168287955018527,
+              76.50819337463754,
+              410.4533928680445,
+              7.35
+            ],
+            "median": 1.0,
+            "offers": 10,
+            "power": 16,
+            "reach": [
+              8,
+              4,
+              3,
+              1,
+              0
+            ],
+            "waits": 1
+          }
+        },
+        "old_neutral": {
+          "all": {
+            "best": 4,
+            "held_counts": 10.454809716738152,
+            "issued": [
+              0.2255507180817071,
+              143.74343743090296,
+              481.3052793239044,
+              8.5
+            ],
+            "late": 0,
+            "measured": [
+              0.1409678493417094,
+              63.651245160065294,
+              338.87460677065184,
+              6.125
+            ],
+            "median": 1.0,
+            "offers": 12,
+            "power": 18,
+            "reach": [
+              9,
+              4,
+              4,
+              1,
+              0
+            ],
+            "waits": 3
+          },
+          "first": {
+            "best": 1,
+            "held_counts": 5.4394350428130025,
+            "issued": [
+              0.13505348410070528,
+              90.02123550889874,
+              333.27994500968464,
+              4.5
+            ],
+            "late": 0,
+            "measured": [
+              0.08710009801842752,
+              39.40458509659306,
+              226.2028745837711,
+              3.5
+            ],
+            "median": 0.5,
+            "offers": 2,
+            "power": 1,
+            "reach": [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 1
+          },
+          "later": {
+            "best": 4,
+            "held_counts": 11.457884651523182,
+            "issued": [
+              0.24365016487790744,
+              154.4878778153038,
+              510.9103461867484,
+              9.3
+            ],
+            "late": 0,
+            "measured": [
+              0.1517413996063658,
+              68.50057717275973,
+              361.408953208028,
+              6.65
+            ],
+            "median": 1.0,
+            "offers": 10,
+            "power": 17,
+            "reach": [
+              8,
+              4,
+              4,
+              1,
+              0
+            ],
+            "waits": 2
+          }
+        },
+        "reset": {
+          "all": {
+            "best": 4,
+            "held_counts": 12.009071672527565,
+            "issued": [
+              0.2301409767212925,
+              140.06605797691583,
+              457.9926262129164,
+              8.25
+            ],
+            "late": 0,
+            "measured": [
+              0.1466390519236137,
+              62.64268422857427,
+              320.09604724725915,
+              5.791666666666667
+            ],
+            "median": 1.0,
+            "offers": 12,
+            "power": 18,
+            "reach": [
+              9,
+              4,
+              4,
+              1,
+              0
+            ],
+            "waits": 3
+          },
+          "first": {
+            "best": 1,
+            "held_counts": 5.4394350428130025,
+            "issued": [
+              0.13505348410070528,
+              90.02123550889874,
+              333.27994500968464,
+              4.5
+            ],
+            "late": 0,
+            "measured": [
+              0.08710009801842752,
+              39.40458509659306,
+              226.2028745837711,
+              3.5
+            ],
+            "median": 0.5,
+            "offers": 2,
+            "power": 1,
+            "reach": [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "waits": 1
+          },
+          "later": {
+            "best": 4,
+            "held_counts": 13.322998998470478,
+            "issued": [
+              0.24915847524540996,
+              150.07502247051926,
+              482.9351624535627,
+              9.0
+            ],
+            "late": 0,
+            "measured": [
+              0.15854684270465094,
+              67.29030405497052,
+              338.87468177995675,
+              6.25
+            ],
+            "median": 1.0,
+            "offers": 10,
+            "power": 17,
+            "reach": [
+              8,
+              4,
+              4,
+              1,
+              0
+            ],
+            "waits": 2
+          }
+        }
+      }
+    }
+  },
+  "source_blobs": {
+    "scripts/bouncing/attempt.py": "64e60a4af359ab7a51a3b12e5e84b6ff69e9c0947241cea90629a401575206dc",
+    "scripts/bouncing/desk.py": "fd16f7e871f1e025885970edf05dee257d5f2f1864cbe8a786a0c9c30e5ba0e6",
+    "scripts/bouncing/practice.py": "3204980b3532fad753a6aa070a29e37e2fedc419905aa30b60a76eda59cad820",
+    "scripts/bouncing/ready.py": "a0f6ad7b3521fec09845a6512543eda0ce1554f64ce5283dbee91dc3112dd68d",
+    "scripts/bouncing/ready_views.py": "0eec2e275039876946fa688265351aae89f2a9cf3580a2317ccfdba6b06c7901",
+    "scripts/bouncing/sandbox_stream.py": "54281d6cc5d91875cac768f7e351a68ca7fb5c23eec8d3ac4d9a14dcbc2ce5eb"
+  }
+}

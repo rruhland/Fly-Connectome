@@ -1,0 +1,5 @@
+# CL2086 · Clock correction before final comparison
+
+Inspection of the initial fixed finalist replay revealed up to .00661 m/s discrepancy between nominally repeated peak-velocity traces. The 30 Hz command period and the CL2079 one-ms integration clock realign every three reads. The shortest integer command block alone does not necessarily repeat all sampled actuator phases. Preserve the first screen and stress outputs, and rerun all comparisons on a multiple of both the discrete command block and three reads. Preserve command generation unchanged. Test every distinct command-clock phase during holds. Compare consecutive full blocks on the finalists. Use these corrected figures in conclusions.
+
+Also report an exploratory tighter compatibility comparison against the observed 95th percentile of RMS command speed and jerk, measured RMS speed and normalized jerk, in addition to the registered checks. These concern how often candidate rates are repeated. The registered comparisons remain primary. No optimization of limits on the corrected data.

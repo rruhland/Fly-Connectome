@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2084
+## Current checkpoint · December 31 · CL2087
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). All offline, 111 dependencies and 33 tests. No hardware, private data, launcher, motor setting, standard-player or protected-launch changes. Latest independent match result remains [CL2077](../../artifacts/cl2077_rival_field/README.md).
+
+**Try the offline reviewer.** [CL2085](../../artifacts/cl2085_ready_transfer/README.md) includes a single-file Python program for simulated drops or existing local copies of numeric Ready v3 recordings. Reproduced 21,360 relative-clock reads. Learning reduced later deflection prediction error from 140 to 28 apparent mm/s in simulated neutral histories. Across 28 responsive offers the changed active commands reached 18 measured trajectories and changed zero scores. Preserve original reference, full waiting history and consuming read for each frame.
+
+**What reached the ball.** [CL2087](../../artifacts/cl2087_joint_clock/README.md) carried velocity through simulated preparation, shots and camera updates. On one modeled response, posture learning gave 12 pairs vs eight frozen on 64 offers but lost seven openings. Longer delay left seven pairs, shared grip rotation only two. One wrist settled seven counts away. Start neutral and learn the measured position. [CL2086](../../artifacts/cl2086_motion_margin/README.md) saw a benefit from extra movement on centered, phase-assisted vertical trajectories in simulation. Some profiles exceeded observed velocities or continued moving in hold. Keep this diagnostic separate from real motion limits.
+
+## Earlier checkpoint · December 31 · CL2084
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Verified 628 dependencies and 54 tests. All offline. No hardware, private data, launcher, motor setting, standard-player or protected-launch changes.
 
