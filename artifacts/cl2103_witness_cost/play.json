@@ -1,0 +1,152 @@
+{
+  "rows": [
+    {
+      "i": 0,
+      "cpu": 6.990503074000001,
+      "steps": 424,
+      "offers": 4,
+      "identity": "35a0d51a229b1a24497749b336e27d0d1c676b89b4742159757a4353b33a8c30",
+      "sections": {
+        "stereo": {
+          "cpu": 1.883635393,
+          "calls": 212
+        },
+        "impact_rollouts": {
+          "cpu": 0.8598560500000001,
+          "calls": 4
+        },
+        "opponent_other": {
+          "cpu": 0.800752884,
+          "calls": 6
+        },
+        "other": {
+          "cpu": 0.588025746,
+          "calls": 1
+        },
+        "overhead": {
+          "cpu": 0.41028637500000004,
+          "calls": 8
+        },
+        "arm_and_ball": {
+          "cpu": 0.408515228,
+          "calls": 3392
+        },
+        "control": {
+          "cpu": 0.25207212700000003,
+          "calls": 424
+        },
+        "opponent_control": {
+          "cpu": 0.23081006,
+          "calls": 3392
+        },
+        "player": {
+          "cpu": 0.078556312,
+          "calls": 424
+        },
+        "rank": {
+          "cpu": 0.06841766,
+          "calls": 1
+        },
+        "active_contacts": {
+          "cpu": 0.055154437,
+          "calls": 3392
+        },
+        "approach": {
+          "cpu": 0.046481752,
+          "calls": 186
+        },
+        "forces": {
+          "cpu": 0.042970789,
+          "calls": 3392
+        },
+        "stand": {
+          "cpu": 0.0050839150000000005,
+          "calls": 4
+        }
+      }
+    },
+    {
+      "i": 1,
+      "cpu": 12.045051418,
+      "steps": 788,
+      "offers": 8,
+      "identity": "0f4083eb11497712067bd002496caecc825ef2bab0f8d68b65b2e5a07e11e64b",
+      "sections": {
+        "stereo": {
+          "cpu": 3.772646001,
+          "calls": 394
+        },
+        "opponent_other": {
+          "cpu": 1.99583094,
+          "calls": 8
+        },
+        "impact_rollouts": {
+          "cpu": 1.8575775460000001,
+          "calls": 10
+        },
+        "other": {
+          "cpu": 1.1601235090000002,
+          "calls": 1
+        },
+        "overhead": {
+          "cpu": 0.8302867930000001,
+          "calls": 14
+        },
+        "arm_and_ball": {
+          "cpu": 0.741923847,
+          "calls": 6301
+        },
+        "control": {
+          "cpu": 0.526490009,
+          "calls": 788
+        },
+        "opponent_control": {
+          "cpu": 0.331274271,
+          "calls": 6301
+        },
+        "rank": {
+          "cpu": 0.269000228,
+          "calls": 5
+        },
+        "player": {
+          "cpu": 0.209931534,
+          "calls": 788
+        },
+        "approach": {
+          "cpu": 0.161266389,
+          "calls": 506
+        },
+        "active_contacts": {
+          "cpu": 0.1054573,
+          "calls": 6301
+        },
+        "forces": {
+          "cpu": 0.07899447100000001,
+          "calls": 6301
+        },
+        "stand": {
+          "cpu": 0.0037848530000000003,
+          "calls": 3
+        }
+      }
+    }
+  ],
+  "setup": 10.729502929,
+  "cpu": 29.873449765,
+  "wall": 29.978096929000458,
+  "pins": {
+    "scripts/continual/court_speed_bench.py": "955cd19523c226d3898efed0d1edd3808ef7523d5205ad685becc6a6862bd24d",
+    "scripts/continual/fresh_effort_witness.py": "46ce2d73f2b760f67c70344799e6ff0087ef0813d34900c6c911b9b4cedd2cee",
+    "scripts/continual/rival_field77.py": "934c9f91b1b5e56269166327a7a094565fdaa6ee7bb1457290ed8fb10623c4c6",
+    "scripts/continual/rival_games_witness.py": "bdab7371a830f4c1e1c021beb1573869fa1218c78c0a7dca124f87e9f73f7bd6",
+    "scripts/continual/rival_pressure_games.py": "afca09b415f33296d56ea481cef3ead7db0cb1569c5bfcfbf6516d843c2bada1",
+    "scripts/continual/witness_cost03.py": "9a452f06ae0fbcec3e2e7e056937431894f1042098a403b5fa5da4918f2bb90e",
+    "scripts/experimental/tt462_streak_witness.py": "8c8d2aa46bc89eb8ef42d939f18092fee5d534c0efc5df6c6b65a6534af2bfeb",
+    "artifacts/cl2077_rival_field/carry-0.json.gz": "bc2623ea44b5ef60eed9c231edde023f0e258ee43f440f1d10d3ffb20fd31186",
+    "artifacts/cl2077_rival_field/carry-1.json.gz": "de169fe82d66d08b0d05e0e0bee548ad23687eef9f4e342717619033dc974715",
+    "artifacts/cl2077_rival_field/carry.json": "e92f611f3fa4be42944dcdc2c30dc70247c7ca0c2a97e52cf85221b757de4bb7",
+    "artifacts/cl2077_rival_field/clearance-carry.json": "5cb7503e3b24aaf2c34505b5d7b30c38678ebf51ba998d8d063c7ed4ccc23ead",
+    "artifacts/cl2103_witness_cost/PROTOCOL.md": "30ba665d0371786bf757d15e5e229d504b5f82ce4ec57ba7731e393600ae0375",
+    "artifacts/tt2438_cl2077_roster/allocation.json": "bd93fb9c0f18d8adc9c2d136446409dcfc74075fcd2eb69e849a2e3589767e74"
+  }
+}

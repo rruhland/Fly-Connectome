@@ -1,0 +1,159 @@
+{
+  "rows": [
+    {
+      "i": 0,
+      "cpu": 8.128169626999998,
+      "steps": 424,
+      "offers": 4,
+      "identity": "685e7ab2814abcbd0b404e88476b3edb142a93494d8403c094ec4aeffdb550e0",
+      "sections": {
+        "clearance": {
+          "cpu": 1.945542472,
+          "calls": 3393
+        },
+        "approach": {
+          "cpu": 1.4295135520000002,
+          "calls": 186
+        },
+        "opponent_other": {
+          "cpu": 1.082153575,
+          "calls": 6
+        },
+        "impact_rollouts": {
+          "cpu": 0.869989753,
+          "calls": 4
+        },
+        "arm_and_ball": {
+          "cpu": 0.5211770050000001,
+          "calls": 3392
+        },
+        "overhead": {
+          "cpu": 0.494739719,
+          "calls": 8
+        },
+        "opponent_control": {
+          "cpu": 0.40885261900000003,
+          "calls": 3392
+        },
+        "stand": {
+          "cpu": 0.31535528500000004,
+          "calls": 4
+        },
+        "control": {
+          "cpu": 0.29558104,
+          "calls": 424
+        },
+        "active_contacts": {
+          "cpu": 0.12626499400000002,
+          "calls": 3392
+        },
+        "other": {
+          "cpu": 0.11273128900000001,
+          "calls": 1
+        },
+        "rank": {
+          "cpu": 0.08475547900000001,
+          "calls": 1
+        },
+        "forces": {
+          "cpu": 0.040764139000000005,
+          "calls": 3392
+        }
+      }
+    },
+    {
+      "i": 1,
+      "cpu": 14.013513280000009,
+      "steps": 788,
+      "offers": 8,
+      "identity": "e129c3935dcf37f7d48dc3c877b7bcad5217876bc62aada9145a6cae0e359155",
+      "sections": {
+        "approach": {
+          "cpu": 3.83047174,
+          "calls": 506
+        },
+        "opponent_other": {
+          "cpu": 2.331630151,
+          "calls": 8
+        },
+        "clearance": {
+          "cpu": 1.9834995350000002,
+          "calls": 6302
+        },
+        "impact_rollouts": {
+          "cpu": 1.9675107870000001,
+          "calls": 10
+        },
+        "arm_and_ball": {
+          "cpu": 0.9482271750000001,
+          "calls": 6301
+        },
+        "overhead": {
+          "cpu": 0.882846184,
+          "calls": 14
+        },
+        "control": {
+          "cpu": 0.580064319,
+          "calls": 788
+        },
+        "opponent_control": {
+          "cpu": 0.385909793,
+          "calls": 6301
+        },
+        "stand": {
+          "cpu": 0.321956505,
+          "calls": 3
+        },
+        "rank": {
+          "cpu": 0.308447964,
+          "calls": 5
+        },
+        "active_contacts": {
+          "cpu": 0.24848698100000002,
+          "calls": 6301
+        },
+        "other": {
+          "cpu": 0.144498341,
+          "calls": 1
+        },
+        "forces": {
+          "cpu": 0.079641056,
+          "calls": 6301
+        }
+      }
+    }
+  ],
+  "setup": 10.800582247,
+  "cpu": 32.967183369000004,
+  "wall": 36.755141962999915,
+  "pins": {
+    "scripts/continual/court_speed.py": "537412c3ade05e3fb01b8a8f42b7212e8c3a628062f99ac620f11e8fc469f121",
+    "scripts/continual/court_speed_bench.py": "955cd19523c226d3898efed0d1edd3808ef7523d5205ad685becc6a6862bd24d",
+    "scripts/continual/court_speed_loops.cpp": "9cc3254ad7cdf7be13a5d4560ea9e427928b716bc22055cfae21b640231cfa2b",
+    "scripts/continual/court_speed_loops.py": "973095c2db45515f001be8a68b98dd9e74364c9a85f65dab5c2160b673d6c091",
+    "scripts/continual/fresh_effort_witness.py": "46ce2d73f2b760f67c70344799e6ff0087ef0813d34900c6c911b9b4cedd2cee",
+    "scripts/continual/intercept_games.py": "0b1e693238961a3fe78ec99d38f247c3ed4761fbf4867dca482ed072c1251eda",
+    "scripts/continual/live_stand.py": "7665c358d52e8ea7acd81cb6696add41768972a8a12febbdab54d29d5c994314",
+    "scripts/continual/opening.py": "f156e5eee01bf497abd7e289e9ea599a98c1d28d5489dbbd4406f2d8ae812517",
+    "scripts/continual/rival_clearance.py": "22c68d70ffa718a51030a8bd0ddbc4f8a747ef1f89795f2b35492e4426bb8b75",
+    "scripts/continual/rival_field77.py": "934c9f91b1b5e56269166327a7a094565fdaa6ee7bb1457290ed8fb10623c4c6",
+    "scripts/continual/rival_games_witness.py": "bdab7371a830f4c1e1c021beb1573869fa1218c78c0a7dca124f87e9f73f7bd6",
+    "scripts/continual/rival_pressure_games.py": "afca09b415f33296d56ea481cef3ead7db0cb1569c5bfcfbf6516d843c2bada1",
+    "scripts/continual/unassisted.py": "6b0a535b82db3e09082daacc0a623c5cfbaccf5507e21b029096eb0716efa2f4",
+    "scripts/continual/witness_cost03.py": "9a452f06ae0fbcec3e2e7e056937431894f1042098a403b5fa5da4918f2bb90e",
+    "scripts/experimental/tt1187_switch_games.py": "3d909ecc289045086d144a4202ebf2b3593b74dbce86a20bdaaaaa242d54882a",
+    "scripts/experimental/tt1188_switch_witness.py": "8917aeecadcaa9bbf57b2433c0669f5827025eaceb424e7bc0e0f0d1a78453cf",
+    "scripts/experimental/tt2260_low_after_high.py": "f1d5a565650ecf9ac4b7e3a222695c3f0c1275683fed4bd659d47b397762b9fd",
+    "scripts/experimental/tt29_arm_clearance.py": "ef213f3ee1c5d25b6e0fa2c6dd717fb95a5aa933f8f2c725ec348f7a51038742",
+    "scripts/experimental/tt37_opponent_audit.py": "ba346c0a010832e7f7371d2d6e0d787a067c2305d9289443c13ba35a8f5a02fb",
+    "scripts/experimental/tt462_streak_witness.py": "8c8d2aa46bc89eb8ef42d939f18092fee5d534c0efc5df6c6b65a6534af2bfeb",
+    "scripts/experimental/tt510_court_runtime.py": "1334b81f4d0d6594e51ee745cb61239e4012758af5bd1be6891ee13dd4204963",
+    "artifacts/cl1999_rival_clearance/PROTOCOL.md": "f29fb29e1dc7978ab70ede8f238882d00d81b0440c59a5cde39e983cbb93ee76",
+    "artifacts/cl2077_rival_field/carry-0.json.gz": "bc2623ea44b5ef60eed9c231edde023f0e258ee43f440f1d10d3ffb20fd31186",
+    "artifacts/cl2077_rival_field/carry-1.json.gz": "de169fe82d66d08b0d05e0e0bee548ad23687eef9f4e342717619033dc974715",
+    "artifacts/cl2077_rival_field/carry.json": "e92f611f3fa4be42944dcdc2c30dc70247c7ca0c2a97e52cf85221b757de4bb7",
+    "artifacts/cl2077_rival_field/clearance-carry.json": "5cb7503e3b24aaf2c34505b5d7b30c38678ebf51ba998d8d063c7ed4ccc23ead",
+    "artifacts/cl2103_witness_cost/PROTOCOL.md": "30ba665d0371786bf757d15e5e229d504b5f82ce4ec57ba7731e393600ae0375",
+    "artifacts/tt2438_cl2077_roster/allocation.json": "bd93fb9c0f18d8adc9c2d136446409dcfc74075fcd2eb69e849a2e3589767e74"
+  }
+}

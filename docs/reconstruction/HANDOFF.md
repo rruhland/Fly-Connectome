@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2099
+## Current checkpoint · December 31 · CL2104
+
+**On table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). All offline. Verified 686 dependency paths and 32 tests. No hardware, private data, live launcher, settings, standard-player or protected-launch changes.
+
+**New matches.** [CL2100](../../artifacts/cl2100_rally_random/README.md) tested CL2095 on 24 fresh, strict synthetic TT2260 games. Independent native replay and public reissue confirmed median **9**, 22 past two, zero immediate, 11 at ten or more, best 50. 295 replies to 296 legal shots. Frozen 6.5, 21 past two. Online +87 total, +43 after removing the largest gain. One history, no measured qualification. Earlier online comparator median 5 with one unsupported observation. Six faults on 26 high-front arrivals. [CL2101](../../artifacts/cl2101_rally_pressure/README.md) changed ten development failures into wins but slipped from 286 to 285 on the next historical set. Keep the current player. [CL2103](../../artifacts/cl2103_witness_cost/README.md) lowered replay CPU cost 31% in a two-game test. Use in development only.
+
+**Hardware transfer.** [CL2102](../../artifacts/cl2102_support_span/README.md) tested a wider support at the same paddle mass. Assuming the attachment supplies 80% of angular compliance, 59 pairs vs 19 in 384 projected trials, 30 with learning frozen on the wider support. Three pairs vs zero on 48 rendered cases. Sensitive to rebound at slow speeds. Do not infer the cause of physical sway or change the grip from this. [CL2104](../../artifacts/cl2104_release_energy/README.md) found more possible returns with a longer initial fall but at +160 mm the side camera missed every held ball. Teacher 33 pairs, player zero. Test wrist information and passive rebound timing. No physical drop recommendation.
+
+## Earlier checkpoint · December 31 · CL2099
 
 **Working on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 643 dependency paths, 52 tests. All offline. No hardware, private data, motor setting, live launcher, protected launch, or standard-player changes.
 

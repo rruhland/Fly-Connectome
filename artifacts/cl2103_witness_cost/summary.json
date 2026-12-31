@@ -1,0 +1,81 @@
+{
+  "play": {
+    "stereo": 5.6562813940000005,
+    "overhead": 1.240573168,
+    "policy": 0.288487846,
+    "approach": 0.216616909,
+    "clearance": 0.0,
+    "impact": 2.7174335960000002,
+    "opponent": 3.6960860429999998,
+    "active": 2.211578208,
+    "other": 1.7481492550000002,
+    "children_and_scope": 1.260348073000003,
+    "total": 19.035554492000003
+  },
+  "witness": {
+    "stereo": 0.0,
+    "overhead": 1.377585903,
+    "policy": 0.0,
+    "approach": 5.897297082000001,
+    "clearance": 3.9290420070000005,
+    "impact": 2.83750054,
+    "opponent": 4.601749581,
+    "active": 2.8402067090000003,
+    "other": 0.25722963,
+    "children_and_scope": 0.40107145500000385,
+    "total": 22.141682907000007
+  },
+  "comparison": {
+    "ordered": [
+      {
+        "name": "stock1",
+        "cpu": 20.49561710999999,
+        "wall": 21.870655976999842
+      },
+      {
+        "name": "batch1",
+        "cpu": 14.512143136999995,
+        "wall": 14.599201706998429
+      },
+      {
+        "name": "batch2",
+        "cpu": 14.066530321000002,
+        "wall": 14.235993338003027
+      },
+      {
+        "name": "stock2",
+        "cpu": 21.072694273999986,
+        "wall": 21.560853948998556
+      }
+    ],
+    "counts": {
+      "samples": 9695,
+      "distances": 109296,
+      "returns": 38999,
+      "compared": 9695
+    },
+    "cpu": {
+      "stock": 20.784155691999988,
+      "batch": 14.289336728999999,
+      "ratio": 1.4545220737795932
+    },
+    "wall": {
+      "stock": 21.7157549629992,
+      "batch": 14.417597522500728,
+      "ratio": 1.5061978897044843
+    }
+  },
+  "combined_estimate": {
+    "profile_play_plus_stock": 39.81971018399999,
+    "profile_play_plus_batch": 33.324891221,
+    "ratio": 1.1948939283830944
+  },
+  "cpu": 181.985826404,
+  "pins": {
+    "artifacts/cl2103_witness_cost/witness.json": "ffbc8e691f971f8b6fee91e98a18b5e672331d7f5a7d3c152ff9c1e9ee893674",
+    "artifacts/cl2103_witness_cost/play.json": "417cabd8901b497639041d05182560b9443fd853eeea23d9c01566c32a0e39b8",
+    "artifacts/cl2103_witness_cost/compare.json": "3871c1f9aeabb50495c0c3520e036f931a1fbd3e75feb47eac034e4992a033b2",
+    "scripts/continual/witness_cost03_report.py": "eb6ef877eaade59b3a397d1937538e4c77294a5f161540fa46b8c5e5b67eef5d",
+    "scripts/continual/witness_cost03.py": "9a452f06ae0fbcec3e2e7e056937431894f1042098a403b5fa5da4918f2bb90e"
+  }
+}

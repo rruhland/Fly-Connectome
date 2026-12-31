@@ -1,0 +1,203 @@
+{
+  "pins": {
+    "scripts/continual/court_speed.py": "537412c3ade05e3fb01b8a8f42b7212e8c3a628062f99ac620f11e8fc469f121",
+    "scripts/continual/court_speed_bench.py": "955cd19523c226d3898efed0d1edd3808ef7523d5205ad685becc6a6862bd24d",
+    "scripts/continual/court_speed_loops.cpp": "9cc3254ad7cdf7be13a5d4560ea9e427928b716bc22055cfae21b640231cfa2b",
+    "scripts/continual/court_speed_loops.py": "973095c2db45515f001be8a68b98dd9e74364c9a85f65dab5c2160b673d6c091",
+    "scripts/continual/fresh_effort_witness.py": "46ce2d73f2b760f67c70344799e6ff0087ef0813d34900c6c911b9b4cedd2cee",
+    "scripts/continual/intercept_games.py": "0b1e693238961a3fe78ec99d38f247c3ed4761fbf4867dca482ed072c1251eda",
+    "scripts/continual/live_stand.py": "7665c358d52e8ea7acd81cb6696add41768972a8a12febbdab54d29d5c994314",
+    "scripts/continual/opening.py": "f156e5eee01bf497abd7e289e9ea599a98c1d28d5489dbbd4406f2d8ae812517",
+    "scripts/continual/rival_clearance.py": "22c68d70ffa718a51030a8bd0ddbc4f8a747ef1f89795f2b35492e4426bb8b75",
+    "scripts/continual/rival_field77.py": "934c9f91b1b5e56269166327a7a094565fdaa6ee7bb1457290ed8fb10623c4c6",
+    "scripts/continual/rival_games_witness.py": "bdab7371a830f4c1e1c021beb1573869fa1218c78c0a7dca124f87e9f73f7bd6",
+    "scripts/continual/rival_pressure_games.py": "afca09b415f33296d56ea481cef3ead7db0cb1569c5bfcfbf6516d843c2bada1",
+    "scripts/continual/rival_speed74_bench.py": "59669b092c9e95e6a29d7cdd21e563bb07269c5f2ad310b9321299cc08e475ea",
+    "scripts/continual/unassisted.py": "6b0a535b82db3e09082daacc0a623c5cfbaccf5507e21b029096eb0716efa2f4",
+    "scripts/continual/witness_cost03.py": "9a452f06ae0fbcec3e2e7e056937431894f1042098a403b5fa5da4918f2bb90e",
+    "scripts/continual/witness_cost03_batch.cpp": "ee41b9e8762ca6238655ac7a35a67e202643eb7582aaf58507d2cf6f105ea571",
+    "scripts/continual/witness_cost03_batch.py": "89132ab38a3b16997f6fbe1be36d16496f78e05ceb08f3c6740dbd0732250587",
+    "scripts/continual/witness_cost03_bench.py": "4361285f91a1f842676a5e30fa7115eb67b8921dc7aa1a7a7a851df9490ece61",
+    "scripts/experimental/tt1187_switch_games.py": "3d909ecc289045086d144a4202ebf2b3593b74dbce86a20bdaaaaa242d54882a",
+    "scripts/experimental/tt1188_switch_witness.py": "8917aeecadcaa9bbf57b2433c0669f5827025eaceb424e7bc0e0f0d1a78453cf",
+    "scripts/experimental/tt2260_low_after_high.py": "f1d5a565650ecf9ac4b7e3a222695c3f0c1275683fed4bd659d47b397762b9fd",
+    "scripts/experimental/tt29_arm_clearance.py": "ef213f3ee1c5d25b6e0fa2c6dd717fb95a5aa933f8f2c725ec348f7a51038742",
+    "scripts/experimental/tt37_opponent_audit.py": "ba346c0a010832e7f7371d2d6e0d787a067c2305d9289443c13ba35a8f5a02fb",
+    "scripts/experimental/tt462_streak_witness.py": "8c8d2aa46bc89eb8ef42d939f18092fee5d534c0efc5df6c6b65a6534af2bfeb",
+    "scripts/experimental/tt510_court_runtime.py": "1334b81f4d0d6594e51ee745cb61239e4012758af5bd1be6891ee13dd4204963",
+    "artifacts/cl1999_rival_clearance/PROTOCOL.md": "f29fb29e1dc7978ab70ede8f238882d00d81b0440c59a5cde39e983cbb93ee76",
+    "artifacts/cl2077_rival_field/carry-0.json.gz": "bc2623ea44b5ef60eed9c231edde023f0e258ee43f440f1d10d3ffb20fd31186",
+    "artifacts/cl2077_rival_field/carry-1.json.gz": "de169fe82d66d08b0d05e0e0bee548ad23687eef9f4e342717619033dc974715",
+    "artifacts/cl2077_rival_field/carry.json": "e92f611f3fa4be42944dcdc2c30dc70247c7ca0c2a97e52cf85221b757de4bb7",
+    "artifacts/cl2077_rival_field/clearance-carry.json": "5cb7503e3b24aaf2c34505b5d7b30c38678ebf51ba998d8d063c7ed4ccc23ead",
+    "artifacts/cl2103_witness_cost/PROTOCOL.md": "30ba665d0371786bf757d15e5e229d504b5f82ce4ec57ba7731e393600ae0375",
+    "artifacts/tt2438_cl2077_roster/allocation.json": "bd93fb9c0f18d8adc9c2d136446409dcfc74075fcd2eb69e849a2e3589767e74"
+  },
+  "records": [
+    {
+      "name": "audit_stock",
+      "fast": false,
+      "audit": true,
+      "rows": [
+        {
+          "i": 0,
+          "proof": "685e7ab2814abcbd0b404e88476b3edb142a93494d8403c094ec4aeffdb550e0",
+          "signed": [
+            "ea47802803eb26dfd96a9fc9c61edb4ab62cb0c3a04a2cb5b0d9883318cbf32e",
+            "ce9d4ca4c7edf8aca7bbb70f82fe372130d04cbfb86549c302c365bdd2dffca9",
+            "2627868059e44c1a8553531424c1127f271fdc191c348ee201e451e72f85cb16"
+          ],
+          "cpu": 7.785806378000002,
+          "wall": 8.787145593996684
+        },
+        {
+          "i": 1,
+          "proof": "e129c3935dcf37f7d48dc3c877b7bcad5217876bc62aada9145a6cae0e359155",
+          "signed": [
+            "7e665e409b48b95d48e32389a98bc841f05995f409e0f3d3b9c4e1c407bee208",
+            "71e41c01df7a136fa45b14d28212f32862131329bd2b61e91f5a06041453ce9a",
+            "6eeb67fee38750a2edb2515e536e7c6f07bc4ea0e6c3abac2587145793555309"
+          ],
+          "cpu": 13.606488792999997,
+          "wall": 15.039393672999722
+        }
+      ],
+      "counters": null
+    },
+    {
+      "name": "audit_batch",
+      "fast": true,
+      "audit": true,
+      "rows": [
+        {
+          "i": 0,
+          "proof": "685e7ab2814abcbd0b404e88476b3edb142a93494d8403c094ec4aeffdb550e0",
+          "signed": [
+            "ea47802803eb26dfd96a9fc9c61edb4ab62cb0c3a04a2cb5b0d9883318cbf32e",
+            "ce9d4ca4c7edf8aca7bbb70f82fe372130d04cbfb86549c302c365bdd2dffca9",
+            "2627868059e44c1a8553531424c1127f271fdc191c348ee201e451e72f85cb16"
+          ],
+          "cpu": 7.062217687000004,
+          "wall": 7.10426239699882
+        },
+        {
+          "i": 1,
+          "proof": "e129c3935dcf37f7d48dc3c877b7bcad5217876bc62aada9145a6cae0e359155",
+          "signed": [
+            "7e665e409b48b95d48e32389a98bc841f05995f409e0f3d3b9c4e1c407bee208",
+            "71e41c01df7a136fa45b14d28212f32862131329bd2b61e91f5a06041453ce9a",
+            "6eeb67fee38750a2edb2515e536e7c6f07bc4ea0e6c3abac2587145793555309"
+          ],
+          "cpu": 11.261684285000001,
+          "wall": 13.980128629002138
+        }
+      ],
+      "counters": {
+        "samples": 9695,
+        "distances": 109296,
+        "returns": 38999,
+        "compared": 9695
+      }
+    },
+    {
+      "name": "stock1",
+      "fast": false,
+      "audit": false,
+      "rows": [
+        {
+          "i": 0,
+          "proof": "685e7ab2814abcbd0b404e88476b3edb142a93494d8403c094ec4aeffdb550e0",
+          "signed": null,
+          "cpu": 7.060877634000001,
+          "wall": 7.955915913000354
+        },
+        {
+          "i": 1,
+          "proof": "e129c3935dcf37f7d48dc3c877b7bcad5217876bc62aada9145a6cae0e359155",
+          "signed": null,
+          "cpu": 13.43473947599999,
+          "wall": 13.914740063999488
+        }
+      ],
+      "counters": null
+    },
+    {
+      "name": "batch1",
+      "fast": true,
+      "audit": false,
+      "rows": [
+        {
+          "i": 0,
+          "proof": "685e7ab2814abcbd0b404e88476b3edb142a93494d8403c094ec4aeffdb550e0",
+          "signed": null,
+          "cpu": 5.0478995029999965,
+          "wall": 5.063900322998961
+        },
+        {
+          "i": 1,
+          "proof": "e129c3935dcf37f7d48dc3c877b7bcad5217876bc62aada9145a6cae0e359155",
+          "signed": null,
+          "cpu": 9.464243633999999,
+          "wall": 9.535301383999467
+        }
+      ],
+      "counters": {
+        "samples": 9695,
+        "distances": 109296,
+        "returns": 38999
+      }
+    },
+    {
+      "name": "batch2",
+      "fast": true,
+      "audit": false,
+      "rows": [
+        {
+          "i": 0,
+          "proof": "685e7ab2814abcbd0b404e88476b3edb142a93494d8403c094ec4aeffdb550e0",
+          "signed": null,
+          "cpu": 5.153294582000001,
+          "wall": 5.268620697999722
+        },
+        {
+          "i": 1,
+          "proof": "e129c3935dcf37f7d48dc3c877b7bcad5217876bc62aada9145a6cae0e359155",
+          "signed": null,
+          "cpu": 8.913235739000001,
+          "wall": 8.967372640003305
+        }
+      ],
+      "counters": {
+        "samples": 9695,
+        "distances": 109296,
+        "returns": 38999
+      }
+    },
+    {
+      "name": "stock2",
+      "fast": false,
+      "audit": false,
+      "rows": [
+        {
+          "i": 0,
+          "proof": "685e7ab2814abcbd0b404e88476b3edb142a93494d8403c094ec4aeffdb550e0",
+          "signed": null,
+          "cpu": 7.092421114999993,
+          "wall": 7.3769484639997245
+        },
+        {
+          "i": 1,
+          "proof": "e129c3935dcf37f7d48dc3c877b7bcad5217876bc62aada9145a6cae0e359155",
+          "signed": null,
+          "cpu": 13.980273158999992,
+          "wall": 14.183905484998832
+        }
+      ],
+      "counters": null
+    }
+  ],
+  "cpu": 119.14519327,
+  "setup": 8.645549653,
+  "build": 0.5989221860000029,
+  "wall": 198.96564872400268
+}
