@@ -1,0 +1,268 @@
+{
+  "absent": {
+    "first_turn": {
+      "image": {
+        "reason": "Missing wrist image",
+        "result": "unavailable"
+      },
+      "kind": "reversal",
+      "low_ms": -42.6651,
+      "read": 20,
+      "side_done_ms": -5.4531,
+      "side_ms": -10.2631,
+      "status": "by logged activation",
+      "time_ms": 0.0,
+      "until_ack_ms": 21.035,
+      "wrist_done_ms": -57.324,
+      "wrist_ms": -58.324
+    },
+    "issues": [],
+    "reason": "Reversal found",
+    "timing_ms": {
+      "acknowledgment": 21.035,
+      "first_encoder_difference": 100.35,
+      "median_side_done_to_read": 9.9009,
+      "median_wrist_minus_side": 1.155,
+      "write": 14.551
+    },
+    "waiting": 19
+  },
+  "missing": {
+    "first_turn": {
+      "image": {
+        "reason": "Missing wrist image",
+        "result": "unavailable"
+      },
+      "kind": "reversal",
+      "low_ms": -42.6651,
+      "read": 20,
+      "side_done_ms": -5.4531,
+      "side_ms": -10.2631,
+      "status": "by logged activation",
+      "time_ms": 0.0,
+      "until_ack_ms": 21.035,
+      "wrist_done_ms": -57.324,
+      "wrist_ms": -58.324
+    },
+    "issues": [],
+    "reason": "Reversal found",
+    "timing_ms": {
+      "acknowledgment": 21.035,
+      "first_encoder_difference": 100.35,
+      "median_side_done_to_read": 9.9009,
+      "median_wrist_minus_side": 1.155,
+      "write": 14.551
+    },
+    "waiting": 19
+  },
+  "offset": {
+    "first_turn": {
+      "image": {
+        "reason": "Missing wrist image",
+        "result": "unavailable"
+      },
+      "kind": "reversal",
+      "low_ms": -42.6651,
+      "read": 20,
+      "side_done_ms": -5.4531,
+      "side_ms": -10.2631,
+      "status": "by logged activation",
+      "time_ms": 0.0,
+      "until_ack_ms": 21.035,
+      "wrist_done_ms": -57.324,
+      "wrist_ms": -58.324
+    },
+    "issues": [],
+    "reason": "Reversal found",
+    "timing_ms": {
+      "acknowledgment": 21.035,
+      "first_encoder_difference": 100.35,
+      "median_side_done_to_read": 9.9009,
+      "median_wrist_minus_side": 1.155,
+      "write": 14.551
+    },
+    "waiting": 19
+  },
+  "older_logs": [
+    {
+      "first_turn": {
+        "kind": "reversal",
+        "low_ms": 119.7025,
+        "read": 25,
+        "side_done_ms": 159.1846,
+        "side_ms": 151.7025,
+        "status": "after changed write",
+        "time_ms": 166.6667,
+        "until_ack_ms": -158.6667,
+        "wrist_done_ms": 117.186,
+        "wrist_ms": 101.0386
+      },
+      "issues": [],
+      "reason": "Reversal found",
+      "timing_ms": {
+        "acknowledgment": 8.0,
+        "first_encoder_difference": 33.3333,
+        "median_side_done_to_read": 11.8154,
+        "median_wrist_minus_side": 13.3361,
+        "write": 1.0
+      },
+      "waiting": 19
+    },
+    {
+      "first_turn": {
+        "kind": "reversal",
+        "low_ms": 99.7053,
+        "read": 26,
+        "side_done_ms": 149.186,
+        "side_ms": 131.7053,
+        "status": "after changed write",
+        "time_ms": 166.6667,
+        "until_ack_ms": -158.6667,
+        "wrist_done_ms": 98.552,
+        "wrist_ms": 97.1039
+      },
+      "issues": [],
+      "reason": "Reversal found",
+      "timing_ms": {
+        "acknowledgment": 8.0,
+        "first_encoder_difference": 33.3333,
+        "median_side_done_to_read": 12.814,
+        "median_wrist_minus_side": 13.3986,
+        "write": 1.0
+      },
+      "waiting": 20
+    },
+    {
+      "first_turn": {
+        "kind": "reversal",
+        "low_ms": 63.7706,
+        "read": 26,
+        "side_done_ms": 130.552,
+        "side_ms": 127.7706,
+        "status": "after changed write",
+        "time_ms": 133.3333,
+        "until_ack_ms": -125.3333,
+        "wrist_done_ms": 88.0656,
+        "wrist_ms": 76.1311
+      },
+      "issues": [
+        "interrupted or unknown ending"
+      ],
+      "reason": "Reversal found",
+      "timing_ms": {
+        "acknowledgment": 8.0,
+        "first_encoder_difference": 33.3333,
+        "median_side_done_to_read": 6.7814,
+        "median_wrist_minus_side": -3.6395,
+        "write": 1.0
+      },
+      "waiting": 21
+    }
+  ],
+  "older_pair": {
+    "clip": {
+      "missing_registration": 37,
+      "notice": "Exact host stamps. Extra clip images are never substituted for missing observations. JPEG re-encoding and side registration can change an image check.",
+      "registered": 0,
+      "table": {
+        "frames": 18,
+        "linked": 18,
+        "read_by_activation": 9
+      },
+      "wrist": {
+        "frames": 18,
+        "linked": 16,
+        "read_by_activation": 9
+      }
+    },
+    "events": [
+      {
+        "image": {
+          "reason": "Missing table registration",
+          "result": "unavailable"
+        },
+        "kind": "descent",
+        "read": 13,
+        "side_done_ms": -5.9465,
+        "side_ms": -10.7565,
+        "status": "by logged activation",
+        "time_ms": 0.0,
+        "until_ack_ms": 11.692,
+        "wrist_done_ms": -20.7719,
+        "wrist_ms": -21.7719
+      },
+      {
+        "image": {
+          "reason": "Missing table registration",
+          "result": "unavailable"
+        },
+        "kind": "descent",
+        "read": 15,
+        "side_done_ms": 41.9291,
+        "side_ms": 37.1191,
+        "status": "after changed write",
+        "time_ms": 66.97,
+        "until_ack_ms": -55.278,
+        "wrist_done_ms": 43.2531,
+        "wrist_ms": 42.2531
+      },
+      {
+        "image": {
+          "reason": "Missing table registration",
+          "result": "unavailable"
+        },
+        "kind": "reversal",
+        "low_ms": 133.2988,
+        "read": 19,
+        "side_done_ms": 170.1133,
+        "side_ms": 165.3033,
+        "status": "after changed write",
+        "time_ms": 200.11,
+        "until_ack_ms": -188.418,
+        "wrist_done_ms": 107.1846,
+        "wrist_ms": 106.1846
+      }
+    ]
+  },
+  "without_table_transforms": {
+    "first_turn": {
+      "image": {
+        "reason": "Missing table registration",
+        "result": "unavailable"
+      },
+      "kind": "reversal",
+      "low_ms": -42.6651,
+      "read": 20,
+      "side_done_ms": -5.4531,
+      "side_ms": -10.2631,
+      "status": "by logged activation",
+      "time_ms": 0.0,
+      "until_ack_ms": 21.035,
+      "wrist_done_ms": -57.324,
+      "wrist_ms": -58.324
+    },
+    "issues": [],
+    "reason": "Reversal found",
+    "timing_ms": {
+      "acknowledgment": 21.035,
+      "first_encoder_difference": 100.35,
+      "median_side_done_to_read": 9.9009,
+      "median_wrist_minus_side": 1.155,
+      "write": 14.551
+    },
+    "waiting": 19
+  },
+  "without_wrist": {
+    "first_turn": null,
+    "issues": [],
+    "reason": "No fresh wrist marks",
+    "timing_ms": {
+      "acknowledgment": 21.035,
+      "first_encoder_difference": 100.35,
+      "median_side_done_to_read": 9.9009,
+      "median_wrist_minus_side": null,
+      "write": 14.551
+    },
+    "waiting": 19
+  }
+}

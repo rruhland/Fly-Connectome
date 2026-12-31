@@ -1,0 +1,11 @@
+# CL2135 · Keep the skill while learning to stop
+
+Earlier [practice](../cl2131_soft_stop/PROTOCOL.md) cut ordinary post-expiry vertical travel from a median of 70 mm to 11 mm at the 16 / 8 simulated profile, with a fall from 15 to two powered triples. Even suppressing age at inference brought back very few triples. An investigation of the [CL2130](../cl2130_power_practice/README.md) 12 / 6 projected records found that for active ordinary and raised drops there were no runs of two or more repeated camera cues before the last four reads. This makes the desk a particularly easy place to learn the distinction between useful earlier motion and visually unsupported late motion. It may fail with missed frames or host jitter.
+
+## Single intervention
+
+Constrain learning so a fresh observation leaves the CL2130 direct motion and its face-memory update intact. On stale evidence let the extra movement depend on **when the last usable estimate arrived**, not which wall-clock instant it depicts. Absolute exposure age still controls the previous expiry. At a nominal 30 Hz this extra layer can only make changes on and after the second stale read. At expiry the supervisor still stops immediately. No extension of the movement period or estimation of what the ball does after loss. No changed launcher, sensors, motor settings or authorization of any motion.
+
+Focus on the 12 / 6 simulation. It retained the most openings on the previous paired MJPG comparison while cutting the travel after stopping vs 16 / 8. Learn by evolution on new setups, also try retaining only the age part of the CL2131 policy without new training. Grade all offers. Use a test with spontaneous optical gaps, the original projected desks, and unexpected holds at every active read. If openings and triples stay near the original (at least 90% of each in the broad comparison and across both projected desks) while reducing median residual vertical travel by one third, try simulated measured host timing. Keep separate the effects of post-loss cleanup, ongoing learning between attempts, control within play, travel outside the requested positions and abrupt unanticipated holds.
+
+Keep a control with a camera gap of the same duration at an unrelated moment. A movement with lower typical residual travel can still move a long way on interruption. Such a result is diagnostic only.

@@ -1,0 +1,1270 @@
+{
+  "pilot": {
+    "carry": [
+      834,
+      297,
+      111,
+      55,
+      5,
+      1346
+    ],
+    "off": [
+      832,
+      297,
+      114,
+      53,
+      7,
+      1353
+    ],
+    "reverse": [
+      827,
+      297,
+      121,
+      59,
+      5,
+      1361
+    ],
+    "extend": false
+  },
+  "checks": {
+    "carry": 1624,
+    "reset": 327,
+    "frozen": 328
+  },
+  "groups": {
+    "all": {
+      "rows": {
+        "carry": {
+          "count": [
+            1242,
+            408,
+            131,
+            55,
+            6
+          ],
+          "active": 2268,
+          "total": 1907,
+          "travel": [
+            18.28781716829007,
+            130.03636781975632,
+            250.89613857479486
+          ],
+          "mean": 40.06123554597257,
+          "motion": [
+            999.0163139329806,
+            2348.2266313932982,
+            7.674603174603175,
+            2.1040564373897706,
+            4.529100529100529,
+            40.061235545972636,
+            15.827339185864847,
+            6.363997896840655,
+            3496.6671075837744
+          ]
+        },
+        "off": {
+          "count": [
+            1243,
+            400,
+            143,
+            58,
+            10
+          ],
+          "active": 2268,
+          "total": 1945,
+          "travel": [
+            18.150839084998083,
+            131.45486194783845,
+            247.87536149097224
+          ],
+          "mean": 40.39008652000936,
+          "motion": [
+            1013.8875661375662,
+            2346.268959435626,
+            7.8165784832451495,
+            2.1790123456790123,
+            4.542328042328043,
+            40.39008652000936,
+            15.887958737154186,
+            6.407907067521561,
+            3507.990740740741
+          ]
+        },
+        "opposite": {
+          "count": [
+            1227,
+            391,
+            149,
+            65,
+            14
+          ],
+          "active": 2268,
+          "total": 1939,
+          "travel": [
+            17.665073833151148,
+            131.5585217002543,
+            246.63598191178335
+          ],
+          "mean": 39.88650197350365,
+          "motion": [
+            1008.3037918871253,
+            2324.176807760141,
+            7.815255731922399,
+            2.18342151675485,
+            4.539241622574956,
+            39.886501973503655,
+            16.006397216218936,
+            6.400126687144976,
+            3494.9761904761904
+          ]
+        },
+        "fixed_plus": {
+          "count": [
+            1237,
+            402,
+            132,
+            60,
+            5
+          ],
+          "active": 2268,
+          "total": 1912,
+          "travel": [
+            18.8703209238384,
+            134.05611794073897,
+            246.63598191178335
+          ],
+          "mean": 41.33232896039381,
+          "motion": [
+            1003.9298941798942,
+            2406.5321869488535,
+            7.603615520282187,
+            1.9836860670194003,
+            4.502645502645502,
+            41.33232896039383,
+            16.32970348110589,
+            6.535319568098099,
+            3543.700176366843
+          ]
+        },
+        "fixed_minus": {
+          "count": [
+            1229,
+            393,
+            139,
+            59,
+            10
+          ],
+          "active": 2268,
+          "total": 1909,
+          "travel": [
+            16.52754294603642,
+            128.874004376117,
+            238.40492384978882
+          ],
+          "mean": 38.78433263612961,
+          "motion": [
+            993.8046737213404,
+            2248.910934744268,
+            7.764550264550264,
+            2.2883597883597884,
+            4.558201058201059,
+            38.78433263612961,
+            15.421200542232558,
+            6.2702464432197855,
+            3439.154761904762
+          ]
+        },
+        "reset": {
+          "count": [
+            1243,
+            384,
+            140,
+            66,
+            14
+          ],
+          "active": 2268,
+          "total": 1948,
+          "travel": [
+            18.813146323444407,
+            134.7274667868374,
+            235.128616690933
+          ],
+          "mean": 41.2225695551702,
+          "motion": [
+            1019.1507936507936,
+            2421.2292768959437,
+            7.801587301587301,
+            2.1565255731922397,
+            4.699294532627866,
+            41.22256955517013,
+            16.326583660057473,
+            6.5746439007844195,
+            3611.785273368607
+          ]
+        },
+        "frozen": {
+          "count": [
+            1244,
+            389,
+            133,
+            72,
+            10
+          ],
+          "active": 2268,
+          "total": 1936,
+          "travel": [
+            19.52821127229533,
+            134.04590080399552,
+            238.55359765694908
+          ],
+          "mean": 41.4603074554214,
+          "motion": [
+            1002.1926807760141,
+            2467.8924162257495,
+            7.518518518518518,
+            1.9797178130511464,
+            4.783509700176367,
+            41.46030745542135,
+            16.55863084684763,
+            6.566836730239948,
+            3659.9281305114637
+          ]
+        }
+      },
+      "changes": {
+        "off": {
+          "1": {
+            "gain": 2,
+            "lost": 3
+          },
+          "2": {
+            "gain": 16,
+            "lost": 8
+          },
+          "3": {
+            "gain": 4,
+            "lost": 16
+          },
+          "4": {
+            "gain": 10,
+            "lost": 13
+          },
+          "8": {
+            "gain": 2,
+            "lost": 6
+          }
+        },
+        "opposite": {
+          "1": {
+            "gain": 20,
+            "lost": 5
+          },
+          "2": {
+            "gain": 27,
+            "lost": 10
+          },
+          "3": {
+            "gain": 7,
+            "lost": 25
+          },
+          "4": {
+            "gain": 9,
+            "lost": 19
+          },
+          "8": {
+            "gain": 2,
+            "lost": 10
+          }
+        },
+        "fixed_plus": {
+          "1": {
+            "gain": 10,
+            "lost": 5
+          },
+          "2": {
+            "gain": 19,
+            "lost": 13
+          },
+          "3": {
+            "gain": 10,
+            "lost": 11
+          },
+          "4": {
+            "gain": 5,
+            "lost": 10
+          },
+          "8": {
+            "gain": 4,
+            "lost": 3
+          }
+        },
+        "fixed_minus": {
+          "1": {
+            "gain": 19,
+            "lost": 6
+          },
+          "2": {
+            "gain": 35,
+            "lost": 20
+          },
+          "3": {
+            "gain": 20,
+            "lost": 28
+          },
+          "4": {
+            "gain": 16,
+            "lost": 20
+          },
+          "8": {
+            "gain": 4,
+            "lost": 8
+          }
+        },
+        "reset": {
+          "1": {
+            "gain": 8,
+            "lost": 9
+          },
+          "2": {
+            "gain": 39,
+            "lost": 15
+          },
+          "3": {
+            "gain": 17,
+            "lost": 26
+          },
+          "4": {
+            "gain": 7,
+            "lost": 18
+          },
+          "8": {
+            "gain": 3,
+            "lost": 11
+          }
+        },
+        "frozen": {
+          "1": {
+            "gain": 8,
+            "lost": 10
+          },
+          "2": {
+            "gain": 39,
+            "lost": 20
+          },
+          "3": {
+            "gain": 19,
+            "lost": 21
+          },
+          "4": {
+            "gain": 6,
+            "lost": 23
+          },
+          "8": {
+            "gain": 5,
+            "lost": 9
+          }
+        }
+      },
+      "evidence": {
+        "all": 2304,
+        "has_flow": 2218,
+        "previous": 1904,
+        "paired": 1834,
+        "early_speed": [
+          -0.2126077658712031,
+          -0.0659784898514858,
+          0.07954691036478337,
+          0.23226495232537953,
+          0.4071972246610959
+        ],
+        "seen": [
+          2.0,
+          3.0,
+          4.0
+        ],
+        "tilt_r": 0.9271935704079495,
+        "speed_r": 0.9681266007790782,
+        "mean_error": [
+          0.038596374547588,
+          0.1712285186130283,
+          0.16010943764980506
+        ],
+        "right": 1731,
+        "positive": 1167
+      }
+    },
+    "negative": {
+      "rows": {
+        "carry": {
+          "count": [
+            557,
+            95,
+            10,
+            1,
+            0
+          ],
+          "active": 803,
+          "total": 663,
+          "travel": [
+            19.13607615619739,
+            132.75834519810152,
+            209.83649098539266
+          ],
+          "mean": 41.5077303398329,
+          "motion": [
+            1001.9489414694895,
+            2260.434620174346,
+            7.6438356164383565,
+            2.049813200498132,
+            4.590286425902864,
+            41.50773033983289,
+            16.71157510828854,
+            6.52663382608964,
+            3447.6363636363635
+          ]
+        },
+        "off": {
+          "count": [
+            559,
+            94,
+            10,
+            2,
+            0
+          ],
+          "active": 803,
+          "total": 665,
+          "travel": [
+            20.277991187858575,
+            135.64825653359915,
+            247.87536149097224
+          ],
+          "mean": 43.00514191913859,
+          "motion": [
+            1003.9140722291407,
+            2291.021170610212,
+            7.577833125778331,
+            2.037359900373599,
+            4.549190535491905,
+            43.005141919138616,
+            17.137825903447307,
+            6.7625771891480095,
+            3467.826899128269
+          ]
+        },
+        "opposite": {
+          "count": [
+            553,
+            88,
+            11,
+            2,
+            0
+          ],
+          "active": 803,
+          "total": 654,
+          "travel": [
+            20.191148614581383,
+            139.28441027434624,
+            246.63598191178335
+          ],
+          "mean": 43.40352913645487,
+          "motion": [
+            999.6151930261519,
+            2315.6326276463265,
+            7.5280199252802,
+            1.9489414694894147,
+            4.536737235367372,
+            43.403529136454885,
+            17.573340183470712,
+            6.788933338952135,
+            3476.925280199253
+          ]
+        },
+        "fixed_plus": {
+          "count": [
+            556,
+            95,
+            11,
+            3,
+            0
+          ],
+          "active": 803,
+          "total": 665,
+          "travel": [
+            20.899414641605343,
+            139.28800246124214,
+            246.63598191178335
+          ],
+          "mean": 43.644737892932255,
+          "motion": [
+            1004.7982565379825,
+            2374.3138231631383,
+            7.525529265255293,
+            1.8642590286425902,
+            4.504358655043586,
+            43.64473789293226,
+            17.896258571014897,
+            6.7943357499792185,
+            3536.3910336239105
+          ]
+        },
+        "fixed_minus": {
+          "count": [
+            553,
+            86,
+            7,
+            2,
+            0
+          ],
+          "active": 803,
+          "total": 648,
+          "travel": [
+            18.29956185514479,
+            135.26397332418657,
+            218.40486148509817
+          ],
+          "mean": 40.7685727640715,
+          "motion": [
+            981.5591531755915,
+            2189.795765877958,
+            7.581569115815691,
+            2.140722291407223,
+            4.493150684931507,
+            40.76857276407154,
+            16.104680212019126,
+            6.464272730222994,
+            3378.0236612702365
+          ]
+        },
+        "reset": {
+          "count": [
+            560,
+            84,
+            8,
+            1,
+            0
+          ],
+          "active": 803,
+          "total": 653,
+          "travel": [
+            20.601517350721846,
+            140.54442198456974,
+            235.128616690933
+          ],
+          "mean": 43.6818630998389,
+          "motion": [
+            997.1407222914072,
+            2336.626400996264,
+            7.448318804483188,
+            1.9277708592777085,
+            4.76961394769614,
+            43.6818630998389,
+            17.386795660025967,
+            6.837117006100859,
+            3525.865504358655
+          ]
+        },
+        "frozen": {
+          "count": [
+            560,
+            85,
+            7,
+            1,
+            0
+          ],
+          "active": 803,
+          "total": 653,
+          "travel": [
+            22.028071974746677,
+            140.71099882583792,
+            229.3618945554654
+          ],
+          "mean": 44.22591316378558,
+          "motion": [
+            987.2029887920299,
+            2386.085927770859,
+            7.311332503113325,
+            1.8704856787048567,
+            4.8555417185554175,
+            44.22591316378555,
+            18.238755156509313,
+            6.804277296087759,
+            3560.854296388543
+          ]
+        }
+      },
+      "changes": {
+        "off": {
+          "1": {
+            "gain": 0,
+            "lost": 2
+          },
+          "2": {
+            "gain": 2,
+            "lost": 1
+          },
+          "3": {
+            "gain": 0,
+            "lost": 0
+          },
+          "4": {
+            "gain": 0,
+            "lost": 1
+          },
+          "8": {
+            "gain": 0,
+            "lost": 0
+          }
+        },
+        "opposite": {
+          "1": {
+            "gain": 6,
+            "lost": 2
+          },
+          "2": {
+            "gain": 9,
+            "lost": 2
+          },
+          "3": {
+            "gain": 1,
+            "lost": 2
+          },
+          "4": {
+            "gain": 0,
+            "lost": 1
+          },
+          "8": {
+            "gain": 0,
+            "lost": 0
+          }
+        },
+        "fixed_plus": {
+          "1": {
+            "gain": 5,
+            "lost": 4
+          },
+          "2": {
+            "gain": 8,
+            "lost": 8
+          },
+          "3": {
+            "gain": 1,
+            "lost": 2
+          },
+          "4": {
+            "gain": 0,
+            "lost": 2
+          },
+          "8": {
+            "gain": 0,
+            "lost": 0
+          }
+        },
+        "fixed_minus": {
+          "1": {
+            "gain": 4,
+            "lost": 0
+          },
+          "2": {
+            "gain": 15,
+            "lost": 6
+          },
+          "3": {
+            "gain": 5,
+            "lost": 2
+          },
+          "4": {
+            "gain": 0,
+            "lost": 1
+          },
+          "8": {
+            "gain": 0,
+            "lost": 0
+          }
+        },
+        "reset": {
+          "1": {
+            "gain": 2,
+            "lost": 5
+          },
+          "2": {
+            "gain": 17,
+            "lost": 6
+          },
+          "3": {
+            "gain": 2,
+            "lost": 0
+          },
+          "4": {
+            "gain": 0,
+            "lost": 0
+          },
+          "8": {
+            "gain": 0,
+            "lost": 0
+          }
+        },
+        "frozen": {
+          "1": {
+            "gain": 2,
+            "lost": 5
+          },
+          "2": {
+            "gain": 16,
+            "lost": 6
+          },
+          "3": {
+            "gain": 3,
+            "lost": 0
+          },
+          "4": {
+            "gain": 0,
+            "lost": 0
+          },
+          "8": {
+            "gain": 0,
+            "lost": 0
+          }
+        }
+      },
+      "evidence": {
+        "all": 810,
+        "has_flow": 787,
+        "previous": 670,
+        "paired": 652,
+        "early_speed": [
+          -0.27128841983235563,
+          -0.1736345766847583,
+          -0.10393107231565649,
+          -0.04131207025544806,
+          0.0568180472457481
+        ],
+        "seen": [
+          2.0,
+          3.0,
+          4.0
+        ],
+        "tilt_r": 0.7008976087514204,
+        "speed_r": 0.8707564490289491,
+        "mean_error": [
+          0.038521962042404594,
+          0.11837254416686686,
+          0.07826393377610054
+        ],
+        "right": 596,
+        "positive": 102
+      }
+    },
+    "positive": {
+      "rows": {
+        "carry": {
+          "count": [
+            685,
+            313,
+            121,
+            54,
+            6
+          ],
+          "active": 1465,
+          "total": 1244,
+          "travel": [
+            17.60968775487613,
+            127.19288773035922,
+            250.89613857479486
+          ],
+          "mean": 39.26837867261432,
+          "motion": [
+            997.4088737201365,
+            2396.3474402730376,
+            7.691467576791809,
+            2.133788395904437,
+            4.495563139931741,
+            39.26837867261432,
+            15.342669257055148,
+            6.274853425040719,
+            3523.541979522184
+          ]
+        },
+        "off": {
+          "count": [
+            684,
+            306,
+            133,
+            56,
+            10
+          ],
+          "active": 1465,
+          "total": 1280,
+          "travel": [
+            17.036215529701145,
+            127.49166714685316,
+            242.03798599292384
+          ],
+          "mean": 38.9567148575515,
+          "motion": [
+            1019.3542662116041,
+            2376.5515358361777,
+            7.947440273037543,
+            2.256655290102389,
+            4.538566552901024,
+            38.95671485755151,
+            15.202877962728708,
+            6.213504263653976,
+            3530.005460750853
+          ]
+        },
+        "opposite": {
+          "count": [
+            674,
+            303,
+            138,
+            63,
+            14
+          ],
+          "active": 1465,
+          "total": 1285,
+          "travel": [
+            16.08805358363236,
+            123.384793846384,
+            238.09055137242058
+          ],
+          "mean": 37.958738962002066,
+          "motion": [
+            1013.0662116040955,
+            2328.8600682593856,
+            7.972696245733788,
+            2.3119453924914675,
+            4.54061433447099,
+            37.95873896200202,
+            15.147519944749192,
+            6.187012870488914,
+            3504.8703071672353
+          ]
+        },
+        "fixed_plus": {
+          "count": [
+            681,
+            307,
+            121,
+            57,
+            5
+          ],
+          "active": 1465,
+          "total": 1247,
+          "travel": [
+            17.81850530293475,
+            129.95928628261262,
+            246.00292063660473
+          ],
+          "mean": 40.06484474685907,
+          "motion": [
+            1003.4539249146758,
+            2424.19180887372,
+            7.64641638225256,
+            2.049146757679181,
+            4.501706484641638,
+            40.06484474685911,
+            15.471038814077241,
+            6.393346875913434,
+            3547.7064846416383
+          ]
+        },
+        "fixed_minus": {
+          "count": [
+            676,
+            307,
+            132,
+            57,
+            10
+          ],
+          "active": 1465,
+          "total": 1261,
+          "travel": [
+            15.492479403179907,
+            122.81569433115348,
+            238.40492384978882
+          ],
+          "mean": 37.6967252485956,
+          "motion": [
+            1000.516723549488,
+            2281.313310580205,
+            7.864846416382252,
+            2.369283276450512,
+            4.593856655290103,
+            37.69672524859556,
+            15.046569706165291,
+            6.163896198534747,
+            3472.6621160409554
+          ]
+        },
+        "reset": {
+          "count": [
+            683,
+            300,
+            132,
+            65,
+            14
+          ],
+          "active": 1465,
+          "total": 1295,
+          "travel": [
+            17.831950899674045,
+            130.42993757303975,
+            221.1872520712927
+          ],
+          "mean": 39.874574526931994,
+          "motion": [
+            1031.2150170648465,
+            2467.60204778157,
+            7.995221843003413,
+            2.281911262798635,
+            4.6607508532423205,
+            39.87457452693198,
+            15.745457219119142,
+            6.430776389815768,
+            3658.8798634812288
+          ]
+        },
+        "frozen": {
+          "count": [
+            684,
+            304,
+            126,
+            71,
+            10
+          ],
+          "active": 1465,
+          "total": 1283,
+          "travel": [
+            18.199808135089093,
+            126.30263346822645,
+            238.55359765694908
+          ],
+          "mean": 39.94441572585386,
+          "motion": [
+            1010.4088737201365,
+            2512.732423208191,
+            7.632081911262799,
+            2.0395904436860066,
+            4.744027303754266,
+            39.94441572585378,
+            15.637716293497235,
+            6.4366901265704515,
+            3714.2327645051196
+          ]
+        }
+      },
+      "changes": {
+        "off": {
+          "1": {
+            "gain": 2,
+            "lost": 1
+          },
+          "2": {
+            "gain": 14,
+            "lost": 7
+          },
+          "3": {
+            "gain": 4,
+            "lost": 16
+          },
+          "4": {
+            "gain": 10,
+            "lost": 12
+          },
+          "8": {
+            "gain": 2,
+            "lost": 6
+          }
+        },
+        "opposite": {
+          "1": {
+            "gain": 14,
+            "lost": 3
+          },
+          "2": {
+            "gain": 18,
+            "lost": 8
+          },
+          "3": {
+            "gain": 6,
+            "lost": 23
+          },
+          "4": {
+            "gain": 9,
+            "lost": 18
+          },
+          "8": {
+            "gain": 2,
+            "lost": 10
+          }
+        },
+        "fixed_plus": {
+          "1": {
+            "gain": 5,
+            "lost": 1
+          },
+          "2": {
+            "gain": 11,
+            "lost": 5
+          },
+          "3": {
+            "gain": 9,
+            "lost": 9
+          },
+          "4": {
+            "gain": 5,
+            "lost": 8
+          },
+          "8": {
+            "gain": 4,
+            "lost": 3
+          }
+        },
+        "fixed_minus": {
+          "1": {
+            "gain": 15,
+            "lost": 6
+          },
+          "2": {
+            "gain": 20,
+            "lost": 14
+          },
+          "3": {
+            "gain": 15,
+            "lost": 26
+          },
+          "4": {
+            "gain": 16,
+            "lost": 19
+          },
+          "8": {
+            "gain": 4,
+            "lost": 8
+          }
+        },
+        "reset": {
+          "1": {
+            "gain": 6,
+            "lost": 4
+          },
+          "2": {
+            "gain": 22,
+            "lost": 9
+          },
+          "3": {
+            "gain": 15,
+            "lost": 26
+          },
+          "4": {
+            "gain": 7,
+            "lost": 18
+          },
+          "8": {
+            "gain": 3,
+            "lost": 11
+          }
+        },
+        "frozen": {
+          "1": {
+            "gain": 6,
+            "lost": 5
+          },
+          "2": {
+            "gain": 23,
+            "lost": 14
+          },
+          "3": {
+            "gain": 16,
+            "lost": 21
+          },
+          "4": {
+            "gain": 6,
+            "lost": 23
+          },
+          "8": {
+            "gain": 5,
+            "lost": 9
+          }
+        }
+      },
+      "evidence": {
+        "all": 1494,
+        "has_flow": 1431,
+        "previous": 1234,
+        "paired": 1182,
+        "early_speed": [
+          -0.04899913914928643,
+          0.08842824610030295,
+          0.18758312549506034,
+          0.2906462414590484,
+          0.44775863811166067
+        ],
+        "seen": [
+          2.0,
+          3.0,
+          4.0
+        ],
+        "tilt_r": 0.8481880813660151,
+        "speed_r": 0.9428030625817713,
+        "mean_error": [
+          0.038637421039448894,
+          0.20038426763070785,
+          0.11732740534747081
+        ],
+        "right": 1135,
+        "positive": 1065
+      }
+    }
+  },
+  "pins": {
+    "scripts/continual/drift_read136_screen.py": "545ff3fbb4245653f7a55cb316ba8d4701251fa8d331205b59d85e7ae9607898",
+    "scripts/continual/soft_stop131_check.py": "d9e5c486caf464012c114d14d380bc1d9735200c8c3c90939a4418d5e511c4f2",
+    "scripts/continual/soft_stop131_train.py": "eb4c5a5ffad3c9a00b1e92d84807209ead53ea072641c28393a1509f714676aa",
+    "artifacts/cl1938_steady_sessions/results.json.gz": "c3358bcb65f17436be37e643b29cf6cf4da12fc148d612536649b9123d49cf8c",
+    "artifacts/cl1939_directional_response/results.json.gz": "e833c9a6f1ca3e5f7cc38d4dac82c221644f719b95ea1f4c33f48ba379f566c5",
+    "artifacts/cl1981_speed_curve/curve-198103.npz": "bbb3adf4d3a42942b25166719eb7040bc6b1bce771a8f443f55539f9903d3e18",
+    "artifacts/cl1992_edge_return/fit-all-199203.npz": "25983b20a4520249fb9a9e9bc89e29f9f1908cf371605f35578cf4218b9ef3bd",
+    "artifacts/cl2019_receipt_court/motions.json.gz": "2f763f64350643fa35663f8f2ddccc15eb4e358673a3bd09e1187eb0755a4644",
+    "artifacts/cl2032_drift_memory/inputs.sha256": "9b21923469eb8a8c3a3c47f5e79fd3ca3df99028c6fc58f7a21456b9654ac6a4",
+    "artifacts/cl2037_desk_transfer/PROTOCOL.md": "21d40a216c545f31c5e490b3d51935618f9045e0ed98baf7b927658a9d41370d",
+    "artifacts/cl2039_response_rate/unconditional.npz": "bf7c94e64bab09b526d2af3033d201c94b20d7e9ee7cfcd8fa9b42452f93deca",
+    "artifacts/cl2044_surface_return/PROTOCOL.md": "3628379ad674151a1e299e5ed583474e54aea74d718f23363adccef508221a29",
+    "artifacts/cl2048_desk_fit/fit.npz": "cbdef1b0ae925f089c701d77d28776d43cbd92bf6c490fd71a478ea5c6716d85",
+    "artifacts/cl2048_desk_fit/selection.json": "bc98162aa169d36f133de02c6f2f6f5310bdd55fb3b88b6bf8e986a559d8b356",
+    "artifacts/cl2049_desk_stress/PROTOCOL.md": "9d9f0530ce91195db56b13354079639fb03523f5363ff6b82f6ca0de5cc93cf7",
+    "artifacts/cl2060_desk_lessons/PROTOCOL.md": "3a66adb6bc14cd9319c8e2008df94e481eba2009647da47013f801bd683c5c2e",
+    "artifacts/cl2065_return_cycle/PROTOCOL.md": "2e2a34b867f505400610c211e0713a549d381d76f366944bb596403bfef25845",
+    "artifacts/cl2073_ready_stance/PRACTICE.md": "be70fbcb614236528613d9f55d12c5893391630ffd1ad1c15852c3ac307aed0b",
+    "artifacts/cl2073_ready_stance/PROTOCOL.md": "22b0c82c4b2d9d5d84b25cf9f898a735a43125eac5fe2ec3d7e3570e1ae8f5b7",
+    "artifacts/cl2073_ready_stance/fit.json": "ac884d38394b0fd2d8c0fadf7d36f2012b9bd8f3ebaec63b8ef72feb3461fbc7",
+    "artifacts/cl2079_wrist_clock/bodies.json": "f45937e00fed7b1986dde320d2f0de5a2ccbc72501f0af9b8aff5092c4fc75f5",
+    "artifacts/cl2087_joint_clock/PROTOCOL.md": "cd1d9df11dc1216a22caaaad9ab6c1ea4f48ce5e3fc9104393e14d08bf3b9663",
+    "artifacts/cl2090_measured_posture/PROTOCOL.md": "180e196932440555bfeb94fbe7a866da88d6aa2c90ba760a0a3523fad8c508a4",
+    "artifacts/cl2096_face_lesson/PROTOCOL.md": "e4e16a991b3db7eb387acfd98f5872f3d356e65a56ede94a790009f1c03f140e",
+    "artifacts/cl2107_rebound_practice/PROTOCOL.md": "a23128c1c93208171b3731835cec966c97075ab3a5c1292ab22b8bc01c355ed1",
+    "artifacts/cl2107_rebound_practice/acquired.npz": "202612d25c3445f13ac645250e79fcf8ae3e27fd683f9c8b1623146bc1c7d680",
+    "artifacts/cl2107_rebound_practice/checks.json": "2e803483ad046613cfc4c70cc605fed97ebbf6c307041a6d1e749cc48e0a7156",
+    "artifacts/cl2123_lift_bank/PROTOCOL.md": "17afb04c75a2ef6ab9e11d5b371b0a10f4a8b6b45a0aa72607a8b1d6c4997c40",
+    "artifacts/cl2123_lift_bank/base.npz": "6262d6dbc7b60a6fd34c7399eaa136c07fa8b0964fd96501530ca0ab479844c4",
+    "artifacts/cl2123_lift_bank/blend.npz": "caf10e17f83f4cf6fd504136fc3ed1cff7ac7d4da817e27e59bb133c5744c829",
+    "artifacts/cl2123_lift_bank/curve.npz": "cd0041244f31fcf968f0e3f1235299fd2c7480cf7b8a7290fda190314d05885c",
+    "artifacts/cl2123_lift_bank/lively.npz": "c387e9fd76e0484c1ab4ae381b8dbfe5529b77d6b4860657ba496a3f4e73a8c0",
+    "artifacts/cl2123_lift_bank/swing.npz": "8988cd2a8fb1c0b50c2c2ff12ae72bb7193893634a2703683c11e3cef8113df6",
+    "artifacts/cl2130_power_practice/PROTOCOL.md": "43d57be176c82d9c626e4c4ade48aa60ecc2268b71110a30fd4dc9d4a929e8ab",
+    "artifacts/cl2130_power_practice/acquired.npz": "ad574fc40d26fe4019703a78d41a2f4fbae49582e4bd464cafea25ae9fb446b6",
+    "artifacts/cl2130_power_practice/checks.json": "760f7cb62c699b56e3c60f3ef3b78e0bb52534d439672993372602025f127822",
+    "artifacts/cl2131_soft_stop/PROTOCOL.md": "49bb4e1be1b70ce38b8ebb8505c825da42d9bfe44722e71b4ad992f598a7f689",
+    "artifacts/cl2131_soft_stop/checks.json": "a8d1e88c7cd98176d7b94a9012fa4e272ba58b9ca5f672f727fa989dcab869df",
+    "artifacts/cl2131_soft_stop/middle.npz": "24380c0351e9276ec520cd9eb331787794592415b2f47a904778f685f7dffad0",
+    "artifacts/cl2135_keep_motion/PROTOCOL.md": "0b6e1f21cc9253700bf37f692e76f4eb3b71269174b345f2a6eef91e4f0fa2ef",
+    "artifacts/cl2135_keep_motion/fit.npz": "6323a1844b572cba3cf527f00d6e86911d98984cf8c20fb3df55e4d57ca1dd5e",
+    "artifacts/cl2136_drift_read/PROTOCOL.md": "b81717359feb9d87a48848ea72df24a87bdcc888c0534b79262417a26a1e5a98",
+    "artifacts/cl2136_drift_read/fit.npz": "aab2e2efb348d080a89feebcd47621a1e1accbb75602f209ee320009dacaa12e",
+    "artifacts/cl2136_drift_read/results.npz": "4bb698802228557c730c81b3761d8e862cd24822091509ea21f691b771e5acee",
+    "scripts/continual/blade_clock84.hpp": "b93e539d1b1805e56d48f4a317d89bb1fe4f0587cabb9ec799bb2ebf62fb6671",
+    "scripts/continual/blade_clock84.py": "43da510fdab5dec659b4f745a8348dd96c790565552cb266f877d8b9b9be22f2",
+    "scripts/continual/blade_clock84_replay.py": "296265ab38861fac10ebc8dd299fb2166a6ab770dd039971176538905ec19552",
+    "scripts/continual/desk_authority57.py": "937c45a3825a6dbf4ecd620b30bd217a981c35e4045ab1809154ba4ee9c0f576",
+    "scripts/continual/desk_cameras.py": "e9f4b4e4a4c5036335f5a984b5bf22d346916f7b0d8dfcc14c992562558f5047",
+    "scripts/continual/desk_fit48.py": "1ab052d99ef742d16270c7edbac18aa2b37e4a426b0720574b561b146e9dd339",
+    "scripts/continual/desk_lessons60_bank.py": "b8d4cbbff673edfec64cb1ed7e55be27ba4170ce86659d0f76f02abb8348c552",
+    "scripts/continual/desk_marks.py": "0154dc8662aed091db11d02a9c7b8b81a68d15734ca82f67e2b8354de83651c9",
+    "scripts/continual/desk_stress49.py": "998919f0c65cf9b43ca5c68b6161fe85287d9ca42d449de92a8936b4c5e4ad7b",
+    "scripts/continual/desk_transfer37.py": "e4400d0dfe6c2d9a4ffb314ae915cee4ca57cd40e1bf3ed29224df5f021674be",
+    "scripts/continual/drift_read136.py": "55086516e513685bcbffe74e087929523e2399ebc3b4f1fe4813f6674849b663",
+    "scripts/continual/drift_read136_train.py": "97c8db93c551c4a878b4cf495b8386136b4f321d275e12022341c6f18ea5acd4",
+    "scripts/continual/edge_return.py": "cf894c2584c5fc56585fa58231f60780717bc8b5c13326f83180849102ad35ab",
+    "scripts/continual/edge_return_evidence.py": "b1f6d850930571520fd73c69e6af97ea55dee7eb8250ae7b11f0c60be7187fa1",
+    "scripts/continual/edge_return_fit.py": "2453a54eba08cb5965aade3e4fe158e3650559b0934fdd58d091c50f32d0f8ff",
+    "scripts/continual/edge_return_live.py": "faed1fadbbc7a746adf26da146b9a5067b76b0acc203034285b27392f38b07f1",
+    "scripts/continual/edge_return_panels.py": "6f994b6d2f7a4dd415c0142cf0cd65544a562a06f17b75905a0231f0a7e526ee",
+    "scripts/continual/edge_return_pilot.py": "daf7d0548d4bf6f3a96404cbdab24b5fd82c17e8f999a71703b3e2b5641dd26c",
+    "scripts/continual/edge_return_practice.py": "c78cf20ef9eb8094544ee6ccf036fa2f09b3c7ca478530d8afdc6cf5511e01b3",
+    "scripts/continual/edge_return_records.py": "1b907a45de31f8962edccaef94fd2641c28a06c2f42639fc9ff160bd4065b764",
+    "scripts/continual/edge_return_session.py": "7a609adafe4d4852fdaea97d27347b612502cc4309f4a5de63ee21aa36cca69d",
+    "scripts/continual/edge_return_shift.py": "ef1eed026ff72f958394780a6acfd385384b7fd65d3aefef02e43cdf9b964bb1",
+    "scripts/continual/face_lesson96.cpp": "1282b6e7a0c5a2b0f92d4c3ecd177b2479d55342bf28b9c89a6913ac3bab1394",
+    "scripts/continual/face_lesson96.hpp": "b131d80555b1476a53acbd6dd24c0b80efeb3343f965b60f540c50b3d62752ef",
+    "scripts/continual/face_lesson96.py": "5d00b21f0c787a5e5e1efd96797a2669f8d76de962d791b5dd05b24c9742d7fc",
+    "scripts/continual/face_lesson96_bank.py": "b70fa9f0bd3f726f8e5dfd8138ac320e3e16e0262446351acdb123181ce6ddd8",
+    "scripts/continual/face_lesson96_train.py": "7610b9af120f9bc3584da41286191090b60e7077c0ada9de70e78ab563edde0c",
+    "scripts/continual/fast_impact.cpp": "2da2528f6aa51e69547bbb0731cdbcc71e3888f9a1d37474dad612a5c4cbea81",
+    "scripts/continual/field_cameras.py": "095701a89480041f3e01c3ad1c5c38a6a9cd0d155687f4d523448bf8b3bb772c",
+    "scripts/continual/field_court.cpp": "523d62522a01059a1eb392abd0c715cf04363c6fb0dfece2ca415147e60c672d",
+    "scripts/continual/field_court.py": "2c53b3c26f889f26dd931bb0f81e2f1dd8bc58fd23bf9e5532781831296fab6a",
+    "scripts/continual/field_drops.py": "dff4c34b6e2299dfca3a5bdffa3babb7f6d5bf897c0858f4bdd7ebca4f01eca1",
+    "scripts/continual/field_rates.py": "d4b57e86d97dc492cb1af3ad4b257bad5a7e79c27e7c53eed52a70bd5b8c3e2b",
+    "scripts/continual/field_rates_score.py": "846ebfadaa9c8266ee003ad07234098eaa82da240da7283c42a33de1c7a77d3b",
+    "scripts/continual/field_rates_train.py": "a225be6d4f86f59366864f962455097cadb69d911bc39b76e660ffe0c33c3f12",
+    "scripts/continual/field_receipts.py": "4803f2e1c40b5f8b435c7ceaab65706e52eb31b7aa8b52cefe11df8802ecb692",
+    "scripts/continual/field_session.py": "076b6571ad2f7a75d411fe09a22083edf8f9b9da91a060553f778582fafcda48",
+    "scripts/continual/field_session_score.py": "707e27190c5813379fb0e98271d8ca0c5f3b23dc2022b99f48563b95ee1143f8",
+    "scripts/continual/field_vision.py": "f97452bd6887813d523b718a8a159a5bb83fcdd93ea44acb66d5cad44176b7fb",
+    "scripts/continual/joint_clock87.cpp": "d5b2a5e474ec29b6e33ba360b46a808aedf16697342a50f6854b1a702e5fe719",
+    "scripts/continual/joint_clock87.hpp": "dc85c944a3467b367d3b6bfd420bb7809cbea364df59e006e139e4c124c1fbfd",
+    "scripts/continual/joint_clock87.py": "5708c48b4a08ac7277c2a6d01df5223d5a07a3080f4579101bb81ba290c5c0ce",
+    "scripts/continual/joint_clock87_panel.py": "56a8f0fad29f6c6935e0857be0111735f7848855b42a7ab5c0352c416581dc05",
+    "scripts/continual/keep_motion135.py": "83d22b2df0fe7e1b5004d7d34cca8eb0494a1c97e37b5d47cffe92e3bcdc6c5a",
+    "scripts/continual/lateral_memory32.py": "6a2d257d56233e8b3060def75dabc4c08a8ea99f92008d49d4ce14d8928e6651",
+    "scripts/continual/lateral_memory32_trial.py": "3ee008a2521f71ec4e83148d795322c1c86df4cbaaa88d46f828127bfe0045eb",
+    "scripts/continual/lift_bank123.py": "a83c3c8d1bb07b13412c01f838a467bd435dc916ffb4c53be006ab6b786c8ab2",
+    "scripts/continual/lift_bank123_screen.py": "e2095db723a6ed444b1300832d429565a45f37883e75dbb924007fcf8f7dbb4f",
+    "scripts/continual/measured_posture90_bank.py": "2a4c4c41cc9ecc9eb257ac82e7c6e299be78ab1eca81d22e9666cb98535c7e05",
+    "scripts/continual/paddle_mirror.cpp": "4749217b88dfda452f9ac099c345751949a71a0fc02ab9148e0f88b2b92f375c",
+    "scripts/continual/paddle_mirror.py": "41fcdc35a4ef9b81360eb8bf8f0a8bad668e832ab7b536d9ee167d4750aad608",
+    "scripts/continual/pitch_field.py": "f96e1c13cd424a2d924b8d613d0ed0add05f6fc2d3c5b1ddb3a453c1b7727fc4",
+    "scripts/continual/pitch_field_run.py": "7b804c89aeaefd7be35f37b53560d1e7eb92bae14ae426eb7b84b915fa29fee5",
+    "scripts/continual/pitch_share127_factors.py": "79bc80326563810aeaf8d2b29340ca7555dc5d80497fc94746285fb28b2bba44",
+    "scripts/continual/pitch_timing35.py": "d9ba9ee9939fd7836b283ac87090e3ddb8f0246e462c77355e4726311056ca4b",
+    "scripts/continual/pitch_timing35_run.py": "6e79cc33fb1985a6a5f1bf96505936d91959e7fb80573f3d136788485a08c6ec",
+    "scripts/continual/power_practice130.py": "49a5d5684856038889615df930eb69b78accdd55121a3eb6ad2a853d09970d03",
+    "scripts/continual/power_practice130_train.py": "bdfc801193d0714550899c483bd3765a897ebec03e7016aef30f17cd21fcc9b4",
+    "scripts/continual/ready_orientation.py": "ea63b8becad56d847a52f620eb4a6b07ac2b29c78144dd1d4934b2a2542b6b55",
+    "scripts/continual/ready_orientation_practice.py": "5743e8b05e14aae1a69564b05fec8633c3b7f1e000944733a53d5bd222680d6d",
+    "scripts/continual/ready_stance73.py": "17acc104527599d43725dd432344e39f4d866c5ca817d5fcbe13185ef7fb9a7e",
+    "scripts/continual/ready_stance73_bank.py": "22121d414140dd424a73202608e04c9fdae6de3cd0ce9b2b2e691ba46066dee8",
+    "scripts/continual/ready_stance73_fit.py": "03c1fe8fcfad3e9008716cfa4b11697494bc560b23ec39a49e3649a62bffda00",
+    "scripts/continual/ready_stance73_panel.py": "1079b2775b2051bf8f9a6a115e44025e469b25cc7484a2ea4541a3314a92f820",
+    "scripts/continual/ready_stance73_play.py": "870b2e3450b2e7475d47197925b637ff1168e120588a3d9dc33d00c6deb82b3c",
+    "scripts/continual/ready_transfer85_queue.py": "df4fe85fe23da7dfaf43c805aa2c7e2d8b3f4a016859e438838cdcdae1059d15",
+    "scripts/continual/rebound_error_panels.py": "a17251c5721e97cc9a7f30c30712e5d91697c400d8b6516c5079849564717372",
+    "scripts/continual/rebound_error_transfer.py": "c81294daab5f5dbd149103f17e0210b31a506691c92800d7e103a399c08ac484",
+    "scripts/continual/rebound_practice107.py": "88f7be9e38286e3b40c5bb544396199f205a5f07751ce44e009109a5aff31f8c",
+    "scripts/continual/rebound_practice107_bank.py": "c553e0280ceaeb26e15e7fdcee8965fa92cd76932499338535454247fd7cc1a3",
+    "scripts/continual/rebound_practice107_screen.py": "068843e53e67ee07edccafdcdf6be06daadb1bb1ecef19ca5eb50f3d4cf4ccb7",
+    "scripts/continual/rebound_practice107_train.py": "1503b061a689b71b49b9265f93d2302ddea08e031dae38cfb6c63a5ffbd93c55",
+    "scripts/continual/receipt_court.py": "fc3a242630d6a22d244cd128d7c6447adc84d9b6679aec48c2eeb8a4adb46566",
+    "scripts/continual/receipt_court_fit.py": "7dcdcb819c5e500101172efc3729d6d1ffcda106649da879d0c4294caa6d35ea",
+    "scripts/continual/receipt_court_panel.py": "cad85bc2fcf8b4043d3d5c0db8c75bfcfce64b7efc847d6c7cc1a961b3049fc0",
+    "scripts/continual/release_optics.py": "b816a7ee7d5bc2637dbd026280e479e0fea32cd4f27884e33cfcaa64f67f47b5",
+    "scripts/continual/release_optics_images.py": "662bc1b052477440624850fc1ae9578eacd432aa1659a250c5246beaa8944778",
+    "scripts/continual/response_rate39.py": "427ff6f4bc833f2cee03494f152b80efe36ff5f06df6559acc163a3654e6bc66",
+    "scripts/continual/response_rate39_bank.py": "14b2cf7527b4d3d17cdb74b6ae1dff21afd18cd5dda397ac1a7c133ff12657c8",
+    "scripts/continual/response_rate39_live.py": "61e54ece716abc39a8b18ff7ec93e51b792bd688e95c7d5e1052958546feb3a4",
+    "scripts/continual/response_rate39_practice.py": "54ae2687688e820eeb85d11a1d17f714d687fa30e783414e163d20abbe652c0c",
+    "scripts/continual/response_rate39_screen.py": "6c3a73ac703a672fd43e7a031b285110a002ec3a5d221a0ba31ceb44e9bc0ed6",
+    "scripts/continual/return_cycle65.cpp": "64a95932a752909cdf577577f7db630b69ef1b1f9c384e974274648cf7f3d97e",
+    "scripts/continual/return_cycle65.hpp": "cde26ece013db3b2589612a78a45520f1f89671fb3a81ad4bf4b5e290841d045",
+    "scripts/continual/return_cycle65_bank.py": "8c16d2ca4db680e006045d7398a7155968cebe7d6a5b8f55eaf452e7828ee0ff",
+    "scripts/continual/return_cycle65_live.py": "dd589b0f39e979fc87f3916fae613c1f576c64c111958d18a325d482341b1d57",
+    "scripts/continual/sliding_impact.inc": "4a78e3c78e598832335f5612824000b0c092d25277e8be835401b0bef1023e2c",
+    "scripts/continual/small_wave_practice.py": "868aad0eefa479ece80186ef32a3bbb8b5fb0545e89abf82c1857bf6dfb12a07",
+    "scripts/continual/soft_stop131.hpp": "5d2453b5ebdaf2e6bbe7e25670ba89dbb7844c57571117855671b0a676b3da1f",
+    "scripts/continual/soft_stop131.py": "1a4fb98a3fc21c6411195b69b963c7f625fd1f1b71b04500cedc9aa16e109f87",
+    "scripts/continual/soft_stop131_screen.py": "ece1ea5a5d3d48b17e247f06590fcf510bec3c2cb8ee494f117a85c9fc52a176",
+    "scripts/continual/speed_curve.py": "164147347ce966440e7c2d9f22a27c900657464b53921b0547d80d1619e20237",
+    "scripts/continual/speed_curve_calibration.py": "5b0dd11e5595958c1713129c561943052322b7447e530f4d023cb8c8377996db",
+    "scripts/continual/speed_curve_experiment.py": "81b59c4e1e1f490349fe4eece202711e5dc598150a38afc108dd59a10bd13d2e",
+    "scripts/continual/speed_curve_memory.py": "3155cb7d88e7a4ceecd71e959f42c59870770d92fc21f6ef55062f3bcfc166fa",
+    "scripts/continual/speed_curve_panels.py": "b267391c89028607fc4b3419ac075b5b07b1ef5c4d55d68d234b922dc3e5f5b9",
+    "scripts/continual/speed_curve_practice.py": "9eb3a171487aa61619b69140ca353c6538a9263203bce2ffc4c90fe56c31656d",
+    "scripts/continual/surface_memory40.py": "7f7105f0173c4c8eaa18ad9e87baea401e23a3629abdbb80790697c6ebbf5a10",
+    "scripts/continual/surface_return44.py": "adf133cdc95ac4f4c2edb1d72dab8d68e5554d21e48c41f5e3f858aaff0cd591",
+    "scripts/continual/surface_return44_play.py": "d3c5a2511f14299523aa34fe25a6c8feacaff306708d5fac08ce15e837cf8a10",
+    "scripts/continual/whole_drive69_live.py": "687b35ec0d94209397e88a17b949af3fbf67eda5c8f89a6a0a1f428133704936",
+    "scripts/continual/wrist_clock79.cpp": "b09c0d9f5d6e842f8387fa2f6d2c71f4e2bdd46cba59768330bfb5803bb1b42c",
+    "scripts/continual/wrist_clock79.hpp": "2d5b4003de2a19ef9b716866b4089bde8443d5df38d8a4684064cf81b0307445",
+    "scripts/continual/wrist_clock79.py": "80e7777aca9e400ffb8a77cdc4b59625f2364a18e5e0c8af449fef934bed7167"
+  },
+  "cpu": 57.61352173900001
+}

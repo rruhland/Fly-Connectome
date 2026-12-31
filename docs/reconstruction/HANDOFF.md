@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2131
+## Current checkpoint · December 31 · CL2136
+
+**On table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 712 dependency paths checked and 50 tests run together. Offline simulations and tools only. No physical profile, launcher, private data, existing player or protected launch changes.
+
+**What reaches the controller.** [CL2134](../../artifacts/cl2134_ready_optics/README.md) adds a [standalone timing reviewer](../../artifacts/cl2134_ready_optics/ready-optics.pyz) for offline copies of Ready v3 logs, optional matching DropClips and an included synthetic example. First turn or its absence agreed on all 576 simulated histories. No wrist, no turn. Still triggered on five of 16 supported descents. No evidence of physical release, return or clearance.
+
+**What happens after a hold.** [CL2132](../../artifacts/cl2132_clock_power/README.md) replayed 5,760 simulated offers and 29,363 interruptions. The [interactive replay](../../artifacts/cl2132_clock_power/response.html) explains why larger requests at ordinary height gave 13 triples in 64 but median residual travel grew from 11 mm to 70. [CL2135](../../artifacts/cl2135_keep_motion/README.md) learned to alter the 12 / 6 movement on stale vision alone. Same 482 powered lifts as the earlier 12 / 6 movement across 448 rolling offers. At ordinary and higher heights median 3D post-expiry travel fell from 30 to 21 and 38 to 18 mm. Mid-flight gaps cost 43 synthetic triples. Little advantage on surprise stops. These increments lack evidence on the physical arm.
+
+**Learning and play.** [CL2136](../../artifacts/cl2136_drift_read/README.md) predicted the next direction of early ball movement on 1,731 of 1,834 measurable transitions. Changing the motor with this memory gained eight pairs but cost twelve triples. [CL2133](../../artifacts/cl2133_long_rally/README.md) reduced arm angle error from 14.83 to 5.15 mrad. On 120 later native development changes, four saves and three losses, 96 stable wins vs 99 and higher jerk. Keep the existing online reference, median 11 on [the latest 24](../../artifacts/cl2120_low_matches/README.md). Learn the whole approach earlier and check what changes in subsequent play.
+
+## Earlier checkpoint · December 31 · CL2131
 
 **On table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 857 dependency paths and 47 tests checked together. Offline research only. No physical profile, launcher, existing player or protected launch changes.
 
