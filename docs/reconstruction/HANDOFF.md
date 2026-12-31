@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2030
+## Current checkpoint · December 31 · CL2034
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 33 tests and 321 source and data paths verified. Simulation only, no hardware, launcher, protected trials or settings change.
+
+**Learning between drops.** [CL2032](../../artifacts/cl2032_drift_memory/README.md) corrects lateral drift using the earlier observed change in sideways velocity. 75 triples vs 62 on CL1992 and 54 frozen across 480 later simulated offers, 67 on first-only. Six lost vs 19 gained. The level and ±1.5° tests shared 60 setups. Weak pairs fell from seven to three. [CL2031](../../artifacts/cl2031_pitch_field/README.md) found inconsistent gains from the added static readout and an 11% jerk penalty on the nominal fitted arm. Five actual pitch readings cut later held-movement prediction error from 1.15 to .33 counts over three modeled actuators. Verify action improvement separately on the positive response variants and full imagery.
+
+**Table.** [CL2033](../../artifacts/cl2033_rival_lesson/README.md) measured all 98 near passes while only five of 14 losses had an observable immediate departure. Improved centering yet zero net legal returns, no advantage from memory. Preserve velocity when modifying the strike. [CL2034](../../artifacts/cl2034_rival_reversal/README.md) learned a late elbow response on withdrawal, gaining four earlier wins without a loss. Later CL2017 and CL2028 sets tied on nominal. A constant response at the same observed demand tied the carry motor. Candidate for complete games without an attribution to continual learning. [CL2028](../../artifacts/cl2028_rival_fresh/README.md) remains the latest fresh reference.
+
+## Earlier checkpoint · December 31 · CL2030
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Verified 36 tests and 272 dependencies. Continue offline, preserving active players, private data boundaries and trial reservations.
 
