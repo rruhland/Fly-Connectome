@@ -1,0 +1,4132 @@
+{
+  "initial": {
+    "controls": {
+      "0-drop": {
+        "n": 8,
+        "impulse": 8,
+        "stronger": 1,
+        "side": 8,
+        "wrist": 8,
+        "both": 8,
+        "missing_wrist": 0,
+        "before_first": 0,
+        "wait_reads": 71,
+        "median_ms": 300.0
+      },
+      "160-drop": {
+        "n": 8,
+        "impulse": 8,
+        "stronger": 8,
+        "side": 8,
+        "wrist": 7,
+        "both": 7,
+        "missing_wrist": 0,
+        "before_first": 0,
+        "wait_reads": 88,
+        "median_ms": 366.66666666666663
+      },
+      "160-fast": {
+        "n": 8,
+        "impulse": 5,
+        "stronger": 0,
+        "side": 0,
+        "wrist": 0,
+        "both": 0,
+        "missing_wrist": 1,
+        "before_first": 0,
+        "wait_reads": 107,
+        "median_ms": null
+      }
+    },
+    "varied": {
+      "free": {
+        "n": 32,
+        "impulse": 30,
+        "stronger": 24,
+        "side": 26,
+        "wrist": 23,
+        "both": 23,
+        "missing_wrist": 0,
+        "before_first": 0,
+        "wait_reads": 343,
+        "median_ms": 333.3333333333333
+      },
+      "visible": {
+        "n": 48,
+        "impulse": 33,
+        "stronger": 3,
+        "side": 18,
+        "wrist": 5,
+        "both": 4,
+        "missing_wrist": 0,
+        "before_first": 0,
+        "wait_reads": 678,
+        "median_ms": null
+      },
+      "unseen": {
+        "n": 16,
+        "impulse": 13,
+        "stronger": 1,
+        "side": 13,
+        "wrist": 13,
+        "both": 13,
+        "missing_wrist": 0,
+        "before_first": 0,
+        "wait_reads": 198,
+        "median_ms": null
+      },
+      "hindsight": {
+        "margin": 1.1891064830968503,
+        "free": 24,
+        "visible": 4
+      },
+      "by_scene": {
+        "0-open": {
+          "n": 8,
+          "impulse": 7,
+          "stronger": 4,
+          "side": 7,
+          "wrist": 7,
+          "both": 7,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 80,
+          "median_ms": 300.0
+        },
+        "0-follow": {
+          "n": 8,
+          "impulse": 7,
+          "stronger": 4,
+          "side": 3,
+          "wrist": 3,
+          "both": 3,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 84,
+          "median_ms": 300.0
+        },
+        "0-pinch": {
+          "n": 8,
+          "impulse": 3,
+          "stronger": 0,
+          "side": 0,
+          "wrist": 0,
+          "both": 0,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 127,
+          "median_ms": null
+        },
+        "0-glove": {
+          "n": 8,
+          "impulse": 4,
+          "stronger": 0,
+          "side": 2,
+          "wrist": 1,
+          "both": 1,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 117,
+          "median_ms": null
+        },
+        "0-stem": {
+          "n": 8,
+          "impulse": 5,
+          "stronger": 0,
+          "side": 5,
+          "wrist": 1,
+          "both": 1,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 107,
+          "median_ms": null
+        },
+        "0-unseen": {
+          "n": 8,
+          "impulse": 5,
+          "stronger": 0,
+          "side": 5,
+          "wrist": 5,
+          "both": 5,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 103,
+          "median_ms": null
+        },
+        "160-open": {
+          "n": 8,
+          "impulse": 8,
+          "stronger": 8,
+          "side": 8,
+          "wrist": 7,
+          "both": 7,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 89,
+          "median_ms": 366.66666666666663
+        },
+        "160-follow": {
+          "n": 8,
+          "impulse": 8,
+          "stronger": 8,
+          "side": 8,
+          "wrist": 6,
+          "both": 6,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 90,
+          "median_ms": 366.66666666666663
+        },
+        "160-pinch": {
+          "n": 8,
+          "impulse": 7,
+          "stronger": 1,
+          "side": 0,
+          "wrist": 0,
+          "both": 0,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 110,
+          "median_ms": null
+        },
+        "160-glove": {
+          "n": 8,
+          "impulse": 6,
+          "stronger": 1,
+          "side": 3,
+          "wrist": 2,
+          "both": 1,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 115,
+          "median_ms": null
+        },
+        "160-stem": {
+          "n": 8,
+          "impulse": 8,
+          "stronger": 1,
+          "side": 8,
+          "wrist": 1,
+          "both": 1,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 102,
+          "median_ms": null
+        },
+        "160-unseen": {
+          "n": 8,
+          "impulse": 8,
+          "stronger": 1,
+          "side": 8,
+          "wrist": 8,
+          "both": 8,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 95,
+          "median_ms": null
+        }
+      },
+      "by_setup": [
+        {
+          "free": {
+            "n": 4,
+            "impulse": 4,
+            "stronger": 4,
+            "side": 4,
+            "wrist": 4,
+            "both": 4,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 40,
+            "median_ms": 333.3333333333333
+          },
+          "visible": {
+            "n": 6,
+            "impulse": 6,
+            "stronger": 0,
+            "side": 4,
+            "wrist": 2,
+            "both": 2,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 70,
+            "median_ms": null
+          }
+        },
+        {
+          "free": {
+            "n": 4,
+            "impulse": 4,
+            "stronger": 4,
+            "side": 4,
+            "wrist": 4,
+            "both": 4,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 40,
+            "median_ms": 333.3333333333333
+          },
+          "visible": {
+            "n": 6,
+            "impulse": 3,
+            "stronger": 0,
+            "side": 2,
+            "wrist": 0,
+            "both": 0,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 99,
+            "median_ms": null
+          }
+        },
+        {
+          "free": {
+            "n": 4,
+            "impulse": 4,
+            "stronger": 2,
+            "side": 3,
+            "wrist": 1,
+            "both": 1,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 41,
+            "median_ms": 266.6666666666667
+          },
+          "visible": {
+            "n": 6,
+            "impulse": 2,
+            "stronger": 0,
+            "side": 2,
+            "wrist": 2,
+            "both": 2,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 96,
+            "median_ms": null
+          }
+        },
+        {
+          "free": {
+            "n": 4,
+            "impulse": 4,
+            "stronger": 4,
+            "side": 4,
+            "wrist": 4,
+            "both": 4,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 44,
+            "median_ms": 366.6666666666667
+          },
+          "visible": {
+            "n": 6,
+            "impulse": 6,
+            "stronger": 3,
+            "side": 2,
+            "wrist": 0,
+            "both": 0,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 72,
+            "median_ms": null
+          }
+        },
+        {
+          "free": {
+            "n": 4,
+            "impulse": 4,
+            "stronger": 2,
+            "side": 3,
+            "wrist": 3,
+            "both": 3,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 41,
+            "median_ms": 366.66666666666663
+          },
+          "visible": {
+            "n": 6,
+            "impulse": 6,
+            "stronger": 0,
+            "side": 4,
+            "wrist": 0,
+            "both": 0,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 69,
+            "median_ms": null
+          }
+        },
+        {
+          "free": {
+            "n": 4,
+            "impulse": 4,
+            "stronger": 2,
+            "side": 3,
+            "wrist": 3,
+            "both": 3,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 37,
+            "median_ms": 333.3333333333333
+          },
+          "visible": {
+            "n": 6,
+            "impulse": 3,
+            "stronger": 0,
+            "side": 1,
+            "wrist": 1,
+            "both": 0,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 96,
+            "median_ms": null
+          }
+        },
+        {
+          "free": {
+            "n": 4,
+            "impulse": 4,
+            "stronger": 4,
+            "side": 3,
+            "wrist": 2,
+            "both": 2,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 40,
+            "median_ms": 316.66666666666663
+          },
+          "visible": {
+            "n": 6,
+            "impulse": 4,
+            "stronger": 0,
+            "side": 2,
+            "wrist": 0,
+            "both": 0,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 83,
+            "median_ms": null
+          }
+        },
+        {
+          "free": {
+            "n": 4,
+            "impulse": 2,
+            "stronger": 2,
+            "side": 2,
+            "wrist": 2,
+            "both": 2,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 60,
+            "median_ms": 366.66666666666663
+          },
+          "visible": {
+            "n": 6,
+            "impulse": 3,
+            "stronger": 0,
+            "side": 1,
+            "wrist": 0,
+            "both": 0,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 93,
+            "median_ms": null
+          }
+        }
+      ],
+      "appearance": {
+        "open_follow": {
+          "n": 16,
+          "identical_impulse": 9,
+          "left_only": 0,
+          "right_only": 0
+        },
+        "pinch_glove": {
+          "n": 16,
+          "identical_impulse": 0,
+          "left_only": 0,
+          "right_only": 0
+        },
+        "stem_unseen": {
+          "n": 16,
+          "identical_impulse": 0,
+          "left_only": 0,
+          "right_only": 0
+        }
+      }
+    },
+    "play": {
+      "carry": {
+        "old": {
+          "n": 32,
+          "active": 32,
+          "late": 32,
+          "updates": 32,
+          "contact": 32,
+          "side": 0,
+          "wrist": 32,
+          "lead_ms": -105.83333333333331,
+          "closing": 2.608831224356865,
+          "measured": [
+            0.19560876223730564,
+            124.11714476770508,
+            633.5222035993365,
+            6.09375
+          ],
+          "issued": [
+            0.2280436284081255,
+            163.8476944458259,
+            717.4945768024219,
+            7.03125
+          ],
+          "coast": 4.402766540398889,
+          "combined": [
+            27,
+            11,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            27,
+            9,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            27,
+            26,
+            5,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 5,
+          "before": 27,
+          "after": 0,
+          "available_ms": [
+            159.3333333333334,
+            200.0,
+            226.33333333333343
+          ],
+          "contacts": [
+            32,
+            27,
+            27,
+            22,
+            18
+          ],
+          "lens_updates": 32,
+          "total": 38
+        },
+        "new": {
+          "n": 32,
+          "active": 27,
+          "late": 27,
+          "updates": 27,
+          "contact": 32,
+          "side": 0,
+          "wrist": 32,
+          "lead_ms": -104.99999999999999,
+          "closing": 2.608831224356865,
+          "measured": [
+            0.16330892279041495,
+            102.95935485704969,
+            530.1096555073276,
+            5.046875
+          ],
+          "issued": [
+            0.19107315219543936,
+            138.32927813089876,
+            610.5383101003456,
+            6.015625
+          ],
+          "coast": 4.186754763127353,
+          "combined": [
+            22,
+            9,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            22,
+            7,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            22,
+            21,
+            3,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 5,
+          "before": 22,
+          "after": 0,
+          "available_ms": [
+            158.50000000000006,
+            193.33333333333337,
+            228.0000000000001
+          ],
+          "contacts": [
+            27,
+            22,
+            22,
+            18,
+            15
+          ],
+          "lens_updates": 27,
+          "total": 31
+        },
+        "first": {
+          "n": 4,
+          "active": 4,
+          "late": 4,
+          "updates": 4,
+          "contact": 4,
+          "side": 0,
+          "wrist": 4,
+          "lead_ms": -103.3333333333333,
+          "closing": 2.7465405279444175,
+          "measured": [
+            0.2004814753028381,
+            119.85313170572618,
+            597.1906862648993,
+            5.5
+          ],
+          "issued": [
+            0.23924221994897651,
+            156.04877440444926,
+            640.5430176756063,
+            7.5
+          ],
+          "coast": 14.998002661165629,
+          "combined": [
+            2,
+            2,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            2,
+            2,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            2,
+            2,
+            1,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 2,
+          "before": 2,
+          "after": 0,
+          "available_ms": [
+            189.99999999999994,
+            210.0,
+            230.00000000000003
+          ],
+          "contacts": [
+            4,
+            2,
+            2,
+            2,
+            2
+          ],
+          "lens_updates": 4,
+          "total": 4
+        },
+        "later": {
+          "n": 28,
+          "active": 23,
+          "late": 23,
+          "updates": 23,
+          "contact": 28,
+          "side": 0,
+          "wrist": 28,
+          "lead_ms": -104.99999999999999,
+          "closing": 2.58511695583463,
+          "measured": [
+            0.1579985581457831,
+            100.54595816438163,
+            520.5266511133888,
+            4.982142857142857
+          ],
+          "issued": [
+            0.1841918568020769,
+            135.79792152039155,
+            606.2519233038796,
+            5.803571428571429
+          ],
+          "coast": 2.642290777693313,
+          "combined": [
+            20,
+            7,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            20,
+            5,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            20,
+            19,
+            2,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 3,
+          "before": 20,
+          "after": 0,
+          "available_ms": [
+            158.00000000000003,
+            193.33333333333337,
+            225.33333333333337
+          ],
+          "contacts": [
+            23,
+            20,
+            20,
+            16,
+            13
+          ],
+          "lens_updates": 23,
+          "total": 27
+        },
+        "expired": 27,
+        "changed_retained": 6,
+        "missed": [
+          [
+            0,
+            7,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            4,
+            3,
+            2
+          ]
+        ],
+        "measured_changes_after_expiry": 62,
+        "constant_intervals": 486,
+        "waits": 602,
+        "contrast": [
+          {
+            "gained": 0,
+            "lost": 5
+          },
+          {
+            "gained": 0,
+            "lost": 2
+          },
+          {
+            "gained": 0,
+            "lost": 0
+          }
+        ]
+      },
+      "fixed": {
+        "old": {
+          "n": 32,
+          "active": 32,
+          "late": 32,
+          "updates": 0,
+          "contact": 32,
+          "side": 0,
+          "wrist": 32,
+          "lead_ms": -105.83333333333331,
+          "closing": 2.608831224356865,
+          "measured": [
+            0.20438114494253087,
+            126.53783063493964,
+            618.1279758234635,
+            6.65625
+          ],
+          "issued": [
+            0.25588202387050796,
+            171.8799033890397,
+            668.4350455490587,
+            8.875
+          ],
+          "coast": 8.907898798667475,
+          "combined": [
+            27,
+            14,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            27,
+            9,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            27,
+            24,
+            4,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 5,
+          "before": 27,
+          "after": 0,
+          "available_ms": [
+            159.3333333333334,
+            200.0,
+            227.99999999999997
+          ],
+          "contacts": [
+            32,
+            27,
+            27,
+            22,
+            18
+          ],
+          "lens_updates": 0,
+          "total": 41
+        },
+        "new": {
+          "n": 32,
+          "active": 27,
+          "late": 27,
+          "updates": 0,
+          "contact": 32,
+          "side": 0,
+          "wrist": 32,
+          "lead_ms": -104.99999999999999,
+          "closing": 2.608831224356865,
+          "measured": [
+            0.1717148693915741,
+            105.86997660283787,
+            519.4459394702038,
+            5.515625
+          ],
+          "issued": [
+            0.2143724536564105,
+            144.36333253787797,
+            564.2517862843497,
+            7.390625
+          ],
+          "coast": 7.530355767799959,
+          "combined": [
+            22,
+            12,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            22,
+            7,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            22,
+            19,
+            3,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 5,
+          "before": 22,
+          "after": 0,
+          "available_ms": [
+            158.50000000000006,
+            193.33333333333337,
+            229.49999999999994
+          ],
+          "contacts": [
+            27,
+            22,
+            22,
+            19,
+            15
+          ],
+          "lens_updates": 0,
+          "total": 34
+        },
+        "first": {
+          "n": 4,
+          "active": 4,
+          "late": 4,
+          "updates": 0,
+          "contact": 4,
+          "side": 0,
+          "wrist": 4,
+          "lead_ms": -103.3333333333333,
+          "closing": 2.7465405279444175,
+          "measured": [
+            0.19559291489591624,
+            116.15276703037932,
+            594.575407304965,
+            5.125
+          ],
+          "issued": [
+            0.2394690026928699,
+            158.94232954041777,
+            651.5806410758305,
+            7.625
+          ],
+          "coast": 13.165688360254503,
+          "combined": [
+            2,
+            2,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            2,
+            2,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            2,
+            2,
+            1,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 2,
+          "before": 2,
+          "after": 0,
+          "available_ms": [
+            189.99999999999994,
+            210.0,
+            230.00000000000003
+          ],
+          "contacts": [
+            4,
+            2,
+            2,
+            2,
+            2
+          ],
+          "lens_updates": 0,
+          "total": 4
+        },
+        "later": {
+          "n": 28,
+          "active": 23,
+          "late": 23,
+          "updates": 0,
+          "contact": 28,
+          "side": 0,
+          "wrist": 28,
+          "lead_ms": -104.99999999999999,
+          "closing": 2.58511695583463,
+          "measured": [
+            0.16830372003381092,
+            104.4010065417605,
+            508.7131583509522,
+            5.571428571428571
+          ],
+          "issued": [
+            0.21078723236548774,
+            142.28061868037233,
+            551.7762355998524,
+            7.357142857142857
+          ],
+          "coast": 6.725308254592166,
+          "combined": [
+            20,
+            10,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            20,
+            5,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            20,
+            17,
+            2,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 3,
+          "before": 20,
+          "after": 0,
+          "available_ms": [
+            158.00000000000003,
+            193.33333333333337,
+            225.50000000000003
+          ],
+          "contacts": [
+            23,
+            20,
+            20,
+            17,
+            13
+          ],
+          "lens_updates": 0,
+          "total": 30
+        },
+        "expired": 27,
+        "changed_retained": 0,
+        "missed": [
+          [
+            0,
+            7,
+            1
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            4,
+            3,
+            2
+          ]
+        ],
+        "measured_changes_after_expiry": 104,
+        "constant_intervals": 460,
+        "waits": 602,
+        "contrast": [
+          {
+            "gained": 0,
+            "lost": 5
+          },
+          {
+            "gained": 0,
+            "lost": 2
+          },
+          {
+            "gained": 0,
+            "lost": 0
+          }
+        ]
+      },
+      "online": [
+        {
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "gained": 1,
+          "lost": 4
+        },
+        {
+          "gained": 0,
+          "lost": 0
+        }
+      ]
+    },
+    "reads": 3840,
+    "decision_ms": [
+      1.594145,
+      10.94557139999996,
+      26.01726159999997,
+      29.679844
+    ],
+    "timed": 97,
+    "cpu": 411.97056248399997
+  },
+  "contrast": {
+    "controls": {
+      "0-drop": {
+        "n": 8,
+        "impulse": 8,
+        "stronger": 1,
+        "side": 8,
+        "wrist": 8,
+        "both": 8,
+        "missing_wrist": 0,
+        "before_first": 0,
+        "wait_reads": 71,
+        "median_ms": 300.0
+      },
+      "160-drop": {
+        "n": 8,
+        "impulse": 8,
+        "stronger": 8,
+        "side": 8,
+        "wrist": 8,
+        "both": 8,
+        "missing_wrist": 0,
+        "before_first": 0,
+        "wait_reads": 87,
+        "median_ms": 366.66666666666663
+      },
+      "160-fast": {
+        "n": 8,
+        "impulse": 5,
+        "stronger": 0,
+        "side": 0,
+        "wrist": 0,
+        "both": 0,
+        "missing_wrist": 1,
+        "before_first": 0,
+        "wait_reads": 107,
+        "median_ms": null
+      }
+    },
+    "varied": {
+      "free": {
+        "n": 32,
+        "impulse": 30,
+        "stronger": 24,
+        "side": 25,
+        "wrist": 26,
+        "both": 24,
+        "missing_wrist": 0,
+        "before_first": 0,
+        "wait_reads": 342,
+        "median_ms": 350.0
+      },
+      "visible": {
+        "n": 48,
+        "impulse": 33,
+        "stronger": 3,
+        "side": 18,
+        "wrist": 5,
+        "both": 3,
+        "missing_wrist": 0,
+        "before_first": 0,
+        "wait_reads": 679,
+        "median_ms": null
+      },
+      "unseen": {
+        "n": 16,
+        "impulse": 13,
+        "stronger": 1,
+        "side": 13,
+        "wrist": 13,
+        "both": 13,
+        "missing_wrist": 0,
+        "before_first": 0,
+        "wait_reads": 198,
+        "median_ms": null
+      },
+      "hindsight": {
+        "margin": 1.1891668222021248,
+        "free": 24,
+        "visible": 3
+      },
+      "by_scene": {
+        "0-open": {
+          "n": 8,
+          "impulse": 7,
+          "stronger": 4,
+          "side": 7,
+          "wrist": 7,
+          "both": 7,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 80,
+          "median_ms": 300.0
+        },
+        "0-follow": {
+          "n": 8,
+          "impulse": 7,
+          "stronger": 4,
+          "side": 3,
+          "wrist": 4,
+          "both": 3,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 84,
+          "median_ms": 300.0
+        },
+        "0-pinch": {
+          "n": 8,
+          "impulse": 3,
+          "stronger": 0,
+          "side": 0,
+          "wrist": 0,
+          "both": 0,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 127,
+          "median_ms": null
+        },
+        "0-glove": {
+          "n": 8,
+          "impulse": 4,
+          "stronger": 0,
+          "side": 2,
+          "wrist": 1,
+          "both": 1,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 117,
+          "median_ms": null
+        },
+        "0-stem": {
+          "n": 8,
+          "impulse": 5,
+          "stronger": 0,
+          "side": 5,
+          "wrist": 1,
+          "both": 1,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 107,
+          "median_ms": null
+        },
+        "0-unseen": {
+          "n": 8,
+          "impulse": 5,
+          "stronger": 0,
+          "side": 5,
+          "wrist": 5,
+          "both": 5,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 103,
+          "median_ms": null
+        },
+        "160-open": {
+          "n": 8,
+          "impulse": 8,
+          "stronger": 8,
+          "side": 8,
+          "wrist": 8,
+          "both": 8,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 88,
+          "median_ms": 366.66666666666663
+        },
+        "160-follow": {
+          "n": 8,
+          "impulse": 8,
+          "stronger": 8,
+          "side": 7,
+          "wrist": 7,
+          "both": 6,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 90,
+          "median_ms": 366.66666666666663
+        },
+        "160-pinch": {
+          "n": 8,
+          "impulse": 7,
+          "stronger": 1,
+          "side": 0,
+          "wrist": 1,
+          "both": 0,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 110,
+          "median_ms": null
+        },
+        "160-glove": {
+          "n": 8,
+          "impulse": 6,
+          "stronger": 1,
+          "side": 3,
+          "wrist": 2,
+          "both": 1,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 115,
+          "median_ms": null
+        },
+        "160-stem": {
+          "n": 8,
+          "impulse": 8,
+          "stronger": 1,
+          "side": 8,
+          "wrist": 0,
+          "both": 0,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 103,
+          "median_ms": null
+        },
+        "160-unseen": {
+          "n": 8,
+          "impulse": 8,
+          "stronger": 1,
+          "side": 8,
+          "wrist": 8,
+          "both": 8,
+          "missing_wrist": 0,
+          "before_first": 0,
+          "wait_reads": 95,
+          "median_ms": null
+        }
+      },
+      "by_setup": [
+        {
+          "free": {
+            "n": 4,
+            "impulse": 4,
+            "stronger": 4,
+            "side": 4,
+            "wrist": 4,
+            "both": 4,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 40,
+            "median_ms": 333.3333333333333
+          },
+          "visible": {
+            "n": 6,
+            "impulse": 6,
+            "stronger": 0,
+            "side": 4,
+            "wrist": 2,
+            "both": 2,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 70,
+            "median_ms": null
+          }
+        },
+        {
+          "free": {
+            "n": 4,
+            "impulse": 4,
+            "stronger": 4,
+            "side": 4,
+            "wrist": 4,
+            "both": 4,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 40,
+            "median_ms": 333.3333333333333
+          },
+          "visible": {
+            "n": 6,
+            "impulse": 3,
+            "stronger": 0,
+            "side": 2,
+            "wrist": 0,
+            "both": 0,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 99,
+            "median_ms": null
+          }
+        },
+        {
+          "free": {
+            "n": 4,
+            "impulse": 4,
+            "stronger": 2,
+            "side": 3,
+            "wrist": 3,
+            "both": 3,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 39,
+            "median_ms": 366.66666666666663
+          },
+          "visible": {
+            "n": 6,
+            "impulse": 2,
+            "stronger": 0,
+            "side": 2,
+            "wrist": 1,
+            "both": 1,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 97,
+            "median_ms": null
+          }
+        },
+        {
+          "free": {
+            "n": 4,
+            "impulse": 4,
+            "stronger": 4,
+            "side": 4,
+            "wrist": 4,
+            "both": 4,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 44,
+            "median_ms": 366.6666666666667
+          },
+          "visible": {
+            "n": 6,
+            "impulse": 6,
+            "stronger": 3,
+            "side": 2,
+            "wrist": 0,
+            "both": 0,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 72,
+            "median_ms": null
+          }
+        },
+        {
+          "free": {
+            "n": 4,
+            "impulse": 4,
+            "stronger": 2,
+            "side": 3,
+            "wrist": 3,
+            "both": 3,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 41,
+            "median_ms": 366.66666666666663
+          },
+          "visible": {
+            "n": 6,
+            "impulse": 6,
+            "stronger": 0,
+            "side": 4,
+            "wrist": 0,
+            "both": 0,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 69,
+            "median_ms": null
+          }
+        },
+        {
+          "free": {
+            "n": 4,
+            "impulse": 4,
+            "stronger": 2,
+            "side": 3,
+            "wrist": 4,
+            "both": 3,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 37,
+            "median_ms": 333.3333333333333
+          },
+          "visible": {
+            "n": 6,
+            "impulse": 3,
+            "stronger": 0,
+            "side": 1,
+            "wrist": 2,
+            "both": 0,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 96,
+            "median_ms": null
+          }
+        },
+        {
+          "free": {
+            "n": 4,
+            "impulse": 4,
+            "stronger": 4,
+            "side": 3,
+            "wrist": 2,
+            "both": 2,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 40,
+            "median_ms": 316.66666666666663
+          },
+          "visible": {
+            "n": 6,
+            "impulse": 4,
+            "stronger": 0,
+            "side": 2,
+            "wrist": 0,
+            "both": 0,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 83,
+            "median_ms": null
+          }
+        },
+        {
+          "free": {
+            "n": 4,
+            "impulse": 2,
+            "stronger": 2,
+            "side": 1,
+            "wrist": 2,
+            "both": 1,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 61,
+            "median_ms": 366.66666666666663
+          },
+          "visible": {
+            "n": 6,
+            "impulse": 3,
+            "stronger": 0,
+            "side": 1,
+            "wrist": 0,
+            "both": 0,
+            "missing_wrist": 0,
+            "before_first": 0,
+            "wait_reads": 93,
+            "median_ms": null
+          }
+        }
+      ],
+      "appearance": {
+        "open_follow": {
+          "n": 16,
+          "identical_impulse": 9,
+          "left_only": 0,
+          "right_only": 0
+        },
+        "pinch_glove": {
+          "n": 16,
+          "identical_impulse": 0,
+          "left_only": 0,
+          "right_only": 0
+        },
+        "stem_unseen": {
+          "n": 16,
+          "identical_impulse": 0,
+          "left_only": 0,
+          "right_only": 0
+        }
+      }
+    },
+    "play": {
+      "carry": {
+        "old": {
+          "n": 32,
+          "active": 32,
+          "late": 32,
+          "updates": 32,
+          "contact": 32,
+          "side": 0,
+          "wrist": 32,
+          "lead_ms": -105.83333333333331,
+          "closing": 2.608831224356865,
+          "measured": [
+            0.19560876223730564,
+            124.11714476770508,
+            633.5222035993365,
+            6.09375
+          ],
+          "issued": [
+            0.2280436284081255,
+            163.8476944458259,
+            717.4945768024219,
+            7.03125
+          ],
+          "coast": 4.402766540398889,
+          "combined": [
+            27,
+            11,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            27,
+            9,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            27,
+            26,
+            5,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 5,
+          "before": 27,
+          "after": 0,
+          "available_ms": [
+            159.3333333333334,
+            200.0,
+            226.33333333333343
+          ],
+          "contacts": [
+            32,
+            27,
+            27,
+            22,
+            18
+          ],
+          "lens_updates": 32,
+          "total": 38
+        },
+        "new": {
+          "n": 32,
+          "active": 30,
+          "late": 30,
+          "updates": 30,
+          "contact": 32,
+          "side": 0,
+          "wrist": 32,
+          "lead_ms": -106.66666666666663,
+          "closing": 2.608831224356865,
+          "measured": [
+            0.18091064919216643,
+            114.14309463704934,
+            589.8851083308409,
+            5.546875
+          ],
+          "issued": [
+            0.21092171172808905,
+            153.6658594548521,
+            682.2606460021769,
+            6.5625
+          ],
+          "coast": 4.214717818312822,
+          "combined": [
+            25,
+            10,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            25,
+            7,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            25,
+            24,
+            3,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 5,
+          "before": 25,
+          "after": 0,
+          "available_ms": [
+            159.00000000000006,
+            200.0,
+            227.00000000000009
+          ],
+          "contacts": [
+            30,
+            25,
+            25,
+            20,
+            17
+          ],
+          "lens_updates": 30,
+          "total": 35
+        },
+        "first": {
+          "n": 4,
+          "active": 4,
+          "late": 4,
+          "updates": 4,
+          "contact": 4,
+          "side": 0,
+          "wrist": 4,
+          "lead_ms": -103.3333333333333,
+          "closing": 2.7465405279444175,
+          "measured": [
+            0.2004814753028381,
+            119.85313170572618,
+            597.1906862648993,
+            5.5
+          ],
+          "issued": [
+            0.23924221994897651,
+            156.04877440444926,
+            640.5430176756063,
+            7.5
+          ],
+          "coast": 14.998002661165629,
+          "combined": [
+            2,
+            2,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            2,
+            2,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            2,
+            2,
+            1,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 2,
+          "before": 2,
+          "after": 0,
+          "available_ms": [
+            189.99999999999994,
+            210.0,
+            230.00000000000003
+          ],
+          "contacts": [
+            4,
+            2,
+            2,
+            2,
+            2
+          ],
+          "lens_updates": 4,
+          "total": 4
+        },
+        "later": {
+          "n": 28,
+          "active": 26,
+          "late": 26,
+          "updates": 26,
+          "contact": 28,
+          "side": 0,
+          "wrist": 28,
+          "lead_ms": -106.66666666666663,
+          "closing": 2.58511695583463,
+          "measured": [
+            0.1781148168906419,
+            113.32737505580982,
+            588.8414543402612,
+            5.553571428571429
+          ],
+          "issued": [
+            0.20687592483939082,
+            153.3254430334811,
+            688.2203071916871,
+            6.428571428571429
+          ],
+          "coast": 2.6742485550481363,
+          "combined": [
+            23,
+            8,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            23,
+            5,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            23,
+            22,
+            2,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 3,
+          "before": 23,
+          "after": 0,
+          "available_ms": [
+            158.66666666666674,
+            200.0,
+            225.00000000000003
+          ],
+          "contacts": [
+            26,
+            23,
+            23,
+            18,
+            15
+          ],
+          "lens_updates": 26,
+          "total": 31
+        },
+        "expired": 30,
+        "changed_retained": 8,
+        "missed": [
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            4,
+            3,
+            2
+          ]
+        ],
+        "measured_changes_after_expiry": 62,
+        "constant_intervals": 536,
+        "waits": 457,
+        "contrast": [
+          {
+            "gained": 0,
+            "lost": 2
+          },
+          {
+            "gained": 0,
+            "lost": 1
+          },
+          {
+            "gained": 0,
+            "lost": 0
+          }
+        ]
+      },
+      "fixed": {
+        "old": {
+          "n": 32,
+          "active": 32,
+          "late": 32,
+          "updates": 0,
+          "contact": 32,
+          "side": 0,
+          "wrist": 32,
+          "lead_ms": -105.83333333333331,
+          "closing": 2.608831224356865,
+          "measured": [
+            0.20438114494253087,
+            126.53783063493964,
+            618.1279758234635,
+            6.65625
+          ],
+          "issued": [
+            0.25588202387050796,
+            171.8799033890397,
+            668.4350455490587,
+            8.875
+          ],
+          "coast": 8.907898798667475,
+          "combined": [
+            27,
+            14,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            27,
+            9,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            27,
+            24,
+            4,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 5,
+          "before": 27,
+          "after": 0,
+          "available_ms": [
+            159.3333333333334,
+            200.0,
+            227.99999999999997
+          ],
+          "contacts": [
+            32,
+            27,
+            27,
+            22,
+            18
+          ],
+          "lens_updates": 0,
+          "total": 41
+        },
+        "new": {
+          "n": 32,
+          "active": 30,
+          "late": 30,
+          "updates": 0,
+          "contact": 32,
+          "side": 0,
+          "wrist": 32,
+          "lead_ms": -106.66666666666663,
+          "closing": 2.608831224356865,
+          "measured": [
+            0.19158999528671666,
+            118.32596272958818,
+            577.997188252391,
+            6.234375
+          ],
+          "issued": [
+            0.2393974508003355,
+            160.45105439431265,
+            625.0594011192075,
+            8.28125
+          ],
+          "coast": 8.483111362432929,
+          "combined": [
+            25,
+            13,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            25,
+            8,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            25,
+            22,
+            4,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 5,
+          "before": 25,
+          "after": 0,
+          "available_ms": [
+            159.00000000000006,
+            200.0,
+            228.66666666666663
+          ],
+          "contacts": [
+            30,
+            25,
+            25,
+            21,
+            17
+          ],
+          "lens_updates": 0,
+          "total": 38
+        },
+        "first": {
+          "n": 4,
+          "active": 4,
+          "late": 4,
+          "updates": 0,
+          "contact": 4,
+          "side": 0,
+          "wrist": 4,
+          "lead_ms": -103.3333333333333,
+          "closing": 2.7465405279444175,
+          "measured": [
+            0.19559291489591624,
+            116.15276703037932,
+            594.575407304965,
+            5.125
+          ],
+          "issued": [
+            0.2394690026928699,
+            158.94232954041777,
+            651.5806410758305,
+            7.625
+          ],
+          "coast": 13.165688360254503,
+          "combined": [
+            2,
+            2,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            2,
+            2,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            2,
+            2,
+            1,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 2,
+          "before": 2,
+          "after": 0,
+          "available_ms": [
+            189.99999999999994,
+            210.0,
+            230.00000000000003
+          ],
+          "contacts": [
+            4,
+            2,
+            2,
+            2,
+            2
+          ],
+          "lens_updates": 0,
+          "total": 4
+        },
+        "later": {
+          "n": 28,
+          "active": 26,
+          "late": 26,
+          "updates": 0,
+          "contact": 28,
+          "side": 0,
+          "wrist": 28,
+          "lead_ms": -106.66666666666663,
+          "closing": 2.58511695583463,
+          "measured": [
+            0.19101814962825955,
+            118.63641925804657,
+            575.6288712448803,
+            6.392857142857143
+          ],
+          "issued": [
+            0.239387229101402,
+            160.66658651629763,
+            621.2706525539754,
+            8.375
+          ],
+          "coast": 7.81417179131556,
+          "combined": [
+            23,
+            11,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            23,
+            6,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            23,
+            20,
+            3,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 3,
+          "before": 23,
+          "after": 0,
+          "available_ms": [
+            158.66666666666674,
+            200.0,
+            226.33333333333337
+          ],
+          "contacts": [
+            26,
+            23,
+            23,
+            19,
+            15
+          ],
+          "lens_updates": 0,
+          "total": 34
+        },
+        "expired": 30,
+        "changed_retained": 0,
+        "missed": [
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            4,
+            3,
+            2
+          ]
+        ],
+        "measured_changes_after_expiry": 115,
+        "constant_intervals": 506,
+        "waits": 457,
+        "contrast": [
+          {
+            "gained": 0,
+            "lost": 2
+          },
+          {
+            "gained": 0,
+            "lost": 1
+          },
+          {
+            "gained": 0,
+            "lost": 0
+          }
+        ]
+      },
+      "online": [
+        {
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "gained": 1,
+          "lost": 4
+        },
+        {
+          "gained": 0,
+          "lost": 0
+        }
+      ]
+    },
+    "reads": 3840,
+    "decision_ms": [
+      10.559037,
+      30.5801878,
+      31.24866247999997,
+      34.644074
+    ],
+    "timed": 97,
+    "cpu": 445.325166597
+  },
+  "changed": {
+    "controls": [
+      [
+        160,
+        "drop",
+        7,
+        true
+      ]
+    ],
+    "varied": [
+      [
+        160,
+        "open",
+        2,
+        true
+      ],
+      [
+        160,
+        "follow",
+        2,
+        true
+      ],
+      [
+        160,
+        "follow",
+        7,
+        false
+      ],
+      [
+        160,
+        "stem",
+        2,
+        false
+      ]
+    ]
+  },
+  "window": {
+    "held": {
+      "n": 48,
+      "impulse": 35,
+      "stronger": 1,
+      "side": 15,
+      "wrist": 4,
+      "both": 0,
+      "missing_wrist": 0,
+      "before_first": 0,
+      "wait_reads": 639,
+      "median_ms": null
+    },
+    "by_scene": {
+      "0-pinch": {
+        "n": 8,
+        "impulse": 5,
+        "stronger": 1,
+        "side": 0,
+        "wrist": 0,
+        "both": 0,
+        "missing_wrist": 0,
+        "before_first": 0,
+        "wait_reads": 108,
+        "median_ms": null
+      },
+      "0-glove": {
+        "n": 8,
+        "impulse": 6,
+        "stronger": 0,
+        "side": 0,
+        "wrist": 2,
+        "both": 0,
+        "missing_wrist": 0,
+        "before_first": 0,
+        "wait_reads": 98,
+        "median_ms": null
+      },
+      "0-stem": {
+        "n": 8,
+        "impulse": 7,
+        "stronger": 0,
+        "side": 7,
+        "wrist": 0,
+        "both": 0,
+        "missing_wrist": 0,
+        "before_first": 0,
+        "wait_reads": 91,
+        "median_ms": null
+      },
+      "160-pinch": {
+        "n": 8,
+        "impulse": 4,
+        "stronger": 0,
+        "side": 0,
+        "wrist": 0,
+        "both": 0,
+        "missing_wrist": 0,
+        "before_first": 0,
+        "wait_reads": 124,
+        "median_ms": null
+      },
+      "160-glove": {
+        "n": 8,
+        "impulse": 5,
+        "stronger": 0,
+        "side": 0,
+        "wrist": 2,
+        "both": 0,
+        "missing_wrist": 0,
+        "before_first": 0,
+        "wait_reads": 117,
+        "median_ms": null
+      },
+      "160-stem": {
+        "n": 8,
+        "impulse": 8,
+        "stronger": 0,
+        "side": 8,
+        "wrist": 0,
+        "both": 0,
+        "missing_wrist": 0,
+        "before_first": 0,
+        "wait_reads": 101,
+        "median_ms": null
+      }
+    },
+    "free": {
+      "n": 16,
+      "impulse": 16,
+      "stronger": 13,
+      "side": 16,
+      "wrist": 16,
+      "both": 16,
+      "missing_wrist": 0,
+      "before_first": 0,
+      "wait_reads": 161,
+      "median_ms": 333.3333333333333
+    },
+    "by_height": {
+      "0": {
+        "carry": {
+          "old": {
+            "n": 8,
+            "active": 8,
+            "late": 8,
+            "updates": 8,
+            "contact": 8,
+            "side": 7,
+            "wrist": 8,
+            "lead_ms": -98.33333333333331,
+            "closing": 1.9382288180422755,
+            "measured": [
+              0.18535559604866722,
+              126.9661143722832,
+              685.637708276712,
+              6.0625
+            ],
+            "issued": [
+              0.22444047626532823,
+              191.43506357275922,
+              859.6886132597738,
+              7.875
+            ],
+            "coast": 2.808677597255675,
+            "combined": [
+              6,
+              1,
+              0,
+              0,
+              0
+            ],
+            "combined50": [
+              5,
+              1,
+              0,
+              0,
+              0
+            ],
+            "small": [
+              8,
+              2,
+              0,
+              0,
+              0
+            ],
+            "started_before_contact": 0,
+            "no_second": 0,
+            "before": 8,
+            "after": 0,
+            "available_ms": [
+              131.16666666666666,
+              146.66666666666669,
+              175.0
+            ],
+            "contacts": [
+              8,
+              8,
+              8,
+              8,
+              7
+            ],
+            "lens_updates": 8,
+            "total": 7
+          },
+          "new": {
+            "n": 8,
+            "active": 8,
+            "late": 8,
+            "updates": 8,
+            "contact": 8,
+            "side": 7,
+            "wrist": 8,
+            "lead_ms": -98.33333333333331,
+            "closing": 1.9382288180422755,
+            "measured": [
+              0.18535559604866722,
+              126.9661143722832,
+              685.637708276712,
+              6.0625
+            ],
+            "issued": [
+              0.22444047626532823,
+              191.43506357275922,
+              859.6886132597738,
+              7.875
+            ],
+            "coast": 2.808677597255675,
+            "combined": [
+              6,
+              1,
+              0,
+              0,
+              0
+            ],
+            "combined50": [
+              5,
+              1,
+              0,
+              0,
+              0
+            ],
+            "small": [
+              8,
+              2,
+              0,
+              0,
+              0
+            ],
+            "started_before_contact": 0,
+            "no_second": 0,
+            "before": 8,
+            "after": 0,
+            "available_ms": [
+              131.16666666666666,
+              146.66666666666669,
+              175.0
+            ],
+            "contacts": [
+              8,
+              8,
+              8,
+              8,
+              7
+            ],
+            "lens_updates": 8,
+            "total": 7
+          },
+          "first": {
+            "n": 1,
+            "active": 1,
+            "late": 1,
+            "updates": 1,
+            "contact": 1,
+            "side": 1,
+            "wrist": 1,
+            "lead_ms": -113.33333333333334,
+            "closing": 2.158162831701819,
+            "measured": [
+              0.21100275335107987,
+              138.87655379752547,
+              658.1741308676375,
+              8.0
+            ],
+            "issued": [
+              0.2652944269917545,
+              180.20666847191282,
+              679.2704638213669,
+              9.0
+            ],
+            "coast": 11.938357590633116,
+            "combined": [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "combined50": [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "small": [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "started_before_contact": 0,
+            "no_second": 0,
+            "before": 1,
+            "after": 0,
+            "available_ms": [
+              150.00000000000003,
+              150.00000000000003,
+              150.00000000000003
+            ],
+            "contacts": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "lens_updates": 1,
+            "total": 1
+          },
+          "later": {
+            "n": 7,
+            "active": 7,
+            "late": 7,
+            "updates": 7,
+            "contact": 7,
+            "side": 6,
+            "wrist": 7,
+            "lead_ms": -94.99999999999997,
+            "closing": 1.9300628393966572,
+            "measured": [
+              0.18169171643403684,
+              125.26462302582004,
+              689.5610764780083,
+              5.785714285714286
+            ],
+            "issued": [
+              0.21860419759012448,
+              193.0391200157373,
+              885.4626346081176,
+              7.714285714285714
+            ],
+            "coast": 1.5044375982017548,
+            "combined": [
+              5,
+              1,
+              0,
+              0,
+              0
+            ],
+            "combined50": [
+              4,
+              1,
+              0,
+              0,
+              0
+            ],
+            "small": [
+              7,
+              2,
+              0,
+              0,
+              0
+            ],
+            "started_before_contact": 0,
+            "no_second": 0,
+            "before": 7,
+            "after": 0,
+            "available_ms": [
+              131.0,
+              143.33333333333337,
+              176.66666666666666
+            ],
+            "contacts": [
+              7,
+              7,
+              7,
+              7,
+              6
+            ],
+            "lens_updates": 7,
+            "total": 6
+          },
+          "expired": 8,
+          "changed_retained": 0,
+          "missed": [],
+          "measured_changes_after_expiry": 12,
+          "constant_intervals": 143,
+          "waits": 72,
+          "contrast": [
+            {
+              "gained": 0,
+              "lost": 0
+            },
+            {
+              "gained": 0,
+              "lost": 0
+            },
+            {
+              "gained": 0,
+              "lost": 0
+            }
+          ]
+        },
+        "fixed": {
+          "old": {
+            "n": 8,
+            "active": 8,
+            "late": 8,
+            "updates": 0,
+            "contact": 8,
+            "side": 7,
+            "wrist": 8,
+            "lead_ms": -98.33333333333331,
+            "closing": 1.9382288180422755,
+            "measured": [
+              0.18663482970824574,
+              116.48726925673006,
+              620.4196300331179,
+              5.875
+            ],
+            "issued": [
+              0.24249562032068941,
+              178.17805737472497,
+              737.0077201961918,
+              8.625
+            ],
+            "coast": 10.103382125343535,
+            "combined": [
+              5,
+              1,
+              0,
+              0,
+              0
+            ],
+            "combined50": [
+              3,
+              1,
+              0,
+              0,
+              0
+            ],
+            "small": [
+              8,
+              2,
+              0,
+              0,
+              0
+            ],
+            "started_before_contact": 0,
+            "no_second": 0,
+            "before": 8,
+            "after": 0,
+            "available_ms": [
+              131.4,
+              146.66666666666669,
+              173.83333333333334
+            ],
+            "contacts": [
+              8,
+              8,
+              8,
+              8,
+              7
+            ],
+            "lens_updates": 0,
+            "total": 6
+          },
+          "new": {
+            "n": 8,
+            "active": 8,
+            "late": 8,
+            "updates": 0,
+            "contact": 8,
+            "side": 7,
+            "wrist": 8,
+            "lead_ms": -98.33333333333331,
+            "closing": 1.9382288180422755,
+            "measured": [
+              0.18663482970824574,
+              116.48726925673006,
+              620.4196300331179,
+              5.875
+            ],
+            "issued": [
+              0.24249562032068941,
+              178.17805737472497,
+              737.0077201961918,
+              8.625
+            ],
+            "coast": 10.103382125343535,
+            "combined": [
+              5,
+              1,
+              0,
+              0,
+              0
+            ],
+            "combined50": [
+              3,
+              1,
+              0,
+              0,
+              0
+            ],
+            "small": [
+              8,
+              2,
+              0,
+              0,
+              0
+            ],
+            "started_before_contact": 0,
+            "no_second": 0,
+            "before": 8,
+            "after": 0,
+            "available_ms": [
+              131.4,
+              146.66666666666669,
+              173.83333333333334
+            ],
+            "contacts": [
+              8,
+              8,
+              8,
+              8,
+              7
+            ],
+            "lens_updates": 0,
+            "total": 6
+          },
+          "first": {
+            "n": 1,
+            "active": 1,
+            "late": 1,
+            "updates": 0,
+            "contact": 1,
+            "side": 1,
+            "wrist": 1,
+            "lead_ms": -113.33333333333334,
+            "closing": 2.158162831701819,
+            "measured": [
+              0.20360474350135707,
+              126.68029678758145,
+              622.187354818367,
+              8.0
+            ],
+            "issued": [
+              0.26127255049285475,
+              173.17638325298577,
+              662.8188951587617,
+              9.0
+            ],
+            "coast": 10.96151812429205,
+            "combined": [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "combined50": [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "small": [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "started_before_contact": 0,
+            "no_second": 0,
+            "before": 1,
+            "after": 0,
+            "available_ms": [
+              150.00000000000003,
+              150.00000000000003,
+              150.00000000000003
+            ],
+            "contacts": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "lens_updates": 0,
+            "total": 1
+          },
+          "later": {
+            "n": 7,
+            "active": 7,
+            "late": 7,
+            "updates": 0,
+            "contact": 7,
+            "side": 6,
+            "wrist": 7,
+            "lead_ms": -94.99999999999997,
+            "closing": 1.9300628393966572,
+            "measured": [
+              0.18421055630922983,
+              115.03112246660842,
+              620.1670979209392,
+              5.571428571428571
+            ],
+            "issued": [
+              0.23981320172466578,
+              178.8925822492591,
+              747.6061237729675,
+              8.571428571428571
+            ],
+            "coast": 9.98079126835089,
+            "combined": [
+              4,
+              1,
+              0,
+              0,
+              0
+            ],
+            "combined50": [
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "small": [
+              7,
+              2,
+              0,
+              0,
+              0
+            ],
+            "started_before_contact": 0,
+            "no_second": 0,
+            "before": 7,
+            "after": 0,
+            "available_ms": [
+              131.20000000000002,
+              143.33333333333337,
+              175.66666666666669
+            ],
+            "contacts": [
+              7,
+              7,
+              7,
+              7,
+              6
+            ],
+            "lens_updates": 0,
+            "total": 5
+          },
+          "expired": 8,
+          "changed_retained": 0,
+          "missed": [],
+          "measured_changes_after_expiry": 40,
+          "constant_intervals": 148,
+          "waits": 72,
+          "contrast": [
+            {
+              "gained": 0,
+              "lost": 0
+            },
+            {
+              "gained": 0,
+              "lost": 0
+            },
+            {
+              "gained": 0,
+              "lost": 0
+            }
+          ]
+        }
+      },
+      "160": {
+        "carry": {
+          "old": {
+            "n": 8,
+            "active": 8,
+            "late": 8,
+            "updates": 8,
+            "contact": 8,
+            "side": 0,
+            "wrist": 8,
+            "lead_ms": -96.66666666666666,
+            "closing": 2.6249140470019716,
+            "measured": [
+              0.1937172424005278,
+              132.88891054052212,
+              688.9688355308356,
+              6.0
+            ],
+            "issued": [
+              0.23823947556174785,
+              178.57645092689506,
+              755.9975172022988,
+              8.4375
+            ],
+            "coast": 4.714984054037256,
+            "combined": [
+              8,
+              5,
+              0,
+              0,
+              0
+            ],
+            "combined50": [
+              8,
+              5,
+              0,
+              0,
+              0
+            ],
+            "small": [
+              8,
+              6,
+              1,
+              0,
+              0
+            ],
+            "started_before_contact": 0,
+            "no_second": 0,
+            "before": 8,
+            "after": 0,
+            "available_ms": [
+              168.83333333333334,
+              189.16666666666666,
+              213.83333333333331
+            ],
+            "contacts": [
+              8,
+              8,
+              7,
+              6,
+              2
+            ],
+            "lens_updates": 8,
+            "total": 13
+          },
+          "new": {
+            "n": 8,
+            "active": 8,
+            "late": 8,
+            "updates": 8,
+            "contact": 8,
+            "side": 0,
+            "wrist": 8,
+            "lead_ms": -96.66666666666666,
+            "closing": 2.6249140470019716,
+            "measured": [
+              0.1937172424005278,
+              132.88891054052212,
+              688.9688355308356,
+              6.0
+            ],
+            "issued": [
+              0.23823947556174785,
+              178.57645092689506,
+              755.9975172022988,
+              8.4375
+            ],
+            "coast": 4.714984054037256,
+            "combined": [
+              8,
+              5,
+              0,
+              0,
+              0
+            ],
+            "combined50": [
+              8,
+              5,
+              0,
+              0,
+              0
+            ],
+            "small": [
+              8,
+              6,
+              1,
+              0,
+              0
+            ],
+            "started_before_contact": 0,
+            "no_second": 0,
+            "before": 8,
+            "after": 0,
+            "available_ms": [
+              168.83333333333334,
+              189.16666666666666,
+              213.83333333333331
+            ],
+            "contacts": [
+              8,
+              8,
+              7,
+              6,
+              2
+            ],
+            "lens_updates": 8,
+            "total": 13
+          },
+          "first": {
+            "n": 1,
+            "active": 1,
+            "late": 1,
+            "updates": 1,
+            "contact": 1,
+            "side": 0,
+            "wrist": 1,
+            "lead_ms": -81.66666666666661,
+            "closing": 2.795799115735823,
+            "measured": [
+              0.22883442203476206,
+              152.26853969028105,
+              665.4092436633072,
+              11.0
+            ],
+            "issued": [
+              0.291779114304039,
+              180.5346153646131,
+              618.7372793807745,
+              11.5
+            ],
+            "coast": 9.276211346559098,
+            "combined": [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "combined50": [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "small": [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "started_before_contact": 0,
+            "no_second": 0,
+            "before": 1,
+            "after": 0,
+            "available_ms": [
+              213.33333333333331,
+              213.33333333333331,
+              213.33333333333331
+            ],
+            "contacts": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "lens_updates": 1,
+            "total": 2
+          },
+          "later": {
+            "n": 7,
+            "active": 7,
+            "late": 7,
+            "updates": 7,
+            "contact": 7,
+            "side": 0,
+            "wrist": 7,
+            "lead_ms": -98.33333333333327,
+            "closing": 2.6167480683563538,
+            "measured": [
+              0.18870050245278008,
+              130.12039209055655,
+              692.3344915119112,
+              5.285714285714286
+            ],
+            "issued": [
+              0.23059095574142052,
+              178.29671315007818,
+              775.6061226053738,
+              8.0
+            ],
+            "coast": 4.0633801551055635,
+            "combined": [
+              7,
+              4,
+              0,
+              0,
+              0
+            ],
+            "combined50": [
+              7,
+              4,
+              0,
+              0,
+              0
+            ],
+            "small": [
+              7,
+              5,
+              1,
+              0,
+              0
+            ],
+            "started_before_contact": 0,
+            "no_second": 0,
+            "before": 7,
+            "after": 0,
+            "available_ms": [
+              165.66666666666666,
+              188.3333333333333,
+              200.0
+            ],
+            "contacts": [
+              7,
+              7,
+              6,
+              5,
+              1
+            ],
+            "lens_updates": 7,
+            "total": 11
+          },
+          "expired": 8,
+          "changed_retained": 0,
+          "missed": [],
+          "measured_changes_after_expiry": 20,
+          "constant_intervals": 142,
+          "waits": 89,
+          "contrast": [
+            {
+              "gained": 0,
+              "lost": 0
+            },
+            {
+              "gained": 0,
+              "lost": 0
+            },
+            {
+              "gained": 0,
+              "lost": 0
+            }
+          ]
+        },
+        "fixed": {
+          "old": {
+            "n": 8,
+            "active": 8,
+            "late": 8,
+            "updates": 0,
+            "contact": 8,
+            "side": 0,
+            "wrist": 8,
+            "lead_ms": -96.66666666666666,
+            "closing": 2.6249140470019716,
+            "measured": [
+              0.20157517517762674,
+              130.36076615648392,
+              644.5090911868481,
+              7.0
+            ],
+            "issued": [
+              0.2601685153566025,
+              176.4862204799877,
+              679.5504141069822,
+              8.875
+            ],
+            "coast": 7.178439379037243,
+            "combined": [
+              8,
+              5,
+              0,
+              0,
+              0
+            ],
+            "combined50": [
+              8,
+              3,
+              0,
+              0,
+              0
+            ],
+            "small": [
+              8,
+              6,
+              0,
+              0,
+              0
+            ],
+            "started_before_contact": 0,
+            "no_second": 0,
+            "before": 8,
+            "after": 0,
+            "available_ms": [
+              168.83333333333334,
+              189.16666666666666,
+              213.3333333333333
+            ],
+            "contacts": [
+              8,
+              8,
+              7,
+              6,
+              2
+            ],
+            "lens_updates": 0,
+            "total": 13
+          },
+          "new": {
+            "n": 8,
+            "active": 8,
+            "late": 8,
+            "updates": 0,
+            "contact": 8,
+            "side": 0,
+            "wrist": 8,
+            "lead_ms": -96.66666666666666,
+            "closing": 2.6249140470019716,
+            "measured": [
+              0.20157517517762674,
+              130.36076615648392,
+              644.5090911868481,
+              7.0
+            ],
+            "issued": [
+              0.2601685153566025,
+              176.4862204799877,
+              679.5504141069822,
+              8.875
+            ],
+            "coast": 7.178439379037243,
+            "combined": [
+              8,
+              5,
+              0,
+              0,
+              0
+            ],
+            "combined50": [
+              8,
+              3,
+              0,
+              0,
+              0
+            ],
+            "small": [
+              8,
+              6,
+              0,
+              0,
+              0
+            ],
+            "started_before_contact": 0,
+            "no_second": 0,
+            "before": 8,
+            "after": 0,
+            "available_ms": [
+              168.83333333333334,
+              189.16666666666666,
+              213.3333333333333
+            ],
+            "contacts": [
+              8,
+              8,
+              7,
+              6,
+              2
+            ],
+            "lens_updates": 0,
+            "total": 13
+          },
+          "first": {
+            "n": 1,
+            "active": 1,
+            "late": 1,
+            "updates": 0,
+            "contact": 1,
+            "side": 0,
+            "wrist": 1,
+            "lead_ms": -81.66666666666661,
+            "closing": 2.795799115735823,
+            "measured": [
+              0.213025490736225,
+              141.64378790647604,
+              664.9147358701026,
+              8.5
+            ],
+            "issued": [
+              0.28467641747047046,
+              189.33068129645162,
+              665.0732891005661,
+              11.0
+            ],
+            "coast": 7.591197128799224,
+            "combined": [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "combined50": [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "small": [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "started_before_contact": 0,
+            "no_second": 0,
+            "before": 1,
+            "after": 0,
+            "available_ms": [
+              213.33333333333331,
+              213.33333333333331,
+              213.33333333333331
+            ],
+            "contacts": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "lens_updates": 0,
+            "total": 2
+          },
+          "later": {
+            "n": 7,
+            "active": 7,
+            "late": 7,
+            "updates": 0,
+            "contact": 7,
+            "side": 0,
+            "wrist": 7,
+            "lead_ms": -98.33333333333327,
+            "closing": 2.6167480683563538,
+            "measured": [
+              0.1999394158121127,
+              128.74890590648505,
+              641.5939990892402,
+              6.785714285714286
+            ],
+            "issued": [
+              0.2566673864831928,
+              174.65129750620716,
+              681.6185748221844,
+              8.571428571428571
+            ],
+            "coast": 7.1194739862141025,
+            "combined": [
+              7,
+              4,
+              0,
+              0,
+              0
+            ],
+            "combined50": [
+              7,
+              2,
+              0,
+              0,
+              0
+            ],
+            "small": [
+              7,
+              5,
+              0,
+              0,
+              0
+            ],
+            "started_before_contact": 0,
+            "no_second": 0,
+            "before": 7,
+            "after": 0,
+            "available_ms": [
+              165.66666666666666,
+              188.3333333333333,
+              199.33333333333331
+            ],
+            "contacts": [
+              7,
+              7,
+              6,
+              5,
+              1
+            ],
+            "lens_updates": 0,
+            "total": 11
+          },
+          "expired": 8,
+          "changed_retained": 0,
+          "missed": [],
+          "measured_changes_after_expiry": 36,
+          "constant_intervals": 141,
+          "waits": 89,
+          "contrast": [
+            {
+              "gained": 0,
+              "lost": 0
+            },
+            {
+              "gained": 0,
+              "lost": 0
+            },
+            {
+              "gained": 0,
+              "lost": 0
+            }
+          ]
+        }
+      }
+    },
+    "play": {
+      "carry": {
+        "old": {
+          "n": 16,
+          "active": 16,
+          "late": 16,
+          "updates": 16,
+          "contact": 16,
+          "side": 7,
+          "wrist": 16,
+          "lead_ms": -96.66666666666666,
+          "closing": 2.420382531535095,
+          "measured": [
+            0.1895364192245975,
+            129.92751245640267,
+            687.3032719037739,
+            6.03125
+          ],
+          "issued": [
+            0.23133997591353803,
+            185.00575724982713,
+            807.8430652310361,
+            8.15625
+          ],
+          "coast": 3.761830825646465,
+          "combined": [
+            14,
+            6,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            13,
+            6,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            16,
+            8,
+            1,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 0,
+          "before": 16,
+          "after": 0,
+          "available_ms": [
+            135.83333333333331,
+            174.16666666666666,
+            201.66666666666666
+          ],
+          "contacts": [
+            16,
+            16,
+            15,
+            14,
+            9
+          ],
+          "lens_updates": 16,
+          "total": 20
+        },
+        "new": {
+          "n": 16,
+          "active": 16,
+          "late": 16,
+          "updates": 16,
+          "contact": 16,
+          "side": 7,
+          "wrist": 16,
+          "lead_ms": -96.66666666666666,
+          "closing": 2.420382531535095,
+          "measured": [
+            0.1895364192245975,
+            129.92751245640267,
+            687.3032719037739,
+            6.03125
+          ],
+          "issued": [
+            0.23133997591353803,
+            185.00575724982713,
+            807.8430652310361,
+            8.15625
+          ],
+          "coast": 3.761830825646465,
+          "combined": [
+            14,
+            6,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            13,
+            6,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            16,
+            8,
+            1,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 0,
+          "before": 16,
+          "after": 0,
+          "available_ms": [
+            135.83333333333331,
+            174.16666666666666,
+            201.66666666666666
+          ],
+          "contacts": [
+            16,
+            16,
+            15,
+            14,
+            9
+          ],
+          "lens_updates": 16,
+          "total": 20
+        },
+        "first": {
+          "n": 2,
+          "active": 2,
+          "late": 2,
+          "updates": 2,
+          "contact": 2,
+          "side": 1,
+          "wrist": 2,
+          "lead_ms": -97.49999999999997,
+          "closing": 2.476980973718821,
+          "measured": [
+            0.21991858769292097,
+            145.57254674390327,
+            661.7916872654723,
+            9.5
+          ],
+          "issued": [
+            0.2785367706478967,
+            180.37064191826295,
+            649.0038716010706,
+            10.25
+          ],
+          "coast": 10.607284468596106,
+          "combined": [
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 0,
+          "before": 2,
+          "after": 0,
+          "available_ms": [
+            156.33333333333334,
+            181.66666666666666,
+            207.0
+          ],
+          "contacts": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "lens_updates": 2,
+          "total": 3
+        },
+        "later": {
+          "n": 14,
+          "active": 14,
+          "late": 14,
+          "updates": 14,
+          "contact": 14,
+          "side": 6,
+          "wrist": 14,
+          "lead_ms": -96.66666666666666,
+          "closing": 2.420382531535095,
+          "measured": [
+            0.18519610944340845,
+            127.6925075581883,
+            690.9477839949598,
+            5.535714285714286
+          ],
+          "issued": [
+            0.22459757666577249,
+            185.66791658290774,
+            830.5343786067455,
+            7.857142857142857
+          ],
+          "coast": 2.7839088766536593,
+          "combined": [
+            12,
+            5,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            11,
+            5,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            14,
+            7,
+            1,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 0,
+          "before": 14,
+          "after": 0,
+          "available_ms": [
+            134.16666666666666,
+            174.16666666666666,
+            190.0
+          ],
+          "contacts": [
+            14,
+            14,
+            13,
+            12,
+            7
+          ],
+          "lens_updates": 14,
+          "total": 17
+        },
+        "expired": 16,
+        "changed_retained": 0,
+        "missed": [],
+        "measured_changes_after_expiry": 32,
+        "constant_intervals": 285,
+        "waits": 161,
+        "contrast": [
+          {
+            "gained": 0,
+            "lost": 0
+          },
+          {
+            "gained": 0,
+            "lost": 0
+          },
+          {
+            "gained": 0,
+            "lost": 0
+          }
+        ]
+      },
+      "fixed": {
+        "old": {
+          "n": 16,
+          "active": 16,
+          "late": 16,
+          "updates": 0,
+          "contact": 16,
+          "side": 7,
+          "wrist": 16,
+          "lead_ms": -96.66666666666666,
+          "closing": 2.420382531535095,
+          "measured": [
+            0.19410500244293627,
+            123.424017706607,
+            632.4643606099829,
+            6.4375
+          ],
+          "issued": [
+            0.251332067838646,
+            177.33213892735634,
+            708.2790671515871,
+            8.75
+          ],
+          "coast": 8.64091075219039,
+          "combined": [
+            13,
+            6,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            11,
+            4,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            16,
+            8,
+            0,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 0,
+          "before": 16,
+          "after": 0,
+          "available_ms": [
+            135.99999999999997,
+            173.33333333333334,
+            201.66666666666663
+          ],
+          "contacts": [
+            16,
+            16,
+            15,
+            14,
+            9
+          ],
+          "lens_updates": 0,
+          "total": 19
+        },
+        "new": {
+          "n": 16,
+          "active": 16,
+          "late": 16,
+          "updates": 0,
+          "contact": 16,
+          "side": 7,
+          "wrist": 16,
+          "lead_ms": -96.66666666666666,
+          "closing": 2.420382531535095,
+          "measured": [
+            0.19410500244293627,
+            123.424017706607,
+            632.4643606099829,
+            6.4375
+          ],
+          "issued": [
+            0.251332067838646,
+            177.33213892735634,
+            708.2790671515871,
+            8.75
+          ],
+          "coast": 8.64091075219039,
+          "combined": [
+            13,
+            6,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            11,
+            4,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            16,
+            8,
+            0,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 0,
+          "before": 16,
+          "after": 0,
+          "available_ms": [
+            135.99999999999997,
+            173.33333333333334,
+            201.66666666666663
+          ],
+          "contacts": [
+            16,
+            16,
+            15,
+            14,
+            9
+          ],
+          "lens_updates": 0,
+          "total": 19
+        },
+        "first": {
+          "n": 2,
+          "active": 2,
+          "late": 2,
+          "updates": 0,
+          "contact": 2,
+          "side": 1,
+          "wrist": 2,
+          "lead_ms": -97.49999999999997,
+          "closing": 2.476980973718821,
+          "measured": [
+            0.20831511711879103,
+            134.16204234702874,
+            643.5510453442348,
+            8.25
+          ],
+          "issued": [
+            0.2729744839816626,
+            181.25353227471868,
+            663.9460921296638,
+            10.0
+          ],
+          "coast": 9.276357626545638,
+          "combined": [
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 0,
+          "before": 2,
+          "after": 0,
+          "available_ms": [
+            156.33333333333334,
+            181.66666666666666,
+            207.0
+          ],
+          "contacts": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "lens_updates": 0,
+          "total": 3
+        },
+        "later": {
+          "n": 14,
+          "active": 14,
+          "late": 14,
+          "updates": 0,
+          "contact": 14,
+          "side": 6,
+          "wrist": 14,
+          "lead_ms": -96.66666666666666,
+          "closing": 2.420382531535095,
+          "measured": [
+            0.19207498606067128,
+            121.89001418654675,
+            630.8805485050897,
+            6.178571428571429
+          ],
+          "issued": [
+            0.24824029410392928,
+            176.77193987773316,
+            714.612349297576,
+            8.571428571428571
+          ],
+          "coast": 8.550132627282496,
+          "combined": [
+            11,
+            5,
+            0,
+            0,
+            0
+          ],
+          "combined50": [
+            9,
+            3,
+            0,
+            0,
+            0
+          ],
+          "small": [
+            14,
+            7,
+            0,
+            0,
+            0
+          ],
+          "started_before_contact": 0,
+          "no_second": 0,
+          "before": 14,
+          "after": 0,
+          "available_ms": [
+            134.4,
+            173.33333333333334,
+            190.0
+          ],
+          "contacts": [
+            14,
+            14,
+            13,
+            12,
+            7
+          ],
+          "lens_updates": 0,
+          "total": 16
+        },
+        "expired": 16,
+        "changed_retained": 0,
+        "missed": [],
+        "measured_changes_after_expiry": 76,
+        "constant_intervals": 289,
+        "waits": 161,
+        "contrast": [
+          {
+            "gained": 0,
+            "lost": 0
+          },
+          {
+            "gained": 0,
+            "lost": 0
+          },
+          {
+            "gained": 0,
+            "lost": 0
+          }
+        ]
+      },
+      "online": [
+        {
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "gained": 0,
+          "lost": 0
+        }
+      ]
+    },
+    "reads": 3840,
+    "cpu": 354.690771858
+  },
+  "core": {
+    "higher": {
+      "n": 32,
+      "contrast": 30,
+      "color": 30,
+      "vertical": 30,
+      "both": 30,
+      "withheld": []
+    },
+    "control": {
+      "0-drop": {
+        "n": 8,
+        "contrast": 8,
+        "color": 8,
+        "vertical": 8,
+        "both": 8,
+        "withheld": []
+      },
+      "160-drop": {
+        "n": 8,
+        "contrast": 8,
+        "color": 8,
+        "vertical": 8,
+        "both": 8,
+        "withheld": []
+      },
+      "160-fast": {
+        "n": 8,
+        "contrast": 0,
+        "color": 0,
+        "vertical": 0,
+        "both": 0,
+        "withheld": []
+      }
+    },
+    "free": {
+      "n": 32,
+      "contrast": 24,
+      "color": 24,
+      "vertical": 24,
+      "both": 24,
+      "withheld": []
+    },
+    "visible": {
+      "n": 48,
+      "contrast": 3,
+      "color": 1,
+      "vertical": 3,
+      "both": 1,
+      "withheld": [
+        [
+          0,
+          "glove",
+          0
+        ],
+        [
+          160,
+          "glove",
+          0
+        ]
+      ]
+    },
+    "unseen": {
+      "n": 16,
+      "contrast": 13,
+      "color": 13,
+      "vertical": 13,
+      "both": 13,
+      "withheld": []
+    },
+    "by_scene": {
+      "open": {
+        "n": 16,
+        "contrast": 15,
+        "color": 15,
+        "vertical": 15,
+        "both": 15,
+        "withheld": []
+      },
+      "follow": {
+        "n": 16,
+        "contrast": 9,
+        "color": 9,
+        "vertical": 9,
+        "both": 9,
+        "withheld": []
+      },
+      "pinch": {
+        "n": 16,
+        "contrast": 0,
+        "color": 0,
+        "vertical": 0,
+        "both": 0,
+        "withheld": []
+      },
+      "glove": {
+        "n": 16,
+        "contrast": 2,
+        "color": 0,
+        "vertical": 2,
+        "both": 0,
+        "withheld": [
+          [
+            0,
+            "glove",
+            0
+          ],
+          [
+            160,
+            "glove",
+            0
+          ]
+        ]
+      },
+      "stem": {
+        "n": 16,
+        "contrast": 1,
+        "color": 1,
+        "vertical": 1,
+        "both": 1,
+        "withheld": []
+      },
+      "unseen": {
+        "n": 16,
+        "contrast": 13,
+        "color": 13,
+        "vertical": 13,
+        "both": 13,
+        "withheld": []
+      }
+    },
+    "cpu": 211.483324062
+  },
+  "clock": {
+    "ms": [
+      [
+        [
+          0.034842,
+          0.037016
+        ],
+        [
+          2.4337685,
+          6.420775
+        ]
+      ],
+      [
+        [
+          0.16108774999999995,
+          4.3977214
+        ],
+        [
+          3.4596116499999976,
+          8.173819599999996
+        ]
+      ],
+      [
+        [
+          0.18807708000000006,
+          5.242939670000001
+        ],
+        [
+          8.644060620000102,
+          19.339159870000195
+        ]
+      ],
+      [
+        [
+          0.315117,
+          5.9098109999999995
+        ],
+        [
+          133.32807599999998,
+          300.594136
+        ]
+      ]
+    ],
+    "surcharge_cpu_ms": [
+      2.3870145,
+      3.427175199999998,
+      8.584422480000102,
+      133.29735999999997
+    ],
+    "over_two_ms": 172,
+    "n": 192,
+    "cpu": 12.888821248
+  },
+  "examples": 6,
+  "cpu": 1451.8479680809999
+}

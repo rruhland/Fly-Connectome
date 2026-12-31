@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2118
+## Current checkpoint · December 31 · CL2125
+
+**On table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 1,097 dependency paths and 62 tests verified together. Offline only. No hardware, private data, live launcher, motor settings, standard player or protected-launch changes.
+
+**Typical play.** [CL2120](../../artifacts/cl2120_low_matches/README.md) confirmed the earlier online CL2095 reference at median 11, 20 past two, 13 at ten or more, none immediate, best 30 on 24 new native games with strict synthetic starts. Opponent replied to 274 of 274. Same method as the previous two surveys at nine and eight. Low transfer earned 16/17 but online median 8.5, 21 past two, total −38. Frozen median eight and two opponent overlaps. All public and independent physics checks recorded. [CL2124](../../artifacts/cl2124_ascent_look/README.md) saved five high practice misses but tied at 30/32 on transfer. Preserve the earlier player and improve coordinated reach over changing approaches.
+
+**Real arm reference.** [CL2122](../../artifacts/cl2122_motion_school/README.md) feeds timed receipts and encoder movements back into virtual practice. [Explore 18 real recordings](../../artifacts/cl2122_motion_school/recordings.html). Later prediction error 2.21 vs 4.01 counts frozen. Missed all six abrupt shoulder reversals. Under 9 ms of extra simulated delay, 13 pairs vs nine earlier with two openings lost. Cold also 13. On 96 synthetic offers 23 vs 25 earlier. [CL2119](../../artifacts/cl2119_isolation/README.md) blocked 35 erroneous triggers under changed lighting, retained all 16 genuine starts. Three visible errors in another set. A later diagnostic still passed one visible and 13 unresolved supports. Added median cost 2.39 ms. No clearance or deployment claim.
+
+**Continual learning.** [CL2121](../../artifacts/cl2121_impact_memory/README.md) gained openings and lost pairs and triples. [CL2123](../../artifacts/cl2123_lift_bank/README.md) learned which of six feedback movements to use from public responses. On 3,072 stable synthetic offers, 214 triples vs 164 clearing history and 133 on incorrect histories. A loss of one pair vs clearing on each of two higher desk simulations. Single new general motor 17 and 20 pairs. [CL2125](../../artifacts/cl2125_recall/README.md) tested unexpected changes and restoration in 256 installations. First attempts after changes were weaker with ongoing updates, next three attempts improved. Keep the challenge and separate evidence about body, ball and camera changes.
+
+## Earlier checkpoint · December 31 · CL2118
 
 **On table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Verified 998 dependency paths and 57 tests. All offline. No hardware, private data, motor settings, launcher, standard-player or protected-launch changes.
 

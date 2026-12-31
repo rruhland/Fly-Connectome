@@ -1,0 +1,9 @@
+# Development check after inspecting the six examples
+
+The [selected exposures](examples.png) include two obvious problems. A pale support can cover the central wrist region while blending into the wall higher up. A stem projected against the ball can lie mostly inside the margin left for blur. The two existing appearance rules inspect the center only for a change. Test whether both centers actually share the same chromatic direction and whether extra material just above the center matches the color change expected of a vertical streak.
+
+At the same first impulse use the two current decoded neighborhoods already selected by the contrast test. Project each center pixel's chromatic component (color minus mean across channels) onto the dominant direction pooled over both centers. Require each center's lower quartile to reach one fifth of the stronger upper quartile. Exclude grayscale ambiguity. Also reject a patch of changed foreground above the ball inconsistent with the direction of the central change. Check each criterion individually. Keep the previous decision if either observation was already withheld. There is no claim about performance with a different colored ball, support matching the ball, or unobserved restraint.
+
+Repeat the varied simulation prefixes with an original impulse and compare all original decisions, including all offers without evidence. Check all 32 higher CL2111 prefixes for possible lost cues. Preserve both previous analyses and their scores. No active motions on these prefixes. This is an additional image diagnostic only, with deliberately selected known failures, no new qualification or claim of earned additional powers.
+
+Also re-render the original 24 controls, including the eight ordinary-height drops, with the identical check. This adds coverage to the contrast comparison, without using control outcomes to change thresholds.

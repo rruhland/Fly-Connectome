@@ -1,0 +1,597 @@
+{
+  "above_two": 21,
+  "batch": {
+    "distances": 2175605,
+    "returns": 851494,
+    "samples": 216789
+  },
+  "best": 22,
+  "changes": {
+    "depth_25cm": 130,
+    "lateral_20cm": 130,
+    "n": 212,
+    "p50_95_max": [
+      [
+        0.2527398935051685,
+        0.31636290933881167,
+        1.2199980956757557,
+        1.774999999999899
+      ],
+      [
+        0.5479516648161743,
+        0.6751336636919333,
+        2.5564380175480674,
+        2.0321874999998846
+      ],
+      [
+        0.6658778316236991,
+        0.8652497416840088,
+        3.24242532674312,
+        2.149999999999878
+      ]
+    ],
+    "speed_1ms": 127
+  },
+  "clearance": {
+    "before_first": {
+      "median": 8.5,
+      "past_two": 21,
+      "scores": [
+        7,
+        14,
+        6,
+        3,
+        14,
+        15,
+        15,
+        4,
+        17,
+        21,
+        2,
+        6,
+        8,
+        10,
+        2,
+        9,
+        5,
+        8,
+        13,
+        11,
+        22,
+        14,
+        2,
+        8
+      ],
+      "ten": 11,
+      "total": 236,
+      "zeros": 0
+    },
+    "closest_by_pair": {
+      "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": {
+        "distance": 0.021678751818702848,
+        "i": 5,
+        "serve": 0,
+        "t": 1714
+      },
+      "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": {
+        "distance": 0.016878752162525726,
+        "i": 5,
+        "serve": 0,
+        "t": 1714
+      },
+      "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": {
+        "distance": 0.020957070247934396,
+        "i": 0,
+        "serve": 0,
+        "t": 918
+      },
+      "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": {
+        "distance": 0.01581072115225876,
+        "i": 20,
+        "serve": 0,
+        "t": 8808
+      },
+      "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": {
+        "distance": 0.019549466414708592,
+        "i": 20,
+        "serve": 0,
+        "t": 8807
+      },
+      "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": {
+        "distance": 0.014745268908038657,
+        "i": 20,
+        "serve": 0,
+        "t": 8807
+      },
+      "learner_racket vs table": {
+        "distance": 0.004745836817319285,
+        "i": 17,
+        "serve": 0,
+        "t": 7337
+      },
+      "learner_shoulder/motor_holder_so101_base_v1 vs table": {
+        "distance": 0.021751206237177773,
+        "i": 9,
+        "serve": 0,
+        "t": 1466
+      },
+      "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": {
+        "distance": 0.018599998316249915,
+        "i": 0,
+        "serve": 0,
+        "t": 9
+      },
+      "learner_shoulder/rotation_pitch_so101_v1 vs table": {
+        "distance": 0.01420011109730086,
+        "i": 2,
+        "serve": 0,
+        "t": 3511
+      },
+      "rival_racket vs table": {
+        "distance": 0.010539509626698123,
+        "i": 4,
+        "serve": 0,
+        "t": 6326
+      }
+    },
+    "games_affected": 0,
+    "minimum_mm_capped_at_25": [
+      14.200114228888006,
+      13.896716463186488,
+      14.20011109730086,
+      14.200111211017864,
+      10.539509626698123,
+      14.200111297072958,
+      14.200119724162349,
+      14.200111497219567,
+      14.200113545747337,
+      11.335539376896282,
+      14.216549452678125,
+      14.20011270193773,
+      14.20011210443107,
+      14.20011501351163,
+      14.200130590252499,
+      14.200113148969127,
+      11.830386636491768,
+      4.745836817319285,
+      14.200111350441407,
+      14.200111100360939,
+      14.200111370609328,
+      14.200111228244452,
+      14.20013308237313,
+      14.200111439408147
+    ],
+    "native": {
+      "median": 8.5,
+      "past_two": 21,
+      "scores": [
+        7,
+        14,
+        6,
+        3,
+        14,
+        15,
+        15,
+        4,
+        17,
+        21,
+        2,
+        6,
+        8,
+        10,
+        2,
+        9,
+        5,
+        8,
+        13,
+        11,
+        22,
+        14,
+        2,
+        8
+      ],
+      "ten": 11,
+      "total": 236,
+      "zeros": 0
+    },
+    "overlaps": [],
+    "serves": 26,
+    "ticks": 216789
+  },
+  "cpu": 351.99486972700004,
+  "local": 176.598241052,
+  "median": 8.5,
+  "motion": {
+    "issued": {
+      "jerk": 2156.081797151503,
+      "per_sec": 10.685699343840401,
+      "rapid": [
+        6,
+        11,
+        11,
+        2,
+        3
+      ],
+      "rapid_rate": 0.07304655795764775,
+      "rms": 0.3027625011858546,
+      "ticks": 27106,
+      "turns": [
+        196,
+        317,
+        266,
+        305,
+        115
+      ],
+      "variation": [
+        1000.0183423912191,
+        969.0243530009617,
+        966.097137180715,
+        995.3428176944548,
+        896.9601233016145
+      ]
+    },
+    "measured": {
+      "jerk": 946.6812175885624,
+      "per_sec": 55.67016354306598,
+      "rapid": [
+        444,
+        448,
+        369,
+        417,
+        417
+      ],
+      "rapid_rate": 4.641802067946824,
+      "rms": 1.4266460686665687,
+      "ticks": 27080,
+      "turns": [
+        1017,
+        1238,
+        1066,
+        1207,
+        828
+      ],
+      "variation": [
+        4813.0094798446335,
+        5655.152419034474,
+        5280.663337955183,
+        5443.579291099683,
+        3933.3959511698063
+      ]
+    }
+  },
+  "pins": {
+    "artifacts/cl1999_rival_clearance/PROTOCOL.md": "f29fb29e1dc7978ab70ede8f238882d00d81b0440c59a5cde39e983cbb93ee76",
+    "artifacts/cl2117_low_return/lock.json": "17021390d3036b214eb680efb891fc9b8fcad888a3e5758fc1afdb4519a957e6",
+    "artifacts/cl2120_low_matches/PROTOCOL.md": "380e4e20140c299f15737a35accf6756b3cea4e7a999ec09035977225a6a205c",
+    "artifacts/cl2120_low_matches/carry.json": "6325b1c2571d65ac4fb8e56079219b15a1ca0569bbb0a3aaa9442c822e25efaa",
+    "artifacts/cl2120_low_matches/clearance-carry.json": "94efe2768b64f20e8ae2c4eaee96bddaa89b6fe09fdc075fe604368e1833d52f",
+    "artifacts/cl2120_low_matches/cuts-carry.npz": "dd294b1b39cbe637f23c9cbbd45e3b4a1b34b135f2e5e4a5d25586c5fb6d0151",
+    "artifacts/cl2120_low_matches/new-matches-lock.json": "bca8046377218106784bd2be98d12a61336cc9382fb9739dc0afa87d7457bc9e",
+    "artifacts/cl2120_low_matches/new-matches.json": "6fdc278c5e6618eb814edecb3f1d54ae5ee7dfa7facfe70b7cb4a83b2d3c47ea",
+    "scripts/continual/court_speed.py": "537412c3ade05e3fb01b8a8f42b7212e8c3a628062f99ac620f11e8fc469f121",
+    "scripts/continual/court_speed_loops.cpp": "9cc3254ad7cdf7be13a5d4560ea9e427928b716bc22055cfae21b640231cfa2b",
+    "scripts/continual/court_speed_loops.py": "973095c2db45515f001be8a68b98dd9e74364c9a85f65dab5c2160b673d6c091",
+    "scripts/continual/fresh_effort_witness.py": "46ce2d73f2b760f67c70344799e6ff0087ef0813d34900c6c911b9b4cedd2cee",
+    "scripts/continual/intercept_games.py": "0b1e693238961a3fe78ec99d38f247c3ed4761fbf4867dca482ed072c1251eda",
+    "scripts/continual/live_stand.py": "7665c358d52e8ea7acd81cb6696add41768972a8a12febbdab54d29d5c994314",
+    "scripts/continual/low_matches120.py": "b5e7266351ba5c1f81a2cc09365d120eec05cbee8ab4bba02a748c5c2b4af31d",
+    "scripts/continual/low_matches120_audit.py": "06aa72920d124faa2fbb1b11fa81298e6c24c3a9da15229e54cfeb21bb11c11b",
+    "scripts/continual/low_return117.py": "9690162dbac8f362a1fdef1b28524d88337427c9d2fa5d5deb883a3498549c5b",
+    "scripts/continual/new_matches98.py": "a3ed10a199ca0b88f1001967c16df71049766db3e2ae03f7962aff702024874c",
+    "scripts/continual/new_matches98_match.py": "b715c98b734653aa7855d4d35a45a855858c84b541cf73a372ce29b0c34febf6",
+    "scripts/continual/new_matches98_native.py": "0f195dea67bf603fd3eeada04747e0f8b685c5243472f9b83c20e648fa40358a",
+    "scripts/continual/new_matches98_referee.py": "be85271c5fa52ba88ebe465e81059ea8e10849d27e6338c3fa335d543975d1cd",
+    "scripts/continual/opening.py": "f156e5eee01bf497abd7e289e9ea599a98c1d28d5489dbbd4406f2d8ae812517",
+    "scripts/continual/rally_boundary109_audit.py": "545c46be0143a6d884f798d2c9c571bd86024a7087ddc3cba1990b49e234432a",
+    "scripts/continual/rally_random100.py": "cac9f4ddaa505e95b5ffcfb68d821577cae36ce0bff281a486c7ddf982c33dd6",
+    "scripts/continual/rival_clearance.py": "22c68d70ffa718a51030a8bd0ddbc4f8a747ef1f89795f2b35492e4426bb8b75",
+    "scripts/continual/rival_games_witness.py": "bdab7371a830f4c1e1c021beb1573869fa1218c78c0a7dca124f87e9f73f7bd6",
+    "scripts/continual/rival_guarded_witness.py": "be8728e35ef5466bf8b889b5066e480b2afd398f55d97a7ed9ef40838539b41a",
+    "scripts/continual/rival_pressure_games.py": "afca09b415f33296d56ea481cef3ead7db0cb1569c5bfcfbf6516d843c2bada1",
+    "scripts/continual/rival_random.py": "6c817775f7f58e214f55642f591c214ac6062a24d11edf3008a5a7b9512b63dd",
+    "scripts/continual/rival_random_witness.py": "9b5d9943172358ea30815d2c4199c6c9b8384dd780239131714e71f6d7aff0f4",
+    "scripts/continual/rival_rgb.py": "03b356a5b96dad8c615887c399e0687a91e9ddf2f6ef6716cb26655d0c359b54",
+    "scripts/continual/rival_rgb_capture.py": "948257119beabd912f621984d366349e41003672bdb2b2330b34d04984b3c58d",
+    "scripts/continual/rival_rgb_score.py": "9454fcc2a593628797774ac68d600353613ae7d44b87aec21fc269cf94213509",
+    "scripts/continual/unassisted.py": "6b0a535b82db3e09082daacc0a623c5cfbaccf5507e21b029096eb0716efa2f4",
+    "scripts/continual/witness_cost03_batch.cpp": "ee41b9e8762ca6238655ac7a35a67e202643eb7582aaf58507d2cf6f105ea571",
+    "scripts/continual/witness_cost03_batch.py": "89132ab38a3b16997f6fbe1be36d16496f78e05ceb08f3c6740dbd0732250587",
+    "scripts/experimental/tt1020_referee_cache.py": "b2d374ceb6d1f8f14544506176e2dabe942ffd621b2fd8c4a7234f4fe8d2811e",
+    "scripts/experimental/tt1105_replay_physics.py": "b4a1f36938008d9066839fffa7c6895cdda81a3e4cf4bc4e07f8b2b1a89ae855",
+    "scripts/experimental/tt1187_switch_games.py": "3d909ecc289045086d144a4202ebf2b3593b74dbce86a20bdaaaaa242d54882a",
+    "scripts/experimental/tt1188_switch_witness.py": "8917aeecadcaa9bbf57b2433c0669f5827025eaceb424e7bc0e0f0d1a78453cf",
+    "scripts/experimental/tt1432_long_cut.py": "7845f438baf2ca8d99d7f35dd791313f9f9938c2676cf96d6b84c6105e90569a",
+    "scripts/experimental/tt2260_low_after_high.py": "f1d5a565650ecf9ac4b7e3a222695c3f0c1275683fed4bd659d47b397762b9fd",
+    "scripts/experimental/tt29_arm_clearance.py": "ef213f3ee1c5d25b6e0fa2c6dd717fb95a5aa933f8f2c725ec348f7a51038742",
+    "scripts/experimental/tt37_opponent_audit.py": "ba346c0a010832e7f7371d2d6e0d787a067c2305d9289443c13ba35a8f5a02fb",
+    "scripts/experimental/tt462_streak_witness.py": "8c8d2aa46bc89eb8ef42d939f18092fee5d534c0efc5df6c6b65a6534af2bfeb",
+    "scripts/experimental/tt510_court_runtime.py": "1334b81f4d0d6594e51ee745cb61239e4012758af5bd1be6891ee13dd4204963",
+    "scripts/experimental/tt994_mixed_reflex.py": "c4c7e114643172337f56e7050636cd4347a048bcef57a1c0502d86440c3b0766"
+  },
+  "reply_fraction": 1.0,
+  "rows": [
+    {
+      "fallback": 0,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 7,
+      "score": 7,
+      "serves": 1
+    },
+    {
+      "fallback": 1,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 14,
+      "score": 14,
+      "serves": 1
+    },
+    {
+      "fallback": 0,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 6,
+      "score": 6,
+      "serves": 1
+    },
+    {
+      "fallback": 0,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 3,
+      "score": 3,
+      "serves": 1
+    },
+    {
+      "fallback": 1,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 14,
+      "score": 14,
+      "serves": 1
+    },
+    {
+      "fallback": 0,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 15,
+      "score": 15,
+      "serves": 1
+    },
+    {
+      "fallback": 1,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 15,
+      "score": 15,
+      "serves": 1
+    },
+    {
+      "fallback": 0,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 4,
+      "score": 4,
+      "serves": 1
+    },
+    {
+      "fallback": 0,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 17,
+      "score": 17,
+      "serves": 1
+    },
+    {
+      "fallback": 1,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 21,
+      "score": 21,
+      "serves": 1
+    },
+    {
+      "fallback": 0,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 2,
+      "score": 2,
+      "serves": 1
+    },
+    {
+      "fallback": 0,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 6,
+      "score": 6,
+      "serves": 1
+    },
+    {
+      "fallback": 0,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 8,
+      "score": 8,
+      "serves": 1
+    },
+    {
+      "fallback": 0,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 10,
+      "score": 10,
+      "serves": 1
+    },
+    {
+      "fallback": 0,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 2,
+      "score": 2,
+      "serves": 1
+    },
+    {
+      "fallback": 0,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 9,
+      "score": 9,
+      "serves": 1
+    },
+    {
+      "fallback": 0,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 5,
+      "score": 5,
+      "serves": 1
+    },
+    {
+      "fallback": 0,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 8,
+      "score": 8,
+      "serves": 1
+    },
+    {
+      "fallback": 0,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 13,
+      "score": 13,
+      "serves": 1
+    },
+    {
+      "fallback": 0,
+      "legal_feeds": 1,
+      "no_feeds": 1,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 11,
+      "score": 11,
+      "serves": 2
+    },
+    {
+      "fallback": 0,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 22,
+      "score": 22,
+      "serves": 1
+    },
+    {
+      "fallback": 1,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 14,
+      "score": 14,
+      "serves": 1
+    },
+    {
+      "fallback": 0,
+      "legal_feeds": 1,
+      "no_feeds": 0,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 2,
+      "score": 2,
+      "serves": 1
+    },
+    {
+      "fallback": 0,
+      "legal_feeds": 1,
+      "no_feeds": 1,
+      "opening_fallback": 0,
+      "openings": 1,
+      "opponent_misses": 0,
+      "replies": 8,
+      "score": 8,
+      "serves": 2
+    }
+  ],
+  "totals": {
+    "fallback": 5,
+    "legal_feeds": 24,
+    "no_feeds": 2,
+    "opening_fallback": 0,
+    "openings": 24,
+    "opponent_misses": 0,
+    "replies": 236,
+    "score": 236,
+    "serves": 26
+  },
+  "uncached": {
+    "distances": 1019087,
+    "returns": 408314,
+    "samples": 104654
+  },
+  "unsupported": 0,
+  "witness_cpu": 334.08671812,
+  "zeros": 0
+}

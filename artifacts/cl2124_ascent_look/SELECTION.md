@@ -1,0 +1,7 @@
+# CL2124 · First movement study
+
+The first rise is the first positive public vertical velocity since the cue. At +4 controller reads, extrapolate the incoming ball using CL2068. Estimate where the unchanged held movement would meet the face with CL2076. Require estimated height along the face above 45 mm with radial displacement over 65 mm, and at least seven reads remaining. The camera history and CL2113 training labels informed these practice decisions. Twenty-five of 136 distinct practice arrivals meet the conditions.
+
+Each of 73 movements uses a shared mid-stroke pulse and one change growing toward arrival, with a smooth six-read release. Two amplitude scales per joint and phase, sixteen coordinated directions, both signs, and the original movement. No state or case is involved in choosing doses at play. Only the growing wrist-bend change of −.24 among nonzero probes kept all eleven flagged prior wins. It earned five additional returns. Select by nominal retention, then legal count, then smaller movement. No further amplitude search.
+
+Measure isolated matched shifts, launch, sampled clearance and measured rates before transfer. Compare the same alert with the same peak but starting on a later rising packet at table coordinate −1.16 m, and the same early warning with the opposite learned sign. Evaluate the late start from the original trajectory only with no earlier movement change. Protect nominal wins first. Distinguish recovery from success on the current ball.
