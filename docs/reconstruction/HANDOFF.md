@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2070
+## Current checkpoint · December 31 · CL2072
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Verified 535 paths and 12 tests. Offline only. No physical, launcher, standard-player, protected or private data changes.
+
+**Complete matches.** [CL2071](../../artifacts/cl2071_rival_renew/README.md) reached median **6** with 20/24 past two, 165 legal returns, no zero, no sampled interference and all 165 returned by the opponent. Same motor with only the new map disabled had median 5, 150 total and one simulated paddle/table intersection. [CL2063](../../artifacts/cl2063_rival_stride/README.md) online had 4.5 and 152. Resetting the new memory at each start exactly reproduced two third-shot misses at the first difference vs disabled. Keep the cautions. The earlier 23 became two, the total gain over CL2063 disappears after removing one game, rapid reversals increased and these are familiar starts. All 48 games independently replayed. Test with a disjoint chronological roster before any generality claim. No qualification.
+
+**High shots.** [CL2072](../../artifacts/cl2072_rival_arc/README.md) examined 138 distinct archived arrivals. The older player retained 122, holding the first correction retained 128, the combined adjustment retained 132. The all-seven requirement narrowly favored holding. Check opponent success, pressure and the actual following shot with responsive control before another full game test.
+
+## Earlier checkpoint · December 31 · CL2070
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Verified 415 source and evidence paths and 21 tests. Public offline work only. Hardware, launcher, standard players, private data and protected trials unchanged.
 

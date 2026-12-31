@@ -1,0 +1,5 @@
+# Which memory actually changed the action?
+
+After the 48 complete scores and before opening the independent summary, there are 20 games whose commands diverged from the comparison with the added memory disabled. Six differences first occur on wide movements even though those do not use the newly introduced update. Previous changes to play may have altered the two older learners' histories. Also check the unusually large 23→2 and 2→15 changes relative to CL2063.
+
+Reissue full public histories. At each game start, copy the online player's previous ordinary gain and optical arrival model. Compare its true actions to one copy that resets only the new map at that start and another that withholds the same map for the whole current game. Keep the two older learners updating in both. Stop at the first differing action relative to the online player. If no earlier action differs, check whether the originally paired first difference from the disabled-map series occurs at the same moment, on the same observations, with the same alternative action. No claims about later scores on unplayed trajectories. The comparison is exploratory. No additional starts.
