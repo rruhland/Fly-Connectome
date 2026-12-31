@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2104
+## Current checkpoint · December 31 · CL2108
+
+**On table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). All offline. Verified 630 dependency paths and 39 tests. No hardware, private data, live launcher, settings, standard-player or protected-launch changes.
+
+**Offline calibration.** [CL2108](../../artifacts/cl2108_drop_curve/README.md) adds a [portable reader](../../artifacts/cl2108_drop_curve/passive-rebound.pyz) for existing numeric wait1 copies or local side clips. Eight nominal simulated MJPG setups recognized higher restitution at lower speed. Zero false trends on their paired constant material. Only one of four adverse setups revealed the difference. Depth drift can mimic this effect. The added size check withheld all eight large depth-drift tests. At historical Desk 65 #52 lift, a hypothetical 1.308 m/s arrival needed .638 retention at 1.472 m/s closing speed for 45 mm simultaneous rise and clearance. Two laws with identical .63 retention at 2 m/s gave zero vs four possible lifts out of eight. No real passive recording or powered verification. Keep the grip unchanged.
+
+**Movement.** [CL2106](../../artifacts/cl2106_wrist_entry/README.md) learned wrist height from public camera pairs. At +160 mm it opened 28/64 and earned nine pairs vs zero previously, 29 and four with both writes frozen. Six of eight supported descents also triggered. [CL2107](../../artifacts/cl2107_rebound_practice/README.md) trained to start after an optical upturn. In practice 371 pairs vs 253 before and 368 frozen. At the higher desk setting 13 openings, one pair. The cue was too late on 37 of 50 starts and fired on eight of 16 hand reversals. Test cross-camera evidence of impact. A cue cannot give clearance.
+
+**Openings.** [CL2105](../../artifacts/cl2105_rally_depth/README.md) recovered two low central rim faults and retained all 117 other historical wins. Both saves failed every negative vertical perturbation. All four players returned 190 of 192 new synthetic openings, with zero uses of the new movement, 190 replies and no sampled overlap. The two failures landed short. No online gain. Latest whole-game result remains [CL2100](../../artifacts/cl2100_rally_random/README.md).
+
+## Earlier checkpoint · December 31 · CL2104
 
 **On table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). All offline. Verified 686 dependency paths and 32 tests. No hardware, private data, live launcher, settings, standard-player or protected-launch changes.
 

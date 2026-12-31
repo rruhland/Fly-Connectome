@@ -1,0 +1,3 @@
+# No-motion challenge
+
+Test [CL2106 hand scenes](../cl2106_wrist_entry/HAND.md) and one negative designed for this detector. In the added case, the same closed fingers move a supported ball down and back up in 0.60 s along a cosine arc totaling 135 mm or 295 mm of downward displacement. Both start at the registered height and stop roughly 52 mm above the blade on a median release. This model is an intentional visual ambiguity. No detector may assume that a reversal means fingers have cleared. Score only the first proposal in a 0.6 s rendered window, with the arm remaining still throughout. The actor cannot read the scene type or hand trajectory.

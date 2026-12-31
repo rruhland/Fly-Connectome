@@ -1,0 +1,3 @@
+# Margin practice
+
+One shared closure now passes both previously lost nominal arrivals. Contact still occurs on the lower rim with opposite ±15–20 mm lateral offsets and neither is stable at all three heights. One final training pass adds a lateral steering component conditioned on public transverse velocity, since closure alone cannot express opposite offsets for same-side arrivals. Fit a common residual with an offline population that keeps nominal winners and rewards both height perturbations and speed near the median. Retain the unmodified nominal winner if no improvement. No fresh starts drawn.

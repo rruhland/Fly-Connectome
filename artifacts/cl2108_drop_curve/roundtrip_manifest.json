@@ -1,0 +1,8 @@
+{
+  "note": "The in-memory simulator used tuples for ball marks. The wait1 file reader requires JSON lists. Original projection rejected all 2400. Interrupted the corresponding render before completion. Serialize and deserialize each record before review. Keep the same design, thresholds, held-out scenes and scorer.",
+  "pins": {
+    "scripts/continual/drop_curve108_roundtrip.py": "d111429189ef2c3789fd459e48ddecc588ea5edf7e17eb3a90fc92086c03ef10",
+    "artifacts/cl2108_drop_curve/depth_manifest.json": "19c62535ec4f01b75a9540a84f16ed73b7075e2f8304df76a2a76638380f69ed",
+    "artifacts/cl2108_drop_curve/depth_proxy.json.gz": "69da41d489ab99d2da6b794dfe3d5ff3aac19c0a5eeecc0b69755a79e58f7def"
+  }
+}

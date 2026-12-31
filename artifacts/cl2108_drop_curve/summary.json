@@ -1,0 +1,3209 @@
+{
+ "pins": {
+  "scripts/continual/drop_curve108_score.py": "301564dc5a8dc0e6de322d8e6135f1159e07b26173de04d460572e1e234a3814",
+  "artifacts/cl1549_impact_law/witness.json": "2e02d3b253b0a437621994551d2eb9c7e75abf94b673e94b3674ea1637fa2b32",
+  "artifacts/cl2108_drop_curve/CLOCK.md": "997b9b3d4b2ce12ce45f883cabacbd2b633ebbf5bc99185fb1965e42ddfba957",
+  "artifacts/cl2108_drop_curve/avi.json.gz": "3d655a4106c183974598a4b5320fbed6cb5a379a48d8270e9974e754d8b2371b",
+  "artifacts/cl2108_drop_curve/depth_proxy.json.gz": "69da41d489ab99d2da6b794dfe3d5ff3aac19c0a5eeecc0b69755a79e58f7def",
+  "artifacts/cl2108_drop_curve/json_depth_mjpg.json.gz": "60db00bab38127b5b93a2d97e9d502f23d9a1823f0c5782aa5cc94893ba167a9",
+  "artifacts/cl2108_drop_curve/json_depth_proxy.json.gz": "eb8236d50e5424cc9f621158666f7f039deb09b9ef72618ed1c1f84914b69cd4",
+  "artifacts/cl2108_drop_curve/lift_demo.json": "fb5a6d281be0b772b00ce45ec40e099abfbc2adc0b620ecfa0d051f546e8ac59",
+  "artifacts/cl2108_drop_curve/lift_windows.json": "1966572444c584fe58446eba4c0e6195a1ed7c9542b2105964b3d738a936c668",
+  "artifacts/cl2108_drop_curve/mjpg.json.gz": "ecd2267f930bf9f3209b077f74cd41d2c20dcf26df5b6aea4bd574ae60093a3c",
+  "artifacts/cl2108_drop_curve/pilot.json.gz": "434fbf69c3302eafab2b0ac97acc94d2fbae30546b1bf7997d3d34ef40b77f89",
+  "artifacts/cl2108_drop_curve/proxy.json.gz": "2b6bf178f2be87120bf9a8e39985b9fabacf6aab0a3ddee93e7ced1bba7b9158"
+ },
+ "public": {
+  "pins": {
+   "aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91:artifacts/real_bouncing/desk58/README.md": "da4ee38de026548c7a02b2ab559ed141a92f7f5951d73c9151a6a5ee791f0644",
+   "aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91:artifacts/real_bouncing/desk65/README.md": "f0d59554f761c317f8de8b984cd1004122771a779ac59b92367fe3e47b29ecea",
+   "aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91:artifacts/real_bouncing/desk65/readings.csv": "51d398bea6233bae466690045d460c6696e69ab07e6838a22b85e893bf622720",
+   "aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91:artifacts/real_bouncing/desk65/optical.csv": "a7e384daead46b4610fbd3bc2dbfeda9fc7d6a2a8bd225dc283c314d50ecdce8",
+   "aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91:artifacts/real_bouncing/desk65/attempts.csv": "6439110e041c914da675e3a4b0ce84495cf7e151085394f55caa335954d5eb99"
+  },
+  "movies": [
+   "artifacts/real_bouncing/desk58/CL694-bouncing.mp4"
+  ],
+  "active_rows": {
+   "51": {
+    "preactivation_frames": 3,
+    "writes": 24,
+    "max_lift_mm": 28.54,
+    "peak_mm_s": 182,
+    "near_mm_s": null,
+    "near_high_mm_s": null
+   },
+   "52": {
+    "preactivation_frames": 4,
+    "writes": 19,
+    "max_lift_mm": 28.73,
+    "peak_mm_s": 175,
+    "near_mm_s": 164,
+    "near_high_mm_s": 165
+   },
+   "53": {
+    "preactivation_frames": 4,
+    "writes": 25,
+    "max_lift_mm": 27.63,
+    "peak_mm_s": 173,
+    "near_mm_s": 163,
+    "near_high_mm_s": 173
+   },
+   "54": {
+    "preactivation_frames": 3,
+    "writes": 23,
+    "max_lift_mm": 27.77,
+    "peak_mm_s": 130,
+    "near_mm_s": 59,
+    "near_high_mm_s": 89
+   },
+   "55": {
+    "preactivation_frames": 3,
+    "writes": 17,
+    "max_lift_mm": 31.49,
+    "peak_mm_s": 206,
+    "near_mm_s": 77,
+    "near_high_mm_s": 159
+   },
+   "56": {
+    "preactivation_frames": 4,
+    "writes": 18,
+    "max_lift_mm": 16.55,
+    "peak_mm_s": 106,
+    "near_mm_s": 34,
+    "near_high_mm_s": 79
+   },
+   "57": {
+    "preactivation_frames": 4,
+    "writes": 19,
+    "max_lift_mm": 26.16,
+    "peak_mm_s": 170,
+    "near_mm_s": 41,
+    "near_high_mm_s": 107
+   },
+   "58": {
+    "preactivation_frames": 4,
+    "writes": 16,
+    "max_lift_mm": 10.35,
+    "peak_mm_s": 78,
+    "near_mm_s": 76,
+    "near_high_mm_s": 78
+   }
+  },
+  "maximum": {
+   "peak_mm_s": 206,
+   "near_mm_s": 164,
+   "near_high_mm_s": 173
+  },
+  "ideal_8_read_ratio_at_maximum": {
+   "peak_mm_s": 0.7278731836195509,
+   "near_mm_s": 0.7771739130434783,
+   "near_high_mm_s": 0.7663740715732613
+  },
+  "cl1549_shared_fit": {
+   "delay": 40,
+   "offset": -8,
+   "clearance": 30.826757202300737,
+   "radius": 0.04524,
+   "incoming": -0.8849665147862505,
+   "jump": 1.5407983494701676,
+   "rms": 0.7056660053914807,
+   "encoder": 0.03581549656133575,
+   "required": {
+    "constant": 0.0661435774792849,
+    "speed": -0.026339155753100862,
+    "disk": 0.10158426268162168,
+    "both": 0.019098900650932005
+   }
+  }
+ },
+ "results": {
+  "pilot": {
+   "proxy": {
+    "n": 192,
+    "kept": 191
+   },
+   "mjpg": {
+    "n": 48,
+    "kept": 46
+   }
+  },
+  "avi": {
+   "constant": {
+    "status": "unresolved",
+    "offered": 15,
+    "accepted": 13,
+    "counts": [
+     3,
+     5,
+     5
+    ],
+    "bands": {
+     "slow": {
+      "n": 3,
+      "incoming_m_s": 1.2503344043090265,
+      "outgoing_m_s": 0.7842157184796004,
+      "ideal_45_mm_same_closing_mm_s": 155.41186732234914,
+      "median_ratio": 0.6272047827980725
+     },
+     "middle": {
+      "n": 5,
+      "incoming_m_s": 1.619626677939325,
+      "outgoing_m_s": 1.0118137779231426,
+      "ideal_45_mm_same_closing_mm_s": 50.0,
+      "median_ratio": 0.6328061416353296
+     },
+     "fast": {
+      "n": 5,
+      "incoming_m_s": 2.0383458337568365,
+      "outgoing_m_s": 1.2778608912252667,
+      "ideal_45_mm_same_closing_mm_s": 50.0,
+      "median_ratio": 0.6241533637332964
+     }
+    },
+    "slow_minus_fast": 0.0030514190647760175,
+    "sensitivity": [
+     -0.04671590780189805,
+     0.03521106722551248
+    ],
+    "extra_motion_sensitivity": [
+     -0.08997885872671274,
+     0.07659721977550205
+    ],
+    "ideal_8_read_mm_s": {
+     "estimate": 302.0737655609743,
+     "optical_sensitivity": [
+      267.6320088043025,
+      325.50758158238625
+     ],
+     "monotone_knots_only": [
+      296.1862220768574,
+      311.62667793932485
+     ],
+     "retained_ratio_minus_05": 352.96739506809223,
+     "coupling_85": 355.3809006599698
+    },
+    "radius_change": {
+     "slow": 0.9886675582877383,
+     "fast": 0.9469400475346741,
+     "relative": 0.9577941944152273
+    }
+   },
+   "speed": {
+    "status": "higher retention at lower speed",
+    "offered": 15,
+    "accepted": 15,
+    "counts": [
+     5,
+     5,
+     5
+    ],
+    "bands": {
+     "slow": {
+      "n": 5,
+      "incoming_m_s": 1.269854241958222,
+      "outgoing_m_s": 0.9252889321463564,
+      "ideal_45_mm_same_closing_mm_s": 50.0,
+      "median_ratio": 0.7286575904329643
+     },
+     "middle": {
+      "n": 5,
+      "incoming_m_s": 1.619626677939325,
+      "outgoing_m_s": 1.0959958647199173,
+      "ideal_45_mm_same_closing_mm_s": 50.0,
+      "median_ratio": 0.6835263493008513
+     },
+     "fast": {
+      "n": 5,
+      "incoming_m_s": 2.0383458337568365,
+      "outgoing_m_s": 1.2759640492599196,
+      "ideal_45_mm_same_closing_mm_s": 50.0,
+      "median_ratio": 0.6237069044801116
+     }
+    },
+    "slow_minus_fast": 0.10495068595285273,
+    "sensitivity": [
+     0.06918120904039105,
+     0.12464516475979592
+    ],
+    "extra_motion_sensitivity": [
+     0.024349328547049853,
+     0.16829952502185797
+    ],
+    "ideal_8_read_mm_s": {
+     "estimate": 244.67835773728248,
+     "optical_sensitivity": [
+      205.2904025051941,
+      276.3720513777032
+     ],
+     "monotone_knots_only": [
+      212.00413528008278,
+      311.62667793932485
+     ],
+     "retained_ratio_minus_05": 298.6638529957847,
+     "coupling_85": 287.85689145562645
+    },
+    "radius_change": {
+     "slow": 0.9915458664309428,
+     "fast": 0.9469232200671212,
+     "relative": 0.9549968913445827
+    }
+   }
+  },
+  "proxy": {
+   "original": {
+    "nominal_constant": {
+     "sets": 24,
+     "offered": 360,
+     "accepted": 355,
+     "calls": {
+      "unresolved": 24
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 24,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 24,
+      "median": 0.015258836005004273,
+      "lo": 0.00359069973506676,
+      "hi": 0.024081618205694322
+     },
+     "ideal": {
+      "n": 24,
+      "median": 303.91916075386627,
+      "lo": 240.7082881816167,
+      "hi": 372.391541573099
+     },
+     "ideal_abs_error": {
+      "n": 24,
+      "median": 7.011185293742415,
+      "lo": 0.5456058327286541,
+      "hi": 15.246463682593088
+     },
+     "ideal_width": {
+      "n": 24,
+      "median": 61.23814371139338,
+      "lo": 49.613412476425395,
+      "hi": 74.01842929643789
+     },
+     "ideal_covers": 24,
+     "ideal_over_206": 24,
+     "shape_width": {
+      "n": 24,
+      "median": 75.38994451354974,
+      "lo": 0.2672571131376458,
+      "hi": 129.99424142088515
+     }
+    },
+    "nominal_speed": {
+     "sets": 24,
+     "offered": 360,
+     "accepted": 360,
+     "calls": {
+      "higher retention at lower speed": 24
+     },
+     "positive": 24,
+     "negative": 0,
+     "compared": 24,
+     "positive_with_motion": 20,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 24,
+      "median": 0.10762262677251988,
+      "lo": 0.08223971110276818,
+      "hi": 0.1266604078371596
+     },
+     "ideal": {
+      "n": 24,
+      "median": 250.22720285912902,
+      "lo": 191.26678248523334,
+      "hi": 318.6655662659765
+     },
+     "ideal_abs_error": {
+      "n": 24,
+      "median": 6.993945079752038,
+      "lo": 0.28698137336186846,
+      "hi": 16.689396546410478
+     },
+     "ideal_width": {
+      "n": 24,
+      "median": 73.45421349664078,
+      "lo": 58.64131490838378,
+      "hi": 91.6635067302663
+     },
+     "ideal_covers": 24,
+     "ideal_over_206": 15,
+     "shape_width": {
+      "n": 24,
+      "median": 74.69111431386567,
+      "lo": 3.0178861134890553,
+      "hi": 189.44456831500233
+     }
+    },
+    "adverse_constant": {
+     "sets": 24,
+     "offered": 360,
+     "accepted": 129,
+     "calls": {
+      "insufficient slow and fast observations": 22,
+      "unresolved": 2
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 2,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 2,
+      "median": 0.010623862566022657,
+      "lo": 0.0091569121894155,
+      "hi": 0.012090812942629814
+     },
+     "ideal": {
+      "n": 1,
+      "median": 235.97489798836372,
+      "lo": 235.97489798836372,
+      "hi": 235.97489798836372
+     },
+     "ideal_abs_error": {
+      "n": 1,
+      "median": 3.9540960944762844,
+      "lo": 3.9540960944762844,
+      "hi": 3.9540960944762844
+     },
+     "ideal_width": {
+      "n": 1,
+      "median": 49.04702583681305,
+      "lo": 49.04702583681305,
+      "hi": 49.04702583681305
+     },
+     "ideal_covers": 1,
+     "ideal_over_206": 1,
+     "shape_width": {
+      "n": 1,
+      "median": 101.16069874029395,
+      "lo": 101.16069874029395,
+      "hi": 101.16069874029395
+     }
+    },
+    "adverse_speed": {
+     "sets": 24,
+     "offered": 360,
+     "accepted": 144,
+     "calls": {
+      "insufficient slow and fast observations": 21,
+      "higher retention at lower speed": 3
+     },
+     "positive": 3,
+     "negative": 0,
+     "compared": 3,
+     "positive_with_motion": 1,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 3,
+      "median": 0.10148106740521157,
+      "lo": 0.08511982402881813,
+      "hi": 0.1282544303067955
+     },
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    },
+    "linear": {
+     "sets": 12,
+     "offered": 180,
+     "accepted": 179,
+     "calls": {
+      "higher retention at lower speed": 12
+     },
+     "positive": 12,
+     "negative": 0,
+     "compared": 12,
+     "positive_with_motion": 1,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 12,
+      "median": 0.08980976867456664,
+      "lo": 0.07981539094758305,
+      "hi": 0.09983878160511195
+     },
+     "ideal": {
+      "n": 12,
+      "median": 257.36893764351237,
+      "lo": 246.78335611524278,
+      "hi": 262.79515780125115
+     },
+     "ideal_abs_error": {
+      "n": 12,
+      "median": 6.897835222449089,
+      "lo": 1.830040845297276,
+      "hi": 12.3240553801879
+     },
+     "ideal_width": {
+      "n": 12,
+      "median": 70.28233363911968,
+      "lo": 66.49568242231797,
+      "hi": 75.03874282998885
+     },
+     "ideal_covers": 12,
+     "ideal_over_206": 12,
+     "shape_width": {
+      "n": 12,
+      "median": 60.435078320368206,
+      "lo": 37.21604612267339,
+      "hi": 106.2746486043813
+     }
+    },
+    "reverse": {
+     "sets": 12,
+     "offered": 180,
+     "accepted": 172,
+     "calls": {
+      "lower retention at lower speed": 11,
+      "unresolved": 1
+     },
+     "positive": 0,
+     "negative": 11,
+     "compared": 12,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 12,
+      "median": -0.059044689016692464,
+      "lo": -0.07865839833351085,
+      "hi": -0.0539370510988918
+     },
+     "ideal": {
+      "n": 12,
+      "median": 342.6489378639411,
+      "lo": 330.6517011573476,
+      "hi": 350.80507701157813
+     },
+     "ideal_abs_error": {
+      "n": 12,
+      "median": 6.319878378840571,
+      "lo": 1.7947206243471783,
+      "hi": 14.43309969083441
+     },
+     "ideal_width": {
+      "n": 12,
+      "median": 50.755507835421355,
+      "lo": 48.86820511934502,
+      "hi": 51.95474951036027
+     },
+     "ideal_covers": 12,
+     "ideal_over_206": 12,
+     "shape_width": {
+      "n": 12,
+      "median": 78.80656970883814,
+      "lo": 26.140160026486853,
+      "hi": 107.59957892640614
+     }
+    },
+    "toward": {
+     "sets": 12,
+     "offered": 180,
+     "accepted": 178,
+     "calls": {
+      "higher retention at lower speed": 11,
+      "setup or placement differs between recordings": 1
+     },
+     "positive": 11,
+     "negative": 0,
+     "compared": 11,
+     "positive_with_motion": 10,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 11,
+      "median": 0.11639329676863808,
+      "lo": 0.09510672868673642,
+      "hi": 0.14523652974912687
+     },
+     "ideal": {
+      "n": 9,
+      "median": 302.13118354230573,
+      "lo": 291.96188738678444,
+      "hi": 318.1199938166164
+     },
+     "ideal_abs_error": {
+      "n": 9,
+      "median": 5.223208082181884,
+      "lo": 0.6952730293637046,
+      "hi": 21.212018356492536
+     },
+     "ideal_width": {
+      "n": 9,
+      "median": 103.0700809512573,
+      "lo": 86.17958673009127,
+      "hi": 114.66968171225443
+     },
+     "ideal_covers": 9,
+     "ideal_over_206": 9,
+     "shape_width": {
+      "n": 9,
+      "median": 15.781004651785963,
+      "lo": 2.1848757214244756,
+      "hi": 36.9419006290961
+     }
+    },
+    "away": {
+     "sets": 12,
+     "offered": 180,
+     "accepted": 178,
+     "calls": {
+      "unresolved": 11,
+      "higher retention at lower speed": 1
+     },
+     "positive": 1,
+     "negative": 0,
+     "compared": 12,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 12,
+      "median": 0.04647323419444549,
+      "lo": 0.026721873471731827,
+      "hi": 0.05957223865443417
+     },
+     "ideal": {
+      "n": 12,
+      "median": 305.64044723967163,
+      "lo": 291.0300464197019,
+      "hi": 312.8322981673381
+     },
+     "ideal_abs_error": {
+      "n": 12,
+      "median": 8.732471779547751,
+      "lo": 2.0319132303604874,
+      "hi": 15.92432270721423
+     },
+     "ideal_width": {
+      "n": 12,
+      "median": 71.38434478695433,
+      "lo": 65.99470525222358,
+      "hi": 76.87001110933443
+     },
+     "ideal_covers": 12,
+     "ideal_over_206": 12,
+     "shape_width": {
+      "n": 12,
+      "median": 14.265157101955907,
+      "lo": 2.1848757214244756,
+      "hi": 37.407914758096126
+     }
+    },
+    "shifted": {
+     "sets": 12,
+     "offered": 180,
+     "accepted": 0,
+     "calls": {
+      "insufficient slow and fast observations": 12
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 0,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": null,
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    },
+    "miss": {
+     "sets": 12,
+     "offered": 180,
+     "accepted": 0,
+     "calls": {
+      "insufficient slow and fast observations": 12
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 0,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": null,
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    },
+    "hold": {
+     "sets": 12,
+     "offered": 180,
+     "accepted": 0,
+     "calls": {
+      "insufficient slow and fast observations": 12
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 0,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": null,
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    }
+   },
+   "guarded": {
+    "nominal_constant": {
+     "sets": 24,
+     "offered": 360,
+     "accepted": 355,
+     "calls": {
+      "unresolved": 24
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 24,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 24,
+      "median": 0.015258836005004273,
+      "lo": 0.00359069973506676,
+      "hi": 0.024081618205694322
+     },
+     "ideal": {
+      "n": 24,
+      "median": 303.91916075386627,
+      "lo": 240.7082881816167,
+      "hi": 372.391541573099
+     },
+     "ideal_abs_error": {
+      "n": 24,
+      "median": 7.011185293742415,
+      "lo": 0.5456058327286541,
+      "hi": 15.246463682593088
+     },
+     "ideal_width": {
+      "n": 24,
+      "median": 61.23814371139338,
+      "lo": 49.613412476425395,
+      "hi": 74.01842929643789
+     },
+     "ideal_covers": 24,
+     "ideal_over_206": 24,
+     "shape_width": {
+      "n": 24,
+      "median": 75.38994451354974,
+      "lo": 0.2672571131376458,
+      "hi": 129.99424142088515
+     }
+    },
+    "nominal_speed": {
+     "sets": 24,
+     "offered": 360,
+     "accepted": 360,
+     "calls": {
+      "higher retention at lower speed": 24
+     },
+     "positive": 24,
+     "negative": 0,
+     "compared": 24,
+     "positive_with_motion": 20,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 24,
+      "median": 0.10762262677251988,
+      "lo": 0.08223971110276818,
+      "hi": 0.1266604078371596
+     },
+     "ideal": {
+      "n": 24,
+      "median": 250.22720285912902,
+      "lo": 191.26678248523334,
+      "hi": 318.6655662659765
+     },
+     "ideal_abs_error": {
+      "n": 24,
+      "median": 6.993945079752038,
+      "lo": 0.28698137336186846,
+      "hi": 16.689396546410478
+     },
+     "ideal_width": {
+      "n": 24,
+      "median": 73.45421349664078,
+      "lo": 58.64131490838378,
+      "hi": 91.6635067302663
+     },
+     "ideal_covers": 24,
+     "ideal_over_206": 15,
+     "shape_width": {
+      "n": 24,
+      "median": 74.69111431386567,
+      "lo": 3.0178861134890553,
+      "hi": 189.44456831500233
+     }
+    },
+    "adverse_constant": {
+     "sets": 24,
+     "offered": 360,
+     "accepted": 129,
+     "calls": {
+      "insufficient slow and fast observations": 22,
+      "unresolved": 2
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 2,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 2,
+      "median": 0.010623862566022657,
+      "lo": 0.0091569121894155,
+      "hi": 0.012090812942629814
+     },
+     "ideal": {
+      "n": 1,
+      "median": 235.97489798836372,
+      "lo": 235.97489798836372,
+      "hi": 235.97489798836372
+     },
+     "ideal_abs_error": {
+      "n": 1,
+      "median": 3.9540960944762844,
+      "lo": 3.9540960944762844,
+      "hi": 3.9540960944762844
+     },
+     "ideal_width": {
+      "n": 1,
+      "median": 49.04702583681305,
+      "lo": 49.04702583681305,
+      "hi": 49.04702583681305
+     },
+     "ideal_covers": 1,
+     "ideal_over_206": 1,
+     "shape_width": {
+      "n": 1,
+      "median": 101.16069874029395,
+      "lo": 101.16069874029395,
+      "hi": 101.16069874029395
+     }
+    },
+    "adverse_speed": {
+     "sets": 24,
+     "offered": 360,
+     "accepted": 144,
+     "calls": {
+      "insufficient slow and fast observations": 21,
+      "higher retention at lower speed": 2,
+      "inconsistent apparent size or insufficient peak support": 1
+     },
+     "positive": 2,
+     "negative": 0,
+     "compared": 2,
+     "positive_with_motion": 1,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 2,
+      "median": 0.11486774885600354,
+      "lo": 0.10148106740521157,
+      "hi": 0.1282544303067955
+     },
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    },
+    "linear": {
+     "sets": 12,
+     "offered": 180,
+     "accepted": 179,
+     "calls": {
+      "higher retention at lower speed": 12
+     },
+     "positive": 12,
+     "negative": 0,
+     "compared": 12,
+     "positive_with_motion": 1,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 12,
+      "median": 0.08980976867456664,
+      "lo": 0.07981539094758305,
+      "hi": 0.09983878160511195
+     },
+     "ideal": {
+      "n": 12,
+      "median": 257.36893764351237,
+      "lo": 246.78335611524278,
+      "hi": 262.79515780125115
+     },
+     "ideal_abs_error": {
+      "n": 12,
+      "median": 6.897835222449089,
+      "lo": 1.830040845297276,
+      "hi": 12.3240553801879
+     },
+     "ideal_width": {
+      "n": 12,
+      "median": 70.28233363911968,
+      "lo": 66.49568242231797,
+      "hi": 75.03874282998885
+     },
+     "ideal_covers": 12,
+     "ideal_over_206": 12,
+     "shape_width": {
+      "n": 12,
+      "median": 60.435078320368206,
+      "lo": 37.21604612267339,
+      "hi": 106.2746486043813
+     }
+    },
+    "reverse": {
+     "sets": 12,
+     "offered": 180,
+     "accepted": 172,
+     "calls": {
+      "lower retention at lower speed": 11,
+      "unresolved": 1
+     },
+     "positive": 0,
+     "negative": 11,
+     "compared": 12,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 12,
+      "median": -0.059044689016692464,
+      "lo": -0.07865839833351085,
+      "hi": -0.0539370510988918
+     },
+     "ideal": {
+      "n": 12,
+      "median": 342.6489378639411,
+      "lo": 330.6517011573476,
+      "hi": 350.80507701157813
+     },
+     "ideal_abs_error": {
+      "n": 12,
+      "median": 6.319878378840571,
+      "lo": 1.7947206243471783,
+      "hi": 14.43309969083441
+     },
+     "ideal_width": {
+      "n": 12,
+      "median": 50.755507835421355,
+      "lo": 48.86820511934502,
+      "hi": 51.95474951036027
+     },
+     "ideal_covers": 12,
+     "ideal_over_206": 12,
+     "shape_width": {
+      "n": 12,
+      "median": 78.80656970883814,
+      "lo": 26.140160026486853,
+      "hi": 107.59957892640614
+     }
+    },
+    "toward": {
+     "sets": 12,
+     "offered": 180,
+     "accepted": 178,
+     "calls": {
+      "inconsistent apparent size or insufficient peak support": 11,
+      "setup or placement differs between recordings": 1
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 0,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": null,
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    },
+    "away": {
+     "sets": 12,
+     "offered": 180,
+     "accepted": 178,
+     "calls": {
+      "inconsistent apparent size or insufficient peak support": 12
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 0,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": null,
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    },
+    "shifted": {
+     "sets": 12,
+     "offered": 180,
+     "accepted": 0,
+     "calls": {
+      "insufficient slow and fast observations": 12
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 0,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": null,
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    },
+    "miss": {
+     "sets": 12,
+     "offered": 180,
+     "accepted": 0,
+     "calls": {
+      "insufficient slow and fast observations": 12
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 0,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": null,
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    },
+    "hold": {
+     "sets": 12,
+     "offered": 180,
+     "accepted": 0,
+     "calls": {
+      "insufficient slow and fast observations": 12
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 0,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": null,
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    }
+   },
+   "subsets": {
+    "3": {
+     "nominal_constant": {
+      "sets": 24,
+      "offered": 216,
+      "accepted": 213,
+      "calls": {
+       "insufficient slow and fast observations": 3,
+       "unresolved": 21
+      },
+      "positive": 0,
+      "negative": 0,
+      "compared": 21,
+      "positive_with_motion": 0,
+      "negative_with_motion": 0,
+      "delta": {
+       "n": 21,
+       "median": 0.01757124260977405,
+       "lo": 0.00359069973506676,
+       "hi": 0.03390652502445135
+      },
+      "ideal": {
+       "n": 21,
+       "median": 298.68961657716085,
+       "lo": 240.77361453990704,
+       "hi": 367.41111332595756
+      },
+      "ideal_abs_error": {
+       "n": 21,
+       "median": 5.866780066247657,
+       "lo": 0.8446204570670375,
+       "hi": 11.981108340510332
+      },
+      "ideal_width": {
+       "n": 21,
+       "median": 59.56147011645959,
+       "lo": 48.844859553514226,
+       "hi": 76.33030344033313
+      },
+      "ideal_covers": 21,
+      "ideal_over_206": 21,
+      "shape_width": {
+       "n": 21,
+       "median": 50.0693476877143,
+       "lo": 4.880897171652066,
+       "hi": 137.57989430270536
+      }
+     },
+     "nominal_speed": {
+      "sets": 24,
+      "offered": 216,
+      "accepted": 216,
+      "calls": {
+       "higher retention at lower speed": 24
+      },
+      "positive": 24,
+      "negative": 0,
+      "compared": 24,
+      "positive_with_motion": 19,
+      "negative_with_motion": 0,
+      "delta": {
+       "n": 24,
+       "median": 0.10679136385006949,
+       "lo": 0.08598143993251162,
+       "hi": 0.12783978878164526
+      },
+      "ideal": {
+       "n": 24,
+       "median": 249.72256787534377,
+       "lo": 194.07886439021254,
+       "hi": 318.1451524262507
+      },
+      "ideal_abs_error": {
+       "n": 24,
+       "median": 6.725384235536637,
+       "lo": 0.7797818466897297,
+       "hi": 12.886920729633943
+      },
+      "ideal_width": {
+       "n": 24,
+       "median": 73.90901928228894,
+       "lo": 57.74875993710896,
+       "hi": 93.2128413562437
+      },
+      "ideal_covers": 24,
+      "ideal_over_206": 14,
+      "shape_width": {
+       "n": 24,
+       "median": 68.18418493433087,
+       "lo": 14.113933853170408,
+       "hi": 199.81720724526443
+      }
+     }
+    },
+    "4": {
+     "nominal_constant": {
+      "sets": 24,
+      "offered": 288,
+      "accepted": 284,
+      "calls": {
+       "unresolved": 24
+      },
+      "positive": 0,
+      "negative": 0,
+      "compared": 24,
+      "positive_with_motion": 0,
+      "negative_with_motion": 0,
+      "delta": {
+       "n": 24,
+       "median": 0.017402281643324413,
+       "lo": 0.0012050240476654261,
+       "hi": 0.02678364872474337
+      },
+      "ideal": {
+       "n": 24,
+       "median": 302.94981921740174,
+       "lo": 239.9524971734434,
+       "hi": 368.51988606767526
+      },
+      "ideal_abs_error": {
+       "n": 24,
+       "median": 6.814415020086713,
+       "lo": 0.02350309060338418,
+       "hi": 13.562842792766617
+      },
+      "ideal_width": {
+       "n": 24,
+       "median": 61.99718432004906,
+       "lo": 51.04762385357256,
+       "hi": 74.87381819133958
+      },
+      "ideal_covers": 24,
+      "ideal_over_206": 24,
+      "shape_width": {
+       "n": 24,
+       "median": 74.8746474932922,
+       "lo": 0.32126771022109324,
+       "hi": 127.37628827111058
+      }
+     },
+     "nominal_speed": {
+      "sets": 24,
+      "offered": 288,
+      "accepted": 288,
+      "calls": {
+       "higher retention at lower speed": 24
+      },
+      "positive": 24,
+      "negative": 0,
+      "compared": 24,
+      "positive_with_motion": 20,
+      "negative_with_motion": 0,
+      "delta": {
+       "n": 24,
+       "median": 0.10781388292146254,
+       "lo": 0.0854290106553226,
+       "hi": 0.1262228440007347
+      },
+      "ideal": {
+       "n": 24,
+       "median": 250.08463711828512,
+       "lo": 191.49626618131126,
+       "hi": 316.95607251935377
+      },
+      "ideal_abs_error": {
+       "n": 24,
+       "median": 6.300647829143685,
+       "lo": 0.9907367867069752,
+       "hi": 14.385033857376044
+      },
+      "ideal_width": {
+       "n": 24,
+       "median": 74.63720323155714,
+       "lo": 57.14232713358027,
+       "hi": 90.98436471488213
+      },
+      "ideal_covers": 24,
+      "ideal_over_206": 14,
+      "shape_width": {
+       "n": 24,
+       "median": 76.59013559157734,
+       "lo": 0.6815208149801606,
+       "hi": 196.8467587597735
+      }
+     }
+    }
+   },
+   "ratio_abs_error": {
+    "nominal_constant": {
+     "n": 355,
+     "median": 0.008518412052148983,
+     "lo": 8.441034360595623e-06,
+     "hi": 0.02673126002548576
+    },
+    "nominal_speed": {
+     "n": 360,
+     "median": 0.008440553501608328,
+     "lo": 5.792079024324881e-05,
+     "hi": 0.026773614612317864
+    },
+    "adverse_constant": {
+     "n": 129,
+     "median": 0.011340459047621043,
+     "lo": 1.2016736096187586e-05,
+     "hi": 0.04746971106282083
+    },
+    "adverse_speed": {
+     "n": 144,
+     "median": 0.011928644277555078,
+     "lo": 0.00010051432493762835,
+     "hi": 0.042367827577609485
+    },
+    "linear": {
+     "n": 179,
+     "median": 0.007461174197796128,
+     "lo": 0.00020232278062271014,
+     "hi": 0.023972878383312857
+    },
+    "reverse": {
+     "n": 172,
+     "median": 0.008255141500883245,
+     "lo": 5.5950403517468494e-05,
+     "hi": 0.029587999417942323
+    },
+    "toward": {
+     "n": 178,
+     "median": 0.01028107212397078,
+     "lo": 0.0002520452169089138,
+     "hi": 0.08165469314570484
+    },
+    "away": {
+     "n": 178,
+     "median": 0.010126017438839174,
+     "lo": 0.0002520452169089138,
+     "hi": 0.04833495005356814
+    }
+   },
+   "closing_abs_error": {
+    "nominal_constant": {
+     "n": 355,
+     "median": 0.020512474650507873,
+     "lo": 0.0003719104177117849,
+     "hi": 0.05769639421568562
+    },
+    "nominal_speed": {
+     "n": 360,
+     "median": 0.02043470390690605,
+     "lo": 0.0003719104177117849,
+     "hi": 0.05769639421568562
+    },
+    "adverse_constant": {
+     "n": 129,
+     "median": 0.01961688698113906,
+     "lo": 2.5006782607306377e-05,
+     "hi": 0.06082547100575031
+    },
+    "adverse_speed": {
+     "n": 144,
+     "median": 0.01898421082445645,
+     "lo": 2.5006782607306377e-05,
+     "hi": 0.06082547100575031
+    },
+    "linear": {
+     "n": 179,
+     "median": 0.01926903823535664,
+     "lo": 0.0004219053417247043,
+     "hi": 0.057277262591824085
+    },
+    "reverse": {
+     "n": 172,
+     "median": 0.019322816519140917,
+     "lo": 0.0004219053417247043,
+     "hi": 0.057277262591824085
+    },
+    "toward": {
+     "n": 178,
+     "median": 0.019221122567655957,
+     "lo": 0.0004219053417247043,
+     "hi": 0.057988685604065004
+    },
+    "away": {
+     "n": 178,
+     "median": 0.01935524700546365,
+     "lo": 0.0004219053417247043,
+     "hi": 0.05797658086057034
+    }
+   }
+  },
+  "mjpg": {
+   "original": {
+    "nominal_constant": {
+     "sets": 8,
+     "offered": 120,
+     "accepted": 115,
+     "calls": {
+      "unresolved": 8
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 8,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 8,
+      "median": 0.009962685043462649,
+      "lo": 0.006159986209202328,
+      "hi": 0.018101281428324567
+     },
+     "ideal": {
+      "n": 8,
+      "median": 331.65316096650304,
+      "lo": 248.8033985701984,
+      "hi": 363.8113607943608
+     },
+     "ideal_abs_error": {
+      "n": 8,
+      "median": 5.552562603315636,
+      "lo": 1.1683829417826246,
+      "hi": 12.53918748825319
+     },
+     "ideal_width": {
+      "n": 8,
+      "median": 64.87765370399399,
+      "lo": 53.30748248934344,
+      "hi": 72.65644382517706
+     },
+     "ideal_covers": 8,
+     "ideal_over_206": 8,
+     "shape_width": {
+      "n": 8,
+      "median": 78.26872339193926,
+      "lo": 12.954165464207108,
+      "hi": 104.19183143685859
+     }
+    },
+    "nominal_speed": {
+     "sets": 8,
+     "offered": 120,
+     "accepted": 120,
+     "calls": {
+      "higher retention at lower speed": 8
+     },
+     "positive": 8,
+     "negative": 0,
+     "compared": 8,
+     "positive_with_motion": 7,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 8,
+      "median": 0.10763768953265163,
+      "lo": 0.08636681553703063,
+      "hi": 0.12587809226699653
+     },
+     "ideal": {
+      "n": 8,
+      "median": 275.55564901635256,
+      "lo": 195.36613146843834,
+      "hi": 308.6929277600328
+     },
+     "ideal_abs_error": {
+      "n": 8,
+      "median": 6.151449110062927,
+      "lo": 1.4054121503323813,
+      "hi": 11.640869145807443
+     },
+     "ideal_width": {
+      "n": 8,
+      "median": 79.95796597315996,
+      "lo": 60.20694027640516,
+      "hi": 89.28419989761949
+     },
+     "ideal_covers": 8,
+     "ideal_over_206": 6,
+     "shape_width": {
+      "n": 8,
+      "median": 49.5554545254072,
+      "lo": 3.926072362268087,
+      "hi": 159.23363645217404
+     }
+    },
+    "adverse_constant": {
+     "sets": 4,
+     "offered": 60,
+     "accepted": 18,
+     "calls": {
+      "insufficient slow and fast observations": 4
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 0,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": null,
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    },
+    "adverse_speed": {
+     "sets": 4,
+     "offered": 60,
+     "accepted": 29,
+     "calls": {
+      "insufficient slow and fast observations": 3,
+      "higher retention at lower speed": 1
+     },
+     "positive": 1,
+     "negative": 0,
+     "compared": 1,
+     "positive_with_motion": 1,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 1,
+      "median": 0.11845165384949352,
+      "lo": 0.11845165384949352,
+      "hi": 0.11845165384949352
+     },
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    }
+   },
+   "guarded": {
+    "nominal_constant": {
+     "sets": 8,
+     "offered": 120,
+     "accepted": 115,
+     "calls": {
+      "unresolved": 8
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 8,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 8,
+      "median": 0.009962685043462649,
+      "lo": 0.006159986209202328,
+      "hi": 0.018101281428324567
+     },
+     "ideal": {
+      "n": 8,
+      "median": 331.65316096650304,
+      "lo": 248.8033985701984,
+      "hi": 363.8113607943608
+     },
+     "ideal_abs_error": {
+      "n": 8,
+      "median": 5.552562603315636,
+      "lo": 1.1683829417826246,
+      "hi": 12.53918748825319
+     },
+     "ideal_width": {
+      "n": 8,
+      "median": 64.87765370399399,
+      "lo": 53.30748248934344,
+      "hi": 72.65644382517706
+     },
+     "ideal_covers": 8,
+     "ideal_over_206": 8,
+     "shape_width": {
+      "n": 8,
+      "median": 78.26872339193926,
+      "lo": 12.954165464207108,
+      "hi": 104.19183143685859
+     }
+    },
+    "nominal_speed": {
+     "sets": 8,
+     "offered": 120,
+     "accepted": 120,
+     "calls": {
+      "higher retention at lower speed": 8
+     },
+     "positive": 8,
+     "negative": 0,
+     "compared": 8,
+     "positive_with_motion": 7,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 8,
+      "median": 0.10763768953265163,
+      "lo": 0.08636681553703063,
+      "hi": 0.12587809226699653
+     },
+     "ideal": {
+      "n": 8,
+      "median": 275.55564901635256,
+      "lo": 195.36613146843834,
+      "hi": 308.6929277600328
+     },
+     "ideal_abs_error": {
+      "n": 8,
+      "median": 6.151449110062927,
+      "lo": 1.4054121503323813,
+      "hi": 11.640869145807443
+     },
+     "ideal_width": {
+      "n": 8,
+      "median": 79.95796597315996,
+      "lo": 60.20694027640516,
+      "hi": 89.28419989761949
+     },
+     "ideal_covers": 8,
+     "ideal_over_206": 6,
+     "shape_width": {
+      "n": 8,
+      "median": 49.5554545254072,
+      "lo": 3.926072362268087,
+      "hi": 159.23363645217404
+     }
+    },
+    "adverse_constant": {
+     "sets": 4,
+     "offered": 60,
+     "accepted": 18,
+     "calls": {
+      "insufficient slow and fast observations": 4
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 0,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": null,
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    },
+    "adverse_speed": {
+     "sets": 4,
+     "offered": 60,
+     "accepted": 29,
+     "calls": {
+      "insufficient slow and fast observations": 3,
+      "higher retention at lower speed": 1
+     },
+     "positive": 1,
+     "negative": 0,
+     "compared": 1,
+     "positive_with_motion": 1,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 1,
+      "median": 0.11845165384949352,
+      "lo": 0.11845165384949352,
+      "hi": 0.11845165384949352
+     },
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    }
+   },
+   "subsets": {
+    "3": {
+     "nominal_constant": {
+      "sets": 8,
+      "offered": 72,
+      "accepted": 69,
+      "calls": {
+       "insufficient slow and fast observations": 2,
+       "unresolved": 6
+      },
+      "positive": 0,
+      "negative": 0,
+      "compared": 6,
+      "positive_with_motion": 0,
+      "negative_with_motion": 0,
+      "delta": {
+       "n": 6,
+       "median": 0.015323421880593602,
+       "lo": 0.004478705824450757,
+       "hi": 0.030192959492083893
+      },
+      "ideal": {
+       "n": 6,
+       "median": 306.6820414951229,
+       "lo": 249.59924653733026,
+       "hi": 369.6347136818249
+      },
+      "ideal_abs_error": {
+       "n": 6,
+       "median": 9.998891676516124,
+       "lo": 4.584727680183278,
+       "hi": 11.39267546526338
+      },
+      "ideal_width": {
+       "n": 6,
+       "median": 61.062006507453475,
+       "lo": 52.01309597111123,
+       "hi": 72.30339797565165
+      },
+      "ideal_covers": 6,
+      "ideal_over_206": 6,
+      "shape_width": {
+       "n": 6,
+       "median": 87.4456933412376,
+       "lo": 12.954165464207108,
+       "hi": 114.78056642096067
+      }
+     },
+     "nominal_speed": {
+      "sets": 8,
+      "offered": 72,
+      "accepted": 72,
+      "calls": {
+       "higher retention at lower speed": 8
+      },
+      "positive": 8,
+      "negative": 0,
+      "compared": 8,
+      "positive_with_motion": 6,
+      "negative_with_motion": 0,
+      "delta": {
+       "n": 8,
+       "median": 0.1131945516915871,
+       "lo": 0.09254005948919874,
+       "hi": 0.12354652975204161
+      },
+      "ideal": {
+       "n": 8,
+       "median": 273.9672011021012,
+       "lo": 194.8159594585211,
+       "hi": 316.76727926930533
+      },
+      "ideal_abs_error": {
+       "n": 8,
+       "median": 7.882149534480234,
+       "lo": 0.3711308690761257,
+       "hi": 10.256124903436245
+      },
+      "ideal_width": {
+       "n": 8,
+       "median": 80.55537711168799,
+       "lo": 58.468537269221684,
+       "hi": 88.84952813858246
+      },
+      "ideal_covers": 8,
+      "ideal_over_206": 6,
+      "shape_width": {
+       "n": 8,
+       "median": 51.7601199885455,
+       "lo": 4.534176258003356,
+       "hi": 163.18910226885075
+      }
+     }
+    },
+    "4": {
+     "nominal_constant": {
+      "sets": 8,
+      "offered": 96,
+      "accepted": 92,
+      "calls": {
+       "unresolved": 7,
+       "insufficient slow and fast observations": 1
+      },
+      "positive": 0,
+      "negative": 0,
+      "compared": 7,
+      "positive_with_motion": 0,
+      "negative_with_motion": 0,
+      "delta": {
+       "n": 7,
+       "median": 0.01497050145667278,
+       "lo": 0.005675647172912801,
+       "hi": 0.020395042392656992
+      },
+      "ideal": {
+       "n": 7,
+       "median": 307.737128313512,
+       "lo": 247.71735623132145,
+       "hi": 369.91357359660736
+      },
+      "ideal_abs_error": {
+       "n": 7,
+       "median": 7.78836214848144,
+       "lo": 0.6239180635743651,
+       "hi": 11.671535380045839
+      },
+      "ideal_width": {
+       "n": 7,
+       "median": 62.93260388206477,
+       "lo": 51.43258663672478,
+       "hi": 73.09448135441716
+      },
+      "ideal_covers": 7,
+      "ideal_over_206": 7,
+      "shape_width": {
+       "n": 7,
+       "median": 86.48600072950705,
+       "lo": 23.539102020963014,
+       "hi": 102.99007894738008
+      }
+     },
+     "nominal_speed": {
+      "sets": 8,
+      "offered": 96,
+      "accepted": 96,
+      "calls": {
+       "higher retention at lower speed": 8
+      },
+      "positive": 8,
+      "negative": 0,
+      "compared": 8,
+      "positive_with_motion": 7,
+      "negative_with_motion": 0,
+      "delta": {
+       "n": 8,
+       "median": 0.1108417273238746,
+       "lo": 0.08945343751311463,
+       "hi": 0.125840652755152
+      },
+      "ideal": {
+       "n": 8,
+       "median": 273.8297024200147,
+       "lo": 194.39652000283223,
+       "hi": 315.20904551413366
+      },
+      "ideal_abs_error": {
+       "n": 8,
+       "median": 5.882675511774707,
+       "lo": 0.302271719026578,
+       "hi": 11.090996895275993
+      },
+      "ideal_width": {
+       "n": 8,
+       "median": 80.63604140187508,
+       "lo": 57.905724102655,
+       "hi": 88.78232888090909
+      },
+      "ideal_covers": 8,
+      "ideal_over_206": 6,
+      "shape_width": {
+       "n": 8,
+       "median": 40.11501311760554,
+       "lo": 2.3261500845992487,
+       "hi": 168.15078892526068
+      }
+     }
+    }
+   },
+   "ratio_abs_error": {
+    "nominal_constant": {
+     "n": 115,
+     "median": 0.008678556284487327,
+     "lo": 2.135147134041393e-05,
+     "hi": 0.02494064040313404
+    },
+    "nominal_speed": {
+     "n": 120,
+     "median": 0.008500639835757828,
+     "lo": 1.9439931653431053e-05,
+     "hi": 0.025083836884066124
+    },
+    "adverse_constant": {
+     "n": 18,
+     "median": 0.011070695133739039,
+     "lo": 0.0025030565797599102,
+     "hi": 0.03677900971557513
+    },
+    "adverse_speed": {
+     "n": 29,
+     "median": 0.010058693058910051,
+     "lo": 0.0024447442100632433,
+     "hi": 0.03383244915796768
+    }
+   },
+   "closing_abs_error": {
+    "nominal_constant": {
+     "n": 115,
+     "median": 0.037329787846821505,
+     "lo": 0.010916942224159953,
+     "hi": 0.08169959722213838
+    },
+    "nominal_speed": {
+     "n": 120,
+     "median": 0.03692828598055364,
+     "lo": 0.010916942224159953,
+     "hi": 0.08169959722213838
+    },
+    "adverse_constant": {
+     "n": 18,
+     "median": 0.04093981456231699,
+     "lo": 0.019571015148837523,
+     "hi": 0.06973984709799441
+    },
+    "adverse_speed": {
+     "n": 29,
+     "median": 0.03489487829208371,
+     "lo": 0.019571015148837523,
+     "hi": 0.06973984709799441
+    }
+   }
+  },
+  "timestamp_shift": {
+   "0": {
+    "nominal_constant": {
+     "sets": 8,
+     "offered": 120,
+     "accepted": 115,
+     "calls": {
+      "unresolved": 8
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 8,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 8,
+      "median": 0.009962685043462649,
+      "lo": 0.006159986209202328,
+      "hi": 0.018101281428324678
+     },
+     "ideal": {
+      "n": 8,
+      "median": 331.65316096650304,
+      "lo": 248.8033985701984,
+      "hi": 363.81136079436084
+     },
+     "ideal_abs_error": {
+      "n": 8,
+      "median": 5.552562603315664,
+      "lo": 1.1683829417826246,
+      "hi": 12.53918748825319
+     },
+     "ideal_width": {
+      "n": 8,
+      "median": 64.87765370399399,
+      "lo": 53.307482489343414,
+      "hi": 72.65644382517706
+     },
+     "ideal_covers": 8,
+     "ideal_over_206": 8,
+     "shape_width": {
+      "n": 8,
+      "median": 78.26872339193926,
+      "lo": 12.954165464207108,
+      "hi": 104.1918314368587
+     }
+    },
+    "nominal_speed": {
+     "sets": 8,
+     "offered": 120,
+     "accepted": 120,
+     "calls": {
+      "higher retention at lower speed": 8
+     },
+     "positive": 8,
+     "negative": 0,
+     "compared": 8,
+     "positive_with_motion": 7,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 8,
+      "median": 0.10763768953265163,
+      "lo": 0.08636681553703063,
+      "hi": 0.12587809226699653
+     },
+     "ideal": {
+      "n": 8,
+      "median": 275.55564901635256,
+      "lo": 195.3661314684384,
+      "hi": 308.6929277600328
+     },
+     "ideal_abs_error": {
+      "n": 8,
+      "median": 6.151449110062927,
+      "lo": 1.4054121503323813,
+      "hi": 11.640869145807443
+     },
+     "ideal_width": {
+      "n": 8,
+      "median": 79.95796597315996,
+      "lo": 60.20694027640516,
+      "hi": 89.28419989761949
+     },
+     "ideal_covers": 8,
+     "ideal_over_206": 6,
+     "shape_width": {
+      "n": 8,
+      "median": 49.5554545254072,
+      "lo": 3.926072362268087,
+      "hi": 159.23363645217404
+     }
+    }
+   },
+   "5": {
+    "nominal_constant": {
+     "sets": 8,
+     "offered": 120,
+     "accepted": 115,
+     "calls": {
+      "unresolved": 8
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 8,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 8,
+      "median": 0.009977242727208568,
+      "lo": 0.002404082684259734,
+      "hi": 0.020149835429560614
+     },
+     "ideal": {
+      "n": 8,
+      "median": 330.99245586572863,
+      "lo": 244.84121397265594,
+      "hi": 364.44506326128345
+     },
+     "ideal_abs_error": {
+      "n": 8,
+      "median": 5.557622467268928,
+      "lo": 0.1327691338554473,
+      "hi": 13.652573117658164
+     },
+     "ideal_width": {
+      "n": 8,
+      "median": 63.93380840592201,
+      "lo": 49.75360009388754,
+      "hi": 73.3211797406214
+     },
+     "ideal_covers": 8,
+     "ideal_over_206": 8,
+     "shape_width": {
+      "n": 8,
+      "median": 80.6421708444862,
+      "lo": 9.272300170882204,
+      "hi": 105.70753367041237
+     }
+    },
+    "nominal_speed": {
+     "sets": 8,
+     "offered": 120,
+     "accepted": 120,
+     "calls": {
+      "higher retention at lower speed": 8
+     },
+     "positive": 8,
+     "negative": 0,
+     "compared": 8,
+     "positive_with_motion": 7,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 8,
+      "median": 0.10729971605707339,
+      "lo": 0.08961667024588071,
+      "hi": 0.12365505269843424
+     },
+     "ideal": {
+      "n": 8,
+      "median": 277.16654863195015,
+      "lo": 193.4150193184123,
+      "hi": 306.61350257699297
+     },
+     "ideal_abs_error": {
+      "n": 8,
+      "median": 6.263375592323669,
+      "lo": 0.6509470084560576,
+      "hi": 12.422049442105106
+     },
+     "ideal_width": {
+      "n": 8,
+      "median": 79.40866506078109,
+      "lo": 56.250824871429586,
+      "hi": 89.26554102194578
+     },
+     "ideal_covers": 8,
+     "ideal_over_206": 6,
+     "shape_width": {
+      "n": 8,
+      "median": 49.58222177910689,
+      "lo": 2.907255584036136,
+      "hi": 167.43848055173103
+     }
+    }
+   },
+   "10": {
+    "nominal_constant": {
+     "sets": 8,
+     "offered": 120,
+     "accepted": 114,
+     "calls": {
+      "unresolved": 8
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 8,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 8,
+      "median": 0.010627013621804682,
+      "lo": -0.005916656912988927,
+      "hi": 0.02254582902447977
+     },
+     "ideal": {
+      "n": 8,
+      "median": 331.2990377331902,
+      "lo": 239.84675796365352,
+      "hi": 366.9521679629798
+     },
+     "ideal_abs_error": {
+      "n": 8,
+      "median": 5.462697613967606,
+      "lo": 0.08223611918648999,
+      "hi": 13.772819761979719
+     },
+     "ideal_width": {
+      "n": 8,
+      "median": 63.99382170982582,
+      "lo": 46.96286741285945,
+      "hi": 72.60303026270162
+     },
+     "ideal_covers": 8,
+     "ideal_over_206": 8,
+     "shape_width": {
+      "n": 8,
+      "median": 82.87313880787823,
+      "lo": 5.084988012918245,
+      "hi": 101.56150979197554
+     }
+    },
+    "nominal_speed": {
+     "sets": 8,
+     "offered": 120,
+     "accepted": 119,
+     "calls": {
+      "higher retention at lower speed": 8
+     },
+     "positive": 8,
+     "negative": 0,
+     "compared": 8,
+     "positive_with_motion": 7,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 8,
+      "median": 0.10423484359250557,
+      "lo": 0.09168738954405298,
+      "hi": 0.12402960429469512
+     },
+     "ideal": {
+      "n": 8,
+      "median": 277.2902401700256,
+      "lo": 191.71230398359737,
+      "hi": 306.9938031690918
+     },
+     "ideal_abs_error": {
+      "n": 8,
+      "median": 3.520268889183228,
+      "lo": 0.07717137208487657,
+      "hi": 11.051657227837126
+     },
+     "ideal_width": {
+      "n": 8,
+      "median": 78.18015849917876,
+      "lo": 53.56604894198438,
+      "hi": 88.90311143388857
+     },
+     "ideal_covers": 8,
+     "ideal_over_206": 6,
+     "shape_width": {
+      "n": 8,
+      "median": 55.67625297961487,
+      "lo": 2.433152764729641,
+      "hi": 172.9609278390629
+     }
+    }
+   }
+  },
+  "depth_proxy": {
+   "original": {
+    "disk": {
+     "sets": 16,
+     "offered": 240,
+     "accepted": 239,
+     "calls": {
+      "unresolved": 16
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 16,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 16,
+      "median": 0.014250320967383323,
+      "lo": 0.004759325875791198,
+      "hi": 0.024436551106718607
+     },
+     "ideal": {
+      "n": 16,
+      "median": 287.03926230831826,
+      "lo": 242.9410947748221,
+      "hi": 346.4378602941814
+     },
+     "ideal_abs_error": {
+      "n": 16,
+      "median": 7.036382073846681,
+      "lo": 0.9593716378578279,
+      "hi": 19.43786029418021
+     },
+     "ideal_width": {
+      "n": 16,
+      "median": 60.24838509840869,
+      "lo": 52.20404638493284,
+      "hi": 66.68562409033052
+     },
+     "ideal_covers": 16,
+     "ideal_over_206": 16,
+     "shape_width": {
+      "n": 16,
+      "median": 35.496868301311196,
+      "lo": 6.755447198428385,
+      "hi": 83.2550756591952
+     }
+    },
+    "both": {
+     "sets": 16,
+     "offered": 240,
+     "accepted": 240,
+     "calls": {
+      "higher retention at lower speed": 16
+     },
+     "positive": 16,
+     "negative": 0,
+     "compared": 16,
+     "positive_with_motion": 10,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 16,
+      "median": 0.09981433579010035,
+      "lo": 0.08087761760436696,
+      "hi": 0.10984583568499684
+     },
+     "ideal": {
+      "n": 16,
+      "median": 238.54016805177642,
+      "lo": 197.86452560058743,
+      "hi": 295.45113307888784
+     },
+     "ideal_abs_error": {
+      "n": 16,
+      "median": 8.223050825926705,
+      "lo": 0.4839544783935139,
+      "hi": 19.40637098477191
+     },
+     "ideal_width": {
+      "n": 16,
+      "median": 69.63429911295286,
+      "lo": 59.86395028454734,
+      "hi": 82.33464825002403
+     },
+     "ideal_covers": 16,
+     "ideal_over_206": 8,
+     "shape_width": {
+      "n": 16,
+      "median": 83.77384479155059,
+      "lo": 12.424224443252626,
+      "hi": 149.2226196471149
+     }
+    },
+    "v-21": {
+     "sets": 16,
+     "offered": 240,
+     "accepted": 239,
+     "calls": {
+      "unresolved": 15,
+      "higher retention at lower speed": 1
+     },
+     "positive": 1,
+     "negative": 0,
+     "compared": 16,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 16,
+      "median": 0.03755449696433183,
+      "lo": 0.01909826252748892,
+      "hi": 0.05862077851315306
+     },
+     "ideal": {
+      "n": 16,
+      "median": 287.3302874877554,
+      "lo": 242.9410947748221,
+      "hi": 348.24367885151213
+     },
+     "ideal_abs_error": {
+      "n": 16,
+      "median": 7.593919600432002,
+      "lo": 1.4207516902805537,
+      "hi": 21.243678851510936
+     },
+     "ideal_width": {
+      "n": 16,
+      "median": 66.40662852725548,
+      "lo": 55.855843720870155,
+      "hi": 71.17284519841411
+     },
+     "ideal_covers": 16,
+     "ideal_over_206": 16,
+     "shape_width": {
+      "n": 16,
+      "median": 35.496868301311196,
+      "lo": 6.755447198428385,
+      "hi": 83.2550756591952
+     }
+    },
+    "v21": {
+     "sets": 16,
+     "offered": 240,
+     "accepted": 239,
+     "calls": {
+      "higher retention at lower speed": 15,
+      "setup or placement differs between recordings": 1
+     },
+     "positive": 15,
+     "negative": 0,
+     "compared": 15,
+     "positive_with_motion": 4,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 15,
+      "median": 0.09539946618736961,
+      "lo": 0.08643115486695618,
+      "hi": 0.12885244489364361
+     },
+     "ideal": {
+      "n": 15,
+      "median": 279.3226663886412,
+      "lo": 242.9410947748221,
+      "hi": 360.99046536271214
+     },
+     "ideal_abs_error": {
+      "n": 15,
+      "median": 8.985234904609797,
+      "lo": 1.4600638141580475,
+      "hi": 33.99046536271095
+     },
+     "ideal_width": {
+      "n": 15,
+      "median": 85.44896588253818,
+      "lo": 61.756268075157266,
+      "hi": 129.12236418496457
+     },
+     "ideal_covers": 15,
+     "ideal_over_206": 15,
+     "shape_width": {
+      "n": 15,
+      "median": 38.15551225955062,
+      "lo": 6.755447198428385,
+      "hi": 83.2550756591952
+     }
+    },
+    "v-14": {
+     "sets": 16,
+     "offered": 240,
+     "accepted": 239,
+     "calls": {
+      "unresolved": 16
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 16,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 16,
+      "median": 0.019555390925787952,
+      "lo": 0.005305278854975448,
+      "hi": 0.03781788357818705
+     },
+     "ideal": {
+      "n": 16,
+      "median": 287.09358082538915,
+      "lo": 242.9410947748221,
+      "hi": 346.55825400965136
+     },
+     "ideal_abs_error": {
+      "n": 16,
+      "median": 7.119089203434271,
+      "lo": 0.7887108219895254,
+      "hi": 19.55825400965017
+     },
+     "ideal_width": {
+      "n": 16,
+      "median": 61.45870037715315,
+      "lo": 53.825196825937496,
+      "hi": 65.45997848177143
+     },
+     "ideal_covers": 16,
+     "ideal_over_206": 16,
+     "shape_width": {
+      "n": 16,
+      "median": 35.496868301311196,
+      "lo": 6.755447198428385,
+      "hi": 83.2550756591952
+     }
+    },
+    "v14": {
+     "sets": 16,
+     "offered": 240,
+     "accepted": 239,
+     "calls": {
+      "unresolved": 11,
+      "higher retention at lower speed": 4,
+      "setup or placement differs between recordings": 1
+     },
+     "positive": 4,
+     "negative": 0,
+     "compared": 15,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 15,
+      "median": 0.05244556612813611,
+      "lo": 0.04425556224259786,
+      "hi": 0.0774840112866162
+     },
+     "ideal": {
+      "n": 15,
+      "median": 279.3226663886412,
+      "lo": 242.9410947748221,
+      "hi": 352.092756105917
+     },
+     "ideal_abs_error": {
+      "n": 15,
+      "median": 8.985234904609797,
+      "lo": 0.4826668644580536,
+      "hi": 25.092756105915782
+     },
+     "ideal_width": {
+      "n": 15,
+      "median": 67.95072588732734,
+      "lo": 55.675840020107216,
+      "hi": 91.21513508572042
+     },
+     "ideal_covers": 15,
+     "ideal_over_206": 15,
+     "shape_width": {
+      "n": 15,
+      "median": 39.260130803487755,
+      "lo": 6.755447198428385,
+      "hi": 83.2550756591952
+     }
+    },
+    "v-7": {
+     "sets": 16,
+     "offered": 240,
+     "accepted": 239,
+     "calls": {
+      "unresolved": 16
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 16,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 16,
+      "median": 0.013680889462211632,
+      "lo": -0.00020422792818342028,
+      "hi": 0.02663088985237838
+     },
+     "ideal": {
+      "n": 16,
+      "median": 287.0007525973774,
+      "lo": 242.9410947748221,
+      "hi": 346.5952555618425
+     },
+     "ideal_abs_error": {
+      "n": 16,
+      "median": 6.922176156552894,
+      "lo": 0.578319132425122,
+      "hi": 19.595255561841327
+     },
+     "ideal_width": {
+      "n": 16,
+      "median": 59.46234963365376,
+      "lo": 52.08663270462961,
+      "hi": 64.69662795027062
+     },
+     "ideal_covers": 16,
+     "ideal_over_206": 16,
+     "shape_width": {
+      "n": 16,
+      "median": 35.496868301311196,
+      "lo": 6.755447198428385,
+      "hi": 83.2550756591952
+     }
+    },
+    "v7": {
+     "sets": 16,
+     "offered": 240,
+     "accepted": 239,
+     "calls": {
+      "unresolved": 16
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 16,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 16,
+      "median": 0.028114280277611814,
+      "lo": 0.018221407774308918,
+      "hi": 0.04291959538815837
+     },
+     "ideal": {
+      "n": 16,
+      "median": 287.2739214568619,
+      "lo": 242.9410947748221,
+      "hi": 348.06531224097347
+     },
+     "ideal_abs_error": {
+      "n": 16,
+      "median": 7.5590438436400404,
+      "lo": 1.6827989350412054,
+      "hi": 21.065312240972276
+     },
+     "ideal_width": {
+      "n": 16,
+      "median": 63.708111649223454,
+      "lo": 53.082208897373675,
+      "hi": 74.07268321380019
+     },
+     "ideal_covers": 16,
+     "ideal_over_206": 16,
+     "shape_width": {
+      "n": 16,
+      "median": 35.496868301311196,
+      "lo": 6.755447198428385,
+      "hi": 83.2550756591952
+     }
+    },
+    "x-35": {
+     "sets": 16,
+     "offered": 240,
+     "accepted": 239,
+     "calls": {
+      "setup or placement differs between recordings": 10,
+      "unresolved": 6
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 6,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 6,
+      "median": 0.02913653782358777,
+      "lo": 0.01574209094770651,
+      "hi": 0.03967828947683327
+     },
+     "ideal": {
+      "n": 6,
+      "median": 287.12156852738616,
+      "lo": 252.82864462732002,
+      "hi": 328.0174807043363
+     },
+     "ideal_abs_error": {
+      "n": 6,
+      "median": 11.591770474246175,
+      "lo": 1.017480704335128,
+      "hi": 14.801565524657292
+     },
+     "ideal_width": {
+      "n": 6,
+      "median": 61.96771582070811,
+      "lo": 57.54472726191116,
+      "hi": 65.26892315275603
+     },
+     "ideal_covers": 6,
+     "ideal_over_206": 6,
+     "shape_width": {
+      "n": 6,
+      "median": 26.342995812988477,
+      "lo": 14.517263211099475,
+      "hi": 67.44384455935014
+     }
+    },
+    "x35": {
+     "sets": 16,
+     "offered": 240,
+     "accepted": 239,
+     "calls": {
+      "setup or placement differs between recordings": 16
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 0,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": null,
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    }
+   },
+   "guarded": {
+    "disk": {
+     "sets": 16,
+     "offered": 240,
+     "accepted": 239,
+     "calls": {
+      "unresolved": 16
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 16,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 16,
+      "median": 0.014250320967383323,
+      "lo": 0.004759325875791198,
+      "hi": 0.024436551106718607
+     },
+     "ideal": {
+      "n": 16,
+      "median": 287.03926230831826,
+      "lo": 242.9410947748221,
+      "hi": 346.4378602941814
+     },
+     "ideal_abs_error": {
+      "n": 16,
+      "median": 7.036382073846681,
+      "lo": 0.9593716378578279,
+      "hi": 19.43786029418021
+     },
+     "ideal_width": {
+      "n": 16,
+      "median": 60.24838509840869,
+      "lo": 52.20404638493284,
+      "hi": 66.68562409033052
+     },
+     "ideal_covers": 16,
+     "ideal_over_206": 16,
+     "shape_width": {
+      "n": 16,
+      "median": 35.496868301311196,
+      "lo": 6.755447198428385,
+      "hi": 83.2550756591952
+     }
+    },
+    "both": {
+     "sets": 16,
+     "offered": 240,
+     "accepted": 240,
+     "calls": {
+      "higher retention at lower speed": 16
+     },
+     "positive": 16,
+     "negative": 0,
+     "compared": 16,
+     "positive_with_motion": 10,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 16,
+      "median": 0.09981433579010035,
+      "lo": 0.08087761760436696,
+      "hi": 0.10984583568499684
+     },
+     "ideal": {
+      "n": 16,
+      "median": 238.54016805177642,
+      "lo": 197.86452560058743,
+      "hi": 295.45113307888784
+     },
+     "ideal_abs_error": {
+      "n": 16,
+      "median": 8.223050825926705,
+      "lo": 0.4839544783935139,
+      "hi": 19.40637098477191
+     },
+     "ideal_width": {
+      "n": 16,
+      "median": 69.63429911295286,
+      "lo": 59.86395028454734,
+      "hi": 82.33464825002403
+     },
+     "ideal_covers": 16,
+     "ideal_over_206": 8,
+     "shape_width": {
+      "n": 16,
+      "median": 83.77384479155059,
+      "lo": 12.424224443252626,
+      "hi": 149.2226196471149
+     }
+    },
+    "v-21": {
+     "sets": 16,
+     "offered": 240,
+     "accepted": 239,
+     "calls": {
+      "inconsistent apparent size or insufficient peak support": 16
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 0,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": null,
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    },
+    "v21": {
+     "sets": 16,
+     "offered": 240,
+     "accepted": 239,
+     "calls": {
+      "inconsistent apparent size or insufficient peak support": 15,
+      "setup or placement differs between recordings": 1
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 0,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": null,
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    },
+    "v-14": {
+     "sets": 16,
+     "offered": 240,
+     "accepted": 239,
+     "calls": {
+      "inconsistent apparent size or insufficient peak support": 16
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 0,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": null,
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    },
+    "v14": {
+     "sets": 16,
+     "offered": 240,
+     "accepted": 239,
+     "calls": {
+      "inconsistent apparent size or insufficient peak support": 15,
+      "setup or placement differs between recordings": 1
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 0,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": null,
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    },
+    "v-7": {
+     "sets": 16,
+     "offered": 240,
+     "accepted": 239,
+     "calls": {
+      "inconsistent apparent size or insufficient peak support": 14,
+      "unresolved": 2
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 2,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 2,
+      "median": 0.012071245595247804,
+      "lo": 0.009026190573093174,
+      "hi": 0.015116300617402434
+     },
+     "ideal": {
+      "n": 2,
+      "median": 334.09724904078917,
+      "lo": 327.5783191324263,
+      "hi": 340.6161789491521
+     },
+     "ideal_abs_error": {
+      "n": 2,
+      "median": 7.097249040788,
+      "lo": 0.578319132425122,
+      "hi": 13.616178949150878
+     },
+     "ideal_width": {
+      "n": 2,
+      "median": 63.63864714789571,
+      "lo": 62.603430733065636,
+      "hi": 64.67386356272578
+     },
+     "ideal_covers": 2,
+     "ideal_over_206": 2,
+     "shape_width": {
+      "n": 2,
+      "median": 28.727057679515724,
+      "lo": 28.17000405581757,
+      "hi": 29.284111303213876
+     }
+    },
+    "v7": {
+     "sets": 16,
+     "offered": 240,
+     "accepted": 239,
+     "calls": {
+      "unresolved": 15,
+      "inconsistent apparent size or insufficient peak support": 1
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 15,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 15,
+      "median": 0.027713750865079323,
+      "lo": 0.018221407774308918,
+      "hi": 0.039044754089520906
+     },
+     "ideal": {
+      "n": 15,
+      "median": 279.3226663886412,
+      "lo": 242.9410947748221,
+      "hi": 348.06531224097347
+     },
+     "ideal_abs_error": {
+      "n": 15,
+      "median": 6.579013491130183,
+      "lo": 1.6827989350412054,
+      "hi": 21.065312240972276
+     },
+     "ideal_width": {
+      "n": 15,
+      "median": 62.39319760593784,
+      "lo": 53.082208897373675,
+      "hi": 72.21567695702498
+     },
+     "ideal_covers": 15,
+     "ideal_over_206": 15,
+     "shape_width": {
+      "n": 15,
+      "median": 39.260130803487755,
+      "lo": 6.755447198428385,
+      "hi": 83.2550756591952
+     }
+    },
+    "x-35": {
+     "sets": 16,
+     "offered": 240,
+     "accepted": 239,
+     "calls": {
+      "setup or placement differs between recordings": 10,
+      "unresolved": 6
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 6,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 6,
+      "median": 0.02913653782358777,
+      "lo": 0.01574209094770651,
+      "hi": 0.03967828947683327
+     },
+     "ideal": {
+      "n": 6,
+      "median": 287.12156852738616,
+      "lo": 252.82864462732002,
+      "hi": 328.0174807043363
+     },
+     "ideal_abs_error": {
+      "n": 6,
+      "median": 11.591770474246175,
+      "lo": 1.017480704335128,
+      "hi": 14.801565524657292
+     },
+     "ideal_width": {
+      "n": 6,
+      "median": 61.96771582070811,
+      "lo": 57.54472726191116,
+      "hi": 65.26892315275603
+     },
+     "ideal_covers": 6,
+     "ideal_over_206": 6,
+     "shape_width": {
+      "n": 6,
+      "median": 26.342995812988477,
+      "lo": 14.517263211099475,
+      "hi": 67.44384455935014
+     }
+    },
+    "x35": {
+     "sets": 16,
+     "offered": 240,
+     "accepted": 239,
+     "calls": {
+      "setup or placement differs between recordings": 16
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 0,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": null,
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    }
+   }
+  },
+  "depth_mjpg": {
+   "original": {
+    "disk": {
+     "sets": 4,
+     "offered": 60,
+     "accepted": 60,
+     "calls": {
+      "unresolved": 4
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 4,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 4,
+      "median": 0.008619877563487643,
+      "lo": 0.002500827045631593,
+      "hi": 0.01857313541039507
+     },
+     "ideal": {
+      "n": 4,
+      "median": 287.56672061217887,
+      "lo": 242.69184356151544,
+      "hi": 319.7429120993336
+     },
+     "ideal_abs_error": {
+      "n": 4,
+      "median": 5.1609256532013035,
+      "lo": 2.7628494786754345,
+      "hi": 7.257087900667614
+     },
+     "ideal_width": {
+      "n": 4,
+      "median": 60.38324945912042,
+      "lo": 52.00578857720171,
+      "hi": 64.59273603306264
+     },
+     "ideal_covers": 4,
+     "ideal_over_206": 4,
+     "shape_width": {
+      "n": 4,
+      "median": 47.59082689295391,
+      "lo": 4.873718049086335,
+      "hi": 111.25930384302828
+     }
+    },
+    "both": {
+     "sets": 4,
+     "offered": 60,
+     "accepted": 60,
+     "calls": {
+      "higher retention at lower speed": 4
+     },
+     "positive": 4,
+     "negative": 0,
+     "compared": 4,
+     "positive_with_motion": 3,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 4,
+      "median": 0.10056077456453777,
+      "lo": 0.08096831890470668,
+      "hi": 0.10334020643180086
+     },
+     "ideal": {
+      "n": 4,
+      "median": 238.01549935104535,
+      "lo": 196.72863294996623,
+      "hi": 269.87530975288263
+     },
+     "ideal_abs_error": {
+      "n": 4,
+      "median": 4.6120238174807895,
+      "lo": 2.1565800620213906,
+      "hi": 6.1694523412332956
+     },
+     "ideal_width": {
+      "n": 4,
+      "median": 69.63778742872015,
+      "lo": 58.85332092355574,
+      "hi": 75.97516741168963
+     },
+     "ideal_covers": 4,
+     "ideal_over_206": 2,
+     "shape_width": {
+      "n": 4,
+      "median": 110.20559520363584,
+      "lo": 60.41304030333893,
+      "hi": 177.77217055429915
+     }
+    },
+    "v-21": {
+     "sets": 4,
+     "offered": 60,
+     "accepted": 60,
+     "calls": {
+      "unresolved": 4
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 4,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 4,
+      "median": 0.02844340953764235,
+      "lo": 0.018464785737164924,
+      "hi": 0.04969423819756902
+     },
+     "ideal": {
+      "n": 4,
+      "median": 287.65487173186887,
+      "lo": 242.69184356151544,
+      "hi": 320.1864024619325
+     },
+     "ideal_abs_error": {
+      "n": 4,
+      "median": 5.249076772891357,
+      "lo": 2.7628494786754345,
+      "hi": 6.813597538068677
+     },
+     "ideal_width": {
+      "n": 4,
+      "median": 65.05777802878622,
+      "lo": 53.43593738989438,
+      "hi": 69.49119308719918
+     },
+     "ideal_covers": 4,
+     "ideal_over_206": 4,
+     "shape_width": {
+      "n": 4,
+      "median": 47.59082689295391,
+      "lo": 4.873718049086335,
+      "hi": 111.25930384302828
+     }
+    },
+    "v21": {
+     "sets": 4,
+     "offered": 60,
+     "accepted": 52,
+     "calls": {
+      "higher retention at lower speed": 3,
+      "insufficient slow and fast observations": 1
+     },
+     "positive": 3,
+     "negative": 0,
+     "compared": 3,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 3,
+      "median": 0.08923680579077953,
+      "lo": 0.07888743761007189,
+      "hi": 0.09515229794356894
+     },
+     "ideal": {
+      "n": 3,
+      "median": 272.57390150526476,
+      "lo": 242.69184356151544,
+      "hi": 323.5011779043331
+     },
+     "ideal_abs_error": {
+      "n": 3,
+      "median": 3.4988220956681175,
+      "lo": 2.7628494786754345,
+      "hi": 4.670287047433533
+     },
+     "ideal_width": {
+      "n": 3,
+      "median": 68.58001927781632,
+      "lo": 56.77984784863992,
+      "hi": 106.74218308594874
+     },
+     "ideal_covers": 3,
+     "ideal_over_206": 3,
+     "shape_width": {
+      "n": 3,
+      "median": 80.85391968214651,
+      "lo": 14.327734103761316,
+      "hi": 111.25930384302828
+     }
+    }
+   },
+   "guarded": {
+    "disk": {
+     "sets": 4,
+     "offered": 60,
+     "accepted": 60,
+     "calls": {
+      "unresolved": 4
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 4,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 4,
+      "median": 0.008619877563487643,
+      "lo": 0.002500827045631593,
+      "hi": 0.01857313541039507
+     },
+     "ideal": {
+      "n": 4,
+      "median": 287.56672061217887,
+      "lo": 242.69184356151544,
+      "hi": 319.7429120993336
+     },
+     "ideal_abs_error": {
+      "n": 4,
+      "median": 5.1609256532013035,
+      "lo": 2.7628494786754345,
+      "hi": 7.257087900667614
+     },
+     "ideal_width": {
+      "n": 4,
+      "median": 60.38324945912042,
+      "lo": 52.00578857720171,
+      "hi": 64.59273603306264
+     },
+     "ideal_covers": 4,
+     "ideal_over_206": 4,
+     "shape_width": {
+      "n": 4,
+      "median": 47.59082689295391,
+      "lo": 4.873718049086335,
+      "hi": 111.25930384302828
+     }
+    },
+    "both": {
+     "sets": 4,
+     "offered": 60,
+     "accepted": 60,
+     "calls": {
+      "higher retention at lower speed": 4
+     },
+     "positive": 4,
+     "negative": 0,
+     "compared": 4,
+     "positive_with_motion": 3,
+     "negative_with_motion": 0,
+     "delta": {
+      "n": 4,
+      "median": 0.10056077456453777,
+      "lo": 0.08096831890470668,
+      "hi": 0.10334020643180086
+     },
+     "ideal": {
+      "n": 4,
+      "median": 238.01549935104535,
+      "lo": 196.72863294996623,
+      "hi": 269.87530975288263
+     },
+     "ideal_abs_error": {
+      "n": 4,
+      "median": 4.6120238174807895,
+      "lo": 2.1565800620213906,
+      "hi": 6.1694523412332956
+     },
+     "ideal_width": {
+      "n": 4,
+      "median": 69.63778742872015,
+      "lo": 58.85332092355574,
+      "hi": 75.97516741168963
+     },
+     "ideal_covers": 4,
+     "ideal_over_206": 2,
+     "shape_width": {
+      "n": 4,
+      "median": 110.20559520363584,
+      "lo": 60.41304030333893,
+      "hi": 177.77217055429915
+     }
+    },
+    "v-21": {
+     "sets": 4,
+     "offered": 60,
+     "accepted": 60,
+     "calls": {
+      "inconsistent apparent size or insufficient peak support": 4
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 0,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": null,
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    },
+    "v21": {
+     "sets": 4,
+     "offered": 60,
+     "accepted": 52,
+     "calls": {
+      "inconsistent apparent size or insufficient peak support": 3,
+      "insufficient slow and fast observations": 1
+     },
+     "positive": 0,
+     "negative": 0,
+     "compared": 0,
+     "positive_with_motion": 0,
+     "negative_with_motion": 0,
+     "delta": null,
+     "ideal": null,
+     "ideal_abs_error": null,
+     "ideal_width": null,
+     "ideal_covers": 0,
+     "ideal_over_206": 0,
+     "shape_width": null
+    }
+   }
+  }
+ },
+ "gates": {
+  "proxy": {
+   "initial_geometry": true,
+   "independent_depth": true
+  },
+  "mjpg": {
+   "initial_geometry": true,
+   "independent_depth": true
+  }
+ },
+ "cpu": {
+  "initial_depth_proxy": 12.189805217,
+  "lift": 0.00466357700000003,
+  "pilot": 39.905427767,
+  "avi": 31.588223522,
+  "proxy": 11.797702883,
+  "mjpg": 312.111757555,
+  "depth_proxy": 15.433961638,
+  "depth_mjpg": 212.928794907,
+  "score": 2.846663344
+ },
+ "parent_cpu": 638.80700041
+}

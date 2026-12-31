@@ -1,0 +1,5 @@
+# Second practice decision
+
+The first batch brought the lower contact inwards but displaced valuable vertical or forward speed. Both central failures scored zero nominal wins in 153 trials each. The archived first-arm positions were at the lower shoulder and elbow limits before the strike. Negative increments in an early pulse are lost at that stop. The wrist can still change without moving those joints.
+
+Limit the next adjustment to deep signed warnings (≥44 mm lower displacement) on long arrivals (>480 ms at cue). Train one symmetric residual in a coordinate system moving with the *later optical arrival*. Put earlier compensation into wrist flexion and shift shoulder/elbow rate within the closing phase, preserving or increasing terminal speed. Fit a common direction by direct native evaluations of the two difficult cases, including ±2 mm perturbations for the most promising. Evaluate selected rates with dense ±2 mm grades, clearance and responsive prefixes before making any transfer claim.

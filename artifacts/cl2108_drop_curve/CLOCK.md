@@ -1,0 +1,5 @@
+# Supplementary timestamp sensitivity
+
+Host receipt times can differ from capture time. The [Achterhold et al. dataset documentation](https://github.com/EmbodiedVision/tabletennis-spin-impacts#data-format) explicitly distinguishes the measurement PC timestamps from 180 Hz frame indices in their own system. That data describes a launcher and does not measure this blade. Use this distinction to test the effect of irregular receipt times in our own rendered nominal clips. The main study varied frame cadence and had a fixed delay per camera.
+
+Using the same already selected nominal MJPG sets, add a fixed 40 ms timestamp shift in a control and independently add uniform ±5 or ±10 ms to individual shifted frame stamps. Use paired seed 210807 and preserve the original per-frame time between stamp and sample wherever consistent with chronological sampling. Re-score the guarded reviewer on exactly the same marks. Compare set availability, trend decisions and ideal speed error. This is a retrospective sensitivity, with no new fitting, selection or status threshold. Do not infer actual camera jitter or real measurement accuracy.
