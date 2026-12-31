@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'unsafe-inline'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; img-src 'none'; media-src 'none'; worker-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Practice arm · SO-101</title>
+<style>__STYLE__</style>
+</head><body>
+<div class="wrap">
+<header>
+  <div class="name"><svg viewBox="0 0 40 40" width="42" height="42" aria-hidden="true">
+    <rect x="0" y="0" width="40" height="40" rx="11" fill="#103b33"/><path d="M7 29 Q12 1 20 25 Q24 12 30 21" fill="none" stroke="#dcf4c9" stroke-width="2.2" stroke-linecap="round"/><circle cx="30" cy="21" r="3.8" fill="#ffb269"/></svg>
+    <div><h1>Practice arm</h1><span class="kicker">SO-101 &nbsp; / &nbsp; Offline simulation</span></div>
+  </div>
+  <div class="files"><button id="clear">Use example</button><button class="strong" id="open">Open local copies</button><input type="file" accept=".json" multiple id="files" aria-label="Ready v3 recordings" hidden></div>
+</header>
+<div class="intro"><span>Learn how an arm responds from saved movements. See how that changes a simulated ball drop.</span><button id="info">How it works</button></div>
+<div id="msg" role="status" aria-live="polite">Starting the local simulator…</div>
+<noscript>This file needs JavaScript and WebAssembly. Open the downloaded HTML in a current desktop browser.</noscript>
+<main>
+  <section class="record card" aria-labelledby="pastTitle">
+    <div class="kicker"><b>01</b> &nbsp; Saved measurements</div>
+    <h2 id="pastTitle">Learn the arm</h2>
+    <div id="origin"></div>
+    <div class="caption" id="meta"></div>
+    <div class="sliderText"><label for="learn">Use the first</label><output id="learned" for="learn"></output></div>
+    <input type="range" id="learn" min="0" max="18" step="1" value="18">
+    <div class="split lighten"><button id="prior">Table prior</button><button id="all">All recordings</button></div>
+    <div class="sectionLabel">Prediction error <span>encoder counts</span></div>
+    <div class="errors" id="errors">
+      <div class="pred"><span>Learning</span><strong id="p0">—</strong></div>
+      <div><span>Frozen</span><strong id="p1">—</strong></div>
+      <div><span>From zero</span><strong id="p2">—</strong></div>
+    </div>
+    <div class="plot"><canvas id="history" role="img" aria-label="Prediction error on each recording, measured before learning from it"></canvas></div>
+    <p class="caption" id="basis"></p>
+    <div class="delay"><span>Estimated acknowledgment delay</span><b id="lag">—</b></div>
+    <details id="imports"><summary>What can I open?</summary>
+      <p>Drop numbered Ready v3 JSON copies here or use Open local copies. Choose one uninterrupted session in numeric order, up to 32 files. Each must be at most 32 MiB and the total at most 64 MiB. No video. Gaps and interruptions are excluded.</p>
+      <p>Runs in memory. No upload, saved changes or connection to the arm. Use example to discard your session.</p>
+      <div id="issueList"></div>
+    </details>
+  </section>
+  <section class="live card" aria-labelledby="simTitle">
+    <div class="liveTop">
+      <div><div class="kicker"><b>02</b> &nbsp; Virtual drop</div><h2 id="simTitle">Watch the response</h2></div>
+      <div class="toggle" id="height" aria-label="Simulated drop height">
+        <button data-h="0" aria-pressed="false">Ordinary</button><button data-h="1" aria-pressed="true">+160 mm</button>
+      </div>
+    </div>
+    <div class="theatre" id="theatre">
+      <canvas id="view" role="img" aria-label="Side view of the arm, paddle and ball in simulation"></canvas>
+      <div class="over"><div id="state">Ready</div><span id="elapsed"></span></div>
+      <div class="under"><span id="viewid"></span><span id="heads"></span></div>
+    </div>
+    <div class="playback">
+      <button id="play" class="strong" aria-label="Play simulation">Play</button>
+      <div class="seekbar"><div id="markers" aria-hidden="true"></div><input type="range" id="time" min="0" max="1000" value="0" step="1" aria-label="Simulation time in milliseconds"></div>
+      <select id="speed" aria-label="Playback speed"><option value=".125">⅛×</option><option value=".25" selected>¼×</option><option value=".5">½×</option><option value="1">1×</option></select>
+    </div>
+    <div class="metrics"><div><span>Contacts</span><strong id="nHits">—</strong></div><div><span>Powered</span><strong id="nGood">—</strong></div><div><span>Path during hold</span><strong id="coast">—</strong></div></div>
+    <div class="caption" id="why"></div>
+  </section>
+  <section class="card sweep" aria-labelledby="sweepTitle">
+    <div class="kicker"><b>03</b> &nbsp; 64 simulated drops</div>
+    <h2 id="sweepTitle">Compare optical memory</h2>
+    <div class="tableWrap"><table><thead><tr><th>Memory</th><th>≥1</th><th>≥2</th><th>≥3</th><th>Held path</th></tr></thead><tbody id="results"></tbody></table></div>
+    <p class="caption">Choose a row, then a drop. Each grid row repeats eight releases under a different set of assumptions. Numbers count consecutive powered bounces.</p>
+    <div id="grid" aria-label="Choose a drop from the simulated panel"></div>
+    <div class="split shortcuts"><button id="back" aria-label="Previous drop">← Prev</button><button id="peak">Longest run</button><button id="next" aria-label="Next drop">Next →</button></div>
+  </section>
+  <section class="card scope">
+    <div class="kicker"><b>04</b> &nbsp; Movement and contact</div>
+    <div class="split"><h2>Joint response</h2><select id="joint" aria-label="Pitch joint"><option value="0">Shoulder</option><option value="1">Elbow</option><option value="2">Wrist</option></select></div>
+    <div id="kind" class="toggle" aria-label="Source of joint readings"><button id="virt" aria-pressed="true">Virtual drop</button><button id="actual" aria-pressed="false">Last recording</button></div>
+    <div class="key" id="simKey"><span class="stroke actual">Simulated encoder</span><span class="stroke issued">Target</span><span class="stroke hold">500 ms hold</span></div>
+    <div class="key" id="actualKey" hidden><span class="stroke actual">Measured</span><span class="stroke issued">Prediction</span><span class="stroke frozen">Table prior</span></div>
+    <div class="strip"><canvas id="trace" role="img" aria-label="Joint positions in encoder counts over time"></canvas></div>
+    <div class="caption" id="readout"></div>
+    <div class="split eventHeading"><h3>Simulated contacts</h3><span class="caption">Select a time</span></div>
+    <div class="tableWrap detail"><table><thead><tr><th>Time</th><th>Face speed</th><th>Clearance¹</th><th>Result</th></tr></thead><tbody id="events"></tbody></table></div>
+    <p class="caption">¹ Maximum simultaneous rise and gap following each contact. The first impact is excluded. Each subsequent hit must exceed 50 mm/s upward and reach 45 mm for both rise and separation.</p>
+  </section>
+</main>
+<section class="notes card" id="details">
+  <h2 tabindex="-1" id="explain">What this can tell you</h2>
+  <div class="cols">
+    <div><h3>Recorded response</h3><p>The model starts with knowledge from simulated table tennis. It predicts three joint readings from changes to earlier acknowledged targets. It first scores a whole recording, then learns from it. Frozen keeps the table estimate. From zero learns without that head start. The recording plot pairs each next reading with its advance forecast and shows both at the recorded sample time.</p></div>
+    <div><h3>Simulated movement</h3><p>The fitted response changes how the virtual arm moves. The bounce controller has practiced bouncing. It sends joint increments at 30 Hz using delayed side-view marks and encoder readings. This is a simplified optical model. A moving wrist camera and raw images are outside this test.</p></div>
+    <div><h3>Separate lessons</h3><p>Carry remembers the visible effect of movement between the eight drops in one setup. Reset relearns on every drop. Off disables those updates. None changes the recorded body model. Each simulation starts settled, and the shaded hold shows travel after the target stops changing.</p></div>
+  </div>
+  <div class="warning">For offline study only. These results cannot establish physical contact, hand clearance, stopping distance or readiness to move a real arm.</div>
+</section>
+<footer><span>SO-101 &nbsp; / &nbsp; Practice arm &nbsp; · &nbsp; CL2145</span><span>No network or device access</span></footer>
+</div>
+<div id="drop" hidden>Drop a batch of numbered Ready v3 JSON copies</div>
+<script type="application/json" id="dataset">__DATA__</script>
+<script type="application/octet-stream" id="module">__BINARY__</script>
+<script>__ENGINE__</script>
+<script>__LOADER__</script>
+<script>__JS__</script>
+</body></html>

@@ -2,6 +2,8 @@
 
 ## Current checkpoint · December 31 · CL2136
 
+**Offline tool available.** [Practice arm](../../artifacts/cl2145_practice_arm/README.md) packages the [CL2143 arm model](../../artifacts/cl2143_personal_court/README.md) and [CL2144 recording checks](../../artifacts/cl2144_ready_path/README.md) as [one local file](../../artifacts/cl2145_practice_arm/practice-arm.html). Inspect predictions on saved arm movements and a separate simulation with those fitted responses. No hardware access or assessment of release.
+
 **On table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 712 dependency paths checked and 50 tests run together. Offline simulations and tools only. No physical profile, launcher, private data, existing player or protected launch changes.
 
 **What reaches the controller.** [CL2134](../../artifacts/cl2134_ready_optics/README.md) adds a [standalone timing reviewer](../../artifacts/cl2134_ready_optics/ready-optics.pyz) for offline copies of Ready v3 logs, optional matching DropClips and an included synthetic example. First turn or its absence agreed on all 576 simulated histories. No wrist, no turn. Still triggered on five of 16 supported descents. No evidence of physical release, return or clearance.
