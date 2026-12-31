@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2112
+## Current checkpoint · December 31 · CL2118
+
+**On table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Verified 998 dependency paths and 57 tests. All offline. No hardware, private data, motor settings, launcher, standard-player or protected-launch changes.
+
+**Lengthening matches.** [CL2117](../../artifacts/cl2117_low_return/README.md) transferred the acquired drive to low returns on 63 archived CL2109 approaches with 60 legal vs 44 earlier. [CL2118](../../artifacts/cl2118_crosscourt/README.md) gained four without displacement across 265 later rejoin approaches. Measured jerk went up for both. Test low transfer first in new complete games with separate online and frozen players. [CL2113](../../artifacts/cl2113_high_drive/README.md) gained ten on high forehands in practice but lost four on 35 later flights. A ±1 mm hidden height sweep changed crossing height by a median 75 mm. Use early shared preparation and test whether the player can correct using fresh ascent information. Most recent verified online matches are in [CL2109](../../artifacts/cl2109_rally_boundary/README.md).
+
+**Rehearse offline.** [CL2114](../../artifacts/cl2114_rehearsal/README.md) includes a standalone Python program reproducing all 26,880 relevant simulated decisions including 3,115 face and 286 curve updates. On earlier activated Ready examples commands already differed a median 167 ms before the new cue. The held reversal example triggered with fingers closed. The program cannot issue any movement.
+
+**Power and smoothness.** [CL2115](../../artifacts/cl2115_grip_cycle/README.md) found insufficient rise at all eleven fourth contacts after two full lifts on higher CL2111 offers. Raising simulated rotational participation gave five triples and six frozen but fit later measured movement less well. [CL2116](../../artifacts/cl2116_predictive_hand/README.md) used learned motion forecasts to reduce mean measured jerk per speed from 618 to 573 on 32 rendered cases, with 11 pairs vs 14 earlier. No change to the grip or player.
+
+## Earlier checkpoint · December 31 · CL2112
 
 **On table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Offline work. Verified 872 dependency paths and 25 tests. No hardware, private data, live launcher, settings, standard-player or protected-launch changes.
 

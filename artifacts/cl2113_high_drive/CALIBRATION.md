@@ -1,0 +1,5 @@
+# CL2113 · Center the stroke
+
+Uncalibrated direct imitation returned 27 of 35 in practice, losing four prior wins. Refitting without each panel gave 24 and lost five. All eight full-fit errors were on or beyond the rim. For side-aligned arrivals the ball was 47–80 mm outward of the paddle at closest approach on these errors. Around a representative .73 radian yaw, increasing yaw .10 rad and decreasing roll .10 rad extends the paddle about 14 mm while preserving horizontal face angle. Test 12 signed yaw/roll pairs on that diagonal and 36 signed coordination variations with small synchronized wrist pitch, terminal speed and timing changes. Apply the same change to all 35. No per-flight selections.
+
+Keep the 12 best offsets on nominal legal count, ties by retained wins and table and paddle margin. Include an unaltered arm. Rank by retained wins then all-seven legal count, total legal, nominal legal, margin and smaller offsets. Compare the locked result on a disjoint panel only if it preserves nominal practice wins. Record timing and actual motor smoothness. No additional calibration after opening.

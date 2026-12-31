@@ -1,0 +1,7 @@
+# CL2113 · Explain the failed transfer
+
+The locked smooth read displaced four of 30 wins without a gain. The direct diagnostic displaced two. Of 16 affected validation flights, 15 already succeeded with the held drive. The test failed the primary retention requirement. Stop before the costly responsive comparison. The first reserve setup was stopped without a trial result. Neither arm will be tuned or admitted. Keep both sets of native cut results.
+
+Three smooth losses came on rightward arrivals at about 23–26 cm offset. The last was a lower, centered contact. The upper practice faults appeared to be underpredicted in height by about 40 mm at the nominal plane. Quantify cue ambiguity and late evidence on all 136. Use the observed optical trajectory and future flight for diagnosis alone. Compare early cue estimates against a second post-bounce packet and measure how much movement is still possible.
+
+For the 35 affected practice arrivals only, repeat the archived physical cut while moving the incoming center vertically by −4 to 4 mm in .5 mm increments. Keep both cue and movement fixed. Check the old ±1 mm grades. Compare the range of actual bounce velocities and crossing heights, and whether the same fixed motion can survive the entire family. Separately refit an offline reverse-face teacher with knowledge of each new flight and evaluate it at that perturbed cut. It supplies an example of recoverability with accurate motion and flight knowledge, with no guarantee of optimality. No policy fitting, held-out interventions or new games.

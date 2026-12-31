@@ -1,0 +1,5 @@
+# Check the estimator on the alternative and the nuisance modes
+
+CL2111 supplied rendered MJPG only for the default mechanism. Its 32/32 positive calls for the five-way rule do not establish separation. Reuse its two historical interpretations i=0 and 4, including the development pilots, and render the .93 loaded hypothesis on the same camera generators and CL2111 carry and fully frozen. This is an observation challenge with only 16 matched releases per player. Keep public start and expiry. Require correct reissue of all decisions, count simultaneous 45/50 mm and any displaced wins, and compare the alternative optical scores on carry. The nominal rendered arm had no angular kick. Keep the separate projected loaded comparison for causal interpretation.
+
+Add the prior 192 projected carry logs with rigid, mild and strong as negative controls for the two-way reader. Preserve the threshold, noise condition and score. Count a binary answer on any of those as false identification of membership, even if the selected gain is close. Reject that two-way rule as a deployment test if it makes any false call. Report the wider screen including all five responses.

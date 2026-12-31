@@ -1,0 +1,7 @@
+# CL2113 · Acquire coordinated corrections
+
+The direct imitation had 27 legal returns with four lost wins. Of 97 shared movements on these practice flights, the largest nominal return count was 28, losing two. The shortlist was formed using retention against hold. The last ranking in the pilot actually protected the first shortlisted movement (unadjusted imitation). It kept zero offset. No candidate preserved all prior returns under either ranking. The common displacement was insufficient.
+
+Try fitting the same nine inputs and eleven outputs against measured movement response. Record training poses from archived fixed-action simulation, compare opposite small changes around each proposed movement, and estimate the change in face centering, direction and departure per unit of endpoint movement. Fit a regularized least squares correction shared across practice, using an optical arm and native flight to value contact conditions before impact. This uses finite measured changes only. The learned player still performs a single matrix readout. No simulated body, offline grade, archived flight, perturbation, or identifier enters its input.
+
+One exercise of up to 12 iterations, with no additional support or input changes. Compare the iterations on nominal and six shifted checks. Protect held nominal wins first, then prefer all-seven wins, total checks, nominal count and paddle centering. Only proceed for nominal retention with positive net returns. No opening of the reserved arm before locking.

@@ -1,0 +1,3 @@
+# What about the original fall height?
+
+The higher starts showed four loaded eights at 3.12 Hz, original decay and high participation. Check all 64 ordinary CL2111 carry command windows. Same post-turn activation from the archive, counts before archived expiry and on the long simulation. No re-estimated optical starts and no grant of motion on waits. Repeat the loaded search with the standard .33, high .93 at the same frequency and decay, and strong external .93 at 3.8 Hz with lower decay. All are mechanical diagnostics. A miss here could reflect a smaller initial energy reserve, shorter lead, initial drift or failure of the finite solver.
