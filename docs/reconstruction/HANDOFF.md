@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2067
+## Current checkpoint · December 31 · CL2070
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Verified 415 source and evidence paths and 21 tests. Public offline work only. Hardware, launcher, standard players, private data and protected trials unchanged.
+
+**The first return.** [CL2070](../../artifacts/cl2070_passive_turn/README.md) tested waiting for a ball reversal before the first movement. Of 60 releases, 59 recognized, 22 powered opening returns, zero pairs vs six on the earlier paired view. All 24 new supported reversals triggered the detector. The later motion teacher also failed to find pairs. Retain [the timing reader](../../scripts/continual/passive_turn70_wait.py) for offline reviews. Do not use this as physical authorization. [CL2069](../../artifacts/cl2069_whole_drive/README.md) reached 13 triples on 144 mixed offers vs nine frozen, at the expense of two pairs. No desk triple. The shoulder was free on all 54 second contacts but only ten of 37 powered openings reached the blade a third time. Check whether an earlier change to the arm's position and the first deflection can address this.
+
+**High shots.** [CL2068](../../artifacts/cl2068_rival_rise/README.md) saved five local high shots in development with no nominal losses. On CL2063 carry two were saved, one displaced. On fully reactive follow-ups one fewer successful successor, pressure narrowed and the opponent needed more fallbacks. Reject. Separate net clearance from rim errors next. No new fresh match claim.
+
+## Earlier checkpoint · December 31 · CL2067
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Verified 425 source and evidence paths and 31 tests. Offline only. No live, private, hardware, standard-player or protected-trial changes.
 

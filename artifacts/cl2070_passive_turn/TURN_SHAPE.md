@@ -1,0 +1,5 @@
+# Post hoc question about the near-face false cues
+
+After finding 24 false cues in 24 supported reversals, check whether waiting for one more side mark identifies a sharp kink at the expected height. No change to the tested motor or onset. The incoming gravity fit predicts a crossing and its speed. Fit an independent outgoing line after removing gravity from the first rising point and the next accepted mark within 100 ms. Intersect it with the incoming line. Record inferred center height minus 26 mm, including missing evidence. Show sensitivity at 5 and 10 mm absolute discrepancy without fitting a tolerance. A camera roll, mistimed point or variable distance to the camera can change this projected height.
+
+Separately report requiring that the earlier CL2041 hand-appearance cue had occurred no later than the original turn. Do not supply a later signal to an earlier action. Reuse the stationary panels including the new adversaries and 13-read cutoff. These are explanatory comparisons on observed data, not independent validation. A perfect unresolved copy remains indistinguishable.
