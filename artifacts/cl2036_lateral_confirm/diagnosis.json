@@ -1,0 +1,874 @@
+{
+  "panels": {
+    "absent": {
+      "same": {
+        "speed_mm_s": {
+          "n": 85,
+          "means": [
+            108.57382335291165,
+            85.66536113830928
+          ],
+          "medians": [
+            97.66961731365674,
+            68.18974591737526
+          ],
+          "lower": 6,
+          "higher": 52
+        },
+        "both_pairs": 13,
+        "fourth": [
+          9,
+          13
+        ],
+        "radius_mm": {
+          "n": 9,
+          "means": [
+            49.64129411338612,
+            30.700363386739436
+          ],
+          "medians": [
+            50.22875270841541,
+            29.120194515483593
+          ],
+          "lower": 2,
+          "higher": 7
+        },
+        "gain": {
+          "later_or_missing": 5
+        },
+        "loss": {
+          "slow": 1
+        },
+        "changes": [
+          {
+            "room": 9,
+            "offer": 3,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 9,
+            "offer": 4,
+            "change": -1,
+            "issue": "slow"
+          },
+          {
+            "room": 14,
+            "offer": 5,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 6,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 9,
+            "offer": 8,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 8,
+            "change": 1,
+            "issue": "later_or_missing"
+          }
+        ]
+      },
+      "early": {
+        "speed_mm_s": {
+          "n": 80,
+          "means": [
+            102.68406523418722,
+            82.09499760809824
+          ],
+          "medians": [
+            105.91079252247913,
+            77.44807781294917
+          ],
+          "lower": 10,
+          "higher": 43
+        },
+        "both_pairs": 8,
+        "fourth": [
+          3,
+          8
+        ],
+        "radius_mm": {
+          "n": 3,
+          "means": [
+            47.762742358336006,
+            27.56969891072139
+          ],
+          "medians": [
+            34.26040217336085,
+            29.644186686457058
+          ],
+          "lower": 0,
+          "higher": 3
+        },
+        "gain": {
+          "later_or_missing": 7
+        },
+        "loss": {},
+        "changes": [
+          {
+            "room": 14,
+            "offer": 2,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 9,
+            "offer": 3,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 5,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 6,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 7,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 9,
+            "offer": 8,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 8,
+            "change": 1,
+            "issue": "later_or_missing"
+          }
+        ]
+      },
+      "late": {
+        "speed_mm_s": {
+          "n": 79,
+          "means": [
+            109.4089364203081,
+            86.4504811239997
+          ],
+          "medians": [
+            103.8773231071178,
+            71.74589149391966
+          ],
+          "lower": 8,
+          "higher": 48
+        },
+        "both_pairs": 19,
+        "fourth": [
+          11,
+          19
+        ],
+        "radius_mm": {
+          "n": 11,
+          "means": [
+            47.37949005459077,
+            33.10517642293464
+          ],
+          "medians": [
+            52.578038788648456,
+            31.958268308913013
+          ],
+          "lower": 3,
+          "higher": 8
+        },
+        "gain": {
+          "later_or_missing": 8,
+          "gap": 1
+        },
+        "loss": {
+          "gap": 1
+        },
+        "changes": [
+          {
+            "room": 9,
+            "offer": 2,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 9,
+            "offer": 3,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 3,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 6,
+            "offer": 4,
+            "change": 1,
+            "issue": "gap"
+          },
+          {
+            "room": 9,
+            "offer": 4,
+            "change": -1,
+            "issue": "gap"
+          },
+          {
+            "room": 14,
+            "offer": 4,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 5,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 6,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 9,
+            "offer": 8,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 8,
+            "change": 1,
+            "issue": "later_or_missing"
+          }
+        ]
+      },
+      "desk": {
+        "speed_mm_s": {
+          "n": 79,
+          "means": [
+            112.66364607538351,
+            94.54082840124069
+          ],
+          "medians": [
+            111.6587413925073,
+            85.08568028960832
+          ],
+          "lower": 10,
+          "higher": 43
+        },
+        "both_pairs": 21,
+        "fourth": [
+          12,
+          18
+        ],
+        "radius_mm": {
+          "n": 12,
+          "means": [
+            45.46763369609354,
+            35.441192599863314
+          ],
+          "medians": [
+            40.787541246274216,
+            27.491554739008492
+          ],
+          "lower": 2,
+          "higher": 9
+        },
+        "gain": {
+          "later_or_missing": 6,
+          "low": 1,
+          "slow": 1
+        },
+        "loss": {},
+        "changes": [
+          {
+            "room": 14,
+            "offer": 3,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 6,
+            "offer": 4,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 4,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 5,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 6,
+            "offer": 7,
+            "change": 1,
+            "issue": "low"
+          },
+          {
+            "room": 14,
+            "offer": 7,
+            "change": 1,
+            "issue": "slow"
+          },
+          {
+            "room": 9,
+            "offer": 8,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 8,
+            "change": 1,
+            "issue": "later_or_missing"
+          }
+        ]
+      }
+    },
+    "image": {
+      "same": {
+        "speed_mm_s": {
+          "n": 87,
+          "means": [
+            82.70497731873581,
+            80.24282714484208
+          ],
+          "medians": [
+            71.5448266512598,
+            72.0704706274583
+          ],
+          "lower": 28,
+          "higher": 35
+        },
+        "both_pairs": 16,
+        "fourth": [
+          16,
+          16
+        ],
+        "radius_mm": {
+          "n": 16,
+          "means": [
+            39.769134981437915,
+            39.080845727304975
+          ],
+          "medians": [
+            40.72042574345403,
+            38.894285519492264
+          ],
+          "lower": 7,
+          "higher": 9
+        },
+        "gain": {},
+        "loss": {
+          "later_or_missing": 1
+        },
+        "changes": [
+          {
+            "room": 9,
+            "offer": 5,
+            "change": -1,
+            "issue": "later_or_missing"
+          }
+        ]
+      },
+      "early": {
+        "speed_mm_s": {
+          "n": 83,
+          "means": [
+            80.40832880767853,
+            78.50145717727888
+          ],
+          "medians": [
+            72.83330839468653,
+            63.75856820713936
+          ],
+          "lower": 20,
+          "higher": 32
+        },
+        "both_pairs": 11,
+        "fourth": [
+          10,
+          11
+        ],
+        "radius_mm": {
+          "n": 10,
+          "means": [
+            45.332687806707966,
+            44.63343030198846
+          ],
+          "medians": [
+            45.638785455412076,
+            40.57401454362575
+          ],
+          "lower": 5,
+          "higher": 5
+        },
+        "gain": {
+          "slow": 1
+        },
+        "loss": {
+          "gap": 1
+        },
+        "changes": [
+          {
+            "room": 14,
+            "offer": 2,
+            "change": 1,
+            "issue": "slow"
+          },
+          {
+            "room": 9,
+            "offer": 4,
+            "change": -1,
+            "issue": "gap"
+          }
+        ]
+      },
+      "late": {
+        "speed_mm_s": {
+          "n": 82,
+          "means": [
+            86.10752173616436,
+            80.79372501223241
+          ],
+          "medians": [
+            73.30406940080906,
+            68.77224868504409
+          ],
+          "lower": 22,
+          "higher": 34
+        },
+        "both_pairs": 20,
+        "fourth": [
+          20,
+          18
+        ],
+        "radius_mm": {
+          "n": 18,
+          "means": [
+            39.22782356153368,
+            34.74276532814844
+          ],
+          "medians": [
+            39.93510924248801,
+            34.86888304108045
+          ],
+          "lower": 6,
+          "higher": 11
+        },
+        "gain": {
+          "slow": 1
+        },
+        "loss": {
+          "gap": 1,
+          "later_or_missing": 2
+        },
+        "changes": [
+          {
+            "room": 9,
+            "offer": 2,
+            "change": 1,
+            "issue": "slow"
+          },
+          {
+            "room": 9,
+            "offer": 4,
+            "change": -1,
+            "issue": "gap"
+          },
+          {
+            "room": 14,
+            "offer": 4,
+            "change": -1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 9,
+            "offer": 5,
+            "change": -1,
+            "issue": "later_or_missing"
+          }
+        ]
+      },
+      "desk": {
+        "speed_mm_s": {
+          "n": 80,
+          "means": [
+            93.92840704716114,
+            86.81954475694144
+          ],
+          "medians": [
+            83.25625914132726,
+            75.7310327007223
+          ],
+          "lower": 18,
+          "higher": 36
+        },
+        "both_pairs": 27,
+        "fourth": [
+          22,
+          23
+        ],
+        "radius_mm": {
+          "n": 22,
+          "means": [
+            36.17250488297336,
+            37.43667971301101
+          ],
+          "medians": [
+            37.649687312849444,
+            36.449368962744
+          ],
+          "lower": 12,
+          "higher": 10
+        },
+        "gain": {
+          "slow": 2,
+          "later_or_missing": 1
+        },
+        "loss": {},
+        "changes": [
+          {
+            "room": 14,
+            "offer": 4,
+            "change": 1,
+            "issue": "slow"
+          },
+          {
+            "room": 14,
+            "offer": 5,
+            "change": 1,
+            "issue": "slow"
+          },
+          {
+            "room": 14,
+            "offer": 7,
+            "change": 1,
+            "issue": "later_or_missing"
+          }
+        ]
+      }
+    },
+    "biased": {
+      "same": {
+        "speed_mm_s": {
+          "n": 85,
+          "means": [
+            103.44142170947254,
+            86.76512051668641
+          ],
+          "medians": [
+            92.8796085086566,
+            74.70790042219382
+          ],
+          "lower": 7,
+          "higher": 48
+        },
+        "both_pairs": 15,
+        "fourth": [
+          8,
+          12
+        ],
+        "radius_mm": {
+          "n": 8,
+          "means": [
+            41.04002635688465,
+            30.569961159244617
+          ],
+          "medians": [
+            46.35575537167051,
+            26.718541684499286
+          ],
+          "lower": 2,
+          "higher": 4
+        },
+        "gain": {
+          "later_or_missing": 3
+        },
+        "loss": {},
+        "changes": [
+          {
+            "room": 14,
+            "offer": 5,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 6,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 8,
+            "change": 1,
+            "issue": "later_or_missing"
+          }
+        ]
+      },
+      "early": {
+        "speed_mm_s": {
+          "n": 79,
+          "means": [
+            98.18694111788528,
+            81.40079845440741
+          ],
+          "medians": [
+            94.05757972403771,
+            73.7902057317041
+          ],
+          "lower": 8,
+          "higher": 43
+        },
+        "both_pairs": 7,
+        "fourth": [
+          3,
+          6
+        ],
+        "radius_mm": {
+          "n": 3,
+          "means": [
+            56.40215482987973,
+            41.41490067569216
+          ],
+          "medians": [
+            58.74560767941948,
+            47.063517062837995
+          ],
+          "lower": 0,
+          "higher": 3
+        },
+        "gain": {
+          "later_or_missing": 3,
+          "slow": 1
+        },
+        "loss": {},
+        "changes": [
+          {
+            "room": 14,
+            "offer": 5,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 6,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 7,
+            "change": 1,
+            "issue": "slow"
+          },
+          {
+            "room": 14,
+            "offer": 8,
+            "change": 1,
+            "issue": "later_or_missing"
+          }
+        ]
+      },
+      "late": {
+        "speed_mm_s": {
+          "n": 80,
+          "means": [
+            103.89910320477638,
+            86.09874453752357
+          ],
+          "medians": [
+            96.52820297810194,
+            76.46896005302175
+          ],
+          "lower": 8,
+          "higher": 48
+        },
+        "both_pairs": 20,
+        "fourth": [
+          12,
+          18
+        ],
+        "radius_mm": {
+          "n": 12,
+          "means": [
+            39.72360976217573,
+            29.49062138668226
+          ],
+          "medians": [
+            39.128469032720965,
+            25.099525950184578
+          ],
+          "lower": 3,
+          "higher": 9
+        },
+        "gain": {
+          "later_or_missing": 5
+        },
+        "loss": {},
+        "changes": [
+          {
+            "room": 9,
+            "offer": 3,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 4,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 5,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 6,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 8,
+            "change": 1,
+            "issue": "later_or_missing"
+          }
+        ]
+      },
+      "desk": {
+        "speed_mm_s": {
+          "n": 82,
+          "means": [
+            102.07427758972985,
+            87.81989070507069
+          ],
+          "medians": [
+            97.35006244863145,
+            74.30779642129997
+          ],
+          "lower": 12,
+          "higher": 44
+        },
+        "both_pairs": 26,
+        "fourth": [
+          19,
+          24
+        ],
+        "radius_mm": {
+          "n": 19,
+          "means": [
+            39.24800479573604,
+            40.732758631313935
+          ],
+          "medians": [
+            40.11860584568437,
+            36.91916554313096
+          ],
+          "lower": 8,
+          "higher": 11
+        },
+        "gain": {
+          "later_or_missing": 4,
+          "slow": 1
+        },
+        "loss": {
+          "slow": 1,
+          "low": 1,
+          "gap": 2
+        },
+        "changes": [
+          {
+            "room": 9,
+            "offer": 3,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 3,
+            "change": -1,
+            "issue": "slow"
+          },
+          {
+            "room": 14,
+            "offer": 4,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 14,
+            "offer": 5,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 6,
+            "offer": 7,
+            "change": -1,
+            "issue": "low"
+          },
+          {
+            "room": 10,
+            "offer": 7,
+            "change": -1,
+            "issue": "gap"
+          },
+          {
+            "room": 6,
+            "offer": 8,
+            "change": -1,
+            "issue": "gap"
+          },
+          {
+            "room": 9,
+            "offer": 8,
+            "change": 1,
+            "issue": "later_or_missing"
+          },
+          {
+            "room": 10,
+            "offer": 8,
+            "change": 1,
+            "issue": "slow"
+          }
+        ]
+      }
+    }
+  },
+  "cpu": 2.794476935,
+  "order": [
+    "stock",
+    "drift"
+  ]
+}

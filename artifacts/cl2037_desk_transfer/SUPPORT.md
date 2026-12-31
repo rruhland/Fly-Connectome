@@ -1,0 +1,3 @@
+# Replay non-releases while the simulated arm stays still
+
+Use the first ball of each of the 12 assigned rooms, without reading any activation outcome to choose it. Record all four CL1965 cue types on the same 13 calls starting at the end of the stationary camera warmup. Compare a free release, an angled grip and six non-releases (still, carry, apparent copied descent, additional supporting fingertip, rear contact and a suspension that only becomes distinguishable after braking). No command can be sent. Hash side and wrist exposure pixels and check the identical prefix of free release and suspension. A cue through that prefix cannot establish a free ball, regardless of the predicted movement or confidence. Report any false signals.

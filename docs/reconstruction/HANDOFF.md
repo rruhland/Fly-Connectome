@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2034
+## Current checkpoint · December 31 · CL2037
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Verified 26 tests and 81 distinct dependencies. Offline studies only. No live launcher, motors, private data, protected trials or established player changes.
+
+**Stationary drop.** [CL2037](../../artifacts/cl2037_desk_transfer/README.md) paired MJPG with three signed actuator fits, synthetic fingers, angle measurement, changed mount and restoration. Of 60 drift offers 58 activated and 57 issued a nonzero command before first impact, but only 22 moved by half an encoder count on a pre-impact sample. 28 opening powers vs 27 prior or frozen with simultaneous 45 mm rise and moving separation, two pairs each, zero triples. Conventional firsts were 45 vs 45 and 34. Descent fired on 59/72 supported offers. Cross-view grip checking reduced that to 12 but missed all oblique releases. Six suspended offers remained visually identical to a free drop through the cross-view cue. Keep observation separate from permission.
+
+**Continual adaptation.** [CL2035](../../artifacts/cl2035_pitch_timing/README.md) cut the first five positions' timing forecast error on the earlier arm, but using the estimate worsened movement and lost three pairs. [CL2036](../../artifacts/cl2036_lateral_confirm/README.md) got eight triples vs four on nominal without an angle estimate and 10 vs 11 with one. Too concentrated and more abrupt. Keep CL1992 as the reference while learning smoother coordinated responses. Table-tennis standings unchanged from CL2034.
+
+## Earlier checkpoint · December 31 · CL2034
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 33 tests and 321 source and data paths verified. Simulation only, no hardware, launcher, protected trials or settings change.
 

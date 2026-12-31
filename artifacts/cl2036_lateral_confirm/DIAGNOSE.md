@@ -1,0 +1,5 @@
+# Where do the different outcomes arise?
+
+The primary absent-angle comparison improved the nominal triple count but fell short on openings and motion. On the same body the first measured-angle comparison suggested fewer gains. Use the archived histories for an exploratory comparison. No changes to the controller, enrollment or transfer criteria.
+
+On later offers compare the measured horizontal velocity after encounter two where both actors had valid optical support and the trajectory audit. Compare median and mean absolute sideways speed. For trials where both reached the second post-first power with the simultaneous criterion, check whether the fourth impact occurred before expiry and how far from the disk center it landed. Summarize the next unmet condition at triple gains and losses, distinguishing missing contact, slow local surface, low absolute rise and insufficient common height. Report the task conditions of each gain and loss, without assigning a cause for individual releases.
