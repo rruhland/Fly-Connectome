@@ -1,0 +1,3 @@
+# Diagnose the forecast improvement separately
+
+The first public replay met the aggregate prediction threshold. Its standard and corrected arms differ in both the +4 input and the later teacher. Both changes could explain the gain. Before native play, add the two crossed readouts and one with just the clock bound and the late teacher. Acquire on CL909, then carry within each of the same three development histories. All five models report error against the same late optical reference. Reproduce the two original predictions exactly for every opportunity. Attribute components of optical error only. No new motors, selection by grade or additional play.

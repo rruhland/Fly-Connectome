@@ -1,0 +1,6367 @@
+{
+  "demo": {
+    "exact": [
+      2348,
+      2126,
+      2723
+    ],
+    "notice": "Offline diagnostic only. These simulated responses cannot certify a stopped arm, contact or readiness. Keep local results private.",
+    "offers": [
+      {
+        "after": {
+          "best_error": 0.4218,
+          "closest": [
+            "D",
+            40,
+            1.0
+          ],
+          "hypotheses": 23,
+          "ranges": {
+            "C": {
+              "age_ms": [
+                35,
+                40
+              ],
+              "scales_by_age": [
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ]
+              ]
+            },
+            "D": {
+              "age_ms": [
+                25,
+                30,
+                35,
+                40,
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ]
+              ]
+            },
+            "rigid": {
+              "age_ms": [
+                45,
+                50,
+                55,
+                60
+              ],
+              "scales_by_age": [
+                [
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.05
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "C",
+            "D",
+            "rigid"
+          ],
+          "status": "ambiguous"
+        },
+        "apparent_motion": 0,
+        "axes_moved": [
+          0,
+          7,
+          1,
+          2,
+          0
+        ],
+        "carried": 0.7287184884327836,
+        "compared": 52,
+        "eligible": true,
+        "frozen": 0.7287184884327836,
+        "missing": 0,
+        "prior": 0,
+        "quiet_pairs": 20,
+        "reasons": [],
+        "retained": 32,
+        "rigid": 1.0392057778865829,
+        "rigid_fitted": 1.0392057778865829
+      },
+      {
+        "after": {
+          "best_error": 0.4022,
+          "closest": [
+            "D",
+            40,
+            1.0
+          ],
+          "hypotheses": 24,
+          "ranges": {
+            "C": {
+              "age_ms": [
+                35,
+                40,
+                45
+              ],
+              "scales_by_age": [
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ]
+              ]
+            },
+            "D": {
+              "age_ms": [
+                30,
+                35,
+                40,
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "rigid": {
+              "age_ms": [
+                45,
+                50,
+                55,
+                60
+              ],
+              "scales_by_age": [
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.05
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "C",
+            "D",
+            "rigid"
+          ],
+          "status": "ambiguous"
+        },
+        "apparent_motion": 0,
+        "axes_moved": [
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        "carried": 0.3825920804772958,
+        "compared": 52,
+        "eligible": true,
+        "frozen": 0.6344277474133683,
+        "missing": 0,
+        "prior": 1,
+        "quiet_pairs": 9,
+        "reasons": [],
+        "retained": 21,
+        "rigid": 0.9021496575228988,
+        "rigid_fitted": 0.7438788023164578
+      },
+      {
+        "after": {
+          "best_error": 0.4538,
+          "closest": [
+            "D",
+            40,
+            1.0
+          ],
+          "hypotheses": 30,
+          "ranges": {
+            "B": {
+              "age_ms": [
+                45
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ]
+              ]
+            },
+            "C": {
+              "age_ms": [
+                30,
+                35,
+                40,
+                45,
+                50
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "D": {
+              "age_ms": [
+                30,
+                35,
+                40,
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ]
+              ]
+            },
+            "rigid": {
+              "age_ms": [
+                40,
+                45,
+                50,
+                55,
+                60
+              ],
+              "scales_by_age": [
+                [
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "B",
+            "C",
+            "D",
+            "rigid"
+          ],
+          "status": "ambiguous"
+        },
+        "apparent_motion": 0,
+        "axes_moved": [
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        "carried": 0.556864984538054,
+        "compared": 52,
+        "eligible": true,
+        "frozen": 0.7399165959271209,
+        "missing": 0,
+        "prior": 2,
+        "quiet_pairs": 13,
+        "reasons": [],
+        "retained": 26,
+        "rigid": 1.0171037973524046,
+        "rigid_fitted": 0.8283439133189556
+      },
+      {
+        "after": {
+          "best_error": 0.4051,
+          "closest": [
+            "D",
+            40,
+            1.0
+          ],
+          "hypotheses": 15,
+          "ranges": {
+            "B": {
+              "age_ms": [
+                45,
+                50
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "C": {
+              "age_ms": [
+                35,
+                40
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "D": {
+              "age_ms": [
+                30,
+                35,
+                40,
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "rigid": {
+              "age_ms": [
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "B",
+            "C",
+            "D",
+            "rigid"
+          ],
+          "status": "ambiguous"
+        },
+        "apparent_motion": 0,
+        "axes_moved": [
+          0,
+          6,
+          5,
+          0,
+          0
+        ],
+        "carried": 0.258930193620881,
+        "compared": 51,
+        "eligible": true,
+        "frozen": 0.74525390239216,
+        "missing": 0,
+        "prior": 3,
+        "quiet_pairs": 18,
+        "reasons": [],
+        "retained": 27,
+        "rigid": 1.0248451768714324,
+        "rigid_fitted": 1.4402770452948535
+      },
+      {
+        "after": {
+          "best_error": 0.4051,
+          "closest": [
+            "D",
+            40,
+            1.0
+          ],
+          "hypotheses": 15,
+          "ranges": {
+            "B": {
+              "age_ms": [
+                45,
+                50
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "C": {
+              "age_ms": [
+                35,
+                40
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "D": {
+              "age_ms": [
+                30,
+                35,
+                40,
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "rigid": {
+              "age_ms": [
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "B",
+            "C",
+            "D",
+            "rigid"
+          ],
+          "status": "ambiguous"
+        },
+        "apparent_motion": 0,
+        "axes_moved": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "carried": null,
+        "compared": 0,
+        "eligible": false,
+        "frozen": null,
+        "missing": 0,
+        "prior": 4,
+        "quiet_pairs": 0,
+        "reasons": [
+          "inactive",
+          "fewer than eight face marks",
+          "insufficient pitch movement"
+        ],
+        "retained": 0,
+        "rigid": null,
+        "rigid_fitted": null
+      },
+      {
+        "after": {
+          "best_error": 0.4329,
+          "closest": [
+            "D",
+            40,
+            1.0
+          ],
+          "hypotheses": 17,
+          "ranges": {
+            "B": {
+              "age_ms": [
+                40,
+                45,
+                50
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "C": {
+              "age_ms": [
+                30,
+                35,
+                40
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "D": {
+              "age_ms": [
+                30,
+                35,
+                40,
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "rigid": {
+              "age_ms": [
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "B",
+            "C",
+            "D",
+            "rigid"
+          ],
+          "status": "ambiguous"
+        },
+        "apparent_motion": 0,
+        "axes_moved": [
+          0,
+          6,
+          3,
+          1,
+          0
+        ],
+        "carried": 0.5441638236867546,
+        "compared": 52,
+        "eligible": true,
+        "frozen": 0.6995009963526198,
+        "missing": 0,
+        "prior": 4,
+        "quiet_pairs": 20,
+        "reasons": [],
+        "retained": 35,
+        "rigid": 0.8880433365331266,
+        "rigid_fitted": 0.7737031375867734
+      },
+      {
+        "after": {
+          "best_error": 0.4194,
+          "closest": [
+            "D",
+            40,
+            1.0
+          ],
+          "hypotheses": 15,
+          "ranges": {
+            "B": {
+              "age_ms": [
+                40,
+                45,
+                50
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "C": {
+              "age_ms": [
+                30,
+                35,
+                40
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "D": {
+              "age_ms": [
+                30,
+                35,
+                40,
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "rigid": {
+              "age_ms": [
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "B",
+            "C",
+            "D",
+            "rigid"
+          ],
+          "status": "ambiguous"
+        },
+        "apparent_motion": 0,
+        "axes_moved": [
+          0,
+          5,
+          4,
+          2,
+          0
+        ],
+        "carried": 0.3518525331189892,
+        "compared": 53,
+        "eligible": true,
+        "frozen": 0.7262583204089686,
+        "missing": 0,
+        "prior": 5,
+        "quiet_pairs": 21,
+        "reasons": [],
+        "retained": 33,
+        "rigid": 0.9178392606482101,
+        "rigid_fitted": 0.7647018085262163
+      },
+      {
+        "after": {
+          "best_error": 0.407,
+          "closest": [
+            "D",
+            40,
+            1.0
+          ],
+          "hypotheses": 14,
+          "ranges": {
+            "B": {
+              "age_ms": [
+                40,
+                45,
+                50
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "C": {
+              "age_ms": [
+                35,
+                40
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "D": {
+              "age_ms": [
+                30,
+                35,
+                40,
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "rigid": {
+              "age_ms": [
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "B",
+            "C",
+            "D",
+            "rigid"
+          ],
+          "status": "ambiguous"
+        },
+        "apparent_motion": 0,
+        "axes_moved": [
+          0,
+          6,
+          1,
+          0,
+          0
+        ],
+        "carried": 0.3329706490525559,
+        "compared": 53,
+        "eligible": true,
+        "frozen": 0.7017102445897736,
+        "missing": 0,
+        "prior": 6,
+        "quiet_pairs": 20,
+        "reasons": [],
+        "retained": 29,
+        "rigid": 0.9605979063721525,
+        "rigid_fitted": 0.8107542418507959
+      }
+    ],
+    "source": "CL2049 simulated recordings",
+    "support": {
+      "best_error": 0.407,
+      "closest": [
+        "D",
+        40,
+        1.0
+      ],
+      "hypotheses": 14,
+      "ranges": {
+        "B": {
+          "age_ms": [
+            40,
+            45,
+            50
+          ],
+          "scales_by_age": [
+            [
+              1.0
+            ],
+            [
+              1.0
+            ],
+            [
+              1.0
+            ]
+          ]
+        },
+        "C": {
+          "age_ms": [
+            35,
+            40
+          ],
+          "scales_by_age": [
+            [
+              1.0
+            ],
+            [
+              1.0
+            ]
+          ]
+        },
+        "D": {
+          "age_ms": [
+            30,
+            35,
+            40,
+            45,
+            50,
+            55
+          ],
+          "scales_by_age": [
+            [
+              1.0
+            ],
+            [
+              1.0
+            ],
+            [
+              1.0
+            ],
+            [
+              1.0
+            ],
+            [
+              1.0
+            ],
+            [
+              1.0
+            ]
+          ]
+        },
+        "rigid": {
+          "age_ms": [
+            45,
+            50,
+            55
+          ],
+          "scales_by_age": [
+            [
+              1.0
+            ],
+            [
+              1.0
+            ],
+            [
+              1.0
+            ]
+          ]
+        }
+      },
+      "responses": [
+        "B",
+        "C",
+        "D",
+        "rigid"
+      ],
+      "status": "ambiguous"
+    },
+    "updates": 7,
+    "within_5ms": [
+      2348,
+      2873,
+      2960,
+      2126,
+      553,
+      154,
+      2723
+    ]
+  },
+  "history": {
+    "final": [
+      {
+        "age_error": 0,
+        "age_ms": 40,
+        "count": 7,
+        "exact": [
+          2348,
+          2126,
+          2723
+        ],
+        "label": "D",
+        "model": 2348,
+        "prototype_included": true,
+        "support": {
+          "best_error": 0.407,
+          "closest": [
+            "D",
+            40,
+            1.0
+          ],
+          "hypotheses": 14,
+          "ranges": {
+            "B": {
+              "age_ms": [
+                40,
+                45,
+                50
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "C": {
+              "age_ms": [
+                35,
+                40
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "D": {
+              "age_ms": [
+                30,
+                35,
+                40,
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "rigid": {
+              "age_ms": [
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "B",
+            "C",
+            "D",
+            "rigid"
+          ],
+          "status": "ambiguous"
+        },
+        "within_5ms": [
+          2348,
+          2873,
+          2960,
+          2126,
+          553,
+          154,
+          2723
+        ]
+      },
+      {
+        "age_error": 0,
+        "age_ms": 45,
+        "count": 6,
+        "exact": [
+          2873,
+          2960
+        ],
+        "label": "C",
+        "model": 2873,
+        "prototype_included": true,
+        "support": {
+          "best_error": 0.2694,
+          "closest": [
+            "C",
+            45,
+            1.0
+          ],
+          "hypotheses": 6,
+          "ranges": {
+            "C": {
+              "age_ms": [
+                35,
+                40,
+                45,
+                50,
+                55,
+                60
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "C"
+          ],
+          "status": "single candidate"
+        },
+        "within_5ms": [
+          2873,
+          2960
+        ]
+      },
+      {
+        "age_error": 0,
+        "age_ms": 45,
+        "count": 7,
+        "exact": [
+          2348,
+          2873,
+          2960
+        ],
+        "label": "C",
+        "model": 2960,
+        "prototype_included": true,
+        "support": {
+          "best_error": 0.4045,
+          "closest": [
+            "C",
+            45,
+            1.0
+          ],
+          "hypotheses": 15,
+          "ranges": {
+            "C": {
+              "age_ms": [
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "D": {
+              "age_ms": [
+                40,
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "rigid": {
+              "age_ms": [
+                50,
+                55,
+                60,
+                65
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "C",
+            "D",
+            "rigid"
+          ],
+          "status": "ambiguous"
+        },
+        "within_5ms": [
+          2348,
+          2873,
+          2960
+        ]
+      },
+      {
+        "age_error": 0,
+        "age_ms": 45,
+        "count": 7,
+        "exact": [
+          3945
+        ],
+        "label": "A",
+        "model": 3945,
+        "prototype_included": true,
+        "support": {
+          "best_error": 0.3,
+          "closest": [
+            "A",
+            45,
+            1.0
+          ],
+          "hypotheses": 7,
+          "ranges": {
+            "A": {
+              "age_ms": [
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "A"
+          ],
+          "status": "single candidate"
+        },
+        "within_5ms": [
+          3945
+        ]
+      },
+      {
+        "age_error": 0,
+        "age_ms": 40,
+        "count": 6,
+        "exact": [
+          2126,
+          553,
+          2723
+        ],
+        "label": "B",
+        "model": 2126,
+        "prototype_included": true,
+        "support": {
+          "best_error": 0.3327,
+          "closest": [
+            "B",
+            40,
+            1.0
+          ],
+          "hypotheses": 6,
+          "ranges": {
+            "B": {
+              "age_ms": [
+                30,
+                35,
+                40,
+                45,
+                50
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "B"
+          ],
+          "status": "single candidate"
+        },
+        "within_5ms": [
+          2126,
+          553,
+          154,
+          2723
+        ]
+      },
+      {
+        "age_error": 0,
+        "age_ms": 35,
+        "count": 8,
+        "exact": [
+          2126,
+          553,
+          2723
+        ],
+        "label": "B",
+        "model": 553,
+        "prototype_included": true,
+        "support": {
+          "best_error": 0.2276,
+          "closest": [
+            "B",
+            35,
+            1.0
+          ],
+          "hypotheses": 6,
+          "ranges": {
+            "B": {
+              "age_ms": [
+                25,
+                30,
+                35,
+                40,
+                45
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "rigid": {
+              "age_ms": [
+                40
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "B",
+            "rigid"
+          ],
+          "status": "ambiguous"
+        },
+        "within_5ms": [
+          2126,
+          553,
+          2723
+        ]
+      },
+      {
+        "age_error": 0,
+        "age_ms": 55,
+        "count": 7,
+        "exact": [
+          154
+        ],
+        "label": "B",
+        "model": 154,
+        "prototype_included": true,
+        "support": {
+          "best_error": 0.2368,
+          "closest": [
+            "B",
+            55,
+            1.0
+          ],
+          "hypotheses": 4,
+          "ranges": {
+            "B": {
+              "age_ms": [
+                50,
+                55,
+                60,
+                65
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "B"
+          ],
+          "status": "single candidate"
+        },
+        "within_5ms": [
+          154
+        ]
+      },
+      {
+        "age_error": 0,
+        "age_ms": 40,
+        "count": 6,
+        "exact": [
+          2126,
+          553,
+          2723
+        ],
+        "label": "B",
+        "model": 2723,
+        "prototype_included": true,
+        "support": {
+          "best_error": 0.2405,
+          "closest": [
+            "B",
+            40,
+            1.0
+          ],
+          "hypotheses": 5,
+          "ranges": {
+            "B": {
+              "age_ms": [
+                30,
+                35,
+                40,
+                45,
+                50
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "B"
+          ],
+          "status": "single candidate"
+        },
+        "within_5ms": [
+          2126,
+          553,
+          154,
+          2723
+        ]
+      }
+    ],
+    "passed": true,
+    "results": {
+      "by_setup": [
+        {
+          "carried": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.40456237741575507,
+            "omit_min": null
+          },
+          "exchanged": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 0.8823654408785622,
+            "omit_min": null
+          },
+          "first": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.40456237741575507,
+            "omit_min": null
+          },
+          "frozen": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 0.7078446345140019,
+            "omit_min": null
+          },
+          "lag": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 0.8936098248156754,
+            "omit_min": null
+          },
+          "n": 6,
+          "rigid": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 0.9517631892167042,
+            "omit_min": null
+          }
+        },
+        {
+          "carried": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.2979777127688367,
+            "omit_min": null
+          },
+          "exchanged": {
+            "displaced": 0,
+            "gained": 5,
+            "mae": 1.4456639611183315,
+            "omit_min": null
+          },
+          "first": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.2979777127688367,
+            "omit_min": null
+          },
+          "frozen": {
+            "displaced": 0,
+            "gained": 5,
+            "mae": 0.6785539614680398,
+            "omit_min": null
+          },
+          "lag": {
+            "displaced": 0,
+            "gained": 5,
+            "mae": 0.811263279284034,
+            "omit_min": null
+          },
+          "n": 5,
+          "rigid": {
+            "displaced": 0,
+            "gained": 5,
+            "mae": 1.1714146205437292,
+            "omit_min": null
+          }
+        },
+        {
+          "carried": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.40455488035872084,
+            "omit_min": null
+          },
+          "exchanged": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 0.9793268886270139,
+            "omit_min": null
+          },
+          "first": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.40455488035872084,
+            "omit_min": null
+          },
+          "frozen": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 0.6962625723635107,
+            "omit_min": null
+          },
+          "lag": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 0.8970914975662563,
+            "omit_min": null
+          },
+          "n": 6,
+          "rigid": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 1.104863138061947,
+            "omit_min": null
+          }
+        },
+        {
+          "carried": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.2790098201227919,
+            "omit_min": null
+          },
+          "exchanged": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 1.8261798165652103,
+            "omit_min": null
+          },
+          "first": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.2790098201227919,
+            "omit_min": null
+          },
+          "frozen": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 1.1671109852591899,
+            "omit_min": null
+          },
+          "lag": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 1.155004967553366,
+            "omit_min": null
+          },
+          "n": 6,
+          "rigid": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 1.6052274932431234,
+            "omit_min": null
+          }
+        },
+        {
+          "carried": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.34640705941924915,
+            "omit_min": null
+          },
+          "exchanged": {
+            "displaced": 0,
+            "gained": 5,
+            "mae": 0.9772502519865196,
+            "omit_min": null
+          },
+          "first": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.34640705941924915,
+            "omit_min": null
+          },
+          "frozen": {
+            "displaced": 0,
+            "gained": 5,
+            "mae": 0.9127216410760293,
+            "omit_min": null
+          },
+          "lag": {
+            "displaced": 0,
+            "gained": 5,
+            "mae": 0.9000468574350846,
+            "omit_min": null
+          },
+          "n": 5,
+          "rigid": {
+            "displaced": 0,
+            "gained": 5,
+            "mae": 1.0476566505751124,
+            "omit_min": null
+          }
+        },
+        {
+          "carried": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.21642871418658163,
+            "omit_min": null
+          },
+          "exchanged": {
+            "displaced": 0,
+            "gained": 7,
+            "mae": 1.1818851377354047,
+            "omit_min": null
+          },
+          "first": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.21642871418658163,
+            "omit_min": null
+          },
+          "frozen": {
+            "displaced": 0,
+            "gained": 7,
+            "mae": 0.8503340927241451,
+            "omit_min": null
+          },
+          "lag": {
+            "displaced": 0,
+            "gained": 7,
+            "mae": 0.6878382254799413,
+            "omit_min": null
+          },
+          "n": 7,
+          "rigid": {
+            "displaced": 0,
+            "gained": 7,
+            "mae": 0.6878382254799413,
+            "omit_min": null
+          }
+        },
+        {
+          "carried": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.21605462602006173,
+            "omit_min": null
+          },
+          "exchanged": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 1.1946799959786643,
+            "omit_min": null
+          },
+          "first": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.21605462602006173,
+            "omit_min": null
+          },
+          "frozen": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 1.0536262668788239,
+            "omit_min": null
+          },
+          "lag": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 1.0702120199289784,
+            "omit_min": null
+          },
+          "n": 6,
+          "rigid": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 1.5834696472639198,
+            "omit_min": null
+          }
+        },
+        {
+          "carried": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.2609998158099183,
+            "omit_min": null
+          },
+          "exchanged": {
+            "displaced": 0,
+            "gained": 5,
+            "mae": 1.886451627114432,
+            "omit_min": null
+          },
+          "first": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.2609998158099183,
+            "omit_min": null
+          },
+          "frozen": {
+            "displaced": 0,
+            "gained": 5,
+            "mae": 1.0492391704813262,
+            "omit_min": null
+          },
+          "lag": {
+            "displaced": 0,
+            "gained": 5,
+            "mae": 1.1300986259546613,
+            "omit_min": null
+          },
+          "n": 5,
+          "rigid": {
+            "displaced": 0,
+            "gained": 5,
+            "mae": 1.1523309366325276,
+            "omit_min": null
+          }
+        }
+      ],
+      "first": {
+        "carried": {
+          "displaced": 0,
+          "gained": 0,
+          "mae": 0.9366786522149938,
+          "omit_min": 0.0
+        },
+        "exchanged": {
+          "displaced": 0,
+          "gained": 0,
+          "mae": 0.9366786522149938,
+          "omit_min": 0.0
+        },
+        "first": {
+          "displaced": 0,
+          "gained": 0,
+          "mae": 0.9366786522149938,
+          "omit_min": 0.0
+        },
+        "frozen": {
+          "displaced": 0,
+          "gained": 0,
+          "mae": 0.9366786522149938,
+          "omit_min": 0.0
+        },
+        "lag": {
+          "displaced": 1,
+          "gained": 7,
+          "mae": 1.196725074701336,
+          "omit_min": 0.21964619876721653
+        },
+        "n": 8,
+        "rigid": {
+          "displaced": 1,
+          "gained": 7,
+          "mae": 1.196725074701336,
+          "omit_min": 0.21964619876721653
+        }
+      },
+      "later": {
+        "carried": {
+          "displaced": 0,
+          "gained": 0,
+          "mae": 0.3014568296260885,
+          "omit_min": 0.0
+        },
+        "exchanged": {
+          "displaced": 0,
+          "gained": 46,
+          "mae": 1.2851160438595859,
+          "omit_min": 0.8991325969021593
+        },
+        "first": {
+          "displaced": 0,
+          "gained": 0,
+          "mae": 0.3014568296260885,
+          "omit_min": 0.0
+        },
+        "frozen": {
+          "displaced": 0,
+          "gained": 46,
+          "mae": 0.8892169406149815,
+          "omit_min": 0.5427089528667673
+        },
+        "lag": {
+          "displaced": 0,
+          "gained": 46,
+          "mae": 0.9373352445850901,
+          "omit_min": 0.5998609050882657
+        },
+        "n": 46,
+        "rigid": {
+          "displaced": 0,
+          "gained": 46,
+          "mae": 1.155300422257187,
+          "omit_min": 0.7768078783391846
+        }
+      },
+      "next_five": {
+        "carried": {
+          "displaced": 0,
+          "gained": 0,
+          "mae": 0.3008951342557769,
+          "omit_min": 0.0
+        },
+        "exchanged": {
+          "displaced": 0,
+          "gained": 40,
+          "mae": 1.303241180853008,
+          "omit_min": 0.9133309373533336
+        },
+        "first": {
+          "displaced": 0,
+          "gained": 0,
+          "mae": 0.3008951342557769,
+          "omit_min": 0.0
+        },
+        "frozen": {
+          "displaced": 0,
+          "gained": 40,
+          "mae": 0.8913709467628056,
+          "omit_min": 0.5433660000040881
+        },
+        "lag": {
+          "displaced": 0,
+          "gained": 40,
+          "mae": 0.9510252264215618,
+          "omit_min": 0.613409283473208
+        },
+        "n": 40,
+        "rigid": {
+          "displaced": 0,
+          "gained": 40,
+          "mae": 1.1663384436533817,
+          "omit_min": 0.7917886726278114
+        }
+      },
+      "rest": {
+        "carried": {
+          "displaced": 0,
+          "gained": 0,
+          "mae": 0.3052014654281655,
+          "omit_min": 0.0
+        },
+        "exchanged": {
+          "displaced": 0,
+          "gained": 6,
+          "mae": 1.1642817972367718,
+          "omit_min": 0.7534462595868956
+        },
+        "first": {
+          "displaced": 0,
+          "gained": 0,
+          "mae": 0.3052014654281655,
+          "omit_min": 0.0
+        },
+        "frozen": {
+          "displaced": 0,
+          "gained": 6,
+          "mae": 0.8748568996294876,
+          "omit_min": 0.5276584863898899
+        },
+        "lag": {
+          "displaced": 0,
+          "gained": 6,
+          "mae": 0.8460686990086117,
+          "omit_min": 0.5018010637428246
+        },
+        "n": 6,
+        "rigid": {
+          "displaced": 0,
+          "gained": 6,
+          "mae": 1.0817136129492222,
+          "omit_min": 0.6649007697455525
+        }
+      }
+    },
+    "totals": {
+      "apparent_motion": 2,
+      "compared": 2775,
+      "missing": 4,
+      "moved": [
+        0,
+        303,
+        169,
+        92,
+        0
+      ],
+      "offers": 64,
+      "quiet_pairs": 865,
+      "retained": 1512,
+      "updates": 54,
+      "waits": 10
+    }
+  },
+  "pins": {
+    "artifacts/cl1952_field_receipts/example/001.json": "8c6c4783474a1edfcae48b4cfca7b8fce77ce565f5683b5b6ec7f0956482dfb6",
+    "artifacts/cl1952_field_receipts/example/002.json": "94c046986e8781f0a876193ef6164d359b45be31563173462fbdc8e9c8ac3a6d",
+    "artifacts/cl1952_field_receipts/example/003.json": "097060d3bf3ad0d9cb4a04bd0d3f89e4d10f6628cd1eaee16940455d91a91774",
+    "artifacts/cl2049_desk_stress/mjpg-same-0.json.gz": "231fdfb69dd96cde6074599cee4dcdc2e8688012e7186b558736ed63529ee810",
+    "artifacts/cl2049_desk_stress/mjpg-same-1.json.gz": "9a23fdd6c5540da8d04ba3bdef0dec88f752174c17814a26f1f5adfd2931e355",
+    "artifacts/cl2049_desk_stress/mjpg-same-2.json.gz": "67f0378e325745aeb59d1c6e118278a4b2f62206609bcb160fe390f728ed5c0c",
+    "artifacts/cl2049_desk_stress/mjpg-same-3.json.gz": "853a2897cbd4b02e31e634331291b1f37a3da821208488e4a67895f2682886cb",
+    "artifacts/cl2049_desk_stress/mjpg-same-4.json.gz": "de2f8e0b573ee99fc09ef8add08c3d0903c8bac1ad3cf1a43d5b87c0bce86c68",
+    "artifacts/cl2049_desk_stress/mjpg-same-5.json.gz": "8e523332c2a06cd2b3a40e1450b7ff877e431df395844ad4c74d623b67f56c41",
+    "artifacts/cl2049_desk_stress/mjpg-same-6.json.gz": "2f329a935154e1b81fa4fd654958e198154b99a11c975bf149c0db133077c0b8",
+    "artifacts/cl2049_desk_stress/mjpg-same-7.json.gz": "cac34a0839f10ad0ea68492afe14bbbf1cb7732b9b7afd87503c45a4454813a2",
+    "artifacts/cl2061_flex_read/files.sha256": "bea47cb25526c96abffbd82e007bb775d92014013810794d333d8ef539365ede",
+    "artifacts/cl2067_ready_flex/PROTOCOL.md": "a2c1284d7a77d6f1ee1025ccbf5d7ae1491c60cf538c3f02f4678f8bd1770fb0",
+    "artifacts/cl2067_ready_flex/SHORT.md": "99a6ab34d94861e26cbf3b7c0f2d1f2acf2575ef11a97a82cb76fdf09ab33ecb",
+    "artifacts/cl2067_ready_flex/ready-flex.pyz": "4040bea764ef004a4892a778a51548c236788ad67712cf3ea8e0c38b71ce2856",
+    "artifacts/cl2067_ready_flex/records.json": "aeed8babdb6ef211abb1dd1aa290b22fa8c396035121fe59328c2ca0d984e80b",
+    "artifacts/cl2067_ready_flex/stress.json": "47c5ff675227560a0b0d2017df176324fbefbaae2c74957d36a08a3e398a0fa2",
+    "scripts/continual/field_receipts.py": "4803f2e1c40b5f8b435c7ceaab65706e52eb31b7aa8b52cefe11df8802ecb692",
+    "scripts/continual/ready_flex67.py": "77542e30ab6080a904d927179d9a23a588e27688245ccbc4c193c033dfcfeebb",
+    "scripts/continual/ready_flex67_build.py": "d96c9f50333b069b1b170ee79e694126271403d916b03c4b96d2a723b204e91d",
+    "scripts/continual/ready_flex67_cli.py": "b85658c68bb75989a90944625946641e2f44a8e5ace875f04a6876c6286792c5"
+  },
+  "real_bouncing": "aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91",
+  "short": {
+    "noisy": {
+      "final": [
+        {
+          "age_error": 0,
+          "age_ms": 40,
+          "count": 7,
+          "exact": [
+            2348
+          ],
+          "label": "D",
+          "model": 2348,
+          "prototype_included": true,
+          "support": {
+            "best_error": 0.5199,
+            "closest": [
+              "D",
+              40,
+              1.0
+            ],
+            "hypotheses": 11,
+            "ranges": {
+              "B": {
+                "age_ms": [
+                  45
+                ],
+                "scales_by_age": [
+                  [
+                    1.0
+                  ]
+                ]
+              },
+              "C": {
+                "age_ms": [
+                  30,
+                  35
+                ],
+                "scales_by_age": [
+                  [
+                    0.95
+                  ],
+                  [
+                    0.95,
+                    1.0
+                  ]
+                ]
+              },
+              "D": {
+                "age_ms": [
+                  35,
+                  40,
+                  45
+                ],
+                "scales_by_age": [
+                  [
+                    0.95,
+                    1.0
+                  ],
+                  [
+                    0.95,
+                    1.0,
+                    1.05
+                  ],
+                  [
+                    1.0,
+                    1.05
+                  ]
+                ]
+              }
+            },
+            "responses": [
+              "B",
+              "C",
+              "D"
+            ],
+            "status": "ambiguous"
+          },
+          "within_5ms": [
+            2348,
+            2126,
+            2723
+          ]
+        },
+        {
+          "age_error": 0,
+          "age_ms": 45,
+          "count": 6,
+          "exact": [
+            2873,
+            2960
+          ],
+          "label": "C",
+          "model": 2873,
+          "prototype_included": true,
+          "support": {
+            "best_error": 0.4957,
+            "closest": [
+              "C",
+              45,
+              1.0
+            ],
+            "hypotheses": 18,
+            "ranges": {
+              "C": {
+                "age_ms": [
+                  40,
+                  45,
+                  50
+                ],
+                "scales_by_age": [
+                  [
+                    0.95,
+                    1.0
+                  ],
+                  [
+                    0.95,
+                    1.0,
+                    1.05
+                  ],
+                  [
+                    1.0,
+                    1.05
+                  ]
+                ]
+              },
+              "D": {
+                "age_ms": [
+                  45,
+                  50,
+                  55
+                ],
+                "scales_by_age": [
+                  [
+                    1.0
+                  ],
+                  [
+                    1.0,
+                    1.05
+                  ],
+                  [
+                    1.0,
+                    1.05
+                  ]
+                ]
+              },
+              "rigid": {
+                "age_ms": [
+                  60,
+                  65,
+                  70
+                ],
+                "scales_by_age": [
+                  [
+                    1.05,
+                    1.1,
+                    1.15
+                  ],
+                  [
+                    1.1,
+                    1.15
+                  ],
+                  [
+                    1.15
+                  ]
+                ]
+              }
+            },
+            "responses": [
+              "C",
+              "D",
+              "rigid"
+            ],
+            "status": "ambiguous"
+          },
+          "within_5ms": [
+            2348,
+            2873,
+            2960
+          ]
+        },
+        {
+          "age_error": 0,
+          "age_ms": 45,
+          "count": 7,
+          "exact": [
+            2873,
+            2960
+          ],
+          "label": "C",
+          "model": 2960,
+          "prototype_included": true,
+          "support": {
+            "best_error": 0.5866,
+            "closest": [
+              "C",
+              45,
+              1.0
+            ],
+            "hypotheses": 21,
+            "ranges": {
+              "C": {
+                "age_ms": [
+                  35,
+                  40,
+                  45,
+                  50,
+                  55
+                ],
+                "scales_by_age": [
+                  [
+                    0.95,
+                    1.0
+                  ],
+                  [
+                    0.95,
+                    1.0
+                  ],
+                  [
+                    0.95,
+                    1.0,
+                    1.05
+                  ],
+                  [
+                    1.0,
+                    1.05
+                  ],
+                  [
+                    1.0
+                  ]
+                ]
+              },
+              "D": {
+                "age_ms": [
+                  45,
+                  50,
+                  55,
+                  60
+                ],
+                "scales_by_age": [
+                  [
+                    1.0,
+                    1.05
+                  ],
+                  [
+                    1.0,
+                    1.05
+                  ],
+                  [
+                    1.0,
+                    1.05
+                  ],
+                  [
+                    1.05
+                  ]
+                ]
+              },
+              "rigid": {
+                "age_ms": [
+                  60,
+                  65
+                ],
+                "scales_by_age": [
+                  [
+                    1.05,
+                    1.1
+                  ],
+                  [
+                    1.05,
+                    1.1
+                  ]
+                ]
+              }
+            },
+            "responses": [
+              "C",
+              "D",
+              "rigid"
+            ],
+            "status": "ambiguous"
+          },
+          "within_5ms": [
+            2348,
+            2873,
+            2960
+          ]
+        },
+        {
+          "age_error": 0,
+          "age_ms": 45,
+          "count": 7,
+          "exact": [
+            3945
+          ],
+          "label": "A",
+          "model": 3945,
+          "prototype_included": true,
+          "support": {
+            "best_error": 0.5248,
+            "closest": [
+              "A",
+              45,
+              1.0
+            ],
+            "hypotheses": 12,
+            "ranges": {
+              "A": {
+                "age_ms": [
+                  35,
+                  40,
+                  45,
+                  50,
+                  55
+                ],
+                "scales_by_age": [
+                  [
+                    0.95,
+                    1.0
+                  ],
+                  [
+                    0.95,
+                    1.0
+                  ],
+                  [
+                    0.95,
+                    1.0,
+                    1.05
+                  ],
+                  [
+                    0.95,
+                    1.0,
+                    1.05
+                  ],
+                  [
+                    1.0,
+                    1.05
+                  ]
+                ]
+              }
+            },
+            "responses": [
+              "A"
+            ],
+            "status": "single candidate"
+          },
+          "within_5ms": [
+            3945
+          ]
+        },
+        {
+          "age_error": 0,
+          "age_ms": 40,
+          "count": 6,
+          "exact": [
+            2126,
+            553,
+            2723
+          ],
+          "label": "B",
+          "model": 2126,
+          "prototype_included": true,
+          "support": {
+            "best_error": 0.5467,
+            "closest": [
+              "B",
+              40,
+              1.0
+            ],
+            "hypotheses": 8,
+            "ranges": {
+              "B": {
+                "age_ms": [
+                  35,
+                  40,
+                  45
+                ],
+                "scales_by_age": [
+                  [
+                    0.95,
+                    1.0
+                  ],
+                  [
+                    0.95,
+                    1.0,
+                    1.05
+                  ],
+                  [
+                    0.95,
+                    1.0,
+                    1.05
+                  ]
+                ]
+              }
+            },
+            "responses": [
+              "B"
+            ],
+            "status": "single candidate"
+          },
+          "within_5ms": [
+            2126,
+            553,
+            2723
+          ]
+        },
+        {
+          "age_error": 0,
+          "age_ms": 35,
+          "count": 8,
+          "exact": [
+            2126,
+            553,
+            2723
+          ],
+          "label": "B",
+          "model": 553,
+          "prototype_included": true,
+          "support": {
+            "best_error": 0.5701,
+            "closest": [
+              "B",
+              35,
+              1.0
+            ],
+            "hypotheses": 8,
+            "ranges": {
+              "B": {
+                "age_ms": [
+                  25,
+                  30,
+                  35,
+                  40
+                ],
+                "scales_by_age": [
+                  [
+                    0.95
+                  ],
+                  [
+                    0.95,
+                    1.0
+                  ],
+                  [
+                    0.95,
+                    1.0,
+                    1.05
+                  ],
+                  [
+                    1.0,
+                    1.05
+                  ]
+                ]
+              }
+            },
+            "responses": [
+              "B"
+            ],
+            "status": "single candidate"
+          },
+          "within_5ms": [
+            2126,
+            553,
+            2723
+          ]
+        },
+        {
+          "age_error": 0,
+          "age_ms": 55,
+          "count": 7,
+          "exact": [
+            154
+          ],
+          "label": "B",
+          "model": 154,
+          "prototype_included": true,
+          "support": {
+            "best_error": 0.5574,
+            "closest": [
+              "B",
+              55,
+              1.0
+            ],
+            "hypotheses": 11,
+            "ranges": {
+              "B": {
+                "age_ms": [
+                  50,
+                  55,
+                  60
+                ],
+                "scales_by_age": [
+                  [
+                    0.95,
+                    1.0
+                  ],
+                  [
+                    0.95,
+                    1.0,
+                    1.05
+                  ],
+                  [
+                    0.95,
+                    1.0,
+                    1.05
+                  ]
+                ]
+              },
+              "D": {
+                "age_ms": [
+                  50,
+                  55
+                ],
+                "scales_by_age": [
+                  [
+                    0.95,
+                    1.0
+                  ],
+                  [
+                    1.0
+                  ]
+                ]
+              }
+            },
+            "responses": [
+              "B",
+              "D"
+            ],
+            "status": "ambiguous"
+          },
+          "within_5ms": [
+            154
+          ]
+        },
+        {
+          "age_error": 0,
+          "age_ms": 40,
+          "count": 6,
+          "exact": [
+            2126,
+            553,
+            2723
+          ],
+          "label": "B",
+          "model": 2723,
+          "prototype_included": true,
+          "support": {
+            "best_error": 0.6104,
+            "closest": [
+              "B",
+              40,
+              1.0
+            ],
+            "hypotheses": 11,
+            "ranges": {
+              "B": {
+                "age_ms": [
+                  35,
+                  40,
+                  45
+                ],
+                "scales_by_age": [
+                  [
+                    0.95,
+                    1.0,
+                    1.05
+                  ],
+                  [
+                    0.9,
+                    0.95,
+                    1.0,
+                    1.05,
+                    1.1
+                  ],
+                  [
+                    0.95,
+                    1.0,
+                    1.05
+                  ]
+                ]
+              }
+            },
+            "responses": [
+              "B"
+            ],
+            "status": "single candidate"
+          },
+          "within_5ms": [
+            2126,
+            553,
+            2723
+          ]
+        }
+      ],
+      "results": {
+        "by_setup": [
+          {
+            "carried": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.5550729784715791,
+              "omit_min": null
+            },
+            "exchanged": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 1.0429041947758275,
+              "omit_min": null
+            },
+            "first": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.5550729784715791,
+              "omit_min": null
+            },
+            "frozen": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 1.0333049006867334,
+              "omit_min": null
+            },
+            "lag": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 1.1080015207147935,
+              "omit_min": null
+            },
+            "n": 6,
+            "rigid": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 1.5648865416011661,
+              "omit_min": null
+            }
+          },
+          {
+            "carried": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.4988045555295739,
+              "omit_min": null
+            },
+            "exchanged": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 2.5771018371703196,
+              "omit_min": null
+            },
+            "first": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.4988045555295739,
+              "omit_min": null
+            },
+            "frozen": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 0.8621553944498949,
+              "omit_min": null
+            },
+            "lag": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 0.7765073767985796,
+              "omit_min": null
+            },
+            "n": 5,
+            "rigid": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 2.3578715441336304,
+              "omit_min": null
+            }
+          },
+          {
+            "carried": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.5947500217519256,
+              "omit_min": null
+            },
+            "exchanged": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 1.3982248241234259,
+              "omit_min": null
+            },
+            "first": {
+              "displaced": 0,
+              "gained": 4,
+              "mae": 1.0047564280873642,
+              "omit_min": null
+            },
+            "frozen": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 0.8111511462047934,
+              "omit_min": null
+            },
+            "lag": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 0.9132460751755277,
+              "omit_min": null
+            },
+            "n": 6,
+            "rigid": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 2.008921438680289,
+              "omit_min": null
+            }
+          },
+          {
+            "carried": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.5297074652808031,
+              "omit_min": null
+            },
+            "exchanged": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 3.1947817358859605,
+              "omit_min": null
+            },
+            "first": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.5297074652808031,
+              "omit_min": null
+            },
+            "frozen": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 1.941934860754114,
+              "omit_min": null
+            },
+            "lag": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 1.6524199138358828,
+              "omit_min": null
+            },
+            "n": 6,
+            "rigid": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 2.764947678698164,
+              "omit_min": null
+            }
+          },
+          {
+            "carried": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.540467278276014,
+              "omit_min": null
+            },
+            "exchanged": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 1.2317940984888198,
+              "omit_min": null
+            },
+            "first": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.540467278276014,
+              "omit_min": null
+            },
+            "frozen": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 1.5482933269523094,
+              "omit_min": null
+            },
+            "lag": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 1.3676293660489793,
+              "omit_min": null
+            },
+            "n": 5,
+            "rigid": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 1.6980997706745087,
+              "omit_min": null
+            }
+          },
+          {
+            "carried": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.5910319033894621,
+              "omit_min": null
+            },
+            "exchanged": {
+              "displaced": 0,
+              "gained": 7,
+              "mae": 2.154910510828686,
+              "omit_min": null
+            },
+            "first": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.5910319033894621,
+              "omit_min": null
+            },
+            "frozen": {
+              "displaced": 0,
+              "gained": 7,
+              "mae": 1.6718303061529405,
+              "omit_min": null
+            },
+            "lag": {
+              "displaced": 0,
+              "gained": 7,
+              "mae": 1.3589039506963987,
+              "omit_min": null
+            },
+            "n": 7,
+            "rigid": {
+              "displaced": 0,
+              "gained": 7,
+              "mae": 1.2957084316015146,
+              "omit_min": null
+            }
+          },
+          {
+            "carried": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.5808877504762295,
+              "omit_min": null
+            },
+            "exchanged": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 1.5841932469035407,
+              "omit_min": null
+            },
+            "first": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 0.7355786744643474,
+              "omit_min": null
+            },
+            "frozen": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 1.6620948515531973,
+              "omit_min": null
+            },
+            "lag": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 1.3572153699615805,
+              "omit_min": null
+            },
+            "n": 6,
+            "rigid": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 2.843427122998381,
+              "omit_min": null
+            }
+          },
+          {
+            "carried": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.5715563206567675,
+              "omit_min": null
+            },
+            "exchanged": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 2.9579264568952666,
+              "omit_min": null
+            },
+            "first": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.5715563206567675,
+              "omit_min": null
+            },
+            "frozen": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 1.4378575719787792,
+              "omit_min": null
+            },
+            "lag": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 1.1931401009347256,
+              "omit_min": null
+            },
+            "n": 5,
+            "rigid": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 1.6461496087776797,
+              "omit_min": null
+            }
+          }
+        ],
+        "first": {
+          "carried": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 1.3921461389221534,
+            "omit_min": 0.0
+          },
+          "exchanged": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 1.3921461389221534,
+            "omit_min": 0.0
+          },
+          "first": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 1.3921461389221534,
+            "omit_min": 0.0
+          },
+          "frozen": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 1.3921461389221534,
+            "omit_min": 0.0
+          },
+          "lag": {
+            "displaced": 2,
+            "gained": 6,
+            "mae": 2.0578554665395843,
+            "omit_min": 0.49133166296261604
+          },
+          "n": 8,
+          "rigid": {
+            "displaced": 2,
+            "gained": 6,
+            "mae": 2.0578554665395843,
+            "omit_min": 0.49133166296261604
+          }
+        },
+        "later": {
+          "carried": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.559866812867853,
+            "omit_min": 0.0
+          },
+          "exchanged": {
+            "displaced": 0,
+            "gained": 46,
+            "mae": 2.005198033667508,
+            "omit_min": 1.2623697633288296
+          },
+          "first": {
+            "displaced": 0,
+            "gained": 9,
+            "mae": 0.6335229863883168,
+            "omit_min": 0.023203638598217686
+          },
+          "frozen": {
+            "displaced": 0,
+            "gained": 46,
+            "mae": 1.3833751775036638,
+            "omit_min": 0.7352005100101857
+          },
+          "lag": {
+            "displaced": 0,
+            "gained": 46,
+            "mae": 1.2257393293894112,
+            "omit_min": 0.5973465267165301
+          },
+          "n": 46,
+          "rigid": {
+            "displaced": 0,
+            "gained": 46,
+            "mae": 2.0146447898045152,
+            "omit_min": 1.3336137675988389
+          }
+        },
+        "next_five": {
+          "carried": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.5578878660549964,
+            "omit_min": 0.0
+          },
+          "exchanged": {
+            "displaced": 0,
+            "gained": 40,
+            "mae": 2.0687728835492383,
+            "omit_min": 1.3242535656535843
+          },
+          "first": {
+            "displaced": 0,
+            "gained": 7,
+            "mae": 0.6208243676567266,
+            "omit_min": 0.018884379260264653
+          },
+          "frozen": {
+            "displaced": 0,
+            "gained": 40,
+            "mae": 1.3920152975902893,
+            "omit_min": 0.7411001354098539
+          },
+          "lag": {
+            "displaced": 0,
+            "gained": 40,
+            "mae": 1.2280448974647638,
+            "omit_min": 0.6048613793269352
+          },
+          "n": 40,
+          "rigid": {
+            "displaced": 0,
+            "gained": 40,
+            "mae": 2.0419840840029,
+            "omit_min": 1.3510225277144874
+          }
+        },
+        "rest": {
+          "carried": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.5730597916202299,
+            "omit_min": 0.0
+          },
+          "exchanged": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 1.5813657011226394,
+            "omit_min": 0.8291831470555451
+          },
+          "first": {
+            "displaced": 0,
+            "gained": 2,
+            "mae": 0.7181804445989189,
+            "omit_min": 0.05343845396388891
+          },
+          "frozen": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 1.3257743769261603,
+            "omit_min": 0.6276645611265755
+          },
+          "lag": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 1.2103688755537276,
+            "omit_min": 0.5447425584436947
+          },
+          "n": 6,
+          "rigid": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 1.832382828481949,
+            "omit_min": 1.1880473173826764
+          }
+        }
+      },
+      "totals": {
+        "apparent_motion": 0,
+        "compared": 643,
+        "missing": 2136,
+        "moved": [
+          0,
+          303,
+          169,
+          92,
+          0
+        ],
+        "offers": 64,
+        "quiet_pairs": 0,
+        "retained": 1512,
+        "updates": 54,
+        "waits": 10
+      }
+    },
+    "nominal": {
+      "final": [
+        {
+          "age_error": 0,
+          "age_ms": 40,
+          "count": 7,
+          "exact": [
+            2348
+          ],
+          "label": "D",
+          "model": 2348,
+          "prototype_included": true,
+          "support": {
+            "best_error": 0.2342,
+            "closest": [
+              "D",
+              40,
+              1.0
+            ],
+            "hypotheses": 5,
+            "ranges": {
+              "C": {
+                "age_ms": [
+                  35
+                ],
+                "scales_by_age": [
+                  [
+                    0.95,
+                    1.0
+                  ]
+                ]
+              },
+              "D": {
+                "age_ms": [
+                  35,
+                  40,
+                  45
+                ],
+                "scales_by_age": [
+                  [
+                    1.0
+                  ],
+                  [
+                    1.0
+                  ],
+                  [
+                    1.0
+                  ]
+                ]
+              }
+            },
+            "responses": [
+              "C",
+              "D"
+            ],
+            "status": "ambiguous"
+          },
+          "within_5ms": [
+            2348
+          ]
+        },
+        {
+          "age_error": 0,
+          "age_ms": 45,
+          "count": 6,
+          "exact": [
+            2873,
+            2960
+          ],
+          "label": "C",
+          "model": 2873,
+          "prototype_included": true,
+          "support": {
+            "best_error": 0.1719,
+            "closest": [
+              "C",
+              45,
+              1.0
+            ],
+            "hypotheses": 7,
+            "ranges": {
+              "C": {
+                "age_ms": [
+                  40,
+                  45,
+                  50
+                ],
+                "scales_by_age": [
+                  [
+                    1.0
+                  ],
+                  [
+                    1.0
+                  ],
+                  [
+                    1.0
+                  ]
+                ]
+              },
+              "D": {
+                "age_ms": [
+                  50
+                ],
+                "scales_by_age": [
+                  [
+                    1.0,
+                    1.05
+                  ]
+                ]
+              },
+              "rigid": {
+                "age_ms": [
+                  60,
+                  65
+                ],
+                "scales_by_age": [
+                  [
+                    1.1
+                  ],
+                  [
+                    1.1
+                  ]
+                ]
+              }
+            },
+            "responses": [
+              "C",
+              "D",
+              "rigid"
+            ],
+            "status": "ambiguous"
+          },
+          "within_5ms": [
+            2873,
+            2960
+          ]
+        },
+        {
+          "age_error": 0,
+          "age_ms": 45,
+          "count": 7,
+          "exact": [
+            2873,
+            2960
+          ],
+          "label": "C",
+          "model": 2960,
+          "prototype_included": true,
+          "support": {
+            "best_error": 0.2541,
+            "closest": [
+              "C",
+              45,
+              1.0
+            ],
+            "hypotheses": 13,
+            "ranges": {
+              "C": {
+                "age_ms": [
+                  40,
+                  45,
+                  50
+                ],
+                "scales_by_age": [
+                  [
+                    0.95,
+                    1.0
+                  ],
+                  [
+                    0.95,
+                    1.0
+                  ],
+                  [
+                    1.0
+                  ]
+                ]
+              },
+              "D": {
+                "age_ms": [
+                  45,
+                  50,
+                  55
+                ],
+                "scales_by_age": [
+                  [
+                    1.0
+                  ],
+                  [
+                    1.0,
+                    1.05
+                  ],
+                  [
+                    1.0,
+                    1.05
+                  ]
+                ]
+              },
+              "rigid": {
+                "age_ms": [
+                  60,
+                  65
+                ],
+                "scales_by_age": [
+                  [
+                    1.05,
+                    1.1
+                  ],
+                  [
+                    1.1
+                  ]
+                ]
+              }
+            },
+            "responses": [
+              "C",
+              "D",
+              "rigid"
+            ],
+            "status": "ambiguous"
+          },
+          "within_5ms": [
+            2348,
+            2873,
+            2960
+          ]
+        },
+        {
+          "age_error": 0,
+          "age_ms": 45,
+          "count": 7,
+          "exact": [
+            3945
+          ],
+          "label": "A",
+          "model": 3945,
+          "prototype_included": true,
+          "support": {
+            "best_error": 0.1743,
+            "closest": [
+              "A",
+              45,
+              1.0
+            ],
+            "hypotheses": 6,
+            "ranges": {
+              "A": {
+                "age_ms": [
+                  40,
+                  45,
+                  50
+                ],
+                "scales_by_age": [
+                  [
+                    0.95,
+                    1.0
+                  ],
+                  [
+                    0.95,
+                    1.0
+                  ],
+                  [
+                    1.0,
+                    1.05
+                  ]
+                ]
+              }
+            },
+            "responses": [
+              "A"
+            ],
+            "status": "single candidate"
+          },
+          "within_5ms": [
+            3945
+          ]
+        },
+        {
+          "age_error": 0,
+          "age_ms": 40,
+          "count": 6,
+          "exact": [
+            2126,
+            553,
+            2723
+          ],
+          "label": "B",
+          "model": 2126,
+          "prototype_included": true,
+          "support": {
+            "best_error": 0.2031,
+            "closest": [
+              "B",
+              40,
+              1.0
+            ],
+            "hypotheses": 7,
+            "ranges": {
+              "B": {
+                "age_ms": [
+                  35,
+                  40,
+                  45
+                ],
+                "scales_by_age": [
+                  [
+                    0.95,
+                    1.0
+                  ],
+                  [
+                    0.95,
+                    1.0,
+                    1.05
+                  ],
+                  [
+                    1.0,
+                    1.05
+                  ]
+                ]
+              }
+            },
+            "responses": [
+              "B"
+            ],
+            "status": "single candidate"
+          },
+          "within_5ms": [
+            2126,
+            553,
+            2723
+          ]
+        },
+        {
+          "age_error": 0,
+          "age_ms": 35,
+          "count": 8,
+          "exact": [
+            2126,
+            553,
+            2723
+          ],
+          "label": "B",
+          "model": 553,
+          "prototype_included": true,
+          "support": {
+            "best_error": 0.1821,
+            "closest": [
+              "B",
+              35,
+              1.0
+            ],
+            "hypotheses": 4,
+            "ranges": {
+              "B": {
+                "age_ms": [
+                  30,
+                  35,
+                  40
+                ],
+                "scales_by_age": [
+                  [
+                    0.95,
+                    1.0
+                  ],
+                  [
+                    1.0
+                  ],
+                  [
+                    1.0
+                  ]
+                ]
+              }
+            },
+            "responses": [
+              "B"
+            ],
+            "status": "single candidate"
+          },
+          "within_5ms": [
+            2126,
+            553,
+            2723
+          ]
+        },
+        {
+          "age_error": 0,
+          "age_ms": 55,
+          "count": 7,
+          "exact": [
+            154
+          ],
+          "label": "B",
+          "model": 154,
+          "prototype_included": true,
+          "support": {
+            "best_error": 0.1916,
+            "closest": [
+              "B",
+              55,
+              1.0
+            ],
+            "hypotheses": 5,
+            "ranges": {
+              "B": {
+                "age_ms": [
+                  55,
+                  60
+                ],
+                "scales_by_age": [
+                  [
+                    0.95,
+                    1.0,
+                    1.05
+                  ],
+                  [
+                    1.0,
+                    1.05
+                  ]
+                ]
+              }
+            },
+            "responses": [
+              "B"
+            ],
+            "status": "single candidate"
+          },
+          "within_5ms": [
+            154
+          ]
+        },
+        {
+          "age_error": 0,
+          "age_ms": 40,
+          "count": 6,
+          "exact": [
+            2126,
+            553,
+            2723
+          ],
+          "label": "B",
+          "model": 2723,
+          "prototype_included": true,
+          "support": {
+            "best_error": 0.1953,
+            "closest": [
+              "B",
+              40,
+              1.0
+            ],
+            "hypotheses": 7,
+            "ranges": {
+              "B": {
+                "age_ms": [
+                  35,
+                  40,
+                  45
+                ],
+                "scales_by_age": [
+                  [
+                    0.95,
+                    1.0
+                  ],
+                  [
+                    0.95,
+                    1.0,
+                    1.05
+                  ],
+                  [
+                    1.0,
+                    1.05
+                  ]
+                ]
+              }
+            },
+            "responses": [
+              "B"
+            ],
+            "status": "single candidate"
+          },
+          "within_5ms": [
+            2126,
+            553,
+            2723
+          ]
+        }
+      ],
+      "results": {
+        "by_setup": [
+          {
+            "carried": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.2451140632586394,
+              "omit_min": null
+            },
+            "exchanged": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 0.9077841361927064,
+              "omit_min": null
+            },
+            "first": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.2451140632586394,
+              "omit_min": null
+            },
+            "frozen": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 0.7376799544631633,
+              "omit_min": null
+            },
+            "lag": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 0.7997313141378228,
+              "omit_min": null
+            },
+            "n": 6,
+            "rigid": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 1.420558986706302,
+              "omit_min": null
+            }
+          },
+          {
+            "carried": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.16828885411490266,
+              "omit_min": null
+            },
+            "exchanged": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 2.2778790552538037,
+              "omit_min": null
+            },
+            "first": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.16828885411490266,
+              "omit_min": null
+            },
+            "frozen": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 0.642866602892396,
+              "omit_min": null
+            },
+            "lag": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 0.5142378998994356,
+              "omit_min": null
+            },
+            "n": 5,
+            "rigid": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 2.053958350603429,
+              "omit_min": null
+            }
+          },
+          {
+            "carried": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.26580648633101805,
+              "omit_min": null
+            },
+            "exchanged": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 1.2716638689849729,
+              "omit_min": null
+            },
+            "first": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.26580648633101805,
+              "omit_min": null
+            },
+            "frozen": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 0.6259765581974797,
+              "omit_min": null
+            },
+            "lag": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 0.5918396968982674,
+              "omit_min": null
+            },
+            "n": 6,
+            "rigid": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 1.9845237462090117,
+              "omit_min": null
+            }
+          },
+          {
+            "carried": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.18693733491555303,
+              "omit_min": null
+            },
+            "exchanged": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 3.1113429126421037,
+              "omit_min": null
+            },
+            "first": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.18693733491555303,
+              "omit_min": null
+            },
+            "frozen": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 1.8246363018675162,
+              "omit_min": null
+            },
+            "lag": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 1.5949658658527754,
+              "omit_min": null
+            },
+            "n": 6,
+            "rigid": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 2.756633259619899,
+              "omit_min": null
+            }
+          },
+          {
+            "carried": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.2040692390776196,
+              "omit_min": null
+            },
+            "exchanged": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 0.9775614512044061,
+              "omit_min": null
+            },
+            "first": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.2040692390776196,
+              "omit_min": null
+            },
+            "frozen": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 1.2868545463631893,
+              "omit_min": null
+            },
+            "lag": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 1.1466485363955987,
+              "omit_min": null
+            },
+            "n": 5,
+            "rigid": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 1.6066873707888376,
+              "omit_min": null
+            }
+          },
+          {
+            "carried": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.17580403212974943,
+              "omit_min": null
+            },
+            "exchanged": {
+              "displaced": 0,
+              "gained": 7,
+              "mae": 2.1192094181520518,
+              "omit_min": null
+            },
+            "first": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.17580403212974943,
+              "omit_min": null
+            },
+            "frozen": {
+              "displaced": 0,
+              "gained": 7,
+              "mae": 1.5773616104848134,
+              "omit_min": null
+            },
+            "lag": {
+              "displaced": 0,
+              "gained": 7,
+              "mae": 1.0876323399662293,
+              "omit_min": null
+            },
+            "n": 7,
+            "rigid": {
+              "displaced": 0,
+              "gained": 7,
+              "mae": 1.20044950359206,
+              "omit_min": null
+            }
+          },
+          {
+            "carried": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.1852740390665325,
+              "omit_min": null
+            },
+            "exchanged": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 1.345484930151506,
+              "omit_min": null
+            },
+            "first": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.1852740390665325,
+              "omit_min": null
+            },
+            "frozen": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 1.5540829530483427,
+              "omit_min": null
+            },
+            "lag": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 1.1791392272848151,
+              "omit_min": null
+            },
+            "n": 6,
+            "rigid": {
+              "displaced": 0,
+              "gained": 6,
+              "mae": 2.8144775261596555,
+              "omit_min": null
+            }
+          },
+          {
+            "carried": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.20334252411118733,
+              "omit_min": null
+            },
+            "exchanged": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 3.0335437514531183,
+              "omit_min": null
+            },
+            "first": {
+              "displaced": 0,
+              "gained": 0,
+              "mae": 0.20334252411118733,
+              "omit_min": null
+            },
+            "frozen": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 1.2941372056556673,
+              "omit_min": null
+            },
+            "lag": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 1.132173300069939,
+              "omit_min": null
+            },
+            "n": 5,
+            "rigid": {
+              "displaced": 0,
+              "gained": 5,
+              "mae": 1.5568623696275392,
+              "omit_min": null
+            }
+          }
+        ],
+        "first": {
+          "carried": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 1.4027790872593817,
+            "omit_min": 0.0
+          },
+          "exchanged": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 1.4027790872593817,
+            "omit_min": 0.0
+          },
+          "first": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 1.4027790872593817,
+            "omit_min": 0.0
+          },
+          "frozen": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 1.4027790872593817,
+            "omit_min": 0.0
+          },
+          "lag": {
+            "displaced": 3,
+            "gained": 5,
+            "mae": 2.123037752959291,
+            "omit_min": 0.5639206432758939
+          },
+          "n": 8,
+          "rigid": {
+            "displaced": 3,
+            "gained": 5,
+            "mae": 2.123037752959291,
+            "omit_min": 0.5639206432758939
+          }
+        },
+        "later": {
+          "carried": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.2045200620186359,
+            "omit_min": 0.0
+          },
+          "exchanged": {
+            "displaced": 0,
+            "gained": 46,
+            "mae": 1.8716748327054074,
+            "omit_min": 1.4785671496308044
+          },
+          "first": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.2045200620186359,
+            "omit_min": 0.0
+          },
+          "frozen": {
+            "displaced": 0,
+            "gained": 46,
+            "mae": 1.209023427248021,
+            "omit_min": 0.9095240249709984
+          },
+          "lag": {
+            "displaced": 0,
+            "gained": 46,
+            "mae": 1.0124517757963165,
+            "omit_min": 0.7179171912037493
+          },
+          "n": 46,
+          "rigid": {
+            "displaced": 0,
+            "gained": 46,
+            "mae": 1.9206053933133187,
+            "omit_min": 1.5791176079249167
+          }
+        },
+        "next_five": {
+          "carried": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.20049994462037268,
+            "omit_min": 0.0
+          },
+          "exchanged": {
+            "displaced": 0,
+            "gained": 40,
+            "mae": 1.902128605622108,
+            "omit_min": 1.5146491711689674
+          },
+          "first": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.20049994462037268,
+            "omit_min": 0.0
+          },
+          "frozen": {
+            "displaced": 0,
+            "gained": 40,
+            "mae": 1.1980183596929228,
+            "omit_min": 0.8967475360879773
+          },
+          "lag": {
+            "displaced": 0,
+            "gained": 40,
+            "mae": 1.0156520726109155,
+            "omit_min": 0.7209172916442225
+          },
+          "n": 40,
+          "rigid": {
+            "displaced": 0,
+            "gained": 40,
+            "mae": 1.9341724595862348,
+            "omit_min": 1.5994146664978384
+          }
+        },
+        "rest": {
+          "carried": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.23132084467372419,
+            "omit_min": 0.0
+          },
+          "exchanged": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 1.6686496799274027,
+            "omit_min": 1.2259929988636646
+          },
+          "first": {
+            "displaced": 0,
+            "gained": 0,
+            "mae": 0.23132084467372419,
+            "omit_min": 0.0
+          },
+          "frozen": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 1.2823905442820085,
+            "omit_min": 0.9326212846879778
+          },
+          "lag": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 0.9911164636989893,
+            "omit_min": 0.6969164881204369
+          },
+          "n": 6,
+          "rigid": {
+            "displaced": 0,
+            "gained": 6,
+            "mae": 1.8301582848272102,
+            "omit_min": 1.4370381979144653
+          }
+        }
+      },
+      "totals": {
+        "apparent_motion": 0,
+        "compared": 804,
+        "missing": 1975,
+        "moved": [
+          0,
+          303,
+          169,
+          92,
+          0
+        ],
+        "offers": 64,
+        "quiet_pairs": 0,
+        "retained": 1512,
+        "updates": 54,
+        "waits": 10
+      }
+    },
+    "witness": {
+      "maximum": 2.4613922583258017,
+      "mean": 0.8837664942991337,
+      "n": 167
+    }
+  },
+  "stress": {
+    "A": {
+      "clean": {
+        "final": {
+          "best_error": 0.3008,
+          "closest": [
+            "A",
+            45,
+            1.0
+          ],
+          "hypotheses": 7,
+          "ranges": {
+            "A": {
+              "age_ms": [
+                35,
+                40,
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "A"
+          ],
+          "status": "single candidate"
+        },
+        "later": {
+          "error": 0.3472827466614979,
+          "frozen": 1.472507291565316,
+          "lag": 1.39617040818504
+        },
+        "updates": 6
+      },
+      "misregistered": {
+        "final": {
+          "best_error": 6.2803,
+          "hypotheses": 0,
+          "responses": [],
+          "status": "outside library"
+        },
+        "later": {
+          "error": 7.532844616184377,
+          "frozen": 7.903244437053872,
+          "lag": 7.954274524612644
+        },
+        "updates": 6
+      },
+      "perturbed": {
+        "final": {
+          "best_error": 0.7069,
+          "closest": [
+            "A",
+            45,
+            1.0
+          ],
+          "hypotheses": 15,
+          "ranges": {
+            "A": {
+              "age_ms": [
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60
+              ],
+              "scales_by_age": [
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "C": {
+              "age_ms": [
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "A",
+            "C"
+          ],
+          "status": "ambiguous"
+        },
+        "later": {
+          "error": 0.7907124526682402,
+          "frozen": 1.529842299270024,
+          "lag": 1.5051615559471807
+        },
+        "updates": 6
+      },
+      "silent": {
+        "final": {
+          "hypotheses": 0,
+          "responses": [],
+          "status": "no usable movement"
+        },
+        "later": null,
+        "updates": 0
+      },
+      "stuck": {
+        "final": {
+          "hypotheses": 0,
+          "responses": [],
+          "status": "no usable movement"
+        },
+        "later": null,
+        "updates": 0
+      }
+    },
+    "B": {
+      "clean": {
+        "final": {
+          "best_error": 0.3363,
+          "closest": [
+            "B",
+            45,
+            1.0
+          ],
+          "hypotheses": 13,
+          "ranges": {
+            "B": {
+              "age_ms": [
+                35,
+                40,
+                45,
+                50
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "D": {
+              "age_ms": [
+                35,
+                40,
+                45
+              ],
+              "scales_by_age": [
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "rigid": {
+              "age_ms": [
+                45,
+                50
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "B",
+            "D",
+            "rigid"
+          ],
+          "status": "ambiguous"
+        },
+        "later": {
+          "error": 0.3890434217518458,
+          "frozen": 0.7404755501729495,
+          "lag": 0.77180400274073
+        },
+        "updates": 6
+      },
+      "misregistered": {
+        "final": {
+          "best_error": 6.2917,
+          "hypotheses": 0,
+          "responses": [],
+          "status": "outside library"
+        },
+        "later": {
+          "error": 7.547200739370155,
+          "frozen": 7.49926074998292,
+          "lag": 7.492584961716089
+        },
+        "updates": 6
+      },
+      "perturbed": {
+        "final": {
+          "best_error": 0.7338,
+          "closest": [
+            "B",
+            45,
+            1.0
+          ],
+          "hypotheses": 31,
+          "ranges": {
+            "B": {
+              "age_ms": [
+                30,
+                35,
+                40,
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ]
+              ]
+            },
+            "C": {
+              "age_ms": [
+                30,
+                35,
+                40
+              ],
+              "scales_by_age": [
+                [
+                  0.95
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ]
+              ]
+            },
+            "D": {
+              "age_ms": [
+                30,
+                35,
+                40,
+                45,
+                50
+              ],
+              "scales_by_age": [
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "rigid": {
+              "age_ms": [
+                40,
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "B",
+            "C",
+            "D",
+            "rigid"
+          ],
+          "status": "ambiguous"
+        },
+        "later": {
+          "error": 0.810194997981307,
+          "frozen": 1.0319350975195245,
+          "lag": 1.0005660093658701
+        },
+        "updates": 6
+      },
+      "silent": {
+        "final": {
+          "hypotheses": 0,
+          "responses": [],
+          "status": "no usable movement"
+        },
+        "later": null,
+        "updates": 0
+      },
+      "stuck": {
+        "final": {
+          "hypotheses": 0,
+          "responses": [],
+          "status": "no usable movement"
+        },
+        "later": null,
+        "updates": 0
+      }
+    },
+    "C": {
+      "clean": {
+        "final": {
+          "best_error": 0.3181,
+          "closest": [
+            "C",
+            45,
+            1.0
+          ],
+          "hypotheses": 10,
+          "ranges": {
+            "C": {
+              "age_ms": [
+                35,
+                40,
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "D": {
+              "age_ms": [
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "C",
+            "D"
+          ],
+          "status": "ambiguous"
+        },
+        "later": {
+          "error": 0.3445175717505082,
+          "frozen": 0.6041931949701126,
+          "lag": 0.916631346265618
+        },
+        "updates": 6
+      },
+      "misregistered": {
+        "final": {
+          "best_error": 6.2868,
+          "hypotheses": 0,
+          "responses": [],
+          "status": "outside library"
+        },
+        "later": {
+          "error": 7.515480135181813,
+          "frozen": 7.575572152170153,
+          "lag": 7.643877546348535
+        },
+        "updates": 6
+      },
+      "perturbed": {
+        "final": {
+          "best_error": 0.7189,
+          "closest": [
+            "C",
+            45,
+            1.0
+          ],
+          "hypotheses": 26,
+          "ranges": {
+            "C": {
+              "age_ms": [
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60
+              ],
+              "scales_by_age": [
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "D": {
+              "age_ms": [
+                40,
+                45,
+                50,
+                55,
+                60
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "rigid": {
+              "age_ms": [
+                50,
+                55,
+                60
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "C",
+            "D",
+            "rigid"
+          ],
+          "status": "ambiguous"
+        },
+        "later": {
+          "error": 0.8329744698010402,
+          "frozen": 0.8933735023763695,
+          "lag": 1.0854904467103415
+        },
+        "updates": 6
+      },
+      "silent": {
+        "final": {
+          "hypotheses": 0,
+          "responses": [],
+          "status": "no usable movement"
+        },
+        "later": null,
+        "updates": 0
+      },
+      "stuck": {
+        "final": {
+          "hypotheses": 0,
+          "responses": [],
+          "status": "no usable movement"
+        },
+        "later": null,
+        "updates": 0
+      }
+    },
+    "D": {
+      "clean": {
+        "final": {
+          "best_error": 0.3169,
+          "closest": [
+            "D",
+            45,
+            1.0
+          ],
+          "hypotheses": 16,
+          "ranges": {
+            "B": {
+              "age_ms": [
+                45,
+                50
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "C": {
+              "age_ms": [
+                35,
+                40,
+                45
+              ],
+              "scales_by_age": [
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "D": {
+              "age_ms": [
+                35,
+                40,
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "rigid": {
+              "age_ms": [
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "B",
+            "C",
+            "D",
+            "rigid"
+          ],
+          "status": "ambiguous"
+        },
+        "later": {
+          "error": 0.36364371033013915,
+          "frozen": 0.5146935879730278,
+          "lag": 0.6618962502953575
+        },
+        "updates": 6
+      },
+      "misregistered": {
+        "final": {
+          "best_error": 6.289,
+          "hypotheses": 0,
+          "responses": [],
+          "status": "outside library"
+        },
+        "later": {
+          "error": 7.536806910892844,
+          "frozen": 7.551131823866563,
+          "lag": 7.601206283027279
+        },
+        "updates": 6
+      },
+      "perturbed": {
+        "final": {
+          "best_error": 0.7204,
+          "closest": [
+            "D",
+            45,
+            1.0
+          ],
+          "hypotheses": 38,
+          "ranges": {
+            "B": {
+              "age_ms": [
+                40,
+                45,
+                50,
+                55,
+                60
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "C": {
+              "age_ms": [
+                30,
+                35,
+                40,
+                45,
+                50
+              ],
+              "scales_by_age": [
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ]
+              ]
+            },
+            "D": {
+              "age_ms": [
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60
+              ],
+              "scales_by_age": [
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "rigid": {
+              "age_ms": [
+                45,
+                50,
+                55,
+                60
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "B",
+            "C",
+            "D",
+            "rigid"
+          ],
+          "status": "ambiguous"
+        },
+        "later": {
+          "error": 0.8004189352182167,
+          "frozen": 0.8836437785248816,
+          "lag": 1.0139131619992205
+        },
+        "updates": 6
+      },
+      "silent": {
+        "final": {
+          "hypotheses": 0,
+          "responses": [],
+          "status": "no usable movement"
+        },
+        "later": null,
+        "updates": 0
+      },
+      "stuck": {
+        "final": {
+          "hypotheses": 0,
+          "responses": [],
+          "status": "no usable movement"
+        },
+        "later": null,
+        "updates": 0
+      }
+    },
+    "intermediate": {
+      "clean": {
+        "final": {
+          "best_error": 0.5381,
+          "closest": [
+            "D",
+            50,
+            1.0
+          ],
+          "hypotheses": 15,
+          "ranges": {
+            "B": {
+              "age_ms": [
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "C": {
+              "age_ms": [
+                35,
+                40,
+                45,
+                50
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "D": {
+              "age_ms": [
+                40,
+                45,
+                50,
+                55,
+                60
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "B",
+            "C",
+            "D"
+          ],
+          "status": "ambiguous"
+        },
+        "later": {
+          "error": 0.5091410652849668,
+          "frozen": 0.8788043587818337,
+          "lag": 1.14617167474507
+        },
+        "updates": 6
+      },
+      "misregistered": {
+        "final": {
+          "best_error": 6.3964,
+          "hypotheses": 0,
+          "responses": [],
+          "status": "outside library"
+        },
+        "later": {
+          "error": 7.568489894703889,
+          "frozen": 7.686899162745368,
+          "lag": 7.713613559250141
+        },
+        "updates": 6
+      },
+      "perturbed": {
+        "final": {
+          "best_error": 0.8169,
+          "closest": [
+            "D",
+            50,
+            1.0
+          ],
+          "hypotheses": 24,
+          "ranges": {
+            "B": {
+              "age_ms": [
+                45,
+                50,
+                55,
+                60
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "C": {
+              "age_ms": [
+                35,
+                40,
+                45,
+                50
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "D": {
+              "age_ms": [
+                35,
+                40,
+                45,
+                50,
+                55,
+                60
+              ],
+              "scales_by_age": [
+                [
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05
+                ],
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "B",
+            "C",
+            "D"
+          ],
+          "status": "ambiguous"
+        },
+        "later": {
+          "error": 0.8782309825660424,
+          "frozen": 1.1177394561650662,
+          "lag": 1.3271240135049927
+        },
+        "updates": 6
+      },
+      "silent": {
+        "final": {
+          "hypotheses": 0,
+          "responses": [],
+          "status": "no usable movement"
+        },
+        "later": null,
+        "updates": 0
+      },
+      "stuck": {
+        "final": {
+          "hypotheses": 0,
+          "responses": [],
+          "status": "no usable movement"
+        },
+        "later": null,
+        "updates": 0
+      }
+    },
+    "rigid": {
+      "clean": {
+        "final": {
+          "best_error": 0.3265,
+          "closest": [
+            "rigid",
+            45,
+            1.0
+          ],
+          "hypotheses": 8,
+          "ranges": {
+            "rigid": {
+              "age_ms": [
+                35,
+                40,
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "rigid"
+          ],
+          "status": "single candidate"
+        },
+        "later": {
+          "error": 0.3716596543607939,
+          "frozen": 0.8767175412406495,
+          "lag": 0.3716596543607939
+        },
+        "updates": 6
+      },
+      "misregistered": {
+        "final": {
+          "best_error": 6.286,
+          "hypotheses": 0,
+          "responses": [],
+          "status": "outside library"
+        },
+        "later": {
+          "error": 7.5431027469016065,
+          "frozen": 7.651899540890847,
+          "lag": 7.5431027469016065
+        },
+        "updates": 6
+      },
+      "perturbed": {
+        "final": {
+          "best_error": 0.7289,
+          "closest": [
+            "rigid",
+            45,
+            1.0
+          ],
+          "hypotheses": 33,
+          "ranges": {
+            "B": {
+              "age_ms": [
+                35,
+                40,
+                45
+              ],
+              "scales_by_age": [
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            },
+            "C": {
+              "age_ms": [
+                25,
+                30,
+                35,
+                40
+              ],
+              "scales_by_age": [
+                [
+                  0.95
+                ],
+                [
+                  0.95
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95
+                ]
+              ]
+            },
+            "D": {
+              "age_ms": [
+                30,
+                35,
+                40,
+                45
+              ],
+              "scales_by_age": [
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ]
+              ]
+            },
+            "rigid": {
+              "age_ms": [
+                30,
+                35,
+                40,
+                45,
+                50,
+                55,
+                60
+              ],
+              "scales_by_age": [
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05
+                ],
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  1.0
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "B",
+            "C",
+            "D",
+            "rigid"
+          ],
+          "status": "ambiguous"
+        },
+        "later": {
+          "error": 0.8096736432488364,
+          "frozen": 1.1035349767412013,
+          "lag": 0.8096736432488364
+        },
+        "updates": 6
+      },
+      "silent": {
+        "final": {
+          "hypotheses": 0,
+          "responses": [],
+          "status": "no usable movement"
+        },
+        "later": null,
+        "updates": 0
+      },
+      "stuck": {
+        "final": {
+          "hypotheses": 0,
+          "responses": [],
+          "status": "no usable movement"
+        },
+        "later": null,
+        "updates": 0
+      }
+    }
+  },
+  "synthetic": {
+    "exact": [
+      2873,
+      2960,
+      3945
+    ],
+    "notice": "Offline diagnostic only. These simulated responses cannot certify a stopped arm, contact or readiness. Keep local results private.",
+    "offers": [
+      {
+        "after": {
+          "best_error": 1.3288,
+          "closest": [
+            "C",
+            45,
+            1.0
+          ],
+          "hypotheses": 26,
+          "ranges": {
+            "A": {
+              "age_ms": [
+                25,
+                30,
+                35,
+                40
+              ],
+              "scales_by_age": [
+                [
+                  0.95
+                ],
+                [
+                  0.9,
+                  0.95,
+                  1.0,
+                  1.05
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05,
+                  1.1
+                ],
+                [
+                  1.0,
+                  1.05,
+                  1.1
+                ]
+              ]
+            },
+            "C": {
+              "age_ms": [
+                35,
+                40,
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  0.95,
+                  1.0
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05,
+                  1.1
+                ],
+                [
+                  1.0,
+                  1.05,
+                  1.1
+                ],
+                [
+                  1.0,
+                  1.05
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "A",
+            "C"
+          ],
+          "status": "ambiguous"
+        },
+        "apparent_motion": 0,
+        "axes_moved": [
+          0,
+          8,
+          5,
+          5,
+          0
+        ],
+        "carried": 1.9060513730126638,
+        "compared": 17,
+        "eligible": true,
+        "frozen": 1.9060513730126638,
+        "missing": 1,
+        "prior": 0,
+        "quiet_pairs": 0,
+        "reasons": [],
+        "retained": 37,
+        "rigid": 3.093686999814816,
+        "rigid_fitted": 3.093686999814816
+      },
+      {
+        "after": {
+          "best_error": 1.7295,
+          "closest": [
+            "A",
+            45,
+            1.1
+          ],
+          "hypotheses": 77,
+          "ranges": {
+            "A": {
+              "age_ms": [
+                35,
+                40,
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  0.95,
+                  1.0,
+                  1.05,
+                  1.1
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05,
+                  1.1,
+                  1.15
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05,
+                  1.1,
+                  1.15,
+                  1.2
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05,
+                  1.1,
+                  1.15,
+                  1.2
+                ],
+                [
+                  1.0,
+                  1.05,
+                  1.1,
+                  1.15
+                ]
+              ]
+            },
+            "C": {
+              "age_ms": [
+                45,
+                50,
+                55,
+                60,
+                65,
+                70
+              ],
+              "scales_by_age": [
+                [
+                  0.95,
+                  1.0,
+                  1.05
+                ],
+                [
+                  0.9,
+                  0.95,
+                  1.0,
+                  1.05,
+                  1.1
+                ],
+                [
+                  0.9,
+                  0.95,
+                  1.0,
+                  1.05,
+                  1.1,
+                  1.15
+                ],
+                [
+                  0.9,
+                  0.95,
+                  1.0,
+                  1.05,
+                  1.1,
+                  1.15
+                ],
+                [
+                  0.9,
+                  0.95,
+                  1.0,
+                  1.05,
+                  1.1,
+                  1.15
+                ],
+                [
+                  0.9,
+                  0.95,
+                  1.0,
+                  1.05,
+                  1.1
+                ]
+              ]
+            },
+            "D": {
+              "age_ms": [
+                55,
+                60,
+                65,
+                70,
+                75
+              ],
+              "scales_by_age": [
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05
+                ],
+                [
+                  0.95,
+                  1.0
+                ]
+              ]
+            },
+            "rigid": {
+              "age_ms": [
+                70,
+                75,
+                80
+              ],
+              "scales_by_age": [
+                [
+                  1.05,
+                  1.1
+                ],
+                [
+                  1.0,
+                  1.05,
+                  1.1
+                ],
+                [
+                  1.0,
+                  1.05,
+                  1.1
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "A",
+            "C",
+            "D",
+            "rigid"
+          ],
+          "status": "ambiguous"
+        },
+        "apparent_motion": 0,
+        "axes_moved": [
+          0,
+          8,
+          5,
+          6,
+          0
+        ],
+        "carried": 2.661093735808425,
+        "compared": 12,
+        "eligible": true,
+        "frozen": 3.4031234157835772,
+        "missing": 1,
+        "prior": 1,
+        "quiet_pairs": 0,
+        "reasons": [],
+        "retained": 40,
+        "rigid": 4.91300519105759,
+        "rigid_fitted": 2.550140177388379
+      },
+      {
+        "after": {
+          "best_error": 1.7295,
+          "closest": [
+            "A",
+            45,
+            1.1
+          ],
+          "hypotheses": 77,
+          "ranges": {
+            "A": {
+              "age_ms": [
+                35,
+                40,
+                45,
+                50,
+                55
+              ],
+              "scales_by_age": [
+                [
+                  0.95,
+                  1.0,
+                  1.05,
+                  1.1
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05,
+                  1.1,
+                  1.15
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05,
+                  1.1,
+                  1.15,
+                  1.2
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05,
+                  1.1,
+                  1.15,
+                  1.2
+                ],
+                [
+                  1.0,
+                  1.05,
+                  1.1,
+                  1.15
+                ]
+              ]
+            },
+            "C": {
+              "age_ms": [
+                45,
+                50,
+                55,
+                60,
+                65,
+                70
+              ],
+              "scales_by_age": [
+                [
+                  0.95,
+                  1.0,
+                  1.05
+                ],
+                [
+                  0.9,
+                  0.95,
+                  1.0,
+                  1.05,
+                  1.1
+                ],
+                [
+                  0.9,
+                  0.95,
+                  1.0,
+                  1.05,
+                  1.1,
+                  1.15
+                ],
+                [
+                  0.9,
+                  0.95,
+                  1.0,
+                  1.05,
+                  1.1,
+                  1.15
+                ],
+                [
+                  0.9,
+                  0.95,
+                  1.0,
+                  1.05,
+                  1.1,
+                  1.15
+                ],
+                [
+                  0.9,
+                  0.95,
+                  1.0,
+                  1.05,
+                  1.1
+                ]
+              ]
+            },
+            "D": {
+              "age_ms": [
+                55,
+                60,
+                65,
+                70,
+                75
+              ],
+              "scales_by_age": [
+                [
+                  1.0,
+                  1.05
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05
+                ],
+                [
+                  0.95,
+                  1.0,
+                  1.05
+                ],
+                [
+                  0.95,
+                  1.0
+                ]
+              ]
+            },
+            "rigid": {
+              "age_ms": [
+                70,
+                75,
+                80
+              ],
+              "scales_by_age": [
+                [
+                  1.05,
+                  1.1
+                ],
+                [
+                  1.0,
+                  1.05,
+                  1.1
+                ],
+                [
+                  1.0,
+                  1.05,
+                  1.1
+                ]
+              ]
+            }
+          },
+          "responses": [
+            "A",
+            "C",
+            "D",
+            "rigid"
+          ],
+          "status": "ambiguous"
+        },
+        "apparent_motion": 0,
+        "axes_moved": [
+          0,
+          4,
+          7,
+          4,
+          0
+        ],
+        "carried": 1.3783989885922692,
+        "compared": 12,
+        "eligible": false,
+        "frozen": 2.7862957395601353,
+        "missing": 0,
+        "prior": 2,
+        "quiet_pairs": 0,
+        "reasons": [
+          "interrupted or unknown ending"
+        ],
+        "retained": 39,
+        "rigid": 3.9909753035159383,
+        "rigid_fitted": 0.9238750893180722
+      }
+    ],
+    "source": "Synthetic Ready copies",
+    "support": {
+      "best_error": 1.7295,
+      "closest": [
+        "A",
+        45,
+        1.1
+      ],
+      "hypotheses": 77,
+      "ranges": {
+        "A": {
+          "age_ms": [
+            35,
+            40,
+            45,
+            50,
+            55
+          ],
+          "scales_by_age": [
+            [
+              0.95,
+              1.0,
+              1.05,
+              1.1
+            ],
+            [
+              0.95,
+              1.0,
+              1.05,
+              1.1,
+              1.15
+            ],
+            [
+              0.95,
+              1.0,
+              1.05,
+              1.1,
+              1.15,
+              1.2
+            ],
+            [
+              0.95,
+              1.0,
+              1.05,
+              1.1,
+              1.15,
+              1.2
+            ],
+            [
+              1.0,
+              1.05,
+              1.1,
+              1.15
+            ]
+          ]
+        },
+        "C": {
+          "age_ms": [
+            45,
+            50,
+            55,
+            60,
+            65,
+            70
+          ],
+          "scales_by_age": [
+            [
+              0.95,
+              1.0,
+              1.05
+            ],
+            [
+              0.9,
+              0.95,
+              1.0,
+              1.05,
+              1.1
+            ],
+            [
+              0.9,
+              0.95,
+              1.0,
+              1.05,
+              1.1,
+              1.15
+            ],
+            [
+              0.9,
+              0.95,
+              1.0,
+              1.05,
+              1.1,
+              1.15
+            ],
+            [
+              0.9,
+              0.95,
+              1.0,
+              1.05,
+              1.1,
+              1.15
+            ],
+            [
+              0.9,
+              0.95,
+              1.0,
+              1.05,
+              1.1
+            ]
+          ]
+        },
+        "D": {
+          "age_ms": [
+            55,
+            60,
+            65,
+            70,
+            75
+          ],
+          "scales_by_age": [
+            [
+              1.0,
+              1.05
+            ],
+            [
+              0.95,
+              1.0,
+              1.05
+            ],
+            [
+              0.95,
+              1.0,
+              1.05
+            ],
+            [
+              0.95,
+              1.0,
+              1.05
+            ],
+            [
+              0.95,
+              1.0
+            ]
+          ]
+        },
+        "rigid": {
+          "age_ms": [
+            70,
+            75,
+            80
+          ],
+          "scales_by_age": [
+            [
+              1.05,
+              1.1
+            ],
+            [
+              1.0,
+              1.05,
+              1.1
+            ],
+            [
+              1.0,
+              1.05,
+              1.1
+            ]
+          ]
+        }
+      },
+      "responses": [
+        "A",
+        "C",
+        "D",
+        "rigid"
+      ],
+      "status": "ambiguous"
+    },
+    "updates": 2,
+    "within_5ms": [
+      2873,
+      2960,
+      3945
+    ]
+  },
+  "upstream": {
+    "artifacts/real_bouncing/desk65/attempts.csv": "6439110e041c914da675e3a4b0ce84495cf7e151085394f55caa335954d5eb99",
+    "artifacts/real_bouncing/desk65/optical.csv": "a7e384daead46b4610fbd3bc2dbfeda9fc7d6a2a8bd225dc283c314d50ecdce8",
+    "artifacts/real_bouncing/desk65/readings.csv": "51d398bea6233bae466690045d460c6696e69ab07e6838a22b85e893bf622720",
+    "scripts/bouncing/attempt.py": "64e60a4af359ab7a51a3b12e5e84b6ff69e9c0947241cea90629a401575206dc",
+    "scripts/bouncing/cameras.py": "46a4e7fa6ef26b0572a97849c6c97c6bc48d24df45fc5314e564eb14ecd17cf4",
+    "scripts/bouncing/desk.py": "fd16f7e871f1e025885970edf05dee257d5f2f1864cbe8a786a0c9c30e5ba0e6",
+    "scripts/bouncing/practice.py": "3204980b3532fad753a6aa070a29e37e2fedc419905aa30b60a76eda59cad820",
+    "scripts/bouncing/ready_views.py": "0eec2e275039876946fa688265351aae89f2a9cf3580a2317ccfdba6b06c7901",
+    "scripts/continual/bounce_desk.py": "6133e7ad425b3991607d9796a8adff88641978d8523e410037cbbccfccc83036",
+    "scripts/continual/bounce_edge_grip.py": "b58d837afc4bdab0f305ecb181fc66e1568e7613271cc9c87315942d1a7bbf49",
+    "scripts/continual/bounce_perspective.py": "3302d6a9518dfc45441083934af4efe2eedc756fd14c375de66f0aa3f3c70e13",
+    "scripts/continual/bounce_scene.py": "842e71ccd3777f12ae9ae91c8cea6388a63e3427f30a1b981292e5a95b45e5d0"
+  }
+}

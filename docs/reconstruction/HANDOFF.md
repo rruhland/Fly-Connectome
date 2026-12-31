@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2064
+## Current checkpoint · December 31 · CL2067
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Verified 425 source and evidence paths and 31 tests. Offline only. No live, private, hardware, standard-player or protected-trial changes.
+
+**Table.** [CL2066](../../artifacts/cl2066_rival_retarget/README.md) learned an additional optical correction for ordinary waits and rejoins. Legal local outcomes rose from 169 to 178 of 200 and 43 to 45 of 51 on archived CL2063, both retaining all nominal wins. Resetting between matches had 172 and 42. One lost three-height result in development. Reissue caught a one-step movement offset in the first adapter. Use only [the corrected adapter](../../scripts/continual/rival_retarget66_current.py). The optional high-front module is included as a pinned dependency in a compatibility check. Test the ordinary update alone in complete games. [CL2063](../../artifacts/cl2063_rival_stride/README.md) remains the fresh result.
+
+**Bouncing.** [CL2065](../../artifacts/cl2065_return_cycle/README.md) made long practice practical across modeled servos. Learning cut gap prediction error from .356 to .209, but gave 21 powered pairs in 144 offers, the same as frozen and CL2039. All 53 second and 15 third desk encounters were at the shoulder limit. Check practice from a different starting movement. [CL2067](../../artifacts/cl2067_ready_flex/README.md) provides an offline reader comparing blade and encoder movement in prior numeric Ready copies. Error .301 vs .937 apparent mm with a learned rigid delay on 46 later simulations. The first update alone matched full carry. All five noisy hypotheses remained ambiguous when using real timings with synthetic marks. No physical verification.
+
+## Earlier checkpoint · December 31 · CL2064
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 22 tests and 493 dependencies checked. Offline only. No hardware, launcher, standard players, protected starts or private data changed.
 
