@@ -1,0 +1,422 @@
+{
+  "stage": "replay",
+  "label": "baseline",
+  "source_label": "baseline",
+  "profile": true,
+  "rows": [
+    {
+      "i": 0,
+      "tape": "802493f3890276eb4b828692600fe9036d79b1cc04df1db950a84808beb2809c",
+      "cpu": 5.197278985999999,
+      "wall": 6.830105807999644,
+      "profile": [
+        {
+          "function": "tt4_arena.py:421:step",
+          "calls": 331,
+          "self_s": 0.040944,
+          "inclusive_s": 6.287952
+        },
+        {
+          "function": "tt31_curriculum_opponent.py:78:_aerodynamics",
+          "calls": 2646,
+          "self_s": 0.003642,
+          "inclusive_s": 5.965403
+        },
+        {
+          "function": "tt29_partner.py:552:_aerodynamics",
+          "calls": 2646,
+          "self_s": 0.007198,
+          "inclusive_s": 5.945781
+        },
+        {
+          "function": "tt2057_wide_guard.py:23:advance",
+          "calls": 2646,
+          "self_s": 0.002968,
+          "inclusive_s": 5.35841
+        },
+        {
+          "function": "tt1850_net_fallback.py:44:advance",
+          "calls": 2646,
+          "self_s": 0.00295,
+          "inclusive_s": 5.222432
+        },
+        {
+          "function": "tt1180_switch_partner.py:172:advance",
+          "calls": 2646,
+          "self_s": 0.008296,
+          "inclusive_s": 5.087321
+        },
+        {
+          "function": "tt478_short_footwork.py:72:move",
+          "calls": 2646,
+          "self_s": 0.007357,
+          "inclusive_s": 5.07256
+        },
+        {
+          "function": "tt463_reactive_repair.py:144:decide",
+          "calls": 2646,
+          "self_s": 0.023824,
+          "inclusive_s": 5.054568
+        },
+        {
+          "function": "tt457_far_net_recovery.py:43:adapt",
+          "calls": 2646,
+          "self_s": 0.009557,
+          "inclusive_s": 5.027432
+        },
+        {
+          "function": "tt29_partner_fast.py:114:advance",
+          "calls": 2646,
+          "self_s": 0.0048,
+          "inclusive_s": 4.991226
+        },
+        {
+          "function": "tt29_partner.py:512:advance",
+          "calls": 2646,
+          "self_s": 0.035697,
+          "inclusive_s": 4.986427
+        },
+        {
+          "function": "tt1180_switch_partner.py:201:_plan",
+          "calls": 5,
+          "self_s": 9e-05,
+          "inclusive_s": 4.841409
+        },
+        {
+          "function": "tt29_rally_physics.py:156:exchange",
+          "calls": 330,
+          "self_s": 0.001243,
+          "inclusive_s": 4.20242
+        },
+        {
+          "function": "tt2140_rebound_search.py:56:choose",
+          "calls": 4,
+          "self_s": 0.007707,
+          "inclusive_s": 3.717258
+        },
+        {
+          "function": "tt2260_low_after_high.py:20:choose",
+          "calls": 3,
+          "self_s": 0.000167,
+          "inclusive_s": 2.436709
+        },
+        {
+          "function": "tt2080_varied_depth.py:93:choose",
+          "calls": 3,
+          "self_s": 0.003556,
+          "inclusive_s": 2.436184
+        },
+        {
+          "function": "tt1220_clamp_guard.py:98:window",
+          "calls": 219,
+          "self_s": 0.007977,
+          "inclusive_s": 1.421708
+        },
+        {
+          "function": "tt29_partner.py:133:verify_approach",
+          "calls": 134,
+          "self_s": 0.047549,
+          "inclusive_s": 1.259815
+        },
+        {
+          "function": "tt37_opponent.py:118:exchange",
+          "calls": 325,
+          "self_s": 0.002004,
+          "inclusive_s": 1.239447
+        },
+        {
+          "function": "tt256_reachable_opponent.py:150:advance",
+          "calls": 1,
+          "self_s": 1e-05,
+          "inclusive_s": 1.124604
+        },
+        {
+          "function": "tt256_reachable_opponent.py:138:_plan",
+          "calls": 1,
+          "self_s": 3.3e-05,
+          "inclusive_s": 1.124045
+        },
+        {
+          "function": "tt29_partner.py:396:_plan",
+          "calls": 1,
+          "self_s": 0.021802,
+          "inclusive_s": 1.124011
+        },
+        {
+          "function": "~:0:<built-in method builtins.any>",
+          "calls": 3938,
+          "self_s": 0.004384,
+          "inclusive_s": 1.11552
+        },
+        {
+          "function": "tt1220_clamp_guard.py:80:collision",
+          "calls": 12,
+          "self_s": 0.90931,
+          "inclusive_s": 1.036363
+        },
+        {
+          "function": "tt29_partner.py:155:<genexpr>",
+          "calls": 3618,
+          "self_s": 0.87706,
+          "inclusive_s": 0.87706
+        },
+        {
+          "function": "tt29_partner_fast.py:73:solve",
+          "calls": 3,
+          "self_s": 0.004995,
+          "inclusive_s": 0.876723
+        },
+        {
+          "function": "rollout.py:50:rollout",
+          "calls": 3,
+          "self_s": 0.86361,
+          "inclusive_s": 0.864649
+        },
+        {
+          "function": "tt54_opponent_approx.py:34:approximate",
+          "calls": 1,
+          "self_s": 0.006133,
+          "inclusive_s": 0.601225
+        },
+        {
+          "function": "tt54_opponent_approx.py:16:compiled",
+          "calls": 1,
+          "self_s": 9.6e-05,
+          "inclusive_s": 0.594034
+        },
+        {
+          "function": "subprocess.py:506:run",
+          "calls": 1,
+          "self_s": 3.5e-05,
+          "inclusive_s": 0.591921
+        },
+        {
+          "function": "subprocess.py:1165:communicate",
+          "calls": 1,
+          "self_s": 1.2e-05,
+          "inclusive_s": 0.590955
+        },
+        {
+          "function": "subprocess.py:2062:_communicate",
+          "calls": 1,
+          "self_s": 6.6e-05,
+          "inclusive_s": 0.590941
+        },
+        {
+          "function": "selectors.py:402:select",
+          "calls": 2,
+          "self_s": 6.7e-05,
+          "inclusive_s": 0.590521
+        },
+        {
+          "function": "~:0:<method 'poll' of 'select.poll' objects>",
+          "calls": 2,
+          "self_s": 0.590451,
+          "inclusive_s": 0.590451
+        },
+        {
+          "function": "tt29_rally_physics.py:110:_aerodynamics",
+          "calls": 2646,
+          "self_s": 0.092497,
+          "inclusive_s": 0.580172
+        },
+        {
+          "function": "renderer.py:132:render",
+          "calls": 6,
+          "self_s": 0.001401,
+          "inclusive_s": 0.471243
+        },
+        {
+          "function": "tt25_reference_receiver.py:42:_aerodynamics",
+          "calls": 2646,
+          "self_s": 0.033277,
+          "inclusive_s": 0.451687
+        },
+        {
+          "function": "tt1180_switch_partner.py:86:certificate",
+          "calls": 116,
+          "self_s": 0.005862,
+          "inclusive_s": 0.365991
+        },
+        {
+          "function": "tt29_partner_fast.py:47:_window",
+          "calls": 219,
+          "self_s": 0.349205,
+          "inclusive_s": 0.362247
+        },
+        {
+          "function": "~:0:<built-in method mujoco._render.mjr_readPixels>",
+          "calls": 6,
+          "self_s": 0.354233,
+          "inclusive_s": 0.354233
+        },
+        {
+          "function": "tt2080_varied_depth.py:41:deep_proposals",
+          "calls": 1,
+          "self_s": 0.000182,
+          "inclusive_s": 0.305612
+        },
+        {
+          "function": "~:0:<built-in method mujoco._functions.mj_step>",
+          "calls": 9560,
+          "self_s": 0.304634,
+          "inclusive_s": 0.304634
+        },
+        {
+          "function": "numeric.py:1563:cross",
+          "calls": 2841,
+          "self_s": 0.124112,
+          "inclusive_s": 0.289933
+        },
+        {
+          "function": "tt1340_brush_partner.py:30:proposals",
+          "calls": 1,
+          "self_s": 0.000135,
+          "inclusive_s": 0.282312
+        },
+        {
+          "function": "tt1180_switch_partner.py:78:regions",
+          "calls": 1,
+          "self_s": 4.2e-05,
+          "inclusive_s": 0.203974
+        },
+        {
+          "function": "tt273_cell_opponent.py:142:atlas",
+          "calls": 1,
+          "self_s": 0.000248,
+          "inclusive_s": 0.203617
+        },
+        {
+          "function": "tt273_cell_opponent.py:51:__init__",
+          "calls": 1,
+          "self_s": 0.004592,
+          "inclusive_s": 0.203368
+        },
+        {
+          "function": "tt4_transfer_trial.py:27:_read",
+          "calls": 4,
+          "self_s": 7.4e-05,
+          "inclusive_s": 0.18249
+        },
+        {
+          "function": "tt29_partner.py:171:_air",
+          "calls": 6914,
+          "self_s": 0.170718,
+          "inclusive_s": 0.173012
+        },
+        {
+          "function": "decoder.py:344:raw_decode",
+          "calls": 4,
+          "self_s": 0.13338,
+          "inclusive_s": 0.13338
+        },
+        {
+          "function": "tt1850_net_fallback.py:26:<genexpr>",
+          "calls": 425,
+          "self_s": 0.119244,
+          "inclusive_s": 0.119244
+        },
+        {
+          "function": "tt1810_net_cord.py:33:<genexpr>",
+          "calls": 426,
+          "self_s": 0.11515,
+          "inclusive_s": 0.11515
+        },
+        {
+          "function": "~:0:<built-in method mujoco._render.mjr_render>",
+          "calls": 6,
+          "self_s": 0.1151,
+          "inclusive_s": 0.1151
+        },
+        {
+          "function": "tt316_native_driver.py:66:__call__",
+          "calls": 5728,
+          "self_s": 0.077006,
+          "inclusive_s": 0.162196
+        },
+        {
+          "function": "tt316_native_driver.py:59:address",
+          "calls": 17725,
+          "self_s": 0.068165,
+          "inclusive_s": 0.084756
+        },
+        {
+          "function": "tt4_arena.py:322:_aerodynamics",
+          "calls": 2646,
+          "self_s": 0.06744,
+          "inclusive_s": 0.091708
+        },
+        {
+          "function": "tt2170_supported_rise.py:31:coarse",
+          "calls": 1,
+          "self_s": 0.064493,
+          "inclusive_s": 0.079942
+        },
+        {
+          "function": "numeric.py:1427:normalize_axis_tuple",
+          "calls": 17046,
+          "self_s": 0.060564,
+          "inclusive_s": 0.080909
+        },
+        {
+          "function": "numeric.py:1489:moveaxis",
+          "calls": 8523,
+          "self_s": 0.059454,
+          "inclusive_s": 0.152781
+        },
+        {
+          "function": "~:0:<built-in method mujoco._functions.mju_rotVecQuat>",
+          "calls": 12401,
+          "self_s": 0.058437,
+          "inclusive_s": 0.058437
+        },
+        {
+          "function": "tt253_native_bounce.py:39:bounce",
+          "calls": 90,
+          "self_s": 0.056106,
+          "inclusive_s": 0.061932
+        },
+        {
+          "function": "tt256_reachable_opponent.py:64:screen",
+          "calls": 134,
+          "self_s": 0.05527,
+          "inclusive_s": 0.077375
+        },
+        {
+          "function": "~:0:<method 'decompress' of 'zlib._ZlibDecompressor' objects>",
+          "calls": 21,
+          "self_s": 0.042343,
+          "inclusive_s": 0.042343
+        },
+        {
+          "function": "tt261_sector_opponent.py:76:screen",
+          "calls": 315,
+          "self_s": 0.042012,
+          "inclusive_s": 0.063765
+        },
+        {
+          "function": "~:0:<built-in method numpy.empty>",
+          "calls": 15967,
+          "self_s": 0.041326,
+          "inclusive_s": 0.041326
+        },
+        {
+          "function": "_linalg.py:2615:norm",
+          "calls": 11873,
+          "self_s": 0.039058,
+          "inclusive_s": 0.086054
+        }
+      ],
+      "proof": "3b2ffb9c338295030c35b1016eb965f23b1e977a711d8d13f61b5a815a809b29",
+      "score": 2,
+      "points": 1,
+      "controls": 331,
+      "images": 6
+    }
+  ],
+  "total_cpu": 13.69357568,
+  "run_wall": 17.338418008999724,
+  "protocol": "2755956f405fe77704c0c47ba0f9871ea26dff906dcf19da7dd95718c5ab707f",
+  "source_witness": "9cb4bf1eeec876561fcfdbac9a3e1a5ba463e75d391deb5492dba0d0619c963a",
+  "source_files": "dfe506523bdce90d56c36a7e679858fcc1a819c354dbc35adca0a5d643b030f6"
+}

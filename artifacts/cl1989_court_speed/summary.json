@@ -1,0 +1,430 @@
+{
+  "play": {
+    "cpu": {
+      "stock": [
+        71.036287886,
+        71.19576809099999
+      ],
+      "candidate": [
+        56.773822678999984,
+        58.01685434699999
+      ],
+      "ratio": 1.2390558158724385
+    },
+    "wall": {
+      "stock": [
+        89.94330648700088,
+        89.81389177399979
+      ],
+      "candidate": [
+        71.65947292499914,
+        73.34538785900077
+      ],
+      "ratio": 1.2396632587977037
+    },
+    "workers": {
+      "ref1": {
+        "controls": 3661,
+        "points": 6,
+        "images": 60,
+        "score": 30,
+        "cpu": 71.036287886,
+        "wall": 89.94330648700088,
+        "games": 4,
+        "worker_cpu": 80.161798328,
+        "outside_loop_cpu": 9.125510442000007
+      },
+      "fast1": {
+        "controls": 3661,
+        "points": 6,
+        "images": 60,
+        "score": 30,
+        "cpu": 56.773822678999984,
+        "wall": 71.65947292499914,
+        "games": 4,
+        "worker_cpu": 66.281079189,
+        "outside_loop_cpu": 9.507256510000012
+      },
+      "fast2": {
+        "controls": 3661,
+        "points": 6,
+        "images": 60,
+        "score": 30,
+        "cpu": 58.01685434699999,
+        "wall": 73.34538785900077,
+        "games": 4,
+        "worker_cpu": 67.184778446,
+        "outside_loop_cpu": 9.167924099000004
+      },
+      "ref2": {
+        "controls": 3661,
+        "points": 6,
+        "images": 60,
+        "score": 30,
+        "cpu": 71.19576809099999,
+        "wall": 89.81389177399979,
+        "games": 4,
+        "worker_cpu": 80.906829744,
+        "outside_loop_cpu": 9.711061653000016
+      }
+    }
+  },
+  "replay": {
+    "cpu": {
+      "stock": [
+        47.504956628,
+        46.607472747
+      ],
+      "candidate": [
+        33.756970583,
+        34.69698592899999
+      ],
+      "ratio": 1.374828193582968
+    },
+    "wall": {
+      "stock": [
+        58.58620744400105,
+        58.57867612800055
+      ],
+      "candidate": [
+        40.76939730200047,
+        43.64629660499941
+      ],
+      "ratio": 1.387951435915237
+    },
+    "workers": {
+      "ref1": {
+        "controls": 3661,
+        "points": 6,
+        "images": 60,
+        "score": 30,
+        "cpu": 47.504956628,
+        "wall": 58.58620744400105,
+        "games": 4,
+        "worker_cpu": 55.012375676,
+        "outside_loop_cpu": 7.507419047999996
+      },
+      "fast1": {
+        "controls": 3661,
+        "points": 6,
+        "images": 60,
+        "score": 30,
+        "cpu": 33.756970583,
+        "wall": 40.76939730200047,
+        "games": 4,
+        "worker_cpu": 45.394374819,
+        "outside_loop_cpu": 11.637404236000002
+      },
+      "fast2": {
+        "controls": 3661,
+        "points": 6,
+        "images": 60,
+        "score": 30,
+        "cpu": 34.69698592899999,
+        "wall": 43.64629660499941,
+        "games": 4,
+        "worker_cpu": 44.181813575999996,
+        "outside_loop_cpu": 9.484827647000003
+      },
+      "ref2": {
+        "controls": 3661,
+        "points": 6,
+        "images": 60,
+        "score": 30,
+        "cpu": 46.607472747,
+        "wall": 58.57867612800055,
+        "games": 4,
+        "worker_cpu": 55.650385283,
+        "outside_loop_cpu": 9.042912535999996
+      }
+    }
+  },
+  "native": {
+    "cpu": {
+      "stock": [
+        44.76883637799999,
+        47.431076092999994
+      ],
+      "candidate": [
+        28.687354530999993,
+        29.864086401000005
+      ],
+      "ratio": 1.5746822111189094
+    },
+    "wall": {
+      "stock": [
+        57.050062253998476,
+        60.46746336800061
+      ],
+      "candidate": [
+        36.246245847001774,
+        40.590632410998296
+      ],
+      "ratio": 1.529441698911856
+    },
+    "workers": {
+      "original1": {
+        "controls": 3661,
+        "points": 6,
+        "images": 60,
+        "score": 30,
+        "cpu": 44.76883637799999,
+        "wall": 57.050062253998476,
+        "games": 4,
+        "worker_cpu": 53.959036948,
+        "outside_loop_cpu": 9.190200570000009
+      },
+      "loops1": {
+        "controls": 3661,
+        "points": 6,
+        "images": 60,
+        "score": 30,
+        "cpu": 28.687354530999993,
+        "wall": 36.246245847001774,
+        "games": 4,
+        "worker_cpu": 37.435805564999995,
+        "outside_loop_cpu": 8.748451034000002
+      },
+      "loops2": {
+        "controls": 3661,
+        "points": 6,
+        "images": 60,
+        "score": 30,
+        "cpu": 29.864086401000005,
+        "wall": 40.590632410998296,
+        "games": 4,
+        "worker_cpu": 37.902787518000004,
+        "outside_loop_cpu": 8.038701116999999
+      },
+      "original2": {
+        "controls": 3661,
+        "points": 6,
+        "images": 60,
+        "score": 30,
+        "cpu": 47.431076092999994,
+        "wall": 60.46746336800061,
+        "games": 4,
+        "worker_cpu": 55.020156607,
+        "outside_loop_cpu": 7.589080514000003
+      }
+    }
+  },
+  "profiles": {
+    "baseline_play": {
+      "controls": 331,
+      "points": 1,
+      "images": 6,
+      "score": 2,
+      "cpu": 8.982042025999998,
+      "wall": 11.261365545000444,
+      "games": 1,
+      "worker_cpu": 18.598677519,
+      "outside_loop_cpu": 9.616635493
+    },
+    "baseline_replay": {
+      "controls": 331,
+      "points": 1,
+      "images": 6,
+      "score": 2,
+      "cpu": 5.197278985999999,
+      "wall": 6.830105807999644,
+      "games": 1,
+      "worker_cpu": 13.69357568,
+      "outside_loop_cpu": 8.496296694000002
+    },
+    "indexed_replay": {
+      "controls": 331,
+      "points": 1,
+      "images": 6,
+      "score": 2,
+      "cpu": 2.8548428039999987,
+      "wall": 3.573679482999978,
+      "games": 1,
+      "worker_cpu": 11.975963683999998,
+      "outside_loop_cpu": 9.12112088
+    }
+  },
+  "target_met": {
+    "play": false,
+    "replay": false,
+    "native": true
+  },
+  "probe": {
+    "version": "3.17.0",
+    "contacts": [
+      {
+        "n": 0,
+        "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "passes": 2000,
+        "rows": [
+          {
+            "indexed": false,
+            "cpu": 0.155586952
+          },
+          {
+            "indexed": true,
+            "cpu": 0.0014392539999999454
+          },
+          {
+            "indexed": true,
+            "cpu": 0.0013955299999999227
+          },
+          {
+            "indexed": false,
+            "cpu": 0.14247858700000005
+          }
+        ],
+        "stock_us": 74.51638475000001,
+        "indexed_us": 0.708695999999967
+      },
+      {
+        "n": 1,
+        "digest": "53cc7d8736446f8b309cce5e598889bbcab10b75e7dc1fd9c7da8550fce6792d",
+        "passes": 2000,
+        "rows": [
+          {
+            "indexed": false,
+            "cpu": 0.18736787500000007
+          },
+          {
+            "indexed": true,
+            "cpu": 0.0035750920000000574
+          },
+          {
+            "indexed": true,
+            "cpu": 0.0028134730000000108
+          },
+          {
+            "indexed": false,
+            "cpu": 0.19856559299999998
+          }
+        ],
+        "stock_us": 96.48336700000002,
+        "indexed_us": 1.597141250000017
+      },
+      {
+        "n": 8,
+        "digest": "4d0a822d1a010eaa7dc366b33055d256c8b2227ed152b2a1b4c3d9bead0f7f6f",
+        "passes": 2000,
+        "rows": [
+          {
+            "indexed": false,
+            "cpu": 0.1901999700000001
+          },
+          {
+            "indexed": true,
+            "cpu": 0.014163364999999928
+          },
+          {
+            "indexed": true,
+            "cpu": 0.012356425999999976
+          },
+          {
+            "indexed": false,
+            "cpu": 0.218872607
+          }
+        ],
+        "stock_us": 102.26814425000002,
+        "indexed_us": 6.6299477499999755
+      }
+    ],
+    "total_cpu": 1.482034186
+  },
+  "confirmation": {
+    "play": {
+      "controls": 18403,
+      "points": 29,
+      "images": 315,
+      "score": 151,
+      "cpu": 254.85018161999997,
+      "wall": 330.4224280180024,
+      "games": 24,
+      "worker_cpu": 265.93362676099997,
+      "outside_loop_cpu": 11.083445140999999
+    },
+    "checks": {
+      "approach": 10202,
+      "stand": 180
+    },
+    "stock": {
+      "mode": "stock",
+      "wall": 488.9882583210001,
+      "cpu": 241.23288338400002,
+      "loops": null,
+      "proof": "18057162f534a4a48b97fb6f71726db520a6ebc631f4c8ef858e83f2701ad84c",
+      "source": "9cb4bf1eeec876561fcfdbac9a3e1a5ba463e75d391deb5492dba0d0619c963a",
+      "games": 24,
+      "records": "a0b68fda0c20c7d412c7359f307e902699d75a3da028ee3257b47363d861c78c"
+    },
+    "loops": {
+      "mode": "loops",
+      "wall": 297.1751207610014,
+      "cpu": 164.648214859,
+      "loops": {
+        "approach": 10202,
+        "stand": 180
+      },
+      "proof": "33873c48d5416297bb2e2261af16a0cc6c569b91adf63aaca54a4606505d258b",
+      "source": "9cb4bf1eeec876561fcfdbac9a3e1a5ba463e75d391deb5492dba0d0619c963a",
+      "games": 24,
+      "records": "a0b68fda0c20c7d412c7359f307e902699d75a3da028ee3257b47363d861c78c"
+    },
+    "worker_cpu_ratio": 1.4651412017469179
+  },
+  "extra": {
+    "check": {
+      "totals": {
+        "controls": 3661,
+        "points": 6,
+        "images": 60,
+        "score": 30,
+        "cpu": 33.575526507,
+        "wall": 42.12933133300157,
+        "games": 4,
+        "worker_cpu": 43.419398672,
+        "outside_loop_cpu": 9.843872165
+      },
+      "loops": {
+        "approach": 1980,
+        "approach_checked": 1980,
+        "stand": 49,
+        "stand_checked": 49
+      }
+    },
+    "loop_profile": {
+      "totals": {
+        "controls": 1787,
+        "points": 4,
+        "images": 28,
+        "score": 14,
+        "cpu": 16.324926191000003,
+        "wall": 20.418842761999258,
+        "games": 3,
+        "worker_cpu": 26.204104885,
+        "outside_loop_cpu": 9.879178693999997
+      },
+      "loops": {
+        "approach": 1000,
+        "stand": 23
+      }
+    },
+    "loop_pilot": {
+      "totals": {
+        "controls": 3661,
+        "points": 6,
+        "images": 60,
+        "score": 30,
+        "cpu": 28.375149632000003,
+        "wall": 35.75137444399843,
+        "games": 4,
+        "worker_cpu": 37.589817687,
+        "outside_loop_cpu": 9.214668054999997
+      },
+      "loops": {
+        "approach": 1980,
+        "stand": 49
+      }
+    }
+  },
+  "cpu": 1503.869519016
+}

@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL1988
+## Current checkpoint · December 31 · CL1991
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [ledger](continual-decisions.csv). No hardware, launcher, motor, standard controller or protected evaluation changes. Check native scores and physical clearance separately. A development replay identified a possible table overlap on settle game 23. No safety or hardware claim follows from the scoring proof.
+
+**Carry.** [CL1990](../../artifacts/cl1990_rival_retention/README.md) verified that learning within each game helps the settle motor, 166 returns vs 139 frozen. Carry from earlier starts reached 181 with median seven vs four for both controls. The gain over reset is just one return without its largest improvement. [CL1989](../../artifacts/cl1989_court_speed/README.md) reproduced the CL1979 game records with 1.46× replay throughput on the reviewed build. Reuse in one process per arena with a separate stock proof.
+
+**Paired cameras.** [CL1991](../../artifacts/cl1991_drop_shadow/README.md) combined the visible arc cue, actual simulated shoulder, elbow and wrist feedback and contact response updates. At the second and third releases it achieved 22 powered returns vs 18 frozen across 24 offers. No gain in consecutive hits. No repeated powered hits under weak contact or tilt. Simulated hand and camera observations still lack some physical ambiguities.
+
+## Earlier checkpoint · December 31 · CL1988
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 105 joint tests passed and 582 referenced paths checked. No changes to a standard player, physical controls, launcher, settings or protected trial. Neither the overhead-assisted TT2260 comparisons nor any simulated drops qualify a physical player.
 

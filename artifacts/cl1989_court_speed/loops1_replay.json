@@ -1,0 +1,64 @@
+{
+  "indexed": true,
+  "stage": "replay",
+  "label": "loops1",
+  "source_label": "fast1",
+  "profile": false,
+  "rows": [
+    {
+      "i": 0,
+      "tape": "907475c1b437cf8d83818694af4d6b74092c4317a6775277ab2fb29ff4f050ce",
+      "cpu": 2.4882022940000024,
+      "wall": 3.147017876000973,
+      "proof": "3b2ffb9c338295030c35b1016eb965f23b1e977a711d8d13f61b5a815a809b29",
+      "score": 2,
+      "points": 1,
+      "controls": 331,
+      "images": 6
+    },
+    {
+      "i": 1,
+      "tape": "22d923f88faa844de16e6316268fca32bc1efef69a7b9014cafac94e0e0d7235",
+      "cpu": 3.514989943,
+      "wall": 4.413580231999731,
+      "proof": "4535c5319f76381ffdbb29899f15613f18e8a49b7e09393d9993789b74be6c44",
+      "score": 2,
+      "points": 2,
+      "controls": 347,
+      "images": 2
+    },
+    {
+      "i": 2,
+      "tape": "510053440eeb40fa391d5f67233cc6e608db589dbb6db647a6609278cd47a5c5",
+      "cpu": 8.863740308999999,
+      "wall": 11.187472589999743,
+      "proof": "b253775178db297b9afd074937738541056d0ead8e9209f34fe0a8cd561bf586",
+      "score": 10,
+      "points": 1,
+      "controls": 1109,
+      "images": 20
+    },
+    {
+      "i": 3,
+      "tape": "bf025a493cbbe2e3ce3f6e4ca50303cb169e58e5c561382d7d885a4c3a8a0c80",
+      "cpu": 13.820421984999992,
+      "wall": 17.498175149001327,
+      "proof": "446976078efdfed11b4d66a8ed6a93efb0b2cdd215bcab6590526f74a1e890b5",
+      "score": 16,
+      "points": 2,
+      "controls": 1874,
+      "images": 32
+    }
+  ],
+  "total_cpu": 37.435805564999995,
+  "run_wall": 47.349370504000035,
+  "protocol": "2755956f405fe77704c0c47ba0f9871ea26dff906dcf19da7dd95718c5ab707f",
+  "source_witness": "9cb4bf1eeec876561fcfdbac9a3e1a5ba463e75d391deb5492dba0d0619c963a",
+  "source_files": "dfe506523bdce90d56c36a7e679858fcc1a819c354dbc35adca0a5d643b030f6",
+  "loops": {
+    "approach": 1980,
+    "stand": 49
+  },
+  "audit": false,
+  "supplement": "29fa7ccfffdcdee9df0dd646cea36affa643d34759c5e66cf9c1efe0d707a2f5"
+}

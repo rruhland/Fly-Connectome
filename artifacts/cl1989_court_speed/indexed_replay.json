@@ -1,0 +1,429 @@
+{
+  "indexed": true,
+  "stage": "replay",
+  "label": "indexed",
+  "source_label": "baseline",
+  "profile": true,
+  "rows": [
+    {
+      "i": 0,
+      "tape": "802493f3890276eb4b828692600fe9036d79b1cc04df1db950a84808beb2809c",
+      "cpu": 2.8548428039999987,
+      "wall": 3.573679482999978,
+      "profile": [
+        {
+          "function": "tt4_arena.py:421:step",
+          "calls": 331,
+          "self_s": 0.054395,
+          "inclusive_s": 3.097549
+        },
+        {
+          "function": "tt31_curriculum_opponent.py:78:_aerodynamics",
+          "calls": 2646,
+          "self_s": 0.023144,
+          "inclusive_s": 2.813995
+        },
+        {
+          "function": "tt29_partner.py:552:_aerodynamics",
+          "calls": 2646,
+          "self_s": 0.005722,
+          "inclusive_s": 2.763689
+        },
+        {
+          "function": "tt2057_wide_guard.py:23:advance",
+          "calls": 2646,
+          "self_s": 0.002651,
+          "inclusive_s": 2.300699
+        },
+        {
+          "function": "tt1850_net_fallback.py:44:advance",
+          "calls": 2646,
+          "self_s": 0.002474,
+          "inclusive_s": 2.291929
+        },
+        {
+          "function": "tt1180_switch_partner.py:172:advance",
+          "calls": 2646,
+          "self_s": 0.007656,
+          "inclusive_s": 2.267761
+        },
+        {
+          "function": "tt478_short_footwork.py:72:move",
+          "calls": 2646,
+          "self_s": 0.007003,
+          "inclusive_s": 2.253898
+        },
+        {
+          "function": "tt463_reactive_repair.py:144:decide",
+          "calls": 2646,
+          "self_s": 0.003967,
+          "inclusive_s": 2.239084
+        },
+        {
+          "function": "tt457_far_net_recovery.py:43:adapt",
+          "calls": 2646,
+          "self_s": 0.008108,
+          "inclusive_s": 2.232609
+        },
+        {
+          "function": "tt29_partner_fast.py:114:advance",
+          "calls": 2646,
+          "self_s": 0.004512,
+          "inclusive_s": 2.219622
+        },
+        {
+          "function": "tt29_partner.py:512:advance",
+          "calls": 2646,
+          "self_s": 0.033379,
+          "inclusive_s": 2.21511
+        },
+        {
+          "function": "tt29_rally_physics.py:156:exchange",
+          "calls": 330,
+          "self_s": 0.00101,
+          "inclusive_s": 2.129882
+        },
+        {
+          "function": "tt1180_switch_partner.py:201:_plan",
+          "calls": 5,
+          "self_s": 7.7e-05,
+          "inclusive_s": 2.035057
+        },
+        {
+          "function": "tt2140_rebound_search.py:56:choose",
+          "calls": 4,
+          "self_s": 0.001847,
+          "inclusive_s": 1.239565
+        },
+        {
+          "function": "tt37_opponent.py:118:exchange",
+          "calls": 325,
+          "self_s": 0.001705,
+          "inclusive_s": 0.896626
+        },
+        {
+          "function": "tt256_reachable_opponent.py:150:advance",
+          "calls": 1,
+          "self_s": 8e-06,
+          "inclusive_s": 0.795933
+        },
+        {
+          "function": "tt256_reachable_opponent.py:138:_plan",
+          "calls": 1,
+          "self_s": 4.2e-05,
+          "inclusive_s": 0.7954
+        },
+        {
+          "function": "tt29_partner.py:396:_plan",
+          "calls": 1,
+          "self_s": 0.001632,
+          "inclusive_s": 0.795358
+        },
+        {
+          "function": "tt29_partner_fast.py:73:solve",
+          "calls": 3,
+          "self_s": 0.003105,
+          "inclusive_s": 0.736078
+        },
+        {
+          "function": "rollout.py:50:rollout",
+          "calls": 3,
+          "self_s": 0.726534,
+          "inclusive_s": 0.727108
+        },
+        {
+          "function": "tt2260_low_after_high.py:20:choose",
+          "calls": 3,
+          "self_s": 6.1e-05,
+          "inclusive_s": 0.71434
+        },
+        {
+          "function": "tt2080_varied_depth.py:93:choose",
+          "calls": 3,
+          "self_s": 0.002127,
+          "inclusive_s": 0.714052
+        },
+        {
+          "function": "tt29_rally_physics.py:110:_aerodynamics",
+          "calls": 2646,
+          "self_s": 0.081803,
+          "inclusive_s": 0.457267
+        },
+        {
+          "function": "tt54_opponent_approx.py:34:approximate",
+          "calls": 1,
+          "self_s": 0.006202,
+          "inclusive_s": 0.435992
+        },
+        {
+          "function": "tt54_opponent_approx.py:16:compiled",
+          "calls": 1,
+          "self_s": 0.000115,
+          "inclusive_s": 0.428963
+        },
+        {
+          "function": "subprocess.py:506:run",
+          "calls": 1,
+          "self_s": 3e-05,
+          "inclusive_s": 0.428322
+        },
+        {
+          "function": "subprocess.py:1165:communicate",
+          "calls": 1,
+          "self_s": 1.2e-05,
+          "inclusive_s": 0.427734
+        },
+        {
+          "function": "subprocess.py:2062:_communicate",
+          "calls": 1,
+          "self_s": 6.3e-05,
+          "inclusive_s": 0.427721
+        },
+        {
+          "function": "selectors.py:402:select",
+          "calls": 1,
+          "self_s": 2.4e-05,
+          "inclusive_s": 0.427478
+        },
+        {
+          "function": "~:0:<method 'poll' of 'select.poll' objects>",
+          "calls": 1,
+          "self_s": 0.427452,
+          "inclusive_s": 0.427452
+        },
+        {
+          "function": "renderer.py:132:render",
+          "calls": 6,
+          "self_s": 0.001134,
+          "inclusive_s": 0.414666
+        },
+        {
+          "function": "tt25_reference_receiver.py:42:_aerodynamics",
+          "calls": 2646,
+          "self_s": 0.050366,
+          "inclusive_s": 0.345106
+        },
+        {
+          "function": "tt1180_switch_partner.py:86:certificate",
+          "calls": 116,
+          "self_s": 0.002738,
+          "inclusive_s": 0.323614
+        },
+        {
+          "function": "~:0:<built-in method mujoco._render.mjr_readPixels>",
+          "calls": 6,
+          "self_s": 0.306258,
+          "inclusive_s": 0.306258
+        },
+        {
+          "function": "tt2080_varied_depth.py:41:deep_proposals",
+          "calls": 1,
+          "self_s": 0.000159,
+          "inclusive_s": 0.264132
+        },
+        {
+          "function": "tt1340_brush_partner.py:30:proposals",
+          "calls": 1,
+          "self_s": 0.000161,
+          "inclusive_s": 0.215003
+        },
+        {
+          "function": "tt1220_clamp_guard.py:98:window",
+          "calls": 219,
+          "self_s": 0.002716,
+          "inclusive_s": 0.207222
+        },
+        {
+          "function": "numeric.py:1563:cross",
+          "calls": 2841,
+          "self_s": 0.057891,
+          "inclusive_s": 0.200331
+        },
+        {
+          "function": "~:0:<built-in method mujoco._functions.mj_step>",
+          "calls": 9560,
+          "self_s": 0.192401,
+          "inclusive_s": 0.192401
+        },
+        {
+          "function": "tt1180_switch_partner.py:78:regions",
+          "calls": 1,
+          "self_s": 4.9e-05,
+          "inclusive_s": 0.192245
+        },
+        {
+          "function": "tt273_cell_opponent.py:142:atlas",
+          "calls": 1,
+          "self_s": 0.000307,
+          "inclusive_s": 0.19193
+        },
+        {
+          "function": "tt273_cell_opponent.py:51:__init__",
+          "calls": 1,
+          "self_s": 0.003812,
+          "inclusive_s": 0.191623
+        },
+        {
+          "function": "tt4_transfer_trial.py:27:_read",
+          "calls": 4,
+          "self_s": 0.000131,
+          "inclusive_s": 0.173102
+        },
+        {
+          "function": "__init__.py:274:load",
+          "calls": 4,
+          "self_s": 4.4e-05,
+          "inclusive_s": 0.172204
+        },
+        {
+          "function": "tt29_partner_fast.py:47:_window",
+          "calls": 219,
+          "self_s": 0.162676,
+          "inclusive_s": 0.164371
+        },
+        {
+          "function": "tt273_cell_opponent.py:35:observed_cells",
+          "calls": 1,
+          "self_s": 0.006437,
+          "inclusive_s": 0.162699
+        },
+        {
+          "function": "__init__.py:299:loads",
+          "calls": 4,
+          "self_s": 3.1e-05,
+          "inclusive_s": 0.147316
+        },
+        {
+          "function": "decoder.py:333:decode",
+          "calls": 4,
+          "self_s": 6.1e-05,
+          "inclusive_s": 0.147282
+        },
+        {
+          "function": "decoder.py:344:raw_decode",
+          "calls": 4,
+          "self_s": 0.14718,
+          "inclusive_s": 0.14718
+        },
+        {
+          "function": "~:0:<built-in method mujoco._render.mjr_render>",
+          "calls": 6,
+          "self_s": 0.10689,
+          "inclusive_s": 0.10689
+        },
+        {
+          "function": "tt316_native_driver.py:59:address",
+          "calls": 17725,
+          "self_s": 0.06547,
+          "inclusive_s": 0.077357
+        },
+        {
+          "function": "numeric.py:1489:moveaxis",
+          "calls": 8523,
+          "self_s": 0.064867,
+          "inclusive_s": 0.13103
+        },
+        {
+          "function": "tt256_reachable_opponent.py:64:screen",
+          "calls": 134,
+          "self_s": 0.061068,
+          "inclusive_s": 0.074982
+        },
+        {
+          "function": "tt253_native_bounce.py:39:bounce",
+          "calls": 90,
+          "self_s": 0.058679,
+          "inclusive_s": 0.061389
+        },
+        {
+          "function": "tt4_arena.py:322:_aerodynamics",
+          "calls": 2646,
+          "self_s": 0.05757,
+          "inclusive_s": 0.075716
+        },
+        {
+          "function": "tt261_sector_opponent.py:76:screen",
+          "calls": 315,
+          "self_s": 0.042427,
+          "inclusive_s": 0.055123
+        },
+        {
+          "function": "~:0:<method 'dot' of 'numpy.ndarray' objects>",
+          "calls": 10632,
+          "self_s": 0.037488,
+          "inclusive_s": 0.037488
+        },
+        {
+          "function": "numeric.py:1427:normalize_axis_tuple",
+          "calls": 17046,
+          "self_s": 0.035689,
+          "inclusive_s": 0.054361
+        },
+        {
+          "function": "tt316_native_driver.py:66:__call__",
+          "calls": 5728,
+          "self_s": 0.03533,
+          "inclusive_s": 0.11311
+        },
+        {
+          "function": "~:0:<built-in method builtins.len>",
+          "calls": 95182,
+          "self_s": 0.032124,
+          "inclusive_s": 0.032124
+        },
+        {
+          "function": "tt4_arena.py:193:ball",
+          "calls": 14210,
+          "self_s": 0.031482,
+          "inclusive_s": 0.031482
+        },
+        {
+          "function": "tt29_partner.py:171:_air",
+          "calls": 6914,
+          "self_s": 0.031437,
+          "inclusive_s": 0.032275
+        },
+        {
+          "function": "tt2170_supported_rise.py:31:coarse",
+          "calls": 1,
+          "self_s": 0.02884,
+          "inclusive_s": 0.040155
+        },
+        {
+          "function": "_linalg.py:2615:norm",
+          "calls": 11873,
+          "self_s": 0.0288,
+          "inclusive_s": 0.094675
+        },
+        {
+          "function": "~:0:<method 'reduce' of 'numpy.ufunc' objects>",
+          "calls": 5574,
+          "self_s": 0.025997,
+          "inclusive_s": 0.025997
+        },
+        {
+          "function": "_shape_base_impl.py:607:column_stack",
+          "calls": 491,
+          "self_s": 0.022687,
+          "inclusive_s": 0.024138
+        },
+        {
+          "function": "~:0:<method 'decompress' of 'zlib._ZlibDecompressor' objects>",
+          "calls": 21,
+          "self_s": 0.020351,
+          "inclusive_s": 0.020351
+        }
+      ],
+      "proof": "3b2ffb9c338295030c35b1016eb965f23b1e977a711d8d13f61b5a815a809b29",
+      "score": 2,
+      "points": 1,
+      "controls": 331,
+      "images": 6
+    }
+  ],
+  "total_cpu": 11.975963683999998,
+  "run_wall": 14.844077810999806,
+  "protocol": "2755956f405fe77704c0c47ba0f9871ea26dff906dcf19da7dd95718c5ab707f",
+  "source_witness": "9cb4bf1eeec876561fcfdbac9a3e1a5ba463e75d391deb5492dba0d0619c963a",
+  "source_files": "dfe506523bdce90d56c36a7e679858fcc1a819c354dbc35adca0a5d643b030f6"
+}
