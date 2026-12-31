@@ -1,0 +1,61 @@
+{
+  "pins": {
+    "scripts/continual/surface_memory40_check.py": "016c803fec9f233a9e98e37afaa6387402a93fd83d2aee4f0d65d05ffe450558",
+    "scripts/continual/surface_memory40.py": "7f7105f0173c4c8eaa18ad9e87baea401e23a3629abdbb80790697c6ebbf5a10",
+    "artifacts/cl2040_surface_memory/PROTOCOL.md": "8ca66033a56b15d6132426b9d1f7f75fdd71477b56398a2f8c91cbbce402946f",
+    "tests/test_surface_memory40.py": "d5bdaf23d519c1df67c5d23febf0fbf72bed514c93c63045cd789f2680f582fe"
+  },
+  "source": "https://github.com/gossardt/tt_rackets/tree/159c6f040dd7832570b537b3b5fd00a97fc28c15",
+  "training": {
+    "data/train/racket_01.csv": {
+      "sha256": "5fd5c4c283ff9c82c79ec104ae085b71db7e2a4a255cc33b78ca5fc2226fb675",
+      "n": 794,
+      "git": "4a09d33455121e2ccad0581dbe1b4264fc72a9b0"
+    },
+    "data/train/racket_02.csv": {
+      "sha256": "0dc388b30693793c7b7890b3b29a9031805956c36b88843f9a55c60cb5d53e91",
+      "n": 622,
+      "git": "f3467213317e8133b3a3e75b33a8557976bff575"
+    },
+    "data/train/racket_03.csv": {
+      "sha256": "9598b219eddb9db6736e320b34acc7af257f425054863668d58cf6eabd01d5eb",
+      "n": 616,
+      "git": "f9eb472c87312cbd49b2313ef7eafacc12f2e9a7"
+    },
+    "data/train/racket_04.csv": {
+      "sha256": "2f1a4afaa4076bb59aae22005b9a249931eac2bbe31f79bbd03c66c888249cde",
+      "n": 660,
+      "git": "2ea3e033ee257c82e089af72035aed113179199b"
+    },
+    "data/train/racket_05.csv": {
+      "sha256": "619f42ad4bdd94241b16057d0f04fe3bbeb07bafc002e20dd2b1f57c1be616af",
+      "n": 603,
+      "git": "cc8bad667acbc98ed40d90996fb60aaef24a1b76"
+    },
+    "data/train/racket_06.csv": {
+      "sha256": "b7dff0e87c16b1c9e1ca64e8858142bd417d664cfa649037be74ac97ca44c2bf",
+      "n": 592,
+      "git": "6787c32c2c93cd97b94ecbcef4e6c823cf9f20e8"
+    },
+    "data/train/racket_07.csv": {
+      "sha256": "ce49d528f1de69782f9e3530d450882a61b0d42441c81771b0150f8383f16a12",
+      "n": 674,
+      "git": "f027524073c00101d7b9c57111b43b6041437832"
+    },
+    "data/train/racket_08.csv": {
+      "sha256": "a330aacfd5fe046288dbf82af6211ed565e1d05daf104ccfc05ec2276f578b62",
+      "n": 685,
+      "git": "aec18f2285c2ca0f920a6f4d09b35c52dd62058a"
+    },
+    "data/train/racket_09.csv": {
+      "sha256": "f4061dacf9ffe9933f3b5f25837ca7390ff235ce2d43a28f354bfb6efd414255",
+      "n": 612,
+      "git": "ceb7c0e7b76a540fb16f8a06dc7f275100dcedb9"
+    },
+    "data/train/racket_10.csv": {
+      "sha256": "a9579f0421c16d2589813e20ce225737533d9f10b9a20d13cbd0be65618ee27f",
+      "n": 632,
+      "git": "814f012f9e884e7072fd64ae6b1d559fa3052ffe"
+    }
+  }
+}

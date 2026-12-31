@@ -1,0 +1,3 @@
+# Post hoc diagnostic after shift
+
+Settings 0, 3, 6 and 9 share the synthetic hand's BGR (126,154,185). They produced all 12 apparent separations on visible support and all four apparent separations on a nearby but free ball. Change only hand color in these four settings to each of the other two values from the same panel. Preserve timing, poses, backgrounds, camera settings, geometry, detectors, and readout. Compare all ten cases per setting. Record all results independently and keep them out of the comparison panels. This selected subset can identify dependence on the color intervention within this renderer. It cannot validate performance for new hands.

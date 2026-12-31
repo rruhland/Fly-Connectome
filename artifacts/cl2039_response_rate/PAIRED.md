@@ -1,0 +1,15 @@
+# Conditional second stage
+
+This lock is written while the fits run and before the fast screen. Run only if the fast criterion in [the protocol](PROTOCOL.md) is met. No readout selection or adjustment after scoring.
+
+### Timeline
+
+Use 24 unexamined development rooms with seeds 391100–391123, six per ball family. Eight fresh offers per room, 192 paired releases. Use the CL2031 two-camera projections with the independent shifted positions, enlarged marks, actual jitter and missing deliveries. No extra pre-release image. A on offers 1–4, B on 5–6, restored A on 7–8. Include missed offers. Test the signed continuum with correlated opposing pitch lags, wider grip-axis timing variance and ±8% axis gains. Evaluate separately under the CL1953 Desk dynamics with settling. Use the same offers and exposure phases. These are two hypotheses about the same releases. No held-out physical, image, hand or qualification claim.
+
+Compare CL1992 stock, CL2026 original, acquired conditional and acquired unconditional, all with ordinary online CL1992 updates. Preserve a frozen comparator for each acquired readout that holds both the prior motor memory and the timing estimate at their initial states. For the identical conditional readout also run zero timing, reversed timing, and timing alone with the ordinary CL1992 evidence state frozen. Zero timing still gets usual curve updates and reversal uses the sign-inverted timing estimate. Each role receives only its own already acknowledged public history. Fit timing once at the first valid five-read activation, then hold it on later attempts. First behavior must be identical within each readout. Verify every distinct command tape by independent reissue and check the original and stock against their unchanged proposals.
+
+### Decision
+
+Judge conditional timing by paired simultaneous 45 mm openings, pairs, triples and overall returns. Require more pairs vs independently trained unconditional, identical zero timing and reversed timing on the signed continuum. Require a gain remaining after removing the strongest room vs zero and unconditional, no decline in openings, 50 mm pairs or 45 mm triples vs unconditional, and no >5% increase in measured turns or jerk per speed vs unconditional. Require no drop in Desk pairs. Evaluate acquisition separately against CL2026, requiring more 45 mm pairs with positive deletion and no loss of openings or triples on both bodies. Evaluate ordinary online contribution separately for each fitted readout by its matched frozen history. Require more 45 mm simultaneous pairs after deletion on both body assumptions without an opening loss to claim a repeated pair benefit.
+
+Report 45 and 50 mm conventional and simultaneous scores, missed activations, displacement, early vs later, moved and restored, measured and issued motion and first command differences. Check matched first 15 active reads by measured speed within 10%. Summarize outcomes by visible estimated opening shift measured from the original readout's first usable activation for scoring only. These groupings never select an action.

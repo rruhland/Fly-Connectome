@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2037
+## Current checkpoint · December 31 · CL2041
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Checked 29 tests and 379 distinct dependencies. No hardware, launcher, private data, protected trials or established player changes.
+
+**Acquisition on varied motors.** [CL2039](../../artifacts/cl2039_response_rate/README.md) trained a direct readout under uncertainty about positive and reversing steps. Simultaneous 45 mm pairs rose 26→48 and triples 6→16 on 192 signed offers. On matched Desk 50→53 and 21→25 with two lost openings. Held motion after expiry rose 4.09→9.39 and 7.81→14.98 counts. Conditioning on the measured timing feature was less useful. The independent readout lost three pairs vs frozen on signed and gained three on Desk. Require smoother observed braking and stronger online benefits.
+
+**What transfers.** [CL2040](../../artifacts/cl2040_surface_memory/README.md) cross-fitted normal rebound prediction on 1,623 physical events from Gossard. Context memory reduced absolute error to .201 m/s vs .348 frozen and .214 without historical recall. First surprise after simulated swaps worsened. The measured high-speed velocities and synthetic order differ from low-speed optical Desk data. Test the update rule separately from action quality.
+
+**Recognition and table.** [CL2041](../../artifacts/cl2041_release_sight/README.md) recognized angled release in twelve familiar installations but fired on all twelve hidden suspensions. Changed scenes exposed severe contrast dependence. Never authorize hardware from this detector. [CL2038](../../artifacts/cl2038_rival_clock/README.md) gained four rejoin returns earlier and displaced two wide contacts later. Keep the earlier motor. Continue the complete CL2034 check.
+
+## Earlier checkpoint · December 31 · CL2037
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Verified 26 tests and 81 distinct dependencies. Offline studies only. No live launcher, motors, private data, protected trials or established player changes.
 
