@@ -1,0 +1,2343 @@
+{
+  "desk": {
+    "before": 21,
+    "duration": [
+      9.815,
+      10.941,
+      11.638
+    ],
+    "feedback": 205,
+    "intervals": [
+      32.07,
+      33.32,
+      34.52
+    ],
+    "optical": 225,
+    "sample_to_ack": [
+      5.889,
+      7.58,
+      11.692
+    ],
+    "source": "51d398bea6233bae466690045d460c6696e69ab07e6838a22b85e893bf622720",
+    "stages_ms": {
+      "False": [
+        0.3525,
+        0.063,
+        0.044,
+        5.931
+      ],
+      "True": [
+        0.372,
+        0.675,
+        0.044,
+        6.58
+      ]
+    }
+  },
+  "mjpg": {
+    "differences": [
+      {
+        "at_ms": 184.719,
+        "current": 1,
+        "fresh": 1,
+        "offer": 1,
+        "physical": true,
+        "read": 15,
+        "room": 0,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 158.479,
+        "current": 1,
+        "fresh": 0,
+        "offer": 2,
+        "physical": true,
+        "read": 13,
+        "room": 0,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 133.392,
+        "current": 1,
+        "fresh": 1,
+        "offer": 3,
+        "physical": true,
+        "read": 13,
+        "room": 0,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 176.198,
+        "current": 0,
+        "fresh": 0,
+        "offer": 4,
+        "physical": true,
+        "read": 14,
+        "room": 0,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 139.677,
+        "current": 0,
+        "fresh": 0,
+        "offer": 5,
+        "physical": true,
+        "read": 13,
+        "room": 0,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 166.803,
+        "current": 1,
+        "fresh": 1,
+        "offer": 6,
+        "physical": true,
+        "read": 14,
+        "room": 0,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 153.428,
+        "current": 0,
+        "fresh": 0,
+        "offer": 7,
+        "physical": true,
+        "read": 14,
+        "room": 0,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 134.067,
+        "current": 1,
+        "fresh": 1,
+        "offer": 1,
+        "physical": true,
+        "read": 13,
+        "room": 1,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 176.558,
+        "current": 1,
+        "fresh": 0,
+        "offer": 2,
+        "physical": true,
+        "read": 14,
+        "room": 1,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 159.659,
+        "current": 0,
+        "fresh": 0,
+        "offer": 4,
+        "physical": true,
+        "read": 13,
+        "room": 1,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 143.732,
+        "current": 0,
+        "fresh": 0,
+        "offer": 5,
+        "physical": true,
+        "read": 13,
+        "room": 1,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 170.788,
+        "current": 1,
+        "fresh": 1,
+        "offer": 6,
+        "physical": true,
+        "read": 14,
+        "room": 1,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 199.047,
+        "current": 0,
+        "fresh": 0,
+        "offer": 7,
+        "physical": true,
+        "read": 15,
+        "room": 1,
+        "rounded_dense": true,
+        "sampled": true
+      }
+    ],
+    "groups": {
+      "batch": {
+        "all": {
+          "active": 13,
+          "median": 1.0,
+          "n": 16,
+          "peak": 1,
+          "reached": {
+            "1": 9,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "8": 0
+          },
+          "total": 9,
+          "updated": 13
+        },
+        "end": {
+          "Optical stream expired": 13,
+          "Time limit": 3
+        },
+        "first": {
+          "active": 2,
+          "median": 1.0,
+          "n": 2,
+          "peak": 1,
+          "reached": {
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "8": 0
+          },
+          "total": 2,
+          "updated": 2
+        },
+        "later": {
+          "active": 11,
+          "median": 0.5,
+          "n": 14,
+          "peak": 1,
+          "reached": {
+            "1": 7,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "8": 0
+          },
+          "total": 7,
+          "updated": 11
+        },
+        "max_held": 21.37700711813701,
+        "mean_held": 5.396005519101958,
+        "mean_movement": [
+          [
+            0.19350772883841408,
+            142.1180064817693,
+            602.4788032075946,
+            5.53125
+          ],
+          [
+            0.15541221442565362,
+            86.79044109920706,
+            457.6150373253259,
+            3.75
+          ]
+        ],
+        "reasons": {
+          "inactive": 3,
+          "no overlapping active receipts": 3,
+          "no supported turn": 3
+        },
+        "stream": {
+          "active": 361,
+          "extended": 0,
+          "gap": 0,
+          "measurements": 610,
+          "moved_after_retained": 18,
+          "old_active": 361,
+          "old_update": 13,
+          "reads": 597,
+          "retained": 28,
+          "substituted_timing": 0,
+          "terminal": 13,
+          "waiting": 236,
+          "waiting_blank": 9,
+          "waiting_frames": 405,
+          "waiting_multiple": 22
+        },
+        "tail": 193,
+        "visible": 193
+      },
+      "frozen": {
+        "all": {
+          "active": 15,
+          "median": 0.0,
+          "n": 16,
+          "peak": 1,
+          "reached": {
+            "1": 7,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "8": 0
+          },
+          "total": 7,
+          "updated": 0
+        },
+        "end": {
+          "Optical stream expired": 11,
+          "Time limit": 1,
+          "Timing discontinuity": 4
+        },
+        "first": {
+          "active": 2,
+          "median": 1.0,
+          "n": 2,
+          "peak": 1,
+          "reached": {
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "8": 0
+          },
+          "total": 2,
+          "updated": 0
+        },
+        "later": {
+          "active": 13,
+          "median": 0.0,
+          "n": 14,
+          "peak": 1,
+          "reached": {
+            "1": 5,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "8": 0
+          },
+          "total": 5,
+          "updated": 0
+        },
+        "max_held": 33.83929132021527,
+        "mean_held": 15.025934051532936,
+        "mean_movement": [
+          [
+            0.24253754366686414,
+            180.3568952685664,
+            694.3987768144754,
+            6.15625
+          ],
+          [
+            0.1978555967926008,
+            104.09536579689204,
+            498.27758642259175,
+            4.125
+          ]
+        ],
+        "reasons": {
+          "inactive": 1,
+          "interrupted or unknown ending": 4,
+          "no overlapping active receipts": 1,
+          "no supported turn": 1
+        },
+        "stream": {
+          "active": 354,
+          "extended": 8,
+          "gap": 0,
+          "measurements": 619,
+          "moved_after_retained": 3,
+          "old_active": 354,
+          "old_update": 11,
+          "reads": 608,
+          "retained": 3,
+          "substituted_timing": 51,
+          "terminal": 11,
+          "waiting": 254,
+          "waiting_blank": 35,
+          "waiting_frames": 223,
+          "waiting_multiple": 4
+        },
+        "tail": 223,
+        "visible": 222
+      },
+      "ready": {
+        "all": {
+          "active": 15,
+          "median": 1.0,
+          "n": 16,
+          "peak": 1,
+          "reached": {
+            "1": 9,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "8": 0
+          },
+          "total": 9,
+          "updated": 11
+        },
+        "end": {
+          "Optical stream expired": 11,
+          "Time limit": 1,
+          "Timing discontinuity": 4
+        },
+        "first": {
+          "active": 2,
+          "median": 1.0,
+          "n": 2,
+          "peak": 1,
+          "reached": {
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "8": 0
+          },
+          "total": 2,
+          "updated": 2
+        },
+        "later": {
+          "active": 13,
+          "median": 0.5,
+          "n": 14,
+          "peak": 1,
+          "reached": {
+            "1": 7,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "8": 0
+          },
+          "total": 7,
+          "updated": 9
+        },
+        "max_held": 28.817424907276493,
+        "mean_held": 5.4930405043837505,
+        "mean_movement": [
+          [
+            0.22664342191189002,
+            181.8062233689526,
+            744.7740342279526,
+            6.59375
+          ],
+          [
+            0.17866562850798842,
+            101.97583805063174,
+            537.9103641215835,
+            4.46875
+          ]
+        ],
+        "reasons": {
+          "inactive": 1,
+          "interrupted or unknown ending": 4,
+          "no overlapping active receipts": 1,
+          "no supported turn": 1
+        },
+        "stream": {
+          "active": 378,
+          "extended": 22,
+          "gap": 0,
+          "measurements": 643,
+          "moved_after_retained": 11,
+          "old_active": 378,
+          "old_update": 11,
+          "reads": 632,
+          "retained": 14,
+          "substituted_timing": 58,
+          "terminal": 11,
+          "waiting": 254,
+          "waiting_blank": 35,
+          "waiting_frames": 223,
+          "waiting_multiple": 4
+        },
+        "tail": 225,
+        "visible": 225
+      },
+      "roll": {
+        "all": {
+          "active": 13,
+          "median": 1.0,
+          "n": 16,
+          "peak": 1,
+          "reached": {
+            "1": 9,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "8": 0
+          },
+          "total": 9,
+          "updated": 13
+        },
+        "end": {
+          "Optical stream expired": 13,
+          "Time limit": 3
+        },
+        "first": {
+          "active": 2,
+          "median": 1.0,
+          "n": 2,
+          "peak": 1,
+          "reached": {
+            "1": 2,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "8": 0
+          },
+          "total": 2,
+          "updated": 2
+        },
+        "later": {
+          "active": 11,
+          "median": 0.5,
+          "n": 14,
+          "peak": 1,
+          "reached": {
+            "1": 7,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "8": 0
+          },
+          "total": 7,
+          "updated": 11
+        },
+        "max_held": 21.37700711813701,
+        "mean_held": 5.396005519101958,
+        "mean_movement": [
+          [
+            0.19350772883841408,
+            142.1180064817693,
+            602.4788032075946,
+            5.53125
+          ],
+          [
+            0.15541221442565362,
+            86.79044109920706,
+            457.6150373253259,
+            3.75
+          ]
+        ],
+        "reasons": {
+          "inactive": 3,
+          "no overlapping active receipts": 3,
+          "no supported turn": 3
+        },
+        "stream": {
+          "active": 361,
+          "extended": 0,
+          "gap": 0,
+          "measurements": 722,
+          "moved_after_retained": 18,
+          "old_active": 361,
+          "old_update": 13,
+          "reads": 709,
+          "retained": 28,
+          "substituted_timing": 0,
+          "terminal": 13,
+          "waiting": 348,
+          "waiting_blank": 25,
+          "waiting_frames": 334,
+          "waiting_multiple": 11
+        },
+        "tail": 193,
+        "visible": 193
+      }
+    },
+    "learner": {
+      "changed": 13,
+      "measured": 13,
+      "physical": 13,
+      "rounded_dense": 13
+    },
+    "paired": {
+      "ready-batch": {
+        "by_room": [
+          0,
+          0
+        ],
+        "changed_opening": 2,
+        "changed_sequences": 15,
+        "changes": [],
+        "gained": 0,
+        "losses": 0,
+        "lost": 0,
+        "mean_opening_shift_ms": 8.983066549000362,
+        "net": 0,
+        "omit_best": 0,
+        "shifted_opening": 13,
+        "wins": 0
+      },
+      "ready-frozen": {
+        "by_room": [
+          1,
+          1
+        ],
+        "changed_opening": 0,
+        "changed_sequences": 13,
+        "changes": [
+          [
+            0,
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            1,
+            0
+          ]
+        ],
+        "gained": 2,
+        "losses": 0,
+        "lost": 0,
+        "mean_opening_shift_ms": 0.0,
+        "net": 2,
+        "omit_best": 1,
+        "shifted_opening": 0,
+        "wins": 2
+      },
+      "ready-roll": {
+        "by_room": [
+          0,
+          0
+        ],
+        "changed_opening": 2,
+        "changed_sequences": 15,
+        "changes": [],
+        "gained": 0,
+        "losses": 0,
+        "lost": 0,
+        "mean_opening_shift_ms": 8.98306654900034,
+        "net": 0,
+        "omit_best": 0,
+        "shifted_opening": 13,
+        "wins": 0
+      },
+      "roll-batch": {
+        "by_room": [
+          0,
+          0
+        ],
+        "changed_opening": 0,
+        "changed_sequences": 0,
+        "changes": [],
+        "gained": 0,
+        "losses": 0,
+        "lost": 0,
+        "mean_opening_shift_ms": 5.551115123125783e-14,
+        "net": 0,
+        "omit_best": 0,
+        "shifted_opening": 0,
+        "wins": 0
+      }
+    },
+    "scenes": {
+      "carry": {
+        "false cue": 8
+      },
+      "observably_distinct_before_proposal": 8,
+      "simultaneous_free_start": 7,
+      "still": {
+        "no cue": 8
+      }
+    }
+  },
+  "pins": {
+    "commit": "aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91",
+    "local": {
+      "artifacts/cl2085_ready_transfer/ready-transfer.pyz": "06ee032139d6f683c13e6721c5107db851db1f6da7be925563ac56a9ab3c1e89",
+      "artifacts/cl2092_ready_clock/PROTOCOL.md": "a6ab99a74e89e7981368798e9394d98560e3e1ae465aa2a418a07afa22516f72",
+      "scripts/continual/field_cameras.py": "095701a89480041f3e01c3ad1c5c38a6a9cd0d155687f4d523448bf8b3bb772c",
+      "scripts/continual/field_receipts.py": "4803f2e1c40b5f8b435c7ceaab65706e52eb31b7aa8b52cefe11df8802ecb692",
+      "scripts/continual/joint_clock87_panel.py": "56a8f0fad29f6c6935e0857be0111735f7848855b42a7ab5c0352c416581dc05",
+      "scripts/continual/ready_clock92.cpp": "af041ee9d724768dc4dd49642979496a06c64d25eefb9fda91209e59747aee86",
+      "scripts/continual/ready_clock92.py": "52dd0bf38edae5b6d221677b313624dd870e57283b6148ebcb265b5de4026f97",
+      "scripts/continual/ready_clock92_field.py": "8bb57608ca002ae82d9f4d2996b552bfd33c91dc0dee8464bad7567a3dabeef1",
+      "scripts/continual/ready_clock92_panel.py": "9eac3292ebcf652fc42c3e69170e47e05ddaa0504b90a275e16dd1b8a579078d",
+      "scripts/continual/ready_clock92_stream.py": "782658b605f2fbbac78bde96922f5316107fadfda848d040127b3bab7fd98d14",
+      "scripts/continual/ready_edge.py": "b54f01c0165890a16a1f8079286c0b1d9783e3fa951be8952cc7055d26d13973",
+      "scripts/continual/ready_edge_replay.py": "f2423156b7e28b789c351f7261729f3751762ef4d5d10cb896d26974822479a7",
+      "scripts/continual/ready_transfer85.py": "7c94abe1dc38105ca3acbb334ee5905620e98a42a2cf6b6bcf2067a6b312015e",
+      "scripts/continual/ready_transfer85_cli.py": "b9ee789e123c8a081b6bbc908ccc53dde228c1bcb023c4e2361ca7ef25db6ea1",
+      "scripts/continual/ready_transfer85_queue.py": "df4fe85fe23da7dfaf43c805aa2c7e2d8b3f4a016859e438838cdcdae1059d15",
+      "scripts/continual/release_optics_images.py": "662bc1b052477440624850fc1ae9578eacd432aa1659a250c5246beaa8944778"
+    },
+    "upstream": {
+      "artifacts/real_bouncing/desk65/README.md": "f0d59554f761c317f8de8b984cd1004122771a779ac59b92367fe3e47b29ecea",
+      "artifacts/real_bouncing/desk65/attempts.csv": "6439110e041c914da675e3a4b0ce84495cf7e151085394f55caa335954d5eb99",
+      "artifacts/real_bouncing/desk65/optical.csv": "a7e384daead46b4610fbd3bc2dbfeda9fc7d6a2a8bd225dc283c314d50ecdce8",
+      "artifacts/real_bouncing/desk65/readings.csv": "51d398bea6233bae466690045d460c6696e69ab07e6838a22b85e893bf622720",
+      "scripts/bouncing/attempt.py": "64e60a4af359ab7a51a3b12e5e84b6ff69e9c0947241cea90629a401575206dc",
+      "scripts/bouncing/console.py": "0073501b5251e600cb33c5474255837df063122f11e87f55b759449baad28f6c",
+      "scripts/bouncing/desk.py": "fd16f7e871f1e025885970edf05dee257d5f2f1864cbe8a786a0c9c30e5ba0e6",
+      "scripts/bouncing/practice.py": "3204980b3532fad753a6aa070a29e37e2fedc419905aa30b60a76eda59cad820",
+      "scripts/bouncing/ready.py": "a0f6ad7b3521fec09845a6512543eda0ce1554f64ce5283dbee91dc3112dd68d",
+      "scripts/bouncing/ready_views.py": "0eec2e275039876946fa688265351aae89f2a9cf3580a2317ccfdba6b06c7901",
+      "scripts/bouncing/sandbox_stream.py": "54281d6cc5d91875cac768f7e351a68ca7fb5c23eec8d3ac4d9a14dcbc2ce5eb",
+      "scripts/continual/bounce_arrival.py": "a6ff202b23efc4137f385e0e27bedfaf67645ec2b771b34587c7a3ba89355096",
+      "scripts/continual/bounce_desk.py": "6133e7ad425b3991607d9796a8adff88641978d8523e410037cbbccfccc83036",
+      "scripts/continual/bounce_pipeline.py": "5150d8b93a9ef049ca5f330306ccea47e7d2a5f89be9312d76b7617b1fd3a47a"
+    }
+  },
+  "proxy": {
+    "differences": [
+      {
+        "at_ms": 184.719,
+        "current": 1,
+        "fresh": 1,
+        "offer": 1,
+        "physical": true,
+        "read": 15,
+        "room": 0,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 158.479,
+        "current": 1,
+        "fresh": 0,
+        "offer": 2,
+        "physical": true,
+        "read": 13,
+        "room": 0,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 133.392,
+        "current": 1,
+        "fresh": 1,
+        "offer": 3,
+        "physical": true,
+        "read": 13,
+        "room": 0,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 176.198,
+        "current": 0,
+        "fresh": 0,
+        "offer": 4,
+        "physical": true,
+        "read": 14,
+        "room": 0,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 139.677,
+        "current": 0,
+        "fresh": 0,
+        "offer": 5,
+        "physical": true,
+        "read": 13,
+        "room": 0,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 166.803,
+        "current": 1,
+        "fresh": 1,
+        "offer": 6,
+        "physical": true,
+        "read": 14,
+        "room": 0,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 153.428,
+        "current": 0,
+        "fresh": 0,
+        "offer": 7,
+        "physical": true,
+        "read": 14,
+        "room": 0,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 134.067,
+        "current": 1,
+        "fresh": 1,
+        "offer": 1,
+        "physical": true,
+        "read": 13,
+        "room": 1,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 176.558,
+        "current": 1,
+        "fresh": 0,
+        "offer": 2,
+        "physical": true,
+        "read": 14,
+        "room": 1,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 159.659,
+        "current": 0,
+        "fresh": 0,
+        "offer": 4,
+        "physical": true,
+        "read": 13,
+        "room": 1,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 143.732,
+        "current": 0,
+        "fresh": 0,
+        "offer": 5,
+        "physical": true,
+        "read": 13,
+        "room": 1,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 170.788,
+        "current": 0,
+        "fresh": 1,
+        "offer": 6,
+        "physical": true,
+        "read": 14,
+        "room": 1,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 199.047,
+        "current": 0,
+        "fresh": 0,
+        "offer": 7,
+        "physical": true,
+        "read": 15,
+        "room": 1,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 122.39,
+        "current": 1,
+        "fresh": 1,
+        "offer": 1,
+        "physical": true,
+        "read": 13,
+        "room": 2,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 174.074,
+        "current": 1,
+        "fresh": 1,
+        "offer": 2,
+        "physical": true,
+        "read": 14,
+        "room": 2,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 168.693,
+        "current": 0,
+        "fresh": 0,
+        "offer": 4,
+        "physical": true,
+        "read": 14,
+        "room": 2,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 173.557,
+        "current": 0,
+        "fresh": 0,
+        "offer": 5,
+        "physical": true,
+        "read": 13,
+        "room": 2,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 178.03,
+        "current": 1,
+        "fresh": 1,
+        "offer": 6,
+        "physical": true,
+        "read": 14,
+        "room": 2,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 160.665,
+        "current": 1,
+        "fresh": 0,
+        "offer": 7,
+        "physical": true,
+        "read": 13,
+        "room": 2,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 173.045,
+        "current": 1,
+        "fresh": 1,
+        "offer": 1,
+        "physical": true,
+        "read": 14,
+        "room": 3,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 176.924,
+        "current": 0,
+        "fresh": 0,
+        "offer": 2,
+        "physical": true,
+        "read": 14,
+        "room": 3,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 149.07,
+        "current": 1,
+        "fresh": 1,
+        "offer": 3,
+        "physical": true,
+        "read": 13,
+        "room": 3,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 159.722,
+        "current": 0,
+        "fresh": 0,
+        "offer": 4,
+        "physical": true,
+        "read": 13,
+        "room": 3,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 149.856,
+        "current": 0,
+        "fresh": 0,
+        "offer": 5,
+        "physical": true,
+        "read": 13,
+        "room": 3,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 176.98,
+        "current": 0,
+        "fresh": 0,
+        "offer": 6,
+        "physical": true,
+        "read": 14,
+        "room": 3,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 158.238,
+        "current": 0,
+        "fresh": 0,
+        "offer": 7,
+        "physical": true,
+        "read": 13,
+        "room": 3,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 127.607,
+        "current": 3,
+        "fresh": 1,
+        "offer": 1,
+        "physical": true,
+        "read": 12,
+        "room": 4,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 187.432,
+        "current": 3,
+        "fresh": 2,
+        "offer": 2,
+        "physical": true,
+        "read": 15,
+        "room": 4,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 166.182,
+        "current": 1,
+        "fresh": 1,
+        "offer": 4,
+        "physical": true,
+        "read": 14,
+        "room": 4,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 207.216,
+        "current": 2,
+        "fresh": 1,
+        "offer": 5,
+        "physical": true,
+        "read": 15,
+        "room": 4,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 175.054,
+        "current": 3,
+        "fresh": 3,
+        "offer": 6,
+        "physical": true,
+        "read": 14,
+        "room": 4,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 162.537,
+        "current": 2,
+        "fresh": 1,
+        "offer": 7,
+        "physical": true,
+        "read": 13,
+        "room": 4,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 161.152,
+        "current": 0,
+        "fresh": 0,
+        "offer": 1,
+        "physical": true,
+        "read": 14,
+        "room": 5,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 143.988,
+        "current": 1,
+        "fresh": 1,
+        "offer": 2,
+        "physical": true,
+        "read": 13,
+        "room": 5,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 119.724,
+        "current": 1,
+        "fresh": 1,
+        "offer": 3,
+        "physical": true,
+        "read": 13,
+        "room": 5,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 151.315,
+        "current": 2,
+        "fresh": 1,
+        "offer": 4,
+        "physical": true,
+        "read": 13,
+        "room": 5,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 141.048,
+        "current": 1,
+        "fresh": 1,
+        "offer": 5,
+        "physical": true,
+        "read": 13,
+        "room": 5,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 180.735,
+        "current": 1,
+        "fresh": 1,
+        "offer": 6,
+        "physical": true,
+        "read": 14,
+        "room": 5,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 172.939,
+        "current": 2,
+        "fresh": 1,
+        "offer": 7,
+        "physical": true,
+        "read": 14,
+        "room": 5,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 224.257,
+        "current": 1,
+        "fresh": 1,
+        "offer": 1,
+        "physical": true,
+        "read": 15,
+        "room": 6,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 186.008,
+        "current": 1,
+        "fresh": 1,
+        "offer": 2,
+        "physical": true,
+        "read": 15,
+        "room": 6,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 150.146,
+        "current": 1,
+        "fresh": 1,
+        "offer": 3,
+        "physical": true,
+        "read": 13,
+        "room": 6,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 168.231,
+        "current": 1,
+        "fresh": 1,
+        "offer": 4,
+        "physical": true,
+        "read": 14,
+        "room": 6,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 149.96,
+        "current": 1,
+        "fresh": 1,
+        "offer": 5,
+        "physical": true,
+        "read": 13,
+        "room": 6,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 181.22,
+        "current": 1,
+        "fresh": 1,
+        "offer": 6,
+        "physical": true,
+        "read": 14,
+        "room": 6,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 182.437,
+        "current": 2,
+        "fresh": 2,
+        "offer": 7,
+        "physical": true,
+        "read": 15,
+        "room": 6,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 136.771,
+        "current": 1,
+        "fresh": 1,
+        "offer": 1,
+        "physical": true,
+        "read": 13,
+        "room": 7,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 213.315,
+        "current": 1,
+        "fresh": 1,
+        "offer": 2,
+        "physical": true,
+        "read": 15,
+        "room": 7,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 137.337,
+        "current": 2,
+        "fresh": 2,
+        "offer": 4,
+        "physical": true,
+        "read": 13,
+        "room": 7,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 218.982,
+        "current": 1,
+        "fresh": 1,
+        "offer": 6,
+        "physical": true,
+        "read": 16,
+        "room": 7,
+        "rounded_dense": true,
+        "sampled": true
+      },
+      {
+        "at_ms": 174.066,
+        "current": 2,
+        "fresh": 2,
+        "offer": 7,
+        "physical": true,
+        "read": 14,
+        "room": 7,
+        "rounded_dense": true,
+        "sampled": true
+      }
+    ],
+    "groups": {
+      "batch": {
+        "all": {
+          "active": 53,
+          "median": 1.0,
+          "n": 64,
+          "peak": 3,
+          "reached": {
+            "1": 41,
+            "2": 11,
+            "3": 3,
+            "4": 0,
+            "8": 0
+          },
+          "total": 55,
+          "updated": 53
+        },
+        "end": {
+          "Optical stream expired": 53,
+          "Time limit": 11
+        },
+        "first": {
+          "active": 8,
+          "median": 1.0,
+          "n": 8,
+          "peak": 3,
+          "reached": {
+            "1": 8,
+            "2": 1,
+            "3": 1,
+            "4": 0,
+            "8": 0
+          },
+          "total": 10,
+          "updated": 8
+        },
+        "later": {
+          "active": 45,
+          "median": 1.0,
+          "n": 56,
+          "peak": 3,
+          "reached": {
+            "1": 33,
+            "2": 10,
+            "3": 2,
+            "4": 0,
+            "8": 0
+          },
+          "total": 45,
+          "updated": 45
+        },
+        "max_held": 35.265202428930145,
+        "mean_held": 7.416629815259444,
+        "mean_movement": [
+          [
+            0.20427789427089843,
+            144.2265931228052,
+            587.9797044675995,
+            6.5234375
+          ],
+          [
+            0.1620437814208996,
+            92.81462955082117,
+            473.87484769245884,
+            4.6875
+          ]
+        ],
+        "reasons": {
+          "inactive": 11,
+          "no overlapping active receipts": 11,
+          "no supported turn": 11
+        },
+        "stream": {
+          "active": 1535,
+          "extended": 0,
+          "gap": 0,
+          "measurements": 2483,
+          "moved_after_retained": 55,
+          "old_active": 1535,
+          "old_update": 53,
+          "reads": 2430,
+          "retained": 90,
+          "substituted_timing": 0,
+          "terminal": 53,
+          "waiting": 895,
+          "waiting_blank": 35,
+          "waiting_frames": 1577,
+          "waiting_multiple": 91
+        },
+        "tail": 783,
+        "visible": 783
+      },
+      "frozen": {
+        "all": {
+          "active": 59,
+          "median": 1.0,
+          "n": 64,
+          "peak": 3,
+          "reached": {
+            "1": 42,
+            "2": 6,
+            "3": 2,
+            "4": 0,
+            "8": 0
+          },
+          "total": 50,
+          "updated": 0
+        },
+        "end": {
+          "Optical stream expired": 43,
+          "Time limit": 6,
+          "Timing discontinuity": 15
+        },
+        "first": {
+          "active": 8,
+          "median": 1.0,
+          "n": 8,
+          "peak": 3,
+          "reached": {
+            "1": 8,
+            "2": 1,
+            "3": 1,
+            "4": 0,
+            "8": 0
+          },
+          "total": 10,
+          "updated": 0
+        },
+        "later": {
+          "active": 51,
+          "median": 1.0,
+          "n": 56,
+          "peak": 3,
+          "reached": {
+            "1": 34,
+            "2": 5,
+            "3": 1,
+            "4": 0,
+            "8": 0
+          },
+          "total": 40,
+          "updated": 0
+        },
+        "max_held": 33.52236045513424,
+        "mean_held": 16.075967656589903,
+        "mean_movement": [
+          [
+            0.24173674190869698,
+            166.81819089166058,
+            634.2352530439731,
+            6.2890625
+          ],
+          [
+            0.1988702203023059,
+            107.22778219734911,
+            497.69273660395095,
+            4.59375
+          ]
+        ],
+        "reasons": {
+          "inactive": 5,
+          "interrupted or unknown ending": 15,
+          "no overlapping active receipts": 5,
+          "no supported turn": 5
+        },
+        "stream": {
+          "active": 1465,
+          "extended": 86,
+          "gap": 0,
+          "measurements": 2576,
+          "moved_after_retained": 5,
+          "old_active": 1465,
+          "old_update": 44,
+          "reads": 2533,
+          "retained": 5,
+          "substituted_timing": 224,
+          "terminal": 43,
+          "waiting": 1068,
+          "waiting_blank": 122,
+          "waiting_frames": 965,
+          "waiting_multiple": 19
+        },
+        "tail": 872,
+        "visible": 872
+      },
+      "paced": {
+        "all": {
+          "active": 59,
+          "median": 1.0,
+          "n": 64,
+          "peak": 3,
+          "reached": {
+            "1": 43,
+            "2": 11,
+            "3": 2,
+            "4": 0,
+            "8": 0
+          },
+          "total": 56,
+          "updated": 59
+        },
+        "end": {
+          "Optical stream expired": 59,
+          "Time limit": 5
+        },
+        "first": {
+          "active": 8,
+          "median": 1.0,
+          "n": 8,
+          "peak": 2,
+          "reached": {
+            "1": 8,
+            "2": 1,
+            "3": 0,
+            "4": 0,
+            "8": 0
+          },
+          "total": 9,
+          "updated": 8
+        },
+        "later": {
+          "active": 51,
+          "median": 1.0,
+          "n": 56,
+          "peak": 3,
+          "reached": {
+            "1": 35,
+            "2": 10,
+            "3": 2,
+            "4": 0,
+            "8": 0
+          },
+          "total": 47,
+          "updated": 51
+        },
+        "max_held": 32.972031430946,
+        "mean_held": 7.057953135408297,
+        "mean_movement": [
+          [
+            0.22477406479408665,
+            159.30658718959336,
+            660.3550859067662,
+            6.953125
+          ],
+          [
+            0.17883315094257332,
+            101.53682913608168,
+            523.0317871427418,
+            4.796875
+          ]
+        ],
+        "reasons": {
+          "inactive": 5,
+          "no overlapping active receipts": 5,
+          "no supported turn": 5
+        },
+        "stream": {
+          "active": 1695,
+          "extended": 0,
+          "gap": 0,
+          "measurements": 2822,
+          "moved_after_retained": 63,
+          "old_active": 1695,
+          "old_update": 59,
+          "reads": 2763,
+          "retained": 96,
+          "substituted_timing": 0,
+          "terminal": 59,
+          "waiting": 1068,
+          "waiting_blank": 122,
+          "waiting_frames": 965,
+          "waiting_multiple": 19
+        },
+        "tail": 878,
+        "visible": 878
+      },
+      "ready": {
+        "all": {
+          "active": 59,
+          "median": 1.0,
+          "n": 64,
+          "peak": 3,
+          "reached": {
+            "1": 44,
+            "2": 11,
+            "3": 4,
+            "4": 0,
+            "8": 0
+          },
+          "total": 59,
+          "updated": 43
+        },
+        "end": {
+          "Optical stream expired": 42,
+          "Time limit": 6,
+          "Timing discontinuity": 16
+        },
+        "first": {
+          "active": 8,
+          "median": 1.0,
+          "n": 8,
+          "peak": 3,
+          "reached": {
+            "1": 8,
+            "2": 1,
+            "3": 1,
+            "4": 0,
+            "8": 0
+          },
+          "total": 10,
+          "updated": 8
+        },
+        "later": {
+          "active": 51,
+          "median": 1.0,
+          "n": 56,
+          "peak": 3,
+          "reached": {
+            "1": 36,
+            "2": 10,
+            "3": 3,
+            "4": 0,
+            "8": 0
+          },
+          "total": 49,
+          "updated": 35
+        },
+        "max_held": 33.32836415385424,
+        "mean_held": 7.836936458732453,
+        "mean_movement": [
+          [
+            0.22416648077167173,
+            167.4427523665661,
+            689.9733572306382,
+            6.4296875
+          ],
+          [
+            0.17772565830020864,
+            101.24363041944903,
+            525.4848531184804,
+            4.5859375
+          ]
+        ],
+        "reasons": {
+          "inactive": 5,
+          "interrupted or unknown ending": 16,
+          "no overlapping active receipts": 5,
+          "no supported turn": 5
+        },
+        "stream": {
+          "active": 1523,
+          "extended": 128,
+          "gap": 0,
+          "measurements": 2633,
+          "moved_after_retained": 41,
+          "old_active": 1523,
+          "old_update": 43,
+          "reads": 2591,
+          "retained": 52,
+          "substituted_timing": 247,
+          "terminal": 42,
+          "waiting": 1068,
+          "waiting_blank": 122,
+          "waiting_frames": 965,
+          "waiting_multiple": 19
+        },
+        "tail": 873,
+        "visible": 873
+      },
+      "receipt": {
+        "all": {
+          "active": 59,
+          "median": 1.0,
+          "n": 64,
+          "peak": 3,
+          "reached": {
+            "1": 43,
+            "2": 11,
+            "3": 4,
+            "4": 0,
+            "8": 0
+          },
+          "total": 58,
+          "updated": 59
+        },
+        "end": {
+          "Optical stream expired": 58,
+          "Time limit": 6
+        },
+        "first": {
+          "active": 8,
+          "median": 1.0,
+          "n": 8,
+          "peak": 3,
+          "reached": {
+            "1": 8,
+            "2": 1,
+            "3": 1,
+            "4": 0,
+            "8": 0
+          },
+          "total": 10,
+          "updated": 8
+        },
+        "later": {
+          "active": 51,
+          "median": 1.0,
+          "n": 56,
+          "peak": 3,
+          "reached": {
+            "1": 35,
+            "2": 10,
+            "3": 3,
+            "4": 0,
+            "8": 0
+          },
+          "total": 48,
+          "updated": 51
+        },
+        "max_held": 33.32836415385424,
+        "mean_held": 7.820102820152097,
+        "mean_movement": [
+          [
+            0.22732132804463714,
+            172.14099898158696,
+            702.723074620362,
+            6.984375
+          ],
+          [
+            0.17941961296275588,
+            102.38185180357004,
+            525.6494300767566,
+            4.8046875
+          ]
+        ],
+        "reasons": {
+          "inactive": 5,
+          "no overlapping active receipts": 5,
+          "no supported turn": 5
+        },
+        "stream": {
+          "active": 1701,
+          "extended": 307,
+          "gap": 0,
+          "measurements": 2827,
+          "moved_after_retained": 55,
+          "old_active": 1701,
+          "old_update": 59,
+          "reads": 2769,
+          "retained": 89,
+          "substituted_timing": 247,
+          "terminal": 58,
+          "waiting": 1068,
+          "waiting_blank": 122,
+          "waiting_frames": 965,
+          "waiting_multiple": 19
+        },
+        "tail": 873,
+        "visible": 873
+      },
+      "roll": {
+        "all": {
+          "active": 53,
+          "median": 1.0,
+          "n": 64,
+          "peak": 3,
+          "reached": {
+            "1": 41,
+            "2": 11,
+            "3": 3,
+            "4": 0,
+            "8": 0
+          },
+          "total": 55,
+          "updated": 53
+        },
+        "end": {
+          "Optical stream expired": 53,
+          "Time limit": 11
+        },
+        "first": {
+          "active": 8,
+          "median": 1.0,
+          "n": 8,
+          "peak": 3,
+          "reached": {
+            "1": 8,
+            "2": 1,
+            "3": 1,
+            "4": 0,
+            "8": 0
+          },
+          "total": 10,
+          "updated": 8
+        },
+        "later": {
+          "active": 45,
+          "median": 1.0,
+          "n": 56,
+          "peak": 3,
+          "reached": {
+            "1": 33,
+            "2": 10,
+            "3": 2,
+            "4": 0,
+            "8": 0
+          },
+          "total": 45,
+          "updated": 45
+        },
+        "max_held": 35.265202428930145,
+        "mean_held": 7.473013523810918,
+        "mean_movement": [
+          [
+            0.2043918547986716,
+            144.88610019488698,
+            590.3341142182486,
+            6.5234375
+          ],
+          [
+            0.1621528030684451,
+            92.94556453393555,
+            474.22864253212924,
+            4.71875
+          ]
+        ],
+        "reasons": {
+          "inactive": 11,
+          "no overlapping active receipts": 11,
+          "no supported turn": 11
+        },
+        "stream": {
+          "active": 1535,
+          "extended": 0,
+          "gap": 0,
+          "measurements": 2931,
+          "moved_after_retained": 56,
+          "old_active": 1535,
+          "old_update": 53,
+          "reads": 2878,
+          "retained": 92,
+          "substituted_timing": 0,
+          "terminal": 53,
+          "waiting": 1343,
+          "waiting_blank": 99,
+          "waiting_frames": 1292,
+          "waiting_multiple": 48
+        },
+        "tail": 783,
+        "visible": 783
+      },
+      "skip": {
+        "all": {
+          "active": 53,
+          "median": 1.0,
+          "n": 64,
+          "peak": 3,
+          "reached": {
+            "1": 41,
+            "2": 11,
+            "3": 3,
+            "4": 0,
+            "8": 0
+          },
+          "total": 55,
+          "updated": 53
+        },
+        "end": {
+          "Optical stream expired": 53,
+          "Time limit": 11
+        },
+        "first": {
+          "active": 8,
+          "median": 1.0,
+          "n": 8,
+          "peak": 3,
+          "reached": {
+            "1": 8,
+            "2": 1,
+            "3": 1,
+            "4": 0,
+            "8": 0
+          },
+          "total": 10,
+          "updated": 8
+        },
+        "later": {
+          "active": 45,
+          "median": 1.0,
+          "n": 56,
+          "peak": 3,
+          "reached": {
+            "1": 33,
+            "2": 10,
+            "3": 2,
+            "4": 0,
+            "8": 0
+          },
+          "total": 45,
+          "updated": 45
+        },
+        "max_held": 35.265202428930145,
+        "mean_held": 7.473013523810918,
+        "mean_movement": [
+          [
+            0.2043918547986716,
+            144.88610019488698,
+            590.3341142182486,
+            6.5234375
+          ],
+          [
+            0.1621528030684451,
+            92.94556453393555,
+            474.22864253212924,
+            4.71875
+          ]
+        ],
+        "reasons": {
+          "inactive": 11,
+          "no overlapping active receipts": 11,
+          "no supported turn": 11
+        },
+        "stream": {
+          "active": 1535,
+          "extended": 0,
+          "gap": 64,
+          "measurements": 2867,
+          "moved_after_retained": 56,
+          "old_active": 0,
+          "old_update": 0,
+          "reads": 2814,
+          "retained": 92,
+          "substituted_timing": 0,
+          "terminal": 53,
+          "waiting": 1279,
+          "waiting_blank": 94,
+          "waiting_frames": 1292,
+          "waiting_multiple": 100
+        },
+        "tail": 783,
+        "visible": 783
+      }
+    },
+    "learner": {
+      "changed": 51,
+      "measured": 51,
+      "physical": 51,
+      "rounded_dense": 51
+    },
+    "paired": {
+      "paced-roll": {
+        "by_room": [
+          0,
+          -1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          -1
+        ],
+        "changed_opening": 6,
+        "changed_sequences": 59,
+        "changes": [
+          [
+            1,
+            6,
+            0,
+            1
+          ],
+          [
+            3,
+            1,
+            1,
+            0
+          ],
+          [
+            4,
+            0,
+            2,
+            3
+          ],
+          [
+            4,
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            2,
+            0
+          ],
+          [
+            4,
+            6,
+            3,
+            2
+          ],
+          [
+            6,
+            5,
+            1,
+            0
+          ],
+          [
+            6,
+            6,
+            1,
+            2
+          ],
+          [
+            6,
+            7,
+            2,
+            1
+          ],
+          [
+            7,
+            2,
+            1,
+            2
+          ]
+        ],
+        "gained": 6,
+        "losses": 5,
+        "lost": 5,
+        "mean_opening_shift_ms": 12.331811456916123,
+        "net": 1,
+        "omit_best": 0,
+        "shifted_opening": 53,
+        "wins": 5
+      },
+      "ready-batch": {
+        "by_room": [
+          1,
+          -1,
+          0,
+          1,
+          3,
+          0,
+          1,
+          -1
+        ],
+        "changed_opening": 6,
+        "changed_sequences": 59,
+        "changes": [
+          [
+            0,
+            6,
+            1,
+            0
+          ],
+          [
+            1,
+            6,
+            0,
+            1
+          ],
+          [
+            3,
+            1,
+            1,
+            0
+          ],
+          [
+            4,
+            5,
+            2,
+            0
+          ],
+          [
+            4,
+            6,
+            3,
+            2
+          ],
+          [
+            6,
+            5,
+            1,
+            0
+          ],
+          [
+            6,
+            6,
+            1,
+            2
+          ],
+          [
+            6,
+            7,
+            2,
+            1
+          ],
+          [
+            7,
+            2,
+            1,
+            2
+          ]
+        ],
+        "gained": 7,
+        "losses": 3,
+        "lost": 3,
+        "mean_opening_shift_ms": 12.331811456916153,
+        "net": 4,
+        "omit_best": 1,
+        "shifted_opening": 53,
+        "wins": 6
+      },
+      "ready-frozen": {
+        "by_room": [
+          1,
+          0,
+          1,
+          0,
+          5,
+          2,
+          0,
+          0
+        ],
+        "changed_opening": 0,
+        "changed_sequences": 51,
+        "changes": [
+          [
+            0,
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            6,
+            0,
+            1
+          ],
+          [
+            2,
+            7,
+            1,
+            0
+          ],
+          [
+            4,
+            1,
+            3,
+            1
+          ],
+          [
+            4,
+            2,
+            3,
+            2
+          ],
+          [
+            4,
+            5,
+            2,
+            1
+          ],
+          [
+            4,
+            7,
+            2,
+            1
+          ],
+          [
+            5,
+            4,
+            2,
+            1
+          ],
+          [
+            5,
+            7,
+            2,
+            1
+          ]
+        ],
+        "gained": 10,
+        "losses": 1,
+        "lost": 1,
+        "mean_opening_shift_ms": 0.0,
+        "net": 9,
+        "omit_best": 4,
+        "shifted_opening": 0,
+        "wins": 9
+      },
+      "ready-receipt": {
+        "by_room": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_opening": 0,
+        "changed_sequences": 31,
+        "changes": [
+          [
+            0,
+            6,
+            1,
+            0
+          ]
+        ],
+        "gained": 1,
+        "losses": 0,
+        "lost": 0,
+        "mean_opening_shift_ms": 0.0,
+        "net": 1,
+        "omit_best": 0,
+        "shifted_opening": 0,
+        "wins": 1
+      },
+      "ready-roll": {
+        "by_room": [
+          1,
+          -1,
+          0,
+          1,
+          3,
+          0,
+          1,
+          -1
+        ],
+        "changed_opening": 6,
+        "changed_sequences": 59,
+        "changes": [
+          [
+            0,
+            6,
+            1,
+            0
+          ],
+          [
+            1,
+            6,
+            0,
+            1
+          ],
+          [
+            3,
+            1,
+            1,
+            0
+          ],
+          [
+            4,
+            5,
+            2,
+            0
+          ],
+          [
+            4,
+            6,
+            3,
+            2
+          ],
+          [
+            6,
+            5,
+            1,
+            0
+          ],
+          [
+            6,
+            6,
+            1,
+            2
+          ],
+          [
+            6,
+            7,
+            2,
+            1
+          ],
+          [
+            7,
+            2,
+            1,
+            2
+          ]
+        ],
+        "gained": 7,
+        "losses": 3,
+        "lost": 3,
+        "mean_opening_shift_ms": 12.331811456916123,
+        "net": 4,
+        "omit_best": 1,
+        "shifted_opening": 53,
+        "wins": 6
+      },
+      "receipt-paced": {
+        "by_room": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "changed_opening": 0,
+        "changed_sequences": 55,
+        "changes": [
+          [
+            4,
+            0,
+            3,
+            2
+          ],
+          [
+            4,
+            1,
+            3,
+            2
+          ]
+        ],
+        "gained": 2,
+        "losses": 0,
+        "lost": 0,
+        "mean_opening_shift_ms": 0.0,
+        "net": 2,
+        "omit_best": 0,
+        "shifted_opening": 0,
+        "wins": 2
+      },
+      "roll-batch": {
+        "by_room": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_opening": 0,
+        "changed_sequences": 5,
+        "changes": [],
+        "gained": 0,
+        "losses": 0,
+        "lost": 0,
+        "mean_opening_shift_ms": 5.551115123125783e-14,
+        "net": 0,
+        "omit_best": 0,
+        "shifted_opening": 0,
+        "wins": 0
+      },
+      "skip-roll": {
+        "by_room": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_opening": 0,
+        "changed_sequences": 0,
+        "changes": [],
+        "gained": 0,
+        "losses": 0,
+        "lost": 0,
+        "mean_opening_shift_ms": 0.0,
+        "net": 0,
+        "omit_best": 0,
+        "shifted_opening": 0,
+        "wins": 0
+      }
+    },
+    "scenes": {}
+  }
+}

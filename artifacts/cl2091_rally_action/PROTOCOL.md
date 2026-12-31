@@ -1,0 +1,11 @@
+# CL2091 · Does a strike preserve enough time for a return?
+
+CL2077 has 66 post-opening losses across carry, frozen and reference. Thirty are wide and 23 are in rejoin or waits. Some repeat across histories. CL2082 traded two former third-shot awards for centered but slow departures. Its actuator regression predicts position near encounter without asking whether the measured joints could both travel and slow into the learned outgoing speed.
+
+## Mechanical audit before choosing a player
+
+Use CL2082 retained trajectories on CL2028 and CL2071 (151 attempts with both original and measured-state student). Estimate attainable speed in each direction from the CL2017 public encoder windows. For each attempt compute a continuous measure of debt from the public measured position at read four, nominal pose four reads before encounter, time remaining and measured speed envelope. Compare lag and outbound velocity on prior wins, lost wins, gains and unreturned shots. Keep all eligible motions. Native timestamps and observations beyond read four are diagnostic only.
+
+Audit the composition of all post-opening CL2077 attempts and distinguish repeated failures and early losses. Define early as return two or three, corresponding to leg one or two in the first exchange. Count overlapping history prefixes by hashing all public observations through read four of the shot. CL2077 is a released historical panel, not a fresh test. No new launches, no requests for hardware or protected inputs. Keep established scores, native physics and assisted observations.
+
+Precommit the new motor and controls separately after the mechanical audit. The aim is a broad gain with the same or greater court clearance and similar motion. An offline mechanical teacher may use a fitted model but no teacher or search in the actor. A previous return during assessment may supply optical and encoder examples only after the same action would have been issued. No subsequent shot of a changed trajectory can be claimed. Verify issue of selected variants and audit legal outcomes and detailed clearance, effort, reversals, holds and departure speed. No whole-match, pressure coverage or online improvement claim based on local evidence alone.

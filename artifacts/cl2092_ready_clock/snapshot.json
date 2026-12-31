@@ -1,0 +1,383 @@
+{
+  "mjpg": {
+    "early": {
+      "all": {
+        "active": 13,
+        "median": 0.0,
+        "n": 16,
+        "peak": 2,
+        "reached": {
+          "1": 7,
+          "2": 1,
+          "3": 0,
+          "4": 0,
+          "8": 0
+        },
+        "total": 8,
+        "updated": 10
+      },
+      "end": {
+        "Optical stream expired": 10,
+        "Time limit": 3,
+        "Timing discontinuity": 3
+      },
+      "first": {
+        "active": 2,
+        "median": 1.0,
+        "n": 2,
+        "peak": 1,
+        "reached": {
+          "1": 2,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "8": 0
+        },
+        "total": 2,
+        "updated": 2
+      },
+      "later": {
+        "active": 11,
+        "median": 0.0,
+        "n": 14,
+        "peak": 2,
+        "reached": {
+          "1": 5,
+          "2": 1,
+          "3": 0,
+          "4": 0,
+          "8": 0
+        },
+        "total": 6,
+        "updated": 8
+      },
+      "max_held": 33.16390986128786,
+      "mean_held": 4.730764027720147,
+      "mean_movement": [
+        [
+          0.1966023288301819,
+          144.887327672151,
+          601.5681429926557,
+          5.625
+        ],
+        [
+          0.1580090649532236,
+          91.83091670535026,
+          474.0339541913057,
+          4.0625
+        ]
+      ],
+      "reasons": {
+        "inactive": 3,
+        "interrupted or unknown ending": 3,
+        "no overlapping active receipts": 3,
+        "no supported turn": 3
+      },
+      "stream": {
+        "active": 340,
+        "extended": 22,
+        "gap": 0,
+        "measurements": 828,
+        "moved_after_retained": 9,
+        "old_active": 340,
+        "old_update": 10,
+        "reads": 818,
+        "retained": 13,
+        "substituted_timing": 52,
+        "terminal": 10,
+        "waiting": 478,
+        "waiting_blank": 150,
+        "waiting_frames": 333,
+        "waiting_multiple": 5
+      },
+      "tail": 194,
+      "visible": 194
+    },
+    "early_coverage": {
+      "frames": 668,
+      "side_during": 0,
+      "wrist": 545,
+      "wrist_during": 0
+    },
+    "refreshed_coverage": {
+      "frames": 596,
+      "side_during": 253,
+      "wrist": 537,
+      "wrist_during": 135
+    },
+    "refreshed_minus_early": {
+      "by_room": [
+        1,
+        0
+      ],
+      "changed_opening": 2,
+      "changed_sequences": 15,
+      "changes": [
+        [
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          0,
+          6,
+          1,
+          0
+        ]
+      ],
+      "gained": 2,
+      "losses": 1,
+      "lost": 1,
+      "mean_opening_shift_ms": 14.260097358441831,
+      "net": 1,
+      "omit_best": 0,
+      "shifted_opening": 12,
+      "wins": 2
+    }
+  },
+  "pins": {
+    "artifacts/cl2092_ready_clock/SNAPSHOT.md": "2ea6ded2f26135032b39d185cf78329bd23a88766bf9303bd1f1dda82769dec8",
+    "scripts/continual/ready_clock92_score.py": "4d91babadc9d2515576c0d9d346ef97806c132dc2fd01001655f442b9f1499a1",
+    "scripts/continual/ready_clock92_snapshot.py": "d901206a515258ccb97ce67ba6e92dacc18f94d0a57ac5c5158a11b9be037c5c"
+  },
+  "proxy": {
+    "early": {
+      "all": {
+        "active": 49,
+        "median": 1.0,
+        "n": 64,
+        "peak": 4,
+        "reached": {
+          "1": 36,
+          "2": 9,
+          "3": 2,
+          "4": 1,
+          "8": 0
+        },
+        "total": 48,
+        "updated": 40
+      },
+      "end": {
+        "Optical stream expired": 40,
+        "Time limit": 15,
+        "Timing discontinuity": 9
+      },
+      "first": {
+        "active": 8,
+        "median": 1.0,
+        "n": 8,
+        "peak": 3,
+        "reached": {
+          "1": 8,
+          "2": 1,
+          "3": 1,
+          "4": 0,
+          "8": 0
+        },
+        "total": 10,
+        "updated": 8
+      },
+      "later": {
+        "active": 41,
+        "median": 0.5,
+        "n": 56,
+        "peak": 4,
+        "reached": {
+          "1": 28,
+          "2": 8,
+          "3": 1,
+          "4": 1,
+          "8": 0
+        },
+        "total": 38,
+        "updated": 32
+      },
+      "max_held": 36.51616268107755,
+      "mean_held": 7.464920990000586,
+      "mean_movement": [
+        [
+          0.19179450623574726,
+          143.48376853296708,
+          573.0334387440007,
+          5.703125
+        ],
+        [
+          0.15176003368543553,
+          87.30579465054778,
+          439.7730340155467,
+          4.2109375
+        ]
+      ],
+      "reasons": {
+        "inactive": 15,
+        "interrupted or unknown ending": 9,
+        "no overlapping active receipts": 15,
+        "no supported turn": 15
+      },
+      "stream": {
+        "active": 1353,
+        "extended": 160,
+        "gap": 0,
+        "measurements": 3567,
+        "moved_after_retained": 32,
+        "old_active": 1353,
+        "old_update": 40,
+        "reads": 3527,
+        "retained": 60,
+        "substituted_timing": 213,
+        "terminal": 40,
+        "waiting": 2174,
+        "waiting_blank": 669,
+        "waiting_frames": 1516,
+        "waiting_multiple": 11
+      },
+      "tail": 727,
+      "visible": 727
+    },
+    "early_coverage": {
+      "frames": 2852,
+      "side_during": 0,
+      "wrist": 2324,
+      "wrist_during": 0
+    },
+    "refreshed_coverage": {
+      "frames": 2467,
+      "side_during": 1186,
+      "wrist": 2233,
+      "wrist_during": 646
+    },
+    "refreshed_minus_early": {
+      "by_room": [
+        1,
+        -1,
+        2,
+        0,
+        4,
+        4,
+        1,
+        0
+      ],
+      "changed_opening": 10,
+      "changed_sequences": 58,
+      "changes": [
+        [
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          0,
+          6,
+          1,
+          0
+        ],
+        [
+          1,
+          6,
+          0,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          7,
+          1,
+          0
+        ],
+        [
+          4,
+          1,
+          3,
+          4
+        ],
+        [
+          4,
+          2,
+          3,
+          2
+        ],
+        [
+          4,
+          4,
+          1,
+          0
+        ],
+        [
+          4,
+          5,
+          2,
+          1
+        ],
+        [
+          4,
+          6,
+          3,
+          2
+        ],
+        [
+          4,
+          7,
+          2,
+          1
+        ],
+        [
+          5,
+          4,
+          2,
+          0
+        ],
+        [
+          5,
+          7,
+          2,
+          0
+        ],
+        [
+          6,
+          4,
+          1,
+          0
+        ],
+        [
+          6,
+          5,
+          1,
+          0
+        ],
+        [
+          6,
+          6,
+          1,
+          2
+        ]
+      ],
+      "gained": 15,
+      "losses": 4,
+      "lost": 4,
+      "mean_opening_shift_ms": 16.267974982393763,
+      "net": 11,
+      "omit_best": 7,
+      "shifted_opening": 46,
+      "wins": 13
+    }
+  }
+}

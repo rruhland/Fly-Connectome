@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2090
+## Current checkpoint · December 31 · CL2093
+
+**On table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). All offline, 455 dependency paths and 31 tests. No hardware, private data, launcher, motor setting, standard-player or protected-launch changes. The most recent fresh 24-game result is [CL2077](../../artifacts/cl2077_rival_field/README.md).
+
+**For the real desk.** [CL2092](../../artifacts/cl2092_ready_clock/README.md) includes a portable [numeric Ready v3 reviewer](../../artifacts/cl2092_ready_clock/ready-clock.pyz). It accepts validated idle gaps while rejecting interrupted active attempts. Keep the refreshed camera snapshot. 253/596 rendered side marks finished processing during the encoder read. On 64 projected offers the learner earned 44 openings, 11 pairs and four triples vs 42, six and two frozen. Nine openings vs seven on 16 MJPG, with zero pairs. The cue fired on all eight moving supported balls, blocked before issue in the simulation. Do not rely on it for permission to move. [CL2093](../../artifacts/cl2093_blade_feedback/README.md) changed 2,519 wrist marks by mounting the lens rigidly. The trajectory stayed the same. Restoring the rigid blade raised pairs from zero to ten and median lift on third contacts from 14 to 97 mm/s. Learn the tool's active response.
+
+**Wide arrivals.** [CL2091](../../artifacts/cl2091_rally_action/README.md) preserved all 181 prior nominal wins and gained 27 over 225 matched cuts by replacing the drive from read five only inside earlier motor experience. The support rule came after inspection. Frozen and online additions tied before that check, with an overlap for the new online version. Test the fixed acquired readout in complete native online histories with all inherited writes, fully frozen comparison, recovery and varied opponent replies.
+
+## Earlier checkpoint · December 31 · CL2090
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). All offline. 522 dependency paths, 16 tests. No hardware, private data, launcher, motor setting, standard-player or protected-launch changes. Current whole-match result remains [CL2077](../../artifacts/cl2077_rival_field/README.md). Use the [offline Ready reviewer](../../artifacts/cl2085_ready_transfer/README.md) for copied records only.
 
