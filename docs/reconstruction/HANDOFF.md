@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2019
+## Current checkpoint · December 31 · CL2023
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 31 tests and 480 separate source and data paths verified. Unchanged hardware, motor settings, launcher, reserved trials and standard players.
+
+**Table.** [CL2021](../../artifacts/cl2021_rival_join/README.md) combined three local changes. Complete native medians 6.5 and 8.5, zero and one immediate, 20 past two each and 395/395 physical replies. Earlier was four returns below settle, next had two new overlaps and a median of 7.5 before the first overlap. Both reused these same launches as development. Keep [CL2017](../../artifacts/cl2017_rival_guarded/README.md) as the contact-free comparison and CL1993 as the last fresh reference. [CL2022](../../artifacts/cl2022_rival_patch/README.md) reduced some misses in distance but cost four prior wins. The common first miss near the lateral boundary needs earlier movement. Camera, cadence and assistance limits remain.
+
+**Bounce.** [CL2020](../../artifacts/cl2020_joint_reserve/README.md) improved nominal weak openings 260 to 269 of 432. No extra pair, and none of the ten openings gained clears 45 mm relative to the moving blade. [CL2023](../../artifacts/cl2023_receipt_rehearsal/README.md) learned a private response and practiced in it between releases in 87 ms median CPU. Half change reduced measured jerk per speed but lost a pair and added just one net power across 72 later offers. Prioritize sustainable motion. [CL2018](../../artifacts/cl2018_ready_edge/README.md) remains available for offline review.
+
+## Earlier checkpoint · December 31 · CL2019
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 23 tests and 76 dependency paths verified. No hardware, live launcher, protected rosters, standard player or motor settings changed.
 

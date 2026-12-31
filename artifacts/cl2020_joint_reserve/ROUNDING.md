@@ -1,0 +1,5 @@
+# Numerical sensitivity of the displacement update
+
+A random stress on the low-level rate class found a one-count difference at an integer braking boundary. Evaluating the original fractional displacement plus the issued rate and then subtracting the original rate can perturb the last bit even when the two rates are identical. The deployment-style harness bypasses the correction class when no action is selected, including cold starts and every frozen history. No edit to a locked study or input.
+
+Test the mathematically equivalent grouping that subtracts integer rates first. Verify that it removes the synthetic discrepancy. Compare the zero-action practice scores on all 2,103 episodes with the imported CL1992 frame directly. Repeat each locked nonzero correction decision of the contextual learner from that offer's archived public input memory on the responsive cameras. Report the number of changed commands and power counts, holding each prior history fixed. This does not refit the policy or alter the registered results.
