@@ -1,0 +1,1143 @@
+{
+  "groups": {
+    "all": {
+      "rows": {
+        "carry": {
+          "count": [
+            1178,
+            315,
+            95,
+            22,
+            0
+          ],
+          "active": 2278,
+          "total": 1615,
+          "travel": [
+            13.291709563451306,
+            88.9927994694683,
+            208.53955993183047
+          ],
+          "mean": 28.439060577485193,
+          "motion": [
+            742.8731343283582,
+            2397.543459174715,
+            4.662862159789289,
+            0.982001755926251,
+            4.067164179104478,
+            28.43906057748516,
+            12.73920410821892,
+            4.496454750134581,
+            2996.0605794556627
+          ]
+        },
+        "old": {
+          "count": [
+            1195,
+            463,
+            153,
+            62,
+            7
+          ],
+          "active": 2278,
+          "total": 1941,
+          "travel": [
+            42.82686384768306,
+            173.7013797330099,
+            300.486878432778
+          ],
+          "mean": 67.11932437214641,
+          "motion": [
+            1129.3397717295873,
+            2684.9798068481123,
+            8.656716417910447,
+            2.625548726953468,
+            8.899034240561896,
+            67.11932437214635,
+            51.26868892997913,
+            8.565076650260071,
+            3856.316944688323
+          ]
+        },
+        "no_age": {
+          "count": [
+            1189,
+            310,
+            92,
+            27,
+            0
+          ],
+          "active": 2278,
+          "total": 1622,
+          "travel": [
+            27.156986537815904,
+            112.1981994216292,
+            202.78362295200887
+          ],
+          "mean": 42.50116513432434,
+          "motion": [
+            798.6510096575944,
+            3092.0575065847233,
+            5.078577699736611,
+            1.1597892888498682,
+            9.943371378402107,
+            42.501165134324424,
+            51.59228198318622,
+            5.504146834191507,
+            3603.1558384547848
+          ]
+        },
+        "reset": {
+          "count": [
+            1179,
+            320,
+            99,
+            22,
+            0
+          ],
+          "active": 2278,
+          "total": 1629,
+          "travel": [
+            13.709694588706867,
+            91.50740514480978,
+            208.02687464583
+          ],
+          "mean": 29.347381815430964,
+          "motion": [
+            750.118525021949,
+            2356.3472344161546,
+            4.79675153643547,
+            1.025460930640913,
+            4.0250219490781385,
+            29.347381815430964,
+            12.423436301896784,
+            4.69349303848006,
+            3032.2563652326603
+          ]
+        },
+        "frozen": {
+          "count": [
+            1179,
+            311,
+            92,
+            22,
+            1
+          ],
+          "active": 2278,
+          "total": 1611,
+          "travel": [
+            13.941875805940203,
+            92.20922491001811,
+            208.02687464583
+          ],
+          "mean": 29.236991203421464,
+          "motion": [
+            741.5241439859526,
+            2379.5395083406497,
+            4.700614574187884,
+            0.9833187006145742,
+            4.079016681299385,
+            29.236991203421454,
+            12.61786477388101,
+            4.620426567301125,
+            3062.8529411764707
+          ]
+        }
+      },
+      "changes": {
+        "old": {
+          "1": {
+            "gain": 14,
+            "lost": 31
+          },
+          "2": {
+            "gain": 19,
+            "lost": 167
+          },
+          "3": {
+            "gain": 36,
+            "lost": 94
+          },
+          "4": {
+            "gain": 17,
+            "lost": 57
+          },
+          "8": {
+            "gain": 0,
+            "lost": 7
+          }
+        },
+        "no_age": {
+          "1": {
+            "gain": 11,
+            "lost": 22
+          },
+          "2": {
+            "gain": 50,
+            "lost": 45
+          },
+          "3": {
+            "gain": 28,
+            "lost": 25
+          },
+          "4": {
+            "gain": 12,
+            "lost": 17
+          },
+          "8": {
+            "gain": 0,
+            "lost": 0
+          }
+        },
+        "reset": {
+          "1": {
+            "gain": 7,
+            "lost": 8
+          },
+          "2": {
+            "gain": 33,
+            "lost": 38
+          },
+          "3": {
+            "gain": 23,
+            "lost": 27
+          },
+          "4": {
+            "gain": 9,
+            "lost": 9
+          },
+          "8": {
+            "gain": 0,
+            "lost": 0
+          }
+        },
+        "frozen": {
+          "1": {
+            "gain": 7,
+            "lost": 8
+          },
+          "2": {
+            "gain": 43,
+            "lost": 39
+          },
+          "3": {
+            "gain": 30,
+            "lost": 27
+          },
+          "4": {
+            "gain": 15,
+            "lost": 15
+          },
+          "8": {
+            "gain": 0,
+            "lost": 1
+          }
+        }
+      }
+    },
+    "coupled": {
+      "rows": {
+        "carry": {
+          "count": [
+            940,
+            272,
+            82,
+            17,
+            0
+          ],
+          "active": 1786,
+          "total": 1315,
+          "travel": [
+            13.623262696611665,
+            93.64422336081122,
+            208.53955993183047
+          ],
+          "mean": 29.957914051506794,
+          "motion": [
+            846.2726763717806,
+            2662.994400895857,
+            4.453527435610303,
+            1.0167973124300111,
+            4.062709966405375,
+            29.95791405150675,
+            11.865824876843982,
+            4.664746173729635,
+            3001.862262038074
+          ]
+        },
+        "old": {
+          "count": [
+            949,
+            383,
+            132,
+            58,
+            7
+          ],
+          "active": 1786,
+          "total": 1589,
+          "travel": [
+            44.59556582611716,
+            187.4187286749268,
+            300.486878432778
+          ],
+          "mean": 71.75747913750867,
+          "motion": [
+            1305.078947368421,
+            3056.1976483762596,
+            8.871780515117582,
+            2.881858902575588,
+            8.851623740201568,
+            71.75747913750885,
+            52.43706388922301,
+            9.038065736436108,
+            3871.6556550951846
+          ]
+        },
+        "no_age": {
+          "count": [
+            945,
+            269,
+            81,
+            23,
+            0
+          ],
+          "active": 1786,
+          "total": 1321,
+          "travel": [
+            27.84469979243574,
+            120.97322622686016,
+            202.78362295200887
+          ],
+          "mean": 44.65883817665098,
+          "motion": [
+            919.7267637178052,
+            3428.417693169093,
+            5.078387458006719,
+            1.2166853303471445,
+            10.02407614781635,
+            44.658838176650995,
+            54.097146640451136,
+            5.602442255933168,
+            3618.7021276595747
+          ]
+        },
+        "reset": {
+          "count": [
+            940,
+            278,
+            88,
+            20,
+            0
+          ],
+          "active": 1786,
+          "total": 1331,
+          "travel": [
+            14.233954902411043,
+            95.37606065074162,
+            208.02687464583
+          ],
+          "mean": 31.02414190250864,
+          "motion": [
+            856.3779395296752,
+            2608.8449048152297,
+            4.615341545352743,
+            1.093505039193729,
+            3.996640537513998,
+            31.02414190250864,
+            11.401573923585378,
+            4.910453991487111,
+            3032.380739081747
+          ]
+        },
+        "frozen": {
+          "count": [
+            940,
+            269,
+            82,
+            19,
+            0
+          ],
+          "active": 1786,
+          "total": 1313,
+          "travel": [
+            14.471803791685716,
+            95.7425219197751,
+            208.02687464583
+          ],
+          "mean": 31.103365798898153,
+          "motion": [
+            845.7228443449048,
+            2632.2989921612543,
+            4.497760358342665,
+            1.0414333706606942,
+            4.058230683090706,
+            31.10336579889815,
+            11.585272602366736,
+            4.858864861281175,
+            3067.750279955207
+          ]
+        }
+      },
+      "changes": {
+        "old": {
+          "1": {
+            "gain": 10,
+            "lost": 19
+          },
+          "2": {
+            "gain": 14,
+            "lost": 125
+          },
+          "3": {
+            "gain": 30,
+            "lost": 80
+          },
+          "4": {
+            "gain": 12,
+            "lost": 53
+          },
+          "8": {
+            "gain": 0,
+            "lost": 7
+          }
+        },
+        "no_age": {
+          "1": {
+            "gain": 10,
+            "lost": 15
+          },
+          "2": {
+            "gain": 41,
+            "lost": 38
+          },
+          "3": {
+            "gain": 24,
+            "lost": 23
+          },
+          "4": {
+            "gain": 10,
+            "lost": 16
+          },
+          "8": {
+            "gain": 0,
+            "lost": 0
+          }
+        },
+        "reset": {
+          "1": {
+            "gain": 5,
+            "lost": 5
+          },
+          "2": {
+            "gain": 29,
+            "lost": 35
+          },
+          "3": {
+            "gain": 19,
+            "lost": 25
+          },
+          "4": {
+            "gain": 5,
+            "lost": 8
+          },
+          "8": {
+            "gain": 0,
+            "lost": 0
+          }
+        },
+        "frozen": {
+          "1": {
+            "gain": 5,
+            "lost": 5
+          },
+          "2": {
+            "gain": 38,
+            "lost": 35
+          },
+          "3": {
+            "gain": 26,
+            "lost": 26
+          },
+          "4": {
+            "gain": 11,
+            "lost": 13
+          },
+          "8": {
+            "gain": 0,
+            "lost": 0
+          }
+        }
+      }
+    },
+    "desk": {
+      "rows": {
+        "carry": {
+          "count": [
+            473,
+            156,
+            49,
+            8,
+            0
+          ],
+          "active": 911,
+          "total": 689,
+          "travel": [
+            12.527118495976563,
+            17.791933687103004,
+            28.28215125939201
+          ],
+          "mean": 12.354472224530085,
+          "motion": [
+            836.6498353457739,
+            2620.3205268935235,
+            4.398463227222832,
+            1.0559824368825466,
+            4.050493962678376,
+            12.354472224530081,
+            11.53542383222198,
+            1.8861585182093925,
+            2953.502744237102
+          ]
+        },
+        "old": {
+          "count": [
+            475,
+            211,
+            80,
+            36,
+            6
+          ],
+          "active": 911,
+          "total": 849,
+          "travel": [
+            42.713751560515696,
+            53.63968152134386,
+            67.0723556749041
+          ],
+          "mean": 41.64921559661288,
+          "motion": [
+            1324.164654226125,
+            3062.9110867178924,
+            9.025246981339187,
+            2.973655323819978,
+            8.894621295279912,
+            41.649215596612834,
+            54.026959782844315,
+            4.156970867954633,
+            3884.2557628979143
+          ]
+        },
+        "no_age": {
+          "count": [
+            475,
+            156,
+            41,
+            9,
+            0
+          ],
+          "active": 911,
+          "total": 683,
+          "travel": [
+            25.924762182401594,
+            40.829701162222634,
+            59.693357495335185
+          ],
+          "mean": 26.318522611802543,
+          "motion": [
+            921.1888035126235,
+            3406.826564215148,
+            5.113062568605928,
+            1.3128430296377607,
+            10.102085620197585,
+            26.31852261180257,
+            53.933271454055614,
+            2.9087997881244925,
+            3587.9176728869375
+          ]
+        },
+        "reset": {
+          "count": [
+            472,
+            155,
+            50,
+            13,
+            0
+          ],
+          "active": 911,
+          "total": 694,
+          "travel": [
+            13.273824168633746,
+            18.68306493901309,
+            27.538057608506513
+          ],
+          "mean": 12.834546131168786,
+          "motion": [
+            846.9220636663008,
+            2584.357848518112,
+            4.6070252469813395,
+            1.1207464324917673,
+            4.009879253567508,
+            12.834546131168782,
+            11.278205108587894,
+            2.105630412299926,
+            3003.4116355653127
+          ]
+        },
+        "frozen": {
+          "count": [
+            472,
+            150,
+            44,
+            10,
+            0
+          ],
+          "active": 911,
+          "total": 678,
+          "travel": [
+            13.525514530201699,
+            18.705482667246244,
+            28.96207694090161
+          ],
+          "mean": 13.00478330985366,
+          "motion": [
+            839.4379802414928,
+            2596.0032930845223,
+            4.482985729967069,
+            1.0691547749725576,
+            4.088913282107574,
+            13.004783309853655,
+            11.34315331692695,
+            2.105841938072005,
+            3029.025246981339
+          ]
+        }
+      },
+      "changes": {
+        "old": {
+          "1": {
+            "gain": 4,
+            "lost": 6
+          },
+          "2": {
+            "gain": 8,
+            "lost": 63
+          },
+          "3": {
+            "gain": 17,
+            "lost": 48
+          },
+          "4": {
+            "gain": 7,
+            "lost": 35
+          },
+          "8": {
+            "gain": 0,
+            "lost": 6
+          }
+        },
+        "no_age": {
+          "1": {
+            "gain": 3,
+            "lost": 5
+          },
+          "2": {
+            "gain": 20,
+            "lost": 20
+          },
+          "3": {
+            "gain": 17,
+            "lost": 9
+          },
+          "4": {
+            "gain": 6,
+            "lost": 7
+          },
+          "8": {
+            "gain": 0,
+            "lost": 0
+          }
+        },
+        "reset": {
+          "1": {
+            "gain": 3,
+            "lost": 2
+          },
+          "2": {
+            "gain": 19,
+            "lost": 18
+          },
+          "3": {
+            "gain": 12,
+            "lost": 13
+          },
+          "4": {
+            "gain": 2,
+            "lost": 7
+          },
+          "8": {
+            "gain": 0,
+            "lost": 0
+          }
+        },
+        "frozen": {
+          "1": {
+            "gain": 3,
+            "lost": 2
+          },
+          "2": {
+            "gain": 23,
+            "lost": 17
+          },
+          "3": {
+            "gain": 17,
+            "lost": 12
+          },
+          "4": {
+            "gain": 5,
+            "lost": 7
+          },
+          "8": {
+            "gain": 0,
+            "lost": 0
+          }
+        }
+      }
+    },
+    "positive": {
+      "rows": {
+        "carry": {
+          "count": [
+            673,
+            261,
+            83,
+            19,
+            0
+          ],
+          "active": 1593,
+          "total": 1041,
+          "travel": [
+            13.69539376064022,
+            88.58248874904606,
+            208.53955993183047
+          ],
+          "mean": 28.55192575590077,
+          "motion": [
+            736.6509730069052,
+            2375.505963590709,
+            4.580037664783427,
+            0.9849340866290018,
+            4.0646578782172,
+            28.551925755900747,
+            11.79433097532643,
+            4.663660772128292,
+            2959.8612680477086
+          ]
+        },
+        "old": {
+          "count": [
+            678,
+            342,
+            140,
+            58,
+            7
+          ],
+          "active": 1593,
+          "total": 1284,
+          "travel": [
+            43.046231218443424,
+            167.95608524328037,
+            300.486878432778
+          ],
+          "mean": 66.15963015027633,
+          "motion": [
+            1131.0156936597614,
+            2732.156308851224,
+            8.514124293785311,
+            2.6038920276208413,
+            8.662272441933458,
+            66.15963015027654,
+            51.27658231784957,
+            8.457142031863231,
+            3849.830508474576
+          ]
+        },
+        "no_age": {
+          "count": [
+            671,
+            258,
+            83,
+            22,
+            0
+          ],
+          "active": 1593,
+          "total": 1037,
+          "travel": [
+            27.783531649541327,
+            115.07066043149888,
+            202.78362295200887
+          ],
+          "mean": 43.286075097808606,
+          "motion": [
+            788.7984934086629,
+            3014.386064030132,
+            5.101694915254237,
+            1.1964846202134338,
+            9.661644695543,
+            43.286075097808606,
+            46.54560989298188,
+            5.8596465700067775,
+            3512.2755806654113
+          ]
+        },
+        "reset": {
+          "count": [
+            672,
+            264,
+            92,
+            20,
+            0
+          ],
+          "active": 1593,
+          "total": 1057,
+          "travel": [
+            14.176515962311498,
+            91.75016191340053,
+            208.02687464583
+          ],
+          "mean": 29.570809048008286,
+          "motion": [
+            747.4651600753295,
+            2357.7940991839296,
+            4.741368487131199,
+            1.0043942247332078,
+            4.017576898932831,
+            29.570809048008314,
+            11.641746030785539,
+            4.900794645286866,
+            3009.4030131826744
+          ]
+        },
+        "frozen": {
+          "count": [
+            672,
+            259,
+            84,
+            19,
+            1
+          ],
+          "active": 1593,
+          "total": 1041,
+          "travel": [
+            14.261714357115148,
+            92.67648284218747,
+            208.02687464583
+          ],
+          "mean": 29.501187929436455,
+          "motion": [
+            739.9648462021344,
+            2383.483992467043,
+            4.622096672944131,
+            0.965473948524796,
+            4.067168863779033,
+            29.50118792943647,
+            11.810153343466597,
+            4.840365577188038,
+            3042.4965473948523
+          ]
+        }
+      },
+      "changes": {
+        "old": {
+          "1": {
+            "gain": 7,
+            "lost": 12
+          },
+          "2": {
+            "gain": 17,
+            "lost": 98
+          },
+          "3": {
+            "gain": 27,
+            "lost": 84
+          },
+          "4": {
+            "gain": 14,
+            "lost": 53
+          },
+          "8": {
+            "gain": 0,
+            "lost": 7
+          }
+        },
+        "no_age": {
+          "1": {
+            "gain": 9,
+            "lost": 7
+          },
+          "2": {
+            "gain": 39,
+            "lost": 36
+          },
+          "3": {
+            "gain": 24,
+            "lost": 24
+          },
+          "4": {
+            "gain": 11,
+            "lost": 14
+          },
+          "8": {
+            "gain": 0,
+            "lost": 0
+          }
+        },
+        "reset": {
+          "1": {
+            "gain": 4,
+            "lost": 3
+          },
+          "2": {
+            "gain": 21,
+            "lost": 24
+          },
+          "3": {
+            "gain": 17,
+            "lost": 26
+          },
+          "4": {
+            "gain": 8,
+            "lost": 9
+          },
+          "8": {
+            "gain": 0,
+            "lost": 0
+          }
+        },
+        "frozen": {
+          "1": {
+            "gain": 4,
+            "lost": 3
+          },
+          "2": {
+            "gain": 29,
+            "lost": 27
+          },
+          "3": {
+            "gain": 25,
+            "lost": 26
+          },
+          "4": {
+            "gain": 13,
+            "lost": 13
+          },
+          "8": {
+            "gain": 0,
+            "lost": 1
+          }
+        }
+      }
+    }
+  },
+  "verified": 308,
+  "pilot": {
+    "new": {
+      "count": [
+        613,
+        260,
+        99,
+        46,
+        1
+      ],
+      "active": 1137,
+      "total": 1041,
+      "travel": [
+        14.649739618372786,
+        128.65555586127445,
+        228.79057565891122
+      ],
+      "mean": 40.127691506154044,
+      "motion": [
+        1012.8768689533861,
+        2210.9885664028143,
+        8.34740545294635,
+        2.550571679859279,
+        5.018469656992084,
+        40.12769150615405,
+        15.344601108904037,
+        6.648304005167298,
+        3405.9736147757258
+      ]
+    },
+    "old": {
+      "count": [
+        621,
+        271,
+        112,
+        49,
+        4
+      ],
+      "active": 1137,
+      "total": 1104,
+      "travel": [
+        40.93993661567502,
+        179.91626545002745,
+        327.1599328128365
+      ],
+      "mean": 67.40449234124503,
+      "motion": [
+        1205.4573438874231,
+        2878.645558487247,
+        9.425681618293755,
+        2.8153034300791555,
+        9.058927000879507,
+        67.40449234124512,
+        51.35543378660971,
+        8.996286563877145,
+        4158.686015831135
+      ]
+    },
+    "passed": true
+  },
+  "cpu": 164.39498286999998,
+  "pins": {
+    "scripts/continual/soft_stop131_screen.py": "ece1ea5a5d3d48b17e247f06590fcf510bec3c2cb8ee494f117a85c9fc52a176",
+    "artifacts/cl1938_steady_sessions/results.json.gz": "c3358bcb65f17436be37e643b29cf6cf4da12fc148d612536649b9123d49cf8c",
+    "artifacts/cl1939_directional_response/results.json.gz": "e833c9a6f1ca3e5f7cc38d4dac82c221644f719b95ea1f4c33f48ba379f566c5",
+    "artifacts/cl1981_speed_curve/curve-198103.npz": "bbb3adf4d3a42942b25166719eb7040bc6b1bce771a8f443f55539f9903d3e18",
+    "artifacts/cl1992_edge_return/fit-all-199203.npz": "25983b20a4520249fb9a9e9bc89e29f9f1908cf371605f35578cf4218b9ef3bd",
+    "artifacts/cl2019_receipt_court/motions.json.gz": "2f763f64350643fa35663f8f2ddccc15eb4e358673a3bd09e1187eb0755a4644",
+    "artifacts/cl2032_drift_memory/inputs.sha256": "9b21923469eb8a8c3a3c47f5e79fd3ca3df99028c6fc58f7a21456b9654ac6a4",
+    "artifacts/cl2037_desk_transfer/PROTOCOL.md": "21d40a216c545f31c5e490b3d51935618f9045e0ed98baf7b927658a9d41370d",
+    "artifacts/cl2039_response_rate/unconditional.npz": "bf7c94e64bab09b526d2af3033d201c94b20d7e9ee7cfcd8fa9b42452f93deca",
+    "artifacts/cl2044_surface_return/PROTOCOL.md": "3628379ad674151a1e299e5ed583474e54aea74d718f23363adccef508221a29",
+    "artifacts/cl2048_desk_fit/fit.npz": "cbdef1b0ae925f089c701d77d28776d43cbd92bf6c490fd71a478ea5c6716d85",
+    "artifacts/cl2048_desk_fit/selection.json": "bc98162aa169d36f133de02c6f2f6f5310bdd55fb3b88b6bf8e986a559d8b356",
+    "artifacts/cl2049_desk_stress/PROTOCOL.md": "9d9f0530ce91195db56b13354079639fb03523f5363ff6b82f6ca0de5cc93cf7",
+    "artifacts/cl2060_desk_lessons/PROTOCOL.md": "3a66adb6bc14cd9319c8e2008df94e481eba2009647da47013f801bd683c5c2e",
+    "artifacts/cl2065_return_cycle/PROTOCOL.md": "2e2a34b867f505400610c211e0713a549d381d76f366944bb596403bfef25845",
+    "artifacts/cl2073_ready_stance/PRACTICE.md": "be70fbcb614236528613d9f55d12c5893391630ffd1ad1c15852c3ac307aed0b",
+    "artifacts/cl2073_ready_stance/PROTOCOL.md": "22b0c82c4b2d9d5d84b25cf9f898a735a43125eac5fe2ec3d7e3570e1ae8f5b7",
+    "artifacts/cl2073_ready_stance/fit.json": "ac884d38394b0fd2d8c0fadf7d36f2012b9bd8f3ebaec63b8ef72feb3461fbc7",
+    "artifacts/cl2079_wrist_clock/bodies.json": "f45937e00fed7b1986dde320d2f0de5a2ccbc72501f0af9b8aff5092c4fc75f5",
+    "artifacts/cl2087_joint_clock/PROTOCOL.md": "cd1d9df11dc1216a22caaaad9ab6c1ea4f48ce5e3fc9104393e14d08bf3b9663",
+    "artifacts/cl2090_measured_posture/PROTOCOL.md": "180e196932440555bfeb94fbe7a866da88d6aa2c90ba760a0a3523fad8c508a4",
+    "artifacts/cl2096_face_lesson/PROTOCOL.md": "e4e16a991b3db7eb387acfd98f5872f3d356e65a56ede94a790009f1c03f140e",
+    "artifacts/cl2107_rebound_practice/PROTOCOL.md": "a23128c1c93208171b3731835cec966c97075ab3a5c1292ab22b8bc01c355ed1",
+    "artifacts/cl2107_rebound_practice/acquired.npz": "202612d25c3445f13ac645250e79fcf8ae3e27fd683f9c8b1623146bc1c7d680",
+    "artifacts/cl2107_rebound_practice/checks.json": "2e803483ad046613cfc4c70cc605fed97ebbf6c307041a6d1e749cc48e0a7156",
+    "artifacts/cl2123_lift_bank/PROTOCOL.md": "17afb04c75a2ef6ab9e11d5b371b0a10f4a8b6b45a0aa72607a8b1d6c4997c40",
+    "artifacts/cl2123_lift_bank/base.npz": "6262d6dbc7b60a6fd34c7399eaa136c07fa8b0964fd96501530ca0ab479844c4",
+    "artifacts/cl2123_lift_bank/blend.npz": "caf10e17f83f4cf6fd504136fc3ed1cff7ac7d4da817e27e59bb133c5744c829",
+    "artifacts/cl2123_lift_bank/curve.npz": "cd0041244f31fcf968f0e3f1235299fd2c7480cf7b8a7290fda190314d05885c",
+    "artifacts/cl2123_lift_bank/lively.npz": "c387e9fd76e0484c1ab4ae381b8dbfe5529b77d6b4860657ba496a3f4e73a8c0",
+    "artifacts/cl2123_lift_bank/swing.npz": "8988cd2a8fb1c0b50c2c2ff12ae72bb7193893634a2703683c11e3cef8113df6",
+    "artifacts/cl2130_power_practice/PROTOCOL.md": "43d57be176c82d9c626e4c4ade48aa60ecc2268b71110a30fd4dc9d4a929e8ab",
+    "artifacts/cl2130_power_practice/acquired.npz": "ad574fc40d26fe4019703a78d41a2f4fbae49582e4bd464cafea25ae9fb446b6",
+    "artifacts/cl2130_power_practice/checks.json": "760f7cb62c699b56e3c60f3ef3b78e0bb52534d439672993372602025f127822",
+    "artifacts/cl2131_soft_stop/PROTOCOL.md": "49bb4e1be1b70ce38b8ebb8505c825da42d9bfe44722e71b4ad992f598a7f689",
+    "artifacts/cl2131_soft_stop/checks.json": "a8d1e88c7cd98176d7b94a9012fa4e272ba58b9ca5f672f727fa989dcab869df",
+    "artifacts/cl2131_soft_stop/middle-screen.npz": "639e60dfc60f6462cd1d313866f7caad49ac66c7e4413ebb1f94779dbc8bef90",
+    "artifacts/cl2131_soft_stop/middle.npz": "24380c0351e9276ec520cd9eb331787794592415b2f47a904778f685f7dffad0",
+    "scripts/continual/blade_clock84.hpp": "b93e539d1b1805e56d48f4a317d89bb1fe4f0587cabb9ec799bb2ebf62fb6671",
+    "scripts/continual/blade_clock84.py": "43da510fdab5dec659b4f745a8348dd96c790565552cb266f877d8b9b9be22f2",
+    "scripts/continual/blade_clock84_replay.py": "296265ab38861fac10ebc8dd299fb2166a6ab770dd039971176538905ec19552",
+    "scripts/continual/desk_authority57.py": "937c45a3825a6dbf4ecd620b30bd217a981c35e4045ab1809154ba4ee9c0f576",
+    "scripts/continual/desk_cameras.py": "e9f4b4e4a4c5036335f5a984b5bf22d346916f7b0d8dfcc14c992562558f5047",
+    "scripts/continual/desk_fit48.py": "1ab052d99ef742d16270c7edbac18aa2b37e4a426b0720574b561b146e9dd339",
+    "scripts/continual/desk_lessons60_bank.py": "b8d4cbbff673edfec64cb1ed7e55be27ba4170ce86659d0f76f02abb8348c552",
+    "scripts/continual/desk_marks.py": "0154dc8662aed091db11d02a9c7b8b81a68d15734ca82f67e2b8354de83651c9",
+    "scripts/continual/desk_stress49.py": "998919f0c65cf9b43ca5c68b6161fe85287d9ca42d449de92a8936b4c5e4ad7b",
+    "scripts/continual/desk_transfer37.py": "e4400d0dfe6c2d9a4ffb314ae915cee4ca57cd40e1bf3ed29224df5f021674be",
+    "scripts/continual/edge_return.py": "cf894c2584c5fc56585fa58231f60780717bc8b5c13326f83180849102ad35ab",
+    "scripts/continual/edge_return_evidence.py": "b1f6d850930571520fd73c69e6af97ea55dee7eb8250ae7b11f0c60be7187fa1",
+    "scripts/continual/edge_return_fit.py": "2453a54eba08cb5965aade3e4fe158e3650559b0934fdd58d091c50f32d0f8ff",
+    "scripts/continual/edge_return_live.py": "faed1fadbbc7a746adf26da146b9a5067b76b0acc203034285b27392f38b07f1",
+    "scripts/continual/edge_return_panels.py": "6f994b6d2f7a4dd415c0142cf0cd65544a562a06f17b75905a0231f0a7e526ee",
+    "scripts/continual/edge_return_pilot.py": "daf7d0548d4bf6f3a96404cbdab24b5fd82c17e8f999a71703b3e2b5641dd26c",
+    "scripts/continual/edge_return_practice.py": "c78cf20ef9eb8094544ee6ccf036fa2f09b3c7ca478530d8afdc6cf5511e01b3",
+    "scripts/continual/edge_return_records.py": "1b907a45de31f8962edccaef94fd2641c28a06c2f42639fc9ff160bd4065b764",
+    "scripts/continual/edge_return_session.py": "7a609adafe4d4852fdaea97d27347b612502cc4309f4a5de63ee21aa36cca69d",
+    "scripts/continual/edge_return_shift.py": "ef1eed026ff72f958394780a6acfd385384b7fd65d3aefef02e43cdf9b964bb1",
+    "scripts/continual/face_lesson96.cpp": "1282b6e7a0c5a2b0f92d4c3ecd177b2479d55342bf28b9c89a6913ac3bab1394",
+    "scripts/continual/face_lesson96.hpp": "b131d80555b1476a53acbd6dd24c0b80efeb3343f965b60f540c50b3d62752ef",
+    "scripts/continual/face_lesson96.py": "5d00b21f0c787a5e5e1efd96797a2669f8d76de962d791b5dd05b24c9742d7fc",
+    "scripts/continual/face_lesson96_bank.py": "b70fa9f0bd3f726f8e5dfd8138ac320e3e16e0262446351acdb123181ce6ddd8",
+    "scripts/continual/face_lesson96_train.py": "7610b9af120f9bc3584da41286191090b60e7077c0ada9de70e78ab563edde0c",
+    "scripts/continual/fast_impact.cpp": "2da2528f6aa51e69547bbb0731cdbcc71e3888f9a1d37474dad612a5c4cbea81",
+    "scripts/continual/field_cameras.py": "095701a89480041f3e01c3ad1c5c38a6a9cd0d155687f4d523448bf8b3bb772c",
+    "scripts/continual/field_court.cpp": "523d62522a01059a1eb392abd0c715cf04363c6fb0dfece2ca415147e60c672d",
+    "scripts/continual/field_court.py": "2c53b3c26f889f26dd931bb0f81e2f1dd8bc58fd23bf9e5532781831296fab6a",
+    "scripts/continual/field_drops.py": "dff4c34b6e2299dfca3a5bdffa3babb7f6d5bf897c0858f4bdd7ebca4f01eca1",
+    "scripts/continual/field_rates.py": "d4b57e86d97dc492cb1af3ad4b257bad5a7e79c27e7c53eed52a70bd5b8c3e2b",
+    "scripts/continual/field_rates_score.py": "846ebfadaa9c8266ee003ad07234098eaa82da240da7283c42a33de1c7a77d3b",
+    "scripts/continual/field_rates_train.py": "a225be6d4f86f59366864f962455097cadb69d911bc39b76e660ffe0c33c3f12",
+    "scripts/continual/field_receipts.py": "4803f2e1c40b5f8b435c7ceaab65706e52eb31b7aa8b52cefe11df8802ecb692",
+    "scripts/continual/field_session.py": "076b6571ad2f7a75d411fe09a22083edf8f9b9da91a060553f778582fafcda48",
+    "scripts/continual/field_session_score.py": "707e27190c5813379fb0e98271d8ca0c5f3b23dc2022b99f48563b95ee1143f8",
+    "scripts/continual/field_vision.py": "f97452bd6887813d523b718a8a159a5bb83fcdd93ea44acb66d5cad44176b7fb",
+    "scripts/continual/joint_clock87.cpp": "d5b2a5e474ec29b6e33ba360b46a808aedf16697342a50f6854b1a702e5fe719",
+    "scripts/continual/joint_clock87.hpp": "dc85c944a3467b367d3b6bfd420bb7809cbea364df59e006e139e4c124c1fbfd",
+    "scripts/continual/joint_clock87.py": "5708c48b4a08ac7277c2a6d01df5223d5a07a3080f4579101bb81ba290c5c0ce",
+    "scripts/continual/joint_clock87_panel.py": "56a8f0fad29f6c6935e0857be0111735f7848855b42a7ab5c0352c416581dc05",
+    "scripts/continual/lateral_memory32.py": "6a2d257d56233e8b3060def75dabc4c08a8ea99f92008d49d4ce14d8928e6651",
+    "scripts/continual/lateral_memory32_trial.py": "3ee008a2521f71ec4e83148d795322c1c86df4cbaaa88d46f828127bfe0045eb",
+    "scripts/continual/lift_bank123.py": "a83c3c8d1bb07b13412c01f838a467bd435dc916ffb4c53be006ab6b786c8ab2",
+    "scripts/continual/lift_bank123_screen.py": "e2095db723a6ed444b1300832d429565a45f37883e75dbb924007fcf8f7dbb4f",
+    "scripts/continual/measured_posture90_bank.py": "2a4c4c41cc9ecc9eb257ac82e7c6e299be78ab1eca81d22e9666cb98535c7e05",
+    "scripts/continual/paddle_mirror.cpp": "4749217b88dfda452f9ac099c345751949a71a0fc02ab9148e0f88b2b92f375c",
+    "scripts/continual/paddle_mirror.py": "41fcdc35a4ef9b81360eb8bf8f0a8bad668e832ab7b536d9ee167d4750aad608",
+    "scripts/continual/pitch_field.py": "f96e1c13cd424a2d924b8d613d0ed0add05f6fc2d3c5b1ddb3a453c1b7727fc4",
+    "scripts/continual/pitch_field_run.py": "7b804c89aeaefd7be35f37b53560d1e7eb92bae14ae426eb7b84b915fa29fee5",
+    "scripts/continual/pitch_share127_factors.py": "79bc80326563810aeaf8d2b29340ca7555dc5d80497fc94746285fb28b2bba44",
+    "scripts/continual/pitch_timing35.py": "d9ba9ee9939fd7836b283ac87090e3ddb8f0246e462c77355e4726311056ca4b",
+    "scripts/continual/pitch_timing35_run.py": "6e79cc33fb1985a6a5f1bf96505936d91959e7fb80573f3d136788485a08c6ec",
+    "scripts/continual/power_practice130.py": "49a5d5684856038889615df930eb69b78accdd55121a3eb6ad2a853d09970d03",
+    "scripts/continual/power_practice130_train.py": "bdfc801193d0714550899c483bd3765a897ebec03e7016aef30f17cd21fcc9b4",
+    "scripts/continual/ready_orientation.py": "ea63b8becad56d847a52f620eb4a6b07ac2b29c78144dd1d4934b2a2542b6b55",
+    "scripts/continual/ready_orientation_practice.py": "5743e8b05e14aae1a69564b05fec8633c3b7f1e000944733a53d5bd222680d6d",
+    "scripts/continual/ready_stance73.py": "17acc104527599d43725dd432344e39f4d866c5ca817d5fcbe13185ef7fb9a7e",
+    "scripts/continual/ready_stance73_bank.py": "22121d414140dd424a73202608e04c9fdae6de3cd0ce9b2b2e691ba46066dee8",
+    "scripts/continual/ready_stance73_fit.py": "03c1fe8fcfad3e9008716cfa4b11697494bc560b23ec39a49e3649a62bffda00",
+    "scripts/continual/ready_stance73_panel.py": "1079b2775b2051bf8f9a6a115e44025e469b25cc7484a2ea4541a3314a92f820",
+    "scripts/continual/ready_stance73_play.py": "870b2e3450b2e7475d47197925b637ff1168e120588a3d9dc33d00c6deb82b3c",
+    "scripts/continual/ready_transfer85_queue.py": "df4fe85fe23da7dfaf43c805aa2c7e2d8b3f4a016859e438838cdcdae1059d15",
+    "scripts/continual/rebound_error_panels.py": "a17251c5721e97cc9a7f30c30712e5d91697c400d8b6516c5079849564717372",
+    "scripts/continual/rebound_error_transfer.py": "c81294daab5f5dbd149103f17e0210b31a506691c92800d7e103a399c08ac484",
+    "scripts/continual/rebound_practice107.py": "88f7be9e38286e3b40c5bb544396199f205a5f07751ce44e009109a5aff31f8c",
+    "scripts/continual/rebound_practice107_bank.py": "c553e0280ceaeb26e15e7fdcee8965fa92cd76932499338535454247fd7cc1a3",
+    "scripts/continual/rebound_practice107_screen.py": "068843e53e67ee07edccafdcdf6be06daadb1bb1ecef19ca5eb50f3d4cf4ccb7",
+    "scripts/continual/rebound_practice107_train.py": "1503b061a689b71b49b9265f93d2302ddea08e031dae38cfb6c63a5ffbd93c55",
+    "scripts/continual/receipt_court.py": "fc3a242630d6a22d244cd128d7c6447adc84d9b6679aec48c2eeb8a4adb46566",
+    "scripts/continual/receipt_court_fit.py": "7dcdcb819c5e500101172efc3729d6d1ffcda106649da879d0c4294caa6d35ea",
+    "scripts/continual/receipt_court_panel.py": "cad85bc2fcf8b4043d3d5c0db8c75bfcfce64b7efc847d6c7cc1a961b3049fc0",
+    "scripts/continual/release_optics.py": "b816a7ee7d5bc2637dbd026280e479e0fea32cd4f27884e33cfcaa64f67f47b5",
+    "scripts/continual/release_optics_images.py": "662bc1b052477440624850fc1ae9578eacd432aa1659a250c5246beaa8944778",
+    "scripts/continual/response_rate39.py": "427ff6f4bc833f2cee03494f152b80efe36ff5f06df6559acc163a3654e6bc66",
+    "scripts/continual/response_rate39_bank.py": "14b2cf7527b4d3d17cdb74b6ae1dff21afd18cd5dda397ac1a7c133ff12657c8",
+    "scripts/continual/response_rate39_live.py": "61e54ece716abc39a8b18ff7ec93e51b792bd688e95c7d5e1052958546feb3a4",
+    "scripts/continual/response_rate39_practice.py": "54ae2687688e820eeb85d11a1d17f714d687fa30e783414e163d20abbe652c0c",
+    "scripts/continual/response_rate39_screen.py": "6c3a73ac703a672fd43e7a031b285110a002ec3a5d221a0ba31ceb44e9bc0ed6",
+    "scripts/continual/return_cycle65.cpp": "64a95932a752909cdf577577f7db630b69ef1b1f9c384e974274648cf7f3d97e",
+    "scripts/continual/return_cycle65.hpp": "cde26ece013db3b2589612a78a45520f1f89671fb3a81ad4bf4b5e290841d045",
+    "scripts/continual/return_cycle65_bank.py": "8c16d2ca4db680e006045d7398a7155968cebe7d6a5b8f55eaf452e7828ee0ff",
+    "scripts/continual/return_cycle65_live.py": "dd589b0f39e979fc87f3916fae613c1f576c64c111958d18a325d482341b1d57",
+    "scripts/continual/sliding_impact.inc": "4a78e3c78e598832335f5612824000b0c092d25277e8be835401b0bef1023e2c",
+    "scripts/continual/small_wave_practice.py": "868aad0eefa479ece80186ef32a3bbb8b5fb0545e89abf82c1857bf6dfb12a07",
+    "scripts/continual/soft_stop131.hpp": "5d2453b5ebdaf2e6bbe7e25670ba89dbb7844c57571117855671b0a676b3da1f",
+    "scripts/continual/soft_stop131.py": "1a4fb98a3fc21c6411195b69b963c7f625fd1f1b71b04500cedc9aa16e109f87",
+    "scripts/continual/soft_stop131_check.py": "d9e5c486caf464012c114d14d380bc1d9735200c8c3c90939a4418d5e511c4f2",
+    "scripts/continual/soft_stop131_train.py": "eb4c5a5ffad3c9a00b1e92d84807209ead53ea072641c28393a1509f714676aa",
+    "scripts/continual/speed_curve.py": "164147347ce966440e7c2d9f22a27c900657464b53921b0547d80d1619e20237",
+    "scripts/continual/speed_curve_calibration.py": "5b0dd11e5595958c1713129c561943052322b7447e530f4d023cb8c8377996db",
+    "scripts/continual/speed_curve_experiment.py": "81b59c4e1e1f490349fe4eece202711e5dc598150a38afc108dd59a10bd13d2e",
+    "scripts/continual/speed_curve_memory.py": "3155cb7d88e7a4ceecd71e959f42c59870770d92fc21f6ef55062f3bcfc166fa",
+    "scripts/continual/speed_curve_panels.py": "b267391c89028607fc4b3419ac075b5b07b1ef5c4d55d68d234b922dc3e5f5b9",
+    "scripts/continual/speed_curve_practice.py": "9eb3a171487aa61619b69140ca353c6538a9263203bce2ffc4c90fe56c31656d",
+    "scripts/continual/surface_memory40.py": "7f7105f0173c4c8eaa18ad9e87baea401e23a3629abdbb80790697c6ebbf5a10",
+    "scripts/continual/surface_return44.py": "adf133cdc95ac4f4c2edb1d72dab8d68e5554d21e48c41f5e3f858aaff0cd591",
+    "scripts/continual/surface_return44_play.py": "d3c5a2511f14299523aa34fe25a6c8feacaff306708d5fac08ce15e837cf8a10",
+    "scripts/continual/whole_drive69_live.py": "687b35ec0d94209397e88a17b949af3fbf67eda5c8f89a6a0a1f428133704936",
+    "scripts/continual/wrist_clock79.cpp": "b09c0d9f5d6e842f8387fa2f6d2c71f4e2bdd46cba59768330bfb5803bb1b42c",
+    "scripts/continual/wrist_clock79.hpp": "2d5b4003de2a19ef9b716866b4089bde8443d5df38d8a4684064cf81b0307445",
+    "scripts/continual/wrist_clock79.py": "80e7777aca9e400ffb8a77cdc4b59625f2364a18e5e0c8af449fef934bed7167"
+  }
+}

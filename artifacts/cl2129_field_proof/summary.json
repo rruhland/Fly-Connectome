@@ -1,0 +1,4042 @@
+{
+  "changed": {
+    "free": {
+      "cue": 17,
+      "early_cue": 17,
+      "early_paired": 27,
+      "later": 3,
+      "n": 32,
+      "paired": 27,
+      "side": 23,
+      "wrist": 21
+    },
+    "hidden": {
+      "cue": 13,
+      "n": 16,
+      "paired": 14,
+      "side": 14,
+      "wrist": 13
+    },
+    "passed": false,
+    "visible": {
+      "cue": 9,
+      "later": 2,
+      "n": 48,
+      "paired": 40,
+      "side": 25,
+      "wrist": 21
+    }
+  },
+  "dual": {
+    "by_scene": {
+      "pilot": {
+        "carry": {
+          "n": 8,
+          "paired": 8
+        },
+        "copy": {
+          "n": 8,
+          "paired": 8
+        },
+        "drop": {
+          "before_first": 8,
+          "before_second": 8,
+          "cues": 8,
+          "early": 8,
+          "late_only": 8,
+          "n": 8,
+          "paired": 8
+        },
+        "rear": {
+          "n": 8,
+          "paired": 8
+        },
+        "shelf": {
+          "n": 8,
+          "paired": 8
+        },
+        "still": {
+          "n": 8
+        }
+      },
+      "striped": {
+        "follow": {
+          "before_first": 2,
+          "before_second": 4,
+          "cues": 4,
+          "early": 2,
+          "fallback": 2,
+          "late_only": 3,
+          "n": 8,
+          "paired": 7
+        },
+        "glove": {
+          "n": 8,
+          "paired": 7
+        },
+        "open": {
+          "before_first": 7,
+          "before_second": 8,
+          "cues": 8,
+          "early": 7,
+          "fallback": 1,
+          "late_only": 8,
+          "n": 8,
+          "paired": 7
+        },
+        "pinch": {
+          "n": 8,
+          "paired": 7
+        },
+        "stem": {
+          "n": 8,
+          "paired": 7
+        },
+        "unseen": {
+          "cues": 8,
+          "early": 7,
+          "fallback": 1,
+          "late_only": 6,
+          "n": 8,
+          "paired": 7
+        }
+      },
+      "varied": {
+        "follow": {
+          "before_first": 2,
+          "before_second": 3,
+          "cues": 3,
+          "early": 2,
+          "fallback": 1,
+          "late_only": 3,
+          "n": 8,
+          "paired": 6
+        },
+        "glove": {
+          "cues": 1,
+          "fallback": 1,
+          "late_only": 1,
+          "n": 8,
+          "paired": 6
+        },
+        "open": {
+          "before_first": 5,
+          "before_second": 7,
+          "cues": 7,
+          "early": 5,
+          "fallback": 2,
+          "late_only": 7,
+          "n": 8,
+          "paired": 7
+        },
+        "pinch": {
+          "n": 8,
+          "paired": 6
+        },
+        "stem": {
+          "cues": 1,
+          "early": 1,
+          "n": 8,
+          "paired": 7
+        },
+        "unseen": {
+          "cues": 6,
+          "early": 5,
+          "fallback": 1,
+          "late_only": 5,
+          "n": 8,
+          "paired": 7
+        }
+      }
+    },
+    "earlier": {
+      "median_ms": 154.16029604216752,
+      "n": 23
+    },
+    "free": {
+      "before_first": 16,
+      "before_second": 22,
+      "cues": 22,
+      "early": 16,
+      "fallback": 6,
+      "late_only": 21,
+      "n": 32,
+      "paired": 27
+    },
+    "hidden": {
+      "cues": 14,
+      "early": 12,
+      "fallback": 2,
+      "late_only": 11,
+      "n": 16,
+      "paired": 14
+    },
+    "passed": true,
+    "timing": {
+      "early": {
+        "n": 217,
+        "over_10_ms": 1,
+        "over_5_ms": 7,
+        "thread_ms": [
+          2.203468,
+          2.9391127999999997,
+          5.292881800000004,
+          30.248121
+        ],
+        "wall_ms": [
+          2.21193,
+          3.548732199999999,
+          6.87584128,
+          30.255157
+        ]
+      },
+      "late": {
+        "n": 83,
+        "over_10_ms": 1,
+        "over_5_ms": 3,
+        "thread_ms": [
+          2.745572,
+          3.404350299999999,
+          3.8344260999999973,
+          4.113181
+        ],
+        "wall_ms": [
+          2.757606,
+          3.757126299999998,
+          8.780500639999968,
+          12.288049
+        ]
+      },
+      "wait": {
+        "n": 2994,
+        "over_10_ms": 0,
+        "over_5_ms": 16,
+        "thread_ms": [
+          0.18553,
+          0.3026703499999999,
+          0.7680531800000003,
+          4.285747
+        ],
+        "wall_ms": [
+          0.19061850000000002,
+          0.3338676999999999,
+          2.3841716300000204,
+          6.080088
+        ]
+      }
+    },
+    "visible": {
+      "cues": 2,
+      "early": 1,
+      "fallback": 1,
+      "late_only": 1,
+      "n": 48,
+      "paired": 40
+    }
+  },
+  "early": {
+    "pilot": {
+      "lead": {
+        "cue": {
+          "max_ms": 98.27477850353355,
+          "median_ms": 58.55259251035959,
+          "min_ms": 23.656077886073852,
+          "n": 8
+        },
+        "paired": {
+          "max_ms": 98.27477850353353,
+          "median_ms": 58.5525925103596,
+          "min_ms": 23.656077886073877,
+          "n": 8
+        }
+      },
+      "scene": {
+        "carry": {
+          "n": 8,
+          "paired": 8,
+          "side": 0,
+          "wrist": 8
+        },
+        "copy": {
+          "n": 8,
+          "paired": 8,
+          "side": 0,
+          "wrist": 8
+        },
+        "drop": {
+          "cue": 8,
+          "early_cue": 8,
+          "early_paired": 8,
+          "n": 8,
+          "paired": 8,
+          "side": 8,
+          "wrist": 8
+        },
+        "rear": {
+          "n": 8,
+          "paired": 8,
+          "side": 8,
+          "wrist": 0
+        },
+        "shelf": {
+          "n": 8,
+          "paired": 8,
+          "side": 7,
+          "wrist": 0
+        },
+        "still": {
+          "n": 8,
+          "side": 0,
+          "wrist": 0
+        }
+      },
+      "timing": {
+        "check": {
+          "n": 62,
+          "over_10_ms": 0,
+          "over_5_ms": 3,
+          "thread_ms": [
+            1.39581,
+            3.1490414999999965,
+            7.177212390000003,
+            9.801677
+          ],
+          "wall_ms": [
+            1.401687,
+            4.504017699999995,
+            8.370863800000002,
+            9.809073
+          ]
+        },
+        "wait": {
+          "n": 952,
+          "over_10_ms": 0,
+          "over_5_ms": 0,
+          "thread_ms": [
+            0.186196,
+            0.2835392499999998,
+            0.8203229400000015,
+            3.431319
+          ],
+          "wall_ms": [
+            0.191295,
+            0.29228645,
+            0.9412762400000005,
+            3.436523
+          ]
+        }
+      }
+    },
+    "striped": {
+      "lead": {
+        "cue": {
+          "max_ms": 84.01653326264272,
+          "median_ms": 59.91891583133016,
+          "min_ms": 31.072918069549647,
+          "n": 9
+        },
+        "paired": {
+          "max_ms": 84.01653326264272,
+          "median_ms": 59.91891583133016,
+          "min_ms": 31.072918069549623,
+          "n": 14
+        }
+      },
+      "scene": {
+        "follow": {
+          "cue": 2,
+          "early_cue": 2,
+          "early_paired": 7,
+          "n": 8,
+          "paired": 7,
+          "side": 5,
+          "wrist": 5
+        },
+        "glove": {
+          "cue": 2,
+          "later": 1,
+          "n": 8,
+          "paired": 7,
+          "side": 3,
+          "wrist": 6
+        },
+        "open": {
+          "cue": 7,
+          "early_cue": 7,
+          "early_paired": 7,
+          "n": 8,
+          "paired": 7,
+          "side": 7,
+          "wrist": 7
+        },
+        "pinch": {
+          "n": 8,
+          "paired": 7,
+          "side": 2,
+          "wrist": 4
+        },
+        "stem": {
+          "n": 8,
+          "paired": 7,
+          "side": 7,
+          "wrist": 0
+        },
+        "unseen": {
+          "cue": 7,
+          "n": 8,
+          "paired": 7,
+          "side": 7,
+          "wrist": 7
+        }
+      },
+      "timing": {
+        "check": {
+          "n": 63,
+          "over_10_ms": 1,
+          "over_5_ms": 1,
+          "thread_ms": [
+            1.442199,
+            1.913541,
+            2.6145884800000023,
+            3.210902
+          ],
+          "wall_ms": [
+            1.448653,
+            1.9543283999999999,
+            8.811444400000036,
+            17.939382
+          ]
+        },
+        "wait": {
+          "n": 863,
+          "over_10_ms": 3,
+          "over_5_ms": 4,
+          "thread_ms": [
+            0.160609,
+            0.2866526999999999,
+            0.97229058,
+            13.744975
+          ],
+          "wall_ms": [
+            0.16526,
+            0.32308039999999993,
+            1.358360079999999,
+            23.95826
+          ]
+        }
+      }
+    },
+    "varied": {
+      "lead": {
+        "cue": {
+          "max_ms": 72.30597486714457,
+          "median_ms": 45.01528958029075,
+          "min_ms": 29.92898861146534,
+          "n": 8
+        },
+        "paired": {
+          "max_ms": 72.30597486714457,
+          "median_ms": 55.64524551113784,
+          "min_ms": 35.390708343360224,
+          "n": 13
+        }
+      },
+      "scene": {
+        "follow": {
+          "cue": 2,
+          "early_cue": 2,
+          "early_paired": 6,
+          "later": 2,
+          "n": 8,
+          "paired": 6,
+          "side": 4,
+          "wrist": 3
+        },
+        "glove": {
+          "cue": 5,
+          "n": 8,
+          "paired": 6,
+          "side": 5,
+          "wrist": 6
+        },
+        "open": {
+          "cue": 6,
+          "early_cue": 6,
+          "early_paired": 7,
+          "later": 1,
+          "n": 8,
+          "paired": 7,
+          "side": 7,
+          "wrist": 6
+        },
+        "pinch": {
+          "cue": 1,
+          "n": 8,
+          "paired": 6,
+          "side": 1,
+          "wrist": 4
+        },
+        "stem": {
+          "cue": 1,
+          "later": 1,
+          "n": 8,
+          "paired": 7,
+          "side": 7,
+          "wrist": 1
+        },
+        "unseen": {
+          "cue": 6,
+          "n": 8,
+          "paired": 7,
+          "side": 7,
+          "wrist": 6
+        }
+      },
+      "timing": {
+        "check": {
+          "n": 53,
+          "over_10_ms": 1,
+          "over_5_ms": 1,
+          "thread_ms": [
+            1.436991,
+            1.8945732,
+            2.7875237199999985,
+            3.039848
+          ],
+          "wall_ms": [
+            1.443806,
+            2.1715899999999992,
+            10.72366159999995,
+            19.040942
+          ]
+        },
+        "wait": {
+          "n": 844,
+          "over_10_ms": 3,
+          "over_5_ms": 3,
+          "thread_ms": [
+            0.16263100000000003,
+            0.24743039999999974,
+            0.7731518199999903,
+            2.940891
+          ],
+          "wall_ms": [
+            0.167864,
+            0.2554601999999999,
+            0.9104466899999998,
+            20.24817
+          ]
+        }
+      }
+    }
+  },
+  "play": {
+    "camera": {
+      "physical": {
+        "enlarged": 7,
+        "median": 1.55885,
+        "n": 8,
+        "peak": [
+          1.5009,
+          1.525,
+          1.5959,
+          1.6145,
+          1.5488,
+          1.2792,
+          1.5689,
+          1.611
+        ]
+      },
+      "simulated": {
+        "enlarged": 0,
+        "median": 0.9435864079827525,
+        "n": 8,
+        "peak": [
+          0.9431168759268967,
+          0.9222734771746846,
+          0.9580726548235966,
+          0.935744453108547,
+          0.9422157045768893,
+          0.9440559400386084,
+          0.9479132302825978,
+          0.9510823605376997
+        ]
+      }
+    },
+    "learning": {
+      "changed": 26,
+      "issued": [
+        {
+          "at_ms": 184.719,
+          "current": 1,
+          "fresh": 1,
+          "offer": 1,
+          "physical": true,
+          "read": 15,
+          "room": 0,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 158.479,
+          "current": 1,
+          "fresh": 0,
+          "offer": 2,
+          "physical": true,
+          "read": 13,
+          "room": 0,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 133.392,
+          "current": 1,
+          "fresh": 1,
+          "offer": 3,
+          "physical": true,
+          "read": 13,
+          "room": 0,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 176.198,
+          "current": 0,
+          "fresh": 0,
+          "offer": 4,
+          "physical": true,
+          "read": 14,
+          "room": 0,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 139.677,
+          "current": 0,
+          "fresh": 0,
+          "offer": 5,
+          "physical": true,
+          "read": 13,
+          "room": 0,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 166.803,
+          "current": 1,
+          "fresh": 1,
+          "offer": 6,
+          "physical": true,
+          "read": 14,
+          "room": 0,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 153.428,
+          "current": 0,
+          "fresh": 0,
+          "offer": 7,
+          "physical": true,
+          "read": 14,
+          "room": 0,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 134.067,
+          "current": 1,
+          "fresh": 1,
+          "offer": 1,
+          "physical": true,
+          "read": 13,
+          "room": 1,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 176.558,
+          "current": 1,
+          "fresh": 0,
+          "offer": 2,
+          "physical": true,
+          "read": 14,
+          "room": 1,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 326.914,
+          "current": 1,
+          "fresh": 1,
+          "offer": 3,
+          "physical": true,
+          "read": 19,
+          "room": 1,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 159.659,
+          "current": 0,
+          "fresh": 0,
+          "offer": 4,
+          "physical": true,
+          "read": 13,
+          "room": 1,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 143.732,
+          "current": 0,
+          "fresh": 0,
+          "offer": 5,
+          "physical": true,
+          "read": 13,
+          "room": 1,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 170.788,
+          "current": 1,
+          "fresh": 1,
+          "offer": 6,
+          "physical": true,
+          "read": 14,
+          "room": 1,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 199.047,
+          "current": 0,
+          "fresh": 0,
+          "offer": 7,
+          "physical": true,
+          "read": 15,
+          "room": 1,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 162.044,
+          "current": 3,
+          "fresh": 1,
+          "offer": 1,
+          "physical": true,
+          "read": 14,
+          "room": 2,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 185.763,
+          "current": 3,
+          "fresh": 3,
+          "offer": 2,
+          "physical": true,
+          "read": 14,
+          "room": 2,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 394.241,
+          "current": 3,
+          "fresh": 2,
+          "offer": 3,
+          "physical": true,
+          "read": 22,
+          "room": 2,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 180.64,
+          "current": 1,
+          "fresh": 1,
+          "offer": 4,
+          "physical": true,
+          "read": 14,
+          "room": 2,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 153.127,
+          "current": 2,
+          "fresh": 1,
+          "offer": 5,
+          "physical": true,
+          "read": 14,
+          "room": 2,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 206.434,
+          "current": 3,
+          "fresh": 3,
+          "offer": 6,
+          "physical": true,
+          "read": 16,
+          "room": 2,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 189.504,
+          "current": 2,
+          "fresh": 1,
+          "offer": 7,
+          "physical": true,
+          "read": 14,
+          "room": 2,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 377.65,
+          "current": 2,
+          "fresh": 1,
+          "offer": 1,
+          "physical": true,
+          "read": 21,
+          "room": 3,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 215.854,
+          "current": 2,
+          "fresh": 2,
+          "offer": 2,
+          "physical": true,
+          "read": 15,
+          "room": 3,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 560.641,
+          "current": 3,
+          "fresh": 2,
+          "offer": 3,
+          "physical": true,
+          "read": 27,
+          "room": 3,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 180.64,
+          "current": 1,
+          "fresh": 1,
+          "offer": 4,
+          "physical": true,
+          "read": 14,
+          "room": 3,
+          "rounded_dense": true,
+          "sampled": true
+        },
+        {
+          "at_ms": 155.884,
+          "current": 2,
+          "fresh": 1,
+          "offer": 7,
+          "physical": true,
+          "read": 13,
+          "room": 3,
+          "rounded_dense": true,
+          "sampled": true
+        }
+      ],
+      "measured": 26,
+      "physical": 26,
+      "rounded_dense": 26
+    },
+    "paired": {
+      "charged": {
+        "by_room": [
+          0,
+          1,
+          3,
+          -2
+        ],
+        "changed_opening": 5,
+        "changed_sequences": 17,
+        "changes": [
+          [
+            1,
+            3,
+            1,
+            0
+          ],
+          [
+            2,
+            3,
+            3,
+            0
+          ],
+          [
+            3,
+            0,
+            3,
+            1
+          ],
+          [
+            3,
+            1,
+            2,
+            3
+          ],
+          [
+            3,
+            2,
+            2,
+            3
+          ],
+          [
+            3,
+            3,
+            3,
+            0
+          ],
+          [
+            3,
+            5,
+            0,
+            2
+          ],
+          [
+            3,
+            6,
+            0,
+            3
+          ]
+        ],
+        "gained": 9,
+        "losses": 4,
+        "lost": 7,
+        "mean_opening_shift_ms": 11.445347274723835,
+        "net": 2,
+        "omit_best": -1,
+        "shifted_opening": 3,
+        "wins": 4
+      },
+      "clock": {
+        "by_room": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_opening": 0,
+        "changed_sequences": 26,
+        "changes": [],
+        "gained": 0,
+        "losses": 0,
+        "lost": 0,
+        "mean_opening_shift_ms": 0.0,
+        "net": 0,
+        "omit_best": 0,
+        "shifted_opening": 0,
+        "wins": 0
+      },
+      "frozen": {
+        "by_room": [
+          1,
+          1,
+          5,
+          3
+        ],
+        "changed_opening": 0,
+        "changed_sequences": 26,
+        "changes": [
+          [
+            0,
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            3,
+            1
+          ],
+          [
+            2,
+            3,
+            3,
+            2
+          ],
+          [
+            2,
+            5,
+            2,
+            1
+          ],
+          [
+            2,
+            7,
+            2,
+            1
+          ],
+          [
+            3,
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            3,
+            3,
+            2
+          ],
+          [
+            3,
+            7,
+            2,
+            1
+          ]
+        ],
+        "gained": 10,
+        "losses": 0,
+        "lost": 0,
+        "mean_opening_shift_ms": 0.0,
+        "net": 10,
+        "omit_best": 5,
+        "shifted_opening": 0,
+        "wins": 9
+      },
+      "later": {
+        "by_room": [
+          2,
+          2,
+          8,
+          6
+        ],
+        "changed_opening": 3,
+        "changed_sequences": 30,
+        "changes": [
+          [
+            0,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            6,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            6,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            3,
+            2
+          ],
+          [
+            2,
+            2,
+            3,
+            1
+          ],
+          [
+            2,
+            4,
+            1,
+            0
+          ],
+          [
+            2,
+            5,
+            2,
+            0
+          ],
+          [
+            2,
+            6,
+            3,
+            1
+          ],
+          [
+            2,
+            7,
+            2,
+            1
+          ],
+          [
+            3,
+            0,
+            3,
+            2
+          ],
+          [
+            3,
+            2,
+            2,
+            0
+          ],
+          [
+            3,
+            4,
+            1,
+            0
+          ],
+          [
+            3,
+            7,
+            2,
+            0
+          ]
+        ],
+        "gained": 19,
+        "losses": 1,
+        "lost": 1,
+        "mean_opening_shift_ms": 133.79124384791206,
+        "net": 18,
+        "omit_best": 10,
+        "shifted_opening": 23,
+        "wins": 14
+      },
+      "original": {
+        "by_room": [
+          0,
+          1,
+          3,
+          -2
+        ],
+        "changed_opening": 5,
+        "changed_sequences": 30,
+        "changes": [
+          [
+            1,
+            3,
+            1,
+            0
+          ],
+          [
+            2,
+            3,
+            3,
+            0
+          ],
+          [
+            3,
+            0,
+            3,
+            1
+          ],
+          [
+            3,
+            1,
+            2,
+            3
+          ],
+          [
+            3,
+            2,
+            2,
+            3
+          ],
+          [
+            3,
+            3,
+            3,
+            0
+          ],
+          [
+            3,
+            5,
+            0,
+            2
+          ],
+          [
+            3,
+            6,
+            0,
+            3
+          ]
+        ],
+        "gained": 9,
+        "losses": 4,
+        "lost": 7,
+        "mean_opening_shift_ms": 11.445347274723835,
+        "net": 2,
+        "omit_best": -1,
+        "shifted_opening": 3,
+        "wins": 4
+      },
+      "slow": {
+        "by_room": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "changed_opening": 0,
+        "changed_sequences": 28,
+        "changes": [],
+        "gained": 0,
+        "losses": 0,
+        "lost": 0,
+        "mean_opening_shift_ms": 0.0,
+        "net": 0,
+        "omit_best": 0,
+        "shifted_opening": 0,
+        "wins": 0
+      }
+    },
+    "total": {
+      "both": {
+        "active_held": 7.76150426036074,
+        "active_motion": [
+          [
+            0.2550453611089522,
+            208.6994045369829,
+            816.4931389563095,
+            8.233333333333333
+          ],
+          [
+            0.19500250885695547,
+            117.82161118398885,
+            605.8055424176964,
+            5.666666666666667
+          ]
+        ],
+        "all": {
+          "active": 30,
+          "best": 3,
+          "levels": {
+            "25": [
+              30,
+              14,
+              7,
+              0,
+              0
+            ],
+            "45": [
+              24,
+              11,
+              6,
+              0,
+              0
+            ],
+            "50": [
+              21,
+              10,
+              2,
+              0,
+              0
+            ]
+          },
+          "median": 1.0,
+          "n": 32,
+          "total": 41,
+          "updated": 22
+        },
+        "axes": [
+          [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          [
+            [
+              0.1420891346476711,
+              117.57713915293971,
+              776.5662583072104,
+              2.453125
+            ],
+            [
+              0.06195485153183769,
+              33.79139517256021,
+              510.21706231942824,
+              1.71875
+            ]
+          ],
+          [
+            [
+              0.1402705435317224,
+              111.9296365007506,
+              749.2750716822901,
+              2.640625
+            ],
+            [
+              0.1407440696798365,
+              91.30880527796761,
+              608.3281137473009,
+              2.0625
+            ]
+          ],
+          [
+            [
+              0.1305411620084266,
+              106.8020566246419,
+              763.1512932517691,
+              2.625
+            ],
+            [
+              0.0981515171496782,
+              51.60505429852338,
+              498.4461904492892,
+              1.53125
+            ]
+          ],
+          [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        ],
+        "contacts": [
+          {
+            "before_ack": 5,
+            "before_cue": 4,
+            "median_face_mm_s": -2.2756923969377234,
+            "median_lead_ms": 40.04460326648264,
+            "median_radius_mm": 14.31157124870829,
+            "median_rise_mm": 70.76588703979547,
+            "moved_earlier": 9,
+            "n": 30,
+            "outward": 0
+          },
+          {
+            "before_ack": 0,
+            "before_cue": 0,
+            "median_face_mm_s": 261.95442681160995,
+            "median_lead_ms": 269.21126993314925,
+            "median_radius_mm": 23.940959220912674,
+            "median_rise_mm": 72.9626080650963,
+            "moved_earlier": 30,
+            "n": 30,
+            "outward": 30
+          },
+          {
+            "before_ack": 0,
+            "before_cue": 0,
+            "median_face_mm_s": 179.6393884401515,
+            "median_lead_ms": 491.9444026694336,
+            "median_radius_mm": 28.02471453499295,
+            "median_rise_mm": 52.791829370273156,
+            "moved_earlier": 25,
+            "n": 25,
+            "outward": 18
+          },
+          {
+            "before_ack": 0,
+            "before_cue": 0,
+            "median_face_mm_s": 127.43706985486713,
+            "median_lead_ms": 649.2136882520894,
+            "median_radius_mm": 39.56268140409648,
+            "median_rise_mm": 13.16578673136888,
+            "moved_earlier": 20,
+            "n": 20,
+            "outward": 17
+          }
+        ],
+        "end": {
+          "Optical stream expired": 22,
+          "Time limit": 2,
+          "Timing discontinuity": 8
+        },
+        "first_steps": {
+          "(-1, 4, 4)": 1,
+          "(-2, -4, -4)": 1,
+          "(-2, 4, 4)": 1,
+          "(-3, 4, 4)": 1,
+          "(-4, -4, -4)": 3,
+          "(-4, 2, 2)": 1,
+          "(-4, 4, 2)": 1,
+          "(-4, 4, 4)": 21
+        },
+        "held": 7.2764102440881935,
+        "held_axes": [
+          0.0,
+          5.011693420226151,
+          1.9408694734517244,
+          2.207951931075946,
+          0.0
+        ],
+        "initial": {
+          "active": 4,
+          "best": 3,
+          "levels": {
+            "25": [
+              4,
+              1,
+              1,
+              0,
+              0
+            ],
+            "45": [
+              4,
+              1,
+              1,
+              0,
+              0
+            ],
+            "50": [
+              4,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          "median": 1.0,
+          "n": 4,
+          "total": 6,
+          "updated": 4
+        },
+        "later": {
+          "active": 26,
+          "best": 3,
+          "levels": {
+            "25": [
+              26,
+              13,
+              6,
+              0,
+              0
+            ],
+            "45": [
+              20,
+              10,
+              5,
+              0,
+              0
+            ],
+            "50": [
+              17,
+              9,
+              1,
+              0,
+              0
+            ]
+          },
+          "median": 1.0,
+          "n": 28,
+          "total": 35,
+          "updated": 18
+        },
+        "mixed": {
+          "negative": 4,
+          "positive": 25
+        },
+        "motion": [
+          [
+            0.23910502603964268,
+            195.65569175342148,
+            765.4623177715401,
+            7.71875
+          ],
+          [
+            0.18281485205339576,
+            110.45776048498955,
+            567.9426960165904,
+            5.3125
+          ]
+        ],
+        "moved": 26,
+        "reads": 1380,
+        "retained": 29,
+        "rooms": [
+          {
+            "active": 8,
+            "best": 1,
+            "levels": {
+              "25": [
+                8,
+                1,
+                0,
+                0,
+                0
+              ],
+              "45": [
+                5,
+                0,
+                0,
+                0,
+                0
+              ],
+              "50": [
+                3,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "median": 1.0,
+            "n": 8,
+            "total": 5,
+            "updated": 6
+          },
+          {
+            "active": 8,
+            "best": 1,
+            "levels": {
+              "25": [
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              "45": [
+                5,
+                0,
+                0,
+                0,
+                0
+              ],
+              "50": [
+                4,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "median": 1.0,
+            "n": 8,
+            "total": 5,
+            "updated": 6
+          },
+          {
+            "active": 8,
+            "best": 3,
+            "levels": {
+              "25": [
+                8,
+                7,
+                5,
+                0,
+                0
+              ],
+              "45": [
+                8,
+                6,
+                4,
+                0,
+                0
+              ],
+              "50": [
+                8,
+                6,
+                1,
+                0,
+                0
+              ]
+            },
+            "median": 2.5,
+            "n": 8,
+            "total": 18,
+            "updated": 6
+          },
+          {
+            "active": 6,
+            "best": 3,
+            "levels": {
+              "25": [
+                6,
+                6,
+                2,
+                0,
+                0
+              ],
+              "45": [
+                6,
+                5,
+                2,
+                0,
+                0
+              ],
+              "50": [
+                6,
+                4,
+                1,
+                0,
+                0
+              ]
+            },
+            "median": 2.0,
+            "n": 8,
+            "total": 13,
+            "updated": 4
+          }
+        ],
+        "starts": {
+          "early": 26,
+          "late": 4
+        },
+        "timing": {
+          "active": {
+            "n": 838,
+            "over_10_ms": 1,
+            "over_5_ms": 7,
+            "thread_ms": [
+              0.257492,
+              0.3942403499999999,
+              0.8572177599999993,
+              6.932832
+            ],
+            "wall_ms": [
+              0.262493,
+              0.4792259999999999,
+              4.8221346,
+              20.124426
+            ]
+          },
+          "early": {
+            "n": 36,
+            "over_10_ms": 0,
+            "over_5_ms": 1,
+            "thread_ms": [
+              2.271789,
+              3.23641475,
+              3.904571699999999,
+              4.114291
+            ],
+            "wall_ms": [
+              2.278035,
+              3.6708955,
+              5.600498449999996,
+              6.396375
+            ]
+          },
+          "late": {
+            "n": 6,
+            "over_10_ms": 0,
+            "over_5_ms": 0,
+            "thread_ms": [
+              2.7741895,
+              3.456384,
+              3.5806904,
+              3.611767
+            ],
+            "wall_ms": [
+              2.7806455,
+              3.4630885,
+              3.5873937,
+              3.61847
+            ]
+          },
+          "wait": {
+            "n": 522,
+            "over_10_ms": 1,
+            "over_5_ms": 4,
+            "thread_ms": [
+              0.1856105,
+              0.2905500999999999,
+              0.62388808,
+              2.560788
+            ],
+            "wall_ms": [
+              0.1904075,
+              0.3751788499999994,
+              4.508076919999997,
+              20.018409
+            ]
+          }
+        }
+      },
+      "charged": {
+        "active_held": 8.366659674238884,
+        "active_motion": [
+          [
+            0.2587873023483561,
+            218.36492864706017,
+            841.1003156625401,
+            8.46551724137931
+          ],
+          [
+            0.19884795327849747,
+            118.86889085179918,
+            600.6301491035263,
+            5.827586206896552
+          ]
+        ],
+        "all": {
+          "active": 29,
+          "best": 3,
+          "levels": {
+            "25": [
+              29,
+              13,
+              8,
+              1,
+              0
+            ],
+            "45": [
+              23,
+              10,
+              6,
+              0,
+              0
+            ],
+            "50": [
+              20,
+              10,
+              4,
+              0,
+              0
+            ]
+          },
+          "median": 1.0,
+          "n": 32,
+          "total": 39,
+          "updated": 21
+        },
+        "axes": [
+          [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          [
+            [
+              0.1371241641381209,
+              120.60818889151358,
+              794.456736403169,
+              2.375
+            ],
+            [
+              0.05913895012272171,
+              32.438964168371015,
+              498.13504925387906,
+              1.703125
+            ]
+          ],
+          [
+            [
+              0.13789608766410907,
+              109.90653263377394,
+              723.0479993560807,
+              2.59375
+            ],
+            [
+              0.138173148529498,
+              88.20878420285908,
+              579.9338637034097,
+              2.0
+            ]
+          ],
+          [
+            [
+              0.13018214538895734,
+              110.24017560692701,
+              767.0536371969578,
+              2.703125
+            ],
+            [
+              0.09877493336405037,
+              52.21624961341699,
+              485.0695867230099,
+              1.578125
+            ]
+          ],
+          [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        ],
+        "contacts": [
+          {
+            "before_ack": 0,
+            "before_cue": 0,
+            "median_face_mm_s": -5.140506872152331,
+            "median_lead_ms": 46.22378235128555,
+            "median_radius_mm": 18.163298165344038,
+            "median_rise_mm": 70.49551129242712,
+            "moved_earlier": 12,
+            "n": 29,
+            "outward": 0
+          },
+          {
+            "before_ack": 0,
+            "before_cue": 0,
+            "median_face_mm_s": 269.6195563839709,
+            "median_lead_ms": 285.4685108203342,
+            "median_radius_mm": 23.532197768468503,
+            "median_rise_mm": 74.1445927246471,
+            "moved_earlier": 29,
+            "n": 29,
+            "outward": 29
+          },
+          {
+            "before_ack": 0,
+            "before_cue": 0,
+            "median_face_mm_s": 165.55381350691283,
+            "median_lead_ms": 498.1092289585607,
+            "median_radius_mm": 27.948936918486584,
+            "median_rise_mm": 49.992078264548866,
+            "moved_earlier": 24,
+            "n": 24,
+            "outward": 17
+          },
+          {
+            "before_ack": 0,
+            "before_cue": 0,
+            "median_face_mm_s": 141.7658988856694,
+            "median_lead_ms": 705.9555365561141,
+            "median_radius_mm": 38.52289210841684,
+            "median_rise_mm": 12.013120714719921,
+            "moved_earlier": 20,
+            "n": 20,
+            "outward": 17
+          }
+        ],
+        "end": {
+          "Optical stream expired": 21,
+          "Time limit": 3,
+          "Timing discontinuity": 8
+        },
+        "first_steps": {
+          "(-1, 4, 4)": 1,
+          "(-3, 4, 4)": 2,
+          "(-4, 2, 2)": 1,
+          "(-4, 4, 2)": 1,
+          "(-4, 4, 4)": 24
+        },
+        "held": 7.582285329778988,
+        "held_axes": [
+          0.0,
+          4.468344440123104,
+          2.2117122290546503,
+          3.04144761272906,
+          0.0
+        ],
+        "initial": {
+          "active": 4,
+          "best": 1,
+          "levels": {
+            "25": [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            "45": [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            "50": [
+              4,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "median": 1.0,
+          "n": 4,
+          "total": 4,
+          "updated": 4
+        },
+        "later": {
+          "active": 25,
+          "best": 3,
+          "levels": {
+            "25": [
+              25,
+              13,
+              8,
+              1,
+              0
+            ],
+            "45": [
+              19,
+              10,
+              6,
+              0,
+              0
+            ],
+            "50": [
+              16,
+              10,
+              4,
+              0,
+              0
+            ]
+          },
+          "median": 1.0,
+          "n": 28,
+          "total": 35,
+          "updated": 17
+        },
+        "mixed": {
+          "negative": 0,
+          "positive": 28
+        },
+        "motion": [
+          [
+            0.23452599275319774,
+            197.89321658639827,
+            762.247161069177,
+            7.671875
+          ],
+          [
+            0.18020595765863834,
+            107.72493233444301,
+            544.3210726250707,
+            5.28125
+          ]
+        ],
+        "moved": 19,
+        "reads": 1399,
+        "retained": 22,
+        "rooms": [
+          {
+            "active": 8,
+            "best": 1,
+            "levels": {
+              "25": [
+                8,
+                1,
+                0,
+                0,
+                0
+              ],
+              "45": [
+                5,
+                0,
+                0,
+                0,
+                0
+              ],
+              "50": [
+                3,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "median": 1.0,
+            "n": 8,
+            "total": 5,
+            "updated": 6
+          },
+          {
+            "active": 7,
+            "best": 1,
+            "levels": {
+              "25": [
+                7,
+                0,
+                0,
+                0,
+                0
+              ],
+              "45": [
+                4,
+                0,
+                0,
+                0,
+                0
+              ],
+              "50": [
+                3,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "median": 0.5,
+            "n": 8,
+            "total": 4,
+            "updated": 5
+          },
+          {
+            "active": 7,
+            "best": 3,
+            "levels": {
+              "25": [
+                7,
+                6,
+                4,
+                0,
+                0
+              ],
+              "45": [
+                7,
+                5,
+                3,
+                0,
+                0
+              ],
+              "50": [
+                7,
+                5,
+                1,
+                0,
+                0
+              ]
+            },
+            "median": 2.0,
+            "n": 8,
+            "total": 15,
+            "updated": 5
+          },
+          {
+            "active": 7,
+            "best": 3,
+            "levels": {
+              "25": [
+                7,
+                6,
+                4,
+                1,
+                0
+              ],
+              "45": [
+                7,
+                5,
+                3,
+                0,
+                0
+              ],
+              "50": [
+                7,
+                5,
+                3,
+                0,
+                0
+              ]
+            },
+            "median": 2.0,
+            "n": 8,
+            "total": 15,
+            "updated": 5
+          }
+        ],
+        "starts": {
+          "early": 29
+        },
+        "timing": {
+          "active": {
+            "n": 823,
+            "over_10_ms": 1,
+            "over_5_ms": 9,
+            "thread_ms": [
+              0.261998,
+              0.39492679999999997,
+              0.8531527199999992,
+              4.583797
+            ],
+            "wall_ms": [
+              0.267515,
+              0.4663723999999999,
+              5.00456948,
+              24.317922
+            ]
+          },
+          "early": {
+            "n": 29,
+            "over_10_ms": 0,
+            "over_5_ms": 2,
+            "thread_ms": [
+              2.2253,
+              3.007848599999999,
+              3.3860847599999997,
+              3.475414
+            ],
+            "wall_ms": [
+              2.260052,
+              5.258027199999999,
+              6.447153919999999,
+              6.794889
+            ]
+          },
+          "late": {
+            "n": 3,
+            "over_10_ms": 0,
+            "over_5_ms": 0,
+            "thread_ms": [
+              2.786542,
+              2.8799124999999997,
+              2.8882120999999996,
+              2.890287
+            ],
+            "wall_ms": [
+              2.792639,
+              2.887841,
+              2.8963034,
+              2.898419
+            ]
+          },
+          "wait": {
+            "n": 565,
+            "over_10_ms": 0,
+            "over_5_ms": 2,
+            "thread_ms": [
+              0.185415,
+              0.3217933999999996,
+              0.9035661600000015,
+              3.1052
+            ],
+            "wall_ms": [
+              0.190238,
+              0.33881519999999976,
+              2.3412782000000014,
+              5.790688
+            ]
+          }
+        }
+      },
+      "frozen": {
+        "active_held": 15.16546310893058,
+        "active_motion": [
+          [
+            0.274128256441723,
+            209.8764903247708,
+            763.3528306345245,
+            7.85
+          ],
+          [
+            0.22032362904821523,
+            123.25834023360986,
+            560.4115666718806,
+            5.7
+          ]
+        ],
+        "all": {
+          "active": 30,
+          "best": 3,
+          "levels": {
+            "25": [
+              29,
+              10,
+              5,
+              0,
+              0
+            ],
+            "45": [
+              22,
+              6,
+              3,
+              0,
+              0
+            ],
+            "50": [
+              19,
+              6,
+              1,
+              0,
+              0
+            ]
+          },
+          "median": 1.0,
+          "n": 32,
+          "total": 31,
+          "updated": 0
+        },
+        "axes": [
+          [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          [
+            [
+              0.15053792375368472,
+              115.80054730178793,
+              730.2008216055635,
+              2.15625
+            ],
+            [
+              0.07294867421553945,
+              37.06302261830537,
+              485.0490901810482,
+              1.859375
+            ]
+          ],
+          [
+            [
+              0.15031023677341285,
+              108.6370051912401,
+              672.2253823834503,
+              2.5
+            ],
+            [
+              0.1537795961117392,
+              94.76529037179857,
+              577.2057658733813,
+              2.03125
+            ]
+          ],
+          [
+            [
+              0.14300054115254612,
+              114.06022606233286,
+              744.61003372211,
+              2.703125
+            ],
+            [
+              0.11557877463146184,
+              54.30579484469388,
+              445.521879546281,
+              1.453125
+            ]
+          ],
+          [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        ],
+        "contacts": [
+          {
+            "before_ack": 5,
+            "before_cue": 4,
+            "median_face_mm_s": -2.2756923969377234,
+            "median_lead_ms": 40.04460326648264,
+            "median_radius_mm": 14.31157124870829,
+            "median_rise_mm": 70.76588703979547,
+            "moved_earlier": 9,
+            "n": 30,
+            "outward": 0
+          },
+          {
+            "before_ack": 0,
+            "before_cue": 0,
+            "median_face_mm_s": 250.45086097674212,
+            "median_lead_ms": 285.9726213686761,
+            "median_radius_mm": 23.011243107045953,
+            "median_rise_mm": 80.06997535718985,
+            "moved_earlier": 30,
+            "n": 30,
+            "outward": 30
+          },
+          {
+            "before_ack": 0,
+            "before_cue": 0,
+            "median_face_mm_s": 133.31411377561832,
+            "median_lead_ms": 492.09372060860244,
+            "median_radius_mm": 24.244557129685788,
+            "median_rise_mm": 52.22058717542372,
+            "moved_earlier": 20,
+            "n": 20,
+            "outward": 13
+          },
+          {
+            "before_ack": 0,
+            "before_cue": 0,
+            "median_face_mm_s": 123.94160182341699,
+            "median_lead_ms": 668.9505874327314,
+            "median_radius_mm": 26.968853436633527,
+            "median_rise_mm": 15.234086238994696,
+            "moved_earlier": 18,
+            "n": 18,
+            "outward": 13
+          }
+        ],
+        "end": {
+          "Optical stream expired": 22,
+          "Time limit": 2,
+          "Timing discontinuity": 8
+        },
+        "first_steps": {
+          "(-1, 4, 4)": 1,
+          "(-2, 4, 4)": 1,
+          "(-3, 4, 4)": 1,
+          "(-4, -4, -4)": 4,
+          "(-4, 4, 2)": 1,
+          "(-4, 4, 4)": 20,
+          "(0, 4, 4)": 1,
+          "(1, 4, 4)": 1
+        },
+        "held": 14.217621664622417,
+        "held_axes": [
+          0.0,
+          10.821834819859603,
+          3.1214614133167573,
+          3.305395261732598,
+          0.0
+        ],
+        "initial": {
+          "active": 4,
+          "best": 3,
+          "levels": {
+            "25": [
+              4,
+              1,
+              1,
+              0,
+              0
+            ],
+            "45": [
+              4,
+              1,
+              1,
+              0,
+              0
+            ],
+            "50": [
+              4,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          "median": 1.0,
+          "n": 4,
+          "total": 6,
+          "updated": 0
+        },
+        "later": {
+          "active": 26,
+          "best": 3,
+          "levels": {
+            "25": [
+              25,
+              9,
+              4,
+              0,
+              0
+            ],
+            "45": [
+              18,
+              5,
+              2,
+              0,
+              0
+            ],
+            "50": [
+              15,
+              5,
+              0,
+              0,
+              0
+            ]
+          },
+          "median": 1.0,
+          "n": 28,
+          "total": 25,
+          "updated": 0
+        },
+        "mixed": {
+          "negative": 4,
+          "positive": 26
+        },
+        "motion": [
+          [
+            0.2569952404141153,
+            196.75920967947263,
+            715.6432787198667,
+            7.359375
+          ],
+          [
+            0.20655340223270177,
+            115.55469396900924,
+            525.385843754888,
+            5.34375
+          ]
+        ],
+        "moved": 7,
+        "reads": 1363,
+        "retained": 7,
+        "rooms": [
+          {
+            "active": 8,
+            "best": 1,
+            "levels": {
+              "25": [
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              "45": [
+                4,
+                0,
+                0,
+                0,
+                0
+              ],
+              "50": [
+                4,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "median": 0.5,
+            "n": 8,
+            "total": 4,
+            "updated": 0
+          },
+          {
+            "active": 8,
+            "best": 1,
+            "levels": {
+              "25": [
+                7,
+                0,
+                0,
+                0,
+                0
+              ],
+              "45": [
+                4,
+                0,
+                0,
+                0,
+                0
+              ],
+              "50": [
+                3,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "median": 0.5,
+            "n": 8,
+            "total": 4,
+            "updated": 0
+          },
+          {
+            "active": 8,
+            "best": 3,
+            "levels": {
+              "25": [
+                8,
+                5,
+                3,
+                0,
+                0
+              ],
+              "45": [
+                8,
+                3,
+                2,
+                0,
+                0
+              ],
+              "50": [
+                7,
+                3,
+                0,
+                0,
+                0
+              ]
+            },
+            "median": 1.0,
+            "n": 8,
+            "total": 13,
+            "updated": 0
+          },
+          {
+            "active": 6,
+            "best": 3,
+            "levels": {
+              "25": [
+                6,
+                5,
+                2,
+                0,
+                0
+              ],
+              "45": [
+                6,
+                3,
+                1,
+                0,
+                0
+              ],
+              "50": [
+                5,
+                3,
+                1,
+                0,
+                0
+              ]
+            },
+            "median": 1.0,
+            "n": 8,
+            "total": 10,
+            "updated": 0
+          }
+        ],
+        "starts": {
+          "early": 26,
+          "late": 4
+        },
+        "timing": {
+          "active": {
+            "n": 821,
+            "over_10_ms": 0,
+            "over_5_ms": 5,
+            "thread_ms": [
+              0.254357,
+              0.362989,
+              0.7535853999999976,
+              2.220193
+            ],
+            "wall_ms": [
+              0.259653,
+              0.381958,
+              1.1069563999999947,
+              5.809155
+            ]
+          },
+          "early": {
+            "n": 36,
+            "over_10_ms": 0,
+            "over_5_ms": 1,
+            "thread_ms": [
+              2.205386,
+              2.6809405,
+              2.8709023499999997,
+              2.896676
+            ],
+            "wall_ms": [
+              2.2107574999999997,
+              2.705522,
+              5.738880799999993,
+              7.265459
+            ]
+          },
+          "late": {
+            "n": 6,
+            "over_10_ms": 0,
+            "over_5_ms": 0,
+            "thread_ms": [
+              3.0107055000000003,
+              3.29351925,
+              3.30268065,
+              3.304971
+            ],
+            "wall_ms": [
+              3.01781,
+              3.3035845,
+              3.3141825,
+              3.316832
+            ]
+          },
+          "wait": {
+            "n": 522,
+            "over_10_ms": 4,
+            "over_5_ms": 6,
+            "thread_ms": [
+              0.184223,
+              0.3218044,
+              0.8508462099999995,
+              15.027076
+            ],
+            "wall_ms": [
+              0.190138,
+              0.3748969999999999,
+              5.090323079999935,
+              77.032037
+            ]
+          }
+        }
+      },
+      "later": {
+        "active_held": 10.384816623319027,
+        "active_motion": [
+          [
+            0.2252435947257598,
+            192.8940316081395,
+            863.3316435173658,
+            6.851851851851852
+          ],
+          [
+            0.16845216773808946,
+            102.85075774536075,
+            601.3702238152348,
+            4.222222222222222
+          ]
+        ],
+        "all": {
+          "active": 27,
+          "best": 3,
+          "levels": {
+            "25": [
+              24,
+              9,
+              2,
+              0,
+              0
+            ],
+            "45": [
+              15,
+              6,
+              2,
+              0,
+              0
+            ],
+            "50": [
+              14,
+              6,
+              1,
+              0,
+              0
+            ]
+          },
+          "median": 0.0,
+          "n": 32,
+          "total": 23,
+          "updated": 22
+        },
+        "axes": [
+          [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          [
+            [
+              0.1243958502004458,
+              100.0460664478578,
+              692.2756410726944,
+              2.15625
+            ],
+            [
+              0.0637149244627946,
+              29.724842034065556,
+              401.9761301358738,
+              1.5
+            ]
+          ],
+          [
+            [
+              0.10792238446563986,
+              88.64937678580696,
+              699.8334423514934,
+              1.859375
+            ],
+            [
+              0.1080231867735977,
+              73.65600736283453,
+              565.9401735699654,
+              1.359375
+            ]
+          ],
+          [
+            [
+              0.09351942729098973,
+              90.61140323108924,
+              829.4284246022601,
+              1.765625
+            ],
+            [
+              0.0648153601671702,
+              34.49296048765035,
+              449.1875502611142,
+              0.703125
+            ]
+          ],
+          [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        ],
+        "contacts": [
+          {
+            "before_ack": 27,
+            "before_cue": 27,
+            "median_face_mm_s": 0.0,
+            "median_lead_ms": -116.76603408692112,
+            "median_radius_mm": 9.565977567570178,
+            "median_rise_mm": 75.46088356084587,
+            "moved_earlier": 0,
+            "n": 27,
+            "outward": 0
+          },
+          {
+            "before_ack": 0,
+            "before_cue": 0,
+            "median_face_mm_s": 205.0493141335016,
+            "median_lead_ms": 127.29653325574087,
+            "median_radius_mm": 21.527849284975165,
+            "median_rise_mm": 63.19445675549683,
+            "moved_earlier": 27,
+            "n": 27,
+            "outward": 27
+          },
+          {
+            "before_ack": 0,
+            "before_cue": 0,
+            "median_face_mm_s": 138.65535412249918,
+            "median_lead_ms": 342.2243332766244,
+            "median_radius_mm": 26.97611507434159,
+            "median_rise_mm": 26.034539748178734,
+            "moved_earlier": 24,
+            "n": 24,
+            "outward": 17
+          },
+          {
+            "before_ack": 0,
+            "before_cue": 0,
+            "median_face_mm_s": 17.294519194618935,
+            "median_lead_ms": 462.97488144483333,
+            "median_radius_mm": 38.35403021147172,
+            "median_rise_mm": 9.354903449078085,
+            "moved_earlier": 23,
+            "n": 23,
+            "outward": 10
+          }
+        ],
+        "end": {
+          "Optical stream expired": 22,
+          "Time limit": 5,
+          "Timing discontinuity": 5
+        },
+        "first_steps": {
+          "(-4, -4, -3)": 1,
+          "(-4, -4, -4)": 15,
+          "(3, -4, -4)": 1,
+          "(4, -4, -4)": 10
+        },
+        "held": 8.76218902592543,
+        "held_axes": [
+          0.0,
+          8.252841421832418,
+          0.7620629764856873,
+          0.1853573011872922,
+          0.0
+        ],
+        "initial": {
+          "active": 4,
+          "best": 2,
+          "levels": {
+            "25": [
+              4,
+              2,
+              0,
+              0,
+              0
+            ],
+            "45": [
+              4,
+              2,
+              0,
+              0,
+              0
+            ],
+            "50": [
+              4,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          "median": 1.5,
+          "n": 4,
+          "total": 6,
+          "updated": 4
+        },
+        "later": {
+          "active": 23,
+          "best": 3,
+          "levels": {
+            "25": [
+              20,
+              7,
+              2,
+              0,
+              0
+            ],
+            "45": [
+              11,
+              4,
+              2,
+              0,
+              0
+            ],
+            "50": [
+              10,
+              4,
+              1,
+              0,
+              0
+            ]
+          },
+          "median": 0.0,
+          "n": 28,
+          "total": 17,
+          "updated": 18
+        },
+        "mixed": {
+          "negative": 27,
+          "positive": 0
+        },
+        "motion": [
+          [
+            0.19004928304985982,
+            162.7543391693677,
+            728.4360742177774,
+            5.78125
+          ],
+          [
+            0.14213151652901299,
+            86.78032684764814,
+            507.40612634410434,
+            3.5625
+          ]
+        ],
+        "moved": 33,
+        "reads": 1547,
+        "retained": 36,
+        "rooms": [
+          {
+            "active": 8,
+            "best": 1,
+            "levels": {
+              "25": [
+                7,
+                1,
+                0,
+                0,
+                0
+              ],
+              "45": [
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              "50": [
+                2,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "median": 0.0,
+            "n": 8,
+            "total": 3,
+            "updated": 7
+          },
+          {
+            "active": 8,
+            "best": 1,
+            "levels": {
+              "25": [
+                6,
+                0,
+                0,
+                0,
+                0
+              ],
+              "45": [
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              "50": [
+                3,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "median": 0.0,
+            "n": 8,
+            "total": 3,
+            "updated": 6
+          },
+          {
+            "active": 8,
+            "best": 3,
+            "levels": {
+              "25": [
+                8,
+                5,
+                1,
+                0,
+                0
+              ],
+              "45": [
+                6,
+                3,
+                1,
+                0,
+                0
+              ],
+              "50": [
+                6,
+                3,
+                1,
+                0,
+                0
+              ]
+            },
+            "median": 1.0,
+            "n": 8,
+            "total": 10,
+            "updated": 6
+          },
+          {
+            "active": 3,
+            "best": 3,
+            "levels": {
+              "25": [
+                3,
+                3,
+                1,
+                0,
+                0
+              ],
+              "45": [
+                3,
+                3,
+                1,
+                0,
+                0
+              ],
+              "50": [
+                3,
+                3,
+                0,
+                0,
+                0
+              ]
+            },
+            "median": 0.0,
+            "n": 8,
+            "total": 7,
+            "updated": 3
+          }
+        ],
+        "starts": {
+          "late": 27
+        },
+        "timing": {
+          "active": {
+            "n": 707,
+            "over_10_ms": 0,
+            "over_5_ms": 15,
+            "thread_ms": [
+              0.258493,
+              0.3852477999999999,
+              0.9783820799999999,
+              6.939792
+            ],
+            "wall_ms": [
+              0.26397,
+              0.6532116999999945,
+              5.4616095,
+              8.159065
+            ]
+          },
+          "early": {
+            "n": 59,
+            "over_10_ms": 0,
+            "over_5_ms": 5,
+            "thread_ms": [
+              2.144581,
+              2.863734599999999,
+              5.1932149600000015,
+              5.622379
+            ],
+            "wall_ms": [
+              2.149645,
+              6.2770183999999976,
+              7.6171929,
+              7.665707
+            ]
+          },
+          "late": {
+            "n": 32,
+            "over_10_ms": 1,
+            "over_5_ms": 5,
+            "thread_ms": [
+              2.932189,
+              3.3432858999999997,
+              4.573931540000002,
+              5.116328
+            ],
+            "wall_ms": [
+              2.983343,
+              7.35009445,
+              9.691293490000005,
+              10.733613
+            ]
+          },
+          "wait": {
+            "n": 771,
+            "over_10_ms": 2,
+            "over_5_ms": 20,
+            "thread_ms": [
+              0.185445,
+              0.37031400000000003,
+              1.068200599999998,
+              10.704737
+            ],
+            "wall_ms": [
+              0.1917,
+              1.009153,
+              5.961312299999997,
+              49.689923
+            ]
+          }
+        }
+      },
+      "original": {
+        "active_held": 7.574826622522684,
+        "active_motion": [
+          [
+            0.25712217788090214,
+            200.8119978478936,
+            778.8867129970774,
+            8.258620689655173
+          ],
+          [
+            0.19772142511193072,
+            115.02421697357859,
+            583.5432822522474,
+            5.862068965517241
+          ]
+        ],
+        "all": {
+          "active": 29,
+          "best": 3,
+          "levels": {
+            "25": [
+              29,
+              13,
+              7,
+              0,
+              0
+            ],
+            "45": [
+              23,
+              10,
+              6,
+              0,
+              0
+            ],
+            "50": [
+              20,
+              10,
+              5,
+              0,
+              0
+            ]
+          },
+          "median": 1.0,
+          "n": 32,
+          "total": 39,
+          "updated": 21
+        },
+        "axes": [
+          [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          [
+            [
+              0.137175967597093,
+              109.96330091747514,
+              731.4647490857369,
+              2.34375
+            ],
+            [
+              0.05887534156672877,
+              31.2619211231447,
+              482.07129945518966,
+              1.765625
+            ]
+          ],
+          [
+            [
+              0.1362564836975723,
+              100.5052946816498,
+              666.3897922500446,
+              2.578125
+            ],
+            [
+              0.1370438070806844,
+              84.74097642937409,
+              561.0161192317161,
+              2.046875
+            ]
+          ],
+          [
+            [
+              0.12890662687551177,
+              103.46915097476746,
+              725.0831578132804,
+              2.5625
+            ],
+            [
+              0.09878320263731748,
+              51.784003177727456,
+              480.17162562791134,
+              1.5
+            ]
+          ],
+          [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        ],
+        "contacts": [
+          {
+            "before_ack": 0,
+            "before_cue": 0,
+            "median_face_mm_s": -10.177419341092362,
+            "median_lead_ms": 51.22378235128555,
+            "median_radius_mm": 18.185497618088583,
+            "median_rise_mm": 69.83096428593704,
+            "moved_earlier": 12,
+            "n": 29,
+            "outward": 0
+          },
+          {
+            "before_ack": 0,
+            "before_cue": 0,
+            "median_face_mm_s": 275.3980095676777,
+            "median_lead_ms": 287.13517748700093,
+            "median_radius_mm": 22.648481114778285,
+            "median_rise_mm": 74.40707898493976,
+            "moved_earlier": 29,
+            "n": 29,
+            "outward": 29
+          },
+          {
+            "before_ack": 0,
+            "before_cue": 0,
+            "median_face_mm_s": 159.79273811185004,
+            "median_lead_ms": 503.0340473212027,
+            "median_radius_mm": 26.94103378917982,
+            "median_rise_mm": 48.243929657779326,
+            "moved_earlier": 24,
+            "n": 24,
+            "outward": 17
+          },
+          {
+            "before_ack": 0,
+            "before_cue": 0,
+            "median_face_mm_s": 175.3053411950083,
+            "median_lead_ms": 739.7758956252273,
+            "median_radius_mm": 40.07997048050275,
+            "median_rise_mm": 12.89198557182665,
+            "moved_earlier": 19,
+            "n": 19,
+            "outward": 16
+          }
+        ],
+        "end": {
+          "Optical stream expired": 21,
+          "Time limit": 3,
+          "Timing discontinuity": 8
+        },
+        "first_steps": {
+          "(-1, 4, 4)": 1,
+          "(-3, 4, 4)": 2,
+          "(-4, 3, 2)": 1,
+          "(-4, 4, 3)": 1,
+          "(-4, 4, 4)": 24
+        },
+        "held": 6.864686626661181,
+        "held_axes": [
+          0.0,
+          4.303343129988704,
+          1.6202605304868183,
+          2.626141836469851,
+          0.0
+        ],
+        "initial": {
+          "active": 4,
+          "best": 1,
+          "levels": {
+            "25": [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            "45": [
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            "50": [
+              4,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "median": 1.0,
+          "n": 4,
+          "total": 4,
+          "updated": 4
+        },
+        "later": {
+          "active": 25,
+          "best": 3,
+          "levels": {
+            "25": [
+              25,
+              13,
+              7,
+              0,
+              0
+            ],
+            "45": [
+              19,
+              10,
+              6,
+              0,
+              0
+            ],
+            "50": [
+              16,
+              10,
+              5,
+              0,
+              0
+            ]
+          },
+          "median": 1.0,
+          "n": 28,
+          "total": 35,
+          "updated": 17
+        },
+        "mixed": {
+          "negative": 0,
+          "positive": 29
+        },
+        "motion": [
+          [
+            0.23301697370456756,
+            181.98587304965358,
+            705.8660836536014,
+            7.484375
+          ],
+          [
+            0.17918504150768721,
+            104.2406966323056,
+            528.8360995410992,
+            5.3125
+          ]
+        ],
+        "moved": 17,
+        "reads": 1392,
+        "retained": 23,
+        "rooms": [
+          {
+            "active": 8,
+            "best": 1,
+            "levels": {
+              "25": [
+                8,
+                1,
+                0,
+                0,
+                0
+              ],
+              "45": [
+                5,
+                0,
+                0,
+                0,
+                0
+              ],
+              "50": [
+                3,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "median": 1.0,
+            "n": 8,
+            "total": 5,
+            "updated": 6
+          },
+          {
+            "active": 7,
+            "best": 1,
+            "levels": {
+              "25": [
+                7,
+                0,
+                0,
+                0,
+                0
+              ],
+              "45": [
+                4,
+                0,
+                0,
+                0,
+                0
+              ],
+              "50": [
+                3,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "median": 0.5,
+            "n": 8,
+            "total": 4,
+            "updated": 5
+          },
+          {
+            "active": 7,
+            "best": 3,
+            "levels": {
+              "25": [
+                7,
+                6,
+                4,
+                0,
+                0
+              ],
+              "45": [
+                7,
+                5,
+                3,
+                0,
+                0
+              ],
+              "50": [
+                7,
+                5,
+                2,
+                0,
+                0
+              ]
+            },
+            "median": 2.0,
+            "n": 8,
+            "total": 15,
+            "updated": 5
+          },
+          {
+            "active": 7,
+            "best": 3,
+            "levels": {
+              "25": [
+                7,
+                6,
+                3,
+                0,
+                0
+              ],
+              "45": [
+                7,
+                5,
+                3,
+                0,
+                0
+              ],
+              "50": [
+                7,
+                5,
+                3,
+                0,
+                0
+              ]
+            },
+            "median": 2.0,
+            "n": 8,
+            "total": 15,
+            "updated": 5
+          }
+        ],
+        "starts": {
+          "early": 29
+        },
+        "timing": {
+          "active": {
+            "n": 816,
+            "over_10_ms": 2,
+            "over_5_ms": 10,
+            "thread_ms": [
+              0.2600155,
+              0.407965,
+              1.2005422000000043,
+              12.140155
+            ],
+            "wall_ms": [
+              0.2659135,
+              0.51774675,
+              5.7084815000000075,
+              20.021747
+            ]
+          },
+          "early": {
+            "n": 29,
+            "over_10_ms": 1,
+            "over_5_ms": 2,
+            "thread_ms": [
+              2.385178,
+              2.8218129999999997,
+              2.9713085199999996,
+              3.015903
+            ],
+            "wall_ms": [
+              2.391212,
+              5.350140799999991,
+              10.665023999999994,
+              12.146581
+            ]
+          },
+          "late": {
+            "n": 3,
+            "over_10_ms": 0,
+            "over_5_ms": 0,
+            "thread_ms": [
+              2.642739,
+              2.8630797,
+              2.88266554,
+              2.887562
+            ],
+            "wall_ms": [
+              2.649162,
+              2.8706898,
+              2.89038116,
+              2.895304
+            ]
+          },
+          "wait": {
+            "n": 565,
+            "over_10_ms": 0,
+            "over_5_ms": 9,
+            "thread_ms": [
+              0.187418,
+              0.3280337999999996,
+              1.5261334400000013,
+              5.97395
+            ],
+            "wall_ms": [
+              0.193734,
+              0.4232613999999992,
+              5.808855760000001,
+              6.764298
+            ]
+          }
+        }
+      },
+      "slow": {
+        "active_held": 7.009982255628317,
+        "active_motion": [
+          [
+            0.25858233647335804,
+            215.11619880440827,
+            830.8359133625115,
+            8.3
+          ],
+          [
+            0.19728584235244984,
+            121.23383252690182,
+            615.9363349328067,
+            6.033333333333333
+          ]
+        ],
+        "all": {
+          "active": 30,
+          "best": 3,
+          "levels": {
+            "25": [
+              30,
+              14,
+              7,
+              2,
+              0
+            ],
+            "45": [
+              24,
+              11,
+              6,
+              0,
+              0
+            ],
+            "50": [
+              21,
+              10,
+              4,
+              0,
+              0
+            ]
+          },
+          "median": 1.0,
+          "n": 32,
+          "total": 41,
+          "updated": 22
+        },
+        "axes": [
+          [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          [
+            [
+              0.14376447188115332,
+              123.8006376844577,
+              808.2229828662759,
+              2.5625
+            ],
+            [
+              0.06134056276210822,
+              34.559135918568536,
+              525.3037807227696,
+              1.875
+            ]
+          ],
+          [
+            [
+              0.14216916911975203,
+              114.15372147223863,
+              754.1208814172992,
+              2.5625
+            ],
+            [
+              0.14269340492594695,
+              93.89838418615082,
+              616.9710345627224,
+              2.171875
+            ]
+          ],
+          [
+            [
+              0.13276210798582114,
+              108.7867222829472,
+              767.5176455293051,
+              2.65625
+            ],
+            [
+              0.09977910965956376,
+              53.258039861812044,
+              504.686555703083,
+              1.609375
+            ]
+          ],
+          [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        ],
+        "contacts": [
+          {
+            "before_ack": 5,
+            "before_cue": 4,
+            "median_face_mm_s": 0.0,
+            "median_lead_ms": 35.04460326648263,
+            "median_radius_mm": 14.306923200940197,
+            "median_rise_mm": 71.47478538643077,
+            "moved_earlier": 0,
+            "n": 30,
+            "outward": 0
+          },
+          {
+            "before_ack": 0,
+            "before_cue": 0,
+            "median_face_mm_s": 257.96215302583386,
+            "median_lead_ms": 265.87793659981594,
+            "median_radius_mm": 23.97463394949584,
+            "median_rise_mm": 72.84132388477549,
+            "moved_earlier": 30,
+            "n": 30,
+            "outward": 30
+          },
+          {
+            "before_ack": 0,
+            "before_cue": 0,
+            "median_face_mm_s": 179.69611091821807,
+            "median_lead_ms": 486.9444026694336,
+            "median_radius_mm": 29.07351389342989,
+            "median_rise_mm": 52.19468799625646,
+            "moved_earlier": 25,
+            "n": 25,
+            "outward": 18
+          },
+          {
+            "before_ack": 0,
+            "before_cue": 0,
+            "median_face_mm_s": 160.1076938709909,
+            "median_lead_ms": 623.2339659130788,
+            "median_radius_mm": 38.64152576247741,
+            "median_rise_mm": 12.387210857990134,
+            "moved_earlier": 19,
+            "n": 19,
+            "outward": 17
+          }
+        ],
+        "end": {
+          "Optical stream expired": 22,
+          "Time limit": 2,
+          "Timing discontinuity": 8
+        },
+        "first_steps": {
+          "(-1, 4, 4)": 1,
+          "(-2, 4, 4)": 1,
+          "(-3, 4, 4)": 1,
+          "(-4, -4, -4)": 4,
+          "(-4, 2, 2)": 1,
+          "(-4, 4, 2)": 1,
+          "(-4, 4, 4)": 21
+        },
+        "held": 6.571858364651547,
+        "held_axes": [
+          0.0,
+          4.167704195682059,
+          2.005292543959249,
+          2.2023575240103366,
+          0.0
+        ],
+        "initial": {
+          "active": 4,
+          "best": 3,
+          "levels": {
+            "25": [
+              4,
+              1,
+              1,
+              1,
+              0
+            ],
+            "45": [
+              4,
+              1,
+              1,
+              0,
+              0
+            ],
+            "50": [
+              4,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          "median": 1.0,
+          "n": 4,
+          "total": 6,
+          "updated": 4
+        },
+        "later": {
+          "active": 26,
+          "best": 3,
+          "levels": {
+            "25": [
+              26,
+              13,
+              6,
+              1,
+              0
+            ],
+            "45": [
+              20,
+              10,
+              5,
+              0,
+              0
+            ],
+            "50": [
+              17,
+              9,
+              3,
+              0,
+              0
+            ]
+          },
+          "median": 1.0,
+          "n": 28,
+          "total": 35,
+          "updated": 18
+        },
+        "mixed": {
+          "negative": 4,
+          "positive": 25
+        },
+        "motion": [
+          [
+            0.2424209404437732,
+            201.67143637913276,
+            778.9086687773546,
+            7.78125
+          ],
+          [
+            0.18495547720542171,
+            113.65671799397046,
+            577.4403139995063,
+            5.65625
+          ]
+        ],
+        "moved": 16,
+        "reads": 1388,
+        "retained": 22,
+        "rooms": [
+          {
+            "active": 8,
+            "best": 1,
+            "levels": {
+              "25": [
+                8,
+                1,
+                0,
+                0,
+                0
+              ],
+              "45": [
+                5,
+                0,
+                0,
+                0,
+                0
+              ],
+              "50": [
+                3,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "median": 1.0,
+            "n": 8,
+            "total": 5,
+            "updated": 6
+          },
+          {
+            "active": 8,
+            "best": 1,
+            "levels": {
+              "25": [
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              "45": [
+                5,
+                0,
+                0,
+                0,
+                0
+              ],
+              "50": [
+                4,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "median": 1.0,
+            "n": 8,
+            "total": 5,
+            "updated": 6
+          },
+          {
+            "active": 8,
+            "best": 3,
+            "levels": {
+              "25": [
+                8,
+                7,
+                5,
+                1,
+                0
+              ],
+              "45": [
+                8,
+                6,
+                4,
+                0,
+                0
+              ],
+              "50": [
+                8,
+                6,
+                3,
+                0,
+                0
+              ]
+            },
+            "median": 2.5,
+            "n": 8,
+            "total": 18,
+            "updated": 6
+          },
+          {
+            "active": 6,
+            "best": 3,
+            "levels": {
+              "25": [
+                6,
+                6,
+                2,
+                1,
+                0
+              ],
+              "45": [
+                6,
+                5,
+                2,
+                0,
+                0
+              ],
+              "50": [
+                6,
+                4,
+                1,
+                0,
+                0
+              ]
+            },
+            "median": 2.0,
+            "n": 8,
+            "total": 13,
+            "updated": 4
+          }
+        ],
+        "starts": {
+          "early": 26,
+          "late": 4
+        },
+        "timing": {
+          "active": {
+            "n": 846,
+            "over_10_ms": 2,
+            "over_5_ms": 24,
+            "thread_ms": [
+              0.263516,
+              0.39739725000000004,
+              0.8120281999999913,
+              4.65934
+            ],
+            "wall_ms": [
+              0.269418,
+              1.27590025,
+              5.899082649999999,
+              25.964024
+            ]
+          },
+          "early": {
+            "n": 36,
+            "over_10_ms": 1,
+            "over_5_ms": 7,
+            "thread_ms": [
+              2.4131590000000003,
+              7.554899499999999,
+              8.690084949999997,
+              9.243058
+            ],
+            "wall_ms": [
+              2.437601,
+              8.062793,
+              16.571057649999986,
+              20.514333
+            ]
+          },
+          "late": {
+            "n": 6,
+            "over_10_ms": 1,
+            "over_5_ms": 1,
+            "thread_ms": [
+              2.9844714999999997,
+              45.21057625,
+              56.353081650000014,
+              59.138708
+            ],
+            "wall_ms": [
+              2.990493,
+              73.079865,
+              91.65270740000001,
+              96.295918
+            ]
+          },
+          "wait": {
+            "n": 522,
+            "over_10_ms": 2,
+            "over_5_ms": 9,
+            "thread_ms": [
+              0.187243,
+              0.34562465,
+              1.11418347,
+              5.518785
+            ],
+            "wall_ms": [
+              0.192211,
+              0.5689460499999995,
+              5.59822868,
+              39.901608
+            ]
+          }
+        }
+      }
+    }
+  },
+  "production_cpu": 1354.1867733459999
+}

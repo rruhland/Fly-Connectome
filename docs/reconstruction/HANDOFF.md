@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2125
+## Current checkpoint · December 31 · CL2131
+
+**On table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 857 dependency paths and 47 tests checked together. Offline research only. No physical profile, launcher, existing player or protected launch changes.
+
+**Typical play.** [CL2126](../../artifacts/cl2126_match_skill/README.md) gained eight returns on 267 historical development approaches. In 413 later approaches, three saved and four displaced. On three edge losses the vertical forecast was within 8 mm, but the intended blade was 27–69 mm below it and the measured blade another 24–49 mm below the optical estimate. Preserve the CL2095 reference. Median 11 on [the latest 24 fresh complete matches](../../artifacts/cl2120_low_matches/README.md). Learn recovery through arrival on matched early views and check the next approach.
+
+**Repeated lifts.** [CL2127](../../artifacts/cl2127_pitch_share/README.md) found a reversal of transfer performance with a change to the fitted blade tilt. Tilt, spin and optical alignment are difficult to separate. [CL2128](../../artifacts/cl2128_velocity_room/README.md) found 14 ordinary and 32 raised eight-lift sequences in 64 attempts apiece using much faster simulated requests and exact foresight. None fit the 60-read feedback window. [CL2130](../../artifacts/cl2130_power_practice/README.md) reached 15 and 20 triples with public feedback vs zero at the earlier increments. Clearing experience gave 15 and 18. On 32 higher dual MJPG offers the intermediate profile gave 27 openings and 14 triples. Most of the change came from allowing larger movements. None of the examined real sequences sustained those increments.
+
+**Before and after movement.** [CL2129](../../artifacts/cl2129_field_proof/README.md) reached 41 powered lifts vs 31 frozen in 32 simulated drops, up from 39 using the earlier onset. [Explore timing](../../artifacts/cl2129_field_proof/timing.html). Two of 48 visible supports and 14 of 16 hidden supports still triggered. A visual reversal cannot establish clearance. The faster controller's blade traveled up to 149 mm vertically after expiry. [CL2131](../../artifacts/cl2131_soft_stop/README.md) lowered the ordinary median from 70 to 11 mm but lost 13 of 15 triples. Preserve fresh motion and separately measure the consequence of an interruption at any time.
+
+## Earlier checkpoint · December 31 · CL2125
 
 **On table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 1,097 dependency paths and 62 tests verified together. Offline only. No hardware, private data, live launcher, motor settings, standard player or protected-launch changes.
 
