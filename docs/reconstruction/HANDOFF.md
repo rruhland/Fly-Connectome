@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL1979
+## Current checkpoint · December 31 · CL1988
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 105 joint tests passed and 582 referenced paths checked. No changes to a standard player, physical controls, launcher, settings or protected trial. Neither the overhead-assisted TT2260 comparisons nor any simulated drops qualify a physical player.
+
+**Complete games.** [CL1986](../../artifacts/cl1986_rival_random/README.md) verified 149 returns for high vs 107 for its frozen counterpart on 24 new starts. Median 4.5 vs 4. Above two 18 vs 15. Ordinary online also had median 4.5. [CL1987](../../artifacts/cl1987_rival_settle/README.md) then verified **median seven**, 20 above two and no zero on those same starts, with 181/181 replies. The [longer preparation](../../artifacts/cl1980_rally_handover/README.md) shortened nine games vs high, and rapid turns rose 3.37 to 4.72/s. Waiting and withdrawing account for 17 of 24 losses. New launches and independent reset controls under review. [CL1984](../../artifacts/cl1984_rival_rise/README.md) did not establish a benefit from revising the pitch after the cue.
+
+**Bouncing.** [CL1981](../../artifacts/cl1981_speed_curve/README.md) learned from the speed of visible rebounds. 536 vs 515 powers on 420 simulated releases with fitted response, 48 triples each. All 42 missing third powered contacts had passed beyond the disk. Check stationary false evidence before using this estimate. [CL1982](../../artifacts/cl1982_support_arc/README.md) reached 62 timely observations of 72 and eleven pairs, vs 34 timely and zero pairs for strict. A tilted face erased all five pairs in a separate comparison. No camera decision grants authority, including the later variant with zero false detections on visible holds. Hidden suspensions still fooled it. [CL1983](../../artifacts/cl1983_drift_practice/README.md) did not resolve the weak-response challenge.
+
+**Arm transfer.** [CL1985](../../artifacts/cl1985_echo_rate/README.md) carried response estimates from table play or publicly measured arms across 18 historical activations. Large steps plus online calibration predicted the first five changes with 1.10 counts of mean error vs 1.80 resetting, 1.14 cold carry. [CL1988](../../artifacts/cl1988_echo_motion/README.md) fed joint forecasts back to direct motor coefficients. It helped on quick simulated arms but fell behind the Desk motor on the fitted arm. Keep measured-response validation separate from whether the ball stays up.
+
+## Earlier checkpoint · December 31 · CL1979
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [ledger](continual-decisions.csv). 100 combined tests passed and 404 source and data paths verified, including the earlier pilot snapshot. No changes to standard players, physical controls, launcher, settings, live data or protected evaluation. These are public replay and development simulations.
 

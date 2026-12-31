@@ -1,0 +1,5 @@
+# Post-lock diagnostic · velocity evidence
+
+The primary motor and estimator in [the comparison](COMPARE.md) remain locked. Its tester discovered that imposing gravity on two short segments of a stationary ball mark yields a false inferred rebound near a moving face. This can affect memory from an enabled record. The estimator has no engagement or write authority.
+
+Test a separate evidence requirement. Retain a visual event only when the measured ball center descends at least 6 mm into its neighborhood and rises at least 5 mm above the local observed minimum. Require distinct delivered points more than 20 ms before and after, with both within 140 ms of the predicted turn and the observed minimum within 44 ms. Compare the original events to this extra test on fixed and steadily drifting marks with a moving face under different noise levels. Reuse the 384 calibration drops to quantify the number of matched events displaced. Preserve the adverse example. Report as a possible check for future work. The extra check does not affect any acting law, fit, comparison score or earlier archive.

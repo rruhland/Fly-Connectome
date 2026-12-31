@@ -1,0 +1,3 @@
+# Additional paired diagnostic after the hand entry result
+
+All six early-arc misses on the hand entry comparison occurred in three of the six settings with simulated frame loss. Replay all six lossy settings twice, once per pause, removing synthetic packet drops from both streams. Keep both camera clock generators, lighting, the MJPG detector, pose, hand, release and observer. This is an intervention within the simulator. The additional images can also change detector history and the ordering of exposure noise. Count recoveries and losses in the twelve matched offers. Do not change camera behavior outside this simulation or infer that packet loss alone caused a physical failure.

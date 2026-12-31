@@ -1,0 +1,3 @@
+# Post-comparison check of missing third returns
+
+After the fresh steady study, 42 of the 116 powered pairs on fitted responses had no fourth physical contact in the simulated record. Reissue the same commands from the same starts in the locked court. Inspect the first sample where the simulator ended free play and the preceding sample. Check for a missed disk crossing, a repeated contact inside the 45 ms refractory period, a ball below the floor, or the end of the horizon. Record both tangent components and radius at an outside crossing and at the last accepted contact. Separate crossings before and after expiry. Compare reset, CL1968 and the primary. Keep this as a separate mechanical diagnostic with no changes to actor, actions, gate or summary.

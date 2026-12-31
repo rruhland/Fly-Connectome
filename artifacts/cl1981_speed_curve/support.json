@@ -1,0 +1,97 @@
+{
+ "noise": [
+  {
+   "speed": 0.0,
+   "sigma": 0.0,
+   "n": 256,
+   "raw": 256,
+   "guard": 0
+  },
+  {
+   "speed": 0.0,
+   "sigma": 0.0005,
+   "n": 256,
+   "raw": 256,
+   "guard": 0
+  },
+  {
+   "speed": 0.0,
+   "sigma": 0.0014,
+   "n": 256,
+   "raw": 256,
+   "guard": 5
+  },
+  {
+   "speed": -0.12,
+   "sigma": 0.0,
+   "n": 256,
+   "raw": 256,
+   "guard": 0
+  },
+  {
+   "speed": -0.12,
+   "sigma": 0.0005,
+   "n": 256,
+   "raw": 256,
+   "guard": 0
+  },
+  {
+   "speed": -0.12,
+   "sigma": 0.0014,
+   "n": 256,
+   "raw": 256,
+   "guard": 0
+  },
+  {
+   "speed": 0.12,
+   "sigma": 0.0,
+   "n": 256,
+   "raw": 256,
+   "guard": 0
+  },
+  {
+   "speed": 0.12,
+   "sigma": 0.0005,
+   "n": 256,
+   "raw": 256,
+   "guard": 0
+  },
+  {
+   "speed": 0.12,
+   "sigma": 0.0014,
+   "n": 256,
+   "raw": 256,
+   "guard": 0
+  }
+ ],
+ "positive": [
+  [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    375
+   ]
+  ],
+  [
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    363
+   ]
+  ]
+ ],
+ "pins": {
+  "scripts/continual/speed_curve_support.py": "4683d855530d7a5e14c082950c344e3733098d60959e49ba13b3166291d9cb08",
+  "scripts/continual/speed_curve.py": "164147347ce966440e7c2d9f22a27c900657464b53921b0547d80d1619e20237",
+  "scripts/continual/speed_curve_calibration.py": "5b0dd11e5595958c1713129c561943052322b7447e530f4d023cb8c8377996db",
+  "artifacts/cl1981_speed_curve/calibration-198100.npz": "b532e2c3df403a0cb09f620cfff07b348c1e1ed7efbadcdc31bcb901042c95cf",
+  "artifacts/cl1981_speed_curve/EVIDENCE.md": "48730ba92df97efe2651dcf5619d44355a7c57493847ab0b1fc305f268966138"
+ },
+ "cpu": 19.14708637
+}
