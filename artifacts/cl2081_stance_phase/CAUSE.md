@@ -1,0 +1,3 @@
+# Scope of the crossed replay
+
+The phase crossover showed that 137 of 288 frozen-controller request histories changed at least one requested position when starting from the learned posture. Repeat the same diagnostic on CL2073 transfer rolls. For both motors, separately tabulate the subset where no relative reference needed clipping at the alternate initial posture through the whole attempt. A common command here means common changes from the respective stance. The absolute issued targets, posture and mechanical response can differ. These subsets are conditional on postures and observed movements, selected after seeing primary scores. They are not an estimate of total causal effect.

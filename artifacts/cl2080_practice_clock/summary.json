@@ -1,0 +1,1526 @@
+{
+  "practice": {
+    "CL2065": {
+      "offers": 14400,
+      "candidates": 644848,
+      "host": 578,
+      "late": 19563,
+      "offers_host": 427,
+      "offers_late": 2524,
+      "last_sample_max_s": -0.01
+    },
+    "CL2069": {
+      "offers": 12960,
+      "candidates": 573121,
+      "host": 490,
+      "late": 17471,
+      "offers_host": 372,
+      "offers_late": 2328,
+      "last_sample_max_s": -0.008333333333333333
+    }
+  },
+  "panels": {
+    "first": {
+      "timing": {
+        "offers": 480,
+        "candidates": 22163,
+        "host": 17,
+        "late": 692,
+        "last_sample_max_s": -0.023333333333333334,
+        "offers_host": 14,
+        "offers_late": 86
+      },
+      "models": {
+        "carry": {
+          "original": {
+            "mean": 2.3333333333333335,
+            "maximum": 4,
+            "counts": [
+              475,
+              410,
+              217,
+              18,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 2.2604166666666665,
+            "maximum": 4,
+            "counts": [
+              468,
+              396,
+              204,
+              17,
+              0
+            ]
+          },
+          "starts": [
+            480,
+            480
+          ],
+          "retimed": 19,
+          "changed": 193,
+          "receipts": 526,
+          "receipts_active": 506,
+          "changed_grade": 51,
+          "shifts": [
+            {
+              "gain": 2,
+              "lost": 9,
+              "net": -7,
+              "omit": -8
+            },
+            {
+              "gain": 7,
+              "lost": 21,
+              "net": -14,
+              "omit": -15
+            },
+            {
+              "gain": 9,
+              "lost": 22,
+              "net": -13,
+              "omit": -17
+            },
+            {
+              "gain": 1,
+              "lost": 2,
+              "net": -1,
+              "omit": -2
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        },
+        "reset": {
+          "original": {
+            "mean": 2.558333333333333,
+            "maximum": 5,
+            "counts": [
+              475,
+              415,
+              299,
+              38,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 2.4833333333333334,
+            "maximum": 5,
+            "counts": [
+              467,
+              402,
+              286,
+              36,
+              0
+            ]
+          },
+          "starts": [
+            480,
+            480
+          ],
+          "retimed": 19,
+          "changed": 77,
+          "receipts": 537,
+          "receipts_active": 517,
+          "changed_grade": 30,
+          "shifts": [
+            {
+              "gain": 0,
+              "lost": 8,
+              "net": -8,
+              "omit": -8
+            },
+            {
+              "gain": 3,
+              "lost": 16,
+              "net": -13,
+              "omit": -14
+            },
+            {
+              "gain": 3,
+              "lost": 16,
+              "net": -13,
+              "omit": -14
+            },
+            {
+              "gain": 2,
+              "lost": 4,
+              "net": -2,
+              "omit": -3
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        },
+        "frozen": {
+          "original": {
+            "mean": 2.5458333333333334,
+            "maximum": 4,
+            "counts": [
+              475,
+              408,
+              294,
+              45,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 2.464583333333333,
+            "maximum": 4,
+            "counts": [
+              467,
+              396,
+              278,
+              42,
+              0
+            ]
+          },
+          "starts": [
+            480,
+            480
+          ],
+          "retimed": 19,
+          "changed": 67,
+          "receipts": 544,
+          "receipts_active": 524,
+          "changed_grade": 32,
+          "shifts": [
+            {
+              "gain": 0,
+              "lost": 8,
+              "net": -8,
+              "omit": -8
+            },
+            {
+              "gain": 5,
+              "lost": 17,
+              "net": -12,
+              "omit": -13
+            },
+            {
+              "gain": 1,
+              "lost": 17,
+              "net": -16,
+              "omit": -17
+            },
+            {
+              "gain": 1,
+              "lost": 4,
+              "net": -3,
+              "omit": -4
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        },
+        "erase": {
+          "original": {
+            "mean": 2.245833333333333,
+            "maximum": 4,
+            "counts": [
+              474,
+              419,
+              179,
+              6,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 2.1625,
+            "maximum": 4,
+            "counts": [
+              466,
+              402,
+              164,
+              6,
+              0
+            ]
+          },
+          "starts": [
+            480,
+            480
+          ],
+          "retimed": 19,
+          "changed": 197,
+          "receipts": 498,
+          "receipts_active": 478,
+          "changed_grade": 52,
+          "shifts": [
+            {
+              "gain": 2,
+              "lost": 10,
+              "net": -8,
+              "omit": -9
+            },
+            {
+              "gain": 5,
+              "lost": 22,
+              "net": -17,
+              "omit": -18
+            },
+            {
+              "gain": 9,
+              "lost": 24,
+              "net": -15,
+              "omit": -16
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        },
+        "independent": {
+          "original": {
+            "mean": 2.1375,
+            "maximum": 3,
+            "counts": [
+              476,
+              408,
+              142,
+              0,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 2.058333333333333,
+            "maximum": 3,
+            "counts": [
+              467,
+              390,
+              131,
+              0,
+              0
+            ]
+          },
+          "starts": [
+            480,
+            480
+          ],
+          "retimed": 19,
+          "changed": 62,
+          "receipts": 483,
+          "receipts_active": 463,
+          "changed_grade": 32,
+          "shifts": [
+            {
+              "gain": 0,
+              "lost": 9,
+              "net": -9,
+              "omit": -9
+            },
+            {
+              "gain": 1,
+              "lost": 19,
+              "net": -18,
+              "omit": -19
+            },
+            {
+              "gain": 4,
+              "lost": 15,
+              "net": -11,
+              "omit": -12
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        }
+      }
+    },
+    "varied": {
+      "timing": {
+        "offers": 480,
+        "candidates": 21014,
+        "host": 27,
+        "late": 776,
+        "last_sample_max_s": -0.01,
+        "offers_host": 21,
+        "offers_late": 88
+      },
+      "models": {
+        "carry": {
+          "original": {
+            "mean": 1.0,
+            "maximum": 5,
+            "counts": [
+              341,
+              101,
+              31,
+              6,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 0.975,
+            "maximum": 5,
+            "counts": [
+              333,
+              100,
+              28,
+              6,
+              0
+            ]
+          },
+          "starts": [
+            480,
+            480
+          ],
+          "retimed": 26,
+          "changed": 180,
+          "receipts": 420,
+          "receipts_active": 401,
+          "changed_grade": 18,
+          "shifts": [
+            {
+              "gain": 1,
+              "lost": 9,
+              "net": -8,
+              "omit": -9
+            },
+            {
+              "gain": 3,
+              "lost": 4,
+              "net": -1,
+              "omit": -2
+            },
+            {
+              "gain": 0,
+              "lost": 3,
+              "net": -3,
+              "omit": -3
+            },
+            {
+              "gain": 1,
+              "lost": 1,
+              "net": 0,
+              "omit": -1
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        },
+        "reset": {
+          "original": {
+            "mean": 0.9895833333333334,
+            "maximum": 5,
+            "counts": [
+              337,
+              100,
+              30,
+              7,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 0.9645833333333333,
+            "maximum": 5,
+            "counts": [
+              330,
+              99,
+              27,
+              6,
+              0
+            ]
+          },
+          "starts": [
+            480,
+            480
+          ],
+          "retimed": 26,
+          "changed": 72,
+          "receipts": 422,
+          "receipts_active": 403,
+          "changed_grade": 20,
+          "shifts": [
+            {
+              "gain": 2,
+              "lost": 9,
+              "net": -7,
+              "omit": -8
+            },
+            {
+              "gain": 5,
+              "lost": 6,
+              "net": -1,
+              "omit": -2
+            },
+            {
+              "gain": 0,
+              "lost": 3,
+              "net": -3,
+              "omit": -3
+            },
+            {
+              "gain": 0,
+              "lost": 1,
+              "net": -1,
+              "omit": -1
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        },
+        "frozen": {
+          "original": {
+            "mean": 0.9895833333333334,
+            "maximum": 5,
+            "counts": [
+              338,
+              98,
+              29,
+              9,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 0.9666666666666667,
+            "maximum": 5,
+            "counts": [
+              331,
+              97,
+              27,
+              8,
+              0
+            ]
+          },
+          "starts": [
+            480,
+            480
+          ],
+          "retimed": 26,
+          "changed": 70,
+          "receipts": 424,
+          "receipts_active": 405,
+          "changed_grade": 17,
+          "shifts": [
+            {
+              "gain": 2,
+              "lost": 9,
+              "net": -7,
+              "omit": -8
+            },
+            {
+              "gain": 4,
+              "lost": 5,
+              "net": -1,
+              "omit": -2
+            },
+            {
+              "gain": 0,
+              "lost": 2,
+              "net": -2,
+              "omit": -2
+            },
+            {
+              "gain": 0,
+              "lost": 1,
+              "net": -1,
+              "omit": -1
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        },
+        "erase": {
+          "original": {
+            "mean": 0.9854166666666667,
+            "maximum": 5,
+            "counts": [
+              341,
+              100,
+              25,
+              6,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 0.9604166666666667,
+            "maximum": 5,
+            "counts": [
+              332,
+              100,
+              23,
+              5,
+              0
+            ]
+          },
+          "starts": [
+            480,
+            480
+          ],
+          "retimed": 26,
+          "changed": 184,
+          "receipts": 416,
+          "receipts_active": 397,
+          "changed_grade": 19,
+          "shifts": [
+            {
+              "gain": 2,
+              "lost": 11,
+              "net": -9,
+              "omit": -11
+            },
+            {
+              "gain": 3,
+              "lost": 3,
+              "net": 0,
+              "omit": -1
+            },
+            {
+              "gain": 2,
+              "lost": 4,
+              "net": -2,
+              "omit": -3
+            },
+            {
+              "gain": 0,
+              "lost": 1,
+              "net": -1,
+              "omit": -1
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        },
+        "independent": {
+          "original": {
+            "mean": 0.9770833333333333,
+            "maximum": 4,
+            "counts": [
+              345,
+              96,
+              24,
+              4,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 0.9479166666666666,
+            "maximum": 4,
+            "counts": [
+              334,
+              93,
+              24,
+              4,
+              0
+            ]
+          },
+          "starts": [
+            480,
+            480
+          ],
+          "retimed": 26,
+          "changed": 70,
+          "receipts": 414,
+          "receipts_active": 395,
+          "changed_grade": 15,
+          "shifts": [
+            {
+              "gain": 0,
+              "lost": 11,
+              "net": -11,
+              "omit": -11
+            },
+            {
+              "gain": 2,
+              "lost": 5,
+              "net": -3,
+              "omit": -4
+            },
+            {
+              "gain": 1,
+              "lost": 1,
+              "net": 0,
+              "omit": -1
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        }
+      }
+    },
+    "shift": {
+      "timing": {
+        "offers": 960,
+        "candidates": 42221,
+        "host": 32,
+        "late": 1268,
+        "last_sample_max_s": -0.011666666666666667,
+        "offers_host": 25,
+        "offers_late": 172
+      },
+      "models": {
+        "demo-carry": {
+          "original": {
+            "mean": 0.9604166666666667,
+            "maximum": 5,
+            "counts": [
+              634,
+              209,
+              61,
+              17,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 0.9364583333333333,
+            "maximum": 5,
+            "counts": [
+              621,
+              201,
+              59,
+              17,
+              0
+            ]
+          },
+          "starts": [
+            960,
+            958
+          ],
+          "retimed": 40,
+          "changed": 306,
+          "receipts": 656,
+          "receipts_active": 601,
+          "changed_grade": 35,
+          "shifts": [
+            {
+              "gain": 3,
+              "lost": 16,
+              "net": -13,
+              "omit": -14
+            },
+            {
+              "gain": 5,
+              "lost": 13,
+              "net": -8,
+              "omit": -9
+            },
+            {
+              "gain": 2,
+              "lost": 4,
+              "net": -2,
+              "omit": -3
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        },
+        "demo-frozen": {
+          "original": {
+            "mean": 0.975,
+            "maximum": 5,
+            "counts": [
+              635,
+              219,
+              59,
+              20,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 0.9427083333333334,
+            "maximum": 5,
+            "counts": [
+              620,
+              207,
+              55,
+              20,
+              0
+            ]
+          },
+          "starts": [
+            960,
+            958
+          ],
+          "retimed": 40,
+          "changed": 128,
+          "receipts": 665,
+          "receipts_active": 610,
+          "changed_grade": 29,
+          "shifts": [
+            {
+              "gain": 0,
+              "lost": 15,
+              "net": -15,
+              "omit": -15
+            },
+            {
+              "gain": 2,
+              "lost": 14,
+              "net": -12,
+              "omit": -13
+            },
+            {
+              "gain": 0,
+              "lost": 4,
+              "net": -4,
+              "omit": -4
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        },
+        "demo-reset": {
+          "original": {
+            "mean": 0.9614583333333333,
+            "maximum": 5,
+            "counts": [
+              632,
+              215,
+              58,
+              16,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 0.9270833333333334,
+            "maximum": 5,
+            "counts": [
+              617,
+              201,
+              54,
+              16,
+              0
+            ]
+          },
+          "starts": [
+            960,
+            958
+          ],
+          "retimed": 40,
+          "changed": 133,
+          "receipts": 661,
+          "receipts_active": 606,
+          "changed_grade": 31,
+          "shifts": [
+            {
+              "gain": 0,
+              "lost": 15,
+              "net": -15,
+              "omit": -15
+            },
+            {
+              "gain": 2,
+              "lost": 16,
+              "net": -14,
+              "omit": -15
+            },
+            {
+              "gain": 0,
+              "lost": 4,
+              "net": -4,
+              "omit": -4
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        },
+        "zero-carry": {
+          "original": {
+            "mean": 0.9708333333333333,
+            "maximum": 5,
+            "counts": [
+              626,
+              217,
+              70,
+              16,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 0.9458333333333333,
+            "maximum": 5,
+            "counts": [
+              612,
+              215,
+              64,
+              15,
+              0
+            ]
+          },
+          "starts": [
+            960,
+            958
+          ],
+          "retimed": 40,
+          "changed": 320,
+          "receipts": 662,
+          "receipts_active": 607,
+          "changed_grade": 50,
+          "shifts": [
+            {
+              "gain": 5,
+              "lost": 19,
+              "net": -14,
+              "omit": -15
+            },
+            {
+              "gain": 8,
+              "lost": 10,
+              "net": -2,
+              "omit": -4
+            },
+            {
+              "gain": 5,
+              "lost": 11,
+              "net": -6,
+              "omit": -8
+            },
+            {
+              "gain": 2,
+              "lost": 3,
+              "net": -1,
+              "omit": -2
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        },
+        "zero-frozen": {
+          "original": {
+            "mean": 0.9572916666666667,
+            "maximum": 5,
+            "counts": [
+              629,
+              212,
+              59,
+              16,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 0.9322916666666666,
+            "maximum": 5,
+            "counts": [
+              613,
+              205,
+              58,
+              16,
+              0
+            ]
+          },
+          "starts": [
+            960,
+            958
+          ],
+          "retimed": 40,
+          "changed": 125,
+          "receipts": 652,
+          "receipts_active": 597,
+          "changed_grade": 27,
+          "shifts": [
+            {
+              "gain": 0,
+              "lost": 16,
+              "net": -16,
+              "omit": -16
+            },
+            {
+              "gain": 3,
+              "lost": 10,
+              "net": -7,
+              "omit": -8
+            },
+            {
+              "gain": 0,
+              "lost": 1,
+              "net": -1,
+              "omit": -1
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        },
+        "zero-reset": {
+          "original": {
+            "mean": 0.9697916666666667,
+            "maximum": 5,
+            "counts": [
+              632,
+              213,
+              65,
+              18,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 0.94375,
+            "maximum": 5,
+            "counts": [
+              616,
+              207,
+              62,
+              18,
+              0
+            ]
+          },
+          "starts": [
+            960,
+            958
+          ],
+          "retimed": 40,
+          "changed": 133,
+          "receipts": 657,
+          "receipts_active": 602,
+          "changed_grade": 27,
+          "shifts": [
+            {
+              "gain": 0,
+              "lost": 16,
+              "net": -16,
+              "omit": -16
+            },
+            {
+              "gain": 3,
+              "lost": 9,
+              "net": -6,
+              "omit": -7
+            },
+            {
+              "gain": 1,
+              "lost": 4,
+              "net": -3,
+              "omit": -4
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        },
+        "previous-carry": {
+          "original": {
+            "mean": 0.9625,
+            "maximum": 5,
+            "counts": [
+              629,
+              206,
+              70,
+              17,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 0.9270833333333334,
+            "maximum": 5,
+            "counts": [
+              611,
+              198,
+              64,
+              15,
+              0
+            ]
+          },
+          "starts": [
+            960,
+            958
+          ],
+          "retimed": 40,
+          "changed": 318,
+          "receipts": 646,
+          "receipts_active": 591,
+          "changed_grade": 45,
+          "shifts": [
+            {
+              "gain": 1,
+              "lost": 19,
+              "net": -18,
+              "omit": -18
+            },
+            {
+              "gain": 7,
+              "lost": 15,
+              "net": -8,
+              "omit": -9
+            },
+            {
+              "gain": 1,
+              "lost": 7,
+              "net": -6,
+              "omit": -7
+            },
+            {
+              "gain": 2,
+              "lost": 4,
+              "net": -2,
+              "omit": -2
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        },
+        "previous-frozen": {
+          "original": {
+            "mean": 0.9385416666666667,
+            "maximum": 4,
+            "counts": [
+              621,
+              203,
+              62,
+              15,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 0.9083333333333333,
+            "maximum": 4,
+            "counts": [
+              606,
+              193,
+              59,
+              14,
+              0
+            ]
+          },
+          "starts": [
+            960,
+            958
+          ],
+          "retimed": 40,
+          "changed": 120,
+          "receipts": 654,
+          "receipts_active": 599,
+          "changed_grade": 24,
+          "shifts": [
+            {
+              "gain": 0,
+              "lost": 15,
+              "net": -15,
+              "omit": -15
+            },
+            {
+              "gain": 2,
+              "lost": 12,
+              "net": -10,
+              "omit": -11
+            },
+            {
+              "gain": 0,
+              "lost": 3,
+              "net": -3,
+              "omit": -3
+            },
+            {
+              "gain": 0,
+              "lost": 1,
+              "net": -1,
+              "omit": -1
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        },
+        "previous-reset": {
+          "original": {
+            "mean": 0.9479166666666666,
+            "maximum": 5,
+            "counts": [
+              618,
+              203,
+              70,
+              16,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 0.91875,
+            "maximum": 5,
+            "counts": [
+              603,
+              195,
+              66,
+              15,
+              0
+            ]
+          },
+          "starts": [
+            960,
+            958
+          ],
+          "retimed": 40,
+          "changed": 127,
+          "receipts": 646,
+          "receipts_active": 591,
+          "changed_grade": 27,
+          "shifts": [
+            {
+              "gain": 0,
+              "lost": 15,
+              "net": -15,
+              "omit": -15
+            },
+            {
+              "gain": 3,
+              "lost": 11,
+              "net": -8,
+              "omit": -9
+            },
+            {
+              "gain": 0,
+              "lost": 4,
+              "net": -4,
+              "omit": -4
+            },
+            {
+              "gain": 0,
+              "lost": 1,
+              "net": -1,
+              "omit": -1
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        },
+        "start-carry": {
+          "original": {
+            "mean": 0.9916666666666667,
+            "maximum": 5,
+            "counts": [
+              646,
+              222,
+              65,
+              17,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 0.9645833333333333,
+            "maximum": 5,
+            "counts": [
+              627,
+              215,
+              64,
+              18,
+              0
+            ]
+          },
+          "starts": [
+            960,
+            958
+          ],
+          "retimed": 40,
+          "changed": 323,
+          "receipts": 638,
+          "receipts_active": 583,
+          "changed_grade": 43,
+          "shifts": [
+            {
+              "gain": 1,
+              "lost": 20,
+              "net": -19,
+              "omit": -20
+            },
+            {
+              "gain": 7,
+              "lost": 14,
+              "net": -7,
+              "omit": -8
+            },
+            {
+              "gain": 5,
+              "lost": 6,
+              "net": -1,
+              "omit": -3
+            },
+            {
+              "gain": 2,
+              "lost": 1,
+              "net": 1,
+              "omit": 0
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        },
+        "start-frozen": {
+          "original": {
+            "mean": 0.9645833333333333,
+            "maximum": 5,
+            "counts": [
+              639,
+              213,
+              58,
+              14,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 0.9322916666666666,
+            "maximum": 5,
+            "counts": [
+              622,
+              202,
+              56,
+              13,
+              0
+            ]
+          },
+          "starts": [
+            960,
+            958
+          ],
+          "retimed": 40,
+          "changed": 116,
+          "receipts": 640,
+          "receipts_active": 585,
+          "changed_grade": 31,
+          "shifts": [
+            {
+              "gain": 0,
+              "lost": 17,
+              "net": -17,
+              "omit": -17
+            },
+            {
+              "gain": 3,
+              "lost": 14,
+              "net": -11,
+              "omit": -12
+            },
+            {
+              "gain": 0,
+              "lost": 2,
+              "net": -2,
+              "omit": -2
+            },
+            {
+              "gain": 0,
+              "lost": 1,
+              "net": -1,
+              "omit": -1
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        },
+        "start-reset": {
+          "original": {
+            "mean": 0.965625,
+            "maximum": 5,
+            "counts": [
+              637,
+              214,
+              59,
+              15,
+              0
+            ]
+          },
+          "corrected": {
+            "mean": 0.9364583333333333,
+            "maximum": 5,
+            "counts": [
+              621,
+              203,
+              58,
+              15,
+              0
+            ]
+          },
+          "starts": [
+            960,
+            958
+          ],
+          "retimed": 40,
+          "changed": 126,
+          "receipts": 635,
+          "receipts_active": 580,
+          "changed_grade": 29,
+          "shifts": [
+            {
+              "gain": 1,
+              "lost": 17,
+              "net": -16,
+              "omit": -17
+            },
+            {
+              "gain": 2,
+              "lost": 13,
+              "net": -11,
+              "omit": -12
+            },
+            {
+              "gain": 0,
+              "lost": 1,
+              "net": -1,
+              "omit": -1
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            },
+            {
+              "gain": 0,
+              "lost": 0,
+              "net": 0,
+              "omit": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "pins": {
+    "scripts/continual/desk_fit48.py": "1ab052d99ef742d16270c7edbac18aa2b37e4a426b0720574b561b146e9dd339",
+    "scripts/continual/desk_lessons60_bank.py": "b8d4cbbff673edfec64cb1ed7e55be27ba4170ce86659d0f76f02abb8348c552",
+    "scripts/continual/fast_impact.cpp": "2da2528f6aa51e69547bbb0731cdbcc71e3888f9a1d37474dad612a5c4cbea81",
+    "scripts/continual/field_court.cpp": "523d62522a01059a1eb392abd0c715cf04363c6fb0dfece2ca415147e60c672d",
+    "scripts/continual/field_court.py": "2c53b3c26f889f26dd931bb0f81e2f1dd8bc58fd23bf9e5532781831296fab6a",
+    "scripts/continual/field_drops.py": "dff4c34b6e2299dfca3a5bdffa3babb7f6d5bf897c0858f4bdd7ebca4f01eca1",
+    "scripts/continual/field_rates_train.py": "a225be6d4f86f59366864f962455097cadb69d911bc39b76e660ffe0c33c3f12",
+    "scripts/continual/paddle_mirror.cpp": "4749217b88dfda452f9ac099c345751949a71a0fc02ab9148e0f88b2b92f375c",
+    "scripts/continual/practice_clock80.py": "0822c8e7c72e0842bbf452ce466205e9d295beceb96c7c55e1804799e85f9867",
+    "scripts/continual/response_rate39_bank.py": "14b2cf7527b4d3d17cdb74b6ae1dff21afd18cd5dda397ac1a7c133ff12657c8",
+    "scripts/continual/return_cycle65.cpp": "64a95932a752909cdf577577f7db630b69ef1b1f9c384e974274648cf7f3d97e",
+    "scripts/continual/return_cycle65.hpp": "cde26ece013db3b2589612a78a45520f1f89671fb3a81ad4bf4b5e290841d045",
+    "scripts/continual/return_cycle65_bank.py": "8c16d2ca4db680e006045d7398a7155968cebe7d6a5b8f55eaf452e7828ee0ff",
+    "scripts/continual/return_cycle65_fit.py": "a0d365f51f98bf24a87852ecdc626809575bfed30ae717f2a1153171e66cea6b",
+    "scripts/continual/return_cycle65_screen.py": "7a3ebf72f917f35835dd2297f17722a1553779675680442a67f2f6f416294599",
+    "scripts/continual/sliding_impact.inc": "4a78e3c78e598832335f5612824000b0c092d25277e8be835401b0bef1023e2c",
+    "scripts/continual/whole_drive69_screen.py": "9fc9f986821d427245db68cecf531dcfd34434e132424d29457f23a98517039c",
+    "scripts/continual/whole_drive69_train.py": "e36607d46bb4f29bc42d0af1e247b2a7b9fe62b395252dfef7c362e850dd39e7",
+    "artifacts/cl1938_steady_sessions/results.json.gz": "c3358bcb65f17436be37e643b29cf6cf4da12fc148d612536649b9123d49cf8c",
+    "artifacts/cl1939_directional_response/results.json.gz": "e833c9a6f1ca3e5f7cc38d4dac82c221644f719b95ea1f4c33f48ba379f566c5",
+    "artifacts/cl2019_receipt_court/motions.json.gz": "2f763f64350643fa35663f8f2ddccc15eb4e358673a3bd09e1187eb0755a4644",
+    "artifacts/cl2065_return_cycle/PROTOCOL.md": "2e2a34b867f505400610c211e0713a549d381d76f366944bb596403bfef25845",
+    "artifacts/cl2065_return_cycle/carry.npz": "71bad775f85133ee26994afef29bb0db81cd5a6e46bd0682c856ab1acc0a4f67",
+    "artifacts/cl2065_return_cycle/frozen.npz": "15e8cba2bc8620ed1e4ac713d0d96ffc2151b1110ad8688a70213811622ced41",
+    "artifacts/cl2065_return_cycle/held.npz": "f8f1d5c7842afcc6416605ef85b5adb4b47ea112ee68fbc98196b181f3292299",
+    "artifacts/cl2069_whole_drive/demo.npz": "a1710f0273e3aa09b9881df01a1a5eb7ecfcbae03126bbee4589432b3506cd0f",
+    "artifacts/cl2069_whole_drive/previous.npz": "398d45fdcfd67f553284b89c0934fee40fc1cc03921328494e8fe31e057e6c4a",
+    "artifacts/cl2069_whole_drive/results.npz": "88815281bd30e20785066caf31d19b3c79ead3fe34fba14f3e18786f1e1b0a7f",
+    "artifacts/cl2069_whole_drive/zero.npz": "afc916cdf726faae807a95fd83ac2ca8fcdbbba0096f3474ea20c95eaca966ad",
+    "artifacts/cl2080_practice_clock/PROTOCOL.md": "ab04076c0c470b98d7ca4599236b7693498c346ba93269b80cbcb04c7a99d15e"
+  },
+  "cpu": 26.650523125
+}

@@ -1,0 +1,5 @@
+# Post hoc mechanical attribution
+
+Requested after the combined development signals. The first softer transfer group had no pairs. Do not change the policy, releases, material or advancement after looking at these outcomes. Independently replay the carry and frozen-posture trials on all three development panels and the transfer set. For each, also replay its relative requested positions at the other controller's actual settled posture. Reapply both local and original reference, rate and braking limits. Preserve the active interval and all waits of the trajectory supplying the requests. Hold the reference at expiry.
+
+Verify both original replays before interpreting crossed movements. Count changes to issued targets caused by the bounds, later encounters after valid openings, powered runs and physical edge losses. Report direction and magnitude under both choices of recorded request history. A posture effect present only under one set of requests suggests an interaction. These are mechanical counterfactuals using already recorded movements. New cameras and receipts are not available to either learner here. No new policy performance claim.

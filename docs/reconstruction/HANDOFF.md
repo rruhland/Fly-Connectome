@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2076
+## Current checkpoint · December 31 · CL2084
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Verified 628 dependencies and 54 tests. All offline. No hardware, private data, launcher, motor setting, standard-player or protected-launch changes.
+
+**Independent matches.** [CL2077](../../artifacts/cl2077_rival_field/README.md) measured 5.5 median, 19/24 past two, 41 best, two immediate failures. All 180 legal shots returned, three fallback replies, no sampled intersection across 72 independent native replays. Frozen 5.5 and 20/24 past two, earlier online 5 and 19. Both gains in total disappear without the best contribution. Most misses followed contact, 19/24. Seek reliable outgoing speed and direction at the actually delivered pose. [CL2082](../../artifacts/cl2082_rally_shift/README.md) learned from failures as well as wins and improved 119 to 127 of 151 local returns. The measured-state player lost two third shots and had one table overlap. Frozen 126. Do not promote.
+
+**Learning the posture.** [CL2078](../../artifacts/cl2078_ready_images/README.md) tested two synthetic 640 × 480 MJPG streams. Forty pairs on 72 new offers vs 37 frozen. Nine on 64 desk offers vs eight neutral but four fewer openings. [CL2081](../../artifacts/cl2081_stance_phase/README.md) found 70 pairs on 288 new projected releases vs 49 fixed and 66 first lesson only. The substitute timing controller had 60. No tested arm earned a pair in 96 soft constant cases. [CL2080](../../artifacts/cl2080_practice_clock/README.md) removed the 3% of fast synthetic frames still processing at read time. CL2069's small triple gain disappeared. Use explicit delivery times.
+
+**From measured joints to a moving face.** [CL2079](../../artifacts/cl2079_wrist_clock/README.md) retained velocity on a 1 ms internal grid with no new feedback. It improved turn errors while missing all six sudden shoulder reversals. [CL2083](../../artifacts/cl2083_lift_budget/README.md) found insufficient speed on the current conservative signed model for steady 5 Hz equal-height hops at .65 effective rebound. No physical impossibility claim. [CL2084](../../artifacts/cl2084_blade_clock/README.md) separated gripper- and blade-only motion. Ball flight alone cannot tell which moved. Keep both and check wrist and side views. Test full release with the simulated preparation and measured movement. Do not infer safety from an unchanged encoder.
+
+## Earlier checkpoint · December 31 · CL2076
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Verified 385 dependencies and 30 tests. Public simulation only. No hardware, settings, launcher, protected launches, private inputs or standard players changed.
 

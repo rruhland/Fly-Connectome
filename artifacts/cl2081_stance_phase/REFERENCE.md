@@ -1,0 +1,5 @@
+# Additional controls for the earlier CL2073 motor
+
+The earlier reference on the 288 transfer drops appeared better at pairs than the proposed phase replacement. First and reversed posture updates were already included for the phase motor. Add the same controls for CL2073 and include zero posture and the earlier fixed −8. Keep ordinary CL2039 updates on in every arm. No changes to observation, pairing, incoming states, settling, active command restrictions, order or expiry. These are supplementary after observing the reference and its frozen-posture result. No new generalization claim on a new sample.
+
+Reissue all added histories from public observations and compare against the already recorded CL2073 updating and fixed-posture controls. Report active counts, wins gained and displaced, ordered changes, repeats of four, braking, and pair change after excluding the strongest installation. Check whether updating beats first-only on later offers, and whether a cumulative benefit emerges after switching the two camera poses and bias.
