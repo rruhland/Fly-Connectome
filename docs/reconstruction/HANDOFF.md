@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2014
+## Current checkpoint · December 31 · CL2017
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 417 distinct dependencies verified. 24 tests passed. No hardware, launcher, standard player or protected trials changed.
+
+**Full games.** [CL2017](../../artifacts/cl2017_rival_guarded/README.md) verified 187 and 203 legal returns on the earlier and next reused TT2260 rosters. Medians 7.5 and 6.5, 20 of 24 past two in each, zero and one immediate losses. Stock replay confirmed 186/187 and 203/203 replies, preserving the replacement serve. All seven previously affected games now clear at 480 Hz. Measured rapid turns increased 6.2% on next and neither total improvement vs CL2000 survived removing its best change. The assisted ball observations and additional overhead opponent view remain required. No new fresh score, motion certification or real-time result.
+
+**What to try.** [CL2015](../../artifacts/cl2015_rival_window/README.md) found an approach that saved four of 18 medial pressure returns locally, with a jerk cost. [CL2016](../../artifacts/cl2016_rival_cushion/README.md) retained every original award while reducing CL2010 command jerk and clearing all known local overlaps. Both used the same archives to revise earlier attempts. Evaluate them together with the four-read update through entire games. Test the ordinary player on unprepared follow-ups and the remaining first-shot failure.
+
+## Earlier checkpoint · December 31 · CL2014
 
 **Continuing on table-tennis.** [Research objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Checked 295 unique tracked dependencies and 58 tests across CL2010–2014. No standard player, reserved set, private data, hardware, launcher or settings change.
 
