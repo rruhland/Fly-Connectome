@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL1964
+## Current checkpoint · December 31 · CL1967
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 39 joint checks and 163 pins verified. No hardware, settings, launcher, standard player or sealed changes.
+
+**Simulated hand release.** [CL1965](../../artifacts/cl1965_release_optics/README.md) uses side and wrist views plus visible separation of both fingers. Across 72 rendered drops, 44 to 68 timely observations and 26 to 33 powered pairs. False cues fell from 80 to 25 of 144 holds. Every unresolved suspension triggered. Both Desk pairs disappeared at 50 mm rise. All oblique pinches and prior vertical releases missed. This presentation-specific observation cannot authorize motion.
+
+**Opponent-assisted anticipation.** [CL1966](../../artifacts/cl1966_rival_reach/README.md) combines an extra overhead public RGB lens with the assisted ball tracker and two direct contact motions. On CL914, 89 to 98 nominal and 84 to 90 stable of 113. Rapid joint turns 4.53 to 8.32/s on changed approaches. Full games mandatory. Preliminary whole-game comparison underway in CL1970 did not retain the gain. Keep original. [CL1967](../../artifacts/cl1967_rally_span/README.md) compared 130 physical replies with the existing Google DeepMind public data. Later spin 16 vs 55 rad/s and lateral speed .39 vs .78 m/s. Wider physically reachable variation is important independent of the current benchmark.
+
+## Earlier checkpoint · December 31 · CL1964
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Combined tests 37 passed. No hardware, settings, launcher, standard player or sealed changes.
 
