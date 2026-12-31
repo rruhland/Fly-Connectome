@@ -1,0 +1,191 @@
+{
+  "notice": "Offline only. Synthetic demonstrations and saved observations cannot authorize motion.",
+  "examples": true,
+  "records": [
+    {
+      "exchanges": 75,
+      "active": 56,
+      "terminal": true,
+      "written": 19,
+      "retained": 37,
+      "retained_endpoints": 37,
+      "moved_after_retained": 9,
+      "decision_frames": 39,
+      "terminal_frames": 1,
+      "missing_side": 4,
+      "missing_wrist": 7,
+      "repeated_wrist": 4,
+      "empty_reads": 38,
+      "host_to_read_ms": [
+        24.3,
+        37.63,
+        37.63
+      ],
+      "active_exchange_ms": [
+        19.0,
+        19.0,
+        19.0
+      ],
+      "active_ack_after_read_ms": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "first_motion_ms": {
+        "shoulder_pan": null,
+        "shoulder_lift": 66.67,
+        "elbow_flex": 66.67,
+        "wrist_flex": 33.33,
+        "wrist_roll": null
+      },
+      "opening_pitch_counts": 7,
+      "first_pitch_motion_ms": 33.33,
+      "strict_cue_ms": 0.0,
+      "cue_seen": true,
+      "visible_turns": 2,
+      "stale_reads": 36,
+      "proposal_reads": 22,
+      "different_issued": 19,
+      "first_difference_ms": 0.0,
+      "proposals_outside_local_bounds": 0,
+      "checkpoint_comparison": {
+        "motor": "quick",
+        "shared_reads": 22,
+        "changed_vs_broad": 8,
+        "first_changed_ms": 33.33,
+        "outside_local_bounds": 0,
+        "different_issued": 20
+      },
+      "outside_practiced_step": 0,
+      "stop": "expired",
+      "stopped_ms": 733.33,
+      "record_issues": [],
+      "unpaired": 0,
+      "motor_updates": 0
+    },
+    {
+      "exchanges": 75,
+      "active": 55,
+      "terminal": true,
+      "written": 15,
+      "retained": 40,
+      "retained_endpoints": 40,
+      "moved_after_retained": 10,
+      "decision_frames": 33,
+      "terminal_frames": 1,
+      "missing_side": 4,
+      "missing_wrist": 7,
+      "repeated_wrist": 4,
+      "empty_reads": 44,
+      "host_to_read_ms": [
+        25.63,
+        37.63,
+        37.63
+      ],
+      "active_exchange_ms": [
+        19.0,
+        19.0,
+        19.0
+      ],
+      "active_ack_after_read_ms": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "first_motion_ms": {
+        "shoulder_pan": null,
+        "shoulder_lift": 66.67,
+        "elbow_flex": 66.67,
+        "wrist_flex": 33.33,
+        "wrist_roll": null
+      },
+      "opening_pitch_counts": 7,
+      "first_pitch_motion_ms": 33.33,
+      "strict_cue_ms": 33.33,
+      "cue_seen": true,
+      "visible_turns": 1,
+      "stale_reads": 41,
+      "proposal_reads": 15,
+      "different_issued": 13,
+      "first_difference_ms": 0.0,
+      "proposals_outside_local_bounds": 0,
+      "checkpoint_comparison": {
+        "motor": "quick",
+        "shared_reads": 15,
+        "changed_vs_broad": 11,
+        "first_changed_ms": 33.33,
+        "outside_local_bounds": 0,
+        "different_issued": 15
+      },
+      "outside_practiced_step": 0,
+      "stop": "expired",
+      "stopped_ms": 533.33,
+      "record_issues": [],
+      "unpaired": 0,
+      "motor_updates": 0
+    },
+    {
+      "exchanges": 75,
+      "active": 54,
+      "terminal": false,
+      "written": 14,
+      "retained": 40,
+      "retained_endpoints": 39,
+      "moved_after_retained": 8,
+      "decision_frames": 34,
+      "terminal_frames": 0,
+      "missing_side": 5,
+      "missing_wrist": 9,
+      "repeated_wrist": 2,
+      "empty_reads": 43,
+      "host_to_read_ms": [
+        13.56,
+        37.56,
+        37.56
+      ],
+      "active_exchange_ms": [
+        19.0,
+        19.0,
+        19.0
+      ],
+      "active_ack_after_read_ms": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "first_motion_ms": {
+        "shoulder_pan": null,
+        "shoulder_lift": 66.67,
+        "elbow_flex": 66.67,
+        "wrist_flex": 33.33,
+        "wrist_roll": null
+      },
+      "opening_pitch_counts": 7,
+      "first_pitch_motion_ms": 33.33,
+      "strict_cue_ms": 0.0,
+      "cue_seen": true,
+      "visible_turns": 1,
+      "stale_reads": 41,
+      "proposal_reads": 15,
+      "different_issued": 15,
+      "first_difference_ms": 0.0,
+      "proposals_outside_local_bounds": 0,
+      "checkpoint_comparison": {
+        "motor": "quick",
+        "shared_reads": 15,
+        "changed_vs_broad": 11,
+        "first_changed_ms": 33.33,
+        "outside_local_bounds": 0,
+        "different_issued": 15
+      },
+      "outside_practiced_step": 0,
+      "stop": "expired",
+      "stopped_ms": 500.0,
+      "record_issues": [
+        "interrupted or unknown ending"
+      ],
+      "unpaired": 0,
+      "motor_updates": 0
+    }
+  ]
+}
