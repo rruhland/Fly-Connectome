@@ -1,0 +1,150 @@
+{
+  "synthetic": [
+    {
+      "exchanges": 75,
+      "waiting": 19,
+      "frames": 40,
+      "written": 19,
+      "retained": 37,
+      "terminal": true,
+      "valid_intervals": 56,
+      "complete": true,
+      "eligible": true,
+      "partial": false,
+      "unpaired": 0,
+      "reasons": [],
+      "empty": 38,
+      "multiple": 2,
+      "wrist_reuse": 4
+    },
+    {
+      "exchanges": 75,
+      "waiting": 20,
+      "frames": 34,
+      "written": 15,
+      "retained": 40,
+      "terminal": true,
+      "valid_intervals": 55,
+      "complete": true,
+      "eligible": true,
+      "partial": false,
+      "unpaired": 0,
+      "reasons": [],
+      "empty": 44,
+      "multiple": 2,
+      "wrist_reuse": 4
+    },
+    {
+      "exchanges": 75,
+      "waiting": 21,
+      "frames": 34,
+      "written": 14,
+      "retained": 40,
+      "terminal": false,
+      "valid_intervals": 53,
+      "complete": false,
+      "eligible": false,
+      "partial": false,
+      "unpaired": 0,
+      "reasons": [
+        "interrupted or unknown ending"
+      ],
+      "empty": 43,
+      "multiple": 2,
+      "wrist_reuse": 2
+    }
+  ],
+  "partial": [
+    {
+      "exchanges": 75,
+      "waiting": 19,
+      "frames": 40,
+      "written": null,
+      "retained": null,
+      "terminal": true,
+      "valid_intervals": 0,
+      "complete": false,
+      "eligible": false,
+      "partial": true,
+      "unpaired": 0,
+      "reasons": [
+        "partial evidence"
+      ]
+    },
+    {
+      "exchanges": 75,
+      "waiting": 20,
+      "frames": 34,
+      "written": null,
+      "retained": null,
+      "terminal": true,
+      "valid_intervals": 0,
+      "complete": false,
+      "eligible": false,
+      "partial": true,
+      "unpaired": 0,
+      "reasons": [
+        "partial evidence"
+      ]
+    },
+    {
+      "exchanges": 75,
+      "waiting": 21,
+      "frames": 34,
+      "written": null,
+      "retained": null,
+      "terminal": false,
+      "valid_intervals": 0,
+      "complete": false,
+      "eligible": false,
+      "partial": true,
+      "unpaired": 0,
+      "reasons": [
+        "partial evidence",
+        "interrupted or unknown ending"
+      ]
+    },
+    {
+      "exchanges": 75,
+      "waiting": 21,
+      "frames": 43,
+      "written": null,
+      "retained": null,
+      "terminal": false,
+      "valid_intervals": 0,
+      "complete": false,
+      "eligible": false,
+      "partial": true,
+      "unpaired": 0,
+      "reasons": [
+        "partial evidence",
+        "interrupted or unknown ending"
+      ]
+    },
+    {
+      "exchanges": 75,
+      "waiting": 20,
+      "frames": 42,
+      "written": null,
+      "retained": null,
+      "terminal": false,
+      "valid_intervals": 0,
+      "complete": false,
+      "eligible": false,
+      "partial": true,
+      "unpaired": 0,
+      "reasons": [
+        "partial evidence",
+        "interrupted or unknown ending"
+      ]
+    }
+  ],
+  "public_desk_65": {
+    "activations": 8,
+    "active_reads": 205,
+    "written": 161,
+    "optical": 225,
+    "timing_faults": 2,
+    "native_v3": false
+  }
+}

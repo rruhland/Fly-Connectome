@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL1949
+## Current checkpoint · December 31 · CL1953
+
+**Continuing.** [Objective and reserves](PLUG_AND_PLAY.md) · [decision log](continual-decisions.csv). Work on table-tennis. No hardware trials or device, launcher, setting, standard player or sealed changes. 113 tests passed on this group.
+
+**Mirror observed motion.** [CL1950](../../artifacts/cl1950_measured_mirror/README.md) interpolates completed encoder readings for an offline simulated arm. On 413 exchanges, median time to 5 mm lift was 100 ms vs 33 ms for perfect following of issued targets. Motion exceeded 1 mm on 47 of 101 no-write intervals. Simulated timings fit both visible lows on six of eight attempts at one assumed exposure age but only two agreed on position as well. Either tilt or spin can explain drift. A retrospective reference cannot supply a current trigger.
+
+**Training and replay.** [CL1952](../../artifacts/cl1952_field_receipts/README.md) reads Ready v3 observations before actual acknowledgments. 225 synthetic exchanges, 164 complete active intervals, an interrupted attempt excluded from learning. [CL1953](../../artifacts/cl1953_field_court/README.md) exposes an interactive simulation starting from a stationary hold or an archived state. Exact contact parity on 446 archival and 579 speed-dependent comparisons. Use separate causal camera and encoder emulation. No controller should consume simulator rows.
+
+**Table.** [CL1951](../../artifacts/cl1951_high_window/README.md) an early high forehand reached two previously missed balls but displaced two stable returns. All three variants tied ordinary 89/113 and neither save held at both perturbed heights. Keep ordinary. No fresh match claim. The fresh complete baseline is median five with the assisted tracker in CL1790.
+
+## Earlier checkpoint · December 31 · CL1949
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). December 27 research verified December 31, 350 tests passed. No hardware, launcher, settings, standard player or sealed changes. The December 31 priorities are a usable SO-101 trial through continual learning, real encoder movements mirrored into simulation, and substantial improvement in the median of varied random matches. Use a stationary Ready as the first practical baseline. Separate virtual or deliberate calibration from that result.
 
