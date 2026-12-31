@@ -1,0 +1,63 @@
+{
+  "best": 553,
+  "chosen": [
+    2348,
+    2873,
+    2960,
+    3945,
+    2126,
+    553,
+    154,
+    2723
+  ],
+  "fields": [
+    "age_ms",
+    "scale",
+    "tilt_deg",
+    "spin_x",
+    "body",
+    "mu",
+    "elastic",
+    "damping",
+    "recoil"
+  ],
+  "observations": [
+    "cost",
+    "joint",
+    "covered",
+    "horizontal",
+    "vertical",
+    "first_ms",
+    "second_ms",
+    "first_speed",
+    "first_ratio",
+    "second_speed",
+    "second_ratio",
+    "drift",
+    "second",
+    "valid"
+  ],
+  "pins": {
+    "scripts/continual/desk_cameras.py": "e9f4b4e4a4c5036335f5a984b5bf22d346916f7b0d8dfcc14c992562558f5047",
+    "scripts/continual/desk_fit48.py": "1ab052d99ef742d16270c7edbac18aa2b37e4a426b0720574b561b146e9dd339",
+    "scripts/continual/fast_impact.cpp": "2da2528f6aa51e69547bbb0731cdbcc71e3888f9a1d37474dad612a5c4cbea81",
+    "scripts/continual/field_court.cpp": "523d62522a01059a1eb392abd0c715cf04363c6fb0dfece2ca415147e60c672d",
+    "scripts/continual/field_court.py": "2c53b3c26f889f26dd931bb0f81e2f1dd8bc58fd23bf9e5532781831296fab6a",
+    "scripts/continual/field_drops.py": "dff4c34b6e2299dfca3a5bdffa3babb7f6d5bf897c0858f4bdd7ebca4f01eca1",
+    "scripts/continual/measured_mirror.py": "02d9177f6ca28a1efcb30687776b6d35e60a3c6105cba41daf923110ce317996",
+    "scripts/continual/measured_mirror_score.py": "725375e0b3e92df6353d040db3ae0bba8cb581ac1514515e45679d46f594681a",
+    "scripts/continual/paddle_mirror.cpp": "4749217b88dfda452f9ac099c345751949a71a0fc02ab9148e0f88b2b92f375c",
+    "scripts/continual/paddle_mirror.py": "41fcdc35a4ef9b81360eb8bf8f0a8bad668e832ab7b536d9ee167d4750aad608",
+    "scripts/continual/sliding_impact.inc": "4a78e3c78e598832335f5612824000b0c092d25277e8be835401b0bef1023e2c",
+    "artifacts/cl1938_steady_sessions/results.json.gz": "c3358bcb65f17436be37e643b29cf6cf4da12fc148d612536649b9123d49cf8c",
+    "artifacts/cl1939_directional_response/results.json.gz": "e833c9a6f1ca3e5f7cc38d4dac82c221644f719b95ea1f4c33f48ba379f566c5",
+    "artifacts/cl2048_desk_fit/PROTOCOL.md": "644fa48e6405f7901abdb9c900ceabef336b62f016a5b12749a93f0abc884a37",
+    "artifacts/cl2048_desk_fit/fit.npz": "cbdef1b0ae925f089c701d77d28776d43cbd92bf6c490fd71a478ea5c6716d85"
+  },
+  "public": {
+    "aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91:artifacts/real_bouncing/desk65/readings.csv": "51d398bea6233bae466690045d460c6696e69ab07e6838a22b85e893bf622720",
+    "aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91:artifacts/real_bouncing/desk65/optical.csv": "a7e384daead46b4610fbd3bc2dbfeda9fc7d6a2a8bd225dc283c314d50ecdce8",
+    "aa3cc1bef6b00afbc245c7d67bfe72e262ec0a91:artifacts/real_bouncing/desk65/attempts.csv": "6439110e041c914da675e3a4b0ce84495cf7e151085394f55caa335954d5eb99"
+  },
+  "cpu": 3.561922854
+}

@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2044
+## Current checkpoint · December 31 · CL2048
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Checked 22 tests and 345 distinct dependencies. Offline only. Hardware, launcher, private data, protected starts and standard players unchanged.
+
+**What the real arm can tell us.** [CL2048](../../artifacts/cl2048_desk_fit/README.md) drove the simulation with measured motion from eight public Desk recordings. A fit on four raised combined optical matches from one to three on the other four. Median drift +2.16 vs +2.41 observed held radii. Timing was worse, other settings also fit and an earlier hypothesis had lower later cost. Take the entire shortlist into free drops, without changing a physical setting. In [CL2046](../../artifacts/cl2046_sight_play/README.md) the earlier camera cue produced movement before landing in 37 vs 22 of 60 simulated offers but still six pairs and no triples. The arm moved down faster at contact. Test the first direction.
+
+**The next point.** [CL2045](../../artifacts/cl2045_rival_reply/README.md) checked 120 high-drive continuations with reactive vision. The best alternative traded three gains for three losses. Updating the conditional movement under changing observations is worth more investigation. [CL2047](../../artifacts/cl2047_rival_clear/README.md) raised the known edge-roster clearance from −.35 to +1.21 mm using measured joint lag. All nominal and shifted grades were preserved over 124 local drives. Use it in the next full test with independent geometry checks.
+
+## Earlier checkpoint · December 31 · CL2044
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Checked 21 tests and 528 distinct dependencies. Offline studies only. No hardware, launcher, private data, protected trials or established player changes.
 
