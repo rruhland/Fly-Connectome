@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2017
+## Current checkpoint · December 31 · CL2019
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 23 tests and 76 dependency paths verified. No hardware, live launcher, protected rosters, standard player or motor settings changed.
+
+**Ready records.** [CL2018](../../artifacts/cl2018_ready_edge/README.md) provides a standalone offline CL1992 reviewer. Independently reissued 14,400 simulated decisions and compared retained estimates across 240 offers with and without a static angle. On the synthetic v3 example, learning changed 8 of 15 shared reads on the second offer. The interrupted third record added no memory. No physical contact inference.
+
+**Interactive virtual arm.** [CL2019](../../artifacts/cl2019_receipt_court/README.md) turns a signed response learned from the first ten historical movements into a simulator that can accept new targets. Encoder error 4.04 to 2.37 counts on the next eight, vs 2.05 for the older signed fit. Three actuator versions match all 18 old movements but differ at the opening of every active CL1992 drop. On 32 simulated offers, totals 30 to 39 across those assumptions. Retaining earlier experience saved two to three powers on two of the models and lost one on the third. Use actual policy movement to learn the response on the next attempt. Do not assume the physical opening law from the archived withdrawals.
+
+## Earlier checkpoint · December 31 · CL2017
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 417 distinct dependencies verified. 24 tests passed. No hardware, launcher, standard player or protected trials changed.
 
