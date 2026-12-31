@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2087
+## Current checkpoint · December 31 · CL2090
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). All offline. 522 dependency paths, 16 tests. No hardware, private data, launcher, motor setting, standard-player or protected-launch changes. Current whole-match result remains [CL2077](../../artifacts/cl2077_rival_field/README.md). Use the [offline Ready reviewer](../../artifacts/cl2085_ready_transfer/README.md) for copied records only.
+
+**A transferable lesson with a specific failure.** [CL2090](../../artifacts/cl2090_measured_posture/README.md) started neutral and learned measured displacement. On 192 new simulated offers 79 powered pairs and 43 triples vs 62 and 27 at neutral. After freezing posture at the first usable lesson 74 and 38. In four reconstructions closer to the historical desk, every version of the new updating arm lost openings vs neutral. When grip, blade and camera all pitched there were zero pairs. [CL2089](../../artifacts/cl2089_active_posture/README.md) found a median 47 ms to first impact at activation, too late for the corrections tested to steer that first rebound consistently. Separate blade response from camera effects and train active vertical movement across those shifts.
+
+**Opening misses.** [CL2088](../../artifacts/cl2088_rally_serve/README.md) reached all 96 historical openings but displaced stable returns and crossed the table once on a later movement. The locked 24-opening transfer still missed both central arrivals. Both hit the rim well after the expected travel to the reference plane. Test contact heights, closures and delivered velocities across arrivals.
+
+## Earlier checkpoint · December 31 · CL2087
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). All offline, 111 dependencies and 33 tests. No hardware, private data, launcher, motor setting, standard-player or protected-launch changes. Latest independent match result remains [CL2077](../../artifacts/cl2077_rival_field/README.md).
 
