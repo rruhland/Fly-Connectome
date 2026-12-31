@@ -1,0 +1,3 @@
+# CL2013 · Preserve the last recorded strike on a clearance stop
+
+The next panel stopped at zero-based 5, 0, 7. CL2007 had already reproduced this exact return and recorded the difference. The stock motion received the award in the game. The local engine followed the arm through contact, then stopped at an intersection with the table. Thus its 29 measured rows extend **past** the 27-read check prefix. Count its local stop as a loss and its historical receipt separately. Require exact equality of stock measurements and all grades to CL2007 on all matched opportunities. Change no control, choice, scoring rule or cutoff.

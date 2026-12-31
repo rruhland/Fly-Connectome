@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2009
+## Current checkpoint · December 31 · CL2014
+
+**Continuing on table-tennis.** [Research objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Checked 295 unique tracked dependencies and 58 tests across CL2010–2014. No standard player, reserved set, private data, hardware, launcher or settings change.
+
+- **Measured motion in a virtual court.** [CL2014](../../artifacts/cl2014_paddle_mirror/README.md) accepts public pitch displacements and advances a ball over the already observed interval. On 18 recorded Desk 65 movements with 180 virtual backgrounds each, carry reduced first-rise prediction error from 18.2 to 7.64 mm relative to virtual play over measured motion. Cold 7.22, delay 9.79 and step correction 5.44 mm. This compares simulations. Physical hits, behavior after changing the action and unobserved intersample motion remain unknown.
+- **Practical bouncing.** [CL2011](../../artifacts/cl2011_small_wave/README.md) improved opening robustness and the number of turns, but cost eleven pairs on later simulated offers. [CL2012](../../artifacts/cl2012_roll_play/README.md) improved initial tilt error from 1.742° to .191° yet lost nine returns on 24 remounts. Keep CL1992 and CL2001 comparators. Test the timing of adjustment and subsequent lift.
+- **Wide returns.** [CL2010](../../artifacts/cl2010_rival_floor/README.md) avoided 13 previously observed local overlaps, at the expense of jerk and a nominal award from one earlier group. [CL2013](../../artifacts/cl2013_rival_share/README.md) saved one and two later isolated returns by revising the movement after four reads. The carried gain tied the stale one. Whole games and recovery clearance still needed. No new fresh evaluation.
+
+## Earlier checkpoint · December 31 · CL2009
 
 **Continuing on table-tennis.** [Research objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). All 92 targeted tests passed. Verified 464 tracked source and data paths. No change to standard players, reserved trials, launcher, hardware, calibration or the real-bouncing branch.
 
