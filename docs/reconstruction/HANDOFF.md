@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL1991
+## Current checkpoint · December 31 · CL1998
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 106 tests for CL1992–1998 passed and 702 tracked source and data paths checked across CL1989–1998. No hardware, launcher, settings, standard player or protected trials changed. For offline local record review see [Ready kit](../../artifacts/cl1972_ready_kit/README.md).
+
+**Fresh rallies.** [CL1993](../../artifacts/cl1993_rival_confirm/README.md) independently verified 24 new starts each with earlier high and settled preparation. **Median five vs 3.5, 19 vs 13 past two, one zero each and all 255 replies.** Settled gained 23 returns, 13 without its best change. Both use the additional overhead camera and assisted ball observations. More rapid turns and over-budget renders remain. [CL1996](../../artifacts/cl1996_rival_crop/README.md) brought the transfer lens p95 to 21.4 ms, but missed one detection. [CL1995](../../artifacts/cl1995_rival_symmetry/README.md) improved lateral prediction on old losses without gaining returns. Its local clearance guard also stopped one earlier CL1987 award. Keep full-body validation separate from native scoring. Test how wide play changes the next ball and how the arm recovers.
+
+**Bouncing.** [CL1992](../../artifacts/cl1992_edge_return/README.md) improved triples 41 to 67 in 420 fitted simulated drops with a level camera, and reduced openings 306 to 298. A 1.5° angle bias erased that gain. [CL1994](../../artifacts/cl1994_ready_orientation/README.md) identified indistinguishable installations. [CL1998](../../artifacts/cl1998_descent_reference/README.md) recovered the vertical from completed trajectories and reached under .1° mean error on later offers, with large failures before initial contact and at higher image noise. Test that in motion with camera changes. [CL1997](../../artifacts/cl1997_weak_room/README.md) found just one pair on 18 weak releases in a hindsight search. Firmer modeled contact and new movement yielded eight. This gives no evidence of the physical coefficient or authority to change the hardware.
+
+## Earlier checkpoint · December 31 · CL1991
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [ledger](continual-decisions.csv). No hardware, launcher, motor, standard controller or protected evaluation changes. Check native scores and physical clearance separately. A development replay identified a possible table overlap on settle game 23. No safety or hardware claim follows from the scoring proof.
 

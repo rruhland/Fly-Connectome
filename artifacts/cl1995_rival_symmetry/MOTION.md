@@ -1,0 +1,5 @@
+# CL1995 · Can lateral reflection change the movement effectively?
+
+The early reflected forecast improved lateral prediction on CL1986 and CL1987, but misses many high balls. Test the whole existing settle preparation from matched starts. Preserve existing high movements and an existing active preparation whenever the new estimate would fall back to idle. Compare changing lateral prediction only, changing the complete estimate online or without updating the new estimate, and revising a prior active movement only with a lateral change of 85 mm or more. Apply fresh predictions to idle arrivals in all revisions.
+
+Begin with ordinary CL1986 on 139 follow-ups. Check every actual shot and report gains and displaced legal returns. Then check high CL1986 and settle CL1987 for useful directions before whole-game play. The original players' histories overlap and these are historical development comparisons. Use CL1974 diagnostics with the same nominal setup and ±1 mm shift at the ordinary cue. The altered-height comparison replays the same chosen trajectory. Do not treat it as another online response. Do not look at CL1993 for training or selection.

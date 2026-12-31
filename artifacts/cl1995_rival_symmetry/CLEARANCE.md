@@ -1,0 +1,3 @@
+# CL1995 · Clearance discrepancy
+
+The first settle comparison stopped at zero-based (23,0,3). The isolated arm CAD guard detected the learner paddle passing into the table before the recorded nominal native contact. Keep the game proof and its score. Verify the recorded controls, actual poses and timings from the saved cut, and corroborate the guard stop with the existing policy and tape engines. Never override the guard. Report the example separately, excluding it consistently across all local branches and showing whether counting it against the new policy would reverse any conclusion. Abort on any further disagreement. This rule was added after seeing this discrepancy and before completing the settle replay.

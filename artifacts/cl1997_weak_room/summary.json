@@ -1,0 +1,1610 @@
+{
+  "data": {
+    "curve": {
+      "n": 18,
+      "armed": 17,
+      "first": 0,
+      "powers": 9,
+      "median": 0.5,
+      "peak": 1,
+      "runs": [
+        9,
+        0,
+        0,
+        0,
+        0
+      ],
+      "strict": [
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "through_end": [
+        9,
+        0,
+        0,
+        0,
+        0
+      ],
+      "issued": [
+        0.18807143553873065,
+        120.0487232916356,
+        602.9921273746018,
+        2.9722222222222223
+      ],
+      "measured": [
+        0.1436733486194005,
+        70.22283709898734,
+        464.5957738142423,
+        2.9444444444444446
+      ],
+      "coast": 4.847361472181299,
+      "travel": 32.111111111111114,
+      "coast_mm": 4.872652425896448,
+      "directions": 17,
+      "constant": [
+        2,
+        0,
+        0
+      ],
+      "dependent": [
+        7,
+        0,
+        0
+      ],
+      "ambiguous_drift": [
+        5,
+        0,
+        0
+      ],
+      "fifty": 5,
+      "timing": [
+        7,
+        0,
+        0
+      ],
+      "timing50": [
+        5,
+        0,
+        0
+      ],
+      "offset_ms": [
+        -9.99999999999998,
+        -4.999999999999991,
+        0.0,
+        5.000000000000004,
+        10.000000000000009
+      ]
+    },
+    "teacher": {
+      "n": 18,
+      "armed": 17,
+      "first": 0,
+      "powers": 13,
+      "median": 1.0,
+      "peak": 2,
+      "runs": [
+        12,
+        1,
+        0,
+        0,
+        0
+      ],
+      "strict": [
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      "through_end": [
+        12,
+        1,
+        0,
+        0,
+        0
+      ],
+      "issued": [
+        0.1870994551982431,
+        96.82398215155762,
+        498.78547234948616,
+        1.8888888888888888
+      ],
+      "measured": [
+        0.15262219491659682,
+        60.156561913793,
+        378.9699992857844,
+        2.3055555555555554
+      ],
+      "coast": 3.175589009159351,
+      "travel": 32.111111111111114,
+      "coast_mm": 6.0497691194923116,
+      "directions": 14,
+      "constant": [
+        3,
+        0,
+        0
+      ],
+      "dependent": [
+        9,
+        1,
+        0
+      ],
+      "ambiguous_drift": [
+        8,
+        0,
+        0
+      ],
+      "fifty": 7,
+      "timing": [
+        5,
+        0,
+        0
+      ],
+      "timing50": [
+        5,
+        0,
+        0
+      ],
+      "offset_ms": [
+        -9.99999999999998,
+        -5.000000000000004,
+        0.0,
+        5.000000000000004,
+        9.99999999999998
+      ]
+    },
+    "changes": {
+      "1": {
+        "gained": [
+          4,
+          13,
+          15
+        ],
+        "lost": []
+      },
+      "2": {
+        "gained": [
+          11
+        ],
+        "lost": []
+      },
+      "3": {
+        "gained": [],
+        "lost": []
+      }
+    },
+    "earlier": {
+      "prior": {
+        "n": 18,
+        "armed": 17,
+        "first": 0,
+        "powers": 13,
+        "median": 1.0,
+        "peak": 2,
+        "runs": [
+          12,
+          1,
+          0,
+          0,
+          0
+        ],
+        "strict": [
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        "through_end": [
+          12,
+          1,
+          0,
+          0,
+          0
+        ],
+        "issued": [
+          0.1870994551982431,
+          96.82398215155762,
+          498.78547234948616,
+          1.8888888888888888
+        ],
+        "measured": [
+          0.15262219491659682,
+          60.156561913793,
+          378.9699992857844,
+          2.3055555555555554
+        ],
+        "coast": 3.175589009159351,
+        "travel": 32.111111111111114,
+        "coast_mm": 6.0497691194923116,
+        "directions": 14,
+        "constant": [
+          3,
+          0,
+          0
+        ],
+        "dependent": [
+          9,
+          1,
+          0
+        ],
+        "ambiguous_drift": [
+          8,
+          0,
+          0
+        ],
+        "fifty": 7
+      },
+      "curve": {
+        "n": 18,
+        "armed": 17,
+        "first": 0,
+        "powers": 9,
+        "median": 0.5,
+        "peak": 1,
+        "runs": [
+          9,
+          0,
+          0,
+          0,
+          0
+        ],
+        "strict": [
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "through_end": [
+          9,
+          0,
+          0,
+          0,
+          0
+        ],
+        "issued": [
+          0.18807143553873065,
+          120.0487232916356,
+          602.9921273746018,
+          2.9722222222222223
+        ],
+        "measured": [
+          0.1436733486194005,
+          70.22283709898734,
+          464.5957738142423,
+          2.9444444444444446
+        ],
+        "coast": 4.847361472181299,
+        "travel": 32.111111111111114,
+        "coast_mm": 4.872652425896448,
+        "directions": 17,
+        "constant": [
+          2,
+          0,
+          0
+        ],
+        "dependent": [
+          7,
+          0,
+          0
+        ],
+        "ambiguous_drift": [
+          5,
+          0,
+          0
+        ],
+        "fifty": 5
+      },
+      "teacher": {
+        "n": 18,
+        "armed": 17,
+        "first": 1,
+        "powers": 14,
+        "median": 1.0,
+        "peak": 2,
+        "runs": [
+          12,
+          2,
+          0,
+          0,
+          0
+        ],
+        "strict": [
+          8,
+          2,
+          0,
+          0,
+          0
+        ],
+        "through_end": [
+          12,
+          2,
+          0,
+          0,
+          0
+        ],
+        "issued": [
+          0.20348044720468705,
+          100.62993567028099,
+          475.94616439572746,
+          2.611111111111111
+        ],
+        "measured": [
+          0.1650093328244262,
+          64.42392050176932,
+          375.7193176820805,
+          3.0
+        ],
+        "coast": 4.23364096407541,
+        "travel": 32.111111111111114,
+        "coast_mm": 6.419638452383118,
+        "directions": 13,
+        "constant": [
+          3,
+          0,
+          0
+        ],
+        "dependent": [
+          9,
+          2,
+          0
+        ],
+        "ambiguous_drift": [
+          8,
+          0,
+          0
+        ],
+        "fifty": 10,
+        "timing": [
+          8,
+          1,
+          0
+        ],
+        "timing50": [
+          6,
+          1,
+          0
+        ],
+        "offset_ms": [
+          -9.99999999999998,
+          -4.999999999999991,
+          0.0,
+          5.000000000000004,
+          10.000000000000009
+        ]
+      },
+      "changes": {
+        "1": {
+          "gained": [],
+          "lost": []
+        },
+        "2": {
+          "gained": [
+            10
+          ],
+          "lost": []
+        },
+        "3": {
+          "gained": [],
+          "lost": []
+        }
+      }
+    },
+    "centered": {
+      "prior": {
+        "n": 18,
+        "armed": 17,
+        "first": 0,
+        "powers": 13,
+        "median": 1.0,
+        "peak": 2,
+        "runs": [
+          11,
+          2,
+          0,
+          0,
+          0
+        ],
+        "strict": [
+          6,
+          1,
+          0,
+          0,
+          0
+        ],
+        "through_end": [
+          11,
+          2,
+          0,
+          0,
+          0
+        ],
+        "issued": [
+          0.1870994551982431,
+          96.82398215155762,
+          498.78547234948616,
+          1.8888888888888888
+        ],
+        "measured": [
+          0.15262219491659682,
+          60.156561913793,
+          378.9699992857844,
+          2.3055555555555554
+        ],
+        "coast": 3.175589009159351,
+        "travel": 32.111111111111114,
+        "coast_mm": 6.0503563463068755,
+        "directions": 14,
+        "constant": [
+          2,
+          0,
+          0
+        ],
+        "dependent": [
+          9,
+          2,
+          0
+        ],
+        "ambiguous_drift": [
+          7,
+          1,
+          0
+        ],
+        "fifty": 7
+      },
+      "curve": {
+        "n": 18,
+        "armed": 17,
+        "first": 0,
+        "powers": 10,
+        "median": 1.0,
+        "peak": 1,
+        "runs": [
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        "strict": [
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        "through_end": [
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        "issued": [
+          0.18807143553873065,
+          120.0487232916356,
+          602.9921273746018,
+          2.9722222222222223
+        ],
+        "measured": [
+          0.1436733486194005,
+          70.22283709898734,
+          464.5957738142423,
+          2.9444444444444446
+        ],
+        "coast": 4.847361472181299,
+        "travel": 32.111111111111114,
+        "coast_mm": 4.845204229043191,
+        "directions": 17,
+        "constant": [
+          1,
+          0,
+          0
+        ],
+        "dependent": [
+          9,
+          0,
+          0
+        ],
+        "ambiguous_drift": [
+          6,
+          0,
+          0
+        ],
+        "fifty": 7
+      },
+      "teacher": {
+        "n": 18,
+        "armed": 17,
+        "first": 0,
+        "powers": 17,
+        "median": 1.0,
+        "peak": 3,
+        "runs": [
+          11,
+          5,
+          1,
+          0,
+          0
+        ],
+        "strict": [
+          6,
+          1,
+          0,
+          0,
+          0
+        ],
+        "through_end": [
+          11,
+          5,
+          1,
+          0,
+          0
+        ],
+        "issued": [
+          0.21299616769402718,
+          98.47982966393006,
+          445.08462474253986,
+          2.111111111111111
+        ],
+        "measured": [
+          0.17485606279971638,
+          64.27586888375237,
+          350.6115603693889,
+          2.7222222222222223
+        ],
+        "coast": 2.703805050365821,
+        "travel": 32.111111111111114,
+        "coast_mm": 6.597689111991651,
+        "directions": 17,
+        "constant": [
+          2,
+          0,
+          0
+        ],
+        "dependent": [
+          9,
+          5,
+          1
+        ],
+        "ambiguous_drift": [
+          7,
+          2,
+          1
+        ],
+        "fifty": 7,
+        "timing": [
+          6,
+          1,
+          0
+        ],
+        "timing50": [
+          4,
+          0,
+          0
+        ],
+        "offset_ms": [
+          -9.99999999999998,
+          -4.999999999999977,
+          0.0,
+          5.000000000000004,
+          9.99999999999998
+        ]
+      },
+      "changes": {
+        "1": {
+          "gained": [],
+          "lost": [
+            8
+          ]
+        },
+        "2": {
+          "gained": [
+            9,
+            10,
+            13,
+            14
+          ],
+          "lost": []
+        },
+        "3": {
+          "gained": [
+            14
+          ],
+          "lost": []
+        }
+      }
+    },
+    "taller": {
+      "prior": {
+        "n": 18,
+        "armed": 17,
+        "first": 0,
+        "powers": 11,
+        "median": 1.0,
+        "peak": 2,
+        "runs": [
+          10,
+          1,
+          0,
+          0,
+          0
+        ],
+        "strict": [
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        "through_end": [
+          10,
+          1,
+          0,
+          0,
+          0
+        ],
+        "issued": [
+          0.1870994551982431,
+          96.82398215155762,
+          498.78547234948616,
+          1.8888888888888888
+        ],
+        "measured": [
+          0.15262219491659682,
+          60.156561913793,
+          378.9699992857844,
+          2.3055555555555554
+        ],
+        "coast": 3.175589009159351,
+        "travel": 32.111111111111114,
+        "coast_mm": 6.0497691194923116,
+        "directions": 14,
+        "constant": [
+          4,
+          0,
+          0
+        ],
+        "dependent": [
+          6,
+          1,
+          0
+        ],
+        "ambiguous_drift": [
+          6,
+          0,
+          0
+        ],
+        "fifty": 6
+      },
+      "curve": {
+        "n": 18,
+        "armed": 17,
+        "first": 0,
+        "powers": 12,
+        "median": 1.0,
+        "peak": 1,
+        "runs": [
+          12,
+          0,
+          0,
+          0,
+          0
+        ],
+        "strict": [
+          9,
+          0,
+          0,
+          0,
+          0
+        ],
+        "through_end": [
+          12,
+          0,
+          0,
+          0,
+          0
+        ],
+        "issued": [
+          0.18807143553873065,
+          120.0487232916356,
+          602.9921273746018,
+          2.9722222222222223
+        ],
+        "measured": [
+          0.1436733486194005,
+          70.22283709898734,
+          464.5957738142423,
+          2.9444444444444446
+        ],
+        "coast": 4.847361472181299,
+        "travel": 32.111111111111114,
+        "coast_mm": 4.872652425896448,
+        "directions": 17,
+        "constant": [
+          5,
+          0,
+          0
+        ],
+        "dependent": [
+          7,
+          0,
+          0
+        ],
+        "ambiguous_drift": [
+          7,
+          0,
+          0
+        ],
+        "fifty": 9
+      },
+      "teacher": {
+        "n": 18,
+        "armed": 17,
+        "first": 0,
+        "powers": 19,
+        "median": 1.0,
+        "peak": 3,
+        "runs": [
+          16,
+          2,
+          1,
+          0,
+          0
+        ],
+        "strict": [
+          13,
+          2,
+          0,
+          0,
+          0
+        ],
+        "through_end": [
+          16,
+          2,
+          1,
+          0,
+          0
+        ],
+        "issued": [
+          0.19848369843491293,
+          105.62900909265367,
+          506.52397724754974,
+          2.2222222222222223
+        ],
+        "measured": [
+          0.16198243546654287,
+          65.90598496275489,
+          386.13499820824495,
+          3.0555555555555554
+        ],
+        "coast": 4.017945063772853,
+        "travel": 32.111111111111114,
+        "coast_mm": 7.453469266316939,
+        "directions": 16,
+        "constant": [
+          7,
+          0,
+          0
+        ],
+        "dependent": [
+          9,
+          2,
+          1
+        ],
+        "ambiguous_drift": [
+          11,
+          0,
+          0
+        ],
+        "fifty": 15,
+        "timing": [
+          13,
+          2,
+          0
+        ],
+        "timing50": [
+          8,
+          2,
+          0
+        ],
+        "offset_ms": [
+          -9.99999999999998,
+          -5.000000000000004,
+          0.0,
+          5.000000000000004,
+          9.99999999999998
+        ]
+      },
+      "changes": {
+        "1": {
+          "gained": [
+            2,
+            3,
+            6,
+            7
+          ],
+          "lost": []
+        },
+        "2": {
+          "gained": [
+            10
+          ],
+          "lost": []
+        },
+        "3": {
+          "gained": [
+            11
+          ],
+          "lost": []
+        }
+      }
+    },
+    "firmer": {
+      "prior": {
+        "n": 18,
+        "armed": 17,
+        "first": 0,
+        "powers": 15,
+        "median": 1.0,
+        "peak": 2,
+        "runs": [
+          14,
+          1,
+          0,
+          0,
+          0
+        ],
+        "strict": [
+          14,
+          1,
+          0,
+          0,
+          0
+        ],
+        "through_end": [
+          14,
+          1,
+          0,
+          0,
+          0
+        ],
+        "issued": [
+          0.1870994551982431,
+          96.82398215155762,
+          498.78547234948616,
+          1.8888888888888888
+        ],
+        "measured": [
+          0.15262219491659682,
+          60.156561913793,
+          378.9699992857844,
+          2.3055555555555554
+        ],
+        "coast": 3.175589009159351,
+        "travel": 32.111111111111114,
+        "coast_mm": 6.0497691194923116,
+        "directions": 14,
+        "constant": [
+          6,
+          0,
+          0
+        ],
+        "dependent": [
+          8,
+          1,
+          0
+        ],
+        "ambiguous_drift": [
+          8,
+          0,
+          0
+        ],
+        "fifty": 15
+      },
+      "curve": {
+        "n": 18,
+        "armed": 17,
+        "first": 0,
+        "powers": 16,
+        "median": 1.0,
+        "peak": 1,
+        "runs": [
+          16,
+          0,
+          0,
+          0,
+          0
+        ],
+        "strict": [
+          16,
+          0,
+          0,
+          0,
+          0
+        ],
+        "through_end": [
+          16,
+          0,
+          0,
+          0,
+          0
+        ],
+        "issued": [
+          0.18807143553873065,
+          120.0487232916356,
+          602.9921273746018,
+          2.9722222222222223
+        ],
+        "measured": [
+          0.1436733486194005,
+          70.22283709898734,
+          464.5957738142423,
+          2.9444444444444446
+        ],
+        "coast": 4.847361472181299,
+        "travel": 32.111111111111114,
+        "coast_mm": 4.872652425896448,
+        "directions": 17,
+        "constant": [
+          7,
+          0,
+          0
+        ],
+        "dependent": [
+          9,
+          0,
+          0
+        ],
+        "ambiguous_drift": [
+          10,
+          0,
+          0
+        ],
+        "fifty": 16
+      },
+      "teacher": {
+        "n": 18,
+        "armed": 17,
+        "first": 0,
+        "powers": 27,
+        "median": 1.0,
+        "peak": 3,
+        "runs": [
+          17,
+          8,
+          2,
+          0,
+          0
+        ],
+        "strict": [
+          17,
+          5,
+          2,
+          0,
+          0
+        ],
+        "through_end": [
+          17,
+          8,
+          2,
+          0,
+          0
+        ],
+        "issued": [
+          0.22071714066874232,
+          116.86081298794726,
+          503.8291509472387,
+          3.6666666666666665
+        ],
+        "measured": [
+          0.17386399549518863,
+          77.79591753939523,
+          429.29802749601913,
+          4.0
+        ],
+        "coast": 9.723223182344912,
+        "travel": 32.111111111111114,
+        "coast_mm": 9.800995253930816,
+        "directions": 12,
+        "constant": [
+          8,
+          2,
+          0
+        ],
+        "dependent": [
+          9,
+          6,
+          2
+        ],
+        "ambiguous_drift": [
+          11,
+          5,
+          0
+        ],
+        "fifty": 24,
+        "timing": [
+          16,
+          3,
+          1
+        ],
+        "timing50": [
+          12,
+          3,
+          1
+        ],
+        "offset_ms": [
+          -9.99999999999998,
+          -5.000000000000004,
+          0.0,
+          5.000000000000004,
+          9.99999999999998
+        ]
+      },
+      "changes": {
+        "1": {
+          "gained": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "lost": []
+        },
+        "2": {
+          "gained": [
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            17
+          ],
+          "lost": []
+        },
+        "3": {
+          "gained": [
+            10,
+            11
+          ],
+          "lost": []
+        }
+      }
+    },
+    "faster": {
+      "prior": {
+        "n": 18,
+        "armed": 17,
+        "first": 0,
+        "powers": 10,
+        "median": 1.0,
+        "peak": 1,
+        "runs": [
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        "strict": [
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        "through_end": [
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        "issued": [
+          0.1870994551982431,
+          96.82398215155762,
+          498.78547234948616,
+          1.8888888888888888
+        ],
+        "measured": [
+          0.1546303597070703,
+          59.28500925889409,
+          368.835255272424,
+          2.111111111111111
+        ],
+        "coast": 2.557041642077268,
+        "travel": 32.111111111111114,
+        "coast_mm": 5.684604743891068,
+        "directions": 14,
+        "constant": [
+          2,
+          0,
+          0
+        ],
+        "dependent": [
+          8,
+          0,
+          0
+        ],
+        "ambiguous_drift": [
+          7,
+          0,
+          0
+        ],
+        "fifty": 6
+      },
+      "curve": {
+        "n": 18,
+        "armed": 17,
+        "first": 0,
+        "powers": 11,
+        "median": 1.0,
+        "peak": 1,
+        "runs": [
+          11,
+          0,
+          0,
+          0,
+          0
+        ],
+        "strict": [
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        "through_end": [
+          11,
+          0,
+          0,
+          0,
+          0
+        ],
+        "issued": [
+          0.18807143553873065,
+          120.0487232916356,
+          602.9921273746018,
+          2.9722222222222223
+        ],
+        "measured": [
+          0.14643546825606502,
+          68.99000300540925,
+          446.8290426286397,
+          2.888888888888889
+        ],
+        "coast": 3.925623451283185,
+        "travel": 32.111111111111114,
+        "coast_mm": 4.621691158699762,
+        "directions": 17,
+        "constant": [
+          3,
+          0,
+          0
+        ],
+        "dependent": [
+          8,
+          0,
+          0
+        ],
+        "ambiguous_drift": [
+          7,
+          0,
+          0
+        ],
+        "fifty": 6
+      },
+      "teacher": {
+        "n": 18,
+        "armed": 17,
+        "first": 0,
+        "powers": 16,
+        "median": 1.0,
+        "peak": 2,
+        "runs": [
+          14,
+          2,
+          0,
+          0,
+          0
+        ],
+        "strict": [
+          9,
+          2,
+          0,
+          0,
+          0
+        ],
+        "through_end": [
+          14,
+          2,
+          0,
+          0,
+          0
+        ],
+        "issued": [
+          0.20752979831032567,
+          104.13559456227622,
+          480.18661102794636,
+          2.6666666666666665
+        ],
+        "measured": [
+          0.17147721970614696,
+          67.68897594715037,
+          371.9962560812189,
+          3.0277777777777777
+        ],
+        "coast": 4.4380309262959,
+        "travel": 32.111111111111114,
+        "coast_mm": 6.451121086263921,
+        "directions": 17,
+        "constant": [
+          5,
+          0,
+          0
+        ],
+        "dependent": [
+          9,
+          2,
+          0
+        ],
+        "ambiguous_drift": [
+          9,
+          0,
+          0
+        ],
+        "fifty": 11,
+        "timing": [
+          6,
+          1,
+          0
+        ],
+        "timing50": [
+          5,
+          0,
+          0
+        ],
+        "offset_ms": [
+          -9.99999999999998,
+          -5.000000000000004,
+          0.0,
+          5.000000000000004,
+          9.99999999999998
+        ]
+      },
+      "changes": {
+        "1": {
+          "gained": [
+            2,
+            6
+          ],
+          "lost": []
+        },
+        "2": {
+          "gained": [
+            10
+          ],
+          "lost": []
+        },
+        "3": {
+          "gained": [],
+          "lost": []
+        }
+      }
+    },
+    "pair": {
+      "prior": {
+        "n": 18,
+        "armed": 17,
+        "first": 0,
+        "powers": 16,
+        "median": 1.0,
+        "peak": 2,
+        "runs": [
+          15,
+          1,
+          0,
+          0,
+          0
+        ],
+        "strict": [
+          14,
+          1,
+          0,
+          0,
+          0
+        ],
+        "through_end": [
+          15,
+          1,
+          0,
+          0,
+          0
+        ],
+        "issued": [
+          0.1870994551982431,
+          96.82398215155762,
+          498.78547234948616,
+          1.8888888888888888
+        ],
+        "measured": [
+          0.1546303597070703,
+          59.28500925889409,
+          368.835255272424,
+          2.111111111111111
+        ],
+        "coast": 2.557041642077268,
+        "travel": 32.111111111111114,
+        "coast_mm": 5.684604743891068,
+        "directions": 14,
+        "constant": [
+          7,
+          0,
+          0
+        ],
+        "dependent": [
+          8,
+          1,
+          0
+        ],
+        "ambiguous_drift": [
+          9,
+          0,
+          0
+        ],
+        "fifty": 15
+      },
+      "curve": {
+        "n": 18,
+        "armed": 17,
+        "first": 0,
+        "powers": 16,
+        "median": 1.0,
+        "peak": 1,
+        "runs": [
+          16,
+          0,
+          0,
+          0,
+          0
+        ],
+        "strict": [
+          16,
+          0,
+          0,
+          0,
+          0
+        ],
+        "through_end": [
+          16,
+          0,
+          0,
+          0,
+          0
+        ],
+        "issued": [
+          0.18807143553873065,
+          120.0487232916356,
+          602.9921273746018,
+          2.9722222222222223
+        ],
+        "measured": [
+          0.14643546825606502,
+          68.99000300540925,
+          446.8290426286397,
+          2.888888888888889
+        ],
+        "coast": 3.925623451283185,
+        "travel": 32.111111111111114,
+        "coast_mm": 4.621691158699762,
+        "directions": 17,
+        "constant": [
+          7,
+          0,
+          0
+        ],
+        "dependent": [
+          9,
+          0,
+          0
+        ],
+        "ambiguous_drift": [
+          10,
+          0,
+          0
+        ],
+        "fifty": 16
+      },
+      "teacher": {
+        "n": 18,
+        "armed": 17,
+        "first": 0,
+        "powers": 30,
+        "median": 1.5,
+        "peak": 3,
+        "runs": [
+          17,
+          9,
+          4,
+          0,
+          0
+        ],
+        "strict": [
+          16,
+          6,
+          2,
+          0,
+          0
+        ],
+        "through_end": [
+          17,
+          9,
+          5,
+          0,
+          0
+        ],
+        "issued": [
+          0.2190950455904958,
+          115.7028223013446,
+          502.84533395075516,
+          3.75
+        ],
+        "measured": [
+          0.17739420762577002,
+          79.70401989776936,
+          431.60814148761057,
+          4.25
+        ],
+        "coast": 8.051223666816583,
+        "travel": 32.111111111111114,
+        "coast_mm": 8.72959134317805,
+        "directions": 10,
+        "constant": [
+          8,
+          2,
+          0
+        ],
+        "dependent": [
+          9,
+          7,
+          4
+        ],
+        "ambiguous_drift": [
+          11,
+          6,
+          2
+        ],
+        "fifty": 24,
+        "timing": [
+          13,
+          4,
+          2
+        ],
+        "timing50": [
+          9,
+          2,
+          2
+        ],
+        "offset_ms": [
+          -9.99999999999998,
+          -5.000000000000004,
+          0.0,
+          5.000000000000004,
+          9.99999999999998
+        ]
+      },
+      "changes": {
+        "1": {
+          "gained": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ],
+          "lost": []
+        },
+        "2": {
+          "gained": [
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            17
+          ],
+          "lost": []
+        },
+        "3": {
+          "gained": [
+            10,
+            11,
+            14,
+            17
+          ],
+          "lost": []
+        }
+      }
+    }
+  },
+  "pins": {
+    "scripts/continual/field_drops.py": "dff4c34b6e2299dfca3a5bdffa3babb7f6d5bf897c0858f4bdd7ebca4f01eca1",
+    "scripts/continual/field_court.cpp": "523d62522a01059a1eb392abd0c715cf04363c6fb0dfece2ca415147e60c672d",
+    "scripts/continual/release_optics_images.py": "662bc1b052477440624850fc1ae9578eacd432aa1659a250c5246beaa8944778",
+    "artifacts/cl1997_weak_room/reach-14.json.gz": "8407ba778abfbc1183dc237a3f25fedf9aca0f2caa495ae08a060349ec6aab3d",
+    "artifacts/cl1991_drop_shadow/PROTOCOL.md": "09f32cb6ef603c8d10ea2c9b183bf6bec8f7c8e3f61f14a7229f7aa026c83de8",
+    "artifacts/cl1997_weak_room/probe-pair.json.gz": "267078b7ea7082a05a2b00aff9fa817537ab3637da71cd4353b88ae5bada2df2",
+    "artifacts/cl1981_speed_curve/curve-198103.npz": "bbb3adf4d3a42942b25166719eb7040bc6b1bce771a8f443f55539f9903d3e18",
+    "scripts/continual/field_court.py": "2c53b3c26f889f26dd931bb0f81e2f1dd8bc58fd23bf9e5532781831296fab6a",
+    "artifacts/cl1997_weak_room/reach-6.json.gz": "aeb6fe0a9f428078a910055950a68cb6bce05339a1567318db6564da8ea375c1",
+    "scripts/continual/field_receipts.py": "4803f2e1c40b5f8b435c7ceaab65706e52eb31b7aa8b52cefe11df8802ecb692",
+    "artifacts/cl1997_weak_room/probe-faster.json.gz": "48f59f75c94d83e5a6acfbbc1b18f149f311c8fdad631dcf92f3c1771c91efc4",
+    "scripts/continual/speed_curve.py": "164147347ce966440e7c2d9f22a27c900657464b53921b0547d80d1619e20237",
+    "artifacts/cl1997_weak_room/probe-taller.json.gz": "c5815f92fe203f7d750c1d3a4c1e11a5386f2b556e3fd62ca0742a366a749a72",
+    "artifacts/cl1997_weak_room/reach-16.json.gz": "7ba670281953c1076ebb2a6662f065e507752f3efae779a32b185160a563eae4",
+    "artifacts/cl1991_drop_shadow/scene-3.json.gz": "fd671828469e1fd77979a64e4b95289f1a8c8edc0f1875097ee21cf83be6de80",
+    "artifacts/cl1997_weak_room/reach-7.json.gz": "a6d3e012f4342c0b622b61d433485192adbe8de7ef93b74135e3e53cd973428f",
+    "artifacts/cl1997_weak_room/reach-10.json.gz": "e980b8751b9d2401f4b853cf0816786812144061f06a63f502e3f92917ffec63",
+    "scripts/continual/release_optics.py": "b816a7ee7d5bc2637dbd026280e479e0fea32cd4f27884e33cfcaa64f67f47b5",
+    "artifacts/cl1991_drop_shadow/scene-4.json.gz": "7e414f0005cab3526c5649265d0987fad4c664554c900d158e30592860ffa156",
+    "artifacts/cl1997_weak_room/probe-centered.json.gz": "9b3f62c3866f37ace2a025302ac885514d33c028ef5de1f6c9e23196f087d03b",
+    "artifacts/cl1991_drop_shadow/scene-0.json.gz": "79f4b8c4746f7ed9ca8d766db0df2ecfe5a6669ea394d540a91548b3b9a24358",
+    "artifacts/cl1956_field_rates/desk-195602.npz": "f625c2ce71f3614096d865c2706c2312996b5e9b8afafe161b073a4e17b24618",
+    "scripts/continual/support_arc.py": "7041fcd05b47aad32558391299ff8e1b4ca10f9a8f0868caabe3aeb806c67a5e",
+    "scripts/continual/sliding_impact.inc": "4a78e3c78e598832335f5612824000b0c092d25277e8be835401b0bef1023e2c",
+    "scripts/continual/weak_room_probe.py": "52ea79630d6e073d0642248dda895d37c0349facb465b46c4a6f8923a6c6eebb",
+    "scripts/continual/support_arc_scene.py": "9c91c979b3d36f881cb412d09203f9a38730d585e95c34bd5f93bf4c20586e4e",
+    "artifacts/cl1997_weak_room/reach-9.json.gz": "3633df5365bb3a14f3bc0483127118b2aca1deae4ff4e94d93df7b10f8563f14",
+    "scripts/continual/fast_impact.cpp": "2da2528f6aa51e69547bbb0731cdbcc71e3888f9a1d37474dad612a5c4cbea81",
+    "scripts/continual/support_arc_challenge.py": "eabf87fc8a19b1cedfb795a44e7c23834a3d96c5594287f6112014be64d1090b",
+    "scripts/continual/rebound_error.py": "4ca2bcab799cabf199c2e2cc50bdd7fad9dc81f6929ca0c1429ca85af822fd75",
+    "scripts/continual/drop_shadow_trial.py": "3a9c505419764bd2ff79821e286043b7f5897ca7d8ba4ca22f58864de3a92971",
+    "artifacts/cl1938_steady_sessions/results.json.gz": "c3358bcb65f17436be37e643b29cf6cf4da12fc148d612536649b9123d49cf8c",
+    "artifacts/cl1997_weak_room/reach-4.json.gz": "559c4379c2933e44bbb229c039dfa72d39a1c269cc42073b327e161cddbcc6ee",
+    "artifacts/cl1939_directional_response/results.json.gz": "e833c9a6f1ca3e5f7cc38d4dac82c221644f719b95ea1f4c33f48ba379f566c5",
+    "scripts/continual/field_context_train.py": "7685aee37d2dec30791243518a77898ac5c58a1955f8513d751c2faf67eb74fc",
+    "artifacts/cl1991_drop_shadow/scene-1.json.gz": "5107b7aae5209e63cdd16b9d876aee94f9787fbfa78cd0ac100035f9cb51fa81",
+    "scripts/continual/field_rates_score.py": "846ebfadaa9c8266ee003ad07234098eaa82da240da7283c42a33de1c7a77d3b",
+    "scripts/continual/drop_shadow.py": "1dbab8f051a02a70e1dc3caa453601e114eae413c25cc95689f9e38c91682444",
+    "scripts/continual/desk_physics_challenge.py": "15627400cd44e6cbc95da252ec10c2a65f8cf892fdae4f3aaeee2b24d2496324",
+    "scripts/continual/field_vision.py": "f97452bd6887813d523b718a8a159a5bb83fcdd93ea44acb66d5cad44176b7fb",
+    "artifacts/cl1997_weak_room/reach-5.json.gz": "e0d3e2eda4fac4295fd566320314859dbc532cd51e2d3d06fd11f1bd859b90e1",
+    "artifacts/cl1956_field_rates/broad-195603.npz": "6ec41724f488e75d83fdf554585fdab3801f4920a99c9448472a0691fc5f26d5",
+    "artifacts/cl1997_weak_room/reach-15.json.gz": "909c3bb0d0db728768aa173eb5c680429bf165f5e24f7f5c43711e1c0d9a3bc8",
+    "artifacts/cl1997_weak_room/reach-17.json.gz": "b0ddbd5ea543856ff44fb0e284debeffc111d4e9cf219e3f7ad858209e17b896",
+    "scripts/continual/field_session_score.py": "707e27190c5813379fb0e98271d8ca0c5f3b23dc2022b99f48563b95ee1143f8",
+    "artifacts/cl1997_weak_room/PROTOCOL.md": "f7bc094d7fd182e6b37ee79ac28c7c5078994e200a23022042e85d3b3bbe80d9",
+    "artifacts/cl1997_weak_room/reach-11.json.gz": "666eaea8470a2d98505686dfa4e22f60d465c8a9cd8ee0c6cfad5170c236a65f",
+    "artifacts/cl1997_weak_room/reach-1.json.gz": "899d37b30f99bf2631092e13d15aabde600f61c0baf9b1088bf33855cd9c8970",
+    "artifacts/cl1997_weak_room/reach-2.json.gz": "f90110c1d5c501d19130b0f466656ad53660973b7ca6973ddd1cc86e694e31f3",
+    "artifacts/cl1991_drop_shadow/scene-2.json.gz": "2e42b9b3cea8eae1f5fe8cc28e79593916a9d65976fd9f1c8707200c0b2dbd68",
+    "scripts/continual/speed_curve_memory.py": "3155cb7d88e7a4ceecd71e959f42c59870770d92fc21f6ef55062f3bcfc166fa",
+    "artifacts/cl1997_weak_room/reach-13.json.gz": "33f2f7e6ea3abc649ee7a3a478a185d6eade40d28bde35091f18cc1f6b14d4ad",
+    "scripts/continual/desk_cameras.py": "e9f4b4e4a4c5036335f5a984b5bf22d346916f7b0d8dfcc14c992562558f5047",
+    "scripts/continual/weak_room.py": "a3628b0a6b48ec98b783336e7124b3b65efd85df935665e06408066931a75393",
+    "artifacts/cl1997_weak_room/probe-earlier.json.gz": "8786e1b1130d7b124297ec8f18f7d9cc29120640b8f3bddd3aad9bf127b1cd29",
+    "scripts/continual/field_cameras.py": "095701a89480041f3e01c3ad1c5c38a6a9cd0d155687f4d523448bf8b3bb772c",
+    "scripts/continual/field_session.py": "076b6571ad2f7a75d411fe09a22083edf8f9b9da91a060553f778582fafcda48",
+    "scripts/continual/weak_room_score.py": "4aaec100828626448f0733b9b84577d5262c77041580c3d35be6ad5ab94e9def",
+    "artifacts/cl1997_weak_room/reach-12.json.gz": "9f418cdcc5aff85145b396cd5878b43607a2ea6586393f2412f79d3b82bf5a83",
+    "scripts/continual/support_arc_feedback.py": "8a69bc1cfba66808b051e536c7ffb528de21466dff137fe9114225838572aebc",
+    "scripts/continual/field_rates.py": "d4b57e86d97dc492cb1af3ad4b257bad5a7e79c27e7c53eed52a70bd5b8c3e2b",
+    "artifacts/cl1991_drop_shadow/scene-5.json.gz": "1f3a50cd5fedecec289659a4130c41f5cdb53bd897d4835d08de4cab1389f96e",
+    "artifacts/cl1997_weak_room/probe-firmer.json.gz": "1349a23d7cb7d7ebf518fc59aaacc88904ea0cba73fe4483adc456183cf886ac",
+    "artifacts/cl1997_weak_room/reach-8.json.gz": "9acf8b0e92754a5f620457a195fb1e916d26c43b3b13a76cc136fbd029a61116",
+    "artifacts/cl1997_weak_room/reach-0.json.gz": "aee1adaa0e3057501a89d3cfbb765517a4afb838c7035d493e2675fd992df0f8",
+    "scripts/continual/rebound_error_panels.py": "a17251c5721e97cc9a7f30c30712e5d91697c400d8b6516c5079849564717372",
+    "artifacts/cl1968_rebound_error/carry-196805.npz": "6b7b47cd16ab044aad6a3fb0b29d575b3a949cfbacdd6e1479a2b9a2f6af4b24",
+    "artifacts/cl1997_weak_room/reach-3.json.gz": "f2a70a27d09c3bbb6f8d0c8730252a56514c9ba47aae07b49302b1a6de2ca453",
+    "artifacts/cl1997_weak_room/CONTRAST.md": "32d7407bf9474884d3dfe9765e8b65e77e7be7bd0d4da2526773136d20c4369b"
+  },
+  "cpu": 71.23324773299998
+}

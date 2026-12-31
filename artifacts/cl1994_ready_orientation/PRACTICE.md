@@ -1,0 +1,5 @@
+# Calibrate on the standard CL1958 family
+
+For each of 160 independent synthetic starts draw a Desk reference and delivery clocks at seeds from NumPy seed 199410. Use the existing full CL1958 camera pair, alternating fixed and changed mounts. Draw a tilt uniformly between −6 and +6 degrees. Build CL1965 decoded images with ordinary hand presentation. Use the empty stationary frame and verify the registered major radius from the delivered batch. Keep every missing reference, detector failure, uncertainty and error. Use separate root-derived camera and image seeds. The observer does not see those seeds. An initial twelve-frame smoke check varied −5, 0 and +5 degrees on four lenses. The perspective correction was within .14 degrees there.
+
+Use a practice-only error distribution for fast synthetic training, and a fixed upper estimate of typical angular noise on the tested no-roll family. The nominal focal length is 560 pixels. The earlier camera family includes the 565 pixel nominal lens and others from 535 to 585 pixels. No hidden true optics are passed to the predictor. Noise for changing installations, especially unknown camera roll, must be judged separately.
