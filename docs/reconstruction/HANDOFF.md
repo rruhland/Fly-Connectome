@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL1953
+## Current checkpoint · December 31 · CL1956
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decision log](continual-decisions.csv). 157 combined tests passed. No hardware, launcher, safety, settings, standard player or reserve changes. CL1954–56 freeze together. The camera study references the learned readouts and observer for compatibility.
+
+**Training that produces repeat hits.** [CL1956](../../artifacts/cl1956_field_rates/README.md) learns direct rates from a stationary start, fitting 36 coefficients on responsive flights with gradient-free population search. No pre-movement or scripted stroke. Simplified delayed pinhole sensor. On 192 quick simulated releases, median three powered returns after first impact and 68 reached four. On 192 slower Desk response simulations, quick practice had 30 openings and Desk-specific practice 121 with only seven pairs. On mixed simulations, broad practice reached 81 pairs vs 50 quick. The quick movement reverses frequently, Desk reaches its stop, no powered first impacts or eight-return runs. Acquired motors only. No evidence yet for continual updates or independent transfer.
+
+**Optical bottleneck.** [CL1954](../../artifacts/cl1954_field_cameras/README.md) causal dual-camera simulation with an attached moving wrist. Sensor timing matters. On archived replays, the strict cue changed from 12/12 to 0/12 when camera phase shifted 16 ms. [CL1955](../../artifacts/cl1955_field_vision/README.md) on separate earlier tests, 11/16 drops detected, zero of eight ordinary carries but 10/24 copied ballistic hand paths triggered. A public ball track alone cannot establish hand separation. Treat the cue as a research observation only. No motion permission follows.
+
+## Earlier checkpoint · December 31 · CL1953
 
 **Continuing.** [Objective and reserves](PLUG_AND_PLAY.md) · [decision log](continual-decisions.csv). Work on table-tennis. No hardware trials or device, launcher, setting, standard player or sealed changes. 113 tests passed on this group.
 

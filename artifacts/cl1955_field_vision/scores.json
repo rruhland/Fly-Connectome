@@ -1,0 +1,313 @@
+{
+  "desk65_side_only": {
+    "20": {
+      "early": {
+        "n": 8,
+        "seen": 8,
+        "median_ms": 93.94,
+        "ahead": {
+          "67": 5,
+          "133": 0,
+          "200": 0
+        }
+      },
+      "rise": {
+        "n": 8,
+        "seen": 8,
+        "median_ms": 126.92,
+        "ahead": {
+          "67": 7,
+          "133": 4,
+          "200": 3
+        }
+      }
+    },
+    "40": {
+      "early": {
+        "n": 8,
+        "seen": 8,
+        "median_ms": 73.94,
+        "ahead": {
+          "67": 5,
+          "133": 0,
+          "200": 0
+        }
+      },
+      "rise": {
+        "n": 8,
+        "seen": 8,
+        "median_ms": 106.92,
+        "ahead": {
+          "67": 7,
+          "133": 3,
+          "200": 1
+        }
+      }
+    },
+    "60": {
+      "early": {
+        "n": 8,
+        "seen": 8,
+        "median_ms": 53.95,
+        "ahead": {
+          "67": 2,
+          "133": 0,
+          "200": 0
+        }
+      },
+      "rise": {
+        "n": 8,
+        "seen": 8,
+        "median_ms": 86.92,
+        "ahead": {
+          "67": 7,
+          "133": 3,
+          "200": 0
+        }
+      }
+    }
+  },
+  "examples": [
+    {
+      "candidate_ms": -33.33,
+      "engage_ms": 0.0,
+      "first_low_stamp_ms": 119.7,
+      "second_low_stamp_ms": 375.7,
+      "candidate_lead_ms": 113.04,
+      "engage_lead_ms": 79.7,
+      "rise_ms": 166.67,
+      "rise_to_second_ms": 169.04,
+      "frames": 40,
+      "pilot_ms": 0.0,
+      "pilot_lead_ms": 79.7,
+      "measured_reads": 36,
+      "turns": 2,
+      "example": "001.json"
+    },
+    {
+      "candidate_ms": -33.33,
+      "engage_ms": 33.33,
+      "first_low_stamp_ms": 99.71,
+      "second_low_stamp_ms": null,
+      "candidate_lead_ms": 93.04,
+      "engage_lead_ms": 26.37,
+      "rise_ms": 166.67,
+      "rise_to_second_ms": null,
+      "frames": 34,
+      "pilot_ms": 33.33,
+      "pilot_lead_ms": 26.37,
+      "measured_reads": 31,
+      "turns": 1,
+      "example": "002.json"
+    },
+    {
+      "candidate_ms": -66.67,
+      "engage_ms": 0.0,
+      "first_low_stamp_ms": 63.77,
+      "second_low_stamp_ms": null,
+      "candidate_lead_ms": 90.44,
+      "engage_lead_ms": 23.77,
+      "rise_ms": 133.33,
+      "rise_to_second_ms": null,
+      "frames": 34,
+      "pilot_ms": -66.67,
+      "pilot_lead_ms": 90.44,
+      "measured_reads": 32,
+      "turns": 1,
+      "example": "003.json"
+    }
+  ],
+  "drops": {
+    "early": {
+      "n": 16,
+      "seen": 14,
+      "median_ms": 93.04,
+      "ahead": {
+        "67": 14,
+        "133": 0,
+        "200": 0
+      }
+    },
+    "early_n": 16,
+    "pilot": {
+      "n": 16,
+      "seen": 13,
+      "median_ms": 68.28,
+      "ahead": {
+        "67": 8,
+        "133": 0,
+        "200": 0
+      }
+    },
+    "pilot_n": 15,
+    "strict_n": 11,
+    "strict": {
+      "n": 16,
+      "seen": 9,
+      "median_ms": 34.94,
+      "ahead": {
+        "67": 1,
+        "133": 0,
+        "200": 0
+      }
+    },
+    "rises": 11
+  },
+  "held": {
+    "n": 8,
+    "early": 8,
+    "pilot": 4,
+    "strict": 0
+  },
+  "challenges": {
+    "clear": {
+      "n": 24,
+      "early": 24,
+      "pilot": 20,
+      "strict": 11,
+      "rises": 11,
+      "lead": {
+        "n": 24,
+        "seen": 11,
+        "median_ms": 32.21,
+        "ahead": {
+          "67": 0,
+          "133": 0,
+          "200": 0
+        }
+      }
+    },
+    "blurred": {
+      "n": 24,
+      "early": 24,
+      "pilot": 20,
+      "strict": 11,
+      "rises": 11,
+      "lead": {
+        "n": 24,
+        "seen": 11,
+        "median_ms": 32.21,
+        "ahead": {
+          "67": 0,
+          "133": 0,
+          "200": 0
+        }
+      }
+    },
+    "blank": {
+      "n": 24,
+      "early": 21,
+      "pilot": 10,
+      "strict": 5,
+      "rises": 5,
+      "lead": {
+        "n": 24,
+        "seen": 5,
+        "median_ms": 27.56,
+        "ahead": {
+          "67": 0,
+          "133": 0,
+          "200": 0
+        }
+      }
+    },
+    "confusing": {
+      "n": 24,
+      "early": 23,
+      "pilot": 14,
+      "strict": 5,
+      "rises": 5,
+      "lead": {
+        "n": 24,
+        "seen": 5,
+        "median_ms": 27.56,
+        "ahead": {
+          "67": 0,
+          "133": 0,
+          "200": 0
+        }
+      }
+    },
+    "absent": {
+      "n": 24,
+      "early": 0,
+      "pilot": 0,
+      "strict": 0,
+      "rises": 0,
+      "lead": null
+    },
+    "stationary": {
+      "n": 24,
+      "early": 0,
+      "pilot": 0,
+      "strict": 0,
+      "rises": 0,
+      "lead": null
+    },
+    "blade_only": {
+      "n": 24,
+      "early": 24,
+      "pilot": 0,
+      "strict": 0,
+      "rises": 0,
+      "lead": null
+    },
+    "frozen_wrist": {
+      "n": 24,
+      "early": 24,
+      "pilot": 0,
+      "strict": 0,
+      "rises": 0,
+      "lead": null
+    },
+    "swap": {
+      "n": 24,
+      "early": 0,
+      "pilot": 0,
+      "strict": 0,
+      "rises": 0,
+      "lead": null
+    },
+    "carried_slow": {
+      "n": 24,
+      "early": 12,
+      "pilot": 0,
+      "strict": 0,
+      "rises": 0,
+      "lead": null
+    },
+    "carried": {
+      "n": 24,
+      "early": 24,
+      "pilot": 14,
+      "strict": 0,
+      "rises": 0,
+      "lead": null
+    },
+    "carried_fast": {
+      "n": 24,
+      "early": 24,
+      "pilot": 2,
+      "strict": 0,
+      "rises": 0,
+      "lead": null
+    },
+    "copied_fall": {
+      "n": 24,
+      "early": 24,
+      "pilot": 20,
+      "strict": 10,
+      "rises": 0,
+      "lead": null
+    }
+  },
+  "synthetic_vertical": {
+    "measurements": 192,
+    "median_height_error_mm": 0.14,
+    "median_speed_error_mm_s": 4.17,
+    "forecasts": 102,
+    "median_forecast_error_mm": 0.39,
+    "median_error_scale_mm": 12.82,
+    "above_scale": 6
+  }
+}
