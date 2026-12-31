@@ -1,0 +1,5 @@
+# CL2005 · After the steady comparison
+
+The six weak pairs with both updates came from only two histories. One was setup 30, five were setup 50 including both triples. Select these two histories **because** they gave pairs. No independent evidence, selection of movement or change to the locked panel follows.
+
+Cross three polarities of the CL1953 shoulder stopping disturbance (−1, 0, +1), the original or a resampled proxy camera stream, and the original apparent restitution or a decrease of .04. Keep each original release, body response, tilt and calibration measurement noise. Use setup 30 and 50's ordinary optical mounts. For the resampled delivery use camera seed 200560000 plus ten times the setup and the offer number. This also changes pixel noise and missing frames. Reissue six offers in order from empty memory per case. Test both updates, frozen and CL1992, including all original cases. Verify baseline commands, measured motion, exposures and contacts in the original cases. Focus on consecutive returns after the first offer at both height thresholds. The perturbations are sensitivities in simulation, with no measured probability of any one occurring.

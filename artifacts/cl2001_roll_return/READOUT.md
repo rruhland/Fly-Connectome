@@ -1,0 +1,34 @@
+# CL2001 · What entered the motor?
+
+[Session](../../scripts/continual/roll_return.py) · [Schedule](../../scripts/continual/roll_return_panel.py) · [Verification](../../scripts/continual/roll_return_score.py)
+
+Use one `roll_return.Visits()` per history. A new `roll_return.Session(weights, gains, state, visits, mode)` controls a single simulated attempt. The rate weights and response state come from the current [CL1981](../cl1981_speed_curve/README.md) memory. The lateral gains come from the all-input [CL1992](../cl1992_edge_return/PROTOCOL.md) practice fit. The player consumes the same observation and receipt format as CL1958 and the completed image batch via `player.vision.images`. A fresh CL1965 rendering follows each change in the simulated arm. After the last read, call `player.finish()` once to allow a gravity update. Use `edge_return_evidence.Trace` and its guarded reading for the separate rate and response update.
+
+## Recognition and gravity
+
+On the first available batch, compare the top 224 rows of the empty side image with prior backgrounds. Normalize a reduced 80 × 28 grayscale image. A match requires contrast and mean squared distance below .065. The descriptor selects a gravity history. A large change of apparent paddle center invalidates the selected history. The memory also keeps the most recent clip for an identity check to prevent duplicate updates. Its previous image samples do not enter the next estimate. This comparison assumes textured, stable backgrounds. A moving shadow, blank view or different roll on a similar view can create misses or false matches. No true camera index, grip change or simulator reset flag drives retrieval.
+
+[CL1998](../cl1998_descent_reference/README.md) estimates roll from gravity in a visible descent or free arc. Combine past accepted roll readings with the *current* empty ellipse to estimate tilt. Include a completed, visible drop in the next visit's memory even if no movement began. The provisional comparison uses only the already received prefix at the first proposal, before its receipt. The prior variance corresponds to a 3° uncertainty scale. If no earlier angle is available, multiply the estimated angle by the ratio of prior variance to the sum of prior and measurement variances. If even the provisional estimate is absent, use zero. Latch the observation at onset. The current attempt cannot use a later measurement.
+
+## Horizontal motion
+
+Camera roll also changes apparent horizontal position and velocity. A vertical speed of 1.7 m/s at 5° produces approximately 0.148 m/s sideways in the image, comparable to the 0.130 m/s scale used by the lateral motor. With the CL1998 positive roll convention, a rightward coordinate in a level image is
+
+```text
+x = cos(roll) × apparent x − sin(roll) × apparent downward y
+```
+
+For the relative center, downward y is negative camera gap. For absolute speed use the ball's measured downward speed over the same accepted interval as the apparent sideways speed. Rotate these two lateral features only. The rotation uses the measured camera roll, including the unshrunk value when provisional. Shrinkage applies to the tilt supplied to the motor. The vertical inputs, release diagnostic, tracking logic, learned coefficients, bounds, receipt handling and expiry are unchanged. One mode can get a different subsequent training record because the simulated arm moved differently. Only that mode's earlier observations update its future state.
+
+## Audits
+
+All attempts run for 60 public reads from a held start, then 15 uncommanded hold reads for the motion audit. Each delivered trajectory saves issued counts, contacts, motion summaries, public feedback updates and activation diagnostics. To check the records, replay all saved command sequences independently in the C++ simulator. Verify active windows, contact geometry, consecutive powered rises, issued and measured RMS speed and jerk, reversal rates, and residual movement. Joint limits are the simulation bounds of 34 counts of excursion, 8 counts per update and 4 counts of change in increment during active proposals. Holds and interruptions still count toward measured motion. These bounds have no hardware authority.
+
+The full-window scores include waiting, interrupted and idle periods. The short-window comparison uses only attempts with 15 active command observations in every compared mode. A successful 45 mm sequence begins at physical contact two and requires every subsequent qualifying contact to have lift above 50 mm/s and at least 45 mm rise before expiry. The 50 mm comparison raises the rise threshold. A later power after an intervening failure cannot restart this sequence. These definitions are from [CL1956](../../scripts/continual/field_rates_score.py).
+
+## Reading the saved score
+
+* In [the summary](summary.json), `groups` uses the visits defined in [the schedule](HELD.md). Each contrast names the new method first. The three counts in `rows` or `setups` are better, tied and worse. Values in `differences` give signed totals by setup. Values in `leave_one_out` give the net total excluding each whole setup in turn. The gain, displacement and retention arrays use run lengths 1, 2, 3, 4 and 8. A longer run contributes once at every length it reached.
+* `setups` lists outcomes in attempt order. The first failure at 45 mm is in `next_loss`. When the next contact is absent, [disk geometry](../../scripts/continual/edge_return_crossings.py) distinguishes a miss beyond 76 mm before or after expiry. A slow contact fails the lift threshold. A short one fails the rise threshold even through the full two-second horizon. A truncated peak reaches the threshold only after expiry.
+* Movement arrays give RMS speed, RMS jerk, jerk per speed and rapid reversals per second. A reversal requires opposite signed speeds above .03 rad/s within three reads. Window means include zeros for waits in the full panel. `groups.*.matched` requires a full first half-second of activity in every mode. The additional [motion audit](../../scripts/continual/rebound_motion.py) in `motion` uses all five axes in pan, shoulder, elbow, wrist pitch and roll order. Its pairwise comparisons require both full early windows and speed within 10% of the moving reference on that axis. Residual face travel in millimetres and joint travel in counts use only activated attempts.
+* Per-decision times in the measurement archives are wall times for the median, 95th percentile and maximum of 60 reads. `decision_ms` in the summary gives the minimum, median, 95th percentile and maximum of those attempt maxima. `over_budget` counts attempts with at least one decision above 1/30 s. Rendering, subsequent observations and learning after the final read are outside these timings. The simulator does not inject additional latency when a decision takes too long.

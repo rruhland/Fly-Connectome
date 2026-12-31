@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL1998
+## Current checkpoint · December 31 · CL2009
+
+**Continuing on table-tennis.** [Research objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). All 92 targeted tests passed. Verified 464 tracked source and data paths. No change to standard players, reserved trials, launcher, hardware, calibration or the real-bouncing branch.
+
+- **Table tennis.** [CL2000](../../artifacts/cl2000_rival_pressure/README.md) changed the outgoing wide shot to give the opponent less time. Independent native witness confirmed medians 8 and 6.5 on 24 + 24 **reused** complete games. Both groups had 20 past two, 0 and 1 immediate losses and 193/194 and 197/197 replies. One group failed the robustness rule. [CL1999](../../artifacts/cl1999_rival_clearance/README.md) added a 480 Hz independent geometry audit. Seven pressure games had paddle/table overlaps. Check full recovery and movement before advancing. The recent fresh reference remains [CL1993](../../artifacts/cl1993_rival_confirm/README.md), median 5. No new 30/100 claim. [CL2004](../../artifacts/cl2004_rival_center/README.md), [CL2006](../../artifacts/cl2006_rival_reserve/README.md) and [CL2007](../../artifacts/cl2007_rival_flight/README.md) found some local saves at the expense of prior wins or no improvement on transfer.
+- **Real preparation.** [CL2008](../../artifacts/cl2008_ready_mirror/README.md) ships a standalone offline report and utility. [CL2003](../../artifacts/cl2003_body_mirror/README.md) learned a three-joint motion model using the public Desk 65 history. Forecast error fell 3.91 to 2.46 counts with only issued targets and timing during an attempt. Table practice helps most at first. New contact behavior and physical readiness remain untested.
+- **Bouncing.** [CL2001](../../artifacts/cl2001_roll_return/README.md) improved raw-camera revisits in simulation but increased rapid turns. [CL2009](../../artifacts/cl2009_roll_desk/README.md) forecasts the later horizontal image position on real descents. Moving the background can fool camera registration. [CL2002](../../artifacts/cl2002_small_excursion/README.md) improved first attempts with a brief simulated movement. [CL2005](../../artifacts/cl2005_small_retain/README.md) found 516 vs 440 returns with continuing updates on 300 later offers but only a small lead over CL1992 and weak retention under changes. Five weak pairs depended on the sign of post-movement shoulder oscillation. Keep [CL1992](../../artifacts/cl1992_edge_return/README.md) as a comparator.
+
+## Earlier checkpoint · December 31 · CL1998
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 106 tests for CL1992–1998 passed and 702 tracked source and data paths checked across CL1989–1998. No hardware, launcher, settings, standard player or protected trials changed. For offline local record review see [Ready kit](../../artifacts/cl1972_ready_kit/README.md).
 
