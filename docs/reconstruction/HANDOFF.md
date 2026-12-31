@@ -1,6 +1,20 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2136
+## Current checkpoint · December 31 · CL2146
+
+**On table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 1,242 distinct dependency paths checked. All tests for this batch passed in groups. No changes to physical controls, launcher, private data, previous players or protected trials.
+
+**Earlier preparation across the table.** [CL2138](../../artifacts/cl2138_shared_reach/README.md) trained a shared movement using delayed blade images and the outgoing ball. On 1,253 distinct later shots from CL2100 and CL2109 the earlier arm made 1,128 legal returns, the acquired movement 1,188, and the movement updating from later images 1,190. Most gains came from acquisition. The updating arm gained 98 and displaced 36. High front fell from 74 to 61 in 93. Measured jerk fell on each joint but elbow jerk per speed and small reversals increased. Measure fresh matches and challenge the high-shot losses separately.
+
+**Learning between drops.** [CL2146](../../artifacts/cl2146_learned_aim/README.md) learned a desired sideways speed, then adjusted the next simulated starting posture based on observed early drift. At 8 / 4, 170 pairs vs 69 neutral in 768 varied offers. In 64 rolling desk offers at each height, five vs one ordinary and 27 vs 16 higher. With paired MJPG, four vs zero on 16 higher drops, all four in one interpretation. No ordinary pairs in 16. More abrupt measured turns. On 128 synthetic tilt changes and restorations, detecting a stale lesson improved pairs plus triples from 697 to 781. Recalling older estimates gave 778. Each preparation assumed independently cleared travel from neutral.
+
+**Personal practice.** [Download the local viewer](../../artifacts/cl2145_practice_arm/practice-arm.html) and read [CL2145](../../artifacts/cl2145_practice_arm/README.md) for instructions. [CL2143](../../artifacts/cl2143_personal_court/README.md) fitted arm behavior from recorded motion, changing the response under a hold and the outcomes of new simulated drops. [CL2144](../../artifacts/cl2144_ready_path/README.md) replayed 2,698 steps of 97 complete simulated histories exactly and skipped 31 interrupted histories. The viewer has no physical interface.
+
+**Rejected movements.** [CL2137](../../artifacts/cl2137_stop_margin/README.md) reduced some travel under interruption but lost four higher triples with 82 vs 17 abrupt wrist turns. [CL2140](../../artifacts/cl2140_reverse_load/README.md) found 118 of 119 pairs at two larger simulated rates required greater downward travel in 100 ms than recorded. [CL2142](../../artifacts/cl2142_first_rise/README.md) tested a fresh descent with assumed independent clearance. Earlier preparation improved ordinary openings from 33 to 45 but left two pairs and cost ten higher pairs. An optical indication never grants permission.
+
+**Alternatives to posture learning.** [CL2139](../../artifacts/cl2139_shared_practice/README.md) retained the previous movement bank after a disjoint repeat. Treat its first diagnostic as contaminated by seed overlap. [CL2141](../../artifacts/cl2141_memory_query/README.md) found limited stable benefit from contextual retrieval. Of 27 net added triples in the changed 8 / 4 panel, 23 arose when restoring five setups.
+
+## Earlier checkpoint · December 31 · CL2136
 
 **Offline tool available.** [Practice arm](../../artifacts/cl2145_practice_arm/README.md) packages the [CL2143 arm model](../../artifacts/cl2143_personal_court/README.md) and [CL2144 recording checks](../../artifacts/cl2144_ready_path/README.md) as [one local file](../../artifacts/cl2145_practice_arm/practice-arm.html). Inspect predictions on saved arm movements and a separate simulation with those fitted responses. No hardware access or assessment of release.
 

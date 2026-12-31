@@ -1,0 +1,3 @@
+# Positive first speed as a diagnostic
+
+The frozen projected comparison found no powered first impacts. A separate feasibility control uses only the original direct random pilot pool. Take the row with the most first impacts exceeding 50 mm/s on those 64 projected offers, breaking ties in generation order. Replay the sampled readout without further acquisition or selection, with linked onset and permission assumed before the trial. Compare first speed, first clearance, later powered outcomes, abrupt turns and held motion on the ordinary and higher historical setups. Score the best of these observed policies per offer only as a diagnostic. No action choice can use this comparison or its result. Preserve the stopped direct learner and the earlier panels unchanged.
