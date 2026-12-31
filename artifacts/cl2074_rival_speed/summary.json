@@ -1,0 +1,75 @@
+{
+  "cpu": {
+    "sums": {
+      "initial": 33.206111240999995,
+      "branch_original": 13.689495227999998,
+      "fill": 31.72751742100001,
+      "warm": 8.994305913999995,
+      "repeat": 8.185431201,
+      "branch": 8.933251604999995,
+      "branch_repeat": 3.3402453890000032,
+      "original": 31.302208765000017
+    },
+    "original_over_fill": 0.9865949594997784,
+    "original_over_mean_repeat": 3.644084720908726,
+    "original_over_branch": 1.5324202018823587,
+    "branch_over_repeat": 4.098350161063567,
+    "warm_worker_estimate": {
+      "1": 0.9865949594997784,
+      "2": 1.5527895971079326,
+      "3": 1.9200960509013358,
+      "5": 2.3682579568990234,
+      "10": 2.8708053078082405,
+      "20": 3.2115531383567943
+    }
+  },
+  "wall": {
+    "sums": {
+      "initial": 41.98119765199954,
+      "branch_original": 16.110869456002547,
+      "fill": 40.08398064599896,
+      "warm": 10.638371084998653,
+      "repeat": 8.378745770998648,
+      "branch": 9.050234442998772,
+      "branch_repeat": 3.4251358969995636,
+      "original": 32.07729470800041
+    },
+    "original_over_fill": 0.800252225229089,
+    "original_over_mean_repeat": 3.373518178480815,
+    "original_over_branch": 1.780160454126783,
+    "branch_over_repeat": 4.703716856932815,
+    "warm_worker_estimate": {
+      "1": 0.800252225229089,
+      "2": 1.2936338936039349,
+      "3": 1.6282588342923885,
+      "5": 2.0531251880002843,
+      "10": 2.552684846473382,
+      "20": 2.9062550497338115
+    }
+  },
+  "comparison_cpu": 156.30743546,
+  "comparison_wall": 182.27752888900068,
+  "setup": 12.866789855,
+  "setup_wall": 15.923464634000993,
+  "peak_kib": 875072,
+  "cache": {
+    "wide_miss": 174,
+    "plan_miss": 29,
+    "roi_miss": 1120,
+    "overhead_miss": 44,
+    "impact_miss": 1,
+    "wide_hit": 334,
+    "plan_hit": 58,
+    "roi_hit": 2258,
+    "overhead_hit": 84,
+    "impact_hit": 2,
+    "image_bytes": 40672114,
+    "image_entries": 1338
+  },
+  "pins": {
+    "artifacts/cl2074_rival_speed/comparison.json": "51d2206fd9286f1b55572804cc13f81ca4df600eb561cd0e7ddf24465303db6d",
+    "artifacts/cl2074_rival_speed/profile.json": "6d655773849443df9685deed744066f5abdacc563418a930fd1ce035279dc49f",
+    "artifacts/cl2074_rival_speed/PROTOCOL.md": "a93850fc60d014a89cc2abbb160a99a2bae8d0463256abc5c5ae0912e5919d68",
+    "scripts/continual/rival_speed74_report.py": "6b074357db2ccc217b099472f76e63c6638bdd5fafdf63e69d9ffa7fb696749b"
+  }
+}

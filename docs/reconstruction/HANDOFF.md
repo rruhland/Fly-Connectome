@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2072
+## Current checkpoint · December 31 · CL2076
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Verified 385 dependencies and 30 tests. Public simulation only. No hardware, settings, launcher, protected launches, private inputs or standard players changed.
+
+**Learning from deflection.** [CL2073](../../artifacts/cl2073_ready_stance/README.md) learned a small elbow and wrist adjustment before each release from the earlier visible turn. Across 144 new paired projections, 36 powered pairs and eight triples vs 25 and three frozen, 33 and eight after one update, 28 and three at original neutral. Five triples on 64 desk offers, all in two interpretations. The prior cost three first openings there. Increased reversal rate, reduced held travel. The arm started settled before each offer. No conclusion about physical startup, a moving hand or full recovery. Test in two raw simulated cameras. [CL2075](../../artifacts/cl2075_sustain/README.md) learned timing from the visible phase. On 48 favorable offers 26 runs of four vs nine earlier. On 96 less favorable ones, 37 of 39 losses after the first lift were caused by leaving the paddle. Interval learning hurt. Try learned posture and phase together. CL2075 caught a host timing approximation in the earlier synthetic practice camera. Audit it separately.
+
+**High and repeated shots.** [CL2076](../../artifacts/cl2076_rival_balance/README.md) continued the first high movement through the first revision. On 32 full responsive continuations, 30 vs 26 current awards and 21 vs 19 on the next. Opponent used two fallbacks on both, one new after a rescue. This misses the strict substitution requirement. Keep as an exploratory comparison only. [CL2074](../../artifacts/cl2074_rival_speed/README.md) achieved 3.64× CPU throughput on exact repeats and 1.53× in one changed play, with identical camera pixels, native states and outcomes. Keep independent witnesses uncached.
+
+## Earlier checkpoint · December 31 · CL2072
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Verified 535 paths and 12 tests. Offline only. No physical, launcher, standard-player, protected or private data changes.
 

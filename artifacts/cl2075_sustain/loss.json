@@ -1,0 +1,312 @@
+{
+  "groups": {
+    "desk": {
+      "carry": [
+        {
+          "win": 33,
+          "height": 17,
+          "waiting": 10,
+          "early_edge_y+": 4
+        },
+        {
+          "early_edge_y+": 17,
+          "height": 8,
+          "speed": 2,
+          "win": 6
+        },
+        {
+          "height": 2,
+          "speed": 1,
+          "early_edge_y+": 3
+        }
+      ],
+      "frozen": [
+        {
+          "win": 32,
+          "height": 18,
+          "waiting": 10,
+          "early_edge_y+": 4
+        },
+        {
+          "early_edge_y+": 20,
+          "height": 7,
+          "win": 5
+        },
+        {
+          "height": 2,
+          "early_edge_y+": 3
+        }
+      ],
+      "independent": [
+        {
+          "win": 36,
+          "height": 17,
+          "waiting": 10,
+          "early_edge_y+": 1
+        },
+        {
+          "speed": 3,
+          "height": 5,
+          "early_edge_y+": 17,
+          "win": 11
+        },
+        {
+          "height": 3,
+          "speed": 2,
+          "early_edge_y+": 5,
+          "win": 1
+        }
+      ],
+      "older": [
+        {
+          "win": 36,
+          "height": 16,
+          "waiting": 10,
+          "early_edge_y+": 1,
+          "early_edge_other": 1
+        },
+        {
+          "early_edge_y+": 15,
+          "height": 11,
+          "speed": 3,
+          "win": 7
+        },
+        {
+          "speed": 4,
+          "early_edge_y+": 2,
+          "height": 1
+        }
+      ],
+      "older_frozen": [
+        {
+          "win": 36,
+          "height": 17,
+          "waiting": 10,
+          "early_edge_y+": 1
+        },
+        {
+          "early_edge_y+": 20,
+          "height": 6,
+          "win": 10
+        },
+        {
+          "speed": 3,
+          "height": 2,
+          "early_edge_y+": 5
+        }
+      ]
+    },
+    "mixed": {
+      "carry": [
+        {
+          "win": 64,
+          "height": 5,
+          "speed": 4,
+          "early_edge_y+": 20,
+          "early_edge_y-": 1,
+          "waiting": 2
+        },
+        {
+          "early_edge_y-": 18,
+          "win": 23,
+          "early_edge_y+": 12,
+          "height": 7,
+          "early_edge_other": 3,
+          "speed": 1
+        },
+        {
+          "win": 6,
+          "height": 4,
+          "early_edge_y-": 6,
+          "speed": 3,
+          "early_edge_y+": 4
+        }
+      ],
+      "frozen": [
+        {
+          "win": 66,
+          "speed": 4,
+          "early_edge_y+": 20,
+          "early_edge_y-": 1,
+          "height": 3,
+          "waiting": 2
+        },
+        {
+          "early_edge_y-": 22,
+          "win": 27,
+          "early_edge_y+": 13,
+          "height": 2,
+          "early_edge_other": 2
+        },
+        {
+          "win": 6,
+          "height": 6,
+          "early_edge_y-": 9,
+          "speed": 2,
+          "early_edge_y+": 4
+        }
+      ],
+      "independent": [
+        {
+          "win": 71,
+          "speed": 2,
+          "early_edge_y+": 19,
+          "early_edge_y-": 1,
+          "height": 1,
+          "waiting": 2
+        },
+        {
+          "early_edge_y-": 26,
+          "win": 21,
+          "early_edge_y+": 14,
+          "height": 7,
+          "speed": 2,
+          "early_edge_other": 1
+        },
+        {
+          "early_edge_other": 1,
+          "early_edge_y-": 4,
+          "win": 5,
+          "speed": 8,
+          "early_edge_y+": 3
+        }
+      ],
+      "older": [
+        {
+          "win": 72,
+          "height": 2,
+          "early_edge_y+": 20,
+          "waiting": 2
+        },
+        {
+          "early_edge_y-": 25,
+          "win": 27,
+          "early_edge_y+": 11,
+          "height": 8,
+          "early_edge_other": 1
+        },
+        {
+          "win": 8,
+          "early_edge_y-": 5,
+          "speed": 5,
+          "height": 4,
+          "early_edge_y+": 5
+        }
+      ],
+      "older_frozen": [
+        {
+          "win": 70,
+          "speed": 1,
+          "early_edge_y+": 20,
+          "early_edge_other": 1,
+          "early_edge_y-": 1,
+          "height": 1,
+          "waiting": 2
+        },
+        {
+          "early_edge_y-": 25,
+          "win": 27,
+          "early_edge_y+": 11,
+          "height": 6,
+          "early_edge_other": 1
+        },
+        {
+          "win": 8,
+          "early_edge_y-": 6,
+          "speed": 2,
+          "height": 5,
+          "early_edge_y+": 6
+        }
+      ]
+    },
+    "favorable": {
+      "carry": [
+        {
+          "win": 43,
+          "waiting": 4,
+          "speed": 1
+        },
+        {
+          "win": 42,
+          "early_edge_y+": 1
+        },
+        {
+          "win": 34,
+          "early_edge_y+": 3,
+          "early_edge_y-": 5
+        }
+      ],
+      "frozen": [
+        {
+          "win": 44,
+          "waiting": 4
+        },
+        {
+          "win": 44
+        },
+        {
+          "win": 36,
+          "speed": 2,
+          "early_edge_y-": 6
+        }
+      ],
+      "independent": [
+        {
+          "win": 41,
+          "speed": 3,
+          "waiting": 4
+        },
+        {
+          "win": 40,
+          "early_edge_y-": 1
+        },
+        {
+          "speed": 3,
+          "win": 31,
+          "early_edge_y-": 6
+        }
+      ],
+      "older": [
+        {
+          "win": 34,
+          "waiting": 4,
+          "speed": 10
+        },
+        {
+          "win": 33,
+          "speed": 1
+        },
+        {
+          "speed": 1,
+          "win": 28,
+          "height": 3,
+          "early_edge_y-": 1
+        }
+      ],
+      "older_frozen": [
+        {
+          "win": 32,
+          "speed": 12,
+          "waiting": 4
+        },
+        {
+          "win": 32
+        },
+        {
+          "speed": 3,
+          "win": 25,
+          "height": 2,
+          "early_edge_y-": 2
+        }
+      ]
+    }
+  },
+  "pins": {
+    "scripts/continual/sustain75_live.py": "507e1d6921836374f95fe111ae4cec7cb659e395067e73494a2583c6f6c63221",
+    "scripts/continual/sustain75_loss.py": "e898b910b33ff6953a740b55821297553d82cef1bb5d41c1eacce247f6bb660c",
+    "artifacts/cl2075_sustain/LOSS.md": "fd7431d9334970ef1f3b028db94885e1b89bc7efef2a4eff3e99149fbb5355c7",
+    "artifacts/cl2075_sustain/proxy-same.json.gz": "5a8ea70d646a87216a42233b16fab250951b439c4272df0e666b5397e1cc717d",
+    "artifacts/cl2075_sustain/varied.json.gz": "1b85d8f78f65bab55066ed1b50455a6a3b9204e2b4deb4a9b89998b5021c4c87"
+  },
+  "cpu": 4.1783830140000005
+}

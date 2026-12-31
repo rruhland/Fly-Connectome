@@ -1,0 +1,500 @@
+{
+  "protocol": "a93850fc60d014a89cc2abbb160a99a2bae8d0463256abc5c5ae0912e5919d68",
+  "trials": {
+    "initial": [
+      {
+        "i": 0,
+        "cpu": 20.665603675999996,
+        "wall": 26.14816675700058,
+        "audit": {
+          "active": "620462ae909510db7963ca8aee0dfa79b15b55ffa415dfb70bc0b870c915512e",
+          "stereo": "6527357b38a75db94857f5d30066c4dd662c6088d21b64c19bf48a7705943b14",
+          "rgb": "94d1fbcadc808fd92e524efb058353ca20a0327854cbd6de6023ac6e07e5fc5c",
+          "plan": "e86db1244327ae52a6fc3fed27ec6521942510ddd1c17c4340593550ba60ae61",
+          "calls": {
+            "wide": 92,
+            "plan": 16,
+            "active": 10091,
+            "roi": 548,
+            "overhead": 20
+          },
+          "candidates": 659,
+          "checked": 5,
+          "blocks": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "identity": "38d0cbc237f8843e0f89ef9156ebbbf3a1ef82b856d8796cad8011c5740edd66",
+        "source": "78b24bc15baa2f4909217fc24a39392bea4fe5527885f61c5beed88613029e30",
+        "score": 10,
+        "points": [
+          "opponent_miss",
+          "no_playable_feed",
+          "arm_fault"
+        ],
+        "images": 20,
+        "controls": 1262,
+        "cache": {}
+      },
+      {
+        "i": 1,
+        "cpu": 12.540507564999999,
+        "wall": 15.833030894998956,
+        "audit": {
+          "active": "fa4a74333bf5ec8f4308c456ac4ccb52a921f7263a00831b639d2cb2123ad6bd",
+          "stereo": "4ff682e64045445e997a1e41b8377da366c78759e1c0f36af614728bf88012f6",
+          "rgb": "cd647a7984bfeedfed68553933a3bf0ba264e9c3f1e2b840dd9bf452afb7e4af",
+          "plan": "434a88b0b518263cf8ea3b125c02e6977ff2716696a38dede4c050a70247b42b",
+          "calls": {
+            "wide": 46,
+            "plan": 7,
+            "active": 5584,
+            "roi": 308,
+            "overhead": 12
+          },
+          "candidates": 401,
+          "checked": 5,
+          "blocks": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "identity": "0c2f00688d079f1cdc550e4d28432f37b1d5220a2a8bab15a8fa10309ac5d22b",
+        "source": "4ae32410ceafe716cd6979bcd92780cd4d2089722fb88c94ab28ce884af07d6c",
+        "score": 6,
+        "points": [
+          "arm_fault"
+        ],
+        "images": 12,
+        "controls": 698,
+        "cache": {}
+      }
+    ],
+    "branch_original": [
+      {
+        "i": 0,
+        "cpu": 13.689495227999998,
+        "wall": 16.110869456002547,
+        "audit": {
+          "active": "5e39b774ffe53231f6f4a8bf11fa9026e75d497550b6d4ea92931b1bd298622d",
+          "stereo": "d669e411145cda6404f2a5b62bd14b7f4c89dce923b0744bd056b48d730e469b",
+          "rgb": "b4be694611fb5aa273847ea2525e8ad9d52aa0a2b2cd0a4f7c7fdd4cee64bf94",
+          "plan": "60e58a9fda470a06ff44dab6feb75461cc53610abfd69f56992e68a88d274e80",
+          "calls": {
+            "wide": 47,
+            "plan": 9,
+            "active": 7006,
+            "roi": 405,
+            "overhead": 16
+          },
+          "candidates": 440,
+          "checked": 7,
+          "blocks": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "first_change": 250,
+        "identity": "a177acee0c24d01a540ec549ef41fa246d7d55ba2d6f74183da15945087e0e0f",
+        "source": "78b24bc15baa2f4909217fc24a39392bea4fe5527885f61c5beed88613029e30",
+        "score": 7,
+        "points": [
+          "arm_fault"
+        ],
+        "images": 16,
+        "controls": 876,
+        "cache": {}
+      }
+    ],
+    "fill": [
+      {
+        "i": 0,
+        "cpu": 20.515416206000005,
+        "wall": 25.912958884000545,
+        "audit": {
+          "active": "620462ae909510db7963ca8aee0dfa79b15b55ffa415dfb70bc0b870c915512e",
+          "stereo": "6527357b38a75db94857f5d30066c4dd662c6088d21b64c19bf48a7705943b14",
+          "rgb": "94d1fbcadc808fd92e524efb058353ca20a0327854cbd6de6023ac6e07e5fc5c",
+          "plan": "e86db1244327ae52a6fc3fed27ec6521942510ddd1c17c4340593550ba60ae61",
+          "calls": {
+            "wide": 92,
+            "plan": 16,
+            "active": 10091,
+            "roi": 548,
+            "overhead": 20
+          },
+          "candidates": 659,
+          "checked": 5,
+          "blocks": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "identity": "38d0cbc237f8843e0f89ef9156ebbbf3a1ef82b856d8796cad8011c5740edd66",
+        "source": "78b24bc15baa2f4909217fc24a39392bea4fe5527885f61c5beed88613029e30",
+        "score": 10,
+        "points": [
+          "opponent_miss",
+          "no_playable_feed",
+          "arm_fault"
+        ],
+        "images": 20,
+        "controls": 1262,
+        "cache": {
+          "wide_miss": 92,
+          "plan_miss": 16,
+          "roi_miss": 548,
+          "overhead_miss": 20,
+          "impact_miss": 1
+        }
+      },
+      {
+        "i": 1,
+        "cpu": 11.212101215000004,
+        "wall": 14.171021761998418,
+        "audit": {
+          "active": "fa4a74333bf5ec8f4308c456ac4ccb52a921f7263a00831b639d2cb2123ad6bd",
+          "stereo": "4ff682e64045445e997a1e41b8377da366c78759e1c0f36af614728bf88012f6",
+          "rgb": "cd647a7984bfeedfed68553933a3bf0ba264e9c3f1e2b840dd9bf452afb7e4af",
+          "plan": "434a88b0b518263cf8ea3b125c02e6977ff2716696a38dede4c050a70247b42b",
+          "calls": {
+            "wide": 46,
+            "plan": 7,
+            "active": 5584,
+            "roi": 308,
+            "overhead": 12
+          },
+          "candidates": 401,
+          "checked": 5,
+          "blocks": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "identity": "0c2f00688d079f1cdc550e4d28432f37b1d5220a2a8bab15a8fa10309ac5d22b",
+        "source": "4ae32410ceafe716cd6979bcd92780cd4d2089722fb88c94ab28ce884af07d6c",
+        "score": 6,
+        "points": [
+          "arm_fault"
+        ],
+        "images": 12,
+        "controls": 698,
+        "cache": {
+          "wide_miss": 46,
+          "plan_miss": 7,
+          "roi_miss": 308,
+          "overhead_miss": 12
+        }
+      }
+    ],
+    "warm": [
+      {
+        "i": 0,
+        "cpu": 5.568872545000005,
+        "wall": 6.988728115997219,
+        "audit": {
+          "active": "620462ae909510db7963ca8aee0dfa79b15b55ffa415dfb70bc0b870c915512e",
+          "stereo": "6527357b38a75db94857f5d30066c4dd662c6088d21b64c19bf48a7705943b14",
+          "rgb": "94d1fbcadc808fd92e524efb058353ca20a0327854cbd6de6023ac6e07e5fc5c",
+          "plan": "e86db1244327ae52a6fc3fed27ec6521942510ddd1c17c4340593550ba60ae61",
+          "calls": {
+            "wide": 92,
+            "plan": 16,
+            "active": 10091,
+            "roi": 548,
+            "overhead": 20
+          },
+          "candidates": 659,
+          "checked": 5,
+          "blocks": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "identity": "38d0cbc237f8843e0f89ef9156ebbbf3a1ef82b856d8796cad8011c5740edd66",
+        "source": "78b24bc15baa2f4909217fc24a39392bea4fe5527885f61c5beed88613029e30",
+        "score": 10,
+        "points": [
+          "opponent_miss",
+          "no_playable_feed",
+          "arm_fault"
+        ],
+        "images": 20,
+        "controls": 1262,
+        "cache": {
+          "wide_hit": 92,
+          "plan_hit": 16,
+          "roi_hit": 548,
+          "overhead_hit": 20,
+          "impact_hit": 1
+        }
+      },
+      {
+        "i": 1,
+        "cpu": 3.4254333689999896,
+        "wall": 3.649642969001434,
+        "audit": {
+          "active": "fa4a74333bf5ec8f4308c456ac4ccb52a921f7263a00831b639d2cb2123ad6bd",
+          "stereo": "4ff682e64045445e997a1e41b8377da366c78759e1c0f36af614728bf88012f6",
+          "rgb": "cd647a7984bfeedfed68553933a3bf0ba264e9c3f1e2b840dd9bf452afb7e4af",
+          "plan": "434a88b0b518263cf8ea3b125c02e6977ff2716696a38dede4c050a70247b42b",
+          "calls": {
+            "wide": 46,
+            "plan": 7,
+            "active": 5584,
+            "roi": 308,
+            "overhead": 12
+          },
+          "candidates": 401,
+          "checked": 5,
+          "blocks": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "identity": "0c2f00688d079f1cdc550e4d28432f37b1d5220a2a8bab15a8fa10309ac5d22b",
+        "source": "4ae32410ceafe716cd6979bcd92780cd4d2089722fb88c94ab28ce884af07d6c",
+        "score": 6,
+        "points": [
+          "arm_fault"
+        ],
+        "images": 12,
+        "controls": 698,
+        "cache": {
+          "wide_hit": 46,
+          "plan_hit": 7,
+          "roi_hit": 308,
+          "overhead_hit": 12
+        }
+      }
+    ],
+    "repeat": [
+      {
+        "i": 0,
+        "cpu": 5.570697840999998,
+        "wall": 5.6983995949995006,
+        "audit": {
+          "active": "620462ae909510db7963ca8aee0dfa79b15b55ffa415dfb70bc0b870c915512e",
+          "stereo": "6527357b38a75db94857f5d30066c4dd662c6088d21b64c19bf48a7705943b14",
+          "rgb": "94d1fbcadc808fd92e524efb058353ca20a0327854cbd6de6023ac6e07e5fc5c",
+          "plan": "e86db1244327ae52a6fc3fed27ec6521942510ddd1c17c4340593550ba60ae61",
+          "calls": {
+            "wide": 92,
+            "plan": 16,
+            "active": 10091,
+            "roi": 548,
+            "overhead": 20
+          },
+          "candidates": 659,
+          "checked": 5,
+          "blocks": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "identity": "38d0cbc237f8843e0f89ef9156ebbbf3a1ef82b856d8796cad8011c5740edd66",
+        "source": "78b24bc15baa2f4909217fc24a39392bea4fe5527885f61c5beed88613029e30",
+        "score": 10,
+        "points": [
+          "opponent_miss",
+          "no_playable_feed",
+          "arm_fault"
+        ],
+        "images": 20,
+        "controls": 1262,
+        "cache": {
+          "wide_hit": 92,
+          "plan_hit": 16,
+          "roi_hit": 548,
+          "overhead_hit": 20,
+          "impact_hit": 1
+        }
+      },
+      {
+        "i": 1,
+        "cpu": 2.6147333600000024,
+        "wall": 2.680346175999148,
+        "audit": {
+          "active": "fa4a74333bf5ec8f4308c456ac4ccb52a921f7263a00831b639d2cb2123ad6bd",
+          "stereo": "4ff682e64045445e997a1e41b8377da366c78759e1c0f36af614728bf88012f6",
+          "rgb": "cd647a7984bfeedfed68553933a3bf0ba264e9c3f1e2b840dd9bf452afb7e4af",
+          "plan": "434a88b0b518263cf8ea3b125c02e6977ff2716696a38dede4c050a70247b42b",
+          "calls": {
+            "wide": 46,
+            "plan": 7,
+            "active": 5584,
+            "roi": 308,
+            "overhead": 12
+          },
+          "candidates": 401,
+          "checked": 5,
+          "blocks": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "identity": "0c2f00688d079f1cdc550e4d28432f37b1d5220a2a8bab15a8fa10309ac5d22b",
+        "source": "4ae32410ceafe716cd6979bcd92780cd4d2089722fb88c94ab28ce884af07d6c",
+        "score": 6,
+        "points": [
+          "arm_fault"
+        ],
+        "images": 12,
+        "controls": 698,
+        "cache": {
+          "wide_hit": 46,
+          "plan_hit": 7,
+          "roi_hit": 308,
+          "overhead_hit": 12
+        }
+      }
+    ],
+    "branch": [
+      {
+        "i": 0,
+        "cpu": 8.933251604999995,
+        "wall": 9.050234442998772,
+        "audit": {
+          "active": "5e39b774ffe53231f6f4a8bf11fa9026e75d497550b6d4ea92931b1bd298622d",
+          "stereo": "d669e411145cda6404f2a5b62bd14b7f4c89dce923b0744bd056b48d730e469b",
+          "rgb": "b4be694611fb5aa273847ea2525e8ad9d52aa0a2b2cd0a4f7c7fdd4cee64bf94",
+          "plan": "60e58a9fda470a06ff44dab6feb75461cc53610abfd69f56992e68a88d274e80",
+          "calls": {
+            "wide": 47,
+            "plan": 9,
+            "active": 7006,
+            "roi": 405,
+            "overhead": 16
+          },
+          "candidates": 440,
+          "checked": 7,
+          "blocks": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "first_change": 250,
+        "identity": "a177acee0c24d01a540ec549ef41fa246d7d55ba2d6f74183da15945087e0e0f",
+        "source": "78b24bc15baa2f4909217fc24a39392bea4fe5527885f61c5beed88613029e30",
+        "score": 7,
+        "points": [
+          "arm_fault"
+        ],
+        "images": 16,
+        "controls": 876,
+        "cache": {
+          "wide_miss": 36,
+          "plan_miss": 6,
+          "roi_miss": 264,
+          "overhead_miss": 12,
+          "wide_hit": 11,
+          "plan_hit": 3,
+          "roi_hit": 141,
+          "overhead_hit": 4
+        }
+      }
+    ],
+    "branch_repeat": [
+      {
+        "i": 0,
+        "cpu": 3.3402453890000032,
+        "wall": 3.4251358969995636,
+        "audit": {
+          "active": "5e39b774ffe53231f6f4a8bf11fa9026e75d497550b6d4ea92931b1bd298622d",
+          "stereo": "d669e411145cda6404f2a5b62bd14b7f4c89dce923b0744bd056b48d730e469b",
+          "rgb": "b4be694611fb5aa273847ea2525e8ad9d52aa0a2b2cd0a4f7c7fdd4cee64bf94",
+          "plan": "60e58a9fda470a06ff44dab6feb75461cc53610abfd69f56992e68a88d274e80",
+          "calls": {
+            "wide": 47,
+            "plan": 9,
+            "active": 7006,
+            "roi": 405,
+            "overhead": 16
+          },
+          "candidates": 440,
+          "checked": 7,
+          "blocks": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "first_change": 250,
+        "identity": "a177acee0c24d01a540ec549ef41fa246d7d55ba2d6f74183da15945087e0e0f",
+        "source": "78b24bc15baa2f4909217fc24a39392bea4fe5527885f61c5beed88613029e30",
+        "score": 7,
+        "points": [
+          "arm_fault"
+        ],
+        "images": 16,
+        "controls": 876,
+        "cache": {
+          "wide_hit": 47,
+          "plan_hit": 9,
+          "roi_hit": 405,
+          "overhead_hit": 16
+        }
+      }
+    ],
+    "original": [
+      {
+        "i": 0,
+        "cpu": 19.803319431000006,
+        "wall": 20.365372333999403,
+        "audit": {
+          "active": "620462ae909510db7963ca8aee0dfa79b15b55ffa415dfb70bc0b870c915512e",
+          "stereo": "6527357b38a75db94857f5d30066c4dd662c6088d21b64c19bf48a7705943b14",
+          "rgb": "94d1fbcadc808fd92e524efb058353ca20a0327854cbd6de6023ac6e07e5fc5c",
+          "plan": "e86db1244327ae52a6fc3fed27ec6521942510ddd1c17c4340593550ba60ae61",
+          "calls": {
+            "wide": 92,
+            "plan": 16,
+            "active": 10091,
+            "roi": 548,
+            "overhead": 20
+          },
+          "candidates": 659,
+          "checked": 5,
+          "blocks": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "identity": "38d0cbc237f8843e0f89ef9156ebbbf3a1ef82b856d8796cad8011c5740edd66",
+        "source": "78b24bc15baa2f4909217fc24a39392bea4fe5527885f61c5beed88613029e30",
+        "score": 10,
+        "points": [
+          "opponent_miss",
+          "no_playable_feed",
+          "arm_fault"
+        ],
+        "images": 20,
+        "controls": 1262,
+        "cache": {}
+      },
+      {
+        "i": 1,
+        "cpu": 11.498889334000012,
+        "wall": 11.711922374001006,
+        "audit": {
+          "active": "fa4a74333bf5ec8f4308c456ac4ccb52a921f7263a00831b639d2cb2123ad6bd",
+          "stereo": "4ff682e64045445e997a1e41b8377da366c78759e1c0f36af614728bf88012f6",
+          "rgb": "cd647a7984bfeedfed68553933a3bf0ba264e9c3f1e2b840dd9bf452afb7e4af",
+          "plan": "434a88b0b518263cf8ea3b125c02e6977ff2716696a38dede4c050a70247b42b",
+          "calls": {
+            "wide": 46,
+            "plan": 7,
+            "active": 5584,
+            "roi": 308,
+            "overhead": 12
+          },
+          "candidates": 401,
+          "checked": 5,
+          "blocks": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "identity": "0c2f00688d079f1cdc550e4d28432f37b1d5220a2a8bab15a8fa10309ac5d22b",
+        "source": "4ae32410ceafe716cd6979bcd92780cd4d2089722fb88c94ab28ce884af07d6c",
+        "score": 6,
+        "points": [
+          "arm_fault"
+        ],
+        "images": 12,
+        "controls": 698,
+        "cache": {}
+      }
+    ]
+  },
+  "setup": 12.866789855,
+  "setup_wall": 15.923464634000993,
+  "cache": {
+    "wide_miss": 174,
+    "plan_miss": 29,
+    "roi_miss": 1120,
+    "overhead_miss": 44,
+    "impact_miss": 1,
+    "wide_hit": 334,
+    "plan_hit": 58,
+    "roi_hit": 2258,
+    "overhead_hit": 84,
+    "impact_hit": 2,
+    "image_bytes": 40672114,
+    "image_entries": 1338
+  },
+  "total": 156.30743546,
+  "wall": 182.27752888900068,
+  "maxrss_kib": 875072,
+  "pins": {
+    "scripts/continual/court_speed_bench.py": "955cd19523c226d3898efed0d1edd3808ef7523d5205ad685becc6a6862bd24d",
+    "scripts/continual/rival_speed74.py": "49e2347700c569414f4e77493d65a77853875a0c816834035c62d88706504484",
+    "scripts/continual/rival_speed74_bench.py": "59669b092c9e95e6a29d7cdd21e563bb07269c5f2ad310b9321299cc08e475ea",
+    "artifacts/cl2063_rival_stride/carry-0.json.gz": "78b24bc15baa2f4909217fc24a39392bea4fe5527885f61c5beed88613029e30",
+    "artifacts/cl2063_rival_stride/carry-1.json.gz": "4ae32410ceafe716cd6979bcd92780cd4d2089722fb88c94ab28ce884af07d6c",
+    "artifacts/cl2063_rival_stride/lock.json": "52c1b97c17663720aacea17acc48ca723eabd68e741e0469cf4c87fbf8811f43",
+    "artifacts/cl2063_rival_stride/sources.json.gz": "74bafc4e5bac289fbd11e90656e17d93e427b78f731dd775c56e4b6fdee18020",
+    "artifacts/cl2074_rival_speed/PROTOCOL.md": "a93850fc60d014a89cc2abbb160a99a2bae8d0463256abc5c5ae0912e5919d68"
+  }
+}

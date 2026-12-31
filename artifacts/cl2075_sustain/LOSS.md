@@ -1,0 +1,3 @@
+# What stops the next powered lift?
+
+Post hoc after the main panels. Reissue observed pitch commands through the unchanged court. Classify each failure to earn an opening or pair by the earliest unearned encounter. Separate absent next contacts, expiry before the next collision, physical edge crossings measured at the first live-to-lost transition, low speed at impact and too little simultaneous height. For a physical edge crossing, project the relative center displacement onto the disk plane at the first loss. Report whether its y component alone exceeds the 76 mm radius. A change to the y deflection could affect some such losses. This test cannot identify how many a learned initial posture would prevent. No action selection.
