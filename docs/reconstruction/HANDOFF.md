@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL1967
+## Current checkpoint · December 31 · CL1979
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [ledger](continual-decisions.csv). 100 combined tests passed and 404 source and data paths verified, including the earlier pilot snapshot. No changes to standard players, physical controls, launcher, settings, live data or protected evaluation. These are public replay and development simulations.
+
+**Whole games.** [CL1970](../../artifacts/cl1970_rival_games/README.md) lost the early-preparation advantage in whole games. [CL1974](../../artifacts/cl1974_rally_extension/README.md) gained five of 115 historical CL1102 follow-ups with no displacement by correcting high drives from measured joint positions after the bounce. [CL1979](../../artifacts/cl1979_rival_combined/README.md) scored 151 returns over the same 24 CL1790 starts vs 130 original. Above two went from 17 to 19, but median stayed five. Combining CL1971 and CL1973 with high scored 136 and median four. Complete native replays with opponent misses preserved and no new opening failures. High-only lost 22/24 on ordinary follow-ups. Combined withdrew a preparation on 11/24 losses. Fix both before qualification. [CL1976](../../artifacts/cl1976_rival_lattice/README.md) learned from failures and successes in perturbed movement, adding four of 50 wide returns on historical starts without losing wins. This last correction has not yet played in these full games.
+
+**Transfer.** [CL1968](../../artifacts/cl1968_rebound_error/README.md) changed direct joint rate sensitivities from a visible rise and measured timing. In 624 simulated offers 957 returns vs 852 resetting, mainly on quick arms. On 312 fitted offers it gained four triples and displaced eleven. The [portable offline kit](../../artifacts/cl1972_ready_kit/README.md) reproduces a separate CL1963 choice and accepts copies of strict numeric Ready v3 records. No physical operation. [CL1975](../../artifacts/cl1975_field_budget/README.md) and [CL1977](../../artifacts/cl1977_field_order/README.md) do not support more aggressive motion. [CL1978](../../artifacts/cl1978_desk_physics/README.md) finds a large dependence on effective restitution and a release-height effect concentrated in two setups. Do not equate a modeled contact law, an optical cue or a motor proposal with a real powered return.
+
+## Earlier checkpoint · December 31 · CL1967
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 39 joint checks and 163 pins verified. No hardware, settings, launcher, standard player or sealed changes.
 

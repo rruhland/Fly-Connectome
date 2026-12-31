@@ -1,0 +1,5202 @@
+{
+  "records": {
+    "initial": {
+      "scores": {
+        "base": {
+          "n": 159,
+          "changed": 0,
+          "legal": [
+            135,
+            135,
+            132
+          ],
+          "hits": 147,
+          "gains": 0,
+          "displaced": 0,
+          "differences": [],
+          "stable": 123,
+          "stable_saved": 0,
+          "stable_gains": 0,
+          "stable_lost": 0,
+          "guards": 0,
+          "motion": {
+            "issued": {
+              "ticks": 8034,
+              "turns": [
+                1,
+                0,
+                0,
+                62,
+                8
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                96.30388515096783,
+                47.48312980677935,
+                33.043518062325276,
+                114.10951252462905,
+                79.0095595842598
+              ],
+              "per_sec": 2.7628797993200993,
+              "rapid_rate": 0.0,
+              "rms": 0.21750578017677352,
+              "jerk": 905.9072931449942
+            },
+            "measured": {
+              "ticks": 8034,
+              "turns": [
+                217,
+                139,
+                134,
+                261,
+                170
+              ],
+              "rapid": [
+                86,
+                34,
+                42,
+                104,
+                103
+              ],
+              "variation": [
+                833.0413654390564,
+                631.5718969170808,
+                325.2139685770673,
+                1000.7051190007795,
+                568.9935042971481
+              ],
+              "per_sec": 25.089812204862824,
+              "rapid_rate": 2.7557879014189695,
+              "rms": 1.1382321230484502,
+              "jerk": 821.7557523342288
+            }
+          },
+          "changed_motion": {
+            "issued": {
+              "ticks": 8034,
+              "turns": [
+                1,
+                0,
+                0,
+                62,
+                8
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                96.30388515096783,
+                47.48312980677935,
+                33.043518062325276,
+                114.10951252462905,
+                79.0095595842598
+              ],
+              "per_sec": 2.7628797993200993,
+              "rapid_rate": 0.0,
+              "rms": 0.21750578017677352,
+              "jerk": 905.9072931449942
+            },
+            "measured": {
+              "ticks": 8034,
+              "turns": [
+                217,
+                139,
+                134,
+                261,
+                170
+              ],
+              "rapid": [
+                86,
+                34,
+                42,
+                104,
+                103
+              ],
+              "variation": [
+                833.0413654390564,
+                631.5718969170808,
+                325.2139685770673,
+                1000.7051190007795,
+                568.9935042971481
+              ],
+              "per_sec": 25.089812204862824,
+              "rapid_rate": 2.7557879014189695,
+              "rms": 1.1382321230484502,
+              "jerk": 821.7557523342288
+            }
+          },
+          "first_six": [
+            38,
+            44
+          ],
+          "first_followup": [
+            22,
+            24
+          ],
+          "high": [
+            52,
+            58
+          ],
+          "central": [
+            33,
+            37
+          ],
+          "axes": {
+            "issued": {
+              "speed": [
+                0.2656397301396807,
+                0.17119703010863715,
+                0.09394420764880584,
+                0.29159243028612775,
+                0.20692818356594225
+              ],
+              "jerk": [
+                244.18221984951595,
+                135.40738772586124,
+                105.98391122455189,
+                219.00434827015684,
+                238.68041360309542
+              ],
+              "jerk_per_speed": [
+                919.2232642350533,
+                790.944723982275,
+                1128.158019286877,
+                751.0632153765337,
+                1153.4456519647292
+              ]
+            },
+            "measured": {
+              "speed": [
+                1.3568820669318467,
+                0.9551443802835041,
+                0.5228797832260821,
+                1.5113425065986412,
+                1.0802188014425933
+              ],
+              "jerk": [
+                836.8075796715972,
+                814.3841067788859,
+                565.813712742615,
+                1197.1430618662037,
+                1121.4373682862756
+              ],
+              "jerk_per_speed": [
+                616.7135671295067,
+                852.629323471664,
+                1082.1105173576184,
+                792.1057315859126,
+                1038.1576091701388
+              ]
+            }
+          },
+          "routes": {
+            "lift": {
+              "n": 45,
+              "wins": [
+                39,
+                38,
+                37
+              ],
+              "stable": 29,
+              "touch": 44,
+              "median_radius_mm": 39.75336296814373,
+              "median_vertical": 2.189905038578205,
+              "spread": [
+                0.02370319641644162,
+                0.18561499510112678,
+                0.3803546803507978
+              ],
+              "gained_without_prior_touch": 0
+            }
+          }
+        },
+        "lift": {
+          "n": 159,
+          "changed": 66,
+          "legal": [
+            119,
+            116,
+            102
+          ],
+          "hits": 142,
+          "gains": 6,
+          "displaced": 22,
+          "differences": [
+            {
+              "i": 1,
+              "j": 5,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.07487017102795379
+            },
+            {
+              "i": 2,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.04578488237963488
+            },
+            {
+              "i": 2,
+              "j": 3,
+              "saved": true,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.07121671963416215
+            },
+            {
+              "i": 4,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.050277086619012895
+            },
+            {
+              "i": 4,
+              "j": 5,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.07578181087310269
+            },
+            {
+              "i": 4,
+              "j": 7,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.05858550427064828
+            },
+            {
+              "i": 5,
+              "j": 11,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.07427309349359926
+            },
+            {
+              "i": 5,
+              "j": 13,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.039944349609327516
+            },
+            {
+              "i": 6,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.07474517582981335
+            },
+            {
+              "i": 7,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.0756159996197316
+            },
+            {
+              "i": 8,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": null
+            },
+            {
+              "i": 9,
+              "j": 3,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.038745330204321596
+            },
+            {
+              "i": 10,
+              "j": 2,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": null
+            },
+            {
+              "i": 10,
+              "j": 4,
+              "saved": true,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.07316065063302937
+            },
+            {
+              "i": 11,
+              "j": 4,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.061622642251396686
+            },
+            {
+              "i": 12,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": null
+            },
+            {
+              "i": 12,
+              "j": 3,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.03474425096776554
+            },
+            {
+              "i": 12,
+              "j": 5,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.03534955917368244
+            },
+            {
+              "i": 12,
+              "j": 7,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.05778817616334544
+            },
+            {
+              "i": 12,
+              "j": 14,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.04398389044896025
+            },
+            {
+              "i": 13,
+              "j": 9,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.0379617072509198
+            },
+            {
+              "i": 15,
+              "j": 9,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": null
+            },
+            {
+              "i": 16,
+              "j": 1,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.05221113651144369
+            },
+            {
+              "i": 17,
+              "j": 1,
+              "saved": true,
+              "stable": true,
+              "prior_touch": false,
+              "prior_stable": false,
+              "radius": 0.038910579488325374
+            },
+            {
+              "i": 18,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.05153761943566002
+            },
+            {
+              "i": 19,
+              "j": 4,
+              "saved": true,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.0628855865794773
+            },
+            {
+              "i": 21,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": null
+            },
+            {
+              "i": 23,
+              "j": 5,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": null
+            }
+          ],
+          "stable": 96,
+          "stable_saved": 3,
+          "stable_gains": 4,
+          "stable_lost": 31,
+          "guards": 0,
+          "motion": {
+            "issued": {
+              "ticks": 8034,
+              "turns": [
+                76,
+                76,
+                56,
+                48,
+                27
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                1,
+                4
+              ],
+              "variation": [
+                147.6337483618856,
+                127.29639581725246,
+                95.02484598776763,
+                130.93805057529366,
+                102.01222872932053
+              ],
+              "per_sec": 4.502653244746229,
+              "rapid_rate": 0.037341299477221805,
+              "rms": 0.21937629746305964,
+              "jerk": 948.68781226473
+            },
+            "measured": {
+              "ticks": 8034,
+              "turns": [
+                224,
+                189,
+                231,
+                175,
+                151
+              ],
+              "rapid": [
+                77,
+                30,
+                75,
+                41,
+                70
+              ],
+              "variation": [
+                1092.6565234757306,
+                1185.3407412995198,
+                801.4382998965652,
+                1058.9090134569767,
+                680.4809021531454
+              ],
+              "per_sec": 35.988241077535,
+              "rapid_rate": 2.1882001493651977,
+              "rms": 1.1958849827973403,
+              "jerk": 879.8081577954457
+            }
+          },
+          "changed_motion": {
+            "issued": {
+              "ticks": 8034,
+              "turns": [
+                76,
+                76,
+                56,
+                48,
+                27
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                1,
+                4
+              ],
+              "variation": [
+                147.6337483618856,
+                127.29639581725246,
+                95.02484598776763,
+                130.93805057529366,
+                102.01222872932053
+              ],
+              "per_sec": 4.502653244746229,
+              "rapid_rate": 0.037341299477221805,
+              "rms": 0.21937629746305964,
+              "jerk": 948.68781226473
+            },
+            "measured": {
+              "ticks": 8034,
+              "turns": [
+                224,
+                189,
+                231,
+                175,
+                151
+              ],
+              "rapid": [
+                77,
+                30,
+                75,
+                41,
+                70
+              ],
+              "variation": [
+                1092.6565234757306,
+                1185.3407412995198,
+                801.4382998965652,
+                1058.9090134569767,
+                680.4809021531454
+              ],
+              "per_sec": 35.988241077535,
+              "rapid_rate": 2.1882001493651977,
+              "rms": 1.1958849827973403,
+              "jerk": 879.8081577954457
+            }
+          },
+          "first_six": [
+            32,
+            44
+          ],
+          "first_followup": [
+            16,
+            24
+          ],
+          "high": [
+            41,
+            58
+          ],
+          "central": [
+            30,
+            37
+          ],
+          "axes": {
+            "issued": {
+              "speed": [
+                0.2833418468190447,
+                0.22788439008012362,
+                0.13603959102643046,
+                0.2251760785111953,
+                0.19800218529518662
+              ],
+              "jerk": [
+                222.71610489618934,
+                221.6932638970236,
+                181.57110380533135,
+                217.46987472319017,
+                193.79706329014707
+              ],
+              "jerk_per_speed": [
+                786.0332224008769,
+                972.8321620409224,
+                1334.693102466434,
+                965.7769873293979,
+                978.7622444733604
+              ]
+            },
+            "measured": {
+              "speed": [
+                1.495069008923672,
+                1.323765148217157,
+                0.73600860597445,
+                1.214696908996848,
+                1.0704773246209445
+              ],
+              "jerk": [
+                1024.5205234087427,
+                869.4175868181975,
+                928.7597995554768,
+                1203.440064800585,
+                1191.0916921694918
+              ],
+              "jerk_per_speed": [
+                685.2663771997483,
+                656.7763080854081,
+                1261.887146449641,
+                990.732795882753,
+                1112.6734446161734
+              ]
+            }
+          },
+          "routes": {
+            "lift": {
+              "n": 45,
+              "wins": [
+                27,
+                23,
+                10
+              ],
+              "stable": 7,
+              "touch": 42,
+              "median_radius_mm": 51.87437797355186,
+              "median_vertical": 1.9694078058908926,
+              "spread": [
+                0.02370319641644162,
+                0.18561499510112678,
+                0.3803546803507978
+              ],
+              "gained_without_prior_touch": 1
+            }
+          }
+        },
+        "wide": {
+          "n": 159,
+          "changed": 66,
+          "legal": [
+            123,
+            115,
+            107
+          ],
+          "hits": 141,
+          "gains": 6,
+          "displaced": 18,
+          "differences": [
+            {
+              "i": 1,
+              "j": 5,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.07555307234216686
+            },
+            {
+              "i": 2,
+              "j": 3,
+              "saved": true,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.05306268726249211
+            },
+            {
+              "i": 3,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.039862884077298336
+            },
+            {
+              "i": 4,
+              "j": 7,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.05543009206245226
+            },
+            {
+              "i": 5,
+              "j": 11,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": null
+            },
+            {
+              "i": 6,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.07551367066397265
+            },
+            {
+              "i": 7,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.07449349496189274
+            },
+            {
+              "i": 7,
+              "j": 5,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.05206243638714257
+            },
+            {
+              "i": 8,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": null
+            },
+            {
+              "i": 9,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.03171589377977862
+            },
+            {
+              "i": 9,
+              "j": 3,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.03183396023184028
+            },
+            {
+              "i": 10,
+              "j": 2,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": null
+            },
+            {
+              "i": 10,
+              "j": 4,
+              "saved": true,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.07037331553694244
+            },
+            {
+              "i": 12,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": null
+            },
+            {
+              "i": 12,
+              "j": 3,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.028100407748768323
+            },
+            {
+              "i": 13,
+              "j": 6,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.07509729798554754
+            },
+            {
+              "i": 15,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.0713877423671631
+            },
+            {
+              "i": 15,
+              "j": 9,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": null
+            },
+            {
+              "i": 16,
+              "j": 1,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.04883529681268732
+            },
+            {
+              "i": 17,
+              "j": 1,
+              "saved": true,
+              "stable": true,
+              "prior_touch": false,
+              "prior_stable": false,
+              "radius": 0.034740839448140146
+            },
+            {
+              "i": 18,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.0507487590082157
+            },
+            {
+              "i": 19,
+              "j": 4,
+              "saved": true,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.060215575392708796
+            },
+            {
+              "i": 21,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": null
+            },
+            {
+              "i": 23,
+              "j": 5,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": null
+            }
+          ],
+          "stable": 97,
+          "stable_saved": 3,
+          "stable_gains": 6,
+          "stable_lost": 32,
+          "guards": 0,
+          "motion": {
+            "issued": {
+              "ticks": 8034,
+              "turns": [
+                79,
+                81,
+                63,
+                65,
+                32
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                1,
+                2
+              ],
+              "variation": [
+                147.5010162929062,
+                131.53968661668804,
+                96.94524434617223,
+                135.15412683583213,
+                102.10499522138002
+              ],
+              "per_sec": 4.579873557229115,
+              "rapid_rate": 0.022404779686333084,
+              "rms": 0.22452772995834455,
+              "jerk": 957.2200824484779
+            },
+            "measured": {
+              "ticks": 8034,
+              "turns": [
+                198,
+                211,
+                220,
+                180,
+                131
+              ],
+              "rapid": [
+                68,
+                30,
+                75,
+                36,
+                60
+              ],
+              "variation": [
+                1105.2619242997323,
+                1223.622837745057,
+                827.9895706506446,
+                1103.1201321640501,
+                674.2365461140082
+              ],
+              "per_sec": 36.85011957411122,
+              "rapid_rate": 2.0089619118745334,
+              "rms": 1.2205054252961178,
+              "jerk": 856.5935855396975
+            }
+          },
+          "changed_motion": {
+            "issued": {
+              "ticks": 8034,
+              "turns": [
+                79,
+                81,
+                63,
+                65,
+                32
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                1,
+                2
+              ],
+              "variation": [
+                147.5010162929062,
+                131.53968661668804,
+                96.94524434617223,
+                135.15412683583213,
+                102.10499522138002
+              ],
+              "per_sec": 4.579873557229115,
+              "rapid_rate": 0.022404779686333084,
+              "rms": 0.22452772995834455,
+              "jerk": 957.2200824484779
+            },
+            "measured": {
+              "ticks": 8034,
+              "turns": [
+                198,
+                211,
+                220,
+                180,
+                131
+              ],
+              "rapid": [
+                68,
+                30,
+                75,
+                36,
+                60
+              ],
+              "variation": [
+                1105.2619242997323,
+                1223.622837745057,
+                827.9895706506446,
+                1103.1201321640501,
+                674.2365461140082
+              ],
+              "per_sec": 36.85011957411122,
+              "rapid_rate": 2.0089619118745334,
+              "rms": 1.2205054252961178,
+              "jerk": 856.5935855396975
+            }
+          },
+          "first_six": [
+            35,
+            44
+          ],
+          "first_followup": [
+            15,
+            24
+          ],
+          "high": [
+            47,
+            58
+          ],
+          "central": [
+            32,
+            37
+          ],
+          "axes": {
+            "issued": {
+              "speed": [
+                0.2835671091026343,
+                0.24642399827091854,
+                0.14428992184978334,
+                0.22473495210633265,
+                0.19900511316780725
+              ],
+              "jerk": [
+                222.00191508575227,
+                226.25039605758883,
+                172.08942020564373,
+                240.12506799922426,
+                207.86869272406642
+              ],
+              "jerk_per_speed": [
+                782.8902152590656,
+                918.1345877232669,
+                1192.6641722406764,
+                1068.4811852746866,
+                1044.5394563745963
+              ]
+            },
+            "measured": {
+              "speed": [
+                1.4836268191345845,
+                1.4122886357643298,
+                0.7792912209410092,
+                1.2144047197598633,
+                1.0818438456223898
+              ],
+              "jerk": [
+                1041.241823111311,
+                873.3414417469462,
+                918.2561398646999,
+                1191.4206603384466,
+                1164.270024265185
+              ],
+              "jerk_per_speed": [
+                701.8219202310448,
+                618.3873605088484,
+                1178.3221922555317,
+                981.0738059170574,
+                1076.1904585179527
+              ]
+            }
+          },
+          "routes": {
+            "lift": {
+              "n": 45,
+              "wins": [
+                33,
+                24,
+                16
+              ],
+              "stable": 11,
+              "touch": 42,
+              "median_radius_mm": 49.006977372548306,
+              "median_vertical": 1.9999354686051793,
+              "spread": [
+                0.02370319641644162,
+                0.18561499510112678,
+                0.3803546803507978
+              ],
+              "gained_without_prior_touch": 1
+            }
+          }
+        },
+        "fixed": {
+          "n": 159,
+          "changed": 66,
+          "legal": [
+            117,
+            114,
+            107
+          ],
+          "hits": 143,
+          "gains": 5,
+          "displaced": 23,
+          "differences": [
+            {
+              "i": 1,
+              "j": 5,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.07487017102795379
+            },
+            {
+              "i": 2,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.03863604324767019
+            },
+            {
+              "i": 2,
+              "j": 3,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.05895365237034149
+            },
+            {
+              "i": 3,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.0571948494118107
+            },
+            {
+              "i": 4,
+              "j": 5,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.07578181087310269
+            },
+            {
+              "i": 4,
+              "j": 7,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.05858550427064828
+            },
+            {
+              "i": 5,
+              "j": 11,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.07427309349359926
+            },
+            {
+              "i": 5,
+              "j": 13,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.039944349609327516
+            },
+            {
+              "i": 6,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.07474517582981335
+            },
+            {
+              "i": 7,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.0756159996197316
+            },
+            {
+              "i": 7,
+              "j": 3,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.03235693828077932
+            },
+            {
+              "i": 8,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": null
+            },
+            {
+              "i": 9,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.026294615603054686
+            },
+            {
+              "i": 9,
+              "j": 3,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.05578580882864699
+            },
+            {
+              "i": 10,
+              "j": 2,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.07597938246646613
+            },
+            {
+              "i": 12,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": null
+            },
+            {
+              "i": 12,
+              "j": 3,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.03474425096776554
+            },
+            {
+              "i": 12,
+              "j": 5,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.016627729346345155
+            },
+            {
+              "i": 12,
+              "j": 7,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.0367985208760573
+            },
+            {
+              "i": 15,
+              "j": 9,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": null
+            },
+            {
+              "i": 16,
+              "j": 1,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.040386437692566036
+            },
+            {
+              "i": 17,
+              "j": 1,
+              "saved": true,
+              "stable": true,
+              "prior_touch": false,
+              "prior_stable": false,
+              "radius": 0.021797479899937695
+            },
+            {
+              "i": 18,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.05153761943566002
+            },
+            {
+              "i": 19,
+              "j": 4,
+              "saved": true,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.06486531713117971
+            },
+            {
+              "i": 20,
+              "j": 3,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.05483909916829736
+            },
+            {
+              "i": 21,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": null
+            },
+            {
+              "i": 22,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.037683758357651045
+            },
+            {
+              "i": 23,
+              "j": 5,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": null
+            }
+          ],
+          "stable": 101,
+          "stable_saved": 4,
+          "stable_gains": 8,
+          "stable_lost": 30,
+          "guards": 0,
+          "motion": {
+            "issued": {
+              "ticks": 8034,
+              "turns": [
+                77,
+                74,
+                56,
+                46,
+                22
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                1,
+                3
+              ],
+              "variation": [
+                144.86809381587906,
+                125.05514545724131,
+                92.37259984050422,
+                126.5981329095219,
+                98.05956172656073
+              ],
+              "per_sec": 4.383521536592287,
+              "rapid_rate": 0.029873039581777446,
+              "rms": 0.21916347978542333,
+              "jerk": 947.6742358223227
+            },
+            "measured": {
+              "ticks": 8034,
+              "turns": [
+                224,
+                198,
+                229,
+                172,
+                147
+              ],
+              "rapid": [
+                75,
+                32,
+                73,
+                38,
+                70
+              ],
+              "variation": [
+                1081.5101774447205,
+                1178.0216613457758,
+                791.9434116751025,
+                1036.7741114297696,
+                659.7336877869546
+              ],
+              "per_sec": 35.459171394192104,
+              "rapid_rate": 2.150858849887976,
+              "rms": 1.1951132429456732,
+              "jerk": 881.0675288126358
+            }
+          },
+          "changed_motion": {
+            "issued": {
+              "ticks": 8034,
+              "turns": [
+                77,
+                74,
+                56,
+                46,
+                22
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                1,
+                3
+              ],
+              "variation": [
+                144.86809381587906,
+                125.05514545724131,
+                92.37259984050422,
+                126.5981329095219,
+                98.05956172656073
+              ],
+              "per_sec": 4.383521536592287,
+              "rapid_rate": 0.029873039581777446,
+              "rms": 0.21916347978542333,
+              "jerk": 947.6742358223227
+            },
+            "measured": {
+              "ticks": 8034,
+              "turns": [
+                224,
+                198,
+                229,
+                172,
+                147
+              ],
+              "rapid": [
+                75,
+                32,
+                73,
+                38,
+                70
+              ],
+              "variation": [
+                1081.5101774447205,
+                1178.0216613457758,
+                791.9434116751025,
+                1036.7741114297696,
+                659.7336877869546
+              ],
+              "per_sec": 35.459171394192104,
+              "rapid_rate": 2.150858849887976,
+              "rms": 1.1951132429456732,
+              "jerk": 881.0675288126358
+            }
+          },
+          "first_six": [
+            32,
+            44
+          ],
+          "first_followup": [
+            14,
+            24
+          ],
+          "high": [
+            39,
+            58
+          ],
+          "central": [
+            30,
+            37
+          ],
+          "axes": {
+            "issued": {
+              "speed": [
+                0.2825480398762411,
+                0.2277882100989466,
+                0.1350494000218693,
+                0.22528397200979353,
+                0.1986229653628071
+              ],
+              "jerk": [
+                222.20831342336695,
+                221.45927880466363,
+                181.23884081392373,
+                216.7832758584222,
+                193.45289768553124
+              ],
+              "jerk_per_speed": [
+                786.4443636582878,
+                972.2157205083889,
+                1342.018852246472,
+                962.266751267144,
+                973.9704436099212
+              ]
+            },
+            "measured": {
+              "speed": [
+                1.4898122227429038,
+                1.3252418227560603,
+                0.7311947208783423,
+                1.2159177512471353,
+                1.073578256051423
+              ],
+              "jerk": [
+                1033.7964426046037,
+                870.4773966470611,
+                930.464343532003,
+                1198.4881194812856,
+                1189.614672555656
+              ],
+              "jerk_per_speed": [
+                693.9105659243913,
+                656.8441937915594,
+                1272.526068588528,
+                985.6654516738714,
+                1108.0837990618495
+              ]
+            }
+          },
+          "routes": {
+            "lift": {
+              "n": 45,
+              "wins": [
+                25,
+                21,
+                15
+              ],
+              "stable": 12,
+              "touch": 43,
+              "median_radius_mm": 49.62966798774626,
+              "median_vertical": 1.92724188014787,
+              "spread": [
+                0.02370319641644162,
+                0.18561499510112678,
+                0.3803546803507978
+              ],
+              "gained_without_prior_touch": 1
+            }
+          }
+        }
+      },
+      "proof": {
+        "sequences": 636,
+        "streamed": 0,
+        "whole_reply_us": null
+      },
+      "checks": 696,
+      "cpu": 56.096747988
+    },
+    "calibrated": {
+      "scores": {
+        "base": {
+          "n": 159,
+          "changed": 0,
+          "legal": [
+            135,
+            135,
+            132
+          ],
+          "hits": 147,
+          "gains": 0,
+          "displaced": 0,
+          "differences": [],
+          "stable": 123,
+          "stable_saved": 0,
+          "stable_gains": 0,
+          "stable_lost": 0,
+          "guards": 0,
+          "motion": {
+            "issued": {
+              "ticks": 8078,
+              "turns": [
+                1,
+                0,
+                0,
+                62,
+                8
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                96.44535097221,
+                47.54867482152107,
+                33.080158144382665,
+                114.19409704421798,
+                79.05561274724997
+              ],
+              "per_sec": 2.750610748177135,
+              "rapid_rate": 0.0,
+              "rms": 0.21691265555913103,
+              "jerk": 905.9876779887741
+            },
+            "measured": {
+              "ticks": 8078,
+              "turns": [
+                217,
+                148,
+                138,
+                263,
+                170
+              ],
+              "rapid": [
+                86,
+                37,
+                42,
+                104,
+                103
+              ],
+              "variation": [
+                834.2806327850062,
+                651.8630757232104,
+                329.8282554392186,
+                1003.7265697671322,
+                569.3841663633323
+              ],
+              "per_sec": 25.172686556656846,
+              "rapid_rate": 2.763060163406784,
+              "rms": 1.1353066640532283,
+              "jerk": 823.5741037821423
+            }
+          },
+          "changed_motion": {
+            "issued": {
+              "ticks": 8078,
+              "turns": [
+                1,
+                0,
+                0,
+                62,
+                8
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                96.44535097221,
+                47.54867482152107,
+                33.080158144382665,
+                114.19409704421798,
+                79.05561274724997
+              ],
+              "per_sec": 2.750610748177135,
+              "rapid_rate": 0.0,
+              "rms": 0.21691265555913103,
+              "jerk": 905.9876779887741
+            },
+            "measured": {
+              "ticks": 8078,
+              "turns": [
+                217,
+                148,
+                138,
+                263,
+                170
+              ],
+              "rapid": [
+                86,
+                37,
+                42,
+                104,
+                103
+              ],
+              "variation": [
+                834.2806327850062,
+                651.8630757232104,
+                329.8282554392186,
+                1003.7265697671322,
+                569.3841663633323
+              ],
+              "per_sec": 25.172686556656846,
+              "rapid_rate": 2.763060163406784,
+              "rms": 1.1353066640532283,
+              "jerk": 823.5741037821423
+            }
+          },
+          "first_six": [
+            38,
+            44
+          ],
+          "first_followup": [
+            22,
+            24
+          ],
+          "high": [
+            52,
+            58
+          ],
+          "central": [
+            33,
+            37
+          ],
+          "axes": {
+            "issued": {
+              "speed": [
+                0.2649154044521647,
+                0.17073018479048113,
+                0.09368802682999429,
+                0.2907972474565328,
+                0.2063638720666227
+              ],
+              "jerk": [
+                243.5562641494796,
+                135.06934700953886,
+                105.71170608937624,
+                218.41848340505484,
+                238.02510486607542
+              ],
+              "jerk_per_speed": [
+                919.3737323548435,
+                791.1275160587157,
+                1128.3374158493064,
+                751.1023069009728,
+                1153.4243008835924
+              ]
+            },
+            "measured": {
+              "speed": [
+                1.3531828370936627,
+                0.9535775410489262,
+                0.5214870326699618,
+                1.5072246534071723,
+                1.0772730892114901
+              ],
+              "jerk": [
+                835.5180306361376,
+                821.6015581765421,
+                566.6433522268937,
+                1194.2596623259067,
+                1118.3695252643772
+              ],
+              "jerk_per_speed": [
+                617.446517745263,
+                861.5991073707422,
+                1086.591452381349,
+                792.3567728448514,
+                1038.148577611799
+              ]
+            }
+          },
+          "routes": {
+            "high_rejoin": {
+              "n": 23,
+              "wins": [
+                23,
+                23,
+                23
+              ],
+              "stable": 23,
+              "touch": 23,
+              "median_radius_mm": 27.51835486247883,
+              "median_vertical": 2.5144234386303177,
+              "spread": [
+                0.00986202671910107,
+                0.1373679052562423,
+                0.3234445407635047
+              ],
+              "gained_without_prior_touch": 0
+            },
+            "high_rear": {
+              "n": 24,
+              "wins": [
+                23,
+                24,
+                23
+              ],
+              "stable": 22,
+              "touch": 24,
+              "median_radius_mm": 28.885553149403123,
+              "median_vertical": 2.345718048105083,
+              "spread": [
+                0.0643429635237977,
+                0.17496863026877774,
+                0.29880782608218776
+              ],
+              "gained_without_prior_touch": 0
+            },
+            "high_front": {
+              "n": 19,
+              "wins": [
+                14,
+                12,
+                11
+              ],
+              "stable": 4,
+              "touch": 18,
+              "median_radius_mm": 59.50697535099462,
+              "median_vertical": 1.9093591365332623,
+              "spread": [
+                0.0724143491138352,
+                0.2775315939917408,
+                0.3803546803507978
+              ],
+              "gained_without_prior_touch": 0
+            }
+          }
+        },
+        "joint": {
+          "n": 159,
+          "changed": 66,
+          "legal": [
+            141,
+            136,
+            133
+          ],
+          "hits": 148,
+          "gains": 6,
+          "displaced": 0,
+          "differences": [
+            {
+              "i": 2,
+              "j": 3,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.030589903250307197
+            },
+            {
+              "i": 9,
+              "j": 3,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.023109545242257435
+            },
+            {
+              "i": 10,
+              "j": 4,
+              "saved": true,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.07579543050495743
+            },
+            {
+              "i": 16,
+              "j": 1,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.04755311713383332
+            },
+            {
+              "i": 17,
+              "j": 1,
+              "saved": true,
+              "stable": true,
+              "prior_touch": false,
+              "prior_stable": false,
+              "radius": 0.034120596776272806
+            },
+            {
+              "i": 19,
+              "j": 4,
+              "saved": true,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.06274471976313117
+            }
+          ],
+          "stable": 127,
+          "stable_saved": 4,
+          "stable_gains": 7,
+          "stable_lost": 3,
+          "guards": 0,
+          "motion": {
+            "issued": {
+              "ticks": 8078,
+              "turns": [
+                30,
+                73,
+                34,
+                87,
+                27
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                2,
+                2
+              ],
+              "variation": [
+                133.05501723494726,
+                117.15923568646686,
+                79.96409225936446,
+                139.25194627666522,
+                102.84188600781293
+              ],
+              "per_sec": 4.2505980004846995,
+              "rapid_rate": 0.029710324337707355,
+              "rms": 0.2083286569121422,
+              "jerk": 1000.8303307769073
+            },
+            "measured": {
+              "ticks": 8078,
+              "turns": [
+                239,
+                164,
+                210,
+                176,
+                161
+              ],
+              "rapid": [
+                99,
+                21,
+                79,
+                26,
+                72
+              ],
+              "variation": [
+                1040.705760073908,
+                1127.8851599254285,
+                681.937573889804,
+                1096.6348996858549,
+                690.6378180266148
+              ],
+              "per_sec": 34.44764455262399,
+              "rapid_rate": 2.205991582074771,
+              "rms": 1.1451953493287697,
+              "jerk": 897.8318943655171
+            }
+          },
+          "changed_motion": {
+            "issued": {
+              "ticks": 8078,
+              "turns": [
+                30,
+                73,
+                34,
+                87,
+                27
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                2,
+                2
+              ],
+              "variation": [
+                133.05501723494726,
+                117.15923568646686,
+                79.96409225936446,
+                139.25194627666522,
+                102.84188600781293
+              ],
+              "per_sec": 4.2505980004846995,
+              "rapid_rate": 0.029710324337707355,
+              "rms": 0.2083286569121422,
+              "jerk": 1000.8303307769073
+            },
+            "measured": {
+              "ticks": 8078,
+              "turns": [
+                239,
+                164,
+                210,
+                176,
+                161
+              ],
+              "rapid": [
+                99,
+                21,
+                79,
+                26,
+                72
+              ],
+              "variation": [
+                1040.705760073908,
+                1127.8851599254285,
+                681.937573889804,
+                1096.6348996858549,
+                690.6378180266148
+              ],
+              "per_sec": 34.44764455262399,
+              "rapid_rate": 2.205991582074771,
+              "rms": 1.1451953493287697,
+              "jerk": 897.8318943655171
+            }
+          },
+          "first_six": [
+            39,
+            44
+          ],
+          "first_followup": [
+            24,
+            24
+          ],
+          "high": [
+            58,
+            58
+          ],
+          "central": [
+            36,
+            37
+          ],
+          "axes": {
+            "issued": {
+              "speed": [
+                0.25728180875263024,
+                0.21286566652044056,
+                0.1203920442365978,
+                0.23222923145579305,
+                0.19254548838612803
+              ],
+              "jerk": [
+                203.34521065199746,
+                210.1382385261042,
+                173.0415907556756,
+                244.92816885529106,
+                204.75378505521059
+              ],
+              "jerk_per_speed": [
+                790.3598456411219,
+                987.187092973143,
+                1437.3174893152361,
+                1054.682768917122,
+                1063.4047402066374
+              ]
+            },
+            "measured": {
+              "speed": [
+                1.3977397710949337,
+                1.234488282472291,
+                0.6503255447430657,
+                1.2517474183579962,
+                1.0439967623743103
+              ],
+              "jerk": [
+                1029.2688839797108,
+                847.8951121365079,
+                865.9885384415422,
+                1146.6813389311235,
+                1201.152988353455
+              ],
+              "jerk_per_speed": [
+                736.3809095690413,
+                686.8393359217969,
+                1331.62313158663,
+                916.0644728433351,
+                1150.5332503347347
+              ]
+            }
+          },
+          "routes": {
+            "high_rejoin": {
+              "n": 23,
+              "wins": [
+                23,
+                23,
+                23
+              ],
+              "stable": 23,
+              "touch": 23,
+              "median_radius_mm": 30.4650886757655,
+              "median_vertical": 2.5271877783587984,
+              "spread": [
+                0.00986202671910107,
+                0.1373679052562423,
+                0.3234445407635047
+              ],
+              "gained_without_prior_touch": 0
+            },
+            "high_rear": {
+              "n": 24,
+              "wins": [
+                24,
+                23,
+                22
+              ],
+              "stable": 21,
+              "touch": 24,
+              "median_radius_mm": 33.695076851314674,
+              "median_vertical": 2.368250203075849,
+              "spread": [
+                0.0643429635237977,
+                0.17496863026877774,
+                0.29880782608218776
+              ],
+              "gained_without_prior_touch": 0
+            },
+            "high_front": {
+              "n": 19,
+              "wins": [
+                19,
+                14,
+                13
+              ],
+              "stable": 9,
+              "touch": 19,
+              "median_radius_mm": 52.11930156648655,
+              "median_vertical": 1.9581293052944464,
+              "spread": [
+                0.0724143491138352,
+                0.2775315939917408,
+                0.3803546803507978
+              ],
+              "gained_without_prior_touch": 1
+            }
+          }
+        },
+        "wide": {
+          "n": 159,
+          "changed": 66,
+          "legal": [
+            141,
+            136,
+            134
+          ],
+          "hits": 148,
+          "gains": 6,
+          "displaced": 0,
+          "differences": [
+            {
+              "i": 2,
+              "j": 3,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.03467410822274057
+            },
+            {
+              "i": 9,
+              "j": 3,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.021298255560015317
+            },
+            {
+              "i": 10,
+              "j": 4,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.0719108106974262
+            },
+            {
+              "i": 16,
+              "j": 1,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.046395703265607414
+            },
+            {
+              "i": 17,
+              "j": 1,
+              "saved": true,
+              "stable": true,
+              "prior_touch": false,
+              "prior_stable": false,
+              "radius": 0.04004605780740005
+            },
+            {
+              "i": 19,
+              "j": 4,
+              "saved": true,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.06010477794565849
+            }
+          ],
+          "stable": 127,
+          "stable_saved": 5,
+          "stable_gains": 9,
+          "stable_lost": 5,
+          "guards": 0,
+          "motion": {
+            "issued": {
+              "ticks": 8078,
+              "turns": [
+                43,
+                78,
+                33,
+                99,
+                29
+              ],
+              "rapid": [
+                1,
+                0,
+                0,
+                1,
+                2
+              ],
+              "variation": [
+                133.78449298435856,
+                125.09019551200952,
+                82.41462161288497,
+                141.8041947881963,
+                103.5925140087411
+              ],
+              "per_sec": 4.357657976525307,
+              "rapid_rate": 0.029710324337707355,
+              "rms": 0.21272331782783707,
+              "jerk": 998.0149091516921
+            },
+            "measured": {
+              "ticks": 8078,
+              "turns": [
+                249,
+                180,
+                179,
+                186,
+                135
+              ],
+              "rapid": [
+                112,
+                22,
+                44,
+                27,
+                59
+              ],
+              "variation": [
+                1041.934352820386,
+                1193.2593991392207,
+                725.2897861905458,
+                1119.0803856839493,
+                690.4956980455096
+              ],
+              "per_sec": 35.43000461906124,
+              "rapid_rate": 1.9608814062886852,
+              "rms": 1.1689614634993866,
+              "jerk": 880.2629882810459
+            }
+          },
+          "changed_motion": {
+            "issued": {
+              "ticks": 8078,
+              "turns": [
+                43,
+                78,
+                33,
+                99,
+                29
+              ],
+              "rapid": [
+                1,
+                0,
+                0,
+                1,
+                2
+              ],
+              "variation": [
+                133.78449298435856,
+                125.09019551200952,
+                82.41462161288497,
+                141.8041947881963,
+                103.5925140087411
+              ],
+              "per_sec": 4.357657976525307,
+              "rapid_rate": 0.029710324337707355,
+              "rms": 0.21272331782783707,
+              "jerk": 998.0149091516921
+            },
+            "measured": {
+              "ticks": 8078,
+              "turns": [
+                249,
+                180,
+                179,
+                186,
+                135
+              ],
+              "rapid": [
+                112,
+                22,
+                44,
+                27,
+                59
+              ],
+              "variation": [
+                1041.934352820386,
+                1193.2593991392207,
+                725.2897861905458,
+                1119.0803856839493,
+                690.4956980455096
+              ],
+              "per_sec": 35.43000461906124,
+              "rapid_rate": 1.9608814062886852,
+              "rms": 1.1689614634993866,
+              "jerk": 880.2629882810459
+            }
+          },
+          "first_six": [
+            39,
+            44
+          ],
+          "first_followup": [
+            24,
+            24
+          ],
+          "high": [
+            58,
+            58
+          ],
+          "central": [
+            36,
+            37
+          ],
+          "axes": {
+            "issued": {
+              "speed": [
+                0.25959023500404454,
+                0.22996416840551168,
+                0.12787679212329567,
+                0.22836504492646761,
+                0.19360364968281646
+              ],
+              "jerk": [
+                205.4209055681423,
+                208.6065528709199,
+                190.66846947552781,
+                244.60054757840808,
+                208.47140863778603
+              ],
+              "jerk_per_speed": [
+                791.327553461099,
+                907.1263332775808,
+                1491.0326284357363,
+                1071.0945173643725,
+                1076.7948278832946
+              ]
+            },
+            "measured": {
+              "speed": [
+                1.405672274648919,
+                1.3248617616221552,
+                0.6882172950527414,
+                1.2311654783135666,
+                1.0544049527610913
+              ],
+              "jerk": [
+                1044.0510897057973,
+                861.6378941878448,
+                867.4041391877881,
+                1145.3629987079476,
+                1182.1291599319993
+              ],
+              "jerk_per_speed": [
+                742.7414686446452,
+                650.3606030057498,
+                1260.3637621767625,
+                930.3079227634371,
+                1121.1339218736086
+              ]
+            }
+          },
+          "routes": {
+            "high_rejoin": {
+              "n": 23,
+              "wins": [
+                23,
+                21,
+                22
+              ],
+              "stable": 20,
+              "touch": 23,
+              "median_radius_mm": 29.24497131347097,
+              "median_vertical": 2.645490935467737,
+              "spread": [
+                0.00986202671910107,
+                0.1373679052562423,
+                0.3234445407635047
+              ],
+              "gained_without_prior_touch": 0
+            },
+            "high_rear": {
+              "n": 24,
+              "wins": [
+                24,
+                23,
+                22
+              ],
+              "stable": 21,
+              "touch": 24,
+              "median_radius_mm": 38.52555474931198,
+              "median_vertical": 2.468626608239366,
+              "spread": [
+                0.0643429635237977,
+                0.17496863026877774,
+                0.29880782608218776
+              ],
+              "gained_without_prior_touch": 0
+            },
+            "high_front": {
+              "n": 19,
+              "wins": [
+                19,
+                16,
+                15
+              ],
+              "stable": 12,
+              "touch": 19,
+              "median_radius_mm": 52.12106177130459,
+              "median_vertical": 1.9461675481426828,
+              "spread": [
+                0.0724143491138352,
+                0.2775315939917408,
+                0.3803546803507978
+              ],
+              "gained_without_prior_touch": 1
+            }
+          }
+        },
+        "raw": {
+          "n": 159,
+          "changed": 66,
+          "legal": [
+            141,
+            134,
+            127
+          ],
+          "hits": 148,
+          "gains": 6,
+          "displaced": 0,
+          "differences": [
+            {
+              "i": 2,
+              "j": 3,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.030589903250307197
+            },
+            {
+              "i": 9,
+              "j": 3,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.04469301012367225
+            },
+            {
+              "i": 10,
+              "j": 4,
+              "saved": true,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.0759466058491678
+            },
+            {
+              "i": 16,
+              "j": 1,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.053558292550605055
+            },
+            {
+              "i": 17,
+              "j": 1,
+              "saved": true,
+              "stable": true,
+              "prior_touch": false,
+              "prior_stable": false,
+              "radius": 0.02415017064855691
+            },
+            {
+              "i": 19,
+              "j": 4,
+              "saved": true,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.06415497244352072
+            }
+          ],
+          "stable": 123,
+          "stable_saved": 4,
+          "stable_gains": 5,
+          "stable_lost": 5,
+          "guards": 0,
+          "motion": {
+            "issued": {
+              "ticks": 8078,
+              "turns": [
+                30,
+                71,
+                34,
+                86,
+                25
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                2,
+                1
+              ],
+              "variation": [
+                131.04949630203123,
+                113.28768644306528,
+                77.70015457448994,
+                137.61246288799308,
+                101.7002526375739
+              ],
+              "per_sec": 4.1694730342546675,
+              "rapid_rate": 0.022282743253280515,
+              "rms": 0.2050686076736093,
+              "jerk": 1013.89352964038
+            },
+            "measured": {
+              "ticks": 8078,
+              "turns": [
+                239,
+                175,
+                213,
+                170,
+                157
+              ],
+              "rapid": [
+                100,
+                22,
+                79,
+                24,
+                71
+              ],
+              "variation": [
+                1026.5127720789637,
+                1122.4247971582668,
+                666.9931978170852,
+                1084.1063859659225,
+                684.5252543739351
+              ],
+              "per_sec": 34.05220901753533,
+              "rapid_rate": 2.198564000990344,
+              "rms": 1.1294249072840705,
+              "jerk": 905.1016017740279
+            }
+          },
+          "changed_motion": {
+            "issued": {
+              "ticks": 8078,
+              "turns": [
+                30,
+                71,
+                34,
+                86,
+                25
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                2,
+                1
+              ],
+              "variation": [
+                131.04949630203123,
+                113.28768644306528,
+                77.70015457448994,
+                137.61246288799308,
+                101.7002526375739
+              ],
+              "per_sec": 4.1694730342546675,
+              "rapid_rate": 0.022282743253280515,
+              "rms": 0.2050686076736093,
+              "jerk": 1013.89352964038
+            },
+            "measured": {
+              "ticks": 8078,
+              "turns": [
+                239,
+                175,
+                213,
+                170,
+                157
+              ],
+              "rapid": [
+                100,
+                22,
+                79,
+                24,
+                71
+              ],
+              "variation": [
+                1026.5127720789637,
+                1122.4247971582668,
+                666.9931978170852,
+                1084.1063859659225,
+                684.5252543739351
+              ],
+              "per_sec": 34.05220901753533,
+              "rapid_rate": 2.198564000990344,
+              "rms": 1.1294249072840705,
+              "jerk": 905.1016017740279
+            }
+          },
+          "first_six": [
+            39,
+            44
+          ],
+          "first_followup": [
+            24,
+            24
+          ],
+          "high": [
+            58,
+            58
+          ],
+          "central": [
+            36,
+            37
+          ],
+          "axes": {
+            "issued": {
+              "speed": [
+                0.2520316187241255,
+                0.20798744028211577,
+                0.11480581396591107,
+                0.2309719977012251,
+                0.19224598427973194
+              ],
+              "jerk": [
+                202.77614631333043,
+                209.23802185946536,
+                172.49793377166594,
+                244.33967065745802,
+                204.43286032764888
+              ],
+              "jerk_per_speed": [
+                804.5662974346475,
+                1006.0127745004856,
+                1502.5191478794377,
+                1057.8757299121808,
+                1063.3920968158386
+              ]
+            },
+            "measured": {
+              "speed": [
+                1.3713826207641402,
+                1.2128083256458946,
+                0.6235106243361984,
+                1.2453275515607822,
+                1.0424982346947864
+              ],
+              "jerk": [
+                1020.1919591463444,
+                849.5740323717291,
+                855.3050532048073,
+                1136.4467412671306,
+                1199.7047010337553
+              ],
+              "jerk_per_speed": [
+                743.914895594848,
+                700.5014843704004,
+                1371.7569834762348,
+                912.5685365611721,
+                1150.7978249814441
+              ]
+            }
+          },
+          "routes": {
+            "high_rejoin": {
+              "n": 23,
+              "wins": [
+                23,
+                23,
+                23
+              ],
+              "stable": 23,
+              "touch": 23,
+              "median_radius_mm": 30.4650886757655,
+              "median_vertical": 2.5271877783587984,
+              "spread": [
+                0.00986202671910107,
+                0.1373679052562423,
+                0.3234445407635047
+              ],
+              "gained_without_prior_touch": 0
+            },
+            "high_rear": {
+              "n": 24,
+              "wins": [
+                24,
+                23,
+                22
+              ],
+              "stable": 21,
+              "touch": 24,
+              "median_radius_mm": 33.695076851314674,
+              "median_vertical": 2.368250203075849,
+              "spread": [
+                0.0643429635237977,
+                0.17496863026877774,
+                0.29880782608218776
+              ],
+              "gained_without_prior_touch": 0
+            },
+            "high_front": {
+              "n": 19,
+              "wins": [
+                19,
+                12,
+                7
+              ],
+              "stable": 5,
+              "touch": 19,
+              "median_radius_mm": 59.390720118707776,
+              "median_vertical": 1.9303772204257312,
+              "spread": [
+                0.0724143491138352,
+                0.2775315939917408,
+                0.3803546803507978
+              ],
+              "gained_without_prior_touch": 1
+            }
+          }
+        },
+        "rear": {
+          "n": 159,
+          "changed": 66,
+          "legal": [
+            138,
+            136,
+            131
+          ],
+          "hits": 148,
+          "gains": 6,
+          "displaced": 3,
+          "differences": [
+            {
+              "i": 2,
+              "j": 3,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.030589903250307197
+            },
+            {
+              "i": 9,
+              "j": 3,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.06353979722861341
+            },
+            {
+              "i": 10,
+              "j": 4,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.07595093061926003
+            },
+            {
+              "i": 16,
+              "j": 1,
+              "saved": true,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.07553463890634438
+            },
+            {
+              "i": 17,
+              "j": 1,
+              "saved": true,
+              "stable": true,
+              "prior_touch": false,
+              "prior_stable": false,
+              "radius": 0.05479036892823343
+            },
+            {
+              "i": 18,
+              "j": 3,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.0758278342744126
+            },
+            {
+              "i": 19,
+              "j": 4,
+              "saved": true,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.058018830781891406
+            },
+            {
+              "i": 21,
+              "j": 3,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.07420480854056602
+            },
+            {
+              "i": 21,
+              "j": 7,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.07575265820560494
+            }
+          ],
+          "stable": 124,
+          "stable_saved": 4,
+          "stable_gains": 4,
+          "stable_lost": 3,
+          "guards": 0,
+          "motion": {
+            "issued": {
+              "ticks": 8078,
+              "turns": [
+                13,
+                77,
+                15,
+                98,
+                32
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                1,
+                4
+              ],
+              "variation": [
+                122.21325737819869,
+                103.59780366262267,
+                67.82440577769515,
+                144.78468700681108,
+                102.98893691888726
+              ],
+              "per_sec": 4.021359921348464,
+              "rapid_rate": 0.037137905422134194,
+              "rms": 0.2018234119370876,
+              "jerk": 1026.018327078718
+            },
+            "measured": {
+              "ticks": 8078,
+              "turns": [
+                203,
+                164,
+                174,
+                182,
+                160
+              ],
+              "rapid": [
+                88,
+                21,
+                67,
+                21,
+                72
+              ],
+              "variation": [
+                942.6175445257448,
+                1060.8335507651805,
+                601.6254568728003,
+                1119.5727595407043,
+                691.114289934307
+              ],
+              "per_sec": 32.79844220083241,
+              "rapid_rate": 1.9980193117108196,
+              "rms": 1.110940938724281,
+              "jerk": 900.2586013325581
+            }
+          },
+          "changed_motion": {
+            "issued": {
+              "ticks": 8078,
+              "turns": [
+                13,
+                77,
+                15,
+                98,
+                32
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                1,
+                4
+              ],
+              "variation": [
+                122.21325737819869,
+                103.59780366262267,
+                67.82440577769515,
+                144.78468700681108,
+                102.98893691888726
+              ],
+              "per_sec": 4.021359921348464,
+              "rapid_rate": 0.037137905422134194,
+              "rms": 0.2018234119370876,
+              "jerk": 1026.018327078718
+            },
+            "measured": {
+              "ticks": 8078,
+              "turns": [
+                203,
+                164,
+                174,
+                182,
+                160
+              ],
+              "rapid": [
+                88,
+                21,
+                67,
+                21,
+                72
+              ],
+              "variation": [
+                942.6175445257448,
+                1060.8335507651805,
+                601.6254568728003,
+                1119.5727595407043,
+                691.114289934307
+              ],
+              "per_sec": 32.79844220083241,
+              "rapid_rate": 1.9980193117108196,
+              "rms": 1.110940938724281,
+              "jerk": 900.2586013325581
+            }
+          },
+          "first_six": [
+            39,
+            44
+          ],
+          "first_followup": [
+            24,
+            24
+          ],
+          "high": [
+            55,
+            58
+          ],
+          "central": [
+            36,
+            37
+          ],
+          "axes": {
+            "issued": {
+              "speed": [
+                0.2449173255405972,
+                0.19030887606504698,
+                0.1055323686900719,
+                0.24271815492605756,
+                0.19342259381594748
+              ],
+              "jerk": [
+                199.97826767363077,
+                207.60043126560555,
+                170.77290773914154,
+                245.50298552142928,
+                204.6336594268565
+              ],
+              "jerk_per_speed": [
+                816.5133570368121,
+                1090.8604767055026,
+                1618.2040624963934,
+                1011.4735158407087,
+                1057.9615100269878
+              ]
+            },
+            "measured": {
+              "speed": [
+                1.3303678266991852,
+                1.1263358643891976,
+                0.5750140307899144,
+                1.3048904597437083,
+                1.0483594638323444
+              ],
+              "jerk": [
+                961.3532327368846,
+                831.6978434115194,
+                808.0136378526944,
+                1136.2135137755795,
+                1200.6468747640379
+              ],
+              "jerk_per_speed": [
+                722.6221300932438,
+                738.4101578462496,
+                1405.2068203321949,
+                870.7347848943133,
+                1145.2625899660381
+              ]
+            }
+          },
+          "routes": {
+            "high_rejoin": {
+              "n": 23,
+              "wins": [
+                23,
+                23,
+                23
+              ],
+              "stable": 23,
+              "touch": 23,
+              "median_radius_mm": 30.4650886757655,
+              "median_vertical": 2.5271877783587984,
+              "spread": [
+                0.00986202671910107,
+                0.1373679052562423,
+                0.3234445407635047
+              ],
+              "gained_without_prior_touch": 0
+            },
+            "high_rear": {
+              "n": 24,
+              "wins": [
+                24,
+                23,
+                22
+              ],
+              "stable": 21,
+              "touch": 24,
+              "median_radius_mm": 33.695076851314674,
+              "median_vertical": 2.368250203075849,
+              "spread": [
+                0.0643429635237977,
+                0.17496863026877774,
+                0.29880782608218776
+              ],
+              "gained_without_prior_touch": 0
+            },
+            "high_front": {
+              "n": 19,
+              "wins": [
+                16,
+                14,
+                11
+              ],
+              "stable": 6,
+              "touch": 19,
+              "median_radius_mm": 65.52138312652039,
+              "median_vertical": 2.1403574187164627,
+              "spread": [
+                0.0724143491138352,
+                0.2775315939917408,
+                0.3803546803507978
+              ],
+              "gained_without_prior_touch": 1
+            }
+          }
+        }
+      },
+      "proof": {
+        "sequences": 795,
+        "streamed": 66,
+        "whole_reply_us": [
+          4340.632,
+          7545.66275,
+          13827.297
+        ]
+      },
+      "checks": 708,
+      "cpu": 57.140153512
+    },
+    "transfer": {
+      "scores": {
+        "base": {
+          "n": 113,
+          "changed": 0,
+          "legal": [
+            89,
+            94,
+            92
+          ],
+          "hits": 100,
+          "gains": 0,
+          "displaced": 0,
+          "differences": [],
+          "stable": 84,
+          "stable_saved": 0,
+          "stable_gains": 0,
+          "stable_lost": 0,
+          "guards": 0,
+          "motion": {
+            "issued": {
+              "ticks": 11962,
+              "turns": [
+                2,
+                0,
+                3,
+                107,
+                36
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                165.3337770593475,
+                75.55163895415977,
+                60.24216832549915,
+                201.3529043244712,
+                142.3548875071717
+              ],
+              "per_sec": 3.2344192083463437,
+              "rapid_rate": 0.0,
+              "rms": 0.22131680744568785,
+              "jerk": 1042.8038014563936
+            },
+            "measured": {
+              "ticks": 11962,
+              "turns": [
+                393,
+                265,
+                273,
+                441,
+                307
+              ],
+              "rapid": [
+                169,
+                83,
+                98,
+                183,
+                174
+              ],
+              "variation": [
+                1422.0112925489802,
+                1050.7042658133914,
+                620.3326919735633,
+                1709.8530647400241,
+                1000.1241059025888
+              ],
+              "per_sec": 29.10730022226324,
+              "rapid_rate": 3.5462297274703225,
+              "rms": 1.1488666176264077,
+              "jerk": 902.4079217445382
+            }
+          },
+          "changed_motion": {
+            "issued": {
+              "ticks": 11962,
+              "turns": [
+                2,
+                0,
+                3,
+                107,
+                36
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                165.3337770593475,
+                75.55163895415977,
+                60.24216832549915,
+                201.3529043244712,
+                142.3548875071717
+              ],
+              "per_sec": 3.2344192083463437,
+              "rapid_rate": 0.0,
+              "rms": 0.22131680744568785,
+              "jerk": 1042.8038014563936
+            },
+            "measured": {
+              "ticks": 11962,
+              "turns": [
+                393,
+                265,
+                273,
+                441,
+                307
+              ],
+              "rapid": [
+                169,
+                83,
+                98,
+                183,
+                174
+              ],
+              "variation": [
+                1422.0112925489802,
+                1050.7042658133914,
+                620.3326919735633,
+                1709.8530647400241,
+                1000.1241059025888
+              ],
+              "per_sec": 29.10730022226324,
+              "rapid_rate": 3.5462297274703225,
+              "rms": 1.1488666176264077,
+              "jerk": 902.4079217445382
+            }
+          },
+          "first_six": [
+            9,
+            15
+          ],
+          "first_followup": [
+            20,
+            24
+          ],
+          "high": [
+            36,
+            44
+          ],
+          "central": [
+            37,
+            39
+          ],
+          "axes": {
+            "issued": {
+              "speed": [
+                0.26721417078578485,
+                0.1793154968219424,
+                0.10810139338844775,
+                0.2920219410645717,
+                0.21067857153701774
+              ],
+              "jerk": [
+                277.7307182556847,
+                186.9775041150443,
+                169.52759123279782,
+                237.43090097622226,
+                262.8919234762171
+              ],
+              "jerk_per_speed": [
+                1039.3562491052562,
+                1042.7291975813455,
+                1568.2276233352823,
+                813.0584301667993,
+                1247.8341843609144
+              ]
+            },
+            "measured": {
+              "speed": [
+                1.3670999683795988,
+                1.0209947967531934,
+                0.6125230514209312,
+                1.4481985901769745,
+                1.1025498545773293
+              ],
+              "jerk": [
+                908.6427486702219,
+                984.1686631398277,
+                737.5878099360234,
+                1264.3082912772002,
+                1198.9512079708716
+              ],
+              "jerk_per_speed": [
+                664.6498205593708,
+                963.9311250845994,
+                1204.1796765443635,
+                873.0213520803785,
+                1087.4349155218006
+              ]
+            }
+          },
+          "routes": {
+            "high_rejoin": {
+              "n": 13,
+              "wins": [
+                12,
+                13,
+                11
+              ],
+              "stable": 10,
+              "touch": 13,
+              "median_radius_mm": 25.410158692405595,
+              "median_vertical": 2.207620969187875,
+              "spread": [
+                0.0004909305433203976,
+                0.04855170291119452,
+                0.27957231079370587
+              ],
+              "gained_without_prior_touch": 0
+            },
+            "high_front": {
+              "n": 15,
+              "wins": [
+                8,
+                12,
+                11
+              ],
+              "stable": 7,
+              "touch": 9,
+              "median_radius_mm": 29.36713936118748,
+              "median_vertical": 1.9108310573573215,
+              "spread": [
+                0.11512268650216517,
+                0.2281647710488276,
+                0.3127026539446408
+              ],
+              "gained_without_prior_touch": 0
+            },
+            "high_rear": {
+              "n": 16,
+              "wins": [
+                16,
+                16,
+                16
+              ],
+              "stable": 16,
+              "touch": 16,
+              "median_radius_mm": 38.68028340440165,
+              "median_vertical": 2.1132520136323643,
+              "spread": [
+                0.04396298511498385,
+                0.10732066619759525,
+                0.29334784069568115
+              ],
+              "gained_without_prior_touch": 0
+            }
+          }
+        },
+        "joint": {
+          "n": 113,
+          "changed": 44,
+          "legal": [
+            89,
+            90,
+            93
+          ],
+          "hits": 106,
+          "gains": 2,
+          "displaced": 2,
+          "differences": [
+            {
+              "i": 6,
+              "j": 1,
+              "saved": true,
+              "stable": false,
+              "prior_touch": false,
+              "prior_stable": false,
+              "radius": 0.0641683581998818
+            },
+            {
+              "i": 14,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.05197495724159596
+            },
+            {
+              "i": 17,
+              "j": 2,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.03919189500308072
+            },
+            {
+              "i": 22,
+              "j": 3,
+              "saved": true,
+              "stable": false,
+              "prior_touch": false,
+              "prior_stable": false,
+              "radius": 0.07591793997650526
+            }
+          ],
+          "stable": 82,
+          "stable_saved": 0,
+          "stable_gains": 2,
+          "stable_lost": 4,
+          "guards": 0,
+          "motion": {
+            "issued": {
+              "ticks": 11962,
+              "turns": [
+                23,
+                46,
+                25,
+                119,
+                49
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "variation": [
+                190.5588021834947,
+                120.54362843947624,
+                92.4816420095198,
+                213.77496923866693,
+                157.104205481316
+              ],
+              "per_sec": 3.884617525593414,
+              "rapid_rate": 0.005015883631499749,
+              "rms": 0.21858591183393938,
+              "jerk": 1059.6568318425168
+            },
+            "measured": {
+              "ticks": 11962,
+              "turns": [
+                394,
+                287,
+                333,
+                385,
+                307
+              ],
+              "rapid": [
+                168,
+                79,
+                125,
+                128,
+                164
+              ],
+              "variation": [
+                1553.614259421713,
+                1356.5113128596718,
+                859.3738262534484,
+                1728.3776396182177,
+                1077.919369156669
+              ],
+              "per_sec": 32.98342956349968,
+              "rapid_rate": 3.3305467313158337,
+              "rms": 1.1566839509871154,
+              "jerk": 921.0077590774013
+            }
+          },
+          "changed_motion": {
+            "issued": {
+              "ticks": 11962,
+              "turns": [
+                23,
+                46,
+                25,
+                119,
+                49
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "variation": [
+                190.5588021834947,
+                120.54362843947624,
+                92.4816420095198,
+                213.77496923866693,
+                157.104205481316
+              ],
+              "per_sec": 3.884617525593414,
+              "rapid_rate": 0.005015883631499749,
+              "rms": 0.21858591183393938,
+              "jerk": 1059.6568318425168
+            },
+            "measured": {
+              "ticks": 11962,
+              "turns": [
+                394,
+                287,
+                333,
+                385,
+                307
+              ],
+              "rapid": [
+                168,
+                79,
+                125,
+                128,
+                164
+              ],
+              "variation": [
+                1553.614259421713,
+                1356.5113128596718,
+                859.3738262534484,
+                1728.3776396182177,
+                1077.919369156669
+              ],
+              "per_sec": 32.98342956349968,
+              "rapid_rate": 3.3305467313158337,
+              "rms": 1.1566839509871154,
+              "jerk": 921.0077590774013
+            }
+          },
+          "first_six": [
+            9,
+            15
+          ],
+          "first_followup": [
+            20,
+            24
+          ],
+          "high": [
+            36,
+            44
+          ],
+          "central": [
+            36,
+            39
+          ],
+          "axes": {
+            "issued": {
+              "speed": [
+                0.27201906006415355,
+                0.1958661328244881,
+                0.11897086947516457,
+                0.26480449258391425,
+                0.20558600672046218
+              ],
+              "jerk": [
+                256.2083233673586,
+                215.54574215514802,
+                189.26423466804837,
+                247.68914278872714,
+                242.8571853005024
+              ],
+              "jerk_per_speed": [
+                941.8763644978918,
+                1100.4747939159777,
+                1590.8451833880033,
+                935.3660897963678,
+                1181.2923903459944
+              ]
+            },
+            "measured": {
+              "speed": [
+                1.4235658396367532,
+                1.1398990825221391,
+                0.6635864835019947,
+                1.319082036797516,
+                1.0878211035606273
+              ],
+              "jerk": [
+                987.4020543941133,
+                992.0325506874191,
+                850.8384430283003,
+                1209.0902977170363,
+                1236.7547495157153
+              ],
+              "jerk_per_speed": [
+                693.6117929368588,
+                870.2810326791817,
+                1282.181696254732,
+                916.6149367422825,
+                1136.9100539303772
+              ]
+            }
+          },
+          "routes": {
+            "high_rejoin": {
+              "n": 13,
+              "wins": [
+                12,
+                13,
+                12
+              ],
+              "stable": 11,
+              "touch": 13,
+              "median_radius_mm": 27.395317990011225,
+              "median_vertical": 2.247269944390863,
+              "spread": [
+                0.0004909305433203976,
+                0.04855170291119452,
+                0.27957231079370587
+              ],
+              "gained_without_prior_touch": 0
+            },
+            "high_front": {
+              "n": 15,
+              "wins": [
+                8,
+                9,
+                11
+              ],
+              "stable": 5,
+              "touch": 15,
+              "median_radius_mm": 51.97495724159596,
+              "median_vertical": 1.818647166165508,
+              "spread": [
+                0.11512268650216517,
+                0.2281647710488276,
+                0.3127026539446408
+              ],
+              "gained_without_prior_touch": 2
+            },
+            "high_rear": {
+              "n": 16,
+              "wins": [
+                16,
+                15,
+                16
+              ],
+              "stable": 15,
+              "touch": 16,
+              "median_radius_mm": 32.14518787994014,
+              "median_vertical": 2.224277898907941,
+              "spread": [
+                0.04396298511498385,
+                0.10732066619759525,
+                0.29334784069568115
+              ],
+              "gained_without_prior_touch": 0
+            }
+          }
+        },
+        "wide": {
+          "n": 113,
+          "changed": 44,
+          "legal": [
+            92,
+            93,
+            94
+          ],
+          "hits": 106,
+          "gains": 3,
+          "displaced": 0,
+          "differences": [
+            {
+              "i": 6,
+              "j": 1,
+              "saved": true,
+              "stable": false,
+              "prior_touch": false,
+              "prior_stable": false,
+              "radius": 0.06378071459756847
+            },
+            {
+              "i": 16,
+              "j": 2,
+              "saved": true,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.05653834204623973
+            },
+            {
+              "i": 22,
+              "j": 3,
+              "saved": true,
+              "stable": false,
+              "prior_touch": false,
+              "prior_stable": false,
+              "radius": 0.07208974452730937
+            }
+          ],
+          "stable": 84,
+          "stable_saved": 0,
+          "stable_gains": 1,
+          "stable_lost": 1,
+          "guards": 0,
+          "motion": {
+            "issued": {
+              "ticks": 11962,
+              "turns": [
+                24,
+                53,
+                26,
+                125,
+                55
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "variation": [
+                192.51031555375215,
+                124.82715183991448,
+                94.10149789473046,
+                215.8172357991284,
+                157.7730859997276
+              ],
+              "per_sec": 3.937615551348871,
+              "rapid_rate": 0.005015883631499749,
+              "rms": 0.21973589805129615,
+              "jerk": 1061.8166578552707
+            },
+            "measured": {
+              "ticks": 11962,
+              "turns": [
+                394,
+                298,
+                317,
+                372,
+                304
+              ],
+              "rapid": [
+                170,
+                83,
+                111,
+                120,
+                164
+              ],
+              "variation": [
+                1559.6000545373838,
+                1391.1449835679978,
+                883.3638067101622,
+                1747.5836213111024,
+                1080.2745542703594
+              ],
+              "per_sec": 33.41565133120049,
+              "rapid_rate": 3.2502925932118374,
+              "rms": 1.1633630974844642,
+              "jerk": 915.7541446877236
+            }
+          },
+          "changed_motion": {
+            "issued": {
+              "ticks": 11962,
+              "turns": [
+                24,
+                53,
+                26,
+                125,
+                55
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "variation": [
+                192.51031555375215,
+                124.82715183991448,
+                94.10149789473046,
+                215.8172357991284,
+                157.7730859997276
+              ],
+              "per_sec": 3.937615551348871,
+              "rapid_rate": 0.005015883631499749,
+              "rms": 0.21973589805129615,
+              "jerk": 1061.8166578552707
+            },
+            "measured": {
+              "ticks": 11962,
+              "turns": [
+                394,
+                298,
+                317,
+                372,
+                304
+              ],
+              "rapid": [
+                170,
+                83,
+                111,
+                120,
+                164
+              ],
+              "variation": [
+                1559.6000545373838,
+                1391.1449835679978,
+                883.3638067101622,
+                1747.5836213111024,
+                1080.2745542703594
+              ],
+              "per_sec": 33.41565133120049,
+              "rapid_rate": 3.2502925932118374,
+              "rms": 1.1633630974844642,
+              "jerk": 915.7541446877236
+            }
+          },
+          "first_six": [
+            9,
+            15
+          ],
+          "first_followup": [
+            21,
+            24
+          ],
+          "high": [
+            39,
+            44
+          ],
+          "central": [
+            37,
+            39
+          ],
+          "axes": {
+            "issued": {
+              "speed": [
+                0.2721252889747957,
+                0.20285407336808536,
+                0.12200037499845148,
+                0.2628054332085516,
+                0.2055883976704577
+              ],
+              "jerk": [
+                258.8758887472264,
+                213.82776833081158,
+                197.61567837446034,
+                246.75016618267603,
+                243.95222965970672
+              ],
+              "jerk_per_speed": [
+                951.3113967559389,
+                1054.0964979431992,
+                1619.7956635540556,
+                938.908161715459,
+                1186.605043980854
+              ]
+            },
+            "measured": {
+              "speed": [
+                1.4219732037122408,
+                1.1775418047475323,
+                0.6778703058342368,
+                1.3085924716286017,
+                1.0892812220012993
+              ],
+              "jerk": [
+                997.5401079676451,
+                993.4949419549422,
+                852.8332764626515,
+                1208.1016151966155,
+                1227.171263812532
+              ],
+              "jerk_per_speed": [
+                701.5182180391589,
+                843.7024808371451,
+                1258.1068518897468,
+                923.2069123040874,
+                1126.5881014251693
+              ]
+            }
+          },
+          "routes": {
+            "high_rejoin": {
+              "n": 13,
+              "wins": [
+                12,
+                13,
+                11
+              ],
+              "stable": 10,
+              "touch": 13,
+              "median_radius_mm": 27.166863869073268,
+              "median_vertical": 2.2464262405598117,
+              "spread": [
+                0.0004909305433203976,
+                0.04855170291119452,
+                0.27957231079370587
+              ],
+              "gained_without_prior_touch": 0
+            },
+            "high_front": {
+              "n": 15,
+              "wins": [
+                11,
+                11,
+                13
+              ],
+              "stable": 7,
+              "touch": 15,
+              "median_radius_mm": 49.901900133285665,
+              "median_vertical": 1.8734864901187283,
+              "spread": [
+                0.11512268650216517,
+                0.2281647710488276,
+                0.3127026539446408
+              ],
+              "gained_without_prior_touch": 2
+            },
+            "high_rear": {
+              "n": 16,
+              "wins": [
+                16,
+                16,
+                16
+              ],
+              "stable": 16,
+              "touch": 16,
+              "median_radius_mm": 32.77841825370664,
+              "median_vertical": 2.25725884228734,
+              "spread": [
+                0.04396298511498385,
+                0.10732066619759525,
+                0.29334784069568115
+              ],
+              "gained_without_prior_touch": 0
+            }
+          }
+        },
+        "raw": {
+          "n": 113,
+          "changed": 44,
+          "legal": [
+            88,
+            92,
+            91
+          ],
+          "hits": 104,
+          "gains": 2,
+          "displaced": 3,
+          "differences": [
+            {
+              "i": 6,
+              "j": 1,
+              "saved": true,
+              "stable": false,
+              "prior_touch": false,
+              "prior_stable": false,
+              "radius": 0.07038224757031306
+            },
+            {
+              "i": 14,
+              "j": 1,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.05177958467367446
+            },
+            {
+              "i": 16,
+              "j": 2,
+              "saved": true,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.06381346558495792
+            },
+            {
+              "i": 20,
+              "j": 6,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.02958228855069107
+            },
+            {
+              "i": 20,
+              "j": 8,
+              "saved": false,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": true,
+              "radius": 0.03152738813686587
+            }
+          ],
+          "stable": 81,
+          "stable_saved": 0,
+          "stable_gains": 2,
+          "stable_lost": 5,
+          "guards": 0,
+          "motion": {
+            "issued": {
+              "ticks": 11962,
+              "turns": [
+                23,
+                46,
+                24,
+                117,
+                47
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "variation": [
+                189.42594225010887,
+                117.65057386411003,
+                90.32414000227465,
+                212.5650545105127,
+                156.75950826984203
+              ],
+              "per_sec": 3.8458044753227636,
+              "rapid_rate": 0.005015883631499749,
+              "rms": 0.21705652235798512,
+              "jerk": 1066.0061247780839
+            },
+            "measured": {
+              "ticks": 11962,
+              "turns": [
+                394,
+                291,
+                340,
+                382,
+                305
+              ],
+              "rapid": [
+                169,
+                79,
+                131,
+                127,
+                164
+              ],
+              "variation": [
+                1535.9087979629403,
+                1352.1977142573505,
+                847.8081804614869,
+                1719.4015211183969,
+                1075.9939194836409
+              ],
+              "per_sec": 32.76029158978673,
+              "rapid_rate": 3.360642033104832,
+              "rms": 1.1484361326809966,
+              "jerk": 926.5048393037871
+            }
+          },
+          "changed_motion": {
+            "issued": {
+              "ticks": 11962,
+              "turns": [
+                23,
+                46,
+                24,
+                117,
+                47
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "variation": [
+                189.42594225010887,
+                117.65057386411003,
+                90.32414000227465,
+                212.5650545105127,
+                156.75950826984203
+              ],
+              "per_sec": 3.8458044753227636,
+              "rapid_rate": 0.005015883631499749,
+              "rms": 0.21705652235798512,
+              "jerk": 1066.0061247780839
+            },
+            "measured": {
+              "ticks": 11962,
+              "turns": [
+                394,
+                291,
+                340,
+                382,
+                305
+              ],
+              "rapid": [
+                169,
+                79,
+                131,
+                127,
+                164
+              ],
+              "variation": [
+                1535.9087979629403,
+                1352.1977142573505,
+                847.8081804614869,
+                1719.4015211183969,
+                1075.9939194836409
+              ],
+              "per_sec": 32.76029158978673,
+              "rapid_rate": 3.360642033104832,
+              "rms": 1.1484361326809966,
+              "jerk": 926.5048393037871
+            }
+          },
+          "first_six": [
+            9,
+            15
+          ],
+          "first_followup": [
+            20,
+            24
+          ],
+          "high": [
+            35,
+            44
+          ],
+          "central": [
+            35,
+            39
+          ],
+          "axes": {
+            "issued": {
+              "speed": [
+                0.2699469867291205,
+                0.19303626543415525,
+                0.11581838272864156,
+                0.2641850514127074,
+                0.20548881941847993
+              ],
+              "jerk": [
+                255.98306627830752,
+                215.11294663770857,
+                188.78264532473287,
+                247.56004056579025,
+                242.82923999477984
+              ],
+              "jerk_per_speed": [
+                948.2716194760673,
+                1114.3654595363257,
+                1629.9886155986485,
+                937.0705845844938,
+                1181.7150961398818
+              ]
+            },
+            "measured": {
+              "speed": [
+                1.4111281593739502,
+                1.1263945447086687,
+                0.6486510171418256,
+                1.315849190961614,
+                1.0873238553050228
+              ],
+              "jerk": [
+                980.3679208765711,
+                995.856314357595,
+                850.524599479254,
+                1206.3929899539694,
+                1236.6039774583478
+              ],
+              "jerk_per_speed": [
+                694.7405268359986,
+                884.1096745680385,
+                1311.2206363707733,
+                916.817062502691,
+                1137.2913152093477
+              ]
+            }
+          },
+          "routes": {
+            "high_rejoin": {
+              "n": 13,
+              "wins": [
+                12,
+                13,
+                12
+              ],
+              "stable": 11,
+              "touch": 13,
+              "median_radius_mm": 27.395317990011225,
+              "median_vertical": 2.247269944390863,
+              "spread": [
+                0.0004909305433203976,
+                0.04855170291119452,
+                0.27957231079370587
+              ],
+              "gained_without_prior_touch": 0
+            },
+            "high_front": {
+              "n": 15,
+              "wins": [
+                7,
+                11,
+                9
+              ],
+              "stable": 4,
+              "touch": 13,
+              "median_radius_mm": 50.869468290574964,
+              "median_vertical": 1.9289526340349057,
+              "spread": [
+                0.11512268650216517,
+                0.2281647710488276,
+                0.3127026539446408
+              ],
+              "gained_without_prior_touch": 1
+            },
+            "high_rear": {
+              "n": 16,
+              "wins": [
+                16,
+                15,
+                16
+              ],
+              "stable": 15,
+              "touch": 16,
+              "median_radius_mm": 32.14518787994014,
+              "median_vertical": 2.224277898907941,
+              "spread": [
+                0.04396298511498385,
+                0.10732066619759525,
+                0.29334784069568115
+              ],
+              "gained_without_prior_touch": 0
+            }
+          }
+        },
+        "rear": {
+          "n": 113,
+          "changed": 44,
+          "legal": [
+            90,
+            93,
+            95
+          ],
+          "hits": 102,
+          "gains": 1,
+          "displaced": 0,
+          "differences": [
+            {
+              "i": 16,
+              "j": 2,
+              "saved": true,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.07517129034027238
+            }
+          ],
+          "stable": 84,
+          "stable_saved": 0,
+          "stable_gains": 1,
+          "stable_lost": 1,
+          "guards": 0,
+          "motion": {
+            "issued": {
+              "ticks": 11962,
+              "turns": [
+                12,
+                46,
+                10,
+                127,
+                51
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "variation": [
+                182.83919896029445,
+                110.06405785526073,
+                82.18939853644602,
+                218.00624550870975,
+                158.76324195536827
+              ],
+              "per_sec": 3.7712530152954984,
+              "rapid_rate": 0.005015883631499749,
+              "rms": 0.2146492300549122,
+              "jerk": 1076.0339427902074
+            },
+            "measured": {
+              "ticks": 11962,
+              "turns": [
+                377,
+                287,
+                311,
+                389,
+                308
+              ],
+              "rapid": [
+                163,
+                79,
+                118,
+                124,
+                164
+              ],
+              "variation": [
+                1481.9885295818517,
+                1308.0781946519523,
+                789.472185164332,
+                1745.312054061475,
+                1086.4879736203545
+              ],
+              "per_sec": 32.1585300304964,
+              "rapid_rate": 3.2502925932118374,
+              "rms": 1.1349770240623591,
+              "jerk": 926.6869616010935
+            }
+          },
+          "changed_motion": {
+            "issued": {
+              "ticks": 11962,
+              "turns": [
+                12,
+                46,
+                10,
+                127,
+                51
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "variation": [
+                182.83919896029445,
+                110.06405785526073,
+                82.18939853644602,
+                218.00624550870975,
+                158.76324195536827
+              ],
+              "per_sec": 3.7712530152954984,
+              "rapid_rate": 0.005015883631499749,
+              "rms": 0.2146492300549122,
+              "jerk": 1076.0339427902074
+            },
+            "measured": {
+              "ticks": 11962,
+              "turns": [
+                377,
+                287,
+                311,
+                389,
+                308
+              ],
+              "rapid": [
+                163,
+                79,
+                118,
+                124,
+                164
+              ],
+              "variation": [
+                1481.9885295818517,
+                1308.0781946519523,
+                789.472185164332,
+                1745.312054061475,
+                1086.4879736203545
+              ],
+              "per_sec": 32.1585300304964,
+              "rapid_rate": 3.2502925932118374,
+              "rms": 1.1349770240623591,
+              "jerk": 926.6869616010935
+            }
+          },
+          "first_six": [
+            9,
+            15
+          ],
+          "first_followup": [
+            20,
+            24
+          ],
+          "high": [
+            37,
+            44
+          ],
+          "central": [
+            37,
+            39
+          ],
+          "axes": {
+            "issued": {
+              "speed": [
+                0.2626741895062152,
+                0.184389003805503,
+                0.11104888809213474,
+                0.26982698958164314,
+                0.2055139056256459
+              ],
+              "jerk": [
+                254.88738570237885,
+                214.284832379684,
+                187.74747590056583,
+                248.14695651509663,
+                242.9481003607741
+              ],
+              "jerk_per_speed": [
+                970.3556568748751,
+                1162.1345522627569,
+                1690.6740727092738,
+                919.6520959591159,
+                1182.1492060168255
+              ]
+            },
+            "measured": {
+              "speed": [
+                1.3723388615682137,
+                1.082780812501197,
+                0.6237623329761619,
+                1.3466649964987336,
+                1.0874511143133434
+              ],
+              "jerk": [
+                956.1961698522887,
+                985.5531359458547,
+                818.6298391363564,
+                1201.91109879698,
+                1237.2197616151861
+              ],
+              "jerk_per_speed": [
+                696.7638945672747,
+                910.2055786057487,
+                1312.4066585271696,
+                892.5093485921836,
+                1137.7244874096361
+              ]
+            }
+          },
+          "routes": {
+            "high_rejoin": {
+              "n": 13,
+              "wins": [
+                12,
+                13,
+                12
+              ],
+              "stable": 11,
+              "touch": 13,
+              "median_radius_mm": 27.395317990011225,
+              "median_vertical": 2.247269944390863,
+              "spread": [
+                0.0004909305433203976,
+                0.04855170291119452,
+                0.27957231079370587
+              ],
+              "gained_without_prior_touch": 0
+            },
+            "high_front": {
+              "n": 15,
+              "wins": [
+                9,
+                12,
+                13
+              ],
+              "stable": 7,
+              "touch": 11,
+              "median_radius_mm": 28.395152479102126,
+              "median_vertical": 1.7780826448580465,
+              "spread": [
+                0.11512268650216517,
+                0.2281647710488276,
+                0.3127026539446408
+              ],
+              "gained_without_prior_touch": 0
+            },
+            "high_rear": {
+              "n": 16,
+              "wins": [
+                16,
+                15,
+                16
+              ],
+              "stable": 15,
+              "touch": 16,
+              "median_radius_mm": 32.14518787994014,
+              "median_vertical": 2.224277898907941,
+              "spread": [
+                0.04396298511498385,
+                0.10732066619759525,
+                0.29334784069568115
+              ],
+              "gained_without_prior_touch": 0
+            }
+          }
+        },
+        "ball": {
+          "n": 113,
+          "changed": 13,
+          "legal": [
+            89,
+            94,
+            92
+          ],
+          "hits": 100,
+          "gains": 0,
+          "displaced": 0,
+          "differences": [],
+          "stable": 84,
+          "stable_saved": 0,
+          "stable_gains": 0,
+          "stable_lost": 0,
+          "guards": 0,
+          "motion": {
+            "issued": {
+              "ticks": 11962,
+              "turns": [
+                2,
+                6,
+                6,
+                117,
+                38
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                174.34249598125945,
+                88.57670618689879,
+                69.53817409118032,
+                209.92379603708372,
+                149.92435155678288
+              ],
+              "per_sec": 3.472523945092151,
+              "rapid_rate": 0.0,
+              "rms": 0.221646582032782,
+              "jerk": 1062.4055704430498
+            },
+            "measured": {
+              "ticks": 11962,
+              "turns": [
+                406,
+                282,
+                292,
+                426,
+                307
+              ],
+              "rapid": [
+                185,
+                88,
+                104,
+                167,
+                171
+              ],
+              "variation": [
+                1474.398355532769,
+                1169.243305340367,
+                692.1141067834077,
+                1769.6558352931988,
+                1042.420989739628
+              ],
+              "per_sec": 30.836812870871277,
+              "rapid_rate": 3.586356796522321,
+              "rms": 1.1573066366857312,
+              "jerk": 917.0596637539098
+            }
+          },
+          "changed_motion": {
+            "issued": {
+              "ticks": 11962,
+              "turns": [
+                2,
+                6,
+                6,
+                117,
+                38
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "variation": [
+                174.34249598125945,
+                88.57670618689879,
+                69.53817409118032,
+                209.92379603708372,
+                149.92435155678288
+              ],
+              "per_sec": 3.472523945092151,
+              "rapid_rate": 0.0,
+              "rms": 0.221646582032782,
+              "jerk": 1062.4055704430498
+            },
+            "measured": {
+              "ticks": 11962,
+              "turns": [
+                406,
+                282,
+                292,
+                426,
+                307
+              ],
+              "rapid": [
+                185,
+                88,
+                104,
+                167,
+                171
+              ],
+              "variation": [
+                1474.398355532769,
+                1169.243305340367,
+                692.1141067834077,
+                1769.6558352931988,
+                1042.420989739628
+              ],
+              "per_sec": 30.836812870871277,
+              "rapid_rate": 3.586356796522321,
+              "rms": 1.1573066366857312,
+              "jerk": 917.0596637539098
+            }
+          },
+          "first_six": [
+            9,
+            15
+          ],
+          "first_followup": [
+            20,
+            24
+          ],
+          "high": [
+            36,
+            44
+          ],
+          "central": [
+            37,
+            39
+          ],
+          "axes": {
+            "issued": {
+              "speed": [
+                0.26305622915838456,
+                0.186939831237728,
+                0.11026296846595525,
+                0.29014180645906196,
+                0.2124870969296757
+              ],
+              "jerk": [
+                269.86572744388855,
+                205.24591159662867,
+                183.19618059884678,
+                246.73645087586544,
+                260.49502356474767
+              ],
+              "jerk_per_speed": [
+                1025.8860940388681,
+                1097.9249860112538,
+                1661.4479289609399,
+                850.3995128695083,
+                1225.9333735024888
+              ]
+            },
+            "measured": {
+              "speed": [
+                1.3613693708797119,
+                1.0643471060648009,
+                0.6218186848422269,
+                1.4393121544116076,
+                1.1190862235638168
+              ],
+              "jerk": [
+                940.7577618094836,
+                1006.042686681711,
+                778.2302707367343,
+                1275.8902162407114,
+                1225.2784752607383
+              ],
+              "jerk_per_speed": [
+                691.0378490457512,
+                945.220483946578,
+                1251.5388966386454,
+                886.4583074144168,
+                1094.8919300952023
+              ]
+            }
+          },
+          "routes": {
+            "high_rejoin": {
+              "n": 13,
+              "wins": [
+                12,
+                13,
+                11
+              ],
+              "stable": 10,
+              "touch": 13,
+              "median_radius_mm": 25.410158692405595,
+              "median_vertical": 2.2509219783594956,
+              "spread": [
+                0.0004909305433203976,
+                0.04855170291119452,
+                0.27957231079370587
+              ],
+              "gained_without_prior_touch": 0
+            },
+            "high_front": {
+              "n": 15,
+              "wins": [
+                8,
+                12,
+                11
+              ],
+              "stable": 7,
+              "touch": 9,
+              "median_radius_mm": 29.36713936118748,
+              "median_vertical": 1.9108310573573215,
+              "spread": [
+                0.11512268650216517,
+                0.2281647710488276,
+                0.3127026539446408
+              ],
+              "gained_without_prior_touch": 0
+            },
+            "high_rear": {
+              "n": 16,
+              "wins": [
+                16,
+                16,
+                16
+              ],
+              "stable": 16,
+              "touch": 16,
+              "median_radius_mm": 33.60551546579725,
+              "median_vertical": 2.1132520136323643,
+              "spread": [
+                0.04396298511498385,
+                0.10732066619759525,
+                0.29334784069568115
+              ],
+              "gained_without_prior_touch": 0
+            }
+          }
+        },
+        "always": {
+          "n": 113,
+          "changed": 113,
+          "legal": [
+            94,
+            95,
+            94
+          ],
+          "hits": 105,
+          "gains": 5,
+          "displaced": 0,
+          "differences": [
+            {
+              "i": 1,
+              "j": 1,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.059852810159755306
+            },
+            {
+              "i": 6,
+              "j": 1,
+              "saved": true,
+              "stable": false,
+              "prior_touch": false,
+              "prior_stable": false,
+              "radius": 0.06352958301616178
+            },
+            {
+              "i": 8,
+              "j": 2,
+              "saved": true,
+              "stable": true,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.05638408781315362
+            },
+            {
+              "i": 16,
+              "j": 2,
+              "saved": true,
+              "stable": false,
+              "prior_touch": true,
+              "prior_stable": false,
+              "radius": 0.05930918286005538
+            },
+            {
+              "i": 22,
+              "j": 3,
+              "saved": true,
+              "stable": false,
+              "prior_touch": false,
+              "prior_stable": false,
+              "radius": 0.0759884700546651
+            }
+          ],
+          "stable": 84,
+          "stable_saved": 2,
+          "stable_gains": 4,
+          "stable_lost": 4,
+          "guards": 0,
+          "motion": {
+            "issued": {
+              "ticks": 11962,
+              "turns": [
+                33,
+                158,
+                103,
+                235,
+                55
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                3,
+                0
+              ],
+              "variation": [
+                182.08814829678386,
+                220.46956833190313,
+                159.5220579302868,
+                287.40982805906435,
+                148.35108933943167
+              ],
+              "per_sec": 5.005052793633856,
+              "rapid_rate": 0.015047650894499248,
+              "rms": 0.220624711486553,
+              "jerk": 1091.393908760929
+            },
+            "measured": {
+              "ticks": 11962,
+              "turns": [
+                339,
+                392,
+                465,
+                421,
+                279
+              ],
+              "rapid": [
+                148,
+                77,
+                161,
+                91,
+                148
+              ],
+              "variation": [
+                1464.1018457068496,
+                2130.881849677352,
+                1346.366217155956,
+                2173.845142773766,
+                1010.9100952061607
+              ],
+              "per_sec": 40.75959781233949,
+              "rapid_rate": 3.1349272696873434,
+              "rms": 1.2214632230535878,
+              "jerk": 958.7387732150426
+            }
+          },
+          "changed_motion": {
+            "issued": {
+              "ticks": 11962,
+              "turns": [
+                33,
+                158,
+                103,
+                235,
+                55
+              ],
+              "rapid": [
+                0,
+                0,
+                0,
+                3,
+                0
+              ],
+              "variation": [
+                182.08814829678386,
+                220.46956833190313,
+                159.5220579302868,
+                287.40982805906435,
+                148.35108933943167
+              ],
+              "per_sec": 5.005052793633856,
+              "rapid_rate": 0.015047650894499248,
+              "rms": 0.220624711486553,
+              "jerk": 1091.393908760929
+            },
+            "measured": {
+              "ticks": 11962,
+              "turns": [
+                339,
+                392,
+                465,
+                421,
+                279
+              ],
+              "rapid": [
+                148,
+                77,
+                161,
+                91,
+                148
+              ],
+              "variation": [
+                1464.1018457068496,
+                2130.881849677352,
+                1346.366217155956,
+                2173.845142773766,
+                1010.9100952061607
+              ],
+              "per_sec": 40.75959781233949,
+              "rapid_rate": 3.1349272696873434,
+              "rms": 1.2214632230535878,
+              "jerk": 958.7387732150426
+            }
+          },
+          "first_six": [
+            10,
+            15
+          ],
+          "first_followup": [
+            22,
+            24
+          ],
+          "high": [
+            39,
+            44
+          ],
+          "central": [
+            37,
+            39
+          ],
+          "axes": {
+            "issued": {
+              "speed": [
+                0.2566272522592702,
+                0.25062511884914385,
+                0.13645585847486438,
+                0.23679715649293492,
+                0.20003181036295495
+              ],
+              "jerk": [
+                168.49458433351126,
+                291.8051276629505,
+                249.2981775750677,
+                295.3459743745186,
+                164.2435507592184
+              ],
+              "jerk_per_speed": [
+                656.5732316039506,
+                1164.3091841827463,
+                1826.9510767908089,
+                1247.2530445412276,
+                821.0871583934613
+              ]
+            },
+            "measured": {
+              "speed": [
+                1.3928811093710343,
+                1.4769339600870754,
+                0.7457447957509277,
+                1.2642422251884455,
+                1.0881022997503926
+              ],
+              "jerk": [
+                957.4954403932151,
+                1086.4659815169446,
+                1105.5574377973537,
+                1474.8037559689253,
+                1167.239061295427
+              ],
+              "jerk_per_speed": [
+                687.4207956094539,
+                735.6225876564514,
+                1482.48763396882,
+                1166.551572622164,
+                1072.7291556714733
+              ]
+            }
+          },
+          "routes": {
+            "high_rejoin": {
+              "n": 13,
+              "wins": [
+                12,
+                13,
+                12
+              ],
+              "stable": 11,
+              "touch": 13,
+              "median_radius_mm": 27.397021640485907,
+              "median_vertical": 2.2472774732024963,
+              "spread": [
+                0.0004909305433203976,
+                0.04855170291119452,
+                0.27957231079370587
+              ],
+              "gained_without_prior_touch": 0
+            },
+            "high_front": {
+              "n": 15,
+              "wins": [
+                11,
+                12,
+                12
+              ],
+              "stable": 7,
+              "touch": 14,
+              "median_radius_mm": 47.15913927958965,
+              "median_vertical": 2.0050148353455564,
+              "spread": [
+                0.11512268650216517,
+                0.2281647710488276,
+                0.3127026539446408
+              ],
+              "gained_without_prior_touch": 2
+            },
+            "high_rear": {
+              "n": 16,
+              "wins": [
+                16,
+                15,
+                16
+              ],
+              "stable": 15,
+              "touch": 16,
+              "median_radius_mm": 32.44173886025946,
+              "median_vertical": 2.231202851195224,
+              "spread": [
+                0.04396298511498385,
+                0.10732066619759525,
+                0.29334784069568115
+              ],
+              "gained_without_prior_touch": 0
+            }
+          }
+        }
+      },
+      "proof": {
+        "sequences": 791,
+        "streamed": 44,
+        "whole_reply_us": [
+          4731.0765,
+          5736.7062,
+          40614.114
+        ]
+      },
+      "checks": 1068,
+      "cpu": 75.005372244
+    }
+  },
+  "pins": {
+    "artifacts/cl1115_recovery_clock/cuts-0.json": "33d9c70a0930d7a9c8b9d6202442e4add94d0848cf91191b651d13c89f62f419",
+    "artifacts/cl1115_recovery_clock/cuts-0.npz": "b8cc2062618cf41ee7b6ef25f9af77fe7c93748fd2564b9f6debc33ef1afe2b7",
+    "artifacts/cl1115_recovery_clock/cuts-1.json": "5d89b8667a677fbde3b9fa34b6212defd229e75b19c9ebd475952b85a9cf3110",
+    "artifacts/cl1115_recovery_clock/cuts-1.npz": "5e8685c4f5e47357ad92db1436926dabdc2c97a954c0a22b7eb68122c505a154",
+    "artifacts/cl1115_recovery_clock/cuts-2.json": "a3f57bb56cd3d2c22b14a5f608e22c0437b5b912099bffa46327bd3c72aab052",
+    "artifacts/cl1115_recovery_clock/cuts-2.npz": "63d49d1a363642c0d9a46b3d595a91b3debc2ba9f29e0cdc6cf606584302cdc8",
+    "artifacts/cl1115_recovery_clock/cuts-3.json": "09f26277269f927495d479b721b61176eeec96a39475f235c9f5d32eb5f9a799",
+    "artifacts/cl1115_recovery_clock/cuts-3.npz": "1e0105b153dc38e9943905c57e4e0edf2d900615dc9c2688f55196d3ae4ef881",
+    "artifacts/cl159_signed_gap/observations.npz": "2a24e28816108e27f83a96a9ae45d8942ff3c396ea49fe7c8b8dc8726b234834",
+    "artifacts/cl1935_stroke_phase/panel_909.json.gz": "c2445884dbd9357063ad82d3d5a4af31568defb680373a3c514ab44594a10f46",
+    "artifacts/cl1960_rally_rebuild/PROTOCOL.md": "a0b91afb3dde2fed16fded22daf141804e24465282c71abacfab57072c46464d",
+    "artifacts/cl1960_rally_rebuild/bank.npz": "5cbab260af20c266a2f9719b1f8b92ab1b34d931778b59efdad4b538844bed45",
+    "artifacts/cl1960_rally_rebuild/practice.json": "bac530bded194a2213dd961b17f492192a8ec052957328eeb913c9a8598ae852",
+    "artifacts/cl1962_rival_rgb/camera-909.json.gz": "a7ea8b73a277aca95b0807127f38caaac1db5d8b78617b987f24f4bce6a1985f",
+    "artifacts/cl1962_rival_rgb/camera-914.json.gz": "12f9b9611c51486b4ac218e2f0e1b7490b642ae82d12097a07acf05f297f3e09",
+    "artifacts/cl1969_rally_canopy/CALIBRATION.md": "1c92b3df4d0d4bfd171b325e0ff7fff6719565fa191ff03df3c6797a994f78c6",
+    "artifacts/cl1969_rally_canopy/PROTOCOL.md": "4d4a63107ce399613794b22d45af3bb18024bc3a25b0d389391d81f7cc770ba4",
+    "artifacts/cl1969_rally_canopy/TRANSFER.md": "e2faffeba7f7ec92a6687d2eadc3b40df1c9ead93b9b65e04858e5c8a1ac282a",
+    "artifacts/cl1969_rally_canopy/acquisition.json": "cc746b8e805947bf4964de44d9ac2678199bfbeacab21c2aec0329799cec4a1e",
+    "artifacts/cl1969_rally_canopy/bank.npz": "65234d9ac0e0efb7b7002916549e663ce7c1a7c08739aee9f90731ac9c74f74f",
+    "artifacts/cl1969_rally_canopy/calibrated.json.gz": "8ca4267fc2fc0023abb3d210696d0d61bdd403492ac01db7850edc94bfbfef58",
+    "artifacts/cl1969_rally_canopy/player.json": "af0bda0458fa465aba234833d20ee8dba874ead71e1ea6e32fb2a8185a805cbe",
+    "artifacts/cl1969_rally_canopy/player.npz": "c634c4e0f9eef8a1e44c75d0f8e2b27807ca6fc8df7c92d7c55ce0fe275c8bef",
+    "artifacts/cl1969_rally_canopy/practice.json.gz": "81c53c2e51e7ea96f8c8a4158968be730c339a9fe095307f32715c22c4f214d7",
+    "artifacts/cl1969_rally_canopy/transfer.json.gz": "b33842cae561ffc8da178279707c6f4de252bc3d111cd0ab517f071c0acf4c8d",
+    "artifacts/cl907_free_intercept/results.json": "2928106b0a81bf64dfe0489c850d26bb25ead53c1deee598f47afffdc1b76401",
+    "artifacts/cl908_intercept_memory/train-0.json": "bdfdbad6519f81854585e1485b7be198f2eb9bf91d24f9cede41d931de153683",
+    "artifacts/cl908_intercept_memory/train-0.npz": "d7d07fd5f90007db11025a07c471547400e913d88c8a358d1ac9725b139ecf46",
+    "artifacts/cl908_intercept_memory/train-1.json": "3a43451e5ba92f77309d2f8a9e232ae9ad4602e546e5f385e22230ed101e9d15",
+    "artifacts/cl908_intercept_memory/train-1.npz": "379cf7d1e79554e100563a35130b97a6e92945c8ac5b708ae30244bdbdf46722",
+    "artifacts/cl908_intercept_memory/train-2.json": "a06ff76944911970d6ae9d68de43668190c694639f500196ee4125a841a7f0a1",
+    "artifacts/cl908_intercept_memory/train-2.npz": "7a25495230aba9067e20681716ec2e41a6d733feb4d55044ccbb49be1e263caf",
+    "artifacts/cl908_intercept_memory/train-3.json": "6b770cbc5001416cedac00537018aa7bdb89130f2c557c5e68bde939435e6b97",
+    "artifacts/cl908_intercept_memory/train-3.npz": "e13427856057aa5a093b63f1f970c52aa926a2c7ec704fc08ae750ab3545c3d4",
+    "artifacts/cl909_intercept_games/carry/live-3.json.gz": "6f9a2f1e228a675489a8a7e4cef39c375df269099e0f7f0106107d296ff064e9",
+    "artifacts/cl909_intercept_games/results.json": "90b4d3479c5220bf001961c5249f2259f7aca500f6a42e7cc5dd501e50024d9a",
+    "artifacts/cl914_stroke_replication/carry/live-0.json.gz": "fd3ef224dbcee867b5c69c9e09f9d0318ce0fb422cb219ff50ce5c071ef36808",
+    "artifacts/cl914_stroke_replication/results.json": "b10cf76461c6723bee88b9c5b4537497eae827ecf336820ffab49b6876caf8e4",
+    "artifacts/cl917_stroke_attribution/cuts-0.json": "70c58e2524bf7bbddb4b4de8b5c9f69a45de8f1500f37a8e3310303689391521",
+    "artifacts/cl917_stroke_attribution/cuts-0.npz": "d04432efb7c59f5a8ae22a4c524800ad40ca8b4011f36fa17a0a6a1f2bc69a2a",
+    "artifacts/cl917_stroke_attribution/cuts-1.json": "899f90dfe869d19eb00d63fd9eda96aaccfdcb207f952731a6a80da08b2f8cbd",
+    "artifacts/cl917_stroke_attribution/cuts-1.npz": "fea20a4c259ee5e9dc6826582ea402ab9aa8607f28e12351d664ff9cd167e9a9",
+    "artifacts/cl917_stroke_attribution/cuts-2.json": "8832f263c7cefb4aef43171d8673d1173cc02deaa53a9664866645cff3327bd2",
+    "artifacts/cl917_stroke_attribution/cuts-2.npz": "1e776e009e67c069d2dbfcf0fb3b88f518433eb121d2202eb2031bfcfb8d356c",
+    "artifacts/cl917_stroke_attribution/cuts-3.json": "82df9eefb31c5da0a32853f8e62010c90df4b3ab0ff8addf7223324d77890a2b",
+    "artifacts/cl917_stroke_attribution/cuts-3.npz": "0fddf54195d4584a39083b1d990b6c0780c8ee07099c502463a59ed7bc5a9d2f",
+    "artifacts/tt1065_rotary_transfer/table_tennis.npz": "d4d2b0a483a6e5429199031f186057379b696389c32ae41e30de0d033fbd4bae",
+    "scripts/continual/arrival_clock.py": "8bdf04a098493bb36956562bdccdfa387c8676253e920aebcc238e3ef9916bf5",
+    "scripts/continual/body_start.py": "15eb3e26f5033d23b06d24e6561204503adf3f1c7a07c71749001475eb5d54cf",
+    "scripts/continual/braking_credit.py": "f74e90f1f1aaab42eb819ce431fc5d5dde0d516a71bcaa3a8b11f0bb0ba114be",
+    "scripts/continual/early_reach.py": "992bc272f1d855b7ac2bd0bbdd218357ac56da2e0c884781b847bd128000433f",
+    "scripts/continual/feedback_forks.py": "d7d67bdd1e6a710873bf8648305c45b4d8950fd22188da0de5996178777aec8a",
+    "scripts/continual/free_intercept.py": "30a07c1c0dcd6367d8bef95c1b545696e30e8e741ecfa70703bc1bbb3ce67ae4",
+    "scripts/continual/high_window_native.py": "fd62b9f0ec6f391366a576079d6d8950d70159025a6093c3b427ccce144d19b7",
+    "scripts/continual/high_window_paths.py": "9b68f14d660aa5d80ed5d97b402a1275076869d40ce97001cb6d069c2643a323",
+    "scripts/continual/high_window_player.py": "6cb15615356cee63f059e25c689af19286abdb582557baba23289e3a624a65c2",
+    "scripts/continual/intercept_memory.py": "7d454f2ac0760fa37f1f81254aee3a1d6e69f070967948d55f45b5e4ffd9cf78",
+    "scripts/continual/intercept_memory_trials.py": "d4fb5717a69ca08457f92898210322b31e3cdf20c24b654eef4bb2769bd0ee0c",
+    "scripts/continual/interior_contact_native.py": "c1b4a77c227db1d9f204b820452b154184f6e9c993fd990d28ffb2a4bdf89a35",
+    "scripts/continual/joint_pace.py": "ad6ef171f337bfb2eb7a423847065c5e96605ae95a6ea641cd77af876d0f5d06",
+    "scripts/continual/late_meeting_drive.py": "7d1248b70965507542f52d54697760ced5bcdee5d0e9e75b79003d2e9d178ea8",
+    "scripts/continual/offer_capture.py": "c983a052377303021375c934a98c95a47253d6f884a6f1dfbececb2b29e9a3b1",
+    "scripts/continual/packet_revision.py": "833712a824b97526175b849c258336e50c6d383d49e581ff8d88e04d7267ed6d",
+    "scripts/continual/rally_canopy.py": "eb8a901d243f2c90b7f0ca18437699d3a77e308d82311a6ff98f499e1f3f558e",
+    "scripts/continual/rally_canopy_calibrate.py": "78842c3ce083cef22564ffce93e27a7e9b17040944c4a45e9ec73ef565332170",
+    "scripts/continual/rally_canopy_live.py": "1df88f193bbfefde50f418b6f50cdf396fb8a158956a0dabe92e5223b35155c9",
+    "scripts/continual/rally_canopy_pilot.py": "d13723d0afc1197c42be86c797a042be9a26e14e5339bc47cda9804bfab01000",
+    "scripts/continual/rally_canopy_score.py": "15ae883543a1daee1aa634e31f341ce2c0a89a79bdc2e002e82fe953d75ce6b2",
+    "scripts/continual/rally_canopy_teacher.py": "4b993784e9e1143d3adc235228fce5972651477e38fda108495094fa608e410c",
+    "scripts/continual/rally_canopy_transfer.py": "dec873072bbd6010c82e64a2c38e2de10c2199b5ff08ffba8c4c413479374df1",
+    "scripts/continual/rally_rebuild.py": "7598693f474b7030f182d63e77764a4f1e4702e4434080089f73dab3af573022",
+    "scripts/continual/rally_rebuild_front.py": "47d4233d1379699262801f95d3ea6428a49e46f2b8cc3b6d28d0c7b06bf26247",
+    "scripts/continual/rally_rebuild_front_pilot.py": "6cddaf3ffd12204489b9ef49e6802e3bbf5ec3ed3e87426f2b0683d4c24d3358",
+    "scripts/continual/rally_rebuild_pilot.py": "96a902a5750cdd607c91be8a2e998560fde17630e29d8da59e39a1c8ad912a39",
+    "scripts/continual/rally_rebuild_score.py": "00e93db398b4a6d6350986cd439db8770f4af52138511f883de29a3b83128477",
+    "scripts/continual/rally_rebuild_teacher.py": "a9f8a09f517a329a169036dc3eca36508f9066f4f64c66c307a462da01d20aa5",
+    "scripts/continual/rally_reuse_score.py": "310b044ee1ccea91664b9ca99b27667b822033b76805b71abff48b8ef046ffc4",
+    "scripts/continual/rally_reuse_screen.py": "f723c0c4a7a296de4f8631fd019f33fe6db88c44584c11de51922ce22c01ee45",
+    "scripts/continual/recovery_clock.py": "70e44ec28a20fa0ab481741dc2c28e5d853d569e7fb35bac587cf12b5a9630c8",
+    "scripts/continual/recovery_states.py": "d51cded798141ad201469487ecd1c9305f8082b00a1f93348bdd48b5080273a0",
+    "scripts/continual/rival_rgb_fit.py": "05e024262311afeaf57e71afe1a116bf237499ab8071a4ebbeab6eb428e1fd67",
+    "scripts/continual/stroke_attribution.py": "3b6bd7eef5de31dae54716d59c589db2e3dd05de68b4b92fa6acf78741374092",
+    "scripts/continual/stroke_phase.py": "d1ae88d910a5594750c040ab2186f9ec9d75b170679e02a86d518ad7c01a484c",
+    "scripts/continual/stroke_phase_native.py": "2c7b3612e4cd6982084fbf3a51a719d852ab93843da770a71583a7cd298dcde8",
+    "scripts/continual/stroke_replication.py": "1f0ff3d3ea2f74044dc486228c26eafa761e256bcd52ddf287e3af4a5137e687",
+    "scripts/continual/stroke_states.py": "10fba88fffa1d8f16f7f6bd62f628598eb90a6dcbf73eb32c96a14a621d62209",
+    "scripts/continual/swing_states.py": "ebb5bd00f5ac64c1b89ef6de21a42f8d11d9a3e6c9f3c06b3f3d593f737b6539",
+    "scripts/continual/track_teacher.py": "437f84c74875398d08e325bfe5852c7754fc0f34a6e985c669f38d259beb2dc9",
+    "scripts/experimental/tt1065_rotary_transfer.py": "38fee8e2ad7b633c39d5f30935a9d67efbf0dbd0b65382d6719730869c6a44b8",
+    "scripts/experimental/tt1432_long_cut.py": "7845f438baf2ca8d99d7f35dd791313f9f9938c2676cf96d6b84c6105e90569a",
+    "scripts/experimental/tt2230_postbounce_authority.py": "70028428dcccb906182a520d41b144a4f00dd1b06a3cceadda181b100d80ba30",
+    "scripts/experimental/tt2310_rapid_practice.py": "286220d1a9db36a0fdfb915fee7b08cbbc448bdf9a11db8238fed47f1dcee0ec",
+    "scripts/experimental/tt29_partner_fast.cpp": "b7eee9c3ff402f117bf2296a6c336d003b510281597eedc111a0a0788d61fe15",
+    "scripts/experimental/tt29_partner_fast.py": "b12b908054b4749fda5dd6dde02a75674e32e19d895346be57682db3436878d2",
+    "scripts/experimental/tt29_rally_rollout.cpp": "7a9b5b7b259da428d5df40e2b6b91352a403017912ec0073fc69bfe4428db515"
+  },
+  "acquisition_cpu": 6.902705799,
+  "bank_cpu": 1.083297439,
+  "cpu": 14.196024099
+}

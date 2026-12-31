@@ -1,0 +1,41 @@
+{
+  "scripts/continual/rebound_error.py": [
+    [
+      158,
+      162,
+      []
+    ],
+    [
+      132,
+      133,
+      [
+        "    MODES = (\"carry\",\"body\",\"optics\",\"wrong\",\"first\",\"last\",\"reset\",\"zero\",\"fixed\")\n"
+      ]
+    ]
+  ],
+  "scripts/continual/rebound_error_panels.py": [
+    [
+      97,
+      98,
+      [
+        "        return [steady(i) for i in range(80)]\n"
+      ]
+    ],
+    [
+      49,
+      50,
+      [
+        "    changed = i//len(GROUPS) in (2,5,8)\n"
+      ]
+    ]
+  ],
+  "scripts/continual/rebound_error_score.py": [
+    [
+      20,
+      21,
+      [
+        "           \"reset\",\"quick\",\"desk\",\"fixed\",\"body_fit\",\"context\")\n"
+      ]
+    ]
+  ]
+}
