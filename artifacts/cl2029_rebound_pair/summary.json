@@ -1,0 +1,1226 @@
+{
+  "ambiguity": {
+    "240": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.24,
+        0.8927999999999999
+      ],
+      [
+        1.548,
+        1.068
+      ],
+      [
+        2.0,
+        1.24
+      ]
+    ],
+    "290": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.24,
+        0.8927999999999999
+      ],
+      [
+        1.598,
+        1.018
+      ],
+      [
+        2.0,
+        1.24
+      ]
+    ]
+  },
+  "ceilings_mm_s": {
+    "0-pool": 133.39418323387937,
+    "0-signed": 157.10494761206422,
+    "1-pool": 273.0359081299475,
+    "1-signed": 260.52573776724716,
+    "2-pool": 172.4228667643777,
+    "2-signed": 169.04255176431278,
+    "3-pool": 165.32421345833953,
+    "3-signed": 185.61047158712648
+  },
+  "common_rendered": 32,
+  "controls": {
+    "blade_drift": {
+      "blade unconfirmed": 176,
+      "missing second turn": 16
+    },
+    "held": {
+      "insufficient descent": 24
+    },
+    "miss": {
+      "insufficient descent": 24
+    },
+    "static_wrist": {
+      "missing second turn": 16,
+      "wrist unconfirmed": 176
+    }
+  },
+  "nominal": {
+    "active_coupling": {
+      "ceiling_comparisons": 1032,
+      "groups": 24,
+      "n": 129,
+      "opening_mae": 25.3176,
+      "outcomes": {
+        "ambiguous": 776,
+        "ambiguous_highest": 108,
+        "gained": 2,
+        "lost": 12,
+        "outside_bounds": 3,
+        "overstated": 0,
+        "understated": 46,
+        "wrong_first": 36,
+        "wrong_pair": 46
+      },
+      "pair_mae": 37.1853,
+      "pair_worst": 77.1814,
+      "trimmed_gain": -12.0174
+    },
+    "active_radius": {
+      "ceiling_comparisons": 1032,
+      "groups": 24,
+      "n": 129,
+      "opening_mae": 10.6043,
+      "outcomes": {
+        "ambiguous": 776,
+        "ambiguous_highest": 108,
+        "gained": 1,
+        "lost": 13,
+        "outside_bounds": 2,
+        "overstated": 4,
+        "understated": 11,
+        "wrong_first": 3,
+        "wrong_pair": 15
+      },
+      "pair_mae": 15.7972,
+      "pair_worst": 33.182,
+      "trimmed_gain": -5.7263
+    },
+    "both_bracketed": 128,
+    "ideal": {
+      "ceiling_comparisons": 1176,
+      "groups": 24,
+      "n": 147,
+      "opening_mae": 21.4299,
+      "outcomes": {
+        "ambiguous": 823,
+        "ambiguous_highest": 123,
+        "gained": 24,
+        "lost": 0,
+        "overstated": 24,
+        "understated": 0,
+        "wrong_first": 48,
+        "wrong_pair": 24
+      },
+      "pair_mae": 4.6764,
+      "pair_worst": 18.874,
+      "trimmed_gain": 16.6047
+    },
+    "laws": {
+      "0.54-damped": {
+        "attempts": 24,
+        "bracketed": 24,
+        "result": {
+          "ceiling_comparisons": 184,
+          "groups": 23,
+          "n": 23,
+          "opening_mae": 52.1593,
+          "outcomes": {
+            "ambiguous": 36,
+            "ambiguous_highest": 22,
+            "gained": 0,
+            "lost": 0,
+            "overstated": 0,
+            "understated": 0,
+            "wrong_first": 0,
+            "wrong_pair": 0
+          },
+          "pair_mae": 20.0955,
+          "pair_worst": 28.9083,
+          "trimmed_gain": 31.683
+        },
+        "true_mm_s": 340.7758,
+        "two_hits": 24
+      },
+      "0.54-fixed": {
+        "attempts": 24,
+        "bracketed": 24,
+        "result": {
+          "ceiling_comparisons": 72,
+          "groups": 9,
+          "n": 9,
+          "opening_mae": 7.5681,
+          "outcomes": {
+            "ambiguous": 11,
+            "ambiguous_highest": 6,
+            "gained": 0,
+            "lost": 0,
+            "overstated": 0,
+            "understated": 0,
+            "wrong_first": 0,
+            "wrong_pair": 0
+          },
+          "pair_mae": 4.9472,
+          "pair_worst": 10.3898,
+          "trimmed_gain": 2.1235
+        },
+        "true_mm_s": 390.7013,
+        "two_hits": 24
+      },
+      "0.62-damped": {
+        "attempts": 24,
+        "bracketed": 24,
+        "result": {
+          "ceiling_comparisons": 192,
+          "groups": 24,
+          "n": 24,
+          "opening_mae": 54.4167,
+          "outcomes": {
+            "ambiguous": 191,
+            "ambiguous_highest": 24,
+            "gained": 11,
+            "lost": 0,
+            "overstated": 37,
+            "understated": 0,
+            "wrong_first": 48,
+            "wrong_pair": 37
+          },
+          "pair_mae": 16.811,
+          "pair_worst": 24.0017,
+          "trimmed_gain": 37.2148
+        },
+        "true_mm_s": 256.4261,
+        "two_hits": 24
+      },
+      "0.62-fixed": {
+        "attempts": 24,
+        "bracketed": 24,
+        "result": {
+          "ceiling_comparisons": 184,
+          "groups": 23,
+          "n": 23,
+          "opening_mae": 8.6206,
+          "outcomes": {
+            "ambiguous": 176,
+            "ambiguous_highest": 23,
+            "gained": 0,
+            "lost": 0,
+            "overstated": 0,
+            "understated": 0,
+            "wrong_first": 0,
+            "wrong_pair": 0
+          },
+          "pair_mae": 5.8702,
+          "pair_worst": 13.1342,
+          "trimmed_gain": 2.4294
+        },
+        "true_mm_s": 306.8148,
+        "two_hits": 24
+      },
+      "0.7-damped": {
+        "attempts": 24,
+        "bracketed": 24,
+        "result": {
+          "ceiling_comparisons": 184,
+          "groups": 23,
+          "n": 23,
+          "opening_mae": 49.5932,
+          "outcomes": {
+            "ambiguous": 165,
+            "ambiguous_highest": 10,
+            "gained": 0,
+            "lost": 0,
+            "overstated": 0,
+            "understated": 0,
+            "wrong_first": 0,
+            "wrong_pair": 0
+          },
+          "pair_mae": 8.8718,
+          "pair_worst": 14.9327,
+          "trimmed_gain": 40.2329
+        },
+        "true_mm_s": 186.5291,
+        "two_hits": 24
+      },
+      "0.7-fixed": {
+        "attempts": 24,
+        "bracketed": 24,
+        "result": {
+          "ceiling_comparisons": 184,
+          "groups": 23,
+          "n": 23,
+          "opening_mae": 8.3221,
+          "outcomes": {
+            "ambiguous": 184,
+            "ambiguous_highest": 23,
+            "gained": 0,
+            "lost": 0,
+            "overstated": 0,
+            "understated": 0,
+            "wrong_first": 0,
+            "wrong_pair": 0
+          },
+          "pair_mae": 4.8956,
+          "pair_worst": 10.1388,
+          "trimmed_gain": 3.1252
+        },
+        "true_mm_s": 230.8235,
+        "two_hits": 24
+      },
+      "0.78-damped": {
+        "attempts": 24,
+        "bracketed": 0,
+        "result": {
+          "ceiling_comparisons": 0,
+          "groups": 0,
+          "n": 0,
+          "opening_mae": null,
+          "outcomes": {},
+          "pair_mae": null,
+          "pair_worst": 0.0,
+          "trimmed_gain": null
+        },
+        "true_mm_s": 128.3874,
+        "two_hits": 24
+      },
+      "0.78-fixed": {
+        "attempts": 24,
+        "bracketed": 3,
+        "result": {
+          "ceiling_comparisons": 32,
+          "groups": 4,
+          "n": 4,
+          "opening_mae": 5.5465,
+          "outcomes": {
+            "ambiguous": 13,
+            "gained": 1,
+            "lost": 2,
+            "outside_bounds": 2,
+            "overstated": 4,
+            "understated": 0,
+            "wrong_first": 3,
+            "wrong_pair": 4
+          },
+          "pair_mae": 5.1861,
+          "pair_worst": 7.6115,
+          "trimmed_gain": -0.1474
+        },
+        "true_mm_s": 161.6629,
+        "two_hits": 24
+      }
+    },
+    "observed": {
+      "ceiling_comparisons": 1032,
+      "groups": 24,
+      "n": 129,
+      "opening_mae": 31.9867,
+      "outcomes": {
+        "ambiguous": 776,
+        "ambiguous_highest": 108,
+        "gained": 12,
+        "lost": 2,
+        "outside_bounds": 2,
+        "overstated": 41,
+        "understated": 0,
+        "wrong_first": 51,
+        "wrong_pair": 41
+      },
+      "pair_mae": 10.7178,
+      "pair_worst": 28.9083,
+      "trimmed_gain": 20.9743
+    },
+    "observed_time_mismatch": 0,
+    "observed_vs_ideal_mae": 5.5679,
+    "offers": 192,
+    "side_only": 132,
+    "statuses": {
+      "missing second turn": 16,
+      "optical interpolation": 129,
+      "target unbracketed or nonmonotone": 44,
+      "wrist unconfirmed": 3
+    },
+    "two_hits": 192,
+    "visible_fall": 192
+  },
+  "rendered": {
+    "active_coupling": {
+      "ceiling_comparisons": 264,
+      "groups": 6,
+      "n": 33,
+      "opening_mae": 25.2721,
+      "outcomes": {
+        "ambiguous": 199,
+        "ambiguous_highest": 26,
+        "gained": 0,
+        "lost": 3,
+        "outside_bounds": 1,
+        "overstated": 0,
+        "understated": 13,
+        "wrong_first": 10,
+        "wrong_pair": 13
+      },
+      "pair_mae": 36.7206,
+      "pair_worst": 68.7191,
+      "trimmed_gain": -13.1942
+    },
+    "active_radius": {
+      "ceiling_comparisons": 264,
+      "groups": 6,
+      "n": 33,
+      "opening_mae": 9.6334,
+      "outcomes": {
+        "ambiguous": 199,
+        "ambiguous_highest": 26,
+        "gained": 0,
+        "lost": 3,
+        "overstated": 0,
+        "understated": 3,
+        "wrong_first": 0,
+        "wrong_pair": 3
+      },
+      "pair_mae": 16.4975,
+      "pair_worst": 31.4136,
+      "trimmed_gain": -10.4689
+    },
+    "both_bracketed": 33,
+    "ideal": {
+      "ceiling_comparisons": 296,
+      "groups": 6,
+      "n": 37,
+      "opening_mae": 20.9748,
+      "outcomes": {
+        "ambiguous": 205,
+        "ambiguous_highest": 29,
+        "gained": 6,
+        "lost": 0,
+        "overstated": 6,
+        "understated": 0,
+        "wrong_first": 12,
+        "wrong_pair": 6
+      },
+      "pair_mae": 4.4974,
+      "pair_worst": 18.874,
+      "trimmed_gain": 15.7474
+    },
+    "laws": {
+      "0.54-damped": {
+        "attempts": 6,
+        "bracketed": 6,
+        "result": {
+          "ceiling_comparisons": 48,
+          "groups": 6,
+          "n": 6,
+          "opening_mae": 52.2788,
+          "outcomes": {
+            "ambiguous": 9,
+            "ambiguous_highest": 5,
+            "gained": 0,
+            "lost": 0,
+            "overstated": 0,
+            "understated": 0,
+            "wrong_first": 0,
+            "wrong_pair": 0
+          },
+          "pair_mae": 19.3282,
+          "pair_worst": 30.4145,
+          "trimmed_gain": 31.2017
+        },
+        "true_mm_s": 340.7758,
+        "two_hits": 6
+      },
+      "0.54-fixed": {
+        "attempts": 6,
+        "bracketed": 6,
+        "result": {
+          "ceiling_comparisons": 16,
+          "groups": 2,
+          "n": 2,
+          "opening_mae": 11.9161,
+          "outcomes": {
+            "ambiguous": 2,
+            "ambiguous_highest": 1,
+            "gained": 0,
+            "lost": 0,
+            "overstated": 0,
+            "understated": 0,
+            "wrong_first": 0,
+            "wrong_pair": 0
+          },
+          "pair_mae": 5.235,
+          "pair_worst": 10.2418,
+          "trimmed_gain": 5.8598
+        },
+        "true_mm_s": 390.7013,
+        "two_hits": 6
+      },
+      "0.62-damped": {
+        "attempts": 6,
+        "bracketed": 6,
+        "result": {
+          "ceiling_comparisons": 48,
+          "groups": 6,
+          "n": 6,
+          "opening_mae": 52.4841,
+          "outcomes": {
+            "ambiguous": 48,
+            "ambiguous_highest": 6,
+            "gained": 3,
+            "lost": 0,
+            "overstated": 9,
+            "understated": 0,
+            "wrong_first": 12,
+            "wrong_pair": 9
+          },
+          "pair_mae": 15.8822,
+          "pair_worst": 25.2687,
+          "trimmed_gain": 34.716
+        },
+        "true_mm_s": 256.4261,
+        "two_hits": 6
+      },
+      "0.62-fixed": {
+        "attempts": 6,
+        "bracketed": 6,
+        "result": {
+          "ceiling_comparisons": 48,
+          "groups": 6,
+          "n": 6,
+          "opening_mae": 7.5793,
+          "outcomes": {
+            "ambiguous": 47,
+            "ambiguous_highest": 6,
+            "gained": 0,
+            "lost": 0,
+            "overstated": 0,
+            "understated": 0,
+            "wrong_first": 0,
+            "wrong_pair": 0
+          },
+          "pair_mae": 5.6107,
+          "pair_worst": 7.5812,
+          "trimmed_gain": 0.6184
+        },
+        "true_mm_s": 306.8148,
+        "two_hits": 6
+      },
+      "0.7-damped": {
+        "attempts": 6,
+        "bracketed": 6,
+        "result": {
+          "ceiling_comparisons": 48,
+          "groups": 6,
+          "n": 6,
+          "opening_mae": 47.076,
+          "outcomes": {
+            "ambiguous": 41,
+            "ambiguous_highest": 2,
+            "gained": 0,
+            "lost": 0,
+            "overstated": 0,
+            "understated": 0,
+            "wrong_first": 0,
+            "wrong_pair": 0
+          },
+          "pair_mae": 8.7893,
+          "pair_worst": 13.9196,
+          "trimmed_gain": 36.255
+        },
+        "true_mm_s": 186.5291,
+        "two_hits": 6
+      },
+      "0.7-fixed": {
+        "attempts": 6,
+        "bracketed": 6,
+        "result": {
+          "ceiling_comparisons": 48,
+          "groups": 6,
+          "n": 6,
+          "opening_mae": 6.9657,
+          "outcomes": {
+            "ambiguous": 48,
+            "ambiguous_highest": 6,
+            "gained": 0,
+            "lost": 0,
+            "overstated": 0,
+            "understated": 0,
+            "wrong_first": 0,
+            "wrong_pair": 0
+          },
+          "pair_mae": 7.0639,
+          "pair_worst": 10.8848,
+          "trimmed_gain": -1.2671
+        },
+        "true_mm_s": 230.8235,
+        "two_hits": 6
+      },
+      "0.78-damped": {
+        "attempts": 6,
+        "bracketed": 0,
+        "result": {
+          "ceiling_comparisons": 0,
+          "groups": 0,
+          "n": 0,
+          "opening_mae": null,
+          "outcomes": {},
+          "pair_mae": null,
+          "pair_worst": 0.0,
+          "trimmed_gain": null
+        },
+        "true_mm_s": 128.3874,
+        "two_hits": 6
+      },
+      "0.78-fixed": {
+        "attempts": 6,
+        "bracketed": 1,
+        "result": {
+          "ceiling_comparisons": 8,
+          "groups": 1,
+          "n": 1,
+          "opening_mae": 3.1779,
+          "outcomes": {
+            "ambiguous": 4,
+            "gained": 0,
+            "lost": 0,
+            "overstated": 0,
+            "understated": 0,
+            "wrong_first": 0,
+            "wrong_pair": 0
+          },
+          "pair_mae": 3.2262,
+          "pair_worst": 3.2262,
+          "trimmed_gain": null
+        },
+        "true_mm_s": 161.6629,
+        "two_hits": 6
+      }
+    },
+    "observed": {
+      "ceiling_comparisons": 264,
+      "groups": 6,
+      "n": 33,
+      "opening_mae": 31.0701,
+      "outcomes": {
+        "ambiguous": 199,
+        "ambiguous_highest": 26,
+        "gained": 3,
+        "lost": 0,
+        "overstated": 9,
+        "understated": 0,
+        "wrong_first": 12,
+        "wrong_pair": 9
+      },
+      "pair_mae": 10.7194,
+      "pair_worst": 30.4145,
+      "trimmed_gain": 19.0768
+    },
+    "observed_time_mismatch": 0,
+    "observed_vs_ideal_mae": 5.8118,
+    "offers": 48,
+    "side_only": 33,
+    "statuses": {
+      "missing second turn": 4,
+      "optical interpolation": 33,
+      "target unbracketed or nonmonotone": 11
+    },
+    "two_hits": 48,
+    "visible_fall": 48
+  },
+  "same_subset": {
+    "active_coupling": {
+      "ceiling_comparisons": 272,
+      "groups": 6,
+      "n": 34,
+      "opening_mae": 27.423,
+      "outcomes": {
+        "ambiguous": 199,
+        "ambiguous_highest": 27,
+        "gained": 1,
+        "lost": 3,
+        "outside_bounds": 2,
+        "overstated": 0,
+        "understated": 15,
+        "wrong_first": 13,
+        "wrong_pair": 15
+      },
+      "pair_mae": 38.9771,
+      "pair_worst": 77.1814,
+      "trimmed_gain": -12.1446
+    },
+    "active_radius": {
+      "ceiling_comparisons": 272,
+      "groups": 6,
+      "n": 34,
+      "opening_mae": 8.9465,
+      "outcomes": {
+        "ambiguous": 199,
+        "ambiguous_highest": 27,
+        "gained": 0,
+        "lost": 4,
+        "outside_bounds": 1,
+        "overstated": 2,
+        "understated": 3,
+        "wrong_first": 1,
+        "wrong_pair": 5
+      },
+      "pair_mae": 14.9368,
+      "pair_worst": 32.8148,
+      "trimmed_gain": -8.5043
+    },
+    "both_bracketed": 33,
+    "ideal": {
+      "ceiling_comparisons": 296,
+      "groups": 6,
+      "n": 37,
+      "opening_mae": 20.9748,
+      "outcomes": {
+        "ambiguous": 205,
+        "ambiguous_highest": 29,
+        "gained": 6,
+        "lost": 0,
+        "overstated": 6,
+        "understated": 0,
+        "wrong_first": 12,
+        "wrong_pair": 6
+      },
+      "pair_mae": 4.4974,
+      "pair_worst": 18.874,
+      "trimmed_gain": 15.7474
+    },
+    "laws": {
+      "0.54-damped": {
+        "attempts": 6,
+        "bracketed": 6,
+        "result": {
+          "ceiling_comparisons": 40,
+          "groups": 5,
+          "n": 5,
+          "opening_mae": 49.1584,
+          "outcomes": {
+            "ambiguous": 7,
+            "ambiguous_highest": 4,
+            "gained": 0,
+            "lost": 0,
+            "overstated": 0,
+            "understated": 0,
+            "wrong_first": 0,
+            "wrong_pair": 0
+          },
+          "pair_mae": 18.3989,
+          "pair_worst": 25.542,
+          "trimmed_gain": 28.613
+        },
+        "true_mm_s": 340.7758,
+        "two_hits": 6
+      },
+      "0.54-fixed": {
+        "attempts": 6,
+        "bracketed": 6,
+        "result": {
+          "ceiling_comparisons": 24,
+          "groups": 3,
+          "n": 3,
+          "opening_mae": 5.3187,
+          "outcomes": {
+            "ambiguous": 4,
+            "ambiguous_highest": 2,
+            "gained": 0,
+            "lost": 0,
+            "overstated": 0,
+            "understated": 0,
+            "wrong_first": 0,
+            "wrong_pair": 0
+          },
+          "pair_mae": 4.7163,
+          "pair_worst": 8.2341,
+          "trimmed_gain": -1.9027
+        },
+        "true_mm_s": 390.7013,
+        "two_hits": 6
+      },
+      "0.62-damped": {
+        "attempts": 6,
+        "bracketed": 6,
+        "result": {
+          "ceiling_comparisons": 48,
+          "groups": 6,
+          "n": 6,
+          "opening_mae": 52.0759,
+          "outcomes": {
+            "ambiguous": 47,
+            "ambiguous_highest": 6,
+            "gained": 3,
+            "lost": 0,
+            "overstated": 9,
+            "understated": 0,
+            "wrong_first": 12,
+            "wrong_pair": 9
+          },
+          "pair_mae": 16.2056,
+          "pair_worst": 24.0017,
+          "trimmed_gain": 34.556
+        },
+        "true_mm_s": 256.4261,
+        "two_hits": 6
+      },
+      "0.62-fixed": {
+        "attempts": 6,
+        "bracketed": 6,
+        "result": {
+          "ceiling_comparisons": 48,
+          "groups": 6,
+          "n": 6,
+          "opening_mae": 6.7626,
+          "outcomes": {
+            "ambiguous": 44,
+            "ambiguous_highest": 6,
+            "gained": 0,
+            "lost": 0,
+            "overstated": 0,
+            "understated": 0,
+            "wrong_first": 0,
+            "wrong_pair": 0
+          },
+          "pair_mae": 3.4592,
+          "pair_worst": 9.0889,
+          "trimmed_gain": 2.0014
+        },
+        "true_mm_s": 306.8148,
+        "two_hits": 6
+      },
+      "0.7-damped": {
+        "attempts": 6,
+        "bracketed": 6,
+        "result": {
+          "ceiling_comparisons": 48,
+          "groups": 6,
+          "n": 6,
+          "opening_mae": 47.6849,
+          "outcomes": {
+            "ambiguous": 43,
+            "ambiguous_highest": 3,
+            "gained": 0,
+            "lost": 0,
+            "overstated": 0,
+            "understated": 0,
+            "wrong_first": 0,
+            "wrong_pair": 0
+          },
+          "pair_mae": 7.7987,
+          "pair_worst": 11.7454,
+          "trimmed_gain": 37.5698
+        },
+        "true_mm_s": 186.5291,
+        "two_hits": 6
+      },
+      "0.7-fixed": {
+        "attempts": 6,
+        "bracketed": 6,
+        "result": {
+          "ceiling_comparisons": 48,
+          "groups": 6,
+          "n": 6,
+          "opening_mae": 7.0927,
+          "outcomes": {
+            "ambiguous": 48,
+            "ambiguous_highest": 6,
+            "gained": 0,
+            "lost": 0,
+            "overstated": 0,
+            "understated": 0,
+            "wrong_first": 0,
+            "wrong_pair": 0
+          },
+          "pair_mae": 4.1295,
+          "pair_worst": 6.2688,
+          "trimmed_gain": 1.8528
+        },
+        "true_mm_s": 230.8235,
+        "two_hits": 6
+      },
+      "0.78-damped": {
+        "attempts": 6,
+        "bracketed": 0,
+        "result": {
+          "ceiling_comparisons": 0,
+          "groups": 0,
+          "n": 0,
+          "opening_mae": null,
+          "outcomes": {},
+          "pair_mae": null,
+          "pair_worst": 0.0,
+          "trimmed_gain": null
+        },
+        "true_mm_s": 128.3874,
+        "two_hits": 6
+      },
+      "0.78-fixed": {
+        "attempts": 6,
+        "bracketed": 1,
+        "result": {
+          "ceiling_comparisons": 16,
+          "groups": 2,
+          "n": 2,
+          "opening_mae": 5.166,
+          "outcomes": {
+            "ambiguous": 6,
+            "gained": 0,
+            "lost": 1,
+            "outside_bounds": 1,
+            "overstated": 2,
+            "understated": 0,
+            "wrong_first": 1,
+            "wrong_pair": 2
+          },
+          "pair_mae": 4.4047,
+          "pair_worst": 7.6115,
+          "trimmed_gain": -0.3614
+        },
+        "true_mm_s": 161.6629,
+        "two_hits": 6
+      }
+    },
+    "observed": {
+      "ceiling_comparisons": 272,
+      "groups": 6,
+      "n": 34,
+      "opening_mae": 28.0522,
+      "outcomes": {
+        "ambiguous": 199,
+        "ambiguous_highest": 27,
+        "gained": 3,
+        "lost": 1,
+        "outside_bounds": 1,
+        "overstated": 11,
+        "understated": 0,
+        "wrong_first": 13,
+        "wrong_pair": 11
+      },
+      "pair_mae": 8.9562,
+      "pair_worst": 25.542,
+      "trimmed_gain": 17.5739
+    },
+    "observed_time_mismatch": 0,
+    "observed_vs_ideal_mae": 4.4371,
+    "offers": 48,
+    "side_only": 34,
+    "statuses": {
+      "missing second turn": 4,
+      "optical interpolation": 34,
+      "target unbracketed or nonmonotone": 10
+    },
+    "two_hits": 48,
+    "visible_fall": 48
+  },
+  "seed": 202902,
+  "stress": {
+    "active_coupling": {
+      "ceiling_comparisons": 736,
+      "groups": 18,
+      "n": 92,
+      "opening_mae": 26.9674,
+      "outcomes": {
+        "ambiguous": 552,
+        "ambiguous_highest": 76,
+        "gained": 12,
+        "lost": 12,
+        "outside_bounds": 1,
+        "overstated": 2,
+        "understated": 36,
+        "wrong_first": 38,
+        "wrong_pair": 38
+      },
+      "pair_mae": 33.553,
+      "pair_worst": 82.5556,
+      "trimmed_gain": -7.4534
+    },
+    "active_radius": {
+      "ceiling_comparisons": 736,
+      "groups": 18,
+      "n": 92,
+      "opening_mae": 11.4815,
+      "outcomes": {
+        "ambiguous": 552,
+        "ambiguous_highest": 76,
+        "gained": 5,
+        "lost": 19,
+        "outside_bounds": 1,
+        "overstated": 10,
+        "understated": 13,
+        "wrong_first": 9,
+        "wrong_pair": 23
+      },
+      "pair_mae": 15.0027,
+      "pair_worst": 46.7508,
+      "trimmed_gain": -4.9482
+    },
+    "both_bracketed": 86,
+    "ideal": {
+      "ceiling_comparisons": 1208,
+      "groups": 24,
+      "n": 151,
+      "opening_mae": 23.0885,
+      "outcomes": {
+        "ambiguous": 843,
+        "ambiguous_highest": 130,
+        "gained": 12,
+        "lost": 11,
+        "outside_bounds": 4,
+        "overstated": 55,
+        "understated": 0,
+        "wrong_first": 56,
+        "wrong_pair": 55
+      },
+      "pair_mae": 11.0187,
+      "pair_worst": 72.5248,
+      "trimmed_gain": 11.6898
+    },
+    "laws": {
+      "0.54-damped": {
+        "attempts": 24,
+        "bracketed": 24,
+        "result": {
+          "ceiling_comparisons": 104,
+          "groups": 13,
+          "n": 13,
+          "opening_mae": 52.6493,
+          "outcomes": {
+            "ambiguous": 18,
+            "ambiguous_highest": 10,
+            "gained": 0,
+            "lost": 0,
+            "outside_bounds": 1,
+            "overstated": 0,
+            "understated": 0,
+            "wrong_first": 0,
+            "wrong_pair": 0
+          },
+          "pair_mae": 24.9591,
+          "pair_worst": 46.609,
+          "trimmed_gain": 25.6208
+        },
+        "true_mm_s": 340.7758,
+        "two_hits": 24
+      },
+      "0.54-fixed": {
+        "attempts": 24,
+        "bracketed": 24,
+        "result": {
+          "ceiling_comparisons": 40,
+          "groups": 5,
+          "n": 5,
+          "opening_mae": 12.662,
+          "outcomes": {
+            "ambiguous": 7,
+            "ambiguous_highest": 4,
+            "gained": 0,
+            "lost": 0,
+            "overstated": 0,
+            "understated": 0,
+            "wrong_first": 0,
+            "wrong_pair": 0
+          },
+          "pair_mae": 12.7512,
+          "pair_worst": 21.4697,
+          "trimmed_gain": -3.8485
+        },
+        "true_mm_s": 390.7013,
+        "two_hits": 24
+      },
+      "0.62-damped": {
+        "attempts": 24,
+        "bracketed": 24,
+        "result": {
+          "ceiling_comparisons": 144,
+          "groups": 18,
+          "n": 18,
+          "opening_mae": 55.0014,
+          "outcomes": {
+            "ambiguous": 133,
+            "ambiguous_highest": 18,
+            "gained": 9,
+            "lost": 0,
+            "overstated": 27,
+            "understated": 0,
+            "wrong_first": 36,
+            "wrong_pair": 27
+          },
+          "pair_mae": 22.354,
+          "pair_worst": 52.5636,
+          "trimmed_gain": 30.6397
+        },
+        "true_mm_s": 256.4261,
+        "two_hits": 24
+      },
+      "0.62-fixed": {
+        "attempts": 24,
+        "bracketed": 24,
+        "result": {
+          "ceiling_comparisons": 144,
+          "groups": 18,
+          "n": 18,
+          "opening_mae": 10.9782,
+          "outcomes": {
+            "ambiguous": 128,
+            "ambiguous_highest": 18,
+            "gained": 0,
+            "lost": 0,
+            "overstated": 0,
+            "understated": 0,
+            "wrong_first": 0,
+            "wrong_pair": 0
+          },
+          "pair_mae": 10.1686,
+          "pair_worst": 35.9478,
+          "trimmed_gain": -0.4075
+        },
+        "true_mm_s": 306.8148,
+        "two_hits": 24
+      },
+      "0.7-damped": {
+        "attempts": 24,
+        "bracketed": 24,
+        "result": {
+          "ceiling_comparisons": 112,
+          "groups": 14,
+          "n": 14,
+          "opening_mae": 48.3551,
+          "outcomes": {
+            "ambiguous": 107,
+            "ambiguous_highest": 11,
+            "gained": 0,
+            "lost": 2,
+            "overstated": 0,
+            "understated": 2,
+            "wrong_first": 0,
+            "wrong_pair": 2
+          },
+          "pair_mae": 19.0762,
+          "pair_worst": 40.808,
+          "trimmed_gain": 27.3283
+        },
+        "true_mm_s": 186.5291,
+        "two_hits": 24
+      },
+      "0.7-fixed": {
+        "attempts": 24,
+        "bracketed": 24,
+        "result": {
+          "ceiling_comparisons": 120,
+          "groups": 15,
+          "n": 15,
+          "opening_mae": 7.0248,
+          "outcomes": {
+            "ambiguous": 120,
+            "ambiguous_highest": 15,
+            "gained": 0,
+            "lost": 0,
+            "overstated": 0,
+            "understated": 0,
+            "wrong_first": 0,
+            "wrong_pair": 0
+          },
+          "pair_mae": 10.1003,
+          "pair_worst": 20.2124,
+          "trimmed_gain": -4.2312
+        },
+        "true_mm_s": 230.8235,
+        "two_hits": 24
+      },
+      "0.78-damped": {
+        "attempts": 24,
+        "bracketed": 4,
+        "result": {
+          "ceiling_comparisons": 32,
+          "groups": 4,
+          "n": 4,
+          "opening_mae": 39.1822,
+          "outcomes": {
+            "ambiguous": 17,
+            "gained": 6,
+            "lost": 0,
+            "outside_bounds": 3,
+            "overstated": 6,
+            "understated": 0,
+            "wrong_first": 12,
+            "wrong_pair": 6
+          },
+          "pair_mae": 26.3757,
+          "pair_worst": 35.9085,
+          "trimmed_gain": 8.4875
+        },
+        "true_mm_s": 128.3874,
+        "two_hits": 24
+      },
+      "0.78-fixed": {
+        "attempts": 24,
+        "bracketed": 3,
+        "result": {
+          "ceiling_comparisons": 40,
+          "groups": 5,
+          "n": 5,
+          "opening_mae": 7.5227,
+          "outcomes": {
+            "ambiguous": 22,
+            "gained": 1,
+            "lost": 6,
+            "outside_bounds": 1,
+            "overstated": 10,
+            "understated": 0,
+            "wrong_first": 5,
+            "wrong_pair": 10
+          },
+          "pair_mae": 12.3326,
+          "pair_worst": 30.2471,
+          "trimmed_gain": -7.8703
+        },
+        "true_mm_s": 161.6629,
+        "two_hits": 24
+      }
+    },
+    "observed": {
+      "ceiling_comparisons": 736,
+      "groups": 18,
+      "n": 92,
+      "opening_mae": 31.6529,
+      "outcomes": {
+        "ambiguous": 552,
+        "ambiguous_highest": 76,
+        "gained": 16,
+        "lost": 8,
+        "outside_bounds": 5,
+        "overstated": 43,
+        "understated": 2,
+        "wrong_first": 53,
+        "wrong_pair": 45
+      },
+      "pair_mae": 16.9497,
+      "pair_worst": 52.5636,
+      "trimmed_gain": 13.1407
+    },
+    "observed_time_mismatch": 0,
+    "observed_vs_ideal_mae": 10.4266,
+    "offers": 192,
+    "side_only": 95,
+    "statuses": {
+      "blade unconfirmed": 2,
+      "inconsistent flight": 4,
+      "insufficient descent": 42,
+      "missing second turn": 30,
+      "optical interpolation": 92,
+      "target unbracketed or nonmonotone": 19,
+      "wrist unconfirmed": 3
+    },
+    "two_hits": 192,
+    "visible_fall": 192
+  },
+  "units": "mm/s"
+}

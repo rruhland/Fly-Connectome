@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2027
+## Current checkpoint · December 31 · CL2030
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Verified 36 tests and 272 dependencies. Continue offline, preserving active players, private data boundaries and trial reservations.
+
+**Fresh edge launches.** [CL2028](../../artifacts/cl2028_rival_fresh/README.md) returned 133 with carry vs 126 frozen. Median 4.5 vs 4, two direct saves, 18/24 past two each. 133/133 opponent replies, two fallbacks. One immediate miss and one sampled paddle intersection in both roles. Median unchanged before the intersection. No qualification. Exact historical launch limits yielded 19 unused measurements vs 40 required prior to play. The documented wider enrollment yielded 859. Every assessment launch exceeded one previous limit. The rigid-body court and recorded measurements were unchanged. Keep this separate from CL1993. Seek better post-contact outcomes on wide and rejoining strokes. [CL2030](../../artifacts/cl2030_rally_mixture/README.md) offers additional synthetic development launches but near repeats are concentrated in the rescaling fallback.
+
+**Passive observations.** [CL2029](../../artifacts/cl2029_rebound_pair/README.md) estimates periodic speed from two visible turns in a copied stationary wait record. Reconstructed 33 of 48 simulated pairs of MJPG videos. On those rows error fell from 31.1 to 10.7 mm/s. Two plausible active responses can put the real requirement on opposite sides of modeled capacity despite identical passive observations. Seek actual measured response from public activated records. This is a standalone offline review only.
+
+## Earlier checkpoint · December 31 · CL2027
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Verified 20 tests and 313 distinct dependency paths. No hardware, launcher, settings, protected trial or established player changed.
 
