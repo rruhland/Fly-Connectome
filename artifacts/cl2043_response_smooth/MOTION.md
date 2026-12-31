@@ -1,0 +1,5 @@
+# Movement attribution
+
+Locked before the fast screen. For each paired trajectory store the decaying trace of successive absent optical updates through the last active decision. Score rapid turns within three reads at angular speeds above .03 rad/s, over the full two-second window including waits. Compare the first 15 active reads for pairs of releases with measured RMS speed within 10% of the reference. As a sensitivity check, further restrict to shared second contact with timing within one sixtieth of a second, then to both expiring on the same read. These conditional subsets describe mechanism only. Keep unconditional outcomes primary.
+
+For expired activations, measure in counts the norm of the last three acknowledged reference increments and the corresponding three joint displacements followed by the first post-expiry movement. Keep timeouts separate. Report median and high-percentile held paths. For each contrast report first command differences, rounded motion before the control's second contact, and cases where activation ends earlier or later. A reduction in travel due to simply losing the track sooner should be evident in these measures.

@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2041
+## Current checkpoint · December 31 · CL2044
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Checked 21 tests and 528 distinct dependencies. Offline studies only. No hardware, launcher, private data, protected trials or established player changes.
+
+**Complete games.** [CL2042](../../artifacts/cl2042_rival_release/README.md) rechecked the CL2034 motor on both sets of 24 full developmental matches. Native playback verified all 48 scores, 421 replies in 422 and no sampled table intersections. Medians 8 and 6 vs 7.5 and 6.5 for CL2017. Twenty games on each panel exceeded two in either version. Total 390→422 legal, yet the later median lost half a return and neither panel approached 30. Keep the reference. Investigate whether a wider movement repertoire and learning from the opponent’s response can prevent early losses.
+
+**Controlling the drop.** [CL2043](../../artifacts/cl2043_response_smooth/README.md) learned to brake through camera gaps, roughly halving unsupported movement but losing four powered pairs on signed and two on Desk. [CL2044](../../artifacts/cl2044_surface_return/README.md) adapted apparent rebound predictions across material changes. Error .056→.045 and .044, pairs 66→66 and 66→65, triples 22→18 and 15→14. Test whether the hand can use a prediction before declaring it a new transferable skill. Both studies use simulation and measured constraints with uncertain physical parameters.
+
+## Earlier checkpoint · December 31 · CL2041
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Checked 29 tests and 379 distinct dependencies. No hardware, launcher, private data, protected trials or established player changes.
 
