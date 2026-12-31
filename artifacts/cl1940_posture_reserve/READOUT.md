@@ -1,0 +1,5 @@
+# CL1940 · Direction learning diagnostic
+
+Secondary analysis added after inspecting predicted directions, before seeing the CL914 awards for altered actions. No new trials or tuning. Use the existing unchanged historical packet sequence. For each recovery choose one of the two predeclared early signs from the outgoing packet. Then append the newly visible side label from the incoming cue. Compare frozen, carry, reset to practice each start, initially empty and wrong associations rotating practice signs by 19. Use the same kernel and fixed scale with unit contributions. Empty predicts positive on a tie. Also score the side inferred from the first inward observation if available as a deliberately late label. It is too late for this particular choice.
+
+Compare signs on all and selected cues, direct legal returns, gains and losses with the original, and the first six starts. This measures update effects on a historical sequence of public observations and matched direct interventions, with no credit for later returns after any changed trajectory. It cannot establish active learning.

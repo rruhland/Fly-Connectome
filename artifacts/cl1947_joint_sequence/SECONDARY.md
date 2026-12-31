@@ -1,0 +1,1 @@
+After inspecting the four movement totals and before calculating online outcomes, apply the same selector to proposal as an additional analysis (alt_ fields), with its own observations, controls and paired baselines. Keep issued as the original test. This comparison is exploratory.

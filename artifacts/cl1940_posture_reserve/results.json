@@ -1,0 +1,3329 @@
+{
+  "checks": 2094,
+  "n": 113,
+  "active": [
+    {
+      "i": 5,
+      "j": 2,
+      "role": "minus",
+      "correct": true,
+      "earliest": -1,
+      "shift_mm": 312.5896197303605,
+      "dt_ms": -77.08333333332895,
+      "clearance_rad": [
+        [
+          0.02180874260216581,
+          0.00028549725424986683
+        ],
+        [
+          0.5894722314355008,
+          1.7153117649400333
+        ]
+      ],
+      "radius": 0.013330248523186976,
+      "exit": [
+        0.5763527091433336,
+        3.1247261394132915,
+        2.847268900763212
+      ],
+      "grades": {
+        "base": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "late": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "receipt": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ],
+        "plus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "reverse": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "merge_plus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "minus": [
+          [
+            true,
+            true,
+            true
+          ],
+          true
+        ],
+        "learned": [
+          [
+            true,
+            true,
+            true
+          ],
+          true
+        ],
+        "no_elbow": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "merge_minus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "merge": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "neutral": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ]
+      }
+    },
+    {
+      "i": 9,
+      "j": 2,
+      "role": "plus",
+      "correct": true,
+      "earliest": 1,
+      "shift_mm": 327.9558951976348,
+      "dt_ms": -87.49999999999503,
+      "clearance_rad": [
+        [
+          0.016226364060608622,
+          0.036648071632356505
+        ],
+        [
+          0.39363860997678257,
+          1.680758477978776
+        ]
+      ],
+      "radius": 0.0274497622899754,
+      "exit": [
+        -0.6269252654094954,
+        2.5982475416899464,
+        3.68396495888455
+      ],
+      "grades": {
+        "base": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "late": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "receipt": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ],
+        "plus": [
+          [
+            true,
+            true,
+            true
+          ],
+          true
+        ],
+        "learned": [
+          [
+            true,
+            true,
+            true
+          ],
+          true
+        ],
+        "no_elbow": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "merge_plus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "merge": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "minus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "reverse": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "merge_minus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "neutral": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ]
+      }
+    },
+    {
+      "i": 10,
+      "j": 2,
+      "role": "plus",
+      "correct": false,
+      "earliest": 1,
+      "shift_mm": 326.9958224065733,
+      "dt_ms": -81.24999999999538,
+      "clearance_rad": [
+        [
+          0.005708437682767187,
+          0.0001342505476198408
+        ],
+        [
+          1.2768040192348444,
+          1.3247671381609047
+        ]
+      ],
+      "radius": 0.010835772684965302,
+      "exit": [
+        -0.8387552057451331,
+        3.4576747503859897,
+        3.10682987532041
+      ],
+      "grades": {
+        "base": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ],
+        "late": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "receipt": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "plus": [
+          [
+            true,
+            true,
+            true
+          ],
+          true
+        ],
+        "reverse": [
+          [
+            true,
+            true,
+            true
+          ],
+          true
+        ],
+        "merge_plus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "minus": [
+          [
+            true,
+            false,
+            false
+          ],
+          true
+        ],
+        "learned": [
+          [
+            true,
+            false,
+            false
+          ],
+          true
+        ],
+        "no_elbow": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ],
+        "merge_minus": [
+          [
+            true,
+            false,
+            false
+          ],
+          true
+        ],
+        "merge": [
+          [
+            true,
+            false,
+            false
+          ],
+          true
+        ],
+        "neutral": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ]
+      }
+    },
+    {
+      "i": 11,
+      "j": 1,
+      "role": "plus",
+      "correct": false,
+      "earliest": 1,
+      "shift_mm": 347.1781037238095,
+      "dt_ms": -89.58333333332824,
+      "clearance_rad": [
+        [
+          0.0031464026603031936,
+          0.007259248624658321
+        ],
+        [
+          0.4035727429638831,
+          1.7372924216761987
+        ]
+      ],
+      "radius": 0.020368161373491806,
+      "exit": [
+        -1.0245963754790102,
+        2.614130847484802,
+        3.78902836251873
+      ],
+      "grades": {
+        "base": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "late": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "receipt": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ],
+        "plus": [
+          [
+            true,
+            true,
+            true
+          ],
+          true
+        ],
+        "reverse": [
+          [
+            true,
+            true,
+            true
+          ],
+          true
+        ],
+        "merge_plus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "minus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "learned": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "no_elbow": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "merge_minus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "merge": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "neutral": [
+          [
+            false,
+            true,
+            false
+          ],
+          true
+        ]
+      }
+    },
+    {
+      "i": 13,
+      "j": 5,
+      "role": "minus",
+      "correct": false,
+      "earliest": -1,
+      "shift_mm": 335.3457448866543,
+      "dt_ms": -77.08333333332895,
+      "clearance_rad": [
+        [
+          0.012436540462386736,
+          0.0024424360123778133
+        ],
+        [
+          0.48220930368183157,
+          1.756163025202322
+        ]
+      ],
+      "radius": 0.023699429392845642,
+      "exit": [
+        0.2575376065410652,
+        3.131593337583113,
+        3.259395975097186
+      ],
+      "grades": {
+        "base": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "late": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "receipt": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "plus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "learned": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "no_elbow": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "merge_plus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "merge": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "minus": [
+          [
+            true,
+            true,
+            true
+          ],
+          true
+        ],
+        "reverse": [
+          [
+            true,
+            true,
+            true
+          ],
+          true
+        ],
+        "merge_minus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "neutral": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ]
+      }
+    },
+    {
+      "i": 14,
+      "j": 10,
+      "role": "plus",
+      "correct": false,
+      "earliest": 1,
+      "shift_mm": 299.59025380534223,
+      "dt_ms": -77.08333333339468,
+      "clearance_rad": [
+        [
+          0.02616675777520694,
+          0.008305007392458874
+        ],
+        [
+          1.1656943451037645,
+          1.4169522206975478
+        ]
+      ],
+      "radius": 0.0018261630980145262,
+      "exit": [
+        -0.49447330575941156,
+        3.637021181924823,
+        2.874307537382413
+      ],
+      "grades": {
+        "base": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ],
+        "late": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "receipt": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ],
+        "plus": [
+          [
+            true,
+            true,
+            true
+          ],
+          true
+        ],
+        "reverse": [
+          [
+            true,
+            true,
+            true
+          ],
+          true
+        ],
+        "merge_plus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "minus": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ],
+        "learned": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ],
+        "no_elbow": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ],
+        "merge_minus": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ],
+        "merge": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ],
+        "neutral": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ]
+      }
+    },
+    {
+      "i": 15,
+      "j": 3,
+      "role": "plus",
+      "correct": false,
+      "earliest": 1,
+      "shift_mm": 345.72933646056424,
+      "dt_ms": -87.49999999999503,
+      "clearance_rad": [
+        [
+          0.011380656082211615,
+          0.002072240020784877
+        ],
+        [
+          0.6499264961554161,
+          1.6860678269636247
+        ]
+      ],
+      "radius": 0.015716585895071022,
+      "exit": [
+        -0.6451465285348065,
+        2.786669729405356,
+        2.9032715187864473
+      ],
+      "grades": {
+        "base": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "late": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "receipt": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ],
+        "plus": [
+          [
+            true,
+            true,
+            true
+          ],
+          true
+        ],
+        "reverse": [
+          [
+            true,
+            true,
+            true
+          ],
+          true
+        ],
+        "merge_plus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "minus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "learned": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "no_elbow": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "merge_minus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "merge": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "neutral": [
+          [
+            true,
+            true,
+            false
+          ],
+          true
+        ]
+      }
+    },
+    {
+      "i": 18,
+      "j": 8,
+      "role": "plus",
+      "correct": true,
+      "earliest": 1,
+      "shift_mm": 286.7778606602838,
+      "dt_ms": -72.91666666666252,
+      "clearance_rad": [
+        [
+          0.02413879758350035,
+          0.00268568239219924
+        ],
+        [
+          1.3086094599368578,
+          1.339383177608648
+        ]
+      ],
+      "radius": 0.009885198124964072,
+      "exit": [
+        -0.09835606597371793,
+        3.461915220338748,
+        2.911559336861812
+      ],
+      "grades": {
+        "base": [
+          [
+            false,
+            true,
+            false
+          ],
+          true
+        ],
+        "late": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "receipt": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ],
+        "plus": [
+          [
+            true,
+            true,
+            true
+          ],
+          true
+        ],
+        "learned": [
+          [
+            true,
+            true,
+            true
+          ],
+          true
+        ],
+        "no_elbow": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "merge_plus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "merge": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "minus": [
+          [
+            false,
+            true,
+            false
+          ],
+          true
+        ],
+        "reverse": [
+          [
+            false,
+            true,
+            false
+          ],
+          true
+        ],
+        "merge_minus": [
+          [
+            false,
+            true,
+            false
+          ],
+          true
+        ],
+        "neutral": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ]
+      }
+    },
+    {
+      "i": 19,
+      "j": 6,
+      "role": "plus",
+      "correct": true,
+      "earliest": 1,
+      "shift_mm": 318.51003664143525,
+      "dt_ms": -77.08333333332895,
+      "clearance_rad": [
+        [
+          0.011994608325745615,
+          0.00012098655739056774
+        ],
+        [
+          1.2293757066031343,
+          1.3619167829294054
+        ]
+      ],
+      "radius": 0.00417619100598845,
+      "exit": [
+        -0.7618385911189596,
+        3.3099729740855484,
+        3.1757800050168226
+      ],
+      "grades": {
+        "base": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ],
+        "late": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "receipt": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "plus": [
+          [
+            true,
+            true,
+            true
+          ],
+          true
+        ],
+        "learned": [
+          [
+            true,
+            true,
+            true
+          ],
+          true
+        ],
+        "no_elbow": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "merge_plus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "merge": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "minus": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ],
+        "reverse": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ],
+        "merge_minus": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ],
+        "neutral": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ]
+      }
+    },
+    {
+      "i": 23,
+      "j": 9,
+      "role": "minus",
+      "correct": false,
+      "earliest": -1,
+      "shift_mm": 322.74520657011414,
+      "dt_ms": -83.33333333339965,
+      "clearance_rad": [
+        [
+          0.020018691033309333,
+          0.0066021360896013626
+        ],
+        [
+          0.43234382607016575,
+          1.7160423557099622
+        ]
+      ],
+      "radius": 0.032504978806295645,
+      "exit": [
+        0.653169211307716,
+        2.9862806089912697,
+        2.9558972364555625
+      ],
+      "grades": {
+        "base": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "late": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "receipt": [
+          [
+            false,
+            false,
+            false
+          ],
+          true
+        ],
+        "plus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "learned": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "no_elbow": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "merge_plus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "merge": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "minus": [
+          [
+            true,
+            true,
+            true
+          ],
+          true
+        ],
+        "reverse": [
+          [
+            true,
+            true,
+            true
+          ],
+          true
+        ],
+        "merge_minus": [
+          [
+            false,
+            false,
+            false
+          ],
+          false
+        ],
+        "neutral": [
+          [
+            true,
+            true,
+            true
+          ],
+          true
+        ]
+      }
+    }
+  ],
+  "correct": 4,
+  "both_signs": 91,
+  "with_original": 99,
+  "direction_correct": 69,
+  "control_us": [
+    613.147,
+    1419.649199999997,
+    4900.975
+  ],
+  "results": {
+    "base": {
+      "guard": {},
+      "touches": 100,
+      "added": 0,
+      "lost": 0,
+      "legal": [
+        89,
+        94,
+        92
+      ],
+      "gains": 0,
+      "losses": 0,
+      "previously_untouched": 0,
+      "active": 0,
+      "stable": 84,
+      "stable_rescues": 0,
+      "untouched_stable": 0,
+      "inside": 73,
+      "inside_rescues": 0,
+      "stable_lost": 0,
+      "changed": [],
+      "motion": {
+        "n": 113,
+        "issued": {
+          "ticks": 11552,
+          "turns": [
+            2,
+            0,
+            3,
+            107,
+            35
+          ],
+          "rapid": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "variation": [
+            155.76012062886073,
+            74.74316511036237,
+            59.59761953097717,
+            194.55344570164084,
+            139.86117726289217
+          ],
+          "per_sec": 3.243674835014196,
+          "rapid_rate": 0.0,
+          "rms": 0.22494026701997313,
+          "jerk": 1043.413452380168
+        },
+        "measured": {
+          "ticks": 11552,
+          "turns": [
+            360,
+            255,
+            266,
+            432,
+            306
+          ],
+          "rapid": [
+            156,
+            79,
+            97,
+            180,
+            174
+          ],
+          "variation": [
+            1317.5371957872946,
+            1036.4722355462045,
+            609.6358918223269,
+            1656.500296619274,
+            986.3786552647426
+          ],
+          "per_sec": 29.11975904625957,
+          "rapid_rate": 3.5630193905817173,
+          "rms": 1.1656007590140214,
+          "jerk": 894.5758844762014
+        }
+      }
+    },
+    "late": {
+      "guard": {},
+      "touches": 96,
+      "added": 0,
+      "lost": 4,
+      "legal": [
+        89,
+        93,
+        92
+      ],
+      "gains": 0,
+      "losses": 0,
+      "previously_untouched": 0,
+      "active": 0,
+      "stable": 84,
+      "stable_rescues": 0,
+      "untouched_stable": 0,
+      "inside": 73,
+      "inside_rescues": 0,
+      "stable_lost": 0,
+      "changed": [],
+      "motion": {
+        "n": 113,
+        "issued": {
+          "ticks": 11552,
+          "turns": [
+            12,
+            10,
+            12,
+            103,
+            31
+          ],
+          "rapid": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "variation": [
+            174.16207287238447,
+            88.11162544892336,
+            79.7265704590724,
+            189.47362654360808,
+            143.817994905724
+          ],
+          "per_sec": 3.5074024769548764,
+          "rapid_rate": 0.0,
+          "rms": 0.23504444448571146,
+          "jerk": 1024.675977486994
+        },
+        "measured": {
+          "ticks": 11552,
+          "turns": [
+            371,
+            264,
+            268,
+            428,
+            320
+          ],
+          "rapid": [
+            157,
+            80,
+            97,
+            182,
+            184
+          ],
+          "variation": [
+            1363.0395919156097,
+            1089.8673686751968,
+            649.9890081249373,
+            1629.3637670313603,
+            1004.0104589057785
+          ],
+          "per_sec": 29.793647132892392,
+          "rapid_rate": 3.6357340720221605,
+          "rms": 1.1875718660704766,
+          "jerk": 890.6404572758863
+        }
+      }
+    },
+    "receipt": {
+      "guard": {},
+      "touches": 92,
+      "added": 5,
+      "lost": 13,
+      "legal": [
+        77,
+        79,
+        79
+      ],
+      "gains": 0,
+      "losses": 12,
+      "previously_untouched": 0,
+      "active": 0,
+      "stable": 71,
+      "stable_rescues": 0,
+      "untouched_stable": 0,
+      "inside": 63,
+      "inside_rescues": 0,
+      "stable_lost": 13,
+      "changed": [
+        [
+          0,
+          2,
+          false,
+          false
+        ],
+        [
+          2,
+          2,
+          false,
+          false
+        ],
+        [
+          7,
+          8,
+          false,
+          false
+        ],
+        [
+          13,
+          3,
+          false,
+          false
+        ],
+        [
+          14,
+          4,
+          false,
+          false
+        ],
+        [
+          14,
+          6,
+          false,
+          false
+        ],
+        [
+          14,
+          8,
+          false,
+          false
+        ],
+        [
+          17,
+          4,
+          false,
+          false
+        ],
+        [
+          18,
+          5,
+          false,
+          false
+        ],
+        [
+          20,
+          2,
+          false,
+          false
+        ],
+        [
+          23,
+          4,
+          false,
+          false
+        ],
+        [
+          23,
+          6,
+          false,
+          false
+        ]
+      ],
+      "motion": {
+        "n": 113,
+        "issued": {
+          "ticks": 11552,
+          "turns": [
+            36,
+            30,
+            116,
+            103,
+            50
+          ],
+          "rapid": [
+            0,
+            0,
+            0,
+            0,
+            8
+          ],
+          "variation": [
+            226.3016811277923,
+            301.4746311612666,
+            372.57762696890035,
+            189.47362654360808,
+            172.06084665067004
+          ],
+          "per_sec": 6.55412956606079,
+          "rapid_rate": 0.04155124653739612,
+          "rms": 0.3017647639756621,
+          "jerk": 1492.0041625188296
+        },
+        "measured": {
+          "ticks": 11552,
+          "turns": [
+            388,
+            550,
+            549,
+            535,
+            327
+          ],
+          "rapid": [
+            158,
+            177,
+            168,
+            178,
+            186
+          ],
+          "variation": [
+            1480.1814179388564,
+            2365.5781763263835,
+            2385.860258580939,
+            1739.3409321301592,
+            1106.9219918329838
+          ],
+          "per_sec": 47.14966816209827,
+          "rapid_rate": 4.503116343490305,
+          "rms": 1.409074843568359,
+          "jerk": 930.567605996454
+        }
+      }
+    },
+    "plus": {
+      "guard": {},
+      "touches": 88,
+      "added": 3,
+      "lost": 15,
+      "legal": [
+        78,
+        84,
+        81
+      ],
+      "gains": 7,
+      "losses": 18,
+      "previously_untouched": 3,
+      "active": 7,
+      "stable": 72,
+      "stable_rescues": 7,
+      "untouched_stable": 3,
+      "inside": 62,
+      "inside_rescues": 7,
+      "stable_lost": 19,
+      "changed": [
+        [
+          0,
+          2,
+          false,
+          false
+        ],
+        [
+          2,
+          2,
+          false,
+          false
+        ],
+        [
+          7,
+          2,
+          false,
+          false
+        ],
+        [
+          7,
+          5,
+          false,
+          false
+        ],
+        [
+          7,
+          10,
+          false,
+          false
+        ],
+        [
+          9,
+          2,
+          true,
+          true
+        ],
+        [
+          10,
+          2,
+          true,
+          true
+        ],
+        [
+          11,
+          1,
+          true,
+          true
+        ],
+        [
+          13,
+          3,
+          false,
+          false
+        ],
+        [
+          14,
+          4,
+          false,
+          false
+        ],
+        [
+          14,
+          6,
+          false,
+          false
+        ],
+        [
+          14,
+          8,
+          false,
+          false
+        ],
+        [
+          14,
+          10,
+          true,
+          true
+        ],
+        [
+          15,
+          3,
+          true,
+          true
+        ],
+        [
+          17,
+          4,
+          false,
+          false
+        ],
+        [
+          17,
+          6,
+          false,
+          false
+        ],
+        [
+          18,
+          5,
+          false,
+          false
+        ],
+        [
+          18,
+          8,
+          true,
+          true
+        ],
+        [
+          19,
+          1,
+          false,
+          false
+        ],
+        [
+          19,
+          2,
+          false,
+          false
+        ],
+        [
+          19,
+          6,
+          true,
+          true
+        ],
+        [
+          20,
+          2,
+          false,
+          false
+        ],
+        [
+          21,
+          2,
+          false,
+          false
+        ],
+        [
+          23,
+          4,
+          false,
+          false
+        ],
+        [
+          23,
+          6,
+          false,
+          false
+        ]
+      ],
+      "motion": {
+        "n": 113,
+        "issued": {
+          "ticks": 11552,
+          "turns": [
+            41,
+            19,
+            42,
+            103,
+            64
+          ],
+          "rapid": [
+            0,
+            0,
+            0,
+            0,
+            7
+          ],
+          "variation": [
+            287.7541977120967,
+            259.92605839325205,
+            259.27837140665787,
+            322.14895328686856,
+            268.71545162473535
+          ],
+          "per_sec": 7.260161179485512,
+          "rapid_rate": 0.036357340720221606,
+          "rms": 0.3060043752422974,
+          "jerk": 1583.3705824008632
+        },
+        "measured": {
+          "ticks": 11552,
+          "turns": [
+            638,
+            972,
+            536,
+            726,
+            593
+          ],
+          "rapid": [
+            357,
+            486,
+            186,
+            222,
+            347
+          ],
+          "variation": [
+            2300.4074567657935,
+            2747.1646183594385,
+            2771.97258454913,
+            2500.585452606296,
+            1897.6107251723731
+          ],
+          "per_sec": 63.45779520837794,
+          "rapid_rate": 8.299861495844876,
+          "rms": 1.5742242624913336,
+          "jerk": 994.9028785574562
+        }
+      }
+    },
+    "reverse": {
+      "guard": {},
+      "touches": 97,
+      "added": 4,
+      "lost": 7,
+      "legal": [
+        84,
+        89,
+        87
+      ],
+      "gains": 6,
+      "losses": 11,
+      "previously_untouched": 4,
+      "active": 6,
+      "stable": 77,
+      "stable_rescues": 6,
+      "untouched_stable": 4,
+      "inside": 68,
+      "inside_rescues": 6,
+      "stable_lost": 13,
+      "changed": [
+        [
+          0,
+          2,
+          false,
+          false
+        ],
+        [
+          2,
+          2,
+          false,
+          false
+        ],
+        [
+          7,
+          2,
+          false,
+          false
+        ],
+        [
+          7,
+          8,
+          false,
+          false
+        ],
+        [
+          7,
+          10,
+          false,
+          false
+        ],
+        [
+          10,
+          2,
+          true,
+          true
+        ],
+        [
+          11,
+          1,
+          true,
+          true
+        ],
+        [
+          13,
+          5,
+          true,
+          true
+        ],
+        [
+          14,
+          4,
+          false,
+          false
+        ],
+        [
+          14,
+          8,
+          false,
+          false
+        ],
+        [
+          14,
+          10,
+          true,
+          true
+        ],
+        [
+          15,
+          3,
+          true,
+          true
+        ],
+        [
+          17,
+          4,
+          false,
+          false
+        ],
+        [
+          17,
+          6,
+          false,
+          false
+        ],
+        [
+          19,
+          2,
+          false,
+          false
+        ],
+        [
+          21,
+          2,
+          false,
+          false
+        ],
+        [
+          23,
+          9,
+          true,
+          true
+        ]
+      ],
+      "motion": {
+        "n": 113,
+        "issued": {
+          "ticks": 11552,
+          "turns": [
+            42,
+            14,
+            30,
+            108,
+            42
+          ],
+          "rapid": [
+            1,
+            0,
+            0,
+            0,
+            2
+          ],
+          "variation": [
+            291.4324347596832,
+            246.02680786920024,
+            244.79499777686277,
+            334.2969109545494,
+            260.20987986556935
+          ],
+          "per_sec": 7.150767128943204,
+          "rapid_rate": 0.015581717451523546,
+          "rms": 0.30647435858826666,
+          "jerk": 1527.6921177727002
+        },
+        "measured": {
+          "ticks": 11552,
+          "turns": [
+            565,
+            969,
+            535,
+            730,
+            586
+          ],
+          "rapid": [
+            312,
+            480,
+            187,
+            239,
+            343
+          ],
+          "variation": [
+            2169.571155256392,
+            2722.8075084232437,
+            2768.32015784516,
+            2541.124484941659,
+            1889.1225254793821
+          ],
+          "per_sec": 62.79923389168545,
+          "rapid_rate": 8.107686980609419,
+          "rms": 1.5996003030290047,
+          "jerk": 981.4214860445503
+        }
+      }
+    },
+    "merge_plus": {
+      "guard": {},
+      "touches": 81,
+      "added": 0,
+      "lost": 19,
+      "legal": [
+        71,
+        77,
+        74
+      ],
+      "gains": 0,
+      "losses": 18,
+      "previously_untouched": 0,
+      "active": 0,
+      "stable": 65,
+      "stable_rescues": 0,
+      "untouched_stable": 0,
+      "inside": 55,
+      "inside_rescues": 0,
+      "stable_lost": 19,
+      "changed": [
+        [
+          0,
+          2,
+          false,
+          false
+        ],
+        [
+          2,
+          2,
+          false,
+          false
+        ],
+        [
+          7,
+          2,
+          false,
+          false
+        ],
+        [
+          7,
+          5,
+          false,
+          false
+        ],
+        [
+          7,
+          10,
+          false,
+          false
+        ],
+        [
+          13,
+          3,
+          false,
+          false
+        ],
+        [
+          14,
+          4,
+          false,
+          false
+        ],
+        [
+          14,
+          6,
+          false,
+          false
+        ],
+        [
+          14,
+          8,
+          false,
+          false
+        ],
+        [
+          17,
+          4,
+          false,
+          false
+        ],
+        [
+          17,
+          6,
+          false,
+          false
+        ],
+        [
+          18,
+          5,
+          false,
+          false
+        ],
+        [
+          19,
+          1,
+          false,
+          false
+        ],
+        [
+          19,
+          2,
+          false,
+          false
+        ],
+        [
+          20,
+          2,
+          false,
+          false
+        ],
+        [
+          21,
+          2,
+          false,
+          false
+        ],
+        [
+          23,
+          4,
+          false,
+          false
+        ],
+        [
+          23,
+          6,
+          false,
+          false
+        ]
+      ],
+      "motion": {
+        "n": 113,
+        "issued": {
+          "ticks": 11552,
+          "turns": [
+            41,
+            16,
+            40,
+            107,
+            79
+          ],
+          "rapid": [
+            0,
+            0,
+            0,
+            0,
+            11
+          ],
+          "variation": [
+            288.9874675116703,
+            262.34041689088195,
+            265.558773744502,
+            325.5414302645842,
+            276.3158435593897
+          ],
+          "per_sec": 7.368822361345367,
+          "rapid_rate": 0.05713296398891967,
+          "rms": 0.3116648162794206,
+          "jerk": 1598.4390637835234
+        },
+        "measured": {
+          "ticks": 11552,
+          "turns": [
+            640,
+            976,
+            525,
+            729,
+            602
+          ],
+          "rapid": [
+            357,
+            487,
+            181,
+            222,
+            348
+          ],
+          "variation": [
+            2291.8771902740123,
+            2761.5301707480853,
+            2758.1937590702205,
+            2516.170727305443,
+            1951.5579349240418
+          ],
+          "per_sec": 63.777682387405484,
+          "rapid_rate": 8.284279778393351,
+          "rms": 1.5872937398041542,
+          "jerk": 988.960622100717
+        }
+      }
+    },
+    "minus": {
+      "guard": {},
+      "touches": 93,
+      "added": 3,
+      "lost": 10,
+      "legal": [
+        83,
+        84,
+        85
+      ],
+      "gains": 4,
+      "losses": 10,
+      "previously_untouched": 3,
+      "active": 4,
+      "stable": 74,
+      "stable_rescues": 3,
+      "untouched_stable": 3,
+      "inside": 66,
+      "inside_rescues": 3,
+      "stable_lost": 13,
+      "changed": [
+        [
+          2,
+          2,
+          false,
+          false
+        ],
+        [
+          5,
+          2,
+          true,
+          true
+        ],
+        [
+          7,
+          2,
+          false,
+          false
+        ],
+        [
+          7,
+          8,
+          false,
+          false
+        ],
+        [
+          7,
+          10,
+          false,
+          false
+        ],
+        [
+          10,
+          2,
+          true,
+          false
+        ],
+        [
+          13,
+          5,
+          true,
+          true
+        ],
+        [
+          14,
+          4,
+          false,
+          false
+        ],
+        [
+          14,
+          8,
+          false,
+          false
+        ],
+        [
+          17,
+          4,
+          false,
+          false
+        ],
+        [
+          18,
+          4,
+          false,
+          false
+        ],
+        [
+          19,
+          2,
+          false,
+          false
+        ],
+        [
+          21,
+          2,
+          false,
+          false
+        ],
+        [
+          23,
+          9,
+          true,
+          true
+        ]
+      ],
+      "motion": {
+        "n": 113,
+        "issued": {
+          "ticks": 11552,
+          "turns": [
+            41,
+            12,
+            32,
+            111,
+            52
+          ],
+          "rapid": [
+            1,
+            0,
+            0,
+            0,
+            3
+          ],
+          "variation": [
+            288.51973604401246,
+            247.51879703549656,
+            246.78111379949007,
+            336.2791716861076,
+            265.30969506189933
+          ],
+          "per_sec": 7.19048743227323,
+          "rapid_rate": 0.02077562326869806,
+          "rms": 0.3058288722509409,
+          "jerk": 1553.029081998367
+        },
+        "measured": {
+          "ticks": 11552,
+          "turns": [
+            612,
+            971,
+            530,
+            728,
+            592
+          ],
+          "rapid": [
+            336,
+            479,
+            190,
+            273,
+            348
+          ],
+          "variation": [
+            2269.8311010112943,
+            2727.0389956146846,
+            2765.708980076376,
+            2558.497683384422,
+            1913.9445952880849
+          ],
+          "per_sec": 63.54754859093592,
+          "rapid_rate": 8.445290858725762,
+          "rms": 1.5876030511413324,
+          "jerk": 990.2276788977834
+        }
+      }
+    },
+    "learned": {
+      "guard": {},
+      "touches": 84,
+      "added": 2,
+      "lost": 18,
+      "legal": [
+        77,
+        79,
+        79
+      ],
+      "gains": 5,
+      "losses": 17,
+      "previously_untouched": 2,
+      "active": 5,
+      "stable": 69,
+      "stable_rescues": 4,
+      "untouched_stable": 2,
+      "inside": 60,
+      "inside_rescues": 4,
+      "stable_lost": 19,
+      "changed": [
+        [
+          2,
+          2,
+          false,
+          false
+        ],
+        [
+          5,
+          2,
+          true,
+          true
+        ],
+        [
+          7,
+          2,
+          false,
+          false
+        ],
+        [
+          7,
+          5,
+          false,
+          false
+        ],
+        [
+          7,
+          10,
+          false,
+          false
+        ],
+        [
+          9,
+          2,
+          true,
+          true
+        ],
+        [
+          10,
+          2,
+          true,
+          false
+        ],
+        [
+          13,
+          3,
+          false,
+          false
+        ],
+        [
+          14,
+          4,
+          false,
+          false
+        ],
+        [
+          14,
+          6,
+          false,
+          false
+        ],
+        [
+          14,
+          8,
+          false,
+          false
+        ],
+        [
+          17,
+          4,
+          false,
+          false
+        ],
+        [
+          18,
+          4,
+          false,
+          false
+        ],
+        [
+          18,
+          5,
+          false,
+          false
+        ],
+        [
+          18,
+          8,
+          true,
+          true
+        ],
+        [
+          19,
+          1,
+          false,
+          false
+        ],
+        [
+          19,
+          2,
+          false,
+          false
+        ],
+        [
+          19,
+          6,
+          true,
+          true
+        ],
+        [
+          20,
+          2,
+          false,
+          false
+        ],
+        [
+          21,
+          2,
+          false,
+          false
+        ],
+        [
+          23,
+          4,
+          false,
+          false
+        ],
+        [
+          23,
+          6,
+          false,
+          false
+        ]
+      ],
+      "motion": {
+        "n": 113,
+        "issued": {
+          "ticks": 11552,
+          "turns": [
+            40,
+            17,
+            44,
+            106,
+            74
+          ],
+          "rapid": [
+            0,
+            0,
+            0,
+            0,
+            8
+          ],
+          "variation": [
+            284.84149899642597,
+            261.4180475595483,
+            261.2644874292851,
+            324.13121401842676,
+            273.8152668210653
+          ],
+          "per_sec": 7.299881482815537,
+          "rapid_rate": 0.04155124653739612,
+          "rms": 0.30535789542374964,
+          "jerk": 1608.1336145380303
+        },
+        "measured": {
+          "ticks": 11552,
+          "turns": [
+            685,
+            974,
+            531,
+            724,
+            599
+          ],
+          "rapid": [
+            381,
+            485,
+            189,
+            256,
+            352
+          ],
+          "variation": [
+            2400.6674025206958,
+            2751.3961055508794,
+            2769.3614067803464,
+            2517.95865104906,
+            1922.432794981076
+          ],
+          "per_sec": 64.20610990762842,
+          "rapid_rate": 8.637465373961218,
+          "rms": 1.562032121039503,
+          "jerk": 1004.0842223939173
+        }
+      }
+    },
+    "no_elbow": {
+      "guard": {},
+      "touches": 79,
+      "added": 0,
+      "lost": 21,
+      "legal": [
+        74,
+        78,
+        76
+      ],
+      "gains": 0,
+      "losses": 15,
+      "previously_untouched": 0,
+      "active": 0,
+      "stable": 69,
+      "stable_rescues": 0,
+      "untouched_stable": 0,
+      "inside": 60,
+      "inside_rescues": 0,
+      "stable_lost": 15,
+      "changed": [
+        [
+          7,
+          2,
+          false,
+          false
+        ],
+        [
+          7,
+          5,
+          false,
+          false
+        ],
+        [
+          7,
+          10,
+          false,
+          false
+        ],
+        [
+          13,
+          3,
+          false,
+          false
+        ],
+        [
+          14,
+          4,
+          false,
+          false
+        ],
+        [
+          14,
+          6,
+          false,
+          false
+        ],
+        [
+          14,
+          8,
+          false,
+          false
+        ],
+        [
+          17,
+          4,
+          false,
+          false
+        ],
+        [
+          18,
+          4,
+          false,
+          false
+        ],
+        [
+          18,
+          5,
+          false,
+          false
+        ],
+        [
+          19,
+          1,
+          false,
+          false
+        ],
+        [
+          20,
+          2,
+          false,
+          false
+        ],
+        [
+          21,
+          2,
+          false,
+          false
+        ],
+        [
+          23,
+          4,
+          false,
+          false
+        ],
+        [
+          23,
+          6,
+          false,
+          false
+        ]
+      ],
+      "motion": {
+        "n": 113,
+        "issued": {
+          "ticks": 11552,
+          "turns": [
+            40,
+            17,
+            7,
+            106,
+            74
+          ],
+          "rapid": [
+            0,
+            0,
+            0,
+            0,
+            8
+          ],
+          "variation": [
+            284.84149899642597,
+            261.4180475595483,
+            67.75758815945551,
+            324.13121401842676,
+            273.8152668210653
+          ],
+          "per_sec": 6.294824873034567,
+          "rapid_rate": 0.04155124653739612,
+          "rms": 0.2588638895222628,
+          "jerk": 1722.7493368653763
+        },
+        "measured": {
+          "ticks": 11552,
+          "turns": [
+            600,
+            709,
+            431,
+            638,
+            598
+          ],
+          "rapid": [
+            281,
+            268,
+            107,
+            266,
+            352
+          ],
+          "variation": [
+            2418.8678446729737,
+            2656.622129598554,
+            871.4764117826537,
+            2495.826780551118,
+            1920.215708848509
+          ],
+          "per_sec": 53.82449208165066,
+          "rapid_rate": 6.617036011080333,
+          "rms": 1.343617574351175,
+          "jerk": 1071.5920015468398
+        }
+      }
+    },
+    "merge_minus": {
+      "guard": {},
+      "touches": 90,
+      "added": 0,
+      "lost": 10,
+      "legal": [
+        80,
+        81,
+        82
+      ],
+      "gains": 1,
+      "losses": 10,
+      "previously_untouched": 0,
+      "active": 1,
+      "stable": 71,
+      "stable_rescues": 0,
+      "untouched_stable": 0,
+      "inside": 63,
+      "inside_rescues": 0,
+      "stable_lost": 13,
+      "changed": [
+        [
+          2,
+          2,
+          false,
+          false
+        ],
+        [
+          7,
+          2,
+          false,
+          false
+        ],
+        [
+          7,
+          8,
+          false,
+          false
+        ],
+        [
+          7,
+          10,
+          false,
+          false
+        ],
+        [
+          10,
+          2,
+          true,
+          false
+        ],
+        [
+          14,
+          4,
+          false,
+          false
+        ],
+        [
+          14,
+          8,
+          false,
+          false
+        ],
+        [
+          17,
+          4,
+          false,
+          false
+        ],
+        [
+          18,
+          4,
+          false,
+          false
+        ],
+        [
+          19,
+          2,
+          false,
+          false
+        ],
+        [
+          21,
+          2,
+          false,
+          false
+        ]
+      ],
+      "motion": {
+        "n": 113,
+        "issued": {
+          "ticks": 11552,
+          "turns": [
+            41,
+            12,
+            31,
+            111,
+            61
+          ],
+          "rapid": [
+            1,
+            0,
+            0,
+            0,
+            5
+          ],
+          "variation": [
+            288.83566756225963,
+            249.64358010418474,
+            249.17761131286971,
+            337.431645196711,
+            267.47520453362745
+          ],
+          "per_sec": 7.232844747453183,
+          "rapid_rate": 0.031163434903047092,
+          "rms": 0.3078183825090301,
+          "jerk": 1561.4060753618105
+        },
+        "measured": {
+          "ticks": 11552,
+          "turns": [
+            612,
+            971,
+            529,
+            727,
+            599
+          ],
+          "rapid": [
+            336,
+            477,
+            190,
+            272,
+            350
+          ],
+          "variation": [
+            2265.0668817369756,
+            2735.184598743325,
+            2765.059514749305,
+            2563.3486474520787,
+            1933.8217968192505
+          ],
+          "per_sec": 63.690173681618425,
+          "rapid_rate": 8.440096952908588,
+          "rms": 1.5921695635410906,
+          "jerk": 988.5296528011775
+        }
+      }
+    },
+    "merge": {
+      "guard": {},
+      "touches": 80,
+      "added": 0,
+      "lost": 20,
+      "legal": [
+        73,
+        75,
+        75
+      ],
+      "gains": 1,
+      "losses": 17,
+      "previously_untouched": 0,
+      "active": 1,
+      "stable": 65,
+      "stable_rescues": 0,
+      "untouched_stable": 0,
+      "inside": 56,
+      "inside_rescues": 0,
+      "stable_lost": 19,
+      "changed": [
+        [
+          2,
+          2,
+          false,
+          false
+        ],
+        [
+          7,
+          2,
+          false,
+          false
+        ],
+        [
+          7,
+          5,
+          false,
+          false
+        ],
+        [
+          7,
+          10,
+          false,
+          false
+        ],
+        [
+          10,
+          2,
+          true,
+          false
+        ],
+        [
+          13,
+          3,
+          false,
+          false
+        ],
+        [
+          14,
+          4,
+          false,
+          false
+        ],
+        [
+          14,
+          6,
+          false,
+          false
+        ],
+        [
+          14,
+          8,
+          false,
+          false
+        ],
+        [
+          17,
+          4,
+          false,
+          false
+        ],
+        [
+          18,
+          4,
+          false,
+          false
+        ],
+        [
+          18,
+          5,
+          false,
+          false
+        ],
+        [
+          19,
+          1,
+          false,
+          false
+        ],
+        [
+          19,
+          2,
+          false,
+          false
+        ],
+        [
+          20,
+          2,
+          false,
+          false
+        ],
+        [
+          21,
+          2,
+          false,
+          false
+        ],
+        [
+          23,
+          4,
+          false,
+          false
+        ],
+        [
+          23,
+          6,
+          false,
+          false
+        ]
+      ],
+      "motion": {
+        "n": 113,
+        "issued": {
+          "ticks": 11552,
+          "turns": [
+            40,
+            15,
+            44,
+            108,
+            83
+          ],
+          "rapid": [
+            0,
+            0,
+            0,
+            0,
+            11
+          ],
+          "variation": [
+            285.89767564642545,
+            262.7533691323356,
+            264.8901601357987,
+            325.4741225722765,
+            277.12301756264435
+          ],
+          "per_sec": 7.355289188276387,
+          "rapid_rate": 0.05713296398891967,
+          "rms": 0.3084636396925258,
+          "jerk": 1616.5533056352576
+        },
+        "measured": {
+          "ticks": 11552,
+          "turns": [
+            685,
+            978,
+            528,
+            725,
+            604
+          ],
+          "rapid": [
+            381,
+            485,
+            187,
+            256,
+            354
+          ],
+          "variation": [
+            2392.995571408566,
+            2757.310561896332,
+            2766.691598870503,
+            2523.5516725314174,
+            1947.1080218081013
+          ],
+          "per_sec": 64.34032596874091,
+          "rapid_rate": 8.637465373961218,
+          "rms": 1.5697477951875694,
+          "jerk": 1000.489842263792
+        }
+      }
+    },
+    "neutral": {
+      "guard": {},
+      "touches": 85,
+      "added": 6,
+      "lost": 21,
+      "legal": [
+        72,
+        77,
+        75
+      ],
+      "gains": 2,
+      "losses": 19,
+      "previously_untouched": 2,
+      "active": 2,
+      "stable": 65,
+      "stable_rescues": 1,
+      "untouched_stable": 1,
+      "inside": 57,
+      "inside_rescues": 2,
+      "stable_lost": 20,
+      "changed": [
+        [
+          0,
+          2,
+          false,
+          false
+        ],
+        [
+          2,
+          2,
+          false,
+          false
+        ],
+        [
+          7,
+          2,
+          false,
+          false
+        ],
+        [
+          7,
+          5,
+          false,
+          false
+        ],
+        [
+          7,
+          8,
+          false,
+          false
+        ],
+        [
+          7,
+          10,
+          false,
+          false
+        ],
+        [
+          13,
+          3,
+          false,
+          false
+        ],
+        [
+          14,
+          4,
+          false,
+          false
+        ],
+        [
+          14,
+          6,
+          false,
+          false
+        ],
+        [
+          14,
+          8,
+          false,
+          false
+        ],
+        [
+          15,
+          3,
+          true,
+          false
+        ],
+        [
+          17,
+          4,
+          false,
+          false
+        ],
+        [
+          17,
+          6,
+          false,
+          false
+        ],
+        [
+          18,
+          4,
+          false,
+          false
+        ],
+        [
+          18,
+          5,
+          false,
+          false
+        ],
+        [
+          19,
+          2,
+          false,
+          false
+        ],
+        [
+          20,
+          2,
+          false,
+          false
+        ],
+        [
+          21,
+          2,
+          false,
+          false
+        ],
+        [
+          23,
+          4,
+          false,
+          false
+        ],
+        [
+          23,
+          6,
+          false,
+          false
+        ],
+        [
+          23,
+          9,
+          true,
+          true
+        ]
+      ],
+      "motion": {
+        "n": 113,
+        "issued": {
+          "ticks": 11552,
+          "turns": [
+            36,
+            19,
+            51,
+            103,
+            53
+          ],
+          "rapid": [
+            0,
+            0,
+            0,
+            0,
+            8
+          ],
+          "variation": [
+            186.6336148112004,
+            270.190303057233,
+            272.90774139672595,
+            309.1676336224189,
+            151.35237378007923
+          ],
+          "per_sec": 6.182055055406808,
+          "rapid_rate": 0.04155124653739612,
+          "rms": 0.28899690564943686,
+          "jerk": 1502.521565542983
+        },
+        "measured": {
+          "ticks": 11552,
+          "turns": [
+            410,
+            945,
+            531,
+            726,
+            334
+          ],
+          "rapid": [
+            231,
+            454,
+            185,
+            282,
+            191
+          ],
+          "variation": [
+            1457.504568024079,
+            2750.2317382747747,
+            2782.2209419467795,
+            2433.3673149411197,
+            1121.924658822911
+          ],
+          "per_sec": 54.77103127775102,
+          "rapid_rate": 6.975415512465374,
+          "rms": 1.5057844398402338,
+          "jerk": 943.6490978110025
+        }
+      }
+    }
+  },
+  "pins": {
+    "scripts/continual/early_reach.py": "992bc272f1d855b7ac2bd0bbdd218357ac56da2e0c884781b847bd128000433f",
+    "scripts/continual/posture_reserve.py": "0fcb93b66aabe24298525a0aae31ae553c00b6bd4f4d3f34acc966a59f119c6e",
+    "scripts/continual/posture_reserve_score.py": "3b73b144c2145091ba5ec75365bfdce2cceeb53820417c209b923beecdc36428",
+    "scripts/continual/posture_reserve_teach.py": "60db853eac99ae77b2a74f6fec912da1506bd447ec7e1013b22b1a921d6145f6",
+    "scripts/continual/rally_reuse_score.py": "310b044ee1ccea91664b9ca99b27667b822033b76805b71abff48b8ef046ffc4",
+    "scripts/continual/stroke_phase_native.py": "2c7b3612e4cd6982084fbf3a51a719d852ab93843da770a71583a7cd298dcde8",
+    "scripts/experimental/tt1065_rotary_transfer.py": "38fee8e2ad7b633c39d5f30935a9d67efbf0dbd0b65382d6719730869c6a44b8",
+    "artifacts/cl1115_recovery_clock/cuts-0.json": "33d9c70a0930d7a9c8b9d6202442e4add94d0848cf91191b651d13c89f62f419",
+    "artifacts/cl1115_recovery_clock/cuts-0.npz": "b8cc2062618cf41ee7b6ef25f9af77fe7c93748fd2564b9f6debc33ef1afe2b7",
+    "artifacts/cl1115_recovery_clock/cuts-1.json": "5d89b8667a677fbde3b9fa34b6212defd229e75b19c9ebd475952b85a9cf3110",
+    "artifacts/cl1115_recovery_clock/cuts-1.npz": "5e8685c4f5e47357ad92db1436926dabdc2c97a954c0a22b7eb68122c505a154",
+    "artifacts/cl1115_recovery_clock/cuts-2.json": "a3f57bb56cd3d2c22b14a5f608e22c0437b5b912099bffa46327bd3c72aab052",
+    "artifacts/cl1115_recovery_clock/cuts-2.npz": "63d49d1a363642c0d9a46b3d595a91b3debc2ba9f29e0cdc6cf606584302cdc8",
+    "artifacts/cl1115_recovery_clock/cuts-3.json": "09f26277269f927495d479b721b61176eeec96a39475f235c9f5d32eb5f9a799",
+    "artifacts/cl1115_recovery_clock/cuts-3.npz": "1e0105b153dc38e9943905c57e4e0edf2d900615dc9c2688f55196d3ae4ef881",
+    "artifacts/cl159_signed_gap/observations.npz": "2a24e28816108e27f83a96a9ae45d8942ff3c396ea49fe7c8b8dc8726b234834",
+    "artifacts/cl1935_stroke_phase/panel_909.json.gz": "c2445884dbd9357063ad82d3d5a4af31568defb680373a3c514ab44594a10f46",
+    "artifacts/cl1935_stroke_phase/panel_914.json.gz": "fd4ccf2e8cd8e8f7ab0e5c9ade41cf25e06c52173e2399248ff7505483947190",
+    "artifacts/cl1940_posture_reserve/EVALUATE.md": "258bc7edf49e5bff09d1cf6037ccfdce36cea7f1ee5fb16f644d3e3582ca56c9",
+    "artifacts/cl1940_posture_reserve/PROTOCOL.md": "2a898b8024ee430ea108aebcc31ecf5ef2040bc86f21f5fadf178d0602315e4f",
+    "artifacts/cl1940_posture_reserve/bank.npz": "9bc856d331ba147ec63b5a0646023ff94f67e5dc3550438e40649ebb4ab77b61",
+    "artifacts/cl1940_posture_reserve/panel.json.gz": "0746e3402dce08d3b28872a92b11d45b08baa305ae0d54b3b7c6bddde6006515",
+    "artifacts/cl1940_posture_reserve/pilot.json.gz": "4a75fb0550e957a8e0f5f90c846f0fd14ae91247bb4b704e9f2a87d324fe152a",
+    "artifacts/cl1940_posture_reserve/practice.json.gz": "f6093b7d4a0490084c261b5d5e3d149205e0caf7c49d732772773581793dd827",
+    "artifacts/cl907_free_intercept/results.json": "2928106b0a81bf64dfe0489c850d26bb25ead53c1deee598f47afffdc1b76401",
+    "artifacts/cl909_intercept_games/carry/live-3.json.gz": "6f9a2f1e228a675489a8a7e4cef39c375df269099e0f7f0106107d296ff064e9",
+    "artifacts/cl909_intercept_games/results.json": "90b4d3479c5220bf001961c5249f2259f7aca500f6a42e7cc5dd501e50024d9a",
+    "artifacts/cl914_stroke_replication/carry/live-0.json.gz": "fd3ef224dbcee867b5c69c9e09f9d0318ce0fb422cb219ff50ce5c071ef36808",
+    "artifacts/cl914_stroke_replication/results.json": "b10cf76461c6723bee88b9c5b4537497eae827ecf336820ffab49b6876caf8e4",
+    "artifacts/cl917_stroke_attribution/cuts-0.json": "70c58e2524bf7bbddb4b4de8b5c9f69a45de8f1500f37a8e3310303689391521",
+    "artifacts/cl917_stroke_attribution/cuts-0.npz": "d04432efb7c59f5a8ae22a4c524800ad40ca8b4011f36fa17a0a6a1f2bc69a2a",
+    "artifacts/cl917_stroke_attribution/cuts-1.json": "899f90dfe869d19eb00d63fd9eda96aaccfdcb207f952731a6a80da08b2f8cbd",
+    "artifacts/cl917_stroke_attribution/cuts-1.npz": "fea20a4c259ee5e9dc6826582ea402ab9aa8607f28e12351d664ff9cd167e9a9",
+    "artifacts/cl917_stroke_attribution/cuts-2.json": "8832f263c7cefb4aef43171d8673d1173cc02deaa53a9664866645cff3327bd2",
+    "artifacts/cl917_stroke_attribution/cuts-2.npz": "1e776e009e67c069d2dbfcf0fb3b88f518433eb121d2202eb2031bfcfb8d356c",
+    "artifacts/cl917_stroke_attribution/cuts-3.json": "82df9eefb31c5da0a32853f8e62010c90df4b3ab0ff8addf7223324d77890a2b",
+    "artifacts/cl917_stroke_attribution/cuts-3.npz": "0fddf54195d4584a39083b1d990b6c0780c8ee07099c502463a59ed7bc5a9d2f",
+    "artifacts/tt1065_rotary_transfer/table_tennis.npz": "d4d2b0a483a6e5429199031f186057379b696389c32ae41e30de0d033fbd4bae",
+    "scripts/continual/body_start.py": "15eb3e26f5033d23b06d24e6561204503adf3f1c7a07c71749001475eb5d54cf",
+    "scripts/continual/braking_credit.py": "f74e90f1f1aaab42eb819ce431fc5d5dde0d516a71bcaa3a8b11f0bb0ba114be",
+    "scripts/continual/feedback_forks.py": "d7d67bdd1e6a710873bf8648305c45b4d8950fd22188da0de5996178777aec8a",
+    "scripts/continual/interior_contact_native.py": "c1b4a77c227db1d9f204b820452b154184f6e9c993fd990d28ffb2a4bdf89a35",
+    "scripts/continual/joint_pace.py": "ad6ef171f337bfb2eb7a423847065c5e96605ae95a6ea641cd77af876d0f5d06",
+    "scripts/continual/late_meeting_drive.py": "7d1248b70965507542f52d54697760ced5bcdee5d0e9e75b79003d2e9d178ea8",
+    "scripts/continual/offer_capture.py": "c983a052377303021375c934a98c95a47253d6f884a6f1dfbececb2b29e9a3b1",
+    "scripts/continual/posture_reserve_native.py": "e07944e3d54f4192968b4c3f7835a4fc54504b9560b50b2122ddcb7db1bdeaab",
+    "scripts/continual/posture_reserve_panel.py": "9b1e6e213ca38c19dacf9bfcf8e942f87c4843877694181d854f007adcc2810c",
+    "scripts/continual/posture_reserve_prior.py": "0fd245ed33f70ca4828e6c37fb7aaba9bc223d3455f51d649f535ff03ea18dfb",
+    "scripts/continual/recovery_clock.py": "70e44ec28a20fa0ab481741dc2c28e5d853d569e7fb35bac587cf12b5a9630c8",
+    "scripts/continual/recovery_states.py": "d51cded798141ad201469487ecd1c9305f8082b00a1f93348bdd48b5080273a0",
+    "scripts/continual/stroke_replication.py": "1f0ff3d3ea2f74044dc486228c26eafa761e256bcd52ddf287e3af4a5137e687",
+    "scripts/continual/stroke_states.py": "10fba88fffa1d8f16f7f6bd62f628598eb90a6dcbf73eb32c96a14a621d62209",
+    "scripts/continual/swing_states.py": "ebb5bd00f5ac64c1b89ef6de21a42f8d11d9a3e6c9f3c06b3f3d593f737b6539",
+    "scripts/continual/track_teacher.py": "437f84c74875398d08e325bfe5852c7754fc0f34a6e985c669f38d259beb2dc9",
+    "scripts/experimental/tt1432_long_cut.py": "7845f438baf2ca8d99d7f35dd791313f9f9938c2676cf96d6b84c6105e90569a",
+    "scripts/experimental/tt2230_postbounce_authority.py": "70028428dcccb906182a520d41b144a4f00dd1b06a3cceadda181b100d80ba30",
+    "scripts/experimental/tt2310_rapid_practice.py": "286220d1a9db36a0fdfb915fee7b08cbbc448bdf9a11db8238fed47f1dcee0ec",
+    "scripts/experimental/tt29_partner_fast.cpp": "b7eee9c3ff402f117bf2296a6c336d003b510281597eedc111a0a0788d61fe15",
+    "scripts/experimental/tt29_partner_fast.py": "b12b908054b4749fda5dd6dde02a75674e32e19d895346be57682db3436878d2",
+    "scripts/experimental/tt29_rally_rollout.cpp": "7a9b5b7b259da428d5df40e2b6b91352a403017912ec0073fc69bfe4428db515"
+  }
+}

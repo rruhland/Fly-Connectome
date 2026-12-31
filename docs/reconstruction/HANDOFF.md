@@ -1,6 +1,16 @@
 # M1B research handoff
 
-## Current checkpoint · December 27 · CL1939
+## Current checkpoint · December 31 · CL1949
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). December 27 research verified December 31, 350 tests passed. No hardware, launcher, settings, standard player or sealed changes. The December 31 priorities are a usable SO-101 trial through continual learning, real encoder movements mirrored into simulation, and substantial improvement in the median of varied random matches. Use a stationary Ready as the first practical baseline. Separate virtual or deliberate calibration from that result.
+
+**What the body can do.** [CL1945](../../artifacts/cl1945_startup_capacity/README.md) found a common movement per historical release across three fitted arm responses with hindsight, improving delayed-arm openings from 10 to 15 of 24. No doubles. [CL1947](../../artifacts/cl1947_joint_sequence/README.md) the motor learned from pre-limit proposals transferred better than imitating actual rates on fitted arms, but on the original arm it made only 7 vs 34 lifts on the 48 CL1938 conditions. Recognizing the arm after each movement cost five openings on restoration. [CL1949](../../artifacts/cl1949_ready_choice/README.md) a simulated negative preparation separated all original and fitted responses. On the delayed switch 31 vs 30 broad and 26 last-drop. Only one additional lift and higher motion cost. These are conditional reissues with original optics, no hardware or complete responsive transfer.
+
+**Identifiability.** [CL1948](../../artifacts/cl1948_shoulder_support/README.md) narrows CL1939. The eight correct third shoulder signs vanish on rounding at zero phase. An onset term beats a signed self response. [CL1946](../../artifacts/cl1946_bounce_review/README.md) suggests controlling for the preceding approach and load. [CL1941](../../artifacts/cl1941_ready_information/README.md) distinguishes response timing with 81.5% accuracy in simulation but cannot correct the slowest response early. [CL1942](../../artifacts/cl1942_opening_memory/README.md) carries earlier travel, [CL1944](../../artifacts/cl1944_rate_distill/README.md) relearns issued motion, neither beats independent controls consistently. [CL1943](../../artifacts/cl1943_descent_origin/README.md) improved first-contact timing on slow cameras but cost seven net pairs when used directly.
+
+**Table.** [CL1940](../../artifacts/cl1940_posture_reserve/README.md) · [reach chart](../../artifacts/cl1940_posture_reserve/contacts.svg). Early preparation for the correct side rescues all ten targeted misses under matched optical inputs. Predicting that side from public evidence earned 77/113 vs 89 and displaced 17 earlier wins. Avoid committing an early reach on ordinary shots. CL1790 median five remains the most recent fresh complete panel. CL1930 reused starts. Measure low-tail failures through two returns in addition to normal scoring.
+
+## Earlier checkpoint · December 27 · CL1939
 
 **Active on table-tennis with extra research mode.** [Short objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 300 regression tests passed. No hardware, settings, launcher, permissions, standard player, safety or sealed changes. No new real bounce or full streak qualification.
 
