@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL1956
+## Current checkpoint · December 31 · CL1958
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). No hardware, settings, standard player, launcher or sealed changes.
+
+**Responsive optical transfer.** [CL1958](../../artifacts/cl1958_field_session/README.md) couples the acquired motor to a moving wrist and side view. All requests and receipts separate. With simulated JPEG images and actual detectors on 12 drops per group, the strict two-camera path got 11 quick pairs including three runs to four, seven Desk openings without a pair and five mixed pairs. In 48 proxy releases, moving cameras and slowing clocks reduced Desk cues from 39 to 25. The arm still needs better recovery on weak rebounds. Sharp loss of timing from false-hand checks. No image-only motion authority, physical authorization or readiness result.
+
+**Table.** [CL1957](../../artifacts/cl1957_rally_airtime/README.md) lifted and slowed 24 opening returns. The physical opponent met them 14 cm closer to the net. Median time until seeing an inward packet increased only one read, with no gain left after dropping the largest pair. 22 to 23 next awards on practice. Transfer lost one nominal and two shifted openings. Keep ordinary. No new games.
+
+## Earlier checkpoint · December 31 · CL1956
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decision log](continual-decisions.csv). 157 combined tests passed. No hardware, launcher, safety, settings, standard player or reserve changes. CL1954–56 freeze together. The camera study references the learned readouts and observer for compatibility.
 
