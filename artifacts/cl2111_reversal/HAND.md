@@ -1,0 +1,3 @@
+# Supported reversal with larger acceleration
+
+Render [the earlier four scenes](../cl2107_rebound_practice/HAND.md), adding a drop-like motion *without release* along the same smooth cosine dip in 0.40 s instead of 0.60 s. At the higher release this exceeds two times gravity in an interval around the bottom. A purposeful stressor, not a statement about ordinary hand movement. The same actor can see the two-camera record through the decision. No actuator commands. Reissue the version without the impulse test on the same prefixes. That version must activate no later than its stricter counterpart if the latter fires.

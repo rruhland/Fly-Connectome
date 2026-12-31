@@ -1,6 +1,18 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2108
+## Current checkpoint · December 31 · CL2112
+
+**On table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Offline work. Verified 872 dependency paths and 25 tests. No hardware, private data, live launcher, settings, standard-player or protected-launch changes.
+
+**Typical online matches.** [CL2109](../../artifacts/cl2109_rally_boundary/README.md) independently verified the CL2095 player on 48 fresh complete starts in the outer shell of an expanded synthetic launch distribution. Median eight, 40 past two, zero immediate, two reached 30 and best 39. Opponent replied to 524/526. First changed award gained two and lost one. Frozen also eight, 38 past two, one immediate. Online earned 101 more, +77 omitting best gain. Original feed changed more than actual incoming pace. 13 rejoin and 11 low faults accounted for half the failures. Test transferring the learned wide stroke to those approaches.
+
+**Arm movement.** [CL2112](../../artifacts/cl2112_motor_phase/README.md) carried decaying encoder and reference traces, fitting two-read forecasts online. Later Desk 65 movements gave .766 counts per interval mean absolute error vs 1.182 fixed and 1.126 reset, but .749 learning from zero. Earlier table participation brought no established advantage. Test using the forecast in control.
+
+**Recognizing a release.** [CL2111](../../artifacts/cl2111_reversal/README.md) connected the gripper descent with a rapid change on the fixed view. Recovered 35 earlier missed openings to reach 48 and 13 pairs on 64 higher offers. On 32 MJPG higher attempts, 27 and 11 vs 27 and 14 frozen. Five of eight faster higher hand-supported reversals still triggered. No authorization of movement.
+
+**High forehands.** [CL2110](../../artifacts/cl2110_high_crown/README.md) gained six of 75 in practice and tied at 20 of 26 with 14 successors on CL2100 carry. One loss under the seven-condition stability test. Four accurate upper-rim warnings closed the vertical gap by a median 1.4 mm. Reject late pulses. Check earlier arrival and attainable departure speed.
+
+## Earlier checkpoint · December 31 · CL2108
 
 **On table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). All offline. Verified 630 dependency paths and 39 tests. No hardware, private data, live launcher, settings, standard-player or protected-launch changes.
 

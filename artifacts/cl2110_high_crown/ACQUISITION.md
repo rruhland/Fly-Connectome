@@ -1,0 +1,6 @@
+# CL2110 · Acquisition
+
+At first rising observation crossing −1.16 m, use the CL2072 tracking fit to estimate the offset and net flight of the unchanged motion. On 75 distinct pilot flights, 74 estimates at that distance had mean absolute vertical error of 3.5 mm vs 27.5 mm using 75 initial estimates. Median remaining time was about seven samples. Upper offsets and low clearance are separate failure mechanisms. Thresholds came from inspection of those pilot estimates. Fit two independent smooth pulses to the held movement within these warnings. A warning does not expose an identity or a teacher label to the controller.
+
+Select on distinct flights only. Compare no change with 100 other peak rate vectors per warning, mirrored on pan and roll, seeded below. Shortlist the twelve best nominal vectors by retained awards, awards, then distance from the landing edges and command norm. Evaluate these on six more conditions from CL2072. Preserve all original nominal awards. Prefer robust return across all seven, total awards, then nominal returns, then landing margin and lower rate. Include the original in every final choice. Reject a warning channel without nominal gain. Validate the joint choice with the standard native fork before freezing. There are no new online writes in the candidate.
+The rate generator uses NumPy seeds 211000 and 211001 respectively.

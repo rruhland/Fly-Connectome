@@ -1,0 +1,2610 @@
+{
+  "pins": {
+    "artifacts/cl1999_rival_clearance/PROTOCOL.md": "f29fb29e1dc7978ab70ede8f238882d00d81b0440c59a5cde39e983cbb93ee76",
+    "artifacts/cl2109_rally_boundary/PROTOCOL.md": "18fac9d300717c7ee2cd92195e5f9789ddf2eb4b62239abf0b2e715cfd955af3",
+    "artifacts/cl2109_rally_boundary/frozen.json": "4da4d23b53ad1c8b7e8cdd6a86e8d96c702abfe1cdb2edf7dbc82759a7ebc6ef",
+    "artifacts/cl2109_rally_boundary/new-matches-lock.json": "ce91bc4439a34b8e7451a69738e83725524ac8e76cc086f1e1232c022b5a47bc",
+    "artifacts/cl2109_rally_boundary/new-matches.json": "6cd1b559b1be375001731891f5b2eb0cc73dcb7f3a70b20237ddd8bf4b7cf5ef",
+    "scripts/continual/court_speed.py": "537412c3ade05e3fb01b8a8f42b7212e8c3a628062f99ac620f11e8fc469f121",
+    "scripts/continual/court_speed_loops.cpp": "9cc3254ad7cdf7be13a5d4560ea9e427928b716bc22055cfae21b640231cfa2b",
+    "scripts/continual/court_speed_loops.py": "973095c2db45515f001be8a68b98dd9e74364c9a85f65dab5c2160b673d6c091",
+    "scripts/continual/fresh_effort_witness.py": "46ce2d73f2b760f67c70344799e6ff0087ef0813d34900c6c911b9b4cedd2cee",
+    "scripts/continual/intercept_games.py": "0b1e693238961a3fe78ec99d38f247c3ed4761fbf4867dca482ed072c1251eda",
+    "scripts/continual/live_stand.py": "7665c358d52e8ea7acd81cb6696add41768972a8a12febbdab54d29d5c994314",
+    "scripts/continual/new_matches98.py": "a3ed10a199ca0b88f1001967c16df71049766db3e2ae03f7962aff702024874c",
+    "scripts/continual/new_matches98_match.py": "b715c98b734653aa7855d4d35a45a855858c84b541cf73a372ce29b0c34febf6",
+    "scripts/continual/new_matches98_native.py": "0f195dea67bf603fd3eeada04747e0f8b685c5243472f9b83c20e648fa40358a",
+    "scripts/continual/new_matches98_referee.py": "be85271c5fa52ba88ebe465e81059ea8e10849d27e6338c3fa335d543975d1cd",
+    "scripts/continual/opening.py": "f156e5eee01bf497abd7e289e9ea599a98c1d28d5489dbbd4406f2d8ae812517",
+    "scripts/continual/rally_boundary109.py": "611e9de51650a01f6c08fe0c7da8e21456efce3b597fefb5c0ca05ba5007f06b",
+    "scripts/continual/rally_boundary109_audit.py": "545c46be0143a6d884f798d2c9c571bd86024a7087ddc3cba1990b49e234432a",
+    "scripts/continual/rally_reuse_score.py": "310b044ee1ccea91664b9ca99b27667b822033b76805b71abff48b8ef046ffc4",
+    "scripts/continual/rival_clearance.py": "22c68d70ffa718a51030a8bd0ddbc4f8a747ef1f89795f2b35492e4426bb8b75",
+    "scripts/continual/rival_clearance_score.py": "23bfac0df86ca934a6a66650bafa50adfaefe0a83bbb47afe7fb713d628c5321",
+    "scripts/continual/rival_games_witness.py": "bdab7371a830f4c1e1c021beb1573869fa1218c78c0a7dca124f87e9f73f7bd6",
+    "scripts/continual/rival_guarded_witness.py": "be8728e35ef5466bf8b889b5066e480b2afd398f55d97a7ed9ef40838539b41a",
+    "scripts/continual/rival_pressure_games.py": "afca09b415f33296d56ea481cef3ead7db0cb1569c5bfcfbf6516d843c2bada1",
+    "scripts/continual/rival_random.py": "6c817775f7f58e214f55642f591c214ac6062a24d11edf3008a5a7b9512b63dd",
+    "scripts/continual/rival_random_witness.py": "9b5d9943172358ea30815d2c4199c6c9b8384dd780239131714e71f6d7aff0f4",
+    "scripts/continual/rival_rgb.py": "03b356a5b96dad8c615887c399e0687a91e9ddf2f6ef6716cb26655d0c359b54",
+    "scripts/continual/rival_rgb_capture.py": "948257119beabd912f621984d366349e41003672bdb2b2330b34d04984b3c58d",
+    "scripts/continual/rival_rgb_score.py": "9454fcc2a593628797774ac68d600353613ae7d44b87aec21fc269cf94213509",
+    "scripts/continual/rival_stride63_score.py": "efd46f9bd1efd98dd29982d02507591240fea003dea18ab4dde26f6f9982211d",
+    "scripts/continual/unassisted.py": "6b0a535b82db3e09082daacc0a623c5cfbaccf5507e21b029096eb0716efa2f4",
+    "scripts/continual/witness_cost03_batch.cpp": "ee41b9e8762ca6238655ac7a35a67e202643eb7582aaf58507d2cf6f105ea571",
+    "scripts/continual/witness_cost03_batch.py": "89132ab38a3b16997f6fbe1be36d16496f78e05ceb08f3c6740dbd0732250587",
+    "scripts/experimental/tt1020_referee_cache.py": "b2d374ceb6d1f8f14544506176e2dabe942ffd621b2fd8c4a7234f4fe8d2811e",
+    "scripts/experimental/tt1105_replay_physics.py": "b4a1f36938008d9066839fffa7c6895cdda81a3e4cf4bc4e07f8b2b1a89ae855",
+    "scripts/experimental/tt1187_switch_games.py": "3d909ecc289045086d144a4202ebf2b3593b74dbce86a20bdaaaaa242d54882a",
+    "scripts/experimental/tt1188_switch_witness.py": "8917aeecadcaa9bbf57b2433c0669f5827025eaceb424e7bc0e0f0d1a78453cf",
+    "scripts/experimental/tt1432_long_cut.py": "7845f438baf2ca8d99d7f35dd791313f9f9938c2676cf96d6b84c6105e90569a",
+    "scripts/experimental/tt2260_low_after_high.py": "f1d5a565650ecf9ac4b7e3a222695c3f0c1275683fed4bd659d47b397762b9fd",
+    "scripts/experimental/tt29_arm_clearance.py": "ef213f3ee1c5d25b6e0fa2c6dd717fb95a5aa933f8f2c725ec348f7a51038742",
+    "scripts/experimental/tt37_opponent_audit.py": "ba346c0a010832e7f7371d2d6e0d787a067c2305d9289443c13ba35a8f5a02fb",
+    "scripts/experimental/tt462_streak_witness.py": "8c8d2aa46bc89eb8ef42d939f18092fee5d534c0efc5df6c6b65a6534af2bfeb",
+    "scripts/experimental/tt510_court_runtime.py": "1334b81f4d0d6594e51ee745cb61239e4012758af5bd1be6891ee13dd4204963",
+    "scripts/experimental/tt994_mixed_reflex.py": "c4c7e114643172337f56e7050636cd4347a048bcef57a1c0502d86440c3b0766"
+  },
+  "rows": [
+    {
+      "i": 0,
+      "points": [
+        {
+          "n": 11392,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.022070213007422883,
+              791
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01727021330961884,
+              791
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02129809566151124,
+              791
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016285037521317398,
+              791
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.019979830429526096,
+              791
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015179830617429144,
+              791
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751206645787148,
+              751
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200111315897258,
+              9063
+            ]
+          },
+          "overlap": [],
+          "replies": 13,
+          "scored": 13
+        }
+      ]
+    },
+    {
+      "i": 1,
+      "points": [
+        {
+          "n": 13040,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02181561525885504,
+              11127
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01701561581774625,
+              11127
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021406247203356668,
+              771
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016149916625643936,
+              771
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.01989082442261864,
+              11128
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015090824921485975,
+              11128
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751206483226947,
+              10352
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200111123307728,
+              2602
+            ],
+            "rival_racket vs table": [
+              0.015295265413440718,
+              6612
+            ]
+          },
+          "overlap": [],
+          "replies": 15,
+          "scored": 15
+        }
+      ]
+    },
+    {
+      "i": 2,
+      "points": [
+        {
+          "n": 2863,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021693338904055,
+              763
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016893338916411108,
+              763
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021141136832990716,
+              764
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016076710542608,
+              764
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.01962033879421054,
+              763
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014820339008265505,
+              763
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751229937092532,
+              1413
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200124899045305,
+              2015
+            ]
+          },
+          "overlap": [],
+          "replies": 2,
+          "scored": 2
+        }
+      ]
+    },
+    {
+      "i": 3,
+      "points": [
+        {
+          "n": 8095,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021727772561065856,
+              1584
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01692777256408426,
+              1584
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021162648203608376,
+              4094
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015942822262878333,
+              4093
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.019695949430337735,
+              4094
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014880418747608714,
+              4094
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751228293233664,
+              2258
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200111340932,
+              7363
+            ]
+          },
+          "overlap": [],
+          "replies": 9,
+          "scored": 9
+        }
+      ]
+    },
+    {
+      "i": 4,
+      "points": [
+        {
+          "n": 10125,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021620845899707863,
+              2581
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016820846488324073,
+              2581
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02082209609373496,
+              2581
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.0157677598638197,
+              2581
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.01944511296624643,
+              2581
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014645113440400332,
+              2581
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751207129335065,
+              3797
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200111150077705,
+              9864
+            ]
+          },
+          "overlap": [],
+          "replies": 11,
+          "scored": 11
+        }
+      ]
+    },
+    {
+      "i": 5,
+      "points": [
+        {
+          "n": 11272,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02174378222182499,
+              860
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016943782381619206,
+              860
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021055179969674483,
+              861
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01606237071533582,
+              861
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.01969549768890579,
+              861
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014895497753871592,
+              861
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.02175121252703867,
+              702
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200111316048154,
+              694
+            ]
+          },
+          "overlap": [],
+          "replies": 13,
+          "scored": 13
+        }
+      ]
+    },
+    {
+      "i": 6,
+      "points": [
+        {
+          "n": 6395,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021371438504645998,
+              2726
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016571438535669787,
+              2726
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.020753719878874397,
+              2726
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015691352631626083,
+              2726
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.019243965858040772,
+              2726
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014443965852975192,
+              2726
+            ],
+            "learner_racket vs table": [
+              0.016489509659509027,
+              4769
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751208041217277,
+              3386
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200111305479782,
+              3761
+            ]
+          },
+          "overlap": [],
+          "replies": 7,
+          "scored": 7
+        }
+      ]
+    },
+    {
+      "i": 7,
+      "points": [
+        {
+          "n": 21684,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021775609939974353,
+              721
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01697561029999372,
+              721
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021133416824769487,
+              3993
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01590486060034137,
+              3993
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.019667413792829238,
+              3993
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014858955896255422,
+              3993
+            ],
+            "learner_racket vs table": [
+              0.014672468220239565,
+              12843
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.02175120634307895,
+              11134
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200111193660844,
+              2975
+            ],
+            "rival_racket vs table": [
+              0.012587214963773186,
+              12579
+            ]
+          },
+          "overlap": [],
+          "replies": 26,
+          "scored": 26
+        }
+      ]
+    },
+    {
+      "i": 8,
+      "points": [
+        {
+          "n": 19252,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02127044870320903,
+              15436
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016470448762773527,
+              15436
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02067856092597861,
+              15437
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015685969935097712,
+              15436
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.019246907719997368,
+              15436
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014446907668360782,
+              15436
+            ],
+            "learner_racket vs table": [
+              0.021363975831390387,
+              14357
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.0217512062373059,
+              13042
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.01420011113966507,
+              15429
+            ],
+            "rival_racket vs table": [
+              0.021775515735407844,
+              14089
+            ]
+          },
+          "overlap": [],
+          "replies": 22,
+          "scored": 22
+        }
+      ]
+    },
+    {
+      "i": 9,
+      "points": [
+        {
+          "n": 15220,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021423614160911916,
+              11990
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016623614355131967,
+              11990
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.020742979329115983,
+              9653
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01575060719009253,
+              9654
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.01938037608604116,
+              9653
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014580376271394031,
+              9653
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.0217512062363963,
+              8139
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200112080809794,
+              7343
+            ]
+          },
+          "overlap": [],
+          "replies": 18,
+          "scored": 18
+        }
+      ]
+    },
+    {
+      "i": 10,
+      "points": [
+        {
+          "n": 1361,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02302039307268481,
+              693
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.018188296032731772,
+              693
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02220294636542494,
+              693
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01693944469519566,
+              693
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02080404263576467,
+              693
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015989247108291645,
+              693
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751283476897566,
+              1088
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200139752456063,
+              799
+            ]
+          },
+          "overlap": [],
+          "replies": 1,
+          "scored": 1
+        }
+      ]
+    },
+    {
+      "i": 11,
+      "points": [
+        {
+          "n": 7978,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02169518545090271,
+              3282
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016895185799304293,
+              3282
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02156849658626076,
+              3283
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016290995582241608,
+              3282
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.019750680513237317,
+              3282
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014950680972791347,
+              3282
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751206847056122,
+              7706
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200111215327849,
+              7713
+            ]
+          },
+          "overlap": [],
+          "replies": 9,
+          "scored": 9
+        }
+      ]
+    },
+    {
+      "i": 12,
+      "points": [
+        {
+          "n": 4653,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.022570271085489715,
+              3016
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017770271529412823,
+              3016
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021742472376099248,
+              3016
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016665183091988264,
+              3016
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.020438015676609095,
+              3016
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01563801601591679,
+              3016
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751209100826122,
+              3350
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200132258972252,
+              3356
+            ]
+          },
+          "overlap": [],
+          "replies": 4,
+          "scored": 4
+        }
+      ]
+    },
+    {
+      "i": 13,
+      "points": [
+        {
+          "n": 3967,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.022498091477999096,
+              872
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01740548801484011,
+              1648
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021698283882203875,
+              872
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016443587202060062,
+              872
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.020258802823440704,
+              872
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015444234460347258,
+              872
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751206331714085,
+              2402
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200111178325167,
+              1432
+            ]
+          },
+          "overlap": [],
+          "replies": 4,
+          "scored": 4
+        }
+      ]
+    },
+    {
+      "i": 14,
+      "points": [
+        {
+          "n": 18246,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.022315210465691574,
+              13621
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017515211024122918,
+              13621
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021778995433839994,
+              1287
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016490080832044937,
+              3294
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02032062534796429,
+              3294
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015517059501285076,
+              3294
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.02175120715883344,
+              1620
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200111230396212,
+              4984
+            ]
+          },
+          "overlap": [],
+          "replies": 22,
+          "scored": 22
+        }
+      ]
+    },
+    {
+      "i": 15,
+      "points": [
+        {
+          "n": 1625,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021678575290568654,
+              830
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016878575124845776,
+              830
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021317019433129053,
+              830
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016190657436538008,
+              830
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.019763288671356502,
+              830
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014962472543159546,
+              830
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751213827628926,
+              839
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200131699452816,
+              604
+            ]
+          },
+          "overlap": [],
+          "replies": 1,
+          "scored": 1
+        }
+      ]
+    },
+    {
+      "i": 16,
+      "points": [
+        {
+          "n": 860,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.024893454964910154,
+              23
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.020073220788463336,
+              23
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.024054633339934878,
+              23
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.018692742756392756,
+              23
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02275705518730725,
+              23
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017946042812397377,
+              23
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.022426443816774992,
+              769
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014758240764646222,
+              769
+            ]
+          },
+          "overlap": [],
+          "replies": 0,
+          "scored": 0
+        }
+      ]
+    },
+    {
+      "i": 17,
+      "points": [
+        {
+          "n": 8971,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02182890897637667,
+              3096
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017028908984011,
+              3096
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02113281036556457,
+              842
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015936028240541748,
+              841
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.019672341165072046,
+              842
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014860510484387145,
+              841
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751206730722332,
+              7095
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200111097568467,
+              3197
+            ]
+          },
+          "overlap": [],
+          "replies": 10,
+          "scored": 10
+        }
+      ]
+    },
+    {
+      "i": 18,
+      "points": [
+        {
+          "n": 9834,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.022076147956379594,
+              8177
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017276147848536528,
+              8177
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021612887184948373,
+              8178
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016505277021417596,
+              766
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02014401697784078,
+              8178
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015344016759343541,
+              8178
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751224067710618,
+              1512
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200112301144296,
+              1880
+            ]
+          },
+          "overlap": [],
+          "replies": 11,
+          "scored": 11
+        }
+      ]
+    },
+    {
+      "i": 19,
+      "points": [
+        {
+          "n": 2259,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.022504826505039575,
+              690
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017704826272701764,
+              690
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021759187680849588,
+              690
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01663144459555483,
+              690
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.020358268964508184,
+              690
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015558268804097157,
+              690
+            ],
+            "learner_racket vs table": [
+              0.02034718207834034,
+              2181
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751216253213405,
+              1379
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200162209352,
+              1369
+            ]
+          },
+          "overlap": [],
+          "replies": 2,
+          "scored": 2
+        }
+      ]
+    },
+    {
+      "i": 20,
+      "points": [
+        {
+          "n": 3258,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.022711682157849716,
+              722
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017911682590100123,
+              722
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02191835744363422,
+              722
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01688499097162851,
+              723
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.020647048198645254,
+              722
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015847048378095394,
+              722
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751258561730345,
+              2240
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.01420011232216142,
+              2231
+            ]
+          },
+          "overlap": [],
+          "replies": 3,
+          "scored": 3
+        }
+      ]
+    },
+    {
+      "i": 21,
+      "points": [
+        {
+          "n": 3032,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.022141109528470912,
+              796
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017341109886462952,
+              796
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021403408865669448,
+              796
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016397591520384322,
+              796
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.020083617225922074,
+              796
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015283617345655882,
+              796
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.0217512634657502,
+              2888
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.01420012083599819,
+              2947
+            ]
+          },
+          "overlap": [],
+          "replies": 2,
+          "scored": 3
+        },
+        {
+          "n": 2222,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02191178608753751,
+              1516
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01711178649934966,
+              1516
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02111144757442985,
+              1516
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01606712205826623,
+              1517
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.01976683960128642,
+              1517
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014966840127061412,
+              1517
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.02175122917104624,
+              1646
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200111503012734,
+              1413
+            ]
+          },
+          "overlap": [],
+          "replies": 2,
+          "scored": 5
+        }
+      ]
+    },
+    {
+      "i": 22,
+      "points": [
+        {
+          "n": 1872,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.024867279875490433,
+              438
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.018614157102423454,
+              687
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02400466865072957,
+              437
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.018246991044265574,
+              687
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02274777589865334,
+              416
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01768845313427552,
+              691
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.02203584221448515,
+              1225
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014216546285492963,
+              550
+            ]
+          },
+          "overlap": [],
+          "replies": 1,
+          "scored": 1
+        }
+      ]
+    },
+    {
+      "i": 23,
+      "points": [
+        {
+          "n": 14462,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021793104386248777,
+              13782
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01699310415162486,
+              13782
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021197544836377286,
+              12119
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01597945945709377,
+              12119
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.01974608679400888,
+              12119
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014937917932403892,
+              12119
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751206568996283,
+              5488
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200111297711572,
+              13805
+            ],
+            "rival_racket vs table": [
+              0.010260320106726607,
+              10702
+            ]
+          },
+          "overlap": [],
+          "replies": 17,
+          "scored": 17
+        }
+      ]
+    },
+    {
+      "i": 24,
+      "points": [
+        {
+          "n": 5707,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.022268384016773297,
+              841
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017438320188157577,
+              841
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021438163665696165,
+              841
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01624088627969774,
+              841
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02002168395845786,
+              841
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015218761791732618,
+              841
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751206652528006,
+              914
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200114678846864,
+              4689
+            ]
+          },
+          "overlap": [],
+          "replies": 6,
+          "scored": 6
+        }
+      ]
+    },
+    {
+      "i": 25,
+      "points": [
+        {
+          "n": 2297,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.024893454964910154,
+              23
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.020073220788463336,
+              23
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.024054633339934878,
+              23
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.018692742756392756,
+              23
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02275705518730725,
+              23
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017946042812397377,
+              23
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751230806102587,
+              1520
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200112251543493,
+              1510
+            ]
+          },
+          "overlap": [],
+          "replies": 2,
+          "scored": 2
+        }
+      ]
+    },
+    {
+      "i": 26,
+      "points": [
+        {
+          "n": 3528,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02207426682384484,
+              812
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017274267125949715,
+              812
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021699478212436785,
+              2278
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016452272562565793,
+              2278
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.020122478601075685,
+              812
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015322479011877567,
+              812
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.022035841340938132,
+              814
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014216546217034899,
+              820
+            ]
+          },
+          "overlap": [],
+          "replies": 3,
+          "scored": 3
+        }
+      ]
+    },
+    {
+      "i": 27,
+      "points": [
+        {
+          "n": 12455,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02124136424908116,
+              10770
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.0164413646108688,
+              10770
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021164262931276708,
+              10770
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015882412691946828,
+              10770
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.019289370820821834,
+              10770
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014489371294473169,
+              10770
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.0217512099965408,
+              2250
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200111364040908,
+              5908
+            ],
+            "rival_racket vs table": [
+              0.023173415400238852,
+              7712
+            ]
+          },
+          "overlap": [],
+          "replies": 14,
+          "scored": 14
+        }
+      ]
+    },
+    {
+      "i": 28,
+      "points": [
+        {
+          "n": 8868,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021870199399457144,
+              5925
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01706004751063209,
+              5925
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021052518815689415,
+              5925
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015909780514409593,
+              5056
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.019658360021679852,
+              5925
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014858360467830052,
+              5925
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751209983118337,
+              5618
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200111181441603,
+              7468
+            ]
+          },
+          "overlap": [],
+          "replies": 9,
+          "scored": 9
+        }
+      ]
+    },
+    {
+      "i": 29,
+      "points": [
+        {
+          "n": 2549,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021281200329885064,
+              825
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01648120052057207,
+              825
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.020923900256657316,
+              826
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015819187235275586,
+              825
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.01926134312540852,
+              825
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014461343416793213,
+              825
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751230855132628,
+              1423
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200128456483078,
+              1416
+            ]
+          },
+          "overlap": [],
+          "replies": 2,
+          "scored": 2
+        }
+      ]
+    },
+    {
+      "i": 30,
+      "points": [
+        {
+          "n": 11034,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02229068607948273,
+              9155
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017406080628337234,
+              8042
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021505299386350735,
+              9155
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01624287429371508,
+              9155
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.020041652438295712,
+              9155
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015229360768873542,
+              9155
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751206235962592,
+              3529
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200111344029693,
+              8095
+            ]
+          },
+          "overlap": [],
+          "replies": 12,
+          "scored": 12
+        }
+      ]
+    },
+    {
+      "i": 31,
+      "points": [
+        {
+          "n": 14376,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.022171560671373026,
+              5355
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017371539736968675,
+              5355
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021424777680626495,
+              5355
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01629467614594224,
+              5355
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.019998766128025845,
+              5355
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015198765932446073,
+              5355
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.02175120626833396,
+              9311
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200112281627628,
+              11286
+            ],
+            "rival_racket vs table": [
+              0.02061493870133626,
+              10950
+            ]
+          },
+          "overlap": [],
+          "replies": 17,
+          "scored": 17
+        }
+      ]
+    },
+    {
+      "i": 32,
+      "points": [
+        {
+          "n": 12981,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02255570771542228,
+              7764
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01773307614687077,
+              7764
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021763732713503438,
+              7764
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016492584894272484,
+              7764
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.020318060250254195,
+              7764
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01550571608577315,
+              7764
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751206236651655,
+              6226
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200111093124707,
+              8895
+            ],
+            "rival_racket vs table": [
+              0.018312020306269224,
+              10126
+            ]
+          },
+          "overlap": [],
+          "replies": 15,
+          "scored": 15
+        }
+      ]
+    },
+    {
+      "i": 33,
+      "points": [
+        {
+          "n": 5837,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.024893454964910154,
+              23
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.019992238182084433,
+              814
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.024054633339934878,
+              23
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.018692742756392756,
+              23
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02275705518730725,
+              23
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017946042812397377,
+              23
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.02175120627941389,
+              3749
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200115180782477,
+              571
+            ]
+          },
+          "overlap": [],
+          "replies": 6,
+          "scored": 6
+        }
+      ]
+    },
+    {
+      "i": 34,
+      "points": [
+        {
+          "n": 493,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.024893454964910154,
+              23
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.020073220788463336,
+              23
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.024054633339934878,
+              23
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.018692742756392756,
+              23
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02275705518730725,
+              23
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017946042812397377,
+              23
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.023980756203983305,
+              28
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.017247588534487643,
+              28
+            ]
+          },
+          "overlap": [],
+          "replies": 0,
+          "scored": 0
+        },
+        {
+          "n": 4687,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.022084748419417405,
+              729
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017284749024217314,
+              729
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02126904056565209,
+              729
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016180297841433572,
+              729
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.019912820268292192,
+              729
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015112820661508543,
+              729
+            ],
+            "learner_racket vs table": [
+              0.0230429306948806,
+              4521
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.02175122051726993,
+              1423
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.01420011182942837,
+              1586
+            ]
+          },
+          "overlap": [],
+          "replies": 5,
+          "scored": 5
+        }
+      ]
+    },
+    {
+      "i": 35,
+      "points": [
+        {
+          "n": 2249,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.022948677703590763,
+              760
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.018118409851932766,
+              760
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02213281150735118,
+              760
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016946718838346805,
+              760
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.020752082682360142,
+              760
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01595208242564979,
+              760
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.022035846729457,
+              2035
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014216550038627323,
+              1820
+            ]
+          },
+          "overlap": [],
+          "replies": 2,
+          "scored": 2
+        }
+      ]
+    },
+    {
+      "i": 36,
+      "points": [
+        {
+          "n": 10467,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02156725134904871,
+              8960
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016767251833170925,
+              8960
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021377506264556916,
+              4989
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01612117623051873,
+              4989
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.01980092510251277,
+              2451
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014875416655407514,
+              8960
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751206236630787,
+              1597
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200113051942327,
+              1603
+            ]
+          },
+          "overlap": [],
+          "replies": 12,
+          "scored": 12
+        }
+      ]
+    },
+    {
+      "i": 37,
+      "points": [
+        {
+          "n": 4612,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.022062490434637812,
+              1475
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01726249063832942,
+              1475
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021484490457991542,
+              3116
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.0163818332732712,
+              3116
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02005376504412963,
+              3116
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015253764944774264,
+              3116
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751220752660724,
+              519
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200115449651815,
+              510
+            ],
+            "rival_racket vs table": [
+              0.016711588417393824,
+              894
+            ]
+          },
+          "overlap": [],
+          "replies": 5,
+          "scored": 5
+        }
+      ]
+    },
+    {
+      "i": 38,
+      "points": [
+        {
+          "n": 3500,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021793253299262703,
+              1689
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016993253586526473,
+              1689
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02103820801851308,
+              1689
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016036603166253823,
+              1689
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.01969918930101186,
+              1689
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014899189489633318,
+              1689
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.02175120966186476,
+              1646
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200134102393644,
+              1576
+            ]
+          },
+          "overlap": [],
+          "replies": 3,
+          "scored": 3
+        }
+      ]
+    },
+    {
+      "i": 39,
+      "points": [
+        {
+          "n": 5746,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021297411267593772,
+              3477
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016497411507437623,
+              3477
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021010581489949887,
+              3477
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015862589876451384,
+              3477
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.019297095020180954,
+              3477
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014497095363440446,
+              3477
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.02175120624865748,
+              888
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200114773356096,
+              775
+            ]
+          },
+          "overlap": [],
+          "replies": 6,
+          "scored": 6
+        }
+      ]
+    },
+    {
+      "i": 40,
+      "points": [
+        {
+          "n": 2381,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.0227240408500205,
+              705
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01792404116860453,
+              705
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.0219852580193875,
+              705
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01696026230521679,
+              705
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02070138710015015,
+              705
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015901387177610724,
+              705
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751234252153924,
+              1393
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200116420831422,
+              1384
+            ]
+          },
+          "overlap": [],
+          "replies": 2,
+          "scored": 2
+        }
+      ]
+    },
+    {
+      "i": 41,
+      "points": [
+        {
+          "n": 7748,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.022714857667596303,
+              4245
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017892191732153263,
+              4245
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02191908779419546,
+              4245
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016642483062924835,
+              4245
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.020484048276167535,
+              4245
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01567171346517323,
+              4245
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751217136547665,
+              1530
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200116066750309,
+              1300
+            ],
+            "rival_racket vs table": [
+              0.009310345747681237,
+              5879
+            ]
+          },
+          "overlap": [],
+          "replies": 9,
+          "scored": 9
+        }
+      ]
+    },
+    {
+      "i": 42,
+      "points": [
+        {
+          "n": 16787,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021818675109601685,
+              5750
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017018675568744125,
+              5750
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021045666032251727,
+              15285
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01599566009773251,
+              15285
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.019691916577967625,
+              15285
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014891916910663942,
+              15285
+            ],
+            "learner_racket vs table": [
+              0.02220529604195436,
+              12266
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.0217512062713439,
+              2975
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200111105664838,
+              15117
+            ]
+          },
+          "overlap": [],
+          "replies": 19,
+          "scored": 19
+        }
+      ]
+    },
+    {
+      "i": 43,
+      "points": [
+        {
+          "n": 9777,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021186470062675645,
+              1814
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016386470474857407,
+              1814
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02095310651788798,
+              1815
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01578259462602165,
+              1815
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.01919834904533145,
+              1814
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014398349429953307,
+              1814
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751206251404694,
+              6689
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200111102883765,
+              4130
+            ],
+            "rival_racket vs table": [
+              0.0174707698667372,
+              8336
+            ]
+          },
+          "overlap": [],
+          "replies": 11,
+          "scored": 11
+        }
+      ]
+    },
+    {
+      "i": 44,
+      "points": [
+        {
+          "n": 5047,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02238002124710793,
+              845
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017580021835394626,
+              845
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021556742025926695,
+              845
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016472363909233078,
+              846
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.0202306508623978,
+              846
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015430651229670826,
+              846
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751210430478563,
+              2592
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200118195327177,
+              3257
+            ],
+            "rival_racket vs table": [
+              0.014472082913685326,
+              4582
+            ]
+          },
+          "overlap": [],
+          "replies": 5,
+          "scored": 5
+        }
+      ]
+    },
+    {
+      "i": 45,
+      "points": [
+        {
+          "n": 443,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.024893454964910154,
+              23
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.020073220788463336,
+              23
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.024054633339934878,
+              23
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.018692742756392756,
+              23
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02275705518730725,
+              23
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017946042812397377,
+              23
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.023980756203983305,
+              28
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.017247588534487643,
+              28
+            ]
+          },
+          "overlap": [],
+          "replies": 0,
+          "scored": 0
+        },
+        {
+          "n": 8179,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02197058104508443,
+              3303
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017160671547191333,
+              3303
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02120902562964942,
+              3303
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.015936349446863406,
+              3303
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.01970660898387907,
+              3303
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01490061425041444,
+              3303
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751206256465417,
+              5595
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200111562048317,
+              5568
+            ]
+          },
+          "overlap": [],
+          "replies": 9,
+          "scored": 9
+        }
+      ]
+    },
+    {
+      "i": 46,
+      "points": [
+        {
+          "n": 17129,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02160155433048366,
+              12492
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016801554225628037,
+              12492
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021164041560357796,
+              12492
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.016008022369535965,
+              9938
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.019656867466633497,
+              12492
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.014856867241093115,
+              12492
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751206251634046,
+              12495
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.014200111129257034,
+              3004
+            ]
+          },
+          "overlap": [],
+          "replies": 20,
+          "scored": 20
+        }
+      ]
+    },
+    {
+      "i": 47,
+      "points": [
+        {
+          "n": 4875,
+          "nearest": {
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/sts3215_03a_v1": [
+              0.022794065977382785,
+              4595
+            ],
+            "learner_base/base_motor_holder_so101_v1 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.017969398873482995,
+              4595
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.021993509636845272,
+              4595
+            ],
+            "learner_base/base_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01671846211768286,
+              4595
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/sts3215_03a_v1": [
+              0.02056690074326619,
+              4595
+            ],
+            "learner_base/waveshare_mounting_plate_so101_v2 vs learner_upper_arm/upper_arm_so101_v1": [
+              0.01575380510936901,
+              4595
+            ],
+            "learner_racket vs table": [
+              0.0181948423318691,
+              3685
+            ],
+            "learner_shoulder/motor_holder_so101_base_v1 vs table": [
+              0.021751206240033693,
+              3904
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs cl026_support": [
+              0.018599998316249915,
+              9
+            ],
+            "learner_shoulder/rotation_pitch_so101_v1 vs table": [
+              0.01420011114120088,
+              2421
+            ],
+            "rival_racket vs table": [
+              0.01301350811238357,
+              2003
+            ]
+          },
+          "overlap": [],
+          "replies": 5,
+          "scored": 5
+        }
+      ]
+    }
+  ]
+}
