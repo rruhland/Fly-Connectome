@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2093
+## Current checkpoint · December 31 · CL2099
+
+**Working on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 643 dependency paths, 52 tests. All offline. No hardware, private data, motor setting, live launcher, protected launch, or standard-player changes.
+
+**Typical match.** [CL2095](../../artifacts/cl2095_rally_continuation/README.md) took the latest 24 *development* starts from [CL2077](../../artifacts/cl2077_rival_field/README.md) from median 5.5 to **8.5**, 19 to 21 past two, five to 11 at ten or more, two immediate failures, best 61. Independent native and public replay passed. 286/286 legal replies, zero sampled overlaps. The acquired wide drive earned 76/78 with 73 subsequent returns. Frozen median eight and 22 past two. No reliable online gain. [CL2094](../../artifacts/cl2094_rally_contact/README.md) flagged 37 of 48 historical faults from public signals. Its correction lost more awards than it gained. Preserve outgoing speed. [CL2098](../../artifacts/cl2098_new_matches/README.md) opens a disjoint synthetic practice stream for new matched trials. No new measured qualification claim.
+
+**Desk.** [CL2096](../../artifacts/cl2096_face_lesson/README.md) learned delayed face speed from acknowledged movement across attempts. Shared-tilt later error 55 vs 81 mm/s frozen on the same camera measurements. One pair either way. The [CL2099](../../artifacts/cl2099_impact_window/README.md) offline teacher found 13 pairs, nine with an extra 5 ms and three one sample later. Only two under constant restitution. Look for extra time and control through the existing movement envelope. [CL2097](../../artifacts/cl2097_clear_release/README.md) adds an [offline review app](../../artifacts/cl2097_clear_release/clear-release.pyz) for matched public camera and Ready v3 logs. A late release confirmation tied frozen at six openings on 16 simulated MJPG offers. An incorrect confirmation admitted 8/8 supported cases. Camera evidence alone cannot establish clearance. Use for diagnosis only.
+
+## Earlier checkpoint · December 31 · CL2093
 
 **On table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). All offline, 455 dependency paths and 31 tests. No hardware, private data, launcher, motor setting, standard-player or protected-launch changes. The most recent fresh 24-game result is [CL2077](../../artifacts/cl2077_rival_field/README.md).
 

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Release review · SO-101</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3ee;color:#162e38;font:15px/1.45 system-ui,sans-serif}
+main{max-width:1120px;margin:auto;padding:24px}header,.row{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header{border-bottom:1px solid #bac7c6;padding-bottom:10px}header strong{font-size:13px;letter-spacing:1px;text-transform:uppercase}
+header span{color:#93420b;font-weight:600}h1{font-size:clamp(25px,4vw,36px);letter-spacing:-1px;margin:12px 0 0}
+p{margin:4px 0 10px}button{font:inherit;color:inherit;background:white;border:1px solid #b1c0c3;border-radius:6px;padding:7px 12px;cursor:pointer}
+button:hover{background:#dae8e9}button:active{background:#b5d6d5}button:disabled{cursor:default;opacity:.55}
+button:focus-visible,input:focus-visible{outline:3px solid #e18630}button.dark{background:#164654;color:white}
+#stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}
+#stats>span{color:#51656d;font-size:14px}#stats b{display:block;font-size:21px;color:#162e38}
+#stats b,output,.time,.stamp{font-variant-numeric:tabular-nums}
+#stage{display:grid;grid-template-columns:1.33fr 1fr;gap:12px}
+article{padding:12px;background:#fff;border-radius:10px;min-width:0}
+figure{margin:8px 0;display:grid;place-items:center;background:#102732;border-radius:6px;height:clamp(210px,39vh,386px);overflow:hidden}
+img{width:100%;height:100%;min-height:0;object-fit:contain}small,.stamp{font-size:13px;color:#52646b}
+.track{margin:12px 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+input{accent-color:#176477;flex:1;min-width:120px}output{min-width:95px;text-align:center;font-weight:bold}
+.notes{border-left:4px solid #cc6425;background:#fff7e7;padding:10px 14px;margin-top:14px}
+.notes p{margin:3px 0}#readout{font-weight:600}#flags{color:#a44917}
+footer{color:#52646b;font-size:13px;margin-top:14px}
+@media(max-width:680px){main{padding:12px}#stats{grid-template-columns:repeat(2,1fr)}#stage{grid-template-columns:1fr}figure{height:240px}.row{gap:6px}.track button{padding:6px}output{min-width:70px}}
+</style>
+<main>
+<header><strong>SO-101 &nbsp; / &nbsp; Offline review</strong><span id="source"></span></header>
+<h1>Was the ball still held?</h1>
+<p>Step through both views. Mark the last visible hold and the first visible gap separately. Leave uncertain frames unmarked.</p>
+<div id="stats"></div>
+<div class="track">
+<button id="back" aria-label="Previous frame">←</button>
+<input id="range" type="range" min="0" step="1" aria-label="Host timeline">
+<button id="forward" aria-label="Next frame">→</button>
+<output id="clock"></output>
+<button class="dark" id="trigger">Activation</button>
+</div>
+<div id="stage"></div>
+<div class="notes">
+<div class="row"><strong>Evidence and uncertainty</strong><button id="reset">Clear marks</button></div>
+<p id="readout" aria-live="polite"></p>
+<p id="flags"></p>
+<p id="event"></p>
+</div>
+<footer>All times use host stamps relative to the activation read. Each view shows its last available image stamp. “Read” is the first logged command cycle using that frame. Unlinked images cannot reconstruct a decision. The two exposures can differ in time. Images are compressed. Exposure age is unknown. Marks stay in this page until reload. No hand-clearance, safety or motion decision. Keep this page private.</footer>
+</main>
+<script>
+"use strict"
+const {report:r,views} = /*PAYLOAD*/
+const get = id => document.getElementById(id)
+const ms = t => t===null ? 'Unknown' : (t>0?'+':'')+t.toFixed(1)+' ms'
+const labels = {table:'Tabletop',wrist:'Wrist'}
+const times = [...new Set([0,...Object.values(views).flatMap(v=>v.map(f=>f.stamp))])].sort((a,b)=>a-b)
+let index=times.indexOf(0)
+const marks={table:{},wrist:{}}
+get('source').textContent = r.synthetic ? 'Synthetic example' : 'Private local copy'
+const stats=[['Activation read',0],['Before changed write',r.write_ms],['Acknowledgment',r.ack_ms],['Encoder difference',r.encoder_ms]]
+for(const [name,value] of stats){
+  const el=document.createElement('span')
+  el.textContent=name
+  el.appendChild(document.createElement('b')).textContent=ms(value)
+  get('stats').appendChild(el)
+}
+const e=r.reported_event
+get('event').textContent=e.status+('received_ms' in e ? ' at '+ms(e.received_ms)+'. Next read at '+ms(e.read_ms) : '')+'.'
+get('flags').textContent=r.issues.length ? 'Record needs review — '+r.issues.join(', ')+'.' : ''
+get('range').max=times.length-1
+for(const [k,name] of Object.entries(labels)){
+  const el=document.createElement('article')
+  el.innerHTML='<div class="row"><strong>'+name+'</strong><span class="time"></span></div>'+
+     '<figure><img alt="No earlier image"></figure><div class="row"><button>Last hold</button><button>First gap</button></div>'+
+     '<p class="stamp"></p>'
+  get('stage').appendChild(el)
+  el.id=k
+  const [hold,gap]=el.querySelectorAll('button')
+  hold.onclick=()=>mark(k,'hold')
+  gap.onclick=()=>mark(k,'gap')
+}
+function current(k){
+  return views[k].filter(f=>f.stamp<=times[index]).pop()
+}
+function mark(k,kind){
+  const f=current(k)
+  if(f){marks[k][kind]=f.stamp;draw()}
+}
+function draw(){
+  const t=times[index]
+  get('clock').textContent=ms(t)
+  get('range').value=index
+  get('forward').disabled=index+1===times.length
+  get('back').disabled=!index
+  const messages=[]
+  for(const [k,v] of Object.entries(marks)){
+    const el=get(k), f=current(k), img=el.querySelector('img')
+    if(f){
+      if(img.dataset.stamp!==String(f.stamp)){
+        img.src='data:image/jpeg;base64,'+f.jpeg
+        img.dataset.stamp=f.stamp
+      }
+      el.querySelector('.time').textContent=ms(f.stamp)+'  ·  '+(f.read===null?'Unlinked':'Read '+ms(f.read))
+    }else{
+      img.removeAttribute('src')
+      delete img.dataset.stamp
+      el.querySelector('.time').textContent='No earlier frame'
+    }
+    for(const b of el.querySelectorAll('button'))b.disabled=!f
+    el.querySelector('.stamp').textContent='Hold '+ms(v.hold??null)+'   /   Gap '+ms(v.gap??null)
+    if(v.gap!==undefined && v.hold!==undefined && v.gap<=v.hold){
+      messages.push(labels[k]+' has inconsistent marks. Check their order.')
+      continue
+    }
+    if(v.hold!==undefined && r.write_ms!==null && v.hold>=r.write_ms){
+      messages.push(labels[k]+' shows a hold stamped '+(v.hold-r.write_ms).toFixed(1)+' ms after the pre-write timestamp. Check exposure delay and independent timing.')
+    }else if(v.gap!==undefined){
+      const {read,by_activation}=views[k].find(f=>f.stamp===v.gap)
+      messages.push(labels[k]+(read===null?' gap has no linked read.':!by_activation?' gap first entered the record after activation.':' gap frame was logged by activation.'))
+    }
+  }
+  get('readout').textContent=(messages.join(' ')||'No conclusion from these marks.')+' Visible separation cannot establish that hands are clear.'
+}
+function seek(i){index=Math.min(times.length-1,Math.max(0,i));draw()}
+get('range').oninput=e=>seek(Number(e.target.value))
+get('trigger').onclick=()=>seek(times.indexOf(0))
+get('back').onclick=()=>seek(index-1)
+get('forward').onclick=()=>seek(index+1)
+get('reset').onclick=()=>{marks.table={};marks.wrist={};draw()}
+document.addEventListener('keydown',e=>{
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+    e.preventDefault()
+    seek(index+(e.key==='ArrowLeft'?-1:1))
+  }
+})
+draw()
+</script>
+</html>

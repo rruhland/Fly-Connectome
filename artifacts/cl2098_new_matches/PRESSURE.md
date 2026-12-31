@@ -1,0 +1,3 @@
+# Supplemental opponent check
+
+The stationary near arm earned no returns. The native opener study cannot say whether the new reply seeds exercise TT2260's reactive request law. Test the request function alone using all 128 strict cards already spent and legs 1–24. Do not use any recorded game, trial result, native path or landing as input. Use the same fixed outgoing state and contrast two hypothetical prior crossings at equal seeds. Prior A crosses left, low and slow, B right, high and fast. Save all request ranges, counts by family and fractions changing side, height, speed and depth at common seeds. No tuning, new games, assessment or attribution of these requests to delivered balls.

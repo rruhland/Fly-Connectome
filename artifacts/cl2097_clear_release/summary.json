@@ -1,0 +1,1871 @@
+{
+  "mjpg": {
+    "arms": {
+      "departure": {
+        "all": {
+          "both": 0,
+          "first_power": 0,
+          "n": 16,
+          "on": 15,
+          "reaches": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total": 1,
+          "updates": 11
+        },
+        "end": {
+          "Optical stream expired": 11,
+          "Time limit": 1,
+          "Timing discontinuity": 4
+        },
+        "first": {
+          "both": 0,
+          "first_power": 0,
+          "n": 2,
+          "on": 2,
+          "reaches": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total": 0,
+          "updates": 2
+        },
+        "later": {
+          "both": 0,
+          "first_power": 0,
+          "n": 14,
+          "on": 13,
+          "reaches": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total": 1,
+          "updates": 9
+        },
+        "lead": {
+          "ack_impact": {
+            "before": 15,
+            "median_lead_ms": 145.25271,
+            "n": 15
+          },
+          "ack_second": {
+            "before": 13,
+            "median_lead_ms": 330.25271,
+            "n": 13
+          },
+          "encoder_impact": {
+            "before": 15,
+            "median_lead_ms": 89.70271,
+            "n": 15
+          },
+          "encoder_second": {
+            "before": 13,
+            "median_lead_ms": 274.70271,
+            "n": 13
+          },
+          "physical_motion_impact": {
+            "before": 15,
+            "median_lead_ms": 96.66667,
+            "n": 15
+          },
+          "physical_motion_second": {
+            "before": 13,
+            "median_lead_ms": 281.66667,
+            "n": 13
+          },
+          "start_impact": {
+            "before": 15,
+            "median_lead_ms": 155.79271,
+            "n": 15
+          },
+          "start_second": {
+            "before": 13,
+            "median_lead_ms": 340.79271,
+            "n": 13
+          }
+        },
+        "max_held": 28.7183934232915,
+        "mean_held": 8.693679384451498,
+        "medians": {
+          "first_speed_mm_s": -83.054919,
+          "impact": 195.0,
+          "pulse_read": 32.6583125,
+          "second": 384.166667,
+          "second_speed_mm_s": 257.1326605,
+          "start": 34.112103
+        },
+        "motion": [
+          [
+            0.21410835167456638,
+            163.90344663798055,
+            712.6616675468861,
+            5.03125
+          ],
+          [
+            0.17921201926884867,
+            91.28285349682712,
+            480.98004916159897,
+            2.78125
+          ]
+        ],
+        "steps": 565
+      },
+      "frozen": {
+        "all": {
+          "both": 0,
+          "first_power": 0,
+          "n": 16,
+          "on": 15,
+          "reaches": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total": 1,
+          "updates": 0
+        },
+        "end": {
+          "Optical stream expired": 11,
+          "Time limit": 1,
+          "Timing discontinuity": 4
+        },
+        "first": {
+          "both": 0,
+          "first_power": 0,
+          "n": 2,
+          "on": 2,
+          "reaches": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total": 0,
+          "updates": 0
+        },
+        "later": {
+          "both": 0,
+          "first_power": 0,
+          "n": 14,
+          "on": 13,
+          "reaches": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total": 1,
+          "updates": 0
+        },
+        "lead": {
+          "ack_impact": {
+            "before": 15,
+            "median_lead_ms": 146.91937,
+            "n": 15
+          },
+          "ack_second": {
+            "before": 13,
+            "median_lead_ms": 330.25271,
+            "n": 13
+          },
+          "encoder_impact": {
+            "before": 15,
+            "median_lead_ms": 91.36937,
+            "n": 15
+          },
+          "encoder_second": {
+            "before": 13,
+            "median_lead_ms": 274.70271,
+            "n": 13
+          },
+          "physical_motion_impact": {
+            "before": 15,
+            "median_lead_ms": 98.33333,
+            "n": 15
+          },
+          "physical_motion_second": {
+            "before": 13,
+            "median_lead_ms": 281.66667,
+            "n": 13
+          },
+          "start_impact": {
+            "before": 15,
+            "median_lead_ms": 157.45937,
+            "n": 15
+          },
+          "start_second": {
+            "before": 13,
+            "median_lead_ms": 340.79271,
+            "n": 13
+          }
+        },
+        "max_held": 28.7183934232915,
+        "mean_held": 17.39531281523632,
+        "medians": {
+          "first_speed_mm_s": -145.3056535,
+          "impact": 196.0,
+          "pulse_read": 32.6583125,
+          "second": 391.666667,
+          "second_speed_mm_s": 259.9565725,
+          "start": 34.112103
+        },
+        "motion": [
+          [
+            0.2420344773959853,
+            153.89024684445195,
+            589.1600425106935,
+            5.09375
+          ],
+          [
+            0.21030058418767683,
+            92.9653416484688,
+            416.03568319321903,
+            3.21875
+          ]
+        ],
+        "steps": 553
+      },
+      "late": {
+        "all": {
+          "both": 0,
+          "first_power": 0,
+          "n": 16,
+          "on": 15,
+          "reaches": [
+            6,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total": 6,
+          "updates": 11
+        },
+        "end": {
+          "Optical stream expired": 11,
+          "Time limit": 1,
+          "Timing discontinuity": 4
+        },
+        "first": {
+          "both": 0,
+          "first_power": 0,
+          "n": 2,
+          "on": 2,
+          "reaches": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total": 2,
+          "updates": 2
+        },
+        "later": {
+          "both": 0,
+          "first_power": 0,
+          "n": 14,
+          "on": 13,
+          "reaches": [
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total": 4,
+          "updates": 9
+        },
+        "lead": {
+          "ack_impact": {
+            "before": 0,
+            "median_lead_ms": -38.55005,
+            "n": 15
+          },
+          "ack_second": {
+            "before": 15,
+            "median_lead_ms": 187.23972,
+            "n": 15
+          },
+          "encoder_impact": {
+            "before": 0,
+            "median_lead_ms": -99.45938,
+            "n": 15
+          },
+          "encoder_second": {
+            "before": 15,
+            "median_lead_ms": 129.3107,
+            "n": 15
+          },
+          "physical_motion_impact": {
+            "before": 0,
+            "median_lead_ms": -91.66667,
+            "n": 15
+          },
+          "physical_motion_second": {
+            "before": 15,
+            "median_lead_ms": 136.66667,
+            "n": 15
+          },
+          "start_impact": {
+            "before": 2,
+            "median_lead_ms": -28.16305,
+            "n": 15
+          },
+          "start_second": {
+            "before": 15,
+            "median_lead_ms": 197.20372,
+            "n": 15
+          }
+        },
+        "max_held": 29.17077880474967,
+        "mean_held": 9.904562031003248,
+        "medians": {
+          "first_speed_mm_s": 0.0,
+          "impact": 194.166667,
+          "pulse_read": 217.72379949999998,
+          "second": 425.0,
+          "second_speed_mm_s": 226.88604750000002,
+          "start": 218.744887
+        },
+        "motion": [
+          [
+            0.21059549436118952,
+            151.0958589596733,
+            681.7572673068082,
+            5.8125
+          ],
+          [
+            0.15303639835269212,
+            94.0624121080457,
+            576.5607270130834,
+            3.625
+          ]
+        ],
+        "steps": 667
+      },
+      "ordinary": {
+        "all": {
+          "both": 0,
+          "first_power": 0,
+          "n": 16,
+          "on": 15,
+          "reaches": [
+            9,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total": 9,
+          "updates": 11
+        },
+        "end": {
+          "Optical stream expired": 11,
+          "Time limit": 1,
+          "Timing discontinuity": 4
+        },
+        "first": {
+          "both": 0,
+          "first_power": 0,
+          "n": 2,
+          "on": 2,
+          "reaches": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total": 2,
+          "updates": 2
+        },
+        "later": {
+          "both": 0,
+          "first_power": 0,
+          "n": 14,
+          "on": 13,
+          "reaches": [
+            7,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total": 7,
+          "updates": 9
+        },
+        "lead": {
+          "ack_impact": {
+            "before": 15,
+            "median_lead_ms": 50.00084,
+            "n": 15
+          },
+          "ack_second": {
+            "before": 15,
+            "median_lead_ms": 278.1448,
+            "n": 15
+          },
+          "encoder_impact": {
+            "before": 4,
+            "median_lead_ms": -6.72216,
+            "n": 15
+          },
+          "encoder_second": {
+            "before": 15,
+            "median_lead_ms": 221.3688,
+            "n": 15
+          },
+          "physical_motion_impact": {
+            "before": 8,
+            "median_lead_ms": 1.66667,
+            "n": 15
+          },
+          "physical_motion_second": {
+            "before": 15,
+            "median_lead_ms": 228.33333,
+            "n": 15
+          },
+          "start_impact": {
+            "before": 15,
+            "median_lead_ms": 60.2652,
+            "n": 15
+          },
+          "start_second": {
+            "before": 15,
+            "median_lead_ms": 288.1088,
+            "n": 15
+          }
+        },
+        "max_held": 28.817424907276493,
+        "mean_held": 5.4930405043837505,
+        "medians": {
+          "first_speed_mm_s": -8.326784,
+          "impact": 194.166667,
+          "pulse_read": 22.374340500000002,
+          "second": 427.5,
+          "second_speed_mm_s": 256.16352700000004,
+          "start": 134.082597
+        },
+        "motion": [
+          [
+            0.22664342191189002,
+            181.8062233689526,
+            744.7740342279526,
+            6.59375
+          ],
+          [
+            0.17866562850798842,
+            101.97583805063174,
+            537.9103641215835,
+            4.46875
+          ]
+        ],
+        "steps": 632
+      },
+      "remote": {
+        "all": {
+          "both": 0,
+          "first_power": 0,
+          "n": 16,
+          "on": 15,
+          "reaches": [
+            9,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total": 9,
+          "updates": 11
+        },
+        "end": {
+          "Optical stream expired": 11,
+          "Time limit": 1,
+          "Timing discontinuity": 4
+        },
+        "first": {
+          "both": 0,
+          "first_power": 0,
+          "n": 2,
+          "on": 2,
+          "reaches": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total": 2,
+          "updates": 2
+        },
+        "later": {
+          "both": 0,
+          "first_power": 0,
+          "n": 14,
+          "on": 13,
+          "reaches": [
+            7,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total": 7,
+          "updates": 9
+        },
+        "lead": {
+          "ack_impact": {
+            "before": 15,
+            "median_lead_ms": 50.00084,
+            "n": 15
+          },
+          "ack_second": {
+            "before": 15,
+            "median_lead_ms": 278.1448,
+            "n": 15
+          },
+          "encoder_impact": {
+            "before": 4,
+            "median_lead_ms": -6.72216,
+            "n": 15
+          },
+          "encoder_second": {
+            "before": 15,
+            "median_lead_ms": 221.3688,
+            "n": 15
+          },
+          "physical_motion_impact": {
+            "before": 8,
+            "median_lead_ms": 1.66667,
+            "n": 15
+          },
+          "physical_motion_second": {
+            "before": 15,
+            "median_lead_ms": 228.33333,
+            "n": 15
+          },
+          "start_impact": {
+            "before": 15,
+            "median_lead_ms": 60.2652,
+            "n": 15
+          },
+          "start_second": {
+            "before": 15,
+            "median_lead_ms": 288.1088,
+            "n": 15
+          }
+        },
+        "max_held": 28.817424907276493,
+        "mean_held": 5.687300319962056,
+        "medians": {
+          "first_speed_mm_s": -8.326784,
+          "impact": 194.166667,
+          "pulse_read": 32.6583125,
+          "second": 427.5,
+          "second_speed_mm_s": 256.16352700000004,
+          "start": 134.082597
+        },
+        "motion": [
+          [
+            0.22672173501444043,
+            182.1013732189739,
+            745.7321958296636,
+            6.59375
+          ],
+          [
+            0.17877955946130744,
+            102.15357908438597,
+            538.4308397997082,
+            4.5
+          ]
+        ],
+        "steps": 632
+      }
+    },
+    "contrasts": {
+      "departure-frozen": {
+        "1": {
+          "by_room": {
+            "0": 0,
+            "1": 0
+          },
+          "gained": [],
+          "lost": [],
+          "omit_best": 0
+        },
+        "2": {
+          "by_room": {
+            "0": 0,
+            "1": 0
+          },
+          "gained": [],
+          "lost": [],
+          "omit_best": 0
+        },
+        "3": {
+          "by_room": {
+            "0": 0,
+            "1": 0
+          },
+          "gained": [],
+          "lost": [],
+          "omit_best": 0
+        }
+      },
+      "departure-remote": {
+        "1": {
+          "by_room": {
+            "0": -4,
+            "1": -4
+          },
+          "gained": [],
+          "lost": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "omit_best": -4
+        },
+        "2": {
+          "by_room": {
+            "0": 0,
+            "1": 0
+          },
+          "gained": [],
+          "lost": [],
+          "omit_best": 0
+        },
+        "3": {
+          "by_room": {
+            "0": 0,
+            "1": 0
+          },
+          "gained": [],
+          "lost": [],
+          "omit_best": 0
+        }
+      },
+      "late-ordinary": {
+        "1": {
+          "by_room": {
+            "0": -2,
+            "1": -1
+          },
+          "gained": [],
+          "lost": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "omit_best": -2
+        },
+        "2": {
+          "by_room": {
+            "0": 0,
+            "1": 0
+          },
+          "gained": [],
+          "lost": [],
+          "omit_best": 0
+        },
+        "3": {
+          "by_room": {
+            "0": 0,
+            "1": 0
+          },
+          "gained": [],
+          "lost": [],
+          "omit_best": 0
+        }
+      },
+      "remote-ordinary": {
+        "1": {
+          "by_room": {
+            "0": 0,
+            "1": 0
+          },
+          "gained": [],
+          "lost": [],
+          "omit_best": 0
+        },
+        "2": {
+          "by_room": {
+            "0": 0,
+            "1": 0
+          },
+          "gained": [],
+          "lost": [],
+          "omit_best": 0
+        },
+        "3": {
+          "by_room": {
+            "0": 0,
+            "1": 0
+          },
+          "gained": [],
+          "lost": [],
+          "omit_best": 0
+        }
+      }
+    },
+    "faults": {
+      "carry": {
+        "n": 8,
+        "triggers": {
+          "depart_missing": 0,
+          "departure": 8,
+          "early": 8,
+          "late": 8,
+          "missing": 0
+        }
+      },
+      "jam": {
+        "n": 8,
+        "triggers": {
+          "depart_missing": 0,
+          "departure": 8,
+          "early": 0,
+          "late": 0,
+          "missing": 0
+        }
+      },
+      "stay": {
+        "n": 8,
+        "triggers": {
+          "depart_missing": 0,
+          "departure": 8,
+          "early": 0,
+          "late": 0,
+          "missing": 0
+        }
+      }
+    },
+    "unchanged_start": {
+      "100": 15,
+      "150": 2,
+      "200": 0,
+      "250": 0
+    }
+  },
+  "proxy": {
+    "arms": {
+      "departure": {
+        "all": {
+          "both": 0,
+          "first_power": 0,
+          "n": 64,
+          "on": 60,
+          "reaches": [
+            22,
+            1,
+            0,
+            0,
+            0
+          ],
+          "total": 23,
+          "updates": 44
+        },
+        "end": {
+          "Optical stream expired": 44,
+          "Time limit": 4,
+          "Timing discontinuity": 16
+        },
+        "first": {
+          "both": 0,
+          "first_power": 0,
+          "n": 8,
+          "on": 8,
+          "reaches": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total": 3,
+          "updates": 8
+        },
+        "later": {
+          "both": 0,
+          "first_power": 0,
+          "n": 56,
+          "on": 52,
+          "reaches": [
+            19,
+            1,
+            0,
+            0,
+            0
+          ],
+          "total": 20,
+          "updates": 36
+        },
+        "lead": {
+          "ack_impact": {
+            "before": 60,
+            "median_lead_ms": 145.14702,
+            "n": 60
+          },
+          "ack_second": {
+            "before": 51,
+            "median_lead_ms": 339.98497,
+            "n": 51
+          },
+          "encoder_impact": {
+            "before": 60,
+            "median_lead_ms": 89.59702,
+            "n": 60
+          },
+          "encoder_second": {
+            "before": 51,
+            "median_lead_ms": 283.29426,
+            "n": 51
+          },
+          "physical_motion_impact": {
+            "before": 60,
+            "median_lead_ms": 95.83333,
+            "n": 60
+          },
+          "physical_motion_second": {
+            "before": 51,
+            "median_lead_ms": 290.0,
+            "n": 51
+          },
+          "start_impact": {
+            "before": 60,
+            "median_lead_ms": 155.68702,
+            "n": 60
+          },
+          "start_second": {
+            "before": 51,
+            "median_lead_ms": 349.94897,
+            "n": 51
+          }
+        },
+        "max_held": 28.537291583504498,
+        "mean_held": 9.835112047528684,
+        "medians": {
+          "first_speed_mm_s": -114.319382,
+          "impact": 198.333333,
+          "pulse_read": 33.370745,
+          "second": 395.0,
+          "second_speed_mm_s": 263.731515,
+          "start": 38.879014999999995
+        },
+        "motion": [
+          [
+            0.21918513387550206,
+            157.02324127888238,
+            676.4826742703566,
+            5.25
+          ],
+          [
+            0.18562569670626616,
+            91.19862715685909,
+            464.5896018126443,
+            3.1953125
+          ]
+        ],
+        "steps": 2268
+      },
+      "frozen": {
+        "all": {
+          "both": 0,
+          "first_power": 0,
+          "n": 64,
+          "on": 60,
+          "reaches": [
+            23,
+            2,
+            0,
+            0,
+            0
+          ],
+          "total": 25,
+          "updates": 0
+        },
+        "end": {
+          "Optical stream expired": 44,
+          "Time limit": 4,
+          "Timing discontinuity": 16
+        },
+        "first": {
+          "both": 0,
+          "first_power": 0,
+          "n": 8,
+          "on": 8,
+          "reaches": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "total": 3,
+          "updates": 0
+        },
+        "later": {
+          "both": 0,
+          "first_power": 0,
+          "n": 56,
+          "on": 52,
+          "reaches": [
+            20,
+            2,
+            0,
+            0,
+            0
+          ],
+          "total": 22,
+          "updates": 0
+        },
+        "lead": {
+          "ack_impact": {
+            "before": 60,
+            "median_lead_ms": 146.14758,
+            "n": 60
+          },
+          "ack_second": {
+            "before": 51,
+            "median_lead_ms": 338.32789,
+            "n": 51
+          },
+          "encoder_impact": {
+            "before": 60,
+            "median_lead_ms": 89.81758,
+            "n": 60
+          },
+          "encoder_second": {
+            "before": 51,
+            "median_lead_ms": 282.56292,
+            "n": 51
+          },
+          "physical_motion_impact": {
+            "before": 60,
+            "median_lead_ms": 96.66667,
+            "n": 60
+          },
+          "physical_motion_second": {
+            "before": 51,
+            "median_lead_ms": 288.33333,
+            "n": 51
+          },
+          "start_impact": {
+            "before": 60,
+            "median_lead_ms": 156.70258,
+            "n": 60
+          },
+          "start_second": {
+            "before": 51,
+            "median_lead_ms": 348.86789,
+            "n": 51
+          }
+        },
+        "max_held": 31.11387642713425,
+        "mean_held": 16.559139584648815,
+        "medians": {
+          "first_speed_mm_s": -149.5843035,
+          "impact": 198.5,
+          "pulse_read": 33.370745,
+          "second": 396.666667,
+          "second_speed_mm_s": 271.134236,
+          "start": 38.879014999999995
+        },
+        "motion": [
+          [
+            0.24198914435697236,
+            141.66829406713015,
+            547.17244048406,
+            5.0859375
+          ],
+          [
+            0.21085738306757626,
+            94.74387775876104,
+            422.65997627568044,
+            3.3984375
+          ]
+        ],
+        "steps": 2237
+      },
+      "late": {
+        "all": {
+          "both": 0,
+          "first_power": 0,
+          "n": 64,
+          "on": 59,
+          "reaches": [
+            39,
+            9,
+            0,
+            0,
+            0
+          ],
+          "total": 48,
+          "updates": 43
+        },
+        "end": {
+          "Optical stream expired": 43,
+          "Time limit": 5,
+          "Timing discontinuity": 16
+        },
+        "first": {
+          "both": 0,
+          "first_power": 0,
+          "n": 8,
+          "on": 8,
+          "reaches": [
+            8,
+            1,
+            0,
+            0,
+            0
+          ],
+          "total": 9,
+          "updates": 8
+        },
+        "later": {
+          "both": 0,
+          "first_power": 0,
+          "n": 56,
+          "on": 51,
+          "reaches": [
+            31,
+            8,
+            0,
+            0,
+            0
+          ],
+          "total": 39,
+          "updates": 35
+        },
+        "lead": {
+          "ack_impact": {
+            "before": 3,
+            "median_lead_ms": -31.02668,
+            "n": 59
+          },
+          "ack_second": {
+            "before": 59,
+            "median_lead_ms": 208.39276,
+            "n": 59
+          },
+          "encoder_impact": {
+            "before": 0,
+            "median_lead_ms": -87.80268,
+            "n": 59
+          },
+          "encoder_second": {
+            "before": 59,
+            "median_lead_ms": 148.65436,
+            "n": 59
+          },
+          "physical_motion_impact": {
+            "before": 0,
+            "median_lead_ms": -81.66667,
+            "n": 59
+          },
+          "physical_motion_second": {
+            "before": 59,
+            "median_lead_ms": 156.66667,
+            "n": 59
+          },
+          "start_impact": {
+            "before": 9,
+            "median_lead_ms": -21.06268,
+            "n": 59
+          },
+          "start_second": {
+            "before": 59,
+            "median_lead_ms": 217.36576,
+            "n": 59
+          }
+        },
+        "max_held": 27.089512240775235,
+        "mean_held": 8.462068485903398,
+        "medians": {
+          "first_speed_mm_s": 0.0,
+          "impact": 194.16666650000002,
+          "pulse_read": 216.299806,
+          "second": 430.0,
+          "second_speed_mm_s": 251.374754,
+          "start": 218.884382
+        },
+        "motion": [
+          [
+            0.2132073031261857,
+            169.36477022285302,
+            732.0714964519639,
+            6.140625
+          ],
+          [
+            0.15478074358548097,
+            96.02516456044657,
+            569.5113875355011,
+            4.078125
+          ]
+        ],
+        "steps": 2689
+      },
+      "ordinary": {
+        "all": {
+          "both": 0,
+          "first_power": 0,
+          "n": 64,
+          "on": 59,
+          "reaches": [
+            44,
+            11,
+            4,
+            0,
+            0
+          ],
+          "total": 59,
+          "updates": 43
+        },
+        "end": {
+          "Optical stream expired": 42,
+          "Time limit": 6,
+          "Timing discontinuity": 16
+        },
+        "first": {
+          "both": 0,
+          "first_power": 0,
+          "n": 8,
+          "on": 8,
+          "reaches": [
+            8,
+            1,
+            1,
+            0,
+            0
+          ],
+          "total": 10,
+          "updates": 8
+        },
+        "later": {
+          "both": 0,
+          "first_power": 0,
+          "n": 56,
+          "on": 51,
+          "reaches": [
+            36,
+            10,
+            3,
+            0,
+            0
+          ],
+          "total": 49,
+          "updates": 35
+        },
+        "lead": {
+          "ack_impact": {
+            "before": 58,
+            "median_lead_ms": 45.62858,
+            "n": 59
+          },
+          "ack_second": {
+            "before": 58,
+            "median_lead_ms": 283.04854,
+            "n": 58
+          },
+          "encoder_impact": {
+            "before": 17,
+            "median_lead_ms": -10.4526,
+            "n": 59
+          },
+          "encoder_second": {
+            "before": 58,
+            "median_lead_ms": 226.71854,
+            "n": 58
+          },
+          "physical_motion_impact": {
+            "before": 25,
+            "median_lead_ms": -3.33333,
+            "n": 59
+          },
+          "physical_motion_second": {
+            "before": 58,
+            "median_lead_ms": 233.33333,
+            "n": 58
+          },
+          "start_impact": {
+            "before": 59,
+            "median_lead_ms": 55.89821,
+            "n": 59
+          },
+          "start_second": {
+            "before": 58,
+            "median_lead_ms": 293.60354,
+            "n": 58
+          }
+        },
+        "max_held": 33.32836415385424,
+        "mean_held": 7.836936458732453,
+        "medians": {
+          "first_speed_mm_s": -4.703722,
+          "impact": 194.16666650000002,
+          "pulse_read": 17.2550565,
+          "second": 438.333333,
+          "second_speed_mm_s": 264.825003,
+          "start": 140.045099
+        },
+        "motion": [
+          [
+            0.22416648077167173,
+            167.4427523665661,
+            689.9733572306382,
+            6.4296875
+          ],
+          [
+            0.17772565830020864,
+            101.24363041944903,
+            525.4848531184804,
+            4.5859375
+          ]
+        ],
+        "steps": 2591
+      },
+      "remote": {
+        "all": {
+          "both": 0,
+          "first_power": 0,
+          "n": 64,
+          "on": 59,
+          "reaches": [
+            44,
+            11,
+            4,
+            0,
+            0
+          ],
+          "total": 59,
+          "updates": 43
+        },
+        "end": {
+          "Optical stream expired": 42,
+          "Time limit": 6,
+          "Timing discontinuity": 16
+        },
+        "first": {
+          "both": 0,
+          "first_power": 0,
+          "n": 8,
+          "on": 8,
+          "reaches": [
+            8,
+            1,
+            1,
+            0,
+            0
+          ],
+          "total": 10,
+          "updates": 8
+        },
+        "later": {
+          "both": 0,
+          "first_power": 0,
+          "n": 56,
+          "on": 51,
+          "reaches": [
+            36,
+            10,
+            3,
+            0,
+            0
+          ],
+          "total": 49,
+          "updates": 35
+        },
+        "lead": {
+          "ack_impact": {
+            "before": 58,
+            "median_lead_ms": 45.62858,
+            "n": 59
+          },
+          "ack_second": {
+            "before": 58,
+            "median_lead_ms": 283.04854,
+            "n": 58
+          },
+          "encoder_impact": {
+            "before": 17,
+            "median_lead_ms": -10.4526,
+            "n": 59
+          },
+          "encoder_second": {
+            "before": 58,
+            "median_lead_ms": 226.71854,
+            "n": 58
+          },
+          "physical_motion_impact": {
+            "before": 25,
+            "median_lead_ms": -3.33333,
+            "n": 59
+          },
+          "physical_motion_second": {
+            "before": 58,
+            "median_lead_ms": 233.33333,
+            "n": 58
+          },
+          "start_impact": {
+            "before": 59,
+            "median_lead_ms": 55.89821,
+            "n": 59
+          },
+          "start_second": {
+            "before": 58,
+            "median_lead_ms": 293.60354,
+            "n": 58
+          }
+        },
+        "max_held": 33.32836415385424,
+        "mean_held": 7.836936458732453,
+        "medians": {
+          "first_speed_mm_s": -4.703722,
+          "impact": 194.16666650000002,
+          "pulse_read": 33.370745,
+          "second": 438.333333,
+          "second_speed_mm_s": 264.825003,
+          "start": 140.045099
+        },
+        "motion": [
+          [
+            0.22416648077167173,
+            167.4427523665661,
+            689.9733572306382,
+            6.4296875
+          ],
+          [
+            0.17772565830020864,
+            101.24363041944903,
+            525.4848531184804,
+            4.5859375
+          ]
+        ],
+        "steps": 2591
+      }
+    },
+    "contrasts": {
+      "departure-frozen": {
+        "1": {
+          "by_room": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 1,
+            "5": 0,
+            "6": -2,
+            "7": 0
+          },
+          "gained": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              4
+            ]
+          ],
+          "lost": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "omit_best": -2
+        },
+        "2": {
+          "by_room": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": -1
+          },
+          "gained": [],
+          "lost": [
+            [
+              7,
+              5
+            ]
+          ],
+          "omit_best": -1
+        },
+        "3": {
+          "by_room": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          "gained": [],
+          "lost": [],
+          "omit_best": 0
+        }
+      },
+      "departure-remote": {
+        "1": {
+          "by_room": {
+            "0": -4,
+            "1": -3,
+            "2": -5,
+            "3": -2,
+            "4": 0,
+            "5": -3,
+            "6": -6,
+            "7": 1
+          },
+          "gained": [
+            [
+              7,
+              5
+            ]
+          ],
+          "lost": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "omit_best": -23
+        },
+        "2": {
+          "by_room": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": -6,
+            "5": -2,
+            "6": -1,
+            "7": -1
+          },
+          "gained": [],
+          "lost": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              4
+            ]
+          ],
+          "omit_best": -10
+        },
+        "3": {
+          "by_room": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": -4,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          "gained": [],
+          "lost": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "omit_best": -4
+        }
+      },
+      "late-ordinary": {
+        "1": {
+          "by_room": {
+            "0": -2,
+            "1": 0,
+            "2": -3,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          "gained": [
+            [
+              1,
+              6
+            ]
+          ],
+          "lost": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              7
+            ]
+          ],
+          "omit_best": -5
+        },
+        "2": {
+          "by_room": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": -3,
+            "5": -2,
+            "6": 1,
+            "7": 2
+          },
+          "gained": [
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              6
+            ]
+          ],
+          "lost": [
+            [
+              4,
+              5
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "omit_best": -4
+        },
+        "3": {
+          "by_room": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": -4,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          "gained": [],
+          "lost": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "omit_best": -4
+        }
+      },
+      "remote-ordinary": {
+        "1": {
+          "by_room": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          "gained": [],
+          "lost": [],
+          "omit_best": 0
+        },
+        "2": {
+          "by_room": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          "gained": [],
+          "lost": [],
+          "omit_best": 0
+        },
+        "3": {
+          "by_room": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          "gained": [],
+          "lost": [],
+          "omit_best": 0
+        }
+      }
+    },
+    "faults": {},
+    "unchanged_start": {
+      "100": 59,
+      "150": 8,
+      "200": 0,
+      "250": 0
+    }
+  }
+}

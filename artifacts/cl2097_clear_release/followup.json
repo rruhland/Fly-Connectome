@@ -1,0 +1,723 @@
+{
+  "mjpg": {
+    "changes": [
+      {
+        "measured": true,
+        "offer": 1,
+        "read": 16,
+        "room": 0
+      },
+      {
+        "measured": true,
+        "offer": 2,
+        "read": 15,
+        "room": 0
+      },
+      {
+        "measured": true,
+        "offer": 3,
+        "read": 21,
+        "room": 0
+      },
+      {
+        "measured": true,
+        "offer": 4,
+        "read": 15,
+        "room": 0
+      },
+      {
+        "measured": true,
+        "offer": 5,
+        "read": 18,
+        "room": 0
+      },
+      {
+        "measured": true,
+        "offer": 6,
+        "read": 16,
+        "room": 0
+      },
+      {
+        "measured": true,
+        "offer": 7,
+        "read": 16,
+        "room": 0
+      },
+      {
+        "measured": true,
+        "offer": 1,
+        "read": 16,
+        "room": 1
+      },
+      {
+        "measured": true,
+        "offer": 2,
+        "read": 16,
+        "room": 1
+      },
+      {
+        "measured": true,
+        "offer": 4,
+        "read": 15,
+        "room": 1
+      },
+      {
+        "measured": true,
+        "offer": 5,
+        "read": 15,
+        "room": 1
+      },
+      {
+        "measured": true,
+        "offer": 6,
+        "read": 15,
+        "room": 1
+      },
+      {
+        "measured": true,
+        "offer": 7,
+        "read": 16,
+        "room": 1
+      }
+    ],
+    "frozen": {
+      "all": {
+        "both": 0,
+        "first_power": 0,
+        "n": 16,
+        "on": 15,
+        "reaches": [
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        "total": 6,
+        "updates": 0
+      },
+      "end": {
+        "Optical stream expired": 11,
+        "Time limit": 1,
+        "Timing discontinuity": 4
+      },
+      "first": {
+        "both": 0,
+        "first_power": 0,
+        "n": 2,
+        "on": 2,
+        "reaches": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "total": 2,
+        "updates": 0
+      },
+      "later": {
+        "both": 0,
+        "first_power": 0,
+        "n": 14,
+        "on": 13,
+        "reaches": [
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        "total": 4,
+        "updates": 0
+      },
+      "lead": {
+        "ack_impact": {
+          "before": 0,
+          "median_lead_ms": -38.55005,
+          "n": 15
+        },
+        "ack_second": {
+          "before": 15,
+          "median_lead_ms": 183.90639,
+          "n": 15
+        },
+        "encoder_impact": {
+          "before": 0,
+          "median_lead_ms": -126.24961,
+          "n": 15
+        },
+        "encoder_second": {
+          "before": 15,
+          "median_lead_ms": 93.75039,
+          "n": 15
+        },
+        "physical_motion_impact": {
+          "before": 0,
+          "median_lead_ms": -101.66667,
+          "n": 15
+        },
+        "physical_motion_second": {
+          "before": 15,
+          "median_lead_ms": 118.33333,
+          "n": 15
+        },
+        "start_impact": {
+          "before": 2,
+          "median_lead_ms": -28.16305,
+          "n": 15
+        },
+        "start_second": {
+          "before": 15,
+          "median_lead_ms": 193.87039,
+          "n": 15
+        }
+      },
+      "max_held": 33.84178816337333,
+      "mean_held": 16.25599302495464,
+      "medians": {
+        "first_speed_mm_s": 0.0,
+        "impact": 194.166667,
+        "pulse_read": 217.72379949999998,
+        "second": 423.5,
+        "second_speed_mm_s": 239.707699,
+        "start": 218.744887
+      },
+      "motion": [
+        [
+          0.2299197639892733,
+          144.2501850025745,
+          590.4097191677334,
+          6.25
+        ],
+        [
+          0.1731072639733717,
+          103.80621902935282,
+          560.2788894410239,
+          4.8125
+        ]
+      ],
+      "steps": 655
+    },
+    "paired": {
+      "1": {
+        "by_room": {
+          "0": 0,
+          "1": 0
+        },
+        "gained": [],
+        "lost": [],
+        "omit_best": 0
+      },
+      "2": {
+        "by_room": {
+          "0": 0,
+          "1": 0
+        },
+        "gained": [],
+        "lost": [],
+        "omit_best": 0
+      },
+      "3": {
+        "by_room": {
+          "0": 0,
+          "1": 0
+        },
+        "gained": [],
+        "lost": [],
+        "omit_best": 0
+      }
+    }
+  },
+  "proxy": {
+    "changes": [
+      {
+        "measured": true,
+        "offer": 1,
+        "read": 16,
+        "room": 0
+      },
+      {
+        "measured": true,
+        "offer": 2,
+        "read": 15,
+        "room": 0
+      },
+      {
+        "measured": true,
+        "offer": 3,
+        "read": 21,
+        "room": 0
+      },
+      {
+        "measured": true,
+        "offer": 4,
+        "read": 15,
+        "room": 0
+      },
+      {
+        "measured": true,
+        "offer": 5,
+        "read": 18,
+        "room": 0
+      },
+      {
+        "measured": true,
+        "offer": 6,
+        "read": 16,
+        "room": 0
+      },
+      {
+        "measured": true,
+        "offer": 7,
+        "read": 16,
+        "room": 0
+      },
+      {
+        "measured": true,
+        "offer": 1,
+        "read": 16,
+        "room": 1
+      },
+      {
+        "measured": true,
+        "offer": 2,
+        "read": 16,
+        "room": 1
+      },
+      {
+        "measured": true,
+        "offer": 4,
+        "read": 15,
+        "room": 1
+      },
+      {
+        "measured": true,
+        "offer": 5,
+        "read": 15,
+        "room": 1
+      },
+      {
+        "measured": true,
+        "offer": 6,
+        "read": 15,
+        "room": 1
+      },
+      {
+        "measured": true,
+        "offer": 7,
+        "read": 16,
+        "room": 1
+      },
+      {
+        "measured": true,
+        "offer": 1,
+        "read": 21,
+        "room": 2
+      },
+      {
+        "measured": true,
+        "offer": 2,
+        "read": 15,
+        "room": 2
+      },
+      {
+        "measured": true,
+        "offer": 4,
+        "read": 16,
+        "room": 2
+      },
+      {
+        "measured": true,
+        "offer": 5,
+        "read": 17,
+        "room": 2
+      },
+      {
+        "measured": true,
+        "offer": 6,
+        "read": 15,
+        "room": 2
+      },
+      {
+        "measured": true,
+        "offer": 7,
+        "read": 15,
+        "room": 2
+      },
+      {
+        "measured": true,
+        "offer": 1,
+        "read": 20,
+        "room": 3
+      },
+      {
+        "measured": true,
+        "offer": 2,
+        "read": 15,
+        "room": 3
+      },
+      {
+        "measured": true,
+        "offer": 3,
+        "read": 17,
+        "room": 3
+      },
+      {
+        "measured": true,
+        "offer": 4,
+        "read": 15,
+        "room": 3
+      },
+      {
+        "measured": true,
+        "offer": 5,
+        "read": 15,
+        "room": 3
+      },
+      {
+        "measured": true,
+        "offer": 6,
+        "read": 15,
+        "room": 3
+      },
+      {
+        "measured": true,
+        "offer": 7,
+        "read": 15,
+        "room": 3
+      },
+      {
+        "measured": true,
+        "offer": 1,
+        "read": 20,
+        "room": 4
+      },
+      {
+        "measured": true,
+        "offer": 2,
+        "read": 17,
+        "room": 4
+      },
+      {
+        "measured": true,
+        "offer": 4,
+        "read": 16,
+        "room": 4
+      },
+      {
+        "measured": true,
+        "offer": 5,
+        "read": 16,
+        "room": 4
+      },
+      {
+        "measured": true,
+        "offer": 6,
+        "read": 15,
+        "room": 4
+      },
+      {
+        "measured": true,
+        "offer": 7,
+        "read": 15,
+        "room": 4
+      },
+      {
+        "measured": true,
+        "offer": 1,
+        "read": 16,
+        "room": 5
+      },
+      {
+        "measured": true,
+        "offer": 2,
+        "read": 16,
+        "room": 5
+      },
+      {
+        "measured": true,
+        "offer": 3,
+        "read": 21,
+        "room": 5
+      },
+      {
+        "measured": true,
+        "offer": 4,
+        "read": 16,
+        "room": 5
+      },
+      {
+        "measured": true,
+        "offer": 5,
+        "read": 18,
+        "room": 5
+      },
+      {
+        "measured": true,
+        "offer": 6,
+        "read": 16,
+        "room": 5
+      },
+      {
+        "measured": true,
+        "offer": 7,
+        "read": 16,
+        "room": 5
+      },
+      {
+        "measured": true,
+        "offer": 1,
+        "read": 17,
+        "room": 6
+      },
+      {
+        "measured": true,
+        "offer": 2,
+        "read": 17,
+        "room": 6
+      },
+      {
+        "measured": true,
+        "offer": 3,
+        "read": 15,
+        "room": 6
+      },
+      {
+        "measured": true,
+        "offer": 4,
+        "read": 16,
+        "room": 6
+      },
+      {
+        "measured": true,
+        "offer": 5,
+        "read": 15,
+        "room": 6
+      },
+      {
+        "measured": true,
+        "offer": 6,
+        "read": 16,
+        "room": 6
+      },
+      {
+        "measured": true,
+        "offer": 7,
+        "read": 16,
+        "room": 6
+      },
+      {
+        "measured": true,
+        "offer": 1,
+        "read": 16,
+        "room": 7
+      },
+      {
+        "measured": true,
+        "offer": 2,
+        "read": 16,
+        "room": 7
+      },
+      {
+        "measured": true,
+        "offer": 4,
+        "read": 15,
+        "room": 7
+      },
+      {
+        "measured": true,
+        "offer": 6,
+        "read": 17,
+        "room": 7
+      },
+      {
+        "measured": true,
+        "offer": 7,
+        "read": 15,
+        "room": 7
+      }
+    ],
+    "frozen": {
+      "all": {
+        "both": 0,
+        "first_power": 0,
+        "n": 64,
+        "on": 59,
+        "reaches": [
+          39,
+          9,
+          1,
+          1,
+          0
+        ],
+        "total": 50,
+        "updates": 0
+      },
+      "end": {
+        "Optical stream expired": 42,
+        "Time limit": 6,
+        "Timing discontinuity": 16
+      },
+      "first": {
+        "both": 0,
+        "first_power": 0,
+        "n": 8,
+        "on": 8,
+        "reaches": [
+          8,
+          1,
+          0,
+          0,
+          0
+        ],
+        "total": 9,
+        "updates": 0
+      },
+      "later": {
+        "both": 0,
+        "first_power": 0,
+        "n": 56,
+        "on": 51,
+        "reaches": [
+          31,
+          8,
+          1,
+          1,
+          0
+        ],
+        "total": 41,
+        "updates": 0
+      },
+      "lead": {
+        "ack_impact": {
+          "before": 3,
+          "median_lead_ms": -31.02668,
+          "n": 59
+        },
+        "ack_second": {
+          "before": 58,
+          "median_lead_ms": 209.64242,
+          "n": 58
+        },
+        "encoder_impact": {
+          "before": 0,
+          "median_lead_ms": -96.51926,
+          "n": 59
+        },
+        "encoder_second": {
+          "before": 58,
+          "median_lead_ms": 148.75918,
+          "n": 58
+        },
+        "physical_motion_impact": {
+          "before": 0,
+          "median_lead_ms": -90.0,
+          "n": 59
+        },
+        "physical_motion_second": {
+          "before": 58,
+          "median_lead_ms": 156.66667,
+          "n": 58
+        },
+        "start_impact": {
+          "before": 9,
+          "median_lead_ms": -21.06268,
+          "n": 59
+        },
+        "start_second": {
+          "before": 58,
+          "median_lead_ms": 219.11092,
+          "n": 58
+        }
+      },
+      "max_held": 31.526333701221656,
+      "mean_held": 14.461761482080357,
+      "medians": {
+        "first_speed_mm_s": 0.0,
+        "impact": 194.16666650000002,
+        "pulse_read": 216.299806,
+        "second": 431.666667,
+        "second_speed_mm_s": 255.339554,
+        "start": 218.884382
+      },
+      "motion": [
+        [
+          0.2357891127783186,
+          170.6293433209983,
+          663.3643141885118,
+          6.6484375
+        ],
+        [
+          0.1755429259277388,
+          107.71529588734062,
+          564.5887999960323,
+          5.5
+        ]
+      ],
+      "steps": 2714
+    },
+    "paired": {
+      "1": {
+        "by_room": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0
+        },
+        "gained": [],
+        "lost": [],
+        "omit_best": 0
+      },
+      "2": {
+        "by_room": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 1,
+          "5": 0,
+          "6": -1,
+          "7": 0
+        },
+        "gained": [
+          [
+            4,
+            2
+          ]
+        ],
+        "lost": [
+          [
+            6,
+            4
+          ]
+        ],
+        "omit_best": -1
+      },
+      "3": {
+        "by_room": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": -1,
+          "7": 0
+        },
+        "gained": [],
+        "lost": [
+          [
+            6,
+            2
+          ]
+        ],
+        "omit_best": -1
+      }
+    }
+  }
+}
