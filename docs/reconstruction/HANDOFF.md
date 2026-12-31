@@ -1,6 +1,14 @@
 # M1B research handoff
 
-## Current checkpoint · December 31 · CL2048
+## Current checkpoint · December 31 · CL2053
+
+**Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). 31 tests and 369 dependencies checked. Offline experiments. No hardware, launcher, protected starts, private files or standard player changes.
+
+**Motion after learning.** [CL2049](../../artifacts/cl2049_desk_stress/README.md) ran free drops under the eight plausible fits, including two simulated MJPG feeds. In 64 offers with ten waits, CL2039 earned eight consecutive powered pairs vs three for CL1992. Frozen CL2039 had nine. Learning changed measured joints before the second impact 45 times and helped no run. Held movement 4.08→9.32 counts vs CL1992. [CL2050](../../artifacts/cl2050_response_expiry/README.md) improved prediction of fresh frames but deferred braking lost triples on the signed comparison. [CL2052](../../artifacts/cl2052_adaptive_drift/README.md) learned lateral response without a convincing gain vs exchanged lessons. Assess motion opportunity before training more.
+
+**Improved arrivals.** [CL2051](../../artifacts/cl2051_rival_drive/README.md) found only two new nominal opportunities in 1,148 alternative drives. [CL2053](../../artifacts/cl2053_rival_transit/README.md) learned from later incoming packets, including mistakes. Time discrepancy vs a later optical estimate 20.94→2.59 ms, vs 2.82 frozen. Local wide wins 84→86, three-height 77→82. Two gains resisted both earlier searches. A displaced win, higher jerk and a sampled table intersection disqualify that motor. Keep CL2017 reference and investigate stable live feedback.
+
+## Earlier checkpoint · December 31 · CL2048
 
 **Continuing on table-tennis.** [Objective](PLUG_AND_PLAY.md) · [decisions](continual-decisions.csv). Checked 22 tests and 345 distinct dependencies. Offline only. Hardware, launcher, private data, protected starts and standard players unchanged.
 
